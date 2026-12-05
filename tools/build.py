@@ -672,7 +672,7 @@ def list_block(lang, items, path, title=None, groups=None, anchor='all'):
 
 
 def type_groups(lang, items):
-    types = sorted({p['type'] for p in items}, key=lambda t: type_label(t, lang))
+    types = sorted({p['type'] for p in items}, key=lambda t: (type_label(t, lang), t))
     regions = [r for r in UI['regions'] if any(p.get('region') == r for p in items)]
     g = []
     if len(types) > 1:
@@ -720,7 +720,7 @@ def visit_page(lang):
     regions = [r for r in UI['regions'] if any(p.get('region') == r for p in PLACES)]
     groups.append(chips(lang, 'region', [(r, region_label(r, lang)) for r in regions], L('region', lang)))
     groups.append(chips(lang, 'free', [('1', L('free_only', lang))], L('free_only', lang)))
-    types = sorted({p['type'] for p in PLACES}, key=lambda t: type_label(t, lang))
+    types = sorted({p['type'] for p in PLACES}, key=lambda t: (type_label(t, lang), t))
     groups.append(f'<details class="more-f"><summary>{esc(L("more_filters", lang))}</summary>{chips(lang, "type", [(t, type_label(t, lang)) for t in types], L("type", lang))}</details>')
     stats = (f'<p class="stats"><span><b>{len(PLACES)}</b> {esc(L("places_n", lang))}</span>'
              f'<span><b>{len([p for p in PLACES if is_free(p)])}</b> {esc(L("free_n", lang))}</span>'
