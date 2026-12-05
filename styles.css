@@ -246,7 +246,8 @@ html.seen .curtain{display:none}
 .hero h1{font-size:clamp(2rem,8.4vw,2.6rem);line-height:1.12;text-wrap:balance}
 .hero h1 span{display:inline}
 @media (min-width:900px){.hero h1{font-size:clamp(1.6rem,1.95vw,1.95rem)}}
-@media (min-width:1200px){.hero h1{white-space:nowrap}}
+/* each half stays whole; the line may break only after "Brisbane:" (the Portuguese line is longer than the column) */
+@media (min-width:900px){.hero h1 span{white-space:nowrap}.hero h1:lang(pt) .h1-a{display:block}}
 .hero h1 em{font-style:normal;color:var(--sun)}
 .hero .lede{color:rgba(255,255,255,.9);max-width:48ch;font-size:1.2rem;margin-top:18px}
 .hero .btn{background:var(--sun);color:var(--navy);border-color:var(--sun)}
