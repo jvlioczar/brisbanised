@@ -76,7 +76,7 @@ def check_article(a, probs):
         bil((a['table'] or {}).get('caption'), 'table.caption', probs)
     sources(a.get('sources'), 'article', probs)
 
-ROUTE_KEYS = set(UI['nav'])  # every route build.py generates, except the credits page
+ROUTE_KEYS = set(UI['nav'])  # every route build.py generates
 
 def place_slugs():
     out = set()

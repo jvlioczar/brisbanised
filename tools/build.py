@@ -170,7 +170,6 @@ ROUTES = {
     'news':      {'en': 'news.html',         'pt': 'pt/noticias.html'},
     'blog':      {'en': 'blog.html',         'pt': 'pt/blog.html'},
     'about':     {'en': 'about.html',        'pt': 'pt/sobre.html'},
-    'credits':   {'en': 'credits.html',      'pt': 'pt/creditos.html'},
     'privacy':   {'en': 'privacy.html',      'pt': 'pt/privacidade.html'},
 }
 # Item pages: kind -> folder per language. ITEMS gives each kind's items, in the order the sitemap lists them.
@@ -191,8 +190,6 @@ LOGO_SVG = f'<svg class="logo-mark" viewBox="{LOGO_VB}" aria-hidden="true" focus
 
 EXTRA = {  # labels used only by the generator
     'more': {'en': 'More', 'pt': 'Mais'},
-    'credits_lede': {'en': 'Every photo on this site comes from Wikimedia Commons under a free licence. Here is who took each one, and under which licence.',
-                     'pt': 'Todas as fotos do site vêm do Wikimedia Commons, com licença livre. Aqui está quem fez cada uma e sob qual licença.'},
     'related': {'en': 'You might also like', 'pt': 'Veja também'},
     'all_posts': {'en': 'All posts', 'pt': 'Todos os posts'},
     'month_of': {'en': 'Also in', 'pt': 'Também em'},
@@ -288,8 +285,6 @@ def site_title(t, lang):
 
 
 def nav_label(key, lang):
-    if key == 'credits':
-        return L('credits', lang)
     return T(UI['nav'].get(key, {'en': key}), lang)
 
 
@@ -360,7 +355,7 @@ def figure(im, alt, rel, lang, cls='fig', eager=False):
 
 
 def card_media(im, alt, rel, credit_lang=None):
-    """Card picture. Cards carry no credit (the place page and the credits page do), except where the card is
+    """Card picture. Cards carry no credit (the item's own page does, one click away), except where the card is
     the only place the photo appears (wildlife), which passes credit_lang to show a small caption."""
     if not im:
         return ''
@@ -492,7 +487,7 @@ def footer(lang, path):
     for pillar in ('know', 'do', 'live'):
         links = ''.join(f'<li><a href="{rel}{ROUTES[k][lang]}">{esc(nav_label(k, lang))}</a></li>' for k in NAV_GROUPS[pillar])
         cols.append(f'<nav class="foot-col foot-{pillar}" aria-label="{esc(T(UI["pillars"][pillar], lang))}"><h2>{esc(T(UI["pillars"][pillar], lang))}</h2><ul>{links}</ul></nav>')
-    more = ''.join(f'<li><a href="{rel}{ROUTES[k][lang]}">{esc(nav_label(k, lang))}</a></li>' for k in ('blog', 'about', 'az', 'credits'))
+    more = ''.join(f'<li><a href="{rel}{ROUTES[k][lang]}">{esc(nav_label(k, lang))}</a></li>' for k in ('blog', 'about', 'az'))
     more += '<li><a href="https://biblioverse.org" rel="noopener" target="_blank">BiblioVerse ↗</a></li><li><a href="https://www.linkedin.com/company/biblioverse.org" rel="noopener noreferrer" target="_blank">LinkedIn ↗</a></li>'
     cols.append(f'<nav class="foot-col foot-more" aria-label="{esc(L("more", lang))}"><h2>{esc(L("more", lang))}</h2><ul>{more}</ul></nav>')
     return f'''</main>
@@ -2213,41 +2208,6 @@ def plain_page(key, lang):
     page(lang, path, key, title, desc, page_head(lang, path, key, esc(nav_label(key, lang)), esc(desc)) + doc_layout(lang, path, toc, main))
 
 
-def credits_page(lang):
-    key = 'credits'
-    path = ROUTES[key][lang]
-    rel = rel_prefix(path)
-    title = site_title(L('credits', lang), lang)
-    desc = L('credits_lede', lang)
-    rows = []
-    for slug, im in sorted(IMAGES.items()):
-        p = PLACE_BY_SLUG.get(slug)
-        if p:
-            rows.append((T(p['name'], lang), f'{rel}{path_of('place', p, lang)}', im))
-    for x in LOCS + NBS:
-        im = SUB_IMAGES.get(x['slug'])
-        if im:
-            rows.append((re.sub(r'<[^>]+>', '', x['name']), f'{rel}{path_of('suburb', x, lang) if x in LOCS else path_of('beyond', x, lang)}', im))
-    by_img = {a.get('image'): a for a in BIO_LIST}
-    by_img.update({m.get('image'): m for m in MAJOR_LIST if m.get('image')})
-    by_img.update({e.get('image'): e for e in EVENTS if e.get('image')})
-    used = set(by_img) | {po.get('image') for po in POSTS} | {it.get('image') for po in POSTS for it in po.get('items', [])} | {it.get('image2') for po in POSTS for it in po.get('items', [])}
-    for name, im in sorted(MEDIA.items()):
-        if name not in used:
-            continue
-        a = by_img.get(name)
-        if a and a in MAJOR_LIST:
-            rows.append((T(a['name'], lang), f'{rel}{path_of('major', a, lang)}', im))
-        elif a and a in EVENTS:
-            rows.append((T(a['name'], lang), f'{rel}{path_of('event', a, lang)}', im))
-        elif a:
-            rows.append((T(a['name'], lang), f'{rel}{path_of(a['_kind'], a, lang)}', im))
-        else:
-            rows.append((name.replace('File:', '').rsplit('.', 1)[0].replace('_', ' '), None, im))
-    lis = ''.join(f'<li>{card_media(im, n, rel)}<p>{f"<a href=\"{h}\">{esc(n)}</a>" if h else esc(n)}<br/><small>{credit_html(im, lang)}</small></p></li>' for n, h, im in rows)
-    page(lang, path, key, title, desc, page_head(lang, path, key, esc(L('credits', lang)), esc(desc)) + f'<section class="wrap block"><ul class="credits">{lis}</ul></section>')
-
-
 def not_found():
     body = '<section class="page-head wrap"><h1>404</h1><p class="lede">This page does not exist. · Esta página não existe.</p><p><a class="btn" href="/">Brisbanised (English)</a> <a class="btn ghost" href="/pt/">Brisbanised (Português)</a></p></section>'
     html = head('en', '404.html', '404 · Brisbanised', 'Page not found') + header('en', '404.html', '404') + body + footer('en', '404.html')
@@ -2501,7 +2461,6 @@ def main():
             post_page(po, lg)
         plain_page('about', lg)
         plain_page('privacy', lg)
-        credits_page(lg)
     not_found()
     data_js()
     sitemap()
