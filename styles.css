@@ -861,6 +861,8 @@ table.edu-t td small,.her-list li small{text-transform:none;font-family:inherit;
 .hs-in::-webkit-scrollbar{display:none}
 .hs{display:flex;align-items:baseline;gap:7px;padding:0 16px;border-left:1px solid rgba(255,255,255,.16);color:#fff;flex:none;line-height:var(--strip)}
 .hs:first-child{padding-left:0;border-left:0}
+/* centred, but still scrollable from the first item when the strip is wider than the screen */
+.hs-in::before,.hs-in::after{content:'';margin:auto}
 a.hs:hover,.hs a:hover{text-decoration:none;color:var(--sun)}
 .hs-k{font-family:var(--mono);text-transform:uppercase;letter-spacing:.1em;font-size:.7rem;color:#a9b4d8}
 a.hs-k{color:#a9b4d8}
@@ -874,7 +876,7 @@ a.hs-k{color:#a9b4d8}
 .hs-fx i{font-style:normal;font-size:.75rem}
 .hs-fx i.up{color:#8FFF9D}
 .hs-fx i.down{color:#ffad9a}
-.hs-next{flex:1 1 auto;min-width:0}
+.hs-next{flex:0 1 auto;min-width:0}
 .hs-next .hs-v{min-width:0;overflow:hidden;text-overflow:ellipsis}
 .hs-d{color:#cdd5f0}
 .foot-bv{margin:10px 0 0;font-size:.9rem;color:#a9b4d8}
