@@ -216,7 +216,7 @@ html.seen .curtain{display:none}
 .crumbs span{opacity:.82}
 
 /* hero (home) */
-.hero{position:relative;z-index:1;isolation:isolate;clip-path:inset(0 0 -40px 0);min-height:min(64vh,560px);display:flex;align-items:center;color:#fff;background:var(--blue)}
+.hero{position:relative;z-index:1;isolation:isolate;clip-path:inset(0 0 -40px 0);min-height:min(56vh,480px);display:flex;align-items:center;color:#fff;background:var(--blue)}
 .hero::after{content:'';position:absolute;left:0;right:0;bottom:-29px;height:30px;z-index:-1;background:inherit;
   -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 30' preserveAspectRatio='none'%3E%3Cpath d='M0,0 L1440,0 L1440,10 C1250,30 1100,3 900,15 C700,27 520,3 330,15 C190,23 90,10 0,17 Z'/%3E%3C/svg%3E") center/100% 100%;
   mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 30' preserveAspectRatio='none'%3E%3Cpath d='M0,0 L1440,0 L1440,10 C1250,30 1100,3 900,15 C700,27 520,3 330,15 C190,23 90,10 0,17 Z'/%3E%3C/svg%3E") center/100% 100%}
@@ -751,7 +751,7 @@ table.edu-t td small,.her-list li small{text-transform:none;font-family:inherit;
 .band{padding:30px 0}
 .band > .block{margin-top:0;margin-bottom:0}
 .band.lime,.band.cyan,.band.pink{padding:40px 0}
-.hero + .band{padding-bottom:6px}
+.hero + .band{padding-top:24px;padding-bottom:6px}
 .blog-sort{margin:0 0 18px}
 .post-date{display:block;font-size:.78rem;letter-spacing:.04em;text-transform:uppercase;opacity:.7;margin-bottom:4px}
 .dyk-more{margin:22px 0 0;text-align:center}
