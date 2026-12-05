@@ -82,6 +82,14 @@ class Data(unittest.TestCase):
                         failed.append(f)
         self.assertEqual(failed, [])
 
+    def test_broken_json_is_reported_even_without_other_checks(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as d:
+            f = os.path.join(d, 'geography.json')
+            open(f, 'w').write('{"a": 1,}')
+            r = subprocess.run([sys.executable, os.path.join(HERE, 'check_data.py'), f], capture_output=True)
+        self.assertEqual(r.returncode, 1)
+
     def test_blog_dates_follow_the_reading_order(self):
         by_order = sorted(B.POSTS, key=lambda p: p['order'])
         self.assertEqual([p['date'] for p in by_order], sorted(p['date'] for p in by_order))

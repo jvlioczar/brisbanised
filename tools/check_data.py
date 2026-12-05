@@ -146,13 +146,13 @@ BUILD_CHECKED = {'people', 'suburbs'}  # build.py checks these folders every tim
 
 def main(path):
     folder, name = os.path.basename(os.path.dirname(os.path.abspath(path))), os.path.basename(path)
-    if name in UNCHECKED or folder in BUILD_CHECKED:
-        print(f'{name}: no checks here' + (' (build.py checks this folder when it runs)' if folder in BUILD_CHECKED else ''))
-        sys.exit(0)
     try:
         data = json.load(open(path, encoding='utf-8'))
     except Exception as e:
         print('INVALID JSON:', e); sys.exit(1)
+    if name in UNCHECKED or folder in BUILD_CHECKED:
+        print(f'{name}: valid JSON, no other checks here' + (' (build.py checks this folder when it runs)' if folder in BUILD_CHECKED else ''))
+        sys.exit(0)
     probs = []
     if name == 'history.json':  # intro and sources of the history timeline (the entries are in timeline.json)
         bil(data.get('intro'), 'intro', probs); sources(data.get('sources'), 'history', probs)
