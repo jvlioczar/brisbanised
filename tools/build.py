@@ -1963,30 +1963,7 @@ def sites_page(lang):
 
 
 def az_entries(lang):
-    out = []
-    for p in PLACES:
-        out.append((T(p['name'], lang), type_label(p['type'], lang), path_of('place', p, lang)))
-    for e in EVENTS:
-        out.append((T(e['name'], lang), T(UI['labels']['az_kinds']['event'], lang), path_of('event', e, lang)))
-    for t in TIMELINE:
-        out.append((T(t['title'], lang), f"{T(UI['labels']['az_kinds']['history'], lang)} · {t.get('label') or t['year']}", f"{ROUTES['history'][lang]}#y{t['year']}"))
-    for po in POSTS:
-        out.append((T(po['title'], lang), 'Blog', path_of('post', po, lang)))
-    for a in BIO_LIST:
-        out.append((T(a['name'], lang), nav_label(a['_kind'], lang), path_of(a['_kind'], a, lang)))
-    for g in GEO['lgas']:
-        out.append((council_name(g, lang), L('lga', lang), path_of('council', g, lang)))
-    for x in PEOPLE:
-        out.append((x['name'], T(UI['people_cats'].get(x['cat'], {'en': ''}), lang), f"{ROUTES['people'][lang]}#{x['slug']}"))
-    for m in MAJOR_LIST:
-        out.append((T(m['name'], lang), L('major_h', lang), path_of('major', m, lang)))
-    for x in LOCS:
-        out.append((x['name'], loc_kind(x, lang), path_of('suburb', x, lang)))
-    for n in NBS:
-        out.append((n['name'], L('beyond', lang), path_of('beyond', n, lang)))
-    for p_ in NAV_GROUPS.values():
-        for k in p_:
-            out.append((nav_label(k, lang), T(UI['labels']['az_kinds']['page'], lang), ROUTES[k][lang]))
+    out = [(n, k, p) for g, n, k, p, x in index_entries(lang) if g not in ('section', 'school', 'building') and p != ROUTES['az'][lang]]
 
     def skey(n):
         n = re.sub(r'^(the|a|o|os|as)\s+', '', n.strip(), flags=re.I)
@@ -2264,41 +2241,51 @@ def not_found():
 
 # ================================================================ assets ======
 
-def search_index(lang):
+def index_entries(lang):
+    """Everything the search box can find, in search order, as (group, name, kind, path, extra).
+    The A-Z page lists the same entries minus article sections, schools and buildings."""
     out = []
+
+    def add(group, name, kind, path, extra=''):
+        out.append((group, name, kind, path, extra))
     for p in PLACES:
-        out.append([T(p['name'], lang), type_label(p['type'], lang), path_of('place', p, lang), p.get('suburb', '')])
+        add('place', T(p['name'], lang), type_label(p['type'], lang), path_of('place', p, lang), p.get('suburb', ''))
     for e in EVENTS:
-        out.append([T(e['name'], lang), T(UI['labels']['az_kinds']['event'], lang), path_of('event', e, lang), T(e.get('when'), lang)])
+        add('event', T(e['name'], lang), T(UI['labels']['az_kinds']['event'], lang), path_of('event', e, lang), T(e.get('when'), lang))
     for po in POSTS:
-        out.append([T(po['title'], lang), 'Blog', path_of('post', po, lang), ''])
+        add('post', T(po['title'], lang), 'Blog', path_of('post', po, lang))
     for t in TIMELINE:
-        out.append([T(t['title'], lang), f"{T(UI['labels']['az_kinds']['history'], lang)} · {t.get('label') or t['year']}", f"{ROUTES['history'][lang]}#y{t['year']}", ''])
+        add('history', T(t['title'], lang), f"{T(UI['labels']['az_kinds']['history'], lang)} · {t.get('label') or t['year']}", f"{ROUTES['history'][lang]}#y{t['year']}")
     for a in BIO_LIST:
-        out.append([T(a['name'], lang), nav_label(a['_kind'], lang), path_of(a['_kind'], a, lang), a.get('sci', '')])
+        add('bio', T(a['name'], lang), nav_label(a['_kind'], lang), path_of(a['_kind'], a, lang), a.get('sci', ''))
     for keys in list(NAV_GROUPS.values()) + [['az']]:
         for k in keys:
-            out.append([nav_label(k, lang), T(UI['labels']['az_kinds']['page'], lang), ROUTES[k][lang], ''])
+            add('page', nav_label(k, lang), T(UI['labels']['az_kinds']['page'], lang), ROUTES[k][lang])
     for k in ('transport', 'driving', 'climate', 'living', 'weather', 'work', 'taxes', 'documents', 'waste'):
         rk = 'live' if k == 'living' else k
         for i, s in enumerate(ARTICLES[k].get('sections', [])):
-            out.append([T(s['h'], lang), nav_label(rk, lang), f"{ROUTES[rk][lang]}#{s.get('id') or 's' + str(i + 1)}", ''])
-    for x in GEO['localities']:
-        out.append([x['name'], loc_kind(x, lang) + ' · ' + x.get('postcode', ''), path_of('suburb', x, lang), x.get('postcode', '')])
+            add('section', T(s['h'], lang), nav_label(rk, lang), f"{ROUTES[rk][lang]}#{s.get('id') or 's' + str(i + 1)}")
+    for x in LOCS:
+        add('suburb', x['name'], loc_kind(x, lang), path_of('suburb', x, lang), x.get('postcode', ''))
     for n in NBS:
-        out.append([n['name'], L('beyond', lang), path_of('beyond', n, lang), n.get('lga', '')])
+        add('beyond', n['name'], L('beyond', lang), path_of('beyond', n, lang), n.get('lga', ''))
     for g in GEO['lgas']:
-        out.append([council_name(g, lang), L('lga', lang), path_of('council', g, lang), g.get('seat', '')])
+        add('council', council_name(g, lang), L('lga', lang), path_of('council', g, lang), g.get('seat', ''))
     for x in PEOPLE:
-        out.append([x['name'], T(UI['people_cats'].get(x['cat'], {'en': ''}), lang), f"{ROUTES['people'][lang]}#{x['slug']}", T(x.get('role'), lang)])
+        add('person', x['name'], T(UI['people_cats'].get(x['cat'], {'en': ''}), lang), f"{ROUTES['people'][lang]}#{x['slug']}", T(x.get('role'), lang))
     for m in MAJOR_LIST:
-        out.append([T(m['name'], lang), L('major_h', lang), path_of('major', m, lang), str(m.get('year', ''))])
+        add('major', T(m['name'], lang), L('major_h', lang), path_of('major', m, lang), str(m.get('year', '')))
     for g, x in edu_items():
-        out.append([x['name'], T(UI['edu_types'].get(x.get('type'), {'en': ''}), lang), f"{ROUTES['education'][lang]}#{x['slug']}", x.get('suburb', '')])
+        add('school', x['name'], T(UI['edu_types'].get(x.get('type'), {'en': ''}), lang), f"{ROUTES['education'][lang]}#{x['slug']}", x.get('suburb', ''))
     for x in BUILDINGS['items']:
         if not site_place_for(x['name'], x.get('wiki')):
-            out.append([x['name'], nav_label('buildings', lang), ROUTES['buildings'][lang], x.get('suburb', '')])
+            add('building', x['name'], nav_label('buildings', lang), ROUTES['buildings'][lang], x.get('suburb', ''))
     return out
+
+
+def search_index(lang):
+    """Rows for the search box (script.js reads them as [name, kind, url, extra]); localities show their postcode."""
+    return [[n, f'{k} · {x}' if g == 'suburb' else k, p, x] for g, n, k, p, x in index_entries(lang)]
 
 
 def data_js():
