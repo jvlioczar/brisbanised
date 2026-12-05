@@ -268,6 +268,16 @@ def rel_prefix(path):
     return '../' * path.count('/')
 
 
+def served(path):
+    """The address a page is served at: a folder's index.html is served at the folder itself."""
+    return path[:-len('index.html')] if path == 'index.html' or path.endswith('/index.html') else path
+
+
+def href(path, target):
+    """Relative link from the page at path to the page at target."""
+    return rel_prefix(path) + served(target) or './'
+
+
 def other(lang):
     return 'pt' if lang == 'en' else 'en'
 
@@ -412,7 +422,7 @@ LEAFLET_CLUSTER = (LEAFLET +
 
 def head(lang, path, title, desc, ld=None, image=None, extra=''):
     rel = rel_prefix(path)
-    url = BASE + ('' if path == 'index.html' else path)
+    url = BASE + served(path)
     alt = {lg: alt_path(path, lang, lg) for lg in LANGS}
     img = image or f'{BASE}images/share-{lang}.png'
     lds = ld if isinstance(ld, list) else ([ld] if ld else [])
@@ -425,9 +435,9 @@ def head(lang, path, title, desc, ld=None, image=None, extra=''):
 <title>{esc(title)}</title>
 <meta content="{esc(desc)}" name="description"/>
 <link href="{url}" rel="canonical"/>
-<link href="{BASE}{alt['en']}" hreflang="en-AU" rel="alternate"/>
-<link href="{BASE}{alt['pt']}" hreflang="pt-BR" rel="alternate"/>
-<link href="{BASE}{alt['en']}" hreflang="x-default" rel="alternate"/>
+<link href="{BASE}{served(alt['en'])}" hreflang="en-AU" rel="alternate"/>
+<link href="{BASE}{served(alt['pt'])}" hreflang="pt-BR" rel="alternate"/>
+<link href="{BASE}{served(alt['en'])}" hreflang="x-default" rel="alternate"/>
 <meta content="#2A5AEA" name="theme-color"/>
 <meta content="yes" name="mobile-web-app-capable"/>
 <meta property="og:type" content="website"/>
@@ -443,7 +453,7 @@ def head(lang, path, title, desc, ld=None, image=None, extra=''):
 <link href="{rel}manifest.webmanifest" rel="manifest"/>
 <script>try{{var t=localStorage.getItem('bne-theme');if(t)document.documentElement.setAttribute('data-theme',t)}}catch(e){{}}
 try{{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add('seen');else sessionStorage.setItem('bne-seen','1')}}catch(e){{document.documentElement.classList.add('seen')}}
-(function(){{try{{if(/bot|crawl|spider|slurp|lighthouse|facebookexternalhit|embedly|preview/i.test(navigator.userAgent))return;var cur=document.documentElement.lang.slice(0,2),p=null;try{{p=localStorage.getItem('bne-lang')}}catch(e){{}}if(!p){{var L=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];for(var i=0;i<L.length&&!p;i++){{var b=String(L[i]).slice(0,2).toLowerCase();if(b==='pt'||b==='en')p=b}}if(!/^\\/(pt\\/)?(index\\.html)?$/.test(location.pathname))return;p=p||'en'}}if(p!==cur){{var a=document.querySelector('link[rel=alternate][hreflang="'+(p==='en'?'en-AU':'pt-BR')+'"]');if(a){{var u=new URL(a.getAttribute('href'));if(u.pathname!==location.pathname)location.replace(u.pathname+location.search+location.hash)}}}}}}catch(e){{}}}})();</script>
+(function(){{try{{if(/bot|crawl|spider|slurp|lighthouse|facebookexternalhit|embedly|preview/i.test(navigator.userAgent))return;var cur=document.documentElement.lang.slice(0,2),p=null;try{{p=localStorage.getItem('bne-lang')}}catch(e){{}}if(!p){{var L=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];for(var i=0;i<L.length&&!p;i++){{var b=String(L[i]).slice(0,2).toLowerCase();if(b==='pt'||b==='en')p=b}}if(!/^\\/(pt\\/)?(index\\.html)?$/.test(location.pathname))return;if(document.referrer.indexOf(location.origin+'/')===0)return;p=p||'en'}}if(p!==cur){{var a=document.querySelector('link[rel=alternate][hreflang="'+(p==='en'?'en-AU':'pt-BR')+'"]');if(a){{var u=new URL(a.getAttribute('href'));if(u.pathname!==location.pathname)location.replace(u.pathname+location.search+location.hash)}}}}}}catch(e){{}}}})();</script>
 <link rel="preload" href="{rel}fonts/Basteleur-Bold.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
 <link rel="preload" href="{rel}fonts/Questrial-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
 <link href="{rel}styles.css?v={VERSION}" rel="stylesheet"/>
@@ -487,7 +497,7 @@ def header(lang, path, current):
 <nav id="bvbar" class="bvbar" data-current="brisbane" data-offset="none" aria-label="BiblioVerse" style="position:absolute;top:0;left:0;right:0;height:36px;z-index:9000;background:#13204a"><a href="https://biblioverse.org" style="color:#fff;line-height:36px;padding:0 14px;font-weight:700;text-decoration:none;font-family:sans-serif">BiblioVerse</a></nav>
 <header class="top" id="top">
   <div class="wrap top-in">
-    <a class="logo" href="{rel}{ROUTES['home'][lang]}">{LOGO_SVG}<b>Brisban<span class="az">ised</span></b></a>
+    <a class="logo" href="{href(path, ROUTES['home'][lang])}">{LOGO_SVG}<b>Brisban<span class="az">ised</span></b></a>
     <nav class="nav" id="nav" aria-label="Site">{nav_links(lang, path, current)}</nav>
     <div class="tools">
       <div class="ss" data-ss>
@@ -499,7 +509,7 @@ def header(lang, path, current):
           <ul class="ss-res" role="listbox" data-ss-res hidden></ul>
         </form>
       </div>
-      <a class="lang" href="{rel}{alt}" data-lang="{other(lang)}" hreflang="{HTML_LANG[other(lang)]}">{'PT' if lang == 'en' else 'EN'}</a>
+      <a class="lang" href="{href(path, alt)}" data-lang="{other(lang)}" hreflang="{HTML_LANG[other(lang)]}">{'PT' if lang == 'en' else 'EN'}</a>
       <button class="theme" id="themeBtn" type="button" aria-label="{esc(L('theme', lang))}"><span class="sun" aria-hidden="true"></span><span class="moon" aria-hidden="true"></span></button>
       <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav" aria-label="{esc(L('menu', lang))}"><span></span><span></span><span></span></button>
     </div>
@@ -524,7 +534,7 @@ def footer(lang, path):
   <svg class="foot-wave" viewBox="0 0 1440 30" preserveAspectRatio="none" aria-hidden="true"><path d="M0,30 L1440,30 L1440,20 C1250,0 1100,27 900,15 C700,3 520,27 330,15 C190,7 90,20 0,13 Z"/></svg>
   <div class="wrap foot-grid">
     <div class="foot-brand">
-      <a class="foot-logo" href="{rel}{ROUTES['home'][lang]}" aria-label="{esc(T(UI['site'], lang))}">{LOGO_SVG}<span class="foot-name">Brisban<span class="az">ised</span></span></a>
+      <a class="foot-logo" href="{href(path, ROUTES['home'][lang])}" aria-label="{esc(T(UI['site'], lang))}">{LOGO_SVG}<span class="foot-name">Brisban<span class="az">ised</span></span></a>
       <p class="foot-tag">{esc(T(UI['footer']['tag'], lang))}</p>
       <p class="foot-slogan">{esc(T(UI['tagline'], lang))}</p>
     </div>
@@ -563,18 +573,18 @@ def crumbs(lang, path, key, last=None):
     if last:
         trail.append((last, path))
     lis = []
-    for i, (label, href) in enumerate(trail):
+    for i, (label, target) in enumerate(trail):
         if i == len(trail) - 1:
             lis.append(f'<li aria-current="page">{esc(label)}</li>')
-        elif href:
-            lis.append(f'<li><a href="{rel}{href}">{esc(label)}</a></li>')
+        elif target:
+            lis.append(f'<li><a href="{href(path, target)}">{esc(label)}</a></li>')
         else:
             lis.append(f'<li><span>{esc(label)}</span></li>')
     items, pos = [], 0
-    for label, href in trail:
-        if href:
+    for label, target in trail:
+        if target:
             pos += 1
-            items.append({'@type': 'ListItem', 'position': pos, 'name': label, 'item': BASE + ('' if href == 'index.html' else href)})
+            items.append({'@type': 'ListItem', 'position': pos, 'name': label, 'item': BASE + served(target)})
     ld = json.dumps({'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': items}, ensure_ascii=False, separators=(',', ':'))
     return f'<nav class="crumbs" aria-label="Breadcrumb"><ol>{"".join(lis)}</ol></nav><script type="application/ld+json">{ld}</script>'
 
@@ -2379,7 +2389,7 @@ def all_paths():
 
 
 def sitemap():
-    body = ''.join(f'<url><loc>{BASE}{"" if u == "index.html" else u}</loc><lastmod>{TODAY}</lastmod></url>' for u in all_paths())
+    body = ''.join(f'<url><loc>{BASE}{served(u)}</loc><lastmod>{TODAY}</lastmod></url>' for u in all_paths())
     write('sitemap.xml', f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{body}</urlset>\n')
     write('robots.txt', f'User-agent: *\nAllow: /\nSitemap: {BASE}sitemap.xml\n')
 
