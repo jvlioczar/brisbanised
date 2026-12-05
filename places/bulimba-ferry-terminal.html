@@ -27,7 +27,7 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 (function(){try{if(/bot|crawl|spider|slurp|lighthouse|facebookexternalhit|embedly|preview/i.test(navigator.userAgent))return;var cur=document.documentElement.lang.slice(0,2),p=null;try{p=localStorage.getItem('bne-lang')}catch(e){}if(!p){var L=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];for(var i=0;i<L.length&&!p;i++){var b=String(L[i]).slice(0,2).toLowerCase();if(b==='pt'||b==='en')p=b}if(!/^\/(pt\/)?(index\.html)?$/.test(location.pathname))return;if(document.referrer.indexOf(location.origin+'/')===0)return;p=p||'en'}if(p!==cur){var a=document.querySelector('link[rel=alternate][hreflang="'+(p==='en'?'en-AU':'pt-BR')+'"]');if(a){var u=new URL(a.getAttribute('href'));if(u.pathname!==location.pathname)location.replace(u.pathname+location.search+location.hash)}}}catch(e){}})();</script>
 <link rel="preload" href="../fonts/Basteleur-Bold.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
 <link rel="preload" href="../fonts/Questrial-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
-<link href="../styles.css?v=202612060112" rel="stylesheet"/>
+<link href="../styles.css?v=202612060114" rel="stylesheet"/>
 <script src="https://biblioverse.org/superbar_specials.js" defer></script>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"/><script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"TouristAttraction","name":"Bulimba ferry terminal","description":"A timber ferry house of 1922 with a little octagonal clock tower, still the waiting room for CityCats and the cross-river ferry at the foot of Oxford Street.","url":"https://brisbanised.com/places/bulimba-ferry-terminal.html","address":{"@type":"PostalAddress","addressLocality":"Bulimba","addressRegion":"QLD","addressCountry":"AU"},"geo":{"@type":"GeoCoordinates","latitude":-27.4504,"longitude":153.0525},"image":"https://brisbanised.com/images/places/bulimba-ferry-terminal.webp","sameAs":["https://en.wikipedia.org/wiki/Bulimba_ferry_wharf"]}</script>
@@ -90,8 +90,8 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 
   </div>
 </footer>
-<script src="../data.js?v=202612060112"></script>
-<script src="../script.js?v=202612060112"></script>
-<script defer src="../sw-register.js?v=202612060112"></script>
+<script src="../data.js?v=202612060114"></script>
+<script src="../script.js?v=202612060114"></script>
+<script defer src="../sw-register.js?v=202612060114"></script>
 </body>
 </html>

@@ -2246,7 +2246,7 @@ def home_page(lang):
         {'@type': 'WebSite', '@id': BASE + '#website', 'url': BASE, 'name': 'Brisbanised', 'alternateName': ['Brisbanised: the encyclopedia and guide to Brisbane'], 'inLanguage': ['en-AU', 'pt-BR'],
          'publisher': {'@type': 'Organization', 'name': 'BiblioVerse', 'url': 'https://biblioverse.org'},
          'potentialAction': {'@type': 'SearchAction', 'target': BASE + ROUTES['az']['en'] + '?q={search_term_string}', 'query-input': 'required name=search_term_string'}},
-        {'@type': 'WebPage', '@id': BASE + path + '#page', 'url': BASE + ('' if lang == 'en' else path), 'name': title, 'description': desc, 'inLanguage': HTML_LANG[lang],
+        {'@type': 'WebPage', '@id': BASE + served(path) + '#page', 'url': BASE + served(path), 'name': title, 'description': desc, 'inLanguage': HTML_LANG[lang],
          'isPartOf': {'@id': BASE + '#website'}, 'about': {'@type': 'City', 'name': 'Brisbane', 'sameAs': 'https://en.wikipedia.org/wiki/Brisbane'}, 'dateModified': TODAY}]}
     body = f'''
 <section class="hero" id="hero">
