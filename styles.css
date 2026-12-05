@@ -34,17 +34,6 @@
   --foot-bg:#060b20; --bvbar-bg:#060b20;
   color-scheme:dark;
 }
-@media (prefers-color-scheme:dark){
-  :root:not([data-theme=light]){
-    --brand:#74C2FC; --link:#9db7ff; --warn:#FF8841;
-    --bg:#0b1230; --paper:#111a3c; --paper-2:#16204a; --ink:#eef2ff; --ink-2:#c6cfee; --muted:#8e99c2;
-    --line:rgba(238,242,255,.13); --chip:#1b2654; --tint:#16204a;
-    --band-a:#1f2650; --band-b:#14295a; --band-c:#241f4f; --band-d:#11304a;
-  --hover-a:#2a3262; --hover-b:#1b3470; --hover-c:#2f2961; --hover-d:#173b5c;
-    --foot-bg:#060b20; --bvbar-bg:#060b20;
-    color-scheme:dark;
-  }
-}
 
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-padding-top:calc(var(--head) + 18px)}
@@ -130,7 +119,6 @@ html.seen .curtain{display:none}
 .theme .sun{background:var(--sun)}
 .theme .moon{display:none;background:var(--ink);box-shadow:inset -4px -3px 0 0 var(--tint)}
 [data-theme=dark] .theme .sun{display:none}[data-theme=dark] .theme .moon{display:block}
-@media (prefers-color-scheme:dark){:root:not([data-theme]) .theme .sun{display:none}:root:not([data-theme]) .theme .moon{display:block}}
 .menu-btn{display:none;flex-direction:column;gap:5px}
 .menu-btn span{display:block;width:18px;height:2px;background:var(--ink);border-radius:2px}
 .ss-btn svg,.ss-ico svg{width:18px;height:18px}
@@ -233,7 +221,6 @@ html.seen .curtain{display:none}
   -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 30' preserveAspectRatio='none'%3E%3Cpath d='M0,0 L1440,0 L1440,10 C1250,30 1100,3 900,15 C700,27 520,3 330,15 C190,23 90,10 0,17 Z'/%3E%3C/svg%3E") center/100% 100%;
   mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 30' preserveAspectRatio='none'%3E%3Cpath d='M0,0 L1440,0 L1440,10 C1250,30 1100,3 900,15 C700,27 520,3 330,15 C190,23 90,10 0,17 Z'/%3E%3C/svg%3E") center/100% 100%}
 [data-theme=dark] .hero{background:#1f46c2}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .hero{background:#1f46c2}}
 .hero-in{position:relative;z-index:2;padding-top:56px;padding-bottom:28px;width:100%}
 /* the illustration is part of the hero background: it melts into the blue (top on phones, left on desktop) */
 .hero-art{margin:-40px 0 0;position:relative;z-index:0;pointer-events:none}
@@ -339,7 +326,6 @@ html.seen .curtain{display:none}
 .card.animal{background:var(--band-b);--card-hover:var(--hover-b)}
 .card.post,[data-pillar] .card.post{background:var(--band-c);--card-hover:var(--hover-c)}
 [data-theme=dark] .card:hover{background:var(--tint);filter:brightness(1.22)}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .card:hover{filter:brightness(1.22)}}
 .feat-grid{grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
 .feat-grid.feat-even{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
 .grid.four-up{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
@@ -550,7 +536,6 @@ table.climate thead th{background:var(--sun);color:var(--navy);font-family:var(-
 .map-chips{margin-top:14px}
 .leaflet-container{font-family:var(--body)}
 [data-theme=dark] .leaflet-tile-pane{filter:invert(1) hue-rotate(180deg) brightness(.85) contrast(.9) saturate(.6)}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .leaflet-tile-pane{filter:invert(1) hue-rotate(180deg) brightness(.85) contrast(.9) saturate(.6)}}
 .leaflet-popup-content-wrapper{border-radius:12px}
 .leaflet-popup-content{margin:12px 14px;min-width:210px;color:#13204a;font-family:var(--body)}
 .pop-img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px;margin-bottom:8px}
@@ -874,4 +859,3 @@ table.edu-t td small,.her-list li small{text-transform:none;font-family:inherit;
 ::-webkit-scrollbar-thumb{background:var(--blue);border-radius:10px;border:3px solid var(--tint)}
 ::-webkit-scrollbar-thumb:hover{background:var(--navy)}
 :root[data-theme=dark] ::-webkit-scrollbar-thumb:hover{background:var(--sky)}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]) ::-webkit-scrollbar-thumb:hover{background:var(--sky)}}

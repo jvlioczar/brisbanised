@@ -27,7 +27,7 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 (function(){try{if(/bot|crawl|spider|slurp|lighthouse|facebookexternalhit|embedly|preview/i.test(navigator.userAgent))return;var cur=document.documentElement.lang.slice(0,2),p=null;try{p=localStorage.getItem('bne-lang')}catch(e){}if(!p){var L=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];for(var i=0;i<L.length&&!p;i++){var b=String(L[i]).slice(0,2).toLowerCase();if(b==='pt'||b==='en')p=b}if(!/^\/(pt\/)?(index\.html)?$/.test(location.pathname))return;p=p||'en'}if(p!==cur){var a=document.querySelector('link[rel=alternate][hreflang="'+(p==='en'?'en-AU':'pt-BR')+'"]');if(a){var u=new URL(a.getAttribute('href'));if(u.pathname!==location.pathname)location.replace(u.pathname+location.search+location.hash)}}}catch(e){}})();</script>
 <link rel="preload" href="../fonts/Basteleur-Bold.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
 <link rel="preload" href="../fonts/Questrial-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
-<link href="../styles.css?v=202612051931" rel="stylesheet"/>
+<link href="../styles.css?v=202612060104" rel="stylesheet"/>
 <script src="https://biblioverse.org/superbar_specials.js" defer></script>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"/><script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Place","name":"McDowall","url":"https://brisbanised.com/suburbs/mcdowall.html","description":"McDowall is a suburb in the City of Brisbane, about 10 km north of the Brisbane CBD in a straight line. At the 2021 Census it had 7,612 residents, the 68th most populous of the council's 188 localities with a count.","address":{"@type":"PostalAddress","addressLocality":"McDowall","postalCode":"4053","addressRegion":"QLD","addressCountry":"AU"},"containedInPlace":{"@type":"AdministrativeArea","name":"City of Brisbane"},"geo":{"@type":"GeoCoordinates","latitude":-27.3788,"longitude":152.9938}}</script>
@@ -92,8 +92,8 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 
   </div>
 </footer>
-<script src="../data.js?v=202612051931"></script>
-<script src="../script.js?v=202612051931"></script>
-<script defer src="../sw-register.js?v=202612051931"></script>
+<script src="../data.js?v=202612060104"></script>
+<script src="../script.js?v=202612060104"></script>
+<script defer src="../sw-register.js?v=202612060104"></script>
 </body>
 </html>

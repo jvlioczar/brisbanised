@@ -41,7 +41,7 @@
   var tb = $('#themeBtn');
   if (tb) tb.addEventListener('click', function () {
     var cur = D.documentElement.getAttribute('data-theme');
-    var dark = cur ? cur === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+    var dark = cur === 'dark';
     var next = dark ? 'light' : 'dark';
     D.documentElement.setAttribute('data-theme', next); store.set('bne-theme', next);
   });
