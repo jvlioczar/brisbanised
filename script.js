@@ -8,6 +8,11 @@
   var T = function (o) { return o ? (typeof o === 'string' ? o : (o[lang] || o.en || '')) : ''; };
   var L = function (k) { return T(((B.ui || {}).labels || {})[k]); };
   var rel = D.body.getAttribute('data-rel') || '';
+  /* dates are 'YYYY-MM-DD' strings in Brisbane time (UTC+10 all year: Queensland has no daylight saving) */
+  var LOC = lang === 'pt' ? 'pt-BR' : 'en-AU';
+  var bneToday = function () { return new Intl.DateTimeFormat('en-CA', {timeZone: 'Australia/Brisbane', year: 'numeric', month: '2-digit', day: '2-digit'}).format(new Date()); };
+  var addDays = function (iso, n) { var d = new Date(iso + 'T00:00:00Z'); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
+  var fmtDate = function (iso, o) { return new Date(iso + 'T00:00:00Z').toLocaleDateString(LOC, o); };
   var store = {
     get: function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
     set: function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
@@ -347,11 +352,8 @@
   if (kerb && window.BNE_KERB) (function () {
     var K = window.BNE_KERB, KL = K.L, ROWS = K.rows, SOURCE = 'snap', kmap, klayer;
     var KC = {now: '#FF8841', soon: '#FFD85B', later: '#74C2FC', past: '#c9cfdb'};
-    var loc = lang === 'pt' ? 'pt-BR' : 'en-AU';
-    var today = function () { return new Intl.DateTimeFormat('en-CA', {timeZone: 'Australia/Brisbane', year: 'numeric', month: '2-digit', day: '2-digit'}).format(new Date()); };
-    var addDays = function (iso, n) { var d = new Date(iso + 'T00:00:00Z'); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
     var between = function (a, b) { return Math.round((new Date(b + 'T00:00:00Z') - new Date(a + 'T00:00:00Z')) / 86400000); };
-    var fmt = function (iso, o) { return new Date(iso + 'T00:00:00Z').toLocaleDateString(loc, o || {weekday: 'short', day: 'numeric', month: 'long', timeZone: 'UTC'}); };
+    var fmt = function (iso, o) { return fmtDate(iso, o || {weekday: 'short', day: 'numeric', month: 'long', timeZone: 'UTC'}); };
     var short = function (iso) { return fmt(iso, {day: 'numeric', month: 'short', timeZone: 'UTC'}); };
     var title = function (s) { return s.toLowerCase().replace(/\b\w/g, function (c) { return c.toUpperCase(); }).replace(/\bMc(\w)/, function (m, c) { return 'Mc' + c.toUpperCase(); }); };
     var status = function (r, t) {
@@ -386,7 +388,7 @@
         if (key.length > 3) { res.innerHTML = '<p class="small">' + esc(KL.not_found) + '</p>'; res.hidden = false; }
         return;
       }
-      var t = today(), st = status(r, t), dd = between(t, r.items_out);
+      var t = bneToday(), st = status(r, t), dd = between(t, r.items_out);
       var when = dd === 0 ? KL.today : dd === 1 ? KL.tomorrow : KL.in_days.replace('{d}', dd);
       res.innerHTML = '<p class="kr-name">' + esc(title(r.suburb)) + '</p><span class="kr-st" style="background:' + KC[st] + '">' + esc(KL['st_' + st]) + '</span>'
         + '<p class="kr-rows">' + esc(KL.out) + ': <b>' + esc(fmt(r.items_out)) + '</b>' + (st === 'soon' || st === 'later' ? ' (' + esc(when) + ')' : '')
@@ -397,7 +399,7 @@
       if (kmap && r.lat) kmap.setView([r.lat, r.lng], 13);
     };
     var renderNow = function () {
-      var t = today(), ws = weeks(), i = -1;
+      var t = bneToday(), ws = weeks(), i = -1;
       ws.forEach(function (w, j) { if (i < 0 && status(w, t) === 'now') i = j; });
       var isNow = i >= 0;
       if (!isNow) ws.forEach(function (w, j) { if (i < 0 && w.items_out > t) i = j; });
@@ -412,10 +414,10 @@
       el('n').textContent = nx ? KL.following + ' ' + nx.subs.map(title).join(', ') + ' (' + short(nx.items_out) + ')' : '';
     };
     var renderMonths = function () {
-      var t = today(), by = {};
+      var t = bneToday(), by = {};
       weeks().forEach(function (w) { var m = w.items_out.slice(0, 7); (by[m] = by[m] || []).push(w); });
       $('[data-kerb-months]', kerb).innerHTML = Object.keys(by).sort().map(function (m) {
-        var label = new Date(m + '-15T00:00:00Z').toLocaleDateString(loc, {month: 'long', year: 'numeric', timeZone: 'UTC'});
+        var label = fmtDate(m + '-15', {month: 'long', year: 'numeric', timeZone: 'UTC'});
         return '<div class="k-month"><h4>' + esc(label) + '</h4>' + by[m].map(function (w) {
           var st = status(w, t);
           return '<div class="k-wk k-' + st + '"><p class="k-wh"><b>' + esc(KL.week) + ' ' + w.week + '</b><span>' + esc(KL.wk_out) + ' ' + esc(short(w.items_out)) + ' · ' + esc(KL.wk_col) + ' ' + esc(short(w.collection)) + '</span></p>'
@@ -428,7 +430,7 @@
       whenLeaflet(function () {
         if (!kmap) { kmap = window.L.map(el, {scrollWheelZoom: false}).setView([-27.47, 153.02], 10); tiles(kmap); klayer = window.L.layerGroup().addTo(kmap); }
         klayer.clearLayers();
-        var t = today(), order = {past: 0, later: 1, soon: 2, now: 3};
+        var t = bneToday(), order = {past: 0, later: 1, soon: 2, now: 3};
         ROWS.filter(function (r) { return r.lat; }).sort(function (a, b) { return order[status(a, t)] - order[status(b, t)]; }).forEach(function (r) {
           var st = status(r, t);
           window.L.circleMarker([r.lat, r.lng], {radius: st === 'now' ? 10 : st === 'soon' ? 8 : 6, color: '#13204a', weight: 1, fillColor: KC[st], fillOpacity: .95})
@@ -468,17 +470,14 @@
     if (!C) return;
     var page = $('[data-cal]'), mini = $$('[data-cal-mini]');
     if (!page && !mini.length) return;
-    var loc = lang === 'pt' ? 'pt-BR' : 'en-AU';
-    var bneToday = function () { return new Intl.DateTimeFormat('en-CA', {timeZone: 'Australia/Brisbane', year: 'numeric', month: '2-digit', day: '2-digit'}).format(new Date()); };
     var iso = function (d) { return d.toISOString().slice(0, 10); };
-    var addD = function (s, n) { var d = new Date(s + 'T00:00:00Z'); d.setUTCDate(d.getUTCDate() + n); return iso(d); };
-    var fmt = function (s, o) { return new Date(s + 'T00:00:00Z').toLocaleDateString(loc, o || {weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC'}); };
+    var fmt = function (s, o) { return fmtDate(s, o || {weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC'}); };
     var range = function (a, b) { return a === b ? fmt(a) : fmt(a, {day: 'numeric', month: 'short', timeZone: 'UTC'}) + ' – ' + fmt(b, {day: 'numeric', month: 'short', timeZone: 'UTC'}); };
     var href = function (u) { return u ? rel + u[lang] : ''; };
     /* every dated thing as one list: {c, s, e, t, n, u, x} */
     var ALL = (C.entries || []).map(function (e) { return {c: e.c, s: e.s, e: e.e, t: T(e.t), n: T(e.n), u: href(e.u), x: e.x}; });
     (C.kerb || []).forEach(function (w) {
-      ALL.push({c: 'kerb', s: w.o, e: w.o, t: L('cal_kerb_t').replace('{w}', w.w), n: w.subs.join(', '), u: C.kerb_u ? rel + C.kerb_u[lang] : '', k: w});
+      ALL.push({c: 'kerb', s: w.o, e: w.o, t: L('cal_kerb_t').replace('{w}', w.w), n: w.subs.join(', '), u: href(C.kerb_u), k: w});
     });
     ALL.sort(function (a, b) { return a.s.localeCompare(b.s) || a.c.localeCompare(b.c); });
     var on = function (it, d) { return it.s <= d && it.e >= d; };
@@ -491,9 +490,9 @@
 
     /* widget: what is on today and the next few things */
     mini.forEach(function (ul) {
-      var t = bneToday(), lim = addD(t, 45), out = [];
-      var kw = (C.kerb || []).filter(function (w) { return t >= w.o && t <= addD(w.c, 4); })[0];
-      if (kw) out.push({c: 'kerb', s: kw.o, e: addD(kw.c, 4), t: L('cal_kerb_now'), n: kw.subs.join(', '), u: C.kerb_u ? rel + C.kerb_u[lang] : ''});
+      var t = bneToday(), lim = addDays(t, 45), out = [];
+      var kw = (C.kerb || []).filter(function (w) { return t >= w.o && t <= addDays(w.c, 4); })[0];
+      if (kw) out.push({c: 'kerb', s: kw.o, e: addDays(kw.c, 4), t: L('cal_kerb_now'), n: kw.subs.join(', '), u: href(C.kerb_u)});
       ALL.filter(function (it) { return it.c !== 'kerb' && it.e >= t && it.s <= lim; }).slice(0, 4 - out.length).forEach(function (it) { out.push(it); });
       if (!out.length) { var nx = ALL.filter(function (it) { return it.c !== 'kerb' && it.s > t; })[0]; if (nx) out.push(nx); }
       ul.innerHTML = out.length ? out.map(function (it) { return item(it, true); }).join('') : '<li class="wg-sub">' + esc(L('cal_nothing')) + '</li>';
@@ -521,7 +520,7 @@
       var list = shown();
       var first = cur + '-01', d0 = new Date(first + 'T00:00:00Z'), lead = (d0.getUTCDay() + 6) % 7;
       var days = new Date(Date.UTC(d0.getUTCFullYear(), d0.getUTCMonth() + 1, 0)).getUTCDate();
-      $('[data-cal-title]', page).textContent = new Date(first + 'T00:00:00Z').toLocaleDateString(loc, {month: 'long', year: 'numeric', timeZone: 'UTC'});
+      $('[data-cal-title]', page).textContent = fmtDate(first, {month: 'long', year: 'numeric', timeZone: 'UTC'});
       $('[data-cal-prev]', page).disabled = cur <= minM;
       $('[data-cal-next]', page).disabled = cur >= maxM;
       var html = L('cal_wd').split(' ').map(function (w) { return '<span class="cal-wd">' + esc(w) + '</span>'; }).join('');
@@ -590,11 +589,10 @@
   /* widgets: Brisbane time */
   var clocks = $$('[data-clock]'), clockDates = $$('[data-clock-date]');
   if (clocks.length) {
-    var loc = lang === 'pt' ? 'pt-BR' : 'en-AU';
     var paintClock = function () {
       var d = new Date();
-      var t = d.toLocaleTimeString(loc, {timeZone: 'Australia/Brisbane', hour: '2-digit', minute: '2-digit'});
-      var dt = d.toLocaleDateString(loc, {timeZone: 'Australia/Brisbane', weekday: 'long', day: 'numeric', month: 'long'});
+      var t = d.toLocaleTimeString(LOC, {timeZone: 'Australia/Brisbane', hour: '2-digit', minute: '2-digit'});
+      var dt = d.toLocaleDateString(LOC, {timeZone: 'Australia/Brisbane', weekday: 'long', day: 'numeric', month: 'long'});
       clocks.forEach(function (c) { c.textContent = t; });
       clockDates.forEach(function (c) { c.textContent = dt + ' · AEST (UTC+10)'; });
     };
@@ -630,7 +628,7 @@
       var uv0 = dd.uv_index_max ? Math.round(dd.uv_index_max[0]) : null;
       var miniHtml = '<p class="wx-now"><span class="wx-i">' + w.i + '</span><b>' + Math.round(c.temperature_2m) + '°</b></p><p class="wg-sub">' + esc(w.t) + ' · ' + esc(L('feels')) + ' ' + Math.round(c.apparent_temperature) + '°' + (uv0 != null ? ' · ' + esc(L('uv')) + ' ' + uv0 : '') + '</p>';
       var days = (dd.time || []).map(function (t, i) {
-        var dw = new Date(t + 'T12:00:00+10:00').toLocaleDateString(lang === 'pt' ? 'pt-BR' : 'en-AU', {weekday: 'short', timeZone: 'Australia/Brisbane'}), ww = wmo(dd.weather_code[i]);
+        var dw = new Date(t + 'T12:00:00+10:00').toLocaleDateString(LOC, {weekday: 'short', timeZone: 'Australia/Brisbane'}), ww = wmo(dd.weather_code[i]);
         return '<li><span class="wx-d">' + esc(dw) + '</span><span class="wx-i">' + ww.i + '</span><b>' + Math.round(dd.temperature_2m_max[i]) + '°</b><span class="wx-lo">' + Math.round(dd.temperature_2m_min[i]) + '°</span><span class="wx-p">' + (dd.precipitation_probability_max[i] != null ? dd.precipitation_probability_max[i] + '%' : '') + '</span><span class="wx-uv">' + esc(L('uv')) + ' ' + Math.round(dd.uv_index_max[i]) + '</span></li>';
       }).join('');
       wxEls.forEach(function (el) {
@@ -676,7 +674,7 @@
     var parts = textOf();
     if (parts.join(' ').length < 280) return;  // lists and short pages: nothing worth reading aloud
     listen.hidden = false;
-    var voiceLang = lang === 'pt' ? 'pt-BR' : 'en-AU';
+    var voiceLang = LOC;
     var pickVoice = function () {  // Brazilian Portuguese on PT pages (never a European Portuguese voice unless nothing else exists)
       var vs = synth.getVoices(), want = voiceLang.toLowerCase().replace('_', '-');
       var exact = vs.filter(function (v) { return v.lang.toLowerCase().replace('_', '-') === want; });
