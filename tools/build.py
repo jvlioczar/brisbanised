@@ -1,0 +1,2584 @@
+# -*- coding: utf-8 -*-
+"""Brisbanised · site generator.
+
+Everything the visitor sees is generated from tools/data. Never edit the HTML by hand.
+
+    python tools/build.py            build the whole site
+    python tools/check_site.py       scan the result (links, leftovers)
+
+English pages at the root, Portuguese under pt/. Data (tools/data/):
+  ui.json            interface strings, menu, page titles, labels
+  places/*.json      places (section: places = landmarks, parks, beaches, museums)
+  events.json        recurring events, each with a First Nations perspective
+  timeline.json      history timeline
+  articles/*.json    long articles: history, climate, transport, driving, living, weather, work, taxes, documents, about
+  geography.json     the five councils and every locality of Greater Brisbane
+  neighbours.json    cities and regions around Greater Brisbane (outside it)
+  animals.json       wildlife page
+  blog/*.json        blog posts
+  sites.json         websites directory (the "news" group feeds the News page)
+  home.json          home page numbers, featured places
+  images.json        place photos (tools/images.py, Wikimedia Commons, free licences)
+  media.json         other photos used by posts and wildlife (tools/media.py)
+Pages whose data file does not exist yet are simply skipped.
+"""
+import glob
+import html as H
+import json
+import os
+import re
+import shutil
+import unicodedata
+from datetime import date, datetime
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DATA = os.path.join(ROOT, 'tools', 'data')
+BASE = 'https://brisbanised.com/'
+LANGS = ['en', 'pt']
+HTML_LANG = {'en': 'en-AU', 'pt': 'pt-BR'}
+TODAY = date.today().isoformat()
+VERSION = datetime.now().strftime('%Y%m%d%H%M')
+
+
+# ================================================================ data ========
+
+def load(name, default=None):
+    p = os.path.join(DATA, name)
+    if not os.path.exists(p):
+        return default
+    with open(p, encoding='utf-8') as f:
+        return json.load(f)
+
+
+UI = load('ui.json')
+PLACES = [p for f in sorted(glob.glob(os.path.join(DATA, 'places', '*.json'))) for p in json.load(open(f, encoding='utf-8'))]
+EVENTS = [e for e in load('events.json', []) if not e.get('animal_use')]
+TIMELINE = load('timeline.json', [])
+ARTICLES = {os.path.splitext(os.path.basename(f))[0]: json.load(open(f, encoding='utf-8')) for f in glob.glob(os.path.join(DATA, 'articles', '*.json'))}
+HOME = load('home.json', {})
+SITES = load('sites.json', [])
+GEO = load('geography.json')
+NEIGHBOURS = load('neighbours.json')
+ANIMALS = load('animals.json')
+PLANTS = load('plants.json')
+EDU = load('education.json')
+HERITAGE = load('heritage.json')
+FACTS = load('facts.json')
+KERB = load('kerbside.json')
+CAL = load('calendar.json', {}) or {}
+BUILDINGS = load('buildings.json')
+MAJOR = load('major_events.json')
+MAJOR_LIST = sorted((MAJOR or {}).get('events', []), key=lambda x: x.get('year', 0))
+
+
+def _slug(s):
+    s = unicodedata.normalize('NFKD', s).encode('ascii', 'ignore').decode().lower()
+    return re.sub(r'[^a-z0-9]+', '-', s).strip('-')
+
+
+ANIMAL_LIST, PLANT_LIST = [], []
+BIO = {'wildlife': ANIMALS, 'flora': PLANTS}
+for _kind, _data, _lst in (('wildlife', ANIMALS, ANIMAL_LIST), ('flora', PLANTS, PLANT_LIST)):
+    if _data:
+        for _g in _data['groups']:
+            for _a in _g['animals']:
+                _a.setdefault('slug', _slug(_a['name']['en']))
+                _a['group'] = _g['id']
+                _a['_kind'] = _kind
+                _lst.append(_a)
+BIO_LIST = ANIMAL_LIST + PLANT_LIST
+
+LOCS, LOC_BY_NAME = [], {}
+if GEO:
+    for _x in GEO['localities']:
+        _x['slug'] = _slug(_x['name'])
+        LOCS.append(_x)
+        LOC_BY_NAME[_x['name'].lower()] = _x
+MAYORS = load('mayors.json', {})
+SOCIAL = load('people_social.json', {})  # official accounts from Wikidata (tools/social.py)
+PEOPLE = []
+for _f in sorted(glob.glob(os.path.join(DATA, 'people', '*.json'))):
+    PEOPLE += json.load(open(_f, encoding='utf-8')).get('people', [])
+SUBTXT = {}
+for _f in sorted(glob.glob(os.path.join(DATA, 'suburbs', '*.json'))):
+    _d = json.load(open(_f, encoding='utf-8'))
+    SUBTXT[_d['slug']] = _d
+NBS = []
+if NEIGHBOURS:
+    for _n in NEIGHBOURS['neighbours']:
+        _n['slug'] = _slug(_n['name'])
+        NBS.append(_n)
+# place "suburb" texts that are not official locality names
+LOC_ALIAS = {'brisbane city': 'brisbane cbd', 'gardens point': 'brisbane cbd', 'south bank': 'south brisbane', 'ipswich central': 'ipswich'}
+POSTS = sorted([json.load(open(f, encoding='utf-8')) for f in glob.glob(os.path.join(DATA, 'blog', '*.json'))], key=lambda p: (p.get('order', 99), p['slug']))
+IMAGES = load('images.json', {})
+SUB_IMAGES = load('suburb_images.json', {})  # tools/suburb_images.py
+MEDIA = load('media.json', {})
+
+PLACE_BY_SLUG = {p['slug']: p for p in PLACES}
+EVENT_BY_SLUG = {e['slug']: e for e in EVENTS}
+ALL_SECTIONS = ['places', 'parks', 'beaches', 'lookouts', 'museums', 'art', 'entertainment', 'dining', 'shopping', 'sport']
+SECTIONS = [s for s in ALL_SECTIONS if any(p['section'] == s or s in (p.get('also') or {}) for p in PLACES)]
+
+
+def sec_items(s):
+    """The places of a section: its own, plus the ones that also belong there ("also": {section: type in that section}),
+    shown with the type they have in that section (a rooftop bar is a bar under Entertainment and a rooftop viewpoint under Lookouts)."""
+    return [p if p['section'] == s else dict(p, section=s, type=p['also'][s]) for p in PLACES if p['section'] == s or s in (p.get('also') or {})]
+
+ROUTES = {
+    'home':      {'en': 'index.html',        'pt': 'pt/index.html'},
+    'az':        {'en': 'a-to-z.html',       'pt': 'pt/de-a-a-z.html'},
+    'history':   {'en': 'history.html',      'pt': 'pt/historia.html'},
+    'geography': {'en': 'suburbs.html',      'pt': 'pt/bairros.html'},
+    'climate':   {'en': 'climate.html',      'pt': 'pt/clima.html'},
+    'wildlife':  {'en': 'wildlife.html',     'pt': 'pt/fauna.html'},
+    'flora':     {'en': 'flora.html',        'pt': 'pt/flora.html'},
+    'heritage':  {'en': 'heritage.html',     'pt': 'pt/patrimonio.html'},
+    'facts':     {'en': 'facts-and-curiosities.html', 'pt': 'pt/fatos-e-curiosidades.html'},
+    'buildings': {'en': 'skyscrapers.html',   'pt': 'pt/arranha-ceus.html'},
+    'sites':     {'en': 'websites.html',     'pt': 'pt/sites.html'},
+    'people':    {'en': 'people.html',       'pt': 'pt/pessoas.html'},
+    'visit':     {'en': 'places.html',       'pt': 'pt/lugares.html'},
+    'places':    {'en': 'landmarks.html',    'pt': 'pt/pontos-turisticos.html'},
+    'parks':     {'en': 'parks.html',        'pt': 'pt/parques.html'},
+    'beaches':   {'en': 'beaches.html',      'pt': 'pt/praias.html'},
+    'lookouts':  {'en': 'lookouts.html',     'pt': 'pt/mirantes.html'},
+    'museums':   {'en': 'museums.html',      'pt': 'pt/museus.html'},
+    'art':       {'en': 'public-art.html',   'pt': 'pt/arte-publica.html'},
+    'entertainment': {'en': 'entertainment.html', 'pt': 'pt/entretenimento.html'},
+    'dining':    {'en': 'cafes-and-restaurants.html', 'pt': 'pt/cafes-e-restaurantes.html'},
+    'education': {'en': 'education.html',    'pt': 'pt/educacao.html'},
+    'waste':     {'en': 'bins-and-recycling.html', 'pt': 'pt/lixo-e-reciclagem.html'},
+    'shopping':  {'en': 'shopping.html',     'pt': 'pt/compras.html'},
+    'sport':     {'en': 'sport.html',        'pt': 'pt/esporte.html'},
+    'events':    {'en': 'events.html',       'pt': 'pt/eventos.html'},
+    'bucket':    {'en': 'bucket-list.html',  'pt': 'pt/bucket-list.html'},
+    'map':       {'en': 'map.html',          'pt': 'pt/mapa.html'},
+    'live':      {'en': 'living.html',       'pt': 'pt/viver.html'},
+    'transport': {'en': 'transport.html',    'pt': 'pt/transporte.html'},
+    'driving':   {'en': 'driving.html',      'pt': 'pt/dirigir.html'},
+    'weather':   {'en': 'weather.html',      'pt': 'pt/tempo.html'},
+    'calendar':  {'en': 'calendar.html',     'pt': 'pt/calendario.html'},
+    'work':      {'en': 'work.html',         'pt': 'pt/trabalho.html'},
+    'taxes':     {'en': 'taxes.html',        'pt': 'pt/impostos.html'},
+    'documents': {'en': 'documents.html',    'pt': 'pt/documentos.html'},
+    'news':      {'en': 'news.html',         'pt': 'pt/noticias.html'},
+    'blog':      {'en': 'blog.html',         'pt': 'pt/blog.html'},
+    'about':     {'en': 'about.html',        'pt': 'pt/sobre.html'},
+    'credits':   {'en': 'credits.html',      'pt': 'pt/creditos.html'},
+}
+DIRS = {'place': {'en': 'places', 'pt': 'pt/lugares'}, 'event': {'en': 'events', 'pt': 'pt/eventos'}, 'post': {'en': 'blog', 'pt': 'pt/blog'}, 'animal': {'en': 'wildlife', 'pt': 'pt/fauna'}, 'plant': {'en': 'flora', 'pt': 'pt/flora'}, 'suburb': {'en': 'suburbs', 'pt': 'pt/bairros'}, 'beyond': {'en': 'beyond', 'pt': 'pt/arredores'}, 'council': {'en': 'councils', 'pt': 'pt/prefeituras'}, 'major': {'en': 'major-events', 'pt': 'pt/grandes-eventos'}}
+NAV_GROUPS = {
+    'know': ['history', 'facts', 'heritage', 'people', 'geography', 'buildings', 'climate', 'wildlife', 'flora', 'sites'],
+    'do': ['visit', 'places', 'parks', 'beaches', 'lookouts', 'museums', 'art', 'entertainment', 'dining', 'shopping', 'sport', 'events', 'bucket', 'map'],
+    'live': ['live', 'calendar', 'transport', 'driving', 'weather', 'work', 'education', 'taxes', 'documents', 'waste', 'news'],
+}
+PILLAR_OF = {k: p for p, ks in NAV_GROUPS.items() for k in ks}
+
+LOGO_VB = '530 257 460 478'
+LOGO_D = open(os.path.join(DATA, 'logo_path.txt'), encoding='utf-8').read().strip() if os.path.exists(os.path.join(DATA, 'logo_path.txt')) else ''
+LOGO_SVG = f'<svg class="logo-mark" viewBox="{LOGO_VB}" aria-hidden="true" focusable="false"><path d="{LOGO_D}" stroke-width="20" stroke-linejoin="round"/></svg>'
+
+EXTRA = {  # labels used only by the generator
+    'more': {'en': 'More', 'pt': 'Mais'},
+    'credits_lede': {'en': 'Every photo on this site comes from Wikimedia Commons under a free licence. Here is who took each one, and under which licence.',
+                     'pt': 'Todas as fotos do site vêm do Wikimedia Commons, com licença livre. Aqui está quem fez cada uma e sob qual licença.'},
+    'related': {'en': 'You might also like', 'pt': 'Veja também'},
+    'all_posts': {'en': 'All posts', 'pt': 'Todos os posts'},
+    'month_of': {'en': 'Also in', 'pt': 'Também em'},
+    'free_tag': {'en': 'Free', 'pt': 'Grátis'},
+    'places_n': {'en': 'places', 'pt': 'lugares'},
+    'regions_n': {'en': 'regions', 'pt': 'regiões'},
+    'free_n': {'en': 'free to visit', 'pt': 'de graça'},
+    'website': {'en': 'Official website', 'pt': 'Site oficial'},
+    'since': {'en': 'Since', 'pt': 'Desde'},
+    'where': {'en': 'Where', 'pt': 'Onde'},
+    'when': {'en': 'When', 'pt': 'Quando'},
+    'sort_posts': {'en': 'Sort posts', 'pt': 'Ordenar posts'},
+    'newest_first': {'en': 'Newest first', 'pt': 'Mais novos primeiro'},
+    'oldest_first': {'en': 'Oldest first', 'pt': 'Mais antigos primeiro'},
+    'more_facts': {'en': 'More facts and curiosities', 'pt': 'Mais fatos e curiosidades'},
+    'facts_n': {'en': 'facts', 'pt': 'fatos'},
+}
+
+
+def available(key):
+    if key in ALL_SECTIONS:
+        return key in SECTIONS
+    if key == 'wildlife':
+        return bool(ANIMALS)
+    if key == 'flora':
+        return bool(PLANTS)
+    if key == 'education':
+        return bool(EDU)
+    if key == 'heritage':
+        return bool(HERITAGE and HERITAGE.get('items'))
+    if key == 'facts':
+        return bool(FACTS and FACTS.get('groups'))
+    if key == 'buildings':
+        return bool(BUILDINGS and BUILDINGS.get('items'))
+    if key in ('work', 'taxes', 'documents', 'transport', 'driving', 'climate', 'waste'):
+        return key in ARTICLES
+    if key == 'blog':
+        return bool(POSTS)
+    if key == 'people':
+        return bool(PEOPLE)
+    if key == 'geography':
+        return bool(GEO)
+    if key == 'news':
+        return any(g['id'] == 'news' for g in SITES)
+    return key in ROUTES
+
+
+def nav_keys(pillar):
+    return [k for k in NAV_GROUPS[pillar] if available(k)]
+
+
+# ================================================================ helpers =====
+
+def T(obj, lang):
+    if obj is None:
+        return ''
+    if isinstance(obj, dict):
+        return obj.get(lang) or obj.get('en') or ''
+    return str(obj)
+
+
+def L(key, lang):
+    if key in UI['labels']:
+        return T(UI['labels'][key], lang)
+    return T(EXTRA.get(key, key), lang)
+
+
+def esc(s):
+    return H.escape(str(s), quote=True)
+
+
+def strip_tags(s):
+    return re.sub(r'<[^>]+>', '', s or '')
+
+
+def paras(text, lang):
+    txt = T(text, lang)
+    return ''.join(f'<p>{p.strip()}</p>' for p in re.split(r'\n\s*\n', txt) if p.strip())
+
+
+def rel_prefix(path):
+    return '../' * path.count('/')
+
+
+def other(lang):
+    return 'pt' if lang == 'en' else 'en'
+
+
+def fmt_int(n, lang):
+    return f'{n:,}'.replace(',', '.' if lang == 'pt' else ',')
+
+
+def write(path, content):
+    full = os.path.join(ROOT, path)
+    os.makedirs(os.path.dirname(full) or ROOT, exist_ok=True)
+    with open(full, 'w', encoding='utf-8', newline='\n') as f:
+        f.write(content)
+
+
+def page_title(key, lang):
+    if key == 'home':
+        return T(UI['site_title'], lang)
+    if key == 'about':
+        return T(UI['seo_titles']['about'], lang)
+    base = T(UI['seo_titles'].get(key), lang) or T(UI['nav'].get(key, {'en': key}), lang)
+    return f"{base} · {T(UI['site'], lang)}"
+
+
+def nav_label(key, lang):
+    if key == 'credits':
+        return L('credits', lang)
+    return T(UI['nav'].get(key, {'en': key}), lang)
+
+
+def path_place(p, lang):
+    return f"{DIRS['place'][lang]}/{p['slug']}.html"
+
+
+def path_major(m, lang):
+    return f"{DIRS['major'][lang]}/{m['slug']}.html"
+
+
+def path_event(e, lang):
+    return f"{DIRS['event'][lang]}/{e['slug']}.html"
+
+
+def path_post(po, lang):
+    return f"{DIRS['post'][lang]}/{po['slug']}.html"
+
+
+def path_animal(a, lang):
+    return f"{DIRS['plant' if a.get('_kind') == 'flora' else 'animal'][lang]}/{a['slug']}.html"
+
+
+def path_suburb(x, lang):
+    return f"{DIRS['suburb'][lang]}/{x['slug']}.html"
+
+
+def path_beyond(n, lang):
+    return f"{DIRS['beyond'][lang]}/{n['slug']}.html"
+
+
+def path_council(g, lang):
+    return f"{DIRS['council'][lang]}/{g['key']}.html"
+
+
+def short_text(text, lang, limit=170):
+    """First sentence of the first paragraph, for cards."""
+    t = T(text, lang).split('\n\n')[0].strip()
+    m = re.match(r'(.+?[.!?])(\s|$)', t)
+    s = m.group(1) if m else t
+    if len(s) > limit:
+        s = s[:limit].rsplit(' ', 1)[0].rstrip(',;:') + '…'
+    return s
+
+
+def alt_path(path, lang, target):
+    if lang == target:
+        return path
+    for routes in ROUTES.values():
+        if routes[lang] == path:
+            return routes[target]
+    for kind in ('place', 'event', 'post', 'animal', 'plant', 'suburb', 'beyond', 'council', 'major'):
+        m = re.match(rf"{re.escape(DIRS[kind][lang])}/(.+)\.html$", path)
+        if m:
+            return f"{DIRS[kind][target]}/{m.group(1)}.html"
+    return ROUTES['home'][target]
+
+
+def type_label(t, lang):
+    return T(UI['types'].get(t, {'en': t}), lang)
+
+
+def region_label(r, lang):
+    return T(UI['regions'].get(r, {'en': r}), lang)
+
+
+# ---------------------------------------------------------------- images -----
+
+def place_img(slug):
+    return IMAGES.get(slug)
+
+
+def media_img(name):
+    return MEDIA.get(name) if name else None
+
+
+def short_author(a):
+    a = re.sub(r'\s+', ' ', a or '').strip()
+    return a if len(a) <= 42 else a[:40].rstrip() + '…'
+
+
+def img_tag(im, alt, rel, eager=False):
+    return (f'<img src="{rel}{im["src"]}" alt="{esc(alt)}" width="{im["w"]}" height="{im["h"]}"'
+            f' loading="{"eager" if eager else "lazy"}" decoding="async"/>')
+
+
+def credit_html(im, lang):
+    lic = f'<a href="{esc(im["license_url"])}" rel="noopener license" target="_blank">{esc(im["license"])}</a>' if im.get('license_url') else esc(im['license'])
+    return f'{esc(L("photo", lang))}: <a href="{esc(im["source"])}" rel="noopener" target="_blank">{esc(short_author(im["author"]))}</a> · {lic} · {esc(im.get("site") or "Wikimedia Commons")}'
+
+
+def figure(im, alt, rel, lang, cls='fig', eager=False):
+    if not im:
+        return ''
+    return f'<figure class="{cls}">{img_tag(im, alt, rel, eager)}<figcaption>{credit_html(im, lang)}</figcaption></figure>'
+
+
+def card_media(im, alt, rel, credit_lang=None):
+    """Card picture. Cards carry no credit (the place page and the credits page do), except where the card is
+    the only place the photo appears (wildlife), which passes credit_lang to show a small caption."""
+    if not im:
+        return ''
+    cap = f'<p class="card-credit">{credit_html(im, credit_lang)}</p>' if credit_lang else ''
+    return f'<div class="card-img">{img_tag(im, alt, rel)}</div>{cap}'
+
+
+# ================================================================ chrome ======
+
+LEAFLET = ('<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"/>'
+           '<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" defer></script>')
+LEAFLET_CLUSTER = (LEAFLET +
+                   '<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/MarkerCluster.min.css"/>'
+                   '<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/leaflet.markercluster.min.js" defer></script>')
+
+
+def head(lang, path, title, desc, ld=None, image=None, extra=''):
+    rel = rel_prefix(path)
+    url = BASE + ('' if path == 'index.html' else path)
+    alt = {lg: alt_path(path, lang, lg) for lg in LANGS}
+    img = image or f'{BASE}images/share-{lang}.png'
+    lds = ld if isinstance(ld, list) else ([ld] if ld else [])
+    ld_tags = ''.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False, separators=(",", ":"))}</script>' for x in lds)
+    return f'''<!DOCTYPE html>
+<html lang="{HTML_LANG[lang]}">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<title>{esc(title)}</title>
+<meta content="{esc(desc)}" name="description"/>
+<link href="{url}" rel="canonical"/>
+<link href="{BASE}{alt['en']}" hreflang="en-AU" rel="alternate"/>
+<link href="{BASE}{alt['pt']}" hreflang="pt-BR" rel="alternate"/>
+<link href="{BASE}{alt['en']}" hreflang="x-default" rel="alternate"/>
+<meta content="#2A5AEA" name="theme-color"/>
+<meta content="yes" name="mobile-web-app-capable"/>
+<meta property="og:type" content="website"/>
+<meta property="og:title" content="{esc(title)}"/>
+<meta property="og:description" content="{esc(desc)}"/>
+<meta property="og:url" content="{url}"/>
+<meta property="og:image" content="{img}"/>
+<meta property="og:site_name" content="{esc(T(UI['site'], lang))}"/>
+<meta property="og:locale" content="{'en_AU' if lang == 'en' else 'pt_BR'}"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<link href="{rel}images/icon.svg" rel="icon" type="image/svg+xml"/>
+<link href="{rel}images/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="{rel}manifest.webmanifest" rel="manifest"/>
+<script>try{{var t=localStorage.getItem('bne-theme');if(t)document.documentElement.setAttribute('data-theme',t)}}catch(e){{}}
+try{{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add('seen');else sessionStorage.setItem('bne-seen','1')}}catch(e){{document.documentElement.classList.add('seen')}}
+(function(){{try{{if(/bot|crawl|spider|slurp|lighthouse|facebookexternalhit|embedly|preview/i.test(navigator.userAgent))return;var cur=document.documentElement.lang.slice(0,2),p=null;try{{p=localStorage.getItem('bne-lang')}}catch(e){{}}if(!p){{var L=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];for(var i=0;i<L.length&&!p;i++){{var b=String(L[i]).slice(0,2).toLowerCase();if(b==='pt'||b==='en')p=b}}if(!/^\\/(pt\\/)?(index\\.html)?$/.test(location.pathname))return;p=p||'en'}}if(p!==cur){{var a=document.querySelector('link[rel=alternate][hreflang="'+(p==='en'?'en-AU':'pt-BR')+'"]');if(a){{var u=new URL(a.getAttribute('href'));if(u.pathname!==location.pathname)location.replace(u.pathname+location.search+location.hash)}}}}}}catch(e){{}}}})();</script>
+<link rel="preload" href="{rel}fonts/Basteleur-Bold.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
+<link rel="preload" href="{rel}fonts/Questrial-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
+<link href="{rel}styles.css?v={VERSION}" rel="stylesheet"/>
+<script src="https://biblioverse.org/superbar_specials.js" defer></script>
+{extra}
+{ld_tags}
+</head>
+'''
+
+
+CHEVRON = '<svg class="chev" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+LENS = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>'
+RIVER = ('<svg class="curtain-river" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">'
+         '<path class="rv-bank" pathLength="1" d="M-60,540 C160,470 250,250 470,280 C690,310 700,600 930,580 C1150,560 1180,300 1500,330"/>'
+         '<path class="rv-line" pathLength="1" d="M-60,540 C160,470 250,250 470,280 C690,310 700,600 930,580 C1150,560 1180,300 1500,330"/></svg>')
+
+
+def nav_links(lang, path, current):
+    rel = rel_prefix(path)
+    out = []
+    for pillar in ('know', 'do', 'live'):
+        keys = nav_keys(pillar)
+        links = ''.join(f'<a href="{rel}{ROUTES[k][lang]}"{" class=\"on\"" if k == current else ""}>{esc(nav_label(k, lang))}</a>' for k in keys)
+        active = ' on' if current in keys else ''
+        out.append(f'<div class="ng ng-{pillar}{active}" data-group>'
+                   f'<button class="ngt" type="button" aria-expanded="false" aria-controls="ng-{pillar}">{esc(T(UI["pillars"][pillar], lang))}{CHEVRON}</button>'
+                   f'<div class="ng-menu" id="ng-{pillar}"><p class="ng-desc">{esc(T(UI["pillar_desc"][pillar], lang))}</p><div class="ng-links">{links}</div></div></div>')
+    for k in ('blog', 'about'):
+        if available(k):
+            out.append(f'<div class="ng ng-solo ng-{k}"><a href="{rel}{ROUTES[k][lang]}"{" class=\"on\"" if k == current else ""}>{esc(nav_label(k, lang))}</a></div>')
+    return ''.join(out)
+
+
+def header(lang, path, current):
+    rel = rel_prefix(path)
+    alt = alt_path(path, lang, other(lang))
+    pil = PILLAR_OF.get(current, '')
+    return f'''<body data-page="{current}"{f' data-pillar="{pil}"' if pil else ''} data-lang="{lang}" data-rel="{rel}">
+<div class="curtain" aria-hidden="true">{RIVER}</div>
+<!-- BiblioVerse Superbar -->
+<nav id="bvbar" class="bvbar" data-current="brisbane" data-offset="none" aria-label="BiblioVerse" style="position:absolute;top:0;left:0;right:0;height:36px;z-index:9000;background:#13204a"><a href="https://biblioverse.org" style="color:#fff;line-height:36px;padding:0 14px;font-weight:700;text-decoration:none;font-family:sans-serif">BiblioVerse</a></nav>
+<header class="top" id="top">
+  <div class="wrap top-in">
+    <a class="logo" href="{rel}{ROUTES['home'][lang]}">{LOGO_SVG}<b>Brisban<span class="az">ised</span></b></a>
+    <nav class="nav" id="nav" aria-label="Site">{nav_links(lang, path, current)}</nav>
+    <div class="tools">
+      <div class="ss" data-ss>
+        <button class="ss-btn" type="button" aria-label="{esc(L('search_site', lang))}" aria-expanded="false" data-ss-open>{LENS}</button>
+        <form class="ss-form" role="search" data-ss-form action="{rel}{ROUTES['az'][lang]}">
+          <label class="vh" for="ss-q">{esc(L('search_site', lang))}</label>
+          <span class="ss-ico">{LENS}</span>
+          <input id="ss-q" type="search" name="q" placeholder="{esc(L('search_hint', lang))}" autocomplete="off" spellcheck="false" data-ss-input/>
+          <ul class="ss-res" role="listbox" data-ss-res hidden></ul>
+        </form>
+      </div>
+      <a class="lang" href="{rel}{alt}" data-lang="{other(lang)}" hreflang="{HTML_LANG[other(lang)]}">{'PT' if lang == 'en' else 'EN'}</a>
+      <button class="theme" id="themeBtn" type="button" aria-label="{esc(L('theme', lang))}"><span class="sun" aria-hidden="true"></span><span class="moon" aria-hidden="true"></span></button>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav" aria-label="{esc(L('menu', lang))}"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<noscript><p class="nojs">{esc(L('nojs', lang))}</p></noscript>
+'''
+
+
+def footer(lang, path):
+    rel = rel_prefix(path)
+    cols = []
+    for pillar in ('know', 'do', 'live'):
+        links = ''.join(f'<li><a href="{rel}{ROUTES[k][lang]}">{esc(nav_label(k, lang))}</a></li>' for k in nav_keys(pillar))
+        cols.append(f'<nav class="foot-col foot-{pillar}" aria-label="{esc(T(UI["pillars"][pillar], lang))}"><h2>{esc(T(UI["pillars"][pillar], lang))}</h2><ul>{links}</ul></nav>')
+    more = ''.join(f'<li><a href="{rel}{ROUTES[k][lang]}">{esc(nav_label(k, lang))}</a></li>' for k in ('blog', 'about', 'az', 'credits') if available(k))
+    more += '<li><a href="https://biblioverse.org" rel="noopener" target="_blank">BiblioVerse ↗</a></li><li><a href="https://www.linkedin.com/company/biblioverse.org" rel="noopener noreferrer" target="_blank">LinkedIn ↗</a></li>'
+    cols.append(f'<nav class="foot-col foot-more" aria-label="{esc(L("more", lang))}"><h2>{esc(L("more", lang))}</h2><ul>{more}</ul></nav>')
+    return f'''</main>
+<footer class="foot" id="foot">
+  <svg class="foot-wave" viewBox="0 0 1440 30" preserveAspectRatio="none" aria-hidden="true"><path d="M0,30 L1440,30 L1440,20 C1250,0 1100,27 900,15 C700,3 520,27 330,15 C190,7 90,20 0,13 Z"/></svg>
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <a class="foot-logo" href="{rel}{ROUTES['home'][lang]}" aria-label="{esc(T(UI['site'], lang))}">{LOGO_SVG}<span class="foot-name">Brisban<span class="az">ised</span></span></a>
+      <p class="foot-tag">{esc(T(UI['footer']['tag'], lang))}</p>
+      <p class="foot-slogan">{esc(T(UI['tagline'], lang))}</p>
+    </div>
+    {''.join(cols)}
+  </div>
+  <div class="wrap foot-base">
+    <p class="ack">{T(UI['footer']['ack'], lang)}</p>
+    <p class="principle">{T(UI['footer']['principle'], lang)}</p>
+
+  </div>
+</footer>
+<script src="{rel}data.js?v={VERSION}"></script>
+<script src="{rel}script.js?v={VERSION}"></script>
+<script defer src="{rel}sw-register.js?v={VERSION}"></script>
+</body>
+</html>
+'''
+
+
+def page(lang, path, key, title, desc, body, ld=None, extra='', image=None):
+    write(path, head(lang, path, title, desc, ld, image, extra) + header(lang, path, key) + body + footer(lang, path))
+
+
+# ================================================================ pieces ======
+
+def crumbs(lang, path, key, last=None):
+    rel = rel_prefix(path)
+    trail = [(nav_label('home', lang) if 'home' in UI['nav'] else 'Home', ROUTES['home'][lang])]
+    pillar = PILLAR_OF.get(key)
+    if pillar:
+        trail.append((T(UI['pillars'][pillar], lang), None))
+    if key == 'az':
+        trail.append((nav_label('about', lang), ROUTES['about'][lang]))
+    if key in ROUTES and key != 'home':
+        trail.append((nav_label(key, lang), ROUTES[key][lang]))
+    if last:
+        trail.append((last, path))
+    lis = []
+    for i, (label, href) in enumerate(trail):
+        if i == len(trail) - 1:
+            lis.append(f'<li aria-current="page">{esc(label)}</li>')
+        elif href:
+            lis.append(f'<li><a href="{rel}{href}">{esc(label)}</a></li>')
+        else:
+            lis.append(f'<li><span>{esc(label)}</span></li>')
+    items, pos = [], 0
+    for label, href in trail:
+        if href:
+            pos += 1
+            items.append({'@type': 'ListItem', 'position': pos, 'name': label, 'item': BASE + ('' if href == 'index.html' else href)})
+    ld = json.dumps({'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': items}, ensure_ascii=False, separators=(',', ':'))
+    return f'<nav class="crumbs" aria-label="Breadcrumb"><ol>{"".join(lis)}</ol></nav><script type="application/ld+json">{ld}</script>'
+
+
+def page_tools(lang):
+    """Listen (browser speech synthesis, shown by script.js only when the page has enough text) and share."""
+    sp = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4z"/></svg>'
+    sh = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 16a3 3 0 0 0-2.4 1.2l-6.7-3.4a3 3 0 0 0 0-1.6l6.7-3.4A3 3 0 1 0 15 7l-6.7 3.4a3 3 0 1 0 0 3.2L15 17a3 3 0 1 0 3-1z"/></svg>'
+    return (f'<div class="page-tools" data-tools data-l-listen="{esc(L("listen", lang))}" data-l-pause="{esc(L("pause", lang))}" data-l-resume="{esc(L("resume", lang))}"'
+            f' data-l-stop="{esc(L("stop", lang))}" data-l-copied="{esc(L("copied", lang))}" data-l-novoice="{esc(L("no_voice", lang))}">'
+            f'<button type="button" class="tool" data-listen hidden>{sp}<span>{esc(L("listen", lang))}</span></button>'
+            f'<button type="button" class="tool" data-stop hidden><span>{esc(L("stop", lang))}</span></button>'
+            f'<button type="button" class="tool" data-share>{sh}<span>{esc(L("share_page", lang))}</span></button></div>')
+
+
+def page_head(lang, path, key, h1, lede, extra='', last=None, kicker=''):
+    return (f'<section class="page-head wrap">{crumbs(lang, path, key, last)}'
+            f'{kicker}<h1>{h1}</h1>{f"<p class=\"lede\">{lede}</p>" if lede else ""}{extra}{page_tools(lang)}</section>')
+
+
+def sources_block(sources, lang):
+    if not sources:
+        return ''
+    seen, items = set(), []
+    for s in sources:
+        if s['u'] in seen:
+            continue
+        seen.add(s['u'])
+        items.append(f'<li><a href="{esc(s["u"])}" rel="noopener nofollow" target="_blank">{esc(s["t"])}</a></li>')
+    return f'<details class="sources"><summary>{esc(L("sources", lang))} <small>{len(items)}</small></summary><ul>{"".join(items)}</ul></details>'
+
+
+def widgets(lang, path, big=False):
+    rel = rel_prefix(path)
+    return (f'<div class="widgets{" widgets-big" if big else ""}" data-widgets>'
+            f'<div class="wg wg-clock"><p class="wg-h">{esc(L("time_now", lang))}</p><p class="wg-big" data-clock>--:--</p><p class="wg-sub" data-clock-date></p></div>'
+            f'<div class="wg wg-wx"><p class="wg-h">{esc(L("weather_now", lang))}</p><div data-wx="mini"><p class="wg-sub">…</p></div>'
+            f'<a class="wg-link" href="{rel}{ROUTES["weather"][lang]}">{esc(nav_label("weather", lang))} →</a></div>'
+            f'<div class="wg wg-cal"><p class="wg-h">{esc(L("cal_widget", lang))}</p><ul class="wg-cal-list" data-cal-mini><li class="wg-sub">…</li></ul>'
+            f'<a class="wg-link" href="{rel}{ROUTES["calendar"][lang]}">{esc(nav_label("calendar", lang))} →</a></div>'
+            f'<div class="wg wg-idea"><p class="wg-h">{esc(L("tip_today", lang))}</p><div data-idea></div></div></div>')
+
+
+def doc_layout(lang, path, toc_items, main_html):
+    lis = ''.join(f'<li class="{cls}"><a href="#{sid}">{label}</a></li>' for sid, label, cls in toc_items)
+    toc = (f'<aside class="doc-toc"><nav aria-label="{esc(L("contents", lang))}" data-toc>'
+           f'<p class="toc-h">{esc(L("contents", lang))}</p><ol>{lis}</ol></nav></aside>') if toc_items else '<aside class="doc-toc"></aside>'
+    return f'<div class="doc">{toc}<div class="doc-main article">{main_html}</div><aside class="doc-side">{widgets(lang, path)}</aside></div>'
+
+
+def chips(lang, key, items, label, all_label=None):
+    btns = ''.join(f'<button type="button" data-val="{esc(v)}">{esc(t)}</button>' for v, t in items)
+    return (f'<div class="chips" role="group" aria-label="{esc(label)}" data-key="{key}">'
+            f'<button type="button" class="on" data-val="">{esc(all_label or L("all", lang))}</button>{btns}</div>')
+
+
+def is_free(p):
+    return 'free' in (p.get('tags') or [])
+
+
+def place_card(p, lang, path, cls=''):
+    rel = rel_prefix(path)
+    name = T(p['name'], lang)
+    year = f'<span class="yr">{p["year"]}</span>' if p.get('year') else ''
+    free = f'<span class="free">{esc(L("free_tag", lang))}</span>' if is_free(p) else ''
+    return (f'<article class="card{(" " + cls) if cls else ""}" data-section="{" ".join(dict.fromkeys([p["section"]] + list(p.get("also") or {})))}" data-type="{esc(p["type"])}" data-region="{esc(p.get("region", "brisbane"))}"'
+            f' data-free="{"1" if is_free(p) else ""}" data-name="{esc(name.lower())} {esc(p.get("suburb", "").lower())} {esc(type_label(p["type"], lang).lower())}">'
+            f'<a href="{rel}{path_place(p, lang)}">{card_media(place_img(p["slug"]), name, rel)}'
+            f'<div class="card-body"><div class="card-top"><span class="typ">{esc(type_label(p["type"], lang))}</span>{free}</div>'
+            f'<h3>{esc(name)}{year}</h3><p class="where">{esc(p.get("suburb", ""))}</p>'
+            f'<p class="sum">{esc(T(p.get("summary"), lang))}</p></div></a></article>')
+
+
+def filter_bar(lang, groups, search=True):
+    s = (f'<label class="search"><span class="vh">{esc(L("search", lang))}</span>'
+         f'<input type="search" placeholder="{esc(L("search", lang))}" data-search/></label>') if search else ''
+    return f'<section class="filters wrap" data-filters>{s}{"".join(groups)}</section>'
+
+
+def list_block(lang, items, path, title=None, groups=None, anchor='all'):
+    cards = ''.join(place_card(p, lang, path) for p in items)
+    head_ = f'<div class="wrap sec-h" id="{anchor}"><h2>{esc(title)}</h2><p class="count"><b data-count>{len(items)}</b> {esc(L("places_n", lang))}</p></div>' if title else ''
+    return (head_ + filter_bar(lang, groups or []) + f'<section class="wrap grid cards" data-cards>{cards}</section>'
+            f'<p class="wrap empty" data-empty hidden>{esc(L("no_results", lang))}</p>')
+
+
+def type_groups(lang, items):
+    types = sorted({p['type'] for p in items}, key=lambda t: type_label(t, lang))
+    regions = [r for r in UI['regions'] if any(p.get('region') == r for p in items)]
+    g = []
+    if len(types) > 1:
+        g.append(chips(lang, 'type', [(t, type_label(t, lang)) for t in types], L('type', lang)))
+    if len(regions) > 1:
+        g.append(chips(lang, 'region', [(r, region_label(r, lang)) for r in regions], L('region', lang)))
+    if any(is_free(p) for p in items):
+        g.append(chips(lang, 'free', [('1', L('free_only', lang))], L('free_only', lang)))
+    return g
+
+
+# Cover photo of a section tile, when the first place would repeat another section's photo
+# (Streets Beach sits inside South Bank Parklands, so Beaches and islands leads with Stradbroke).
+SECTION_COVER = {'beaches': 'north-stradbroke-island'}
+
+
+def section_cover(s):
+    if place_img(SECTION_COVER.get(s, '')):
+        return place_img(SECTION_COVER[s])
+    return next((place_img(p['slug']) for p in ordered([p for p in PLACES if p['section'] == s]) if place_img(p['slug'])), None) or next((place_img(p['slug']) for p in ordered(sec_items(s)) if place_img(p['slug'])), None)
+
+
+def ordered(items):
+    return sorted(items, key=lambda p: (p.get('order', 99), 0 if place_img(p['slug']) else 1, T(p['name'], 'en')))
+
+
+# ================================================================ To Do ======
+
+def visit_page(lang):
+    """The general To Do page: every place, with the best first."""
+    key = 'visit'
+    path = ROUTES[key][lang]
+    rel = rel_prefix(path)
+    title, desc = page_title(key, lang), T(UI['section_lede'][key], lang)
+    best = [p for p in PLACES if p.get('bucket')]
+    best.sort(key=lambda p: (0 if place_img(p['slug']) else 1, p.get('bucket_order', 99)))
+    start = ''.join(place_card(p, lang, path, 'feature' if i == 0 else '') for i, p in enumerate(best[:7]))
+    tiles = []
+    for s in SECTIONS + ['events', 'bucket', 'map']:
+        n = len(sec_items(s)) if s in SECTIONS else (len(EVENTS) if s == 'events' else (len(bucket_items()) if s == 'bucket' else len(PLACES)))
+        cover = section_cover(s) if s in SECTIONS else None
+        bg = f' style="--tile-img:url({rel}{cover["src"]})"' if cover else ''
+        tiles.append(f'<a class="tile {s}{" has-img" if cover else ""}" href="{rel}{ROUTES[s][lang]}"{bg}><b>{n}</b><span>{esc(nav_label(s, lang))}</span></a>')
+    groups = [chips(lang, 'section', [(s, nav_label(s, lang)) for s in SECTIONS], L('section_f', lang))]
+    regions = [r for r in UI['regions'] if any(p.get('region') == r for p in PLACES)]
+    groups.append(chips(lang, 'region', [(r, region_label(r, lang)) for r in regions], L('region', lang)))
+    groups.append(chips(lang, 'free', [('1', L('free_only', lang))], L('free_only', lang)))
+    types = sorted({p['type'] for p in PLACES}, key=lambda t: type_label(t, lang))
+    groups.append(f'<details class="more-f"><summary>{esc(L("more_filters", lang))}</summary>{chips(lang, "type", [(t, type_label(t, lang)) for t in types], L("type", lang))}</details>')
+    stats = (f'<p class="stats"><span><b>{len(PLACES)}</b> {esc(L("places_n", lang))}</span>'
+             f'<span><b>{len([p for p in PLACES if is_free(p)])}</b> {esc(L("free_n", lang))}</span>'
+             f'<span><b>{len(regions)}</b> {esc(L("regions_n", lang))}</span>'
+             f'<a href="{rel}{ROUTES["map"][lang]}">{esc(L("open_map", lang))} →</a></p>')
+    body = (page_head(lang, path, key, esc(nav_label(key, lang)), esc(desc), stats)
+            + f'<section class="wrap block"><h2 class="line-h">{esc(L("start_here_do", lang))}</h2><div class="grid cards feat-grid">{start}</div></section>'
+            + f'<section class="wrap block"><div class="tiles">{"".join(tiles)}</div></section>'
+            + list_block(lang, sorted(PLACES, key=lambda p: T(p['name'], lang)), path, L('everything', lang), groups))
+    ld = {'@context': 'https://schema.org', '@type': 'ItemList', 'name': title, 'url': BASE + path, 'numberOfItems': len(PLACES),
+          'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'url': BASE + path_place(p, lang), 'name': T(p['name'], lang)} for i, p in enumerate(PLACES)]}
+    page(lang, path, key, title, desc, body, ld)
+
+
+def curiosities(items, lang, n=6):
+    out = []
+    for p in ordered(items):
+        facts = p.get('facts') or []
+        if not facts:
+            continue
+        f = facts[1] if len(facts) > 1 else facts[0]
+        out.append((p, strip_tags(T(f, lang))))
+        if len(out) >= n:
+            break
+    return out
+
+
+def section_page(section, lang):
+    """Editorial page for one To Do section: highlights, curiosities, types, map, then the full list."""
+    path = ROUTES[section][lang]
+    rel = rel_prefix(path)
+    title, desc = page_title(section, lang), T(UI['section_lede'][section], lang)
+    items = sec_items(section)
+    top = ordered(items)[:7]
+    feat = ''.join(place_card(p, lang, path, 'feature' if i == 0 else '') for i, p in enumerate(top))
+    cur = ''.join(f'<li class="dyk"><p>{esc(t)}</p><a href="{rel}{path_place(p, lang)}">{esc(T(p["name"], lang))} →</a></li>' for p, t in curiosities(items, lang))
+    by = {}
+    for p in items:
+        by.setdefault(p['type'], []).append(p)
+    tt = ''.join(f'<a class="type-tile" href="#{esc(t)}" data-jump-type="{esc(t)}"><b>{len(ps)}</b><span>{esc(type_label(t, lang))}</span>'
+                 f'<small>{esc(", ".join(T(x["name"], lang) for x in ps[:3]))}{"…" if len(ps) > 3 else ""}</small></a>'
+                 for t, ps in sorted(by.items(), key=lambda x: -len(x[1])))
+    free_n = len([p for p in items if is_free(p)])
+    regions = {p.get('region') for p in items}
+    stats = (f'<p class="stats"><span><b>{len(items)}</b> {esc(L("places_n", lang))}</span>'
+             + (f'<span><b>{free_n}</b> {esc(L("free_n", lang))}</span>' if free_n else '')
+             + f'<span><b>{len(regions)}</b> {esc(L("regions_n", lang))}</span><a href="#all">{esc(L("all_list", lang))} ↓</a></p>')
+    if section == 'dining':
+        stats += f'<p class="vg-note"><a class="btn small" href="https://brisbaneveganguide.com" rel="noopener" target="_blank">{esc(L("vegan_guide_cta", lang))} ↗</a></p>'
+    body = (page_head(lang, path, section, esc(nav_label(section, lang)), esc(desc), stats)
+            + f'<section class="wrap block"><h2 class="line-h">{esc(L("highlights", lang))}</h2><div class="grid cards feat-grid">{feat}</div></section>'
+            + (f'<section class="band dyk-band"><div class="wrap"><h2>{esc(L("did_you_know", lang))}</h2><ul class="dyk-list">{cur}</ul>{facts_link(lang, path)}</div></section>' if cur else '')
+            + (f'<section class="wrap block"><h2 class="line-h">{esc(L("by_type", lang))}</h2><div class="type-tiles">{tt}</div></section>' if len(by) > 1 else '')
+            + f'<section class="wrap block"><h2 class="line-h">{esc(L("on_the_map", lang))}</h2><div class="secmap" data-map-section="{section}" role="application" aria-label="Map"></div></section>'
+            + list_block(lang, sorted(items, key=lambda p: T(p['name'], lang)), path, L('all_list', lang), type_groups(lang, items)))
+    ld = {'@context': 'https://schema.org', '@type': 'ItemList', 'name': title, 'url': BASE + path, 'numberOfItems': len(items),
+          'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'url': BASE + path_place(p, lang), 'name': T(p['name'], lang)} for i, p in enumerate(items)]}
+    page(lang, path, section, title, desc, body, ld, LEAFLET)
+
+
+def practical_rows(p, lang):
+    pr = p.get('practical') or {}
+    rows = []
+    for k in ('hours', 'price', 'access', 'address'):
+        v = pr.get(k)
+        if v:
+            rows.append(f'<div><dt>{esc(L(k, lang))}</dt><dd>{T(v, lang)}</dd></div>')
+    if pr.get('website'):
+        host = re.sub(r'^https?://(www\.)?', '', pr['website']).rstrip('/')
+        rows.append(f'<div><dt>{esc(L("website", lang))}</dt><dd><a href="{esc(pr["website"])}" rel="noopener nofollow" target="_blank">{esc(host)}</a></dd></div>')
+    return f'<dl class="practical">{"".join(rows)}</dl>' if rows else ''
+
+
+def nearby(p, n=4):
+    if 'lat' not in p:
+        return []
+    others = [q for q in PLACES if q['slug'] != p['slug'] and 'lat' in q]
+    return sorted(others, key=lambda q: (q['lat'] - p['lat']) ** 2 + (q['lng'] - p['lng']) ** 2)[:n]
+
+
+def detail_page(p, lang):
+    path = path_place(p, lang)
+    rel = rel_prefix(path)
+    name = T(p['name'], lang)
+    typ = type_label(p['type'], lang)
+    section = p['section']
+    summary = T(p.get('summary'), lang)
+    title = T(UI['detail_title'], lang).format(name=name, type=typ.lower()) + ' · ' + T(UI['site'], lang)
+    im = place_img(p['slug'])
+    facts = ''.join(f'<li>{T(f, lang)}</li>' for f in p.get('facts', []))
+    # First Nations perspective: only on places that carry a real, sourced one
+    fn = T(p.get('first_nations'), lang)
+    fn_src = ''.join(f'<a href="{esc(x["u"])}" rel="noopener nofollow" target="_blank">{esc(x["t"])}</a>' for x in p.get('fn_sources', []))
+    fn_html = (f'<aside class="fn"><h2>{esc(L("first_nations", lang))}</h2><p>{fn}</p>{f"<p class=\"fn-src\">{fn_src}</p>" if fn_src else ""}</aside>') if fn else ''
+    bucket_btn = f'<a class="btn bucket-btn" href="{rel}{ROUTES["bucket"][lang]}">{esc(L("on_bucket", lang))}</a>' if p.get('bucket') else ''
+    gmaps = f'https://www.google.com/maps/dir/?api=1&destination={p["lat"]},{p["lng"]}' if 'lat' in p else ''
+    near = ''.join(f'<li><a href="{rel}{path_place(q, lang)}">{card_media(place_img(q["slug"]), T(q["name"], lang), rel)}<span><b>{esc(T(q["name"], lang))}</b><small>{esc(type_label(q["type"], lang))} · {esc(q.get("suburb", ""))}</small></span></a></li>' for q in nearby(p))
+    events_here = [e for e in EVENTS if e.get('venue_slug') == p['slug']]
+    ev_html = ''.join(f'<li><a href="{rel}{path_event(e, lang)}"><b>{esc(T(e["name"], lang))}</b><small>{esc(T(e.get("when"), lang))}</small></a></li>' for e in events_here)
+    kind = f'<p class="kind">{esc(typ)}{(" · " + str(p["year"])) if p.get("year") else ""}{(" · " + esc(L("free_tag", lang))) if is_free(p) else ""}</p>'
+    actions = (f'<p class="where">{suburb_links(p, lang, rel)} · {esc(region_label(p.get("region", "brisbane"), lang))}</p>'
+               f'<div class="actions">{bucket_btn}<a class="btn ghost" href="{rel}{ROUTES["map"][lang]}#{esc(p["slug"])}">{esc(L("on_map", lang))}</a>'
+               + (f'<a class="btn ghost" href="{gmaps}" rel="noopener" target="_blank">{esc(L("directions", lang))}</a>' if gmaps else '') + '</div>')
+    ld_type = {'places': 'TouristAttraction', 'parks': 'Park', 'beaches': 'Beach', 'lookouts': 'TouristAttraction', 'museums': 'Museum', 'art': 'TouristAttraction', 'dining': 'FoodEstablishment', 'shopping': 'ShoppingCenter', 'sport': 'SportsActivityLocation', 'entertainment': 'EntertainmentBusiness'}.get(section, 'Place')
+    ld_type = {'gallery': 'ArtGallery', 'library': 'Library', 'theatre': 'PerformingArtsTheater'}.get(p['type'], ld_type)
+    ld = {'@context': 'https://schema.org', '@type': ld_type, 'name': name, 'description': summary, 'url': BASE + path,
+          'address': {'@type': 'PostalAddress', 'addressLocality': p.get('suburb', 'Brisbane'), 'addressRegion': 'QLD', 'addressCountry': 'AU'}}
+    if 'lat' in p:
+        ld['geo'] = {'@type': 'GeoCoordinates', 'latitude': p['lat'], 'longitude': p['lng']}
+    if im:
+        ld['image'] = BASE + im['src']
+    same = [x for x in [(p.get('practical') or {}).get('website')] + [s['u'] for s in p.get('sources', []) if 'wikipedia.org' in s['u']][:1] if x]
+    if same:
+        ld['sameAs'] = same
+    body = (page_head(lang, path, section, esc(name), esc(summary), actions, name, kind)
+            + f'''<div class="wrap detail-grid">
+  <div class="detail-main">
+    {figure(im, name, rel, lang, 'fig hero-fig', True)}
+    <section class="body">{paras(p.get('desc'), lang)}</section>
+    {f'<section class="facts"><h2>{esc(L("facts", lang))}</h2><ul>{facts}</ul></section>' if facts else ''}
+    {f'<section class="facts"><h2>{esc(nav_label("events", lang))}</h2><ul class="ev-mini">{ev_html}</ul></section>' if ev_html else ''}
+    {fn_html}
+    {sources_block(p.get('sources'), lang)}
+    <p class="checked">{esc(L('checked', lang))} {esc(p.get('checked', TODAY))}</p>
+  </div>
+  <aside class="detail-side">
+    {f'<div class="minimap" id="minimap" data-lat="{p["lat"]}" data-lng="{p["lng"]}" data-name="{esc(name)}"></div>' if 'lat' in p else ''}
+    {f'<section class="prac"><h2>{esc(L("practical", lang))}</h2>{practical_rows(p, lang)}</section>' if practical_rows(p, lang) else ''}
+    {f'<section class="nearby"><h2>{esc(L("nearby", lang))}</h2><ul>{near}</ul></section>' if near else ''}
+  </aside>
+</div>''')
+    page(lang, path, section, title, summary, body, ld, LEAFLET if 'lat' in p else '', (BASE + im['src']) if im else None)
+
+
+def map_page(lang):
+    key = 'map'
+    path = ROUTES[key][lang]
+    title, desc = page_title(key, lang), T(UI['section_lede'][key], lang)
+    sec_chips = ''.join(f'<button type="button" class="on" data-section="{s}"><i class="dot {s}"></i>{esc(nav_label(s, lang))}</button>' for s in SECTIONS)
+    body = (page_head(lang, path, key, esc(nav_label(key, lang)), esc(desc), f'<div class="chips map-chips" role="group">{sec_chips}</div>')
+            + '<section class="wrap map-wrap"><div id="map" class="bigmap" role="application" aria-label="Map"></div></section>')
+    page(lang, path, key, title, desc, body, None, LEAFLET_CLUSTER)
+
+
+def bucket_items():
+    items = [p for p in PLACES if p.get('bucket')]
+    items.sort(key=lambda p: (SECTIONS.index(p['section']), p.get('bucket_order', 99), T(p['name'], 'en')))
+    return items
+
+
+def bucket_lists(lang):
+    """The printable lists: the essentials (the curated bucket lines) and one list per To Do section (every place, by type)."""
+    ess = bucket_items()
+    groups = [(nav_label(s, lang), [(T(p['bucket'], lang), T(p['name'], lang)) for p in ess if p['section'] == s]) for s in SECTIONS]
+    lists = [('essentials', L('bl_essentials', lang), [g for g in groups if g[1]], 2)]
+    for s in SECTIONS:
+        by = {}
+        for p in sec_items(s):
+            by.setdefault(p['type'], []).append(p)
+        groups = [(type_label(t, lang), sorted([(T(p['name'], lang), p.get('suburb', '')) for p in ps], key=lambda x: _slug(x[0])))
+                  for t, ps in sorted(by.items(), key=lambda kv: (-len(kv[1]), type_label(kv[0], lang)))]
+        lists.append((s, nav_label(s, lang), groups, 3))
+    return lists
+
+
+def bucket_page(lang):
+    """Bucket list generator: pick a list (the essentials or one To Do section), then print it or save it as a PDF or an image.
+    Every list is in the HTML, so the page works as a plain printable page too; the script only switches lists and draws the image."""
+    key = 'bucket'
+    path = ROUTES[key][lang]
+    title, desc = page_title(key, lang), T(UI['section_lede'][key], lang)
+    lists = bucket_lists(lang)
+    chips_, sheets = [], []
+    for i, (k, name, groups, cols) in enumerate(lists):
+        n = sum(len(g[1]) for g in groups)
+        chips_.append(f'<button type="button" class="{"on" if i == 0 else ""}" data-bl-list="{k}" aria-pressed="{"true" if i == 0 else "false"}">{esc(name)} <b>{n}</b></button>')
+        gs = ''.join(f'<section class="bl-group"><h4>{esc(h)}</h4><ul>'
+                     + ''.join(f'<li><i class="bl-box"></i><span><b>{esc(t)}</b>{f"<small>{esc(sub)}</small>" if sub else ""}</span></li>' for t, sub in its)
+                     + '</ul></section>' for h, its in groups)
+        sheets.append(f'<article class="bl-sheet" data-bl-sheet="{k}" data-cols="{cols}"{"" if i == 0 else " hidden"}>'
+                      f'<header class="bl-head"><p class="bl-brand">{LOGO_SVG}<b>Brisban<span class="az">ised</span></b></p>'
+                      f'<p class="bl-kicker">{esc(L("bl_title", lang))}</p><h3>{esc(name)}</h3>'
+                      f'<p class="bl-count">{esc(L("bl_items", lang).replace("{n}", str(n)))}</p>'
+                      f'<p class="bl-fill"><span>{esc(L("bl_name", lang))}</span><i></i><span>{esc(L("bl_start", lang))}</span><i class="short"></i></p></header>'
+                      f'<div class="bl-cols bl-c{cols}">{gs}</div>'
+                      f'<footer class="bl-foot"><span>brisbanised.com</span><span>{esc(L("bl_foot", lang))}</span></footer></article>')
+    body = (page_head(lang, path, key, esc(nav_label(key, lang)), esc(desc))
+            + f'<section class="wrap block bl-gen" data-bl>'
+            + f'<div class="bl-step"><h2 class="line-h">{esc(L("bl_choose", lang))}</h2><div class="chips bl-lists" role="group" aria-label="{esc(L("bl_choose", lang))}">{"".join(chips_)}</div></div>'
+            + f'<div class="bl-step"><h2 class="line-h">{esc(L("bl_generate", lang))}</h2><div class="actions">'
+            + f'<button type="button" class="btn" data-bl-print>{esc(L("bl_print", lang))}</button>'
+            + f'<button type="button" class="btn ghost" data-bl-image>{esc(L("bl_image", lang))}</button></div>'
+            + f'<p class="note small">{esc(L("bl_tip", lang))}</p></div>'
+            + f'<h2 class="line-h bl-prev-h">{esc(L("bl_preview", lang))}</h2><div class="bl-stage">{"".join(sheets)}</div></section>')
+    ess = bucket_items()
+    ld = {'@context': 'https://schema.org', '@type': 'ItemList', 'name': title, 'url': BASE + path, 'numberOfItems': len(ess),
+          'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': T(p['bucket'], lang), 'url': BASE + path_place(p, lang)} for i, p in enumerate(ess)]}
+    page(lang, path, key, title, desc, body, ld)
+
+
+# ---------------------------------------------------------------- events -----
+
+def event_img(e):
+    im = media_img(e.get('image'))
+    if im:
+        return im
+    vp = PLACE_BY_SLUG.get(e.get('venue_slug', ''))
+    return place_img(vp['slug']) if vp else None
+
+
+def event_card(e, lang, path):
+    rel = rel_prefix(path)
+    name = T(e['name'], lang)
+    since = f'<span class="yr">{esc(L("since", lang))} {e["since"]}</span>' if e.get('since') else ''
+    return (f'<article class="card event" id="{esc(e["slug"])}" data-name="{esc(name.lower())}">'
+            f'<a href="{rel}{path_event(e, lang)}">{card_media(event_img(e), name, rel)}<div class="card-body">'
+            f'<div class="card-top"><span class="typ">{esc(T(e.get("kind"), lang))}</span>{since}</div>'
+            f'<h3>{esc(name)}</h3><p class="when">{esc(T(e.get("when"), lang))}</p>'
+            f'<p class="sum">{esc(T(e.get("summary"), lang))}</p></div></a></article>')
+
+
+def calendar_page(lang):
+    """City calendar: public holidays, school holidays, special days, dated events, kerbside weeks and the month's festivals,
+    drawn in the browser from data.js (B.cal) so 'today' is always Brisbane's today."""
+    key = 'calendar'
+    path = ROUTES[key][lang]
+    rel = rel_prefix(path)
+    title, desc = page_title(key, lang), T(UI['section_lede'][key], lang)
+    cats = [('holiday', L('cal_holiday', lang)), ('school', L('cal_school', lang)), ('special', L('cal_special', lang)),
+            ('event', L('cal_event', lang)), ('kerb', L('cal_kerb', lang)), ('city', L('cal_city', lang))]
+    present = {e['cat'] for e in CAL.get('entries', [])} | ({'kerb'} if KERB else set())
+    chips_ = ''.join(f'<button type="button" class="on" data-cat="{c}" aria-pressed="true"><i class="cal-dot c-{c}"></i>{esc(t)}</button>' for c, t in cats if c in present)
+    srcs = [x for e in CAL.get('entries', []) for x in e.get('sources', [])] + (CAL.get('sources') or [])
+    if KERB:
+        srcs.append({'t': KERB['source'], 'u': KERB['source_url']})
+    body = (page_head(lang, path, key, esc(nav_label(key, lang)), esc(desc))
+            + f'<section class="wrap block cal" data-cal>'
+            + f'<div class="chips cal-cats" role="group" aria-label="{esc(L("cal_show", lang))}">{chips_}</div>'
+            + f'<div class="cal-bar"><button type="button" class="btn small ghost" data-cal-prev aria-label="{esc(L("cal_prev", lang))}">←</button>'
+            + f'<h2 data-cal-title>…</h2><button type="button" class="btn small ghost" data-cal-next aria-label="{esc(L("cal_next", lang))}">→</button>'
+            + f'<button type="button" class="btn small" data-cal-today>{esc(L("cal_today", lang))}</button></div>'
+            + f'<div class="cal-grid" data-cal-grid></div>'
+            + f'<div class="cal-day" data-cal-day hidden></div>'
+            + f'<div class="cal-month"><h3 data-cal-mh></h3><ul class="cal-agenda" data-cal-agenda></ul>'
+            + f'<div data-cal-fest></div></div>'
+            + f'<p class="note small">{esc(L("cal_note", lang))} <a href="{rel}{ROUTES["events"][lang]}">{esc(nav_label("events", lang))} →</a> · '
+            + f'<a href="{rel}{ROUTES["waste"][lang]}#kerbside">{esc(nav_label("waste", lang))} →</a></p></section>'
+            + f'<section class="wrap article">{sources_block(srcs, lang)}<p class="checked">{esc(L("checked", lang))} {esc(CAL.get("checked", TODAY))}</p></section>')
+    ld = {'@context': 'https://schema.org', '@type': 'WebPage', 'name': title, 'description': desc, 'url': BASE + path, 'inLanguage': HTML_LANG[lang]}
+    page(lang, path, key, title, desc, body, ld)
+
+
+def cal_data():
+    """Calendar data for data.js: dated entries, kerbside weeks (Brisbane City Council) and links."""
+    ent = []
+    for e in CAL.get('entries', []):
+        ev = EVENT_BY_SLUG.get(e.get('event_slug', ''))
+        mj = next((m for m in MAJOR_LIST if m['slug'] == e.get('major_slug')), None)
+        ent.append({'id': e['id'], 'c': e['cat'], 's': e['start'], 'e': e.get('end') or e['start'], 't': e['title'], 'n': e.get('note'),
+                    'x': e.get('status') == 'expected', 'u': {lg: path_event(ev, lg) for lg in LANGS} if ev else ({lg: path_major(mj, lg) for lg in LANGS} if mj else None)})
+    kerb = []
+    if KERB:
+        wk = {}
+        for r in KERB['rows']:
+            w = wk.setdefault(r['week'], {'w': r['week'], 'o': r['items_out'], 'c': r['collection'], 'subs': []})
+            w['subs'].append(re.sub(r"\bMc(\w)", lambda m: 'Mc' + m.group(1).upper(), r['suburb'].title().replace("'S", "'s")))
+        kerb = sorted(wk.values(), key=lambda w: w['o'])
+    return {'entries': ent, 'kerb': kerb, 'kerb_u': {lg: ROUTES['waste'][lg] + '#kerbside' for lg in LANGS} if 'waste' in ROUTES else None,
+            'u': {lg: ROUTES['calendar'][lg] for lg in LANGS}}
+
+
+def events_page(lang):
+    key = 'events'
+    path = ROUTES[key][lang]
+    title, desc = page_title(key, lang), T(UI['section_lede'][key], lang)
+    months = UI['months'][lang]
+    by = {m: [e for e in EVENTS if m in (e.get('months') or [])] for m in range(1, 13)}
+    var = [e for e in EVENTS if not e.get('months')]
+    out = []
+    for m in range(1, 13):
+        if by[m]:
+            out.append(f'<section class="month" id="m{m}" data-month="{m}"><h2>{esc(months[m - 1])}</h2><div class="grid cards">{"".join(event_card(e, lang, path) for e in by[m])}</div></section>')
+    if var:
+        out.append(f'<section class="month" id="m0"><h2>{esc(L("year_round", lang))}</h2><div class="grid cards">{"".join(event_card(e, lang, path) for e in var)}</div></section>')
+    jump = ''.join(f'<a href="#m{m}">{esc(UI["months_short"][lang][m - 1])}</a>' for m in range(1, 13) if by[m])
+    if MAJOR_LIST:
+        jump += f'<a href="#major">{esc(L("major_h", lang))}</a>'
+    ld = {'@context': 'https://schema.org', '@type': 'ItemList', 'name': title, 'url': BASE + path,
+          'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': T(e['name'], lang), 'url': BASE + path_event(e, lang)} for i, e in enumerate(EVENTS)]}
+    cal_btn = f'<p class="cal-cta"><a class="btn" href="{rel_prefix(path)}{ROUTES["calendar"][lang]}">{esc(L("cal_cta", lang))} →</a></p>'
+    body = (page_head(lang, path, key, esc(nav_label(key, lang)), esc(desc), f'<nav class="jump" aria-label="Months">{jump}</nav>' + cal_btn)
+            + f'<div class="wrap events">{"".join(out)}</div>' + major_block(lang, path) + f'<p class="wrap note">{esc(L("excluded_note", lang))}</p>')
+    page(lang, path, key, title, desc, body, ld)
+
+
+def major_img(m):
+    im = media_img(m.get('image'))
+    if im:
+        return im
+    for v in m.get('venues', []):
+        vp = PLACE_BY_SLUG.get(v.get('slug', ''))
+        if vp and place_img(vp['slug']):
+            return place_img(vp['slug'])
+    return None
+
+
+def major_card(m, lang, path):
+    rel = rel_prefix(path)
+    name = T(m['name'], lang)
+    up = f'<span class="free">{esc(L("upcoming", lang))}</span>' if m.get('upcoming') else ''
+    return (f'<article class="card event major" id="{esc(m["slug"])}" data-name="{esc(name.lower())}">'
+            f'<a href="{rel}{path_major(m, lang)}">{card_media(major_img(m), name, rel)}<div class="card-body">'
+            f'<div class="card-top"><span class="typ">{esc(T(UI["major_kinds"].get(m.get("kind"), {"en": ""}), lang))}</span>{up}</div>'
+            f'<h3>{esc(name)}<span class="yr">{m.get("year", "")}</span></h3><p class="when">{esc(T(m.get("dates"), lang))}</p>'
+            f'<p class="sum">{esc(T(m.get("summary"), lang))}</p></div></a></article>')
+
+
+def major_block(lang, path):
+    if not MAJOR_LIST:
+        return ''
+    return (f'<section class="wrap block major-events" id="major"><h2 class="line-h">{esc(L("major_h", lang))}</h2>{paras(MAJOR.get("intro"), lang)}'
+            f'<div class="grid cards">{"".join(major_card(m, lang, path) for m in MAJOR_LIST)}</div></section>')
+
+
+def major_page(m, lang):
+    path = path_major(m, lang)
+    rel = rel_prefix(path)
+    name = T(m['name'], lang)
+    summary = T(m.get('summary'), lang)
+    im = major_img(m)
+    venues = []
+    for v in m.get('venues', []):
+        vp = PLACE_BY_SLUG.get(v.get('slug', ''))
+        venues.append(f'<a href="{rel}{path_place(vp, lang)}">{esc(v["name"])}</a>' if vp else esc(v['name']))
+    info = ''.join(x for x in [
+        f'<div><dt>{esc(L("when", lang))}</dt><dd>{esc(T(m.get("dates"), lang))}</dd></div>',
+        f'<div><dt>{esc(L("where", lang))}</dt><dd>{", ".join(venues)}</dd></div>' if venues else '',
+    ])
+    facts = ''.join(f'<li>{T(f, lang)}</li>' for f in m.get('facts', []))
+    legacy = ''.join(f'<li>{T(f, lang)}</li>' for f in m.get('legacy', []))
+    others = [x for x in MAJOR_LIST if x is not m]
+    others.sort(key=lambda x: abs(x.get('year', 0) - m.get('year', 0)))
+    related = ''.join(major_card(x, lang, path) for x in others[:4])
+    kind = f'<p class="kind">{esc(L("major_h", lang))} · {m.get("year", "")}</p>'
+    ld = {'@context': 'https://schema.org', '@type': 'Event', 'name': name, 'description': summary, 'url': BASE + path,
+          'location': {'@type': 'Place', 'name': 'Brisbane', 'address': {'@type': 'PostalAddress', 'addressLocality': 'Brisbane', 'addressRegion': 'QLD', 'addressCountry': 'AU'}}}
+    if m.get('wiki'):
+        ld['sameAs'] = m['wiki']
+    if im:
+        ld['image'] = BASE + im['src']
+    body = (page_head(lang, path, 'events', esc(name), esc(summary), f'<dl class="ev-info">{info}</dl>', name, kind)
+            + f'''<div class="wrap detail-grid">
+  <div class="detail-main">
+    {figure(im, name, rel, lang, 'fig hero-fig', True)}
+    <section class="body">{paras(m.get('desc'), lang)}</section>
+    {f'<section class="facts"><h2>{esc(L("facts", lang))}</h2><ul>{facts}</ul></section>' if facts else ''}
+    {f'<section class="facts"><h2>{esc(L("legacy", lang))}</h2><ul>{legacy}</ul></section>' if legacy else ''}
+    {sources_block(m.get('sources'), lang)}
+    <p class="checked">{esc(L('checked', lang))} {esc(MAJOR.get('checked', TODAY))}</p>
+  </div>
+  <aside class="detail-side">{widgets(lang, path)}</aside>
+</div>
+{f'<section class="wrap block"><h2 class="line-h">{esc(L("major_more", lang))}</h2><div class="grid cards">{related}</div></section>' if related else ''}''')
+    page(lang, path, 'events', name + ' · ' + T(UI['site'], lang), summary, body, ld, '', (BASE + im['src']) if im else None)
+
+
+def event_page(e, lang):
+    path = path_event(e, lang)
+    rel = rel_prefix(path)
+    name = T(e['name'], lang)
+    summary = T(e.get('summary'), lang)
+    im = event_img(e)
+    vp = PLACE_BY_SLUG.get(e.get('venue_slug', ''))
+    venue = T(e.get('venue'), lang)
+    venue_html = (f'<a href="{rel}{path_place(vp, lang)}">{esc(venue)}</a>' if vp else esc(venue)) if venue else ''
+    info = ''.join(x for x in [
+        f'<div><dt>{esc(L("when", lang))}</dt><dd>{esc(T(e.get("when"), lang))}</dd></div>',
+        f'<div><dt>{esc(L("where", lang))}</dt><dd>{venue_html}</dd></div>' if venue_html else '',
+        f'<div><dt>{esc(L("since", lang))}</dt><dd>{e["since"]}</dd></div>' if e.get('since') else '',
+        f'<div><dt>{esc(L("website", lang))}</dt><dd><a href="{esc(e["website"])}" rel="noopener nofollow" target="_blank">{esc(re.sub(r"^https?://(www\.)?", "", e["website"]).rstrip("/"))}</a></dd></div>' if e.get('website') else '',
+    ])
+    facts = ''.join(f'<li>{T(f, lang)}</li>' for f in e.get('facts', []))
+    fn = T(e.get('first_nations'), lang)
+    fn_src = ''.join(f'<a href="{esc(s["u"])}" rel="noopener nofollow" target="_blank">{esc(s["t"])}</a>' for s in e.get('fn_sources', []))
+    fn_html = (f'<aside class="fn"><h2>{esc(L("first_nations", lang))}</h2><p>{fn}</p>{f"<p class=\"fn-src\">{fn_src}</p>" if fn_src else ""}</aside>') if fn else ''
+    ms = e.get('months') or []
+    rel_ev = [x for x in EVENTS if x['slug'] != e['slug'] and ms and set(ms) & set(x.get('months') or [])][:4]
+    related = ''.join(event_card(x, lang, path) for x in rel_ev)
+    kind = f'<p class="kind">{esc(T(e.get("kind"), lang))}</p>'
+    ld = {'@context': 'https://schema.org', '@type': 'Event', 'name': name, 'description': summary, 'url': BASE + path,
+          'eventAttendanceMode': 'https://schema.org/OfflineEventAttendanceMode',
+          'location': {'@type': 'Place', 'name': venue or 'Brisbane', 'address': {'@type': 'PostalAddress', 'addressLocality': 'Brisbane', 'addressRegion': 'QLD', 'addressCountry': 'AU'}}}
+    if im:
+        ld['image'] = BASE + im['src']
+    body = (page_head(lang, path, 'events', esc(name), esc(summary), f'<dl class="ev-info">{info}</dl>', name, kind)
+            + f'''<div class="wrap detail-grid">
+  <div class="detail-main">
+    {figure(im, venue or name, rel, lang, 'fig hero-fig', True)}
+    <section class="body">{paras(e.get('desc'), lang)}</section>
+    {f'<section class="facts"><h2>{esc(L("facts", lang))}</h2><ul>{facts}</ul></section>' if facts else ''}
+    {fn_html}
+    {sources_block((e.get('sources') or []) + (e.get('fn_sources') or []), lang)}
+    <p class="checked">{esc(L('checked', lang))} {esc(e.get('checked', TODAY))}</p>
+  </div>
+  <aside class="detail-side">{widgets(lang, path)}</aside>
+</div>
+{f'<section class="wrap block"><h2 class="line-h">{esc(L("month_of", lang))} {esc(UI["months"][lang][ms[0] - 1])}</h2><div class="grid cards">{related}</div></section>' if related else ''}''')
+    page(lang, path, 'events', name + ' · ' + T(UI['site'], lang), summary, body, ld, '', (BASE + im['src']) if im else None)
+
+
+# ================================================================ To Know =====
+
+def history_page(lang):
+    key = 'history'
+    path = ROUTES[key][lang]
+    title, desc = page_title(key, lang), T(UI['section_lede'][key], lang)
+    eras = []
+    for t in TIMELINE:
+        src = ''.join(f'<a href="{esc(s["u"])}" rel="noopener nofollow" target="_blank">{esc(s["t"])}</a>' for s in t.get('sources', []))
+        eras.append(f'<li class="tl" id="y{t["year"]}"><div class="tl-y">{esc(str(t.get("label") or t["year"]))}</div><div class="tl-b"><h3>{esc(T(t["title"], lang))}</h3>{paras(t["text"], lang)}'
+                    f'<details class="src-d"><summary>{esc(L("sources", lang))} <small>{len(t.get("sources", []))}</small></summary><p class="src">{src}</p></details></div></li>')
+    intro = paras(ARTICLES.get('history', {}).get('intro'), lang)
+    toc = [(f"y{t['year']}", f"<b>{esc(str(t.get('label') or t['year']))}</b> {esc(T(t['title'], lang))}", 'toc-tl') for t in TIMELINE]
+    main = intro + f'<ol class="timeline">{"".join(eras)}</ol>' + sources_block(ARTICLES.get('history', {}).get('sources'), lang)
+    ld = {'@context': 'https://schema.org', '@type': 'Article', 'headline': title, 'url': BASE + path, 'about': {'@type': 'City', 'name': 'Brisbane'}, 'inLanguage': HTML_LANG[lang]}
+    page(lang, path, key, title, desc, page_head(lang, path, key, esc(nav_label(key, lang)), esc(desc)) + doc_layout(lang, path, toc, main), ld)
+
+
+def climate_table(lang):
+    c = ARTICLES['climate'].get('table')
+    if not c:
+        return ''
+    rows = ''.join(f'<tr><th scope="row">{esc(UI["months"][lang][i])}</th><td>{r["max"]}</td><td>{r["min"]}</td><td>{r["rain"]}</td><td>{r["days"]}</td></tr>' for i, r in enumerate(c['rows']))
+    return (f'<div class="tbl-wrap"><table class="climate"><caption>{esc(T(c.get("caption"), lang))}</caption><thead><tr>'
+            f'<th>{esc(L("table_month", lang))}</th><th>{esc(L("table_max", lang))}</th><th>{esc(L("table_min", lang))}</th><th>{esc(L("table_rain", lang))}</th><th>{esc(L("table_days", lang))}</th>'
+            f'</tr></thead><tbody>{rows}</tbody></table></div>')
+
+
+KERB_L = {
+    'now': {'en': 'Happening this week', 'pt': 'Acontecendo esta semana'},
+    'next': {'en': 'Coming up next', 'pt': 'A próxima'},
+    'none_left': {'en': 'No more dates this financial year', 'pt': 'Não há mais datas neste ano fiscal'},
+    'week': {'en': 'Week', 'pt': 'Semana'},
+    'out_on': {'en': 'Items go out on', 'pt': 'Os itens vão para a calçada em'},
+    'col_from': {'en': 'Collection week starts', 'pt': 'A semana de coleta começa em'},
+    'following': {'en': 'After that:', 'pt': 'Depois:'},
+    'search_t': {'en': 'When is it in my suburb?', 'pt': 'Quando é no meu bairro?'},
+    'search_ph': {'en': 'Type your suburb, e.g. Paddington', 'pt': 'Digite seu bairro, ex.: Paddington'},
+    'not_found': {'en': 'That suburb is not on the Brisbane City Council calendar. Logan, Ipswich, Moreton Bay and Redland run their own services (see below).',
+                  'pt': 'Esse bairro não está no calendário do Brisbane City Council. Logan, Ipswich, Moreton Bay e Redland têm serviços próprios (veja abaixo).'},
+    'out': {'en': 'Items out', 'pt': 'Itens na calçada'},
+    'col': {'en': 'Collection from', 'pt': 'Coleta a partir de'},
+    'today': {'en': 'today', 'pt': 'hoje'},
+    'tomorrow': {'en': 'tomorrow', 'pt': 'amanhã'},
+    'in_days': {'en': 'in {d} days', 'pt': 'em {d} dias'},
+    'ics': {'en': 'Add to calendar', 'pt': 'Adicionar à agenda'},
+    'official': {'en': 'Official calendar', 'pt': 'Calendário oficial'},
+    'suburb_page': {'en': 'Suburb page', 'pt': 'Página do bairro'},
+    'map_t': {'en': 'This year on the map', 'pt': 'O ano no mapa'},
+    'map_d': {'en': 'Each dot is a suburb in the Brisbane City Council area. Tap one to see its dates.',
+              'pt': 'Cada ponto é um bairro da área do Brisbane City Council. Toque num ponto para ver as datas.'},
+    'st_now': {'en': 'This week', 'pt': 'Esta semana'},
+    'st_soon': {'en': 'Next 4 weeks', 'pt': 'Próximas 4 semanas'},
+    'st_later': {'en': 'Later this year', 'pt': 'Mais para a frente'},
+    'st_past': {'en': 'Already done', 'pt': 'Já passou'},
+    'cal_t': {'en': 'The full calendar', 'pt': 'O calendário completo'},
+    'cal_d': {'en': 'Dates for the current financial year (July to June). "Out" is the weekend when items go on the footpath. Dates can change because of weather or operational needs, so check the council\'s calendar before heading out.',
+              'pt': 'Datas do ano fiscal atual (julho a junho). "Calçada" é o fim de semana em que os itens vão para a rua. As datas podem mudar por causa do tempo ou da operação, então confira o calendário da prefeitura antes de sair.'},
+    'wk_out': {'en': 'out', 'pt': 'calçada'},
+    'wk_col': {'en': 'collection', 'pt': 'coleta'},
+    'live': {'en': 'Live data from Brisbane City Council', 'pt': 'Dados ao vivo do Brisbane City Council'},
+    'snap': {'en': 'Saved copy of the council calendar from', 'pt': 'Cópia salva do calendário da prefeitura de'},
+    'loading': {'en': 'Loading the calendar…', 'pt': 'Carregando o calendário…'},
+    'src': {'en': 'Source', 'pt': 'Fonte'},
+    'src_area': {'en': 'This calendar covers the Brisbane City Council area only.', 'pt': 'Este calendário cobre só a área do Brisbane City Council.'},
+}
+
+
+def path_of_article(a, lang):
+    for k, v in ARTICLES.items():
+        if v is a and k in ROUTES:
+            return ROUTES[k][lang]
+    return ''
+
+
+def kerbside_block(lang, path):
+    """Brisbane's kerbside collection: this week / next, suburb search, map by period and the month-by-month calendar."""
+    if not KERB or not KERB.get('rows'):
+        return ''
+    rel = rel_prefix(path)
+    K = {k: T(v, lang) for k, v in KERB_L.items()}
+    subs = {}
+    for r in KERB['rows']:
+        nm = r['suburb'].lower()
+        loc = LOC_BY_NAME.get(LOC_ALIAS.get(nm, nm))
+        if loc:
+            subs[r['suburb']] = rel + path_suburb(loc, lang)
+    js = json.dumps({'rows': KERB['rows'], 'api': KERB.get('api'), 'snapshot': KERB.get('snapshot'), 'L': K, 'subs': subs},
+                    ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
+    official = 'https://www.brisbane.qld.gov.au/bins-waste-and-recycling/kerbside-collection/kerbside-collection-calendar'
+    return (f'<div class="kerb" data-kerb>'
+            f'<div class="kerb-top"><div class="kerb-now"><p class="kn-k" data-kn="k">…</p><p class="kn-t" data-kn="t">{esc(K["loading"])}</p>'
+            f'<p class="kn-d" data-kn="d"></p><div class="kn-subs" data-kn="s"></div><p class="kn-n" data-kn="n"></p></div>'
+            f'<div class="kerb-search"><h3>{esc(K["search_t"])}</h3><input type="search" list="kerb-list" placeholder="{esc(K["search_ph"])}" autocomplete="off" data-kerb-q>'
+            f'<datalist id="kerb-list"></datalist><div class="kerb-res" data-kerb-res hidden></div><p class="kerb-badge" data-kerb-badge><i></i><span></span></p></div></div>'
+            f'<h3 class="kerb-h">{esc(K["map_t"])}</h3><p class="small">{esc(K["map_d"])}</p>'
+            f'<div class="kerb-map" data-kerb-map role="application" aria-label="{esc(K["map_t"])}"></div>'
+            f'<p class="kerb-legend"><span><i class="k-now"></i>{esc(K["st_now"])}</span><span><i class="k-soon"></i>{esc(K["st_soon"])}</span>'
+            f'<span><i class="k-later"></i>{esc(K["st_later"])}</span><span><i class="k-past"></i>{esc(K["st_past"])}</span></p>'
+            f'<h3 class="kerb-h">{esc(K["cal_t"])}</h3><p class="small">{esc(K["cal_d"])}</p><div class="kerb-months" data-kerb-months></div>'
+            f'<p class="note small">{esc(K["src"])}: <a href="{esc(KERB["source_url"])}" rel="noopener" target="_blank">{esc(KERB["source"])}</a> · '
+            f'<a href="{official}" rel="noopener" target="_blank">{esc(K["official"])} ↗</a>. {esc(K["src_area"])}</p>'
+            f'<script>window.BNE_KERB={js};</script></div>')
+
+
+def article_sections(a, lang):
+    secs, toc = [], []
+    for i, s in enumerate(a.get('sections', [])):
+        sid = s.get('id') or f's{i + 1}'
+        toc.append((sid, esc(T(s['h'], lang)), ''))
+        lst = ('<ul class="facts-list">' + ''.join(f'<li>{T(x, lang)}</li>' for x in s['list']) + '</ul>') if s.get('list') else ''
+        table = climate_table(lang) if s.get('table') == 'climate' else (kerbside_block(lang, path_of_article(a, lang)) if s.get('widget') == 'kerbside' else '')
+        btn = ''
+        if s.get('link') and s['link'].get('route') in ROUTES and available(s['link']['route']):
+            btn = f'<p class="sec-cta"><a class="btn" href="{rel_prefix(path_of_article(a, lang))}{ROUTES[s["link"]["route"]][lang]}">{esc(T(s["link"]["label"], lang))} →</a></p>'
+        secs.append(f'<section class="art-sec" id="{sid}"><h2>{esc(T(s["h"], lang))}</h2>{paras(s.get("p"), lang)}{lst}{table}{btn}</section>')
+    return secs, toc
+
+
+def article_page(key, lang, top_html=''):
+    a = ARTICLES[key]
+    path = ROUTES[key][lang]
+    title, desc = page_title(key, lang), T(a.get('lede'), lang)
+    secs, toc = article_sections(a, lang)
+    main = ''.join(secs) + sources_block(a.get('sources'), lang) + f'<p class="checked">{esc(L("checked", lang))} {esc(a.get("checked", TODAY))}</p>'
+    ld = {'@context': 'https://schema.org', '@type': 'Article', 'headline': title, 'description': desc, 'url': BASE + path, 'about': {'@type': 'City', 'name': 'Brisbane'}, 'inLanguage': HTML_LANG[lang]}
+    extra = LEAFLET if any(x.get('widget') == 'kerbside' for x in a.get('sections', [])) else ''
+    page(lang, path, key, title, desc, page_head(lang, path, key, esc(T(a['title'], lang)), esc(desc)) + top_html + doc_layout(lang, path, toc, main), ld, extra)
+
+
+def geography_page(lang):
+    key = 'geography'
+    path = ROUTES[key][lang]
+    title, desc = page_title(key, lang), T(UI['section_lede'][key], lang)
+    lgas = ''
+    for g in GEO['lgas']:
+        n = len([x for x in GEO['localities'] if x['lga'] == g['key']])
+        pop = fmt_int(g['population_2021'], lang) if g.get('population_2021') else ''
+        lgas += (f'<article class="card lga"><a href="{rel_prefix(path)}{path_council(g, lang)}"><div class="card-body"><div class="card-top"><span class="typ">{esc(L("lga", lang))}</span><span class="yr">{n} {esc(L("localities", lang))}</span></div>'
+                 f'<h3>{esc(T(g["name"], lang))}</h3><p class="where">{esc(L("seat", lang))}: {esc(g.get("seat", ""))}{(" · " + esc(L("population", lang)) + ": " + pop) if pop else ""}{(" · " + esc(L("area", lang)) + ": " + str(g["area_km2"]) + " km²") if g.get("area_km2") else ""}</p>'
+                 f'<p class="sum">{T(g.get("desc"), lang)}</p></div></a></article>')
+    kinds = [k for k in UI['kinds'] if any(x.get('kind') == k for x in GEO['localities'])]
+    groups = [chips(lang, 'region', [(g['key'], T(g['name'], lang)) for g in GEO['lgas']], L('lga', lang)),
+              chips(lang, 'type', [(k, T(UI['kinds'][k], lang)) for k in kinds], L('kind', lang))]
+    rows = ''
+    for x in sorted(GEO['localities'], key=lambda x: x['name']):
+        g = next((g for g in GEO['lgas'] if g['key'] == x['lga']), None)
+        pop = x.get('population_2021')
+        osm = f'https://www.openstreetmap.org/?mlat={x["lat"]}&mlon={x["lng"]}#map=14/{x["lat"]}/{x["lng"]}' if x.get('lat') else ''
+        rows += (f'<tr class="card" data-type="{esc(x.get("kind", "suburb"))}" data-region="{esc(x["lga"])}" data-name="{esc(x["name"].lower())}">'
+                 f'<td data-v="{esc(x["name"])}"><a class="loc" href="{rel_prefix(path)}{path_suburb(x, lang)}"><b>{esc(x["name"])}</b></a>{(" <small>" + esc(L("inner", lang)) + "</small>") if x.get("inner") else ""}</td>'
+                 f'<td data-v="{esc(T(g["name"], lang) if g else x["lga"])}">{esc(T(g["name"], lang)) if g else esc(x["lga"])}</td>'
+                 f'<td data-v="{esc(T(UI["kinds"].get(x.get("kind", "suburb"), {"en": ""}), lang))}">{esc(T(UI["kinds"].get(x.get("kind", "suburb"), {"en": x.get("kind", "")}), lang))}</td>'
+                 f'<td data-v="{esc(x.get("postcode", ""))}">{esc(x.get("postcode", ""))}</td>'
+                 f'<td data-v="{pop or 0}" data-n>{fmt_int(pop, lang) if pop else ""}</td>'
+                 f'<td>{f"<a href=\"{osm}\" rel=\"noopener\" target=\"_blank\">" + esc(L("on_map", lang)) + "</a>" if osm else ""}</td></tr>')
+    heads = [L('localities', lang).capitalize(), L('lga', lang), L('kind', lang), L('postcode', lang), L('population', lang)]
+    th = ''.join(f'<th><button type="button" data-sort="{i}"{" data-num=\"1\"" if i == 4 else ""}>{esc(h)}<i aria-hidden="true"></i></button></th>' for i, h in enumerate(heads)) + '<th></th>'
+    nb = ''
+    if NEIGHBOURS:
+        cards = ''.join(f'<article class="card nb"><a href="{rel_prefix(path)}{path_beyond(n, lang)}"><div class="card-body"><div class="card-top"><span class="typ">{esc(n.get("lga", ""))}</span>'
+                        f'<span class="yr">{n.get("distance_km", "")} km {esc(T(n.get("direction"), lang))} · {esc(L("distance", lang))}</span></div>'
+                        f'<h3>{esc(n["name"])}</h3><p class="where">{esc(L("population", lang).split("(")[0].strip())}: {fmt_int(int(n["population"]), lang) if n.get("population") else "—"}{(" (" + str(n["population_year"]) + ")") if n.get("population_year") else ""}</p>'
+                        f'<p class="sum">{esc(short_text(n.get("desc"), lang))}</p></div></a></article>' for n in NBS)
+        nb = (f'<section class="wrap block beyond" id="beyond"><h2 class="line-h">{esc(L("beyond", lang))}</h2>'
+              f'<p class="note">{esc(L("beyond_note", lang))}</p>{paras(NEIGHBOURS.get("intro"), lang)}<div class="grid cards">{cards}</div></section>')
+    ld = {'@context': 'https://schema.org', '@type': 'ItemList', 'name': title, 'url': BASE + path, 'numberOfItems': len(GEO['localities']),
+          'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'item': {'@type': 'Place', 'name': x['name'], 'address': {'@type': 'PostalAddress', 'addressLocality': x['name'], 'postalCode': x.get('postcode', ''), 'addressRegion': 'QLD', 'addressCountry': 'AU'}}} for i, x in enumerate(GEO['localities'])]}
+    body = (page_head(lang, path, key, esc(nav_label(key, lang)), esc(desc),
+                      f'<nav class="jump"><a href="#lgas">{esc(L("lga", lang))}</a><a href="#all">{esc(L("localities", lang)).capitalize()}</a>{f"<a href=\"#beyond\">{esc(L("beyond", lang))}</a>" if NEIGHBOURS else ""}</nav>')
+            + f'<section class="wrap article geo-intro">{paras(GEO.get("intro"), lang)}</section>'
+            + f'<section class="wrap block" id="lgas"><div class="grid cards lgas">{lgas}</div></section>'
+            + f'<div class="wrap sec-h" id="all"><h2>{esc(L("localities", lang)).capitalize()}</h2><p class="count"><b data-count>{len(GEO["localities"])}</b> {esc(L("localities", lang))} · {esc(L("sort_hint", lang))}</p></div>'
+            + filter_bar(lang, groups)
+            + f'<section class="wrap tbl-wrap"><table class="geo sortable" data-cards><thead><tr>{th}</tr></thead><tbody>{rows}</tbody></table></section>'
+            + f'<p class="wrap empty" data-empty hidden>{esc(L("no_results", lang))}</p>'
+            + nb
+            + f'<div class="wrap">{sources_block((GEO.get("sources") or []) + ((NEIGHBOURS or {}).get("sources") or []), lang)}<p class="checked">{esc(L("checked", lang))} {esc(GEO.get("checked", TODAY))}</p></div>')
+    page(lang, path, key, title, desc, body, ld)
+
+
+# ---------------------------------------------------------------- suburbs ----
+
+DIRS8 = {'en': ['north', 'north-east', 'east', 'south-east', 'south', 'south-west', 'west', 'north-west'],
+         'pt': ['ao norte', 'a nordeste', 'a leste', 'a sudeste', 'ao sul', 'a sudoeste', 'a oeste', 'a noroeste']}
+
+
+def geo_km(a, b_):
+    import math
+    r = 6371.0
+    p1, p2 = math.radians(a['lat']), math.radians(b_['lat'])
+    dp, dl = p2 - p1, math.radians(b_['lng'] - a['lng'])
+    h = math.sin(dp / 2) ** 2 + math.cos(p1) * math.cos(p2) * math.sin(dl / 2) ** 2
+    return 2 * r * math.asin(math.sqrt(h))
+
+
+def geo_dir(a, b_, lang):
+    """Eight-point direction of b_ seen from a."""
+    import math
+    y = math.sin(math.radians(b_['lng'] - a['lng'])) * math.cos(math.radians(b_['lat']))
+    x = (math.cos(math.radians(a['lat'])) * math.sin(math.radians(b_['lat']))
+         - math.sin(math.radians(a['lat'])) * math.cos(math.radians(b_['lat'])) * math.cos(math.radians(b_['lng'] - a['lng'])))
+    brg = (math.degrees(math.atan2(y, x)) + 360) % 360
+    return DIRS8[lang][int((brg + 22.5) // 45) % 8]
+
+
+def km_txt(d, lang):
+    v = round(d) if d >= 10 else round(d, 1)
+    s = str(v) if lang == 'en' else str(v).replace('.', ',')
+    return f'{s} km'
+
+
+def ordinal(n, lang):
+    if lang == 'pt':
+        return f'{n}ª'
+    suf = 'th' if 10 <= n % 100 <= 20 else {1: 'st', 2: 'nd', 3: 'rd'}.get(n % 10, 'th')
+    return f'{n}{suf}'
+
+
+def lga_of(x):
+    return next((g for g in GEO['lgas'] if g['key'] == x['lga']), None)
+
+
+def cbd_point():
+    return LOC_BY_NAME.get('brisbane cbd') or {'lat': -27.4679, 'lng': 153.0281}
+
+
+def place_locs(p):
+    """Localities a place belongs to, from its free-text suburb field."""
+    out = []
+    for part in (p.get('suburb') or '').split('/'):
+        k = part.strip().lower()
+        k = LOC_ALIAS.get(k, k)
+        if k in LOC_BY_NAME and LOC_BY_NAME[k] not in out:
+            out.append(LOC_BY_NAME[k])
+    return out
+
+
+def suburb_links(p, lang, rel):
+    """The place's suburb text, with each official locality linked to its page."""
+    parts = []
+    for part in (p.get('suburb') or '').split('/'):
+        t = part.strip()
+        k = LOC_ALIAS.get(t.lower(), t.lower())
+        x = LOC_BY_NAME.get(k)
+        parts.append(f'<a href="{rel}{path_suburb(x, lang)}">{esc(t)}</a>' if x else esc(t))
+    return ' / '.join(parts)
+
+
+def kind_word(x, lang):
+    k = x.get('kind', 'suburb')
+    w = {'en': {'suburb': 'a suburb', 'rural': 'a rural locality', 'town': 'a town', 'island': 'an island', 'cbd': 'the city centre'},
+         'pt': {'suburb': 'um bairro', 'rural': 'uma localidade rural', 'town': 'uma cidade', 'island': 'uma ilha', 'cbd': 'o centro da cidade'}}
+    return w[lang].get(k, w[lang]['suburb'])
+
+
+def suburb_lede(x, lang):
+    g = lga_of(x)
+    council = re.sub(r'\s*\(.*?\)', '', T(g['name'], lang)) if g else x['lga']
+    name = x['name']
+    if x.get('kind') == 'cbd':
+        s = ({'en': f'{name} is the city centre of Brisbane, in the {council}. Distances on this site are measured from here.',
+              'pt': f'{name} é o centro da cidade de Brisbane, na {council}. As distâncias deste site são medidas a partir daqui.'})[lang]
+    else:
+        where = ''
+        if x.get('lat'):
+            c = cbd_point()
+            d = geo_km(c, x)
+            where = ({'en': f', about {km_txt(d, lang)} {geo_dir(c, x, lang)} of the Brisbane CBD in a straight line',
+                      'pt': f', a cerca de {km_txt(d, lang)} {geo_dir(c, x, lang)} do centro de Brisbane em linha reta'})[lang]
+        s = ({'en': f'{name} is {kind_word(x, lang)} in the {council}{where}.',
+              'pt': f'{name} é {kind_word(x, lang)} da {council}{where}.'})[lang]
+        if x.get('inner'):
+            s += ({'en': ' It is one of the inner-city suburbs around the CBD.', 'pt': ' É um dos bairros centrais em volta do centro.'})[lang]
+    pop = x.get('population_2021')
+    if pop:
+        same = sorted([y for y in LOCS if y['lga'] == x['lga'] and y.get('population_2021')], key=lambda y: -y['population_2021'])
+        rank = same.index(x) + 1
+        s += ({'en': f' At the 2021 Census it had {fmt_int(pop, lang)} residents, the {ordinal(rank, lang)} most populous of the council\'s {len(same)} localities with a count.',
+               'pt': f' No Censo de 2021 tinha {fmt_int(pop, lang)} moradores, a {ordinal(rank, lang)} localidade mais populosa das {len(same)} da prefeitura com contagem.'})[lang]
+    return s
+
+
+def council_page(g, lang):
+    """One page per council (LGA): profile, all its localities (filterable), places to visit, sources."""
+    path = path_council(g, lang)
+    rel = rel_prefix(path)
+    name = T(g['name'], lang)
+    short = re.sub(r'\s*\(.*?\)', '', name)
+    locs = sorted([x for x in LOCS if x['lga'] == g['key']], key=lambda x: x['name'])
+    info = f'<div><dt>{esc(L("seat", lang))}</dt><dd>{esc(g.get("seat", ""))}</dd></div>'
+    if g.get('population_2021'):
+        info += f'<div><dt>{esc(L("population", lang))}</dt><dd>{fmt_int(g["population_2021"], lang)}</dd></div>'
+    if g.get('area_km2'):
+        info += f'<div><dt>{esc(L("area", lang))}</dt><dd>{str(g["area_km2"]).replace(".", "," if lang == "pt" else ".")} km²</dd></div>'
+    info += f'<div><dt>{esc(L("localities", lang)).capitalize()}</dt><dd>{len(locs)}</dd></div>'
+    if g.get('website'):
+        info += f'<div><dt>{esc(L("website", lang))}</dt><dd><a href="{esc(g["website"])}" rel="noopener" target="_blank">{esc(re.sub(r"^https?://(www\.)?", "", g["website"]).rstrip("/"))} ↗</a></dd></div>'
+    # localities table with its own filters
+    kinds = [k for k in UI['kinds'] if any(x.get('kind') == k for x in locs)]
+    groups = [chips(lang, 'type', [(k, T(UI['kinds'][k], lang)) for k in kinds], L('kind', lang))]
+    rows = ''
+    for x in locs:
+        pop = x.get('population_2021')
+        kd = T(UI['kinds'].get(x.get('kind', 'suburb'), {'en': ''}), lang)
+        rows += (f'<tr class="card" data-type="{esc(x.get("kind", "suburb"))}" data-name="{esc(x["name"].lower())}">'
+                 f'<td data-v="{esc(x["name"])}"><a class="loc" href="{rel}{path_suburb(x, lang)}"><b>{esc(x["name"])}</b></a></td>'
+                 f'<td data-v="{esc(kd)}">{esc(kd)}</td><td data-v="{esc(x.get("postcode", ""))}">{esc(x.get("postcode", ""))}</td>'
+                 f'<td data-v="{pop or 0}">{fmt_int(pop, lang) if pop else ""}</td></tr>')
+    heads = [L('localities', lang).capitalize(), L('kind', lang), L('postcode', lang), L('population', lang)]
+    th = ''.join(f'<th><button type="button" data-sort="{i}"{" data-num=\"1\"" if i == 3 else ""}>{esc(h)}<i aria-hidden="true"></i></button></th>' for i, h in enumerate(heads))
+    loc_block = ('<div data-fscope>'
+                 f'<div class="wrap sec-h" id="localities"><h2>{esc(L("localities", lang)).capitalize()}</h2><p class="count"><b data-count>{len(locs)}</b> {esc(L("localities", lang))} · {esc(L("sort_hint", lang))}</p></div>'
+                 + filter_bar(lang, groups)
+                 + f'<section class="wrap tbl-wrap"><table class="geo sortable"><thead><tr>{th}</tr></thead><tbody data-cards>{rows}</tbody></table></section>'
+                 f'<p class="wrap empty" data-empty hidden>{esc(L("no_results", lang))}</p></div>')
+    # places to visit in this council area
+    here = [q for q in PLACES if q.get('region') == g['key']]
+    here.sort(key=lambda q: (0 if q.get('bucket') else 1, 0 if place_img(q['slug']) else 1, T(q['name'], 'en')))
+    pl = ''
+    if here:
+        more = (f'<p><a class="btn ghost" href="{rel}{ROUTES["visit"][lang]}#{g["key"]}">{esc(L("see_all_places", lang))} ({len(here)}) →</a></p>'
+                if len(here) > 8 else '')
+        pl = (f'<section class="wrap block" id="places"><h2 class="line-h">{esc(L("places_in", lang))} {esc(short)}</h2>'
+              f'<div class="grid cards">{"".join(place_card(q, lang, path) for q in here[:8])}</div>{more}</section>')
+    extra = ''
+    if g['key'] == 'brisbane' and MAYORS and MAYORS.get('mayors'):
+        extra = (f'<section class="facts"><h2>{esc(L("mayors_h", lang))}</h2>'
+                 f'<p><a href="{rel}{ROUTES["people"][lang]}#mayors">{esc(L("mayors_h", lang))}, 1859–: {len(MAYORS["mayors"])} {esc(L("mayor_terms_short", lang))} →</a></p></section>')
+    others = ''.join(f'<a href="{rel}{path_council(o, lang)}">{esc(re.sub(r"\s*\(.*?\)", "", T(o["name"], lang)))}</a>' for o in GEO['lgas'] if o is not g)
+    pts = [x for x in locs if x.get('lat')]
+    clat = round(sum(x['lat'] for x in pts) / len(pts), 4) if pts else None
+    clng = round(sum(x['lng'] for x in pts) / len(pts), 4) if pts else None
+    srcs = [s for s in (GEO.get('sources') or []) if short.split()[-1].lower() in s['t'].lower() or 'quickstats' in s['t'].lower() or 'list of brisbane suburbs' in s['t'].lower()]
+    body = (page_head(lang, path, 'geography', esc(short), esc(T(g.get('desc'), lang)), f'<dl class="ev-info">{info}</dl><nav class="jump"><a href="#localities">{esc(L("localities", lang)).capitalize()}</a>{f"<a href=\"#places\">{esc(L("places_in", lang))} {esc(short)}</a>" if pl else ""}</nav>', short,
+                      f'<p class="kind">{esc(L("lga", lang))} · {esc(L("gb", lang))}</p>')
+            + f'''<div class="wrap detail-grid">
+  <div class="detail-main">
+    {f'<div class="minimap" id="minimap" data-lat="{clat}" data-lng="{clng}" data-name="{esc(short)}"></div>' if clat else ''}
+    {extra}
+    <section class="facts"><h2>{esc(L("other_councils", lang))}</h2><nav class="jump loc-chips">{others}</nav></section>
+    {sources_block(srcs or GEO.get('sources'), lang)}
+    <p class="checked">{esc(L('checked', lang))} {esc(GEO.get('checked', TODAY))}</p>
+  </div>
+  <aside class="detail-side">{widgets(lang, path)}</aside>
+</div>''' + loc_block + pl)
+    ld = {'@context': 'https://schema.org', '@type': 'AdministrativeArea', 'name': T(g['name'], 'en'), 'url': BASE + path,
+          'description': T(g.get('desc'), 'en'), 'containedInPlace': {'@type': 'State', 'name': 'Queensland'}}
+    title = ({'en': f'{short}: council area, suburbs and places to visit', 'pt': f'{short}: prefeitura, bairros e lugares para visitar'})[lang]
+    page(lang, path, 'geography', title + ' · ' + T(UI['site'], lang), T(g.get('desc'), lang), body, ld, LEAFLET if clat else '')
+
+
+def suburb_page(x, lang):
+    path = path_suburb(x, lang)
+    rel = rel_prefix(path)
+    name = x['name']
+    g = lga_of(x)
+    council = T(g['name'], lang) if g else x['lga']
+    kind = T(UI['kinds'].get(x.get('kind', 'suburb'), {'en': ''}), lang)
+    lede = suburb_lede(x, lang)
+    info = f'<div><dt>{esc(L("lga", lang))}</dt><dd><a href="{rel}{path_council(g, lang) if g else ROUTES["geography"][lang]}">{esc(council)}</a></dd></div>'
+    info += f'<div><dt>{esc(L("kind", lang))}</dt><dd>{esc(kind)}</dd></div>'
+    if x.get('postcode'):
+        info += f'<div><dt>{esc(L("postcode", lang))}</dt><dd>{esc(x["postcode"])}</dd></div>'
+    if x.get('population_2021'):
+        info += f'<div><dt>{esc(L("population", lang))}</dt><dd>{fmt_int(x["population_2021"], lang)}</dd></div>'
+    # places to visit here, or the nearest ones
+    here = [q for q in PLACES if x in place_locs(q)]
+    if here:
+        places_h = f'{L("places_in", lang)} {name}'
+        places = here
+    else:
+        places_h = L('nearest_places', lang)
+        places = sorted([q for q in PLACES if 'lat' in q], key=lambda q: geo_km(x, q))[:4] if x.get('lat') else []
+    places_html = ''.join(place_card(q, lang, path) for q in places)
+    events_here = [e for e in EVENTS if e.get('venue_slug') in {q['slug'] for q in here}]
+    ev_html = ''.join(f'<li><a href="{rel}{path_event(e, lang)}"><b>{esc(T(e["name"], lang))}</b><small>{esc(T(e.get("when"), lang))}</small></a></li>' for e in events_here)
+    # neighbouring localities and the same postcode
+    near = sorted([y for y in LOCS if y is not x and y.get('lat')], key=lambda y: geo_km(x, y))[:10] if x.get('lat') else []
+    near_html = ''.join(f'<a href="{rel}{path_suburb(y, lang)}">{esc(y["name"])} <small>{km_txt(geo_km(x, y), lang)}</small></a>' for y in near)
+    same_pc = [y for y in LOCS if y is not x and x.get('postcode') and y.get('postcode') == x.get('postcode')]
+    pc_html = ''.join(f'<a href="{rel}{path_suburb(y, lang)}">{esc(y["name"])}</a>' for y in same_pc)
+    council_html = (f'<section class="facts"><h2>{esc(L("about_council", lang))}: <a href="{rel}{path_council(g, lang)}">{esc(council)}</a></h2><p>{T(g.get("desc"), lang)}</p>'
+                    f'<p class="where">{esc(L("seat", lang))}: {esc(g.get("seat", ""))}{(" · " + esc(L("population", lang)) + ": " + fmt_int(g["population_2021"], lang)) if g.get("population_2021") else ""}</p></section>') if g else ''
+    note = f'<p class="note">{esc(L("suburb_note", lang))}</p>'
+    her = heritage_in(x)
+    her_html = ''
+    if her:
+        lis = ''.join(f'<li>{heritage_name_html(h, lang, rel)}{f"<small>{esc(h.get('address', ''))}</small>" if h.get("address") else ""}</li>' for h in sorted(her, key=lambda h: h['name']))
+        her_html = (f'<section class="facts her-list"><h2>{esc(L("h_here", lang))} ({len(her)})</h2><ul class="ev-list">{lis}</ul>'
+                    f'<p><a href="{rel}{ROUTES["heritage"][lang]}">{esc(nav_label("heritage", lang))} →</a></p></section>')
+    tx = SUBTXT.get(x['slug'])
+    about_html, srcs, checked = '', list(GEO.get('sources') or []), GEO.get('checked', TODAY)
+    if tx:
+        kf = ''.join(f'<li>{esc(T(k, lang))}</li>' for k in tx.get('known_for', []))
+        about_html = (f'<section class="body sub-about">{paras(tx.get("intro"), lang)}</section>'
+                      + (f'<section class="facts"><h2>{esc(L("known_for", lang))}</h2><ul>{kf}</ul></section>' if kf else '')
+                      + (f'<aside class="dyk-one"><h2>{esc(L("name_origin", lang))}</h2><p>{esc(T(tx["name_origin"], lang))}</p></aside>' if tx.get('name_origin') else ''))
+        srcs = list(tx.get('sources') or []) + srcs
+        checked = tx.get('checked', checked)
+    if her:
+        srcs += [s for s in (HERITAGE.get('sources') or [])[:1] if s not in srcs]
+    osm = f'https://www.openstreetmap.org/?mlat={x["lat"]}&mlon={x["lng"]}#map=14/{x["lat"]}/{x["lng"]}' if x.get('lat') else ''
+    kicker = f'<p class="kind">{esc(kind)} · {esc(council)}</p>'
+    body = (page_head(lang, path, 'geography', esc(name), esc(lede), f'<dl class="ev-info">{info}</dl>', name, kicker)
+            + f'''<div class="wrap detail-grid">
+  <div class="detail-main">
+    {figure(SUB_IMAGES.get(x['slug']), name, rel, lang, 'fig hero-fig', True)}
+    {about_html}
+    {f'<div class="minimap" id="minimap" data-lat="{x["lat"]}" data-lng="{x["lng"]}" data-name="{esc(name)}"></div>' if x.get('lat') else ''}
+    {f'<p class="where"><a href="{osm}" rel="noopener" target="_blank">{esc(L("on_map", lang))} (OpenStreetMap) ↗</a></p>' if osm else ''}
+    {f'<section class="facts"><h2>{esc(L("events_here", lang))}</h2><ul class="ev-list">{ev_html}</ul></section>' if ev_html else ''}
+    {her_html}
+    {f'<section class="facts"><h2>{esc(L("nearby_localities", lang))}</h2><nav class="jump loc-chips">{near_html}</nav></section>' if near_html else ''}
+    {f'<section class="facts"><h2>{esc(L("same_postcode", lang))} {esc(x.get("postcode", ""))}</h2><nav class="jump loc-chips">{pc_html}</nav></section>' if pc_html else ''}
+    {council_html}
+    {note}
+    {sources_block(srcs, lang)}
+    <p class="checked">{esc(L('checked', lang))} {esc(checked)}</p>
+  </div>
+  <aside class="detail-side">{widgets(lang, path)}</aside>
+</div>
+{f'<section class="wrap block"><h2 class="line-h">{esc(places_h)}</h2><div class="grid cards">{places_html}</div></section>' if places_html else ''}''')
+    ld = {'@context': 'https://schema.org', '@type': 'Place', 'name': name, 'url': BASE + path, 'description': lede,
+          'address': {'@type': 'PostalAddress', 'addressLocality': name, 'postalCode': x.get('postcode', ''), 'addressRegion': 'QLD', 'addressCountry': 'AU'},
+          'containedInPlace': {'@type': 'AdministrativeArea', 'name': T(g['name'], 'en') if g else x['lga']}}
+    if x.get('lat'):
+        ld['geo'] = {'@type': 'GeoCoordinates', 'latitude': x['lat'], 'longitude': x['lng']}
+    place_ = 'Brisbane' if x['lga'] == 'brisbane' else re.sub(r'\s*\(.*?\)', '', T(g['name'], 'en')) if g else x['lga']
+    title = ({'en': f'{name}, {place_}: {kind.lower()} guide', 'pt': f'{name}, {place_}: guia do {kind.lower()}' if x.get('kind', 'suburb') == 'suburb' else f'{name}, {place_}: {kind.lower()}'})[lang]
+    sim = SUB_IMAGES.get(x['slug'])
+    page(lang, path, 'geography', title + ' · ' + T(UI['site'], lang), lede, body, ld, LEAFLET if x.get('lat') else '', (BASE + sim['src']) if sim else None)
+
+
+def beyond_page(n, lang):
+    path = path_beyond(n, lang)
+    rel = rel_prefix(path)
+    name = n['name']
+    desc = T(n.get('desc'), lang)
+    lede = short_text(n.get('desc'), lang, 260)
+    kind = T(UI['nb_kinds'].get(n.get('kind', 'city'), {'en': n.get('kind', '')}), lang)
+    info = f'<div><dt>{esc(L("lga", lang))}</dt><dd>{esc(n.get("lga", ""))}</dd></div>'
+    if n.get('population'):
+        info += f'<div><dt>{esc(L("population", lang).split("(")[0].strip())}</dt><dd>{fmt_int(int(n["population"]), lang)}{(" (" + str(n["population_year"]) + ")") if n.get("population_year") else ""}</dd></div>'
+    if n.get('distance_km'):
+        info += f'<div><dt>{esc(L("distance", lang))}</dt><dd>{n["distance_km"]} km {esc(T(n.get("direction"), lang))}</dd></div>'
+    others = ''.join(f'<article class="card nb"><a href="{rel}{path_beyond(o, lang)}"><div class="card-body"><div class="card-top"><span class="typ">{esc(o.get("lga", ""))}</span><span class="yr">{o.get("distance_km", "")} km</span></div>'
+                     f'<h3>{esc(o["name"])}</h3><p class="sum">{esc(short_text(o.get("desc"), lang))}</p></div></a></article>' for o in NBS if o is not n)
+    near = sorted([q for q in PLACES if 'lat' in q], key=lambda q: geo_km(n, q))[:4] if n.get('lat') else []
+    kicker = f'<p class="kind">{esc(L("beyond", lang))} · {esc(kind)}</p>'
+    body = (page_head(lang, path, 'geography', esc(name), esc(lede), f'<dl class="ev-info">{info}</dl>', name, kicker)
+            + f'''<div class="wrap detail-grid">
+  <div class="detail-main">
+    {figure(SUB_IMAGES.get(n['slug']), name, rel_prefix(path), lang, 'fig hero-fig', True)}
+    <p class="note">{esc(L("beyond_note", lang))}</p>
+    <section class="body"><p>{desc}</p></section>
+    {f'<div class="minimap" id="minimap" data-lat="{n["lat"]}" data-lng="{n["lng"]}" data-name="{esc(name)}"></div>' if n.get('lat') else ''}
+    {sources_block((n.get('sources') or []) + (NEIGHBOURS.get('sources') or []), lang)}
+    <p class="checked">{esc(L('checked', lang))} {esc(NEIGHBOURS.get('checked', TODAY))}</p>
+  </div>
+  <aside class="detail-side">{widgets(lang, path)}</aside>
+</div>
+<section class="wrap block"><h2 class="line-h">{esc(L("other_neighbours", lang))}</h2><div class="grid cards beyond-cards">{others}</div></section>
+{f'<section class="wrap block"><h2 class="line-h">{esc(L("closest_in_gb", lang))}</h2><div class="grid cards">{"".join(place_card(q, lang, path) for q in near)}</div></section>' if near else ''}''')
+    ld = {'@context': 'https://schema.org', '@type': 'AdministrativeArea', 'name': n.get('lga') or name, 'alternateName': name, 'url': BASE + path, 'description': lede}
+    if n.get('lat'):
+        ld['geo'] = {'@type': 'GeoCoordinates', 'latitude': n['lat'], 'longitude': n['lng']}
+    title = ({'en': f'{name}: near Brisbane, outside Greater Brisbane', 'pt': f'{name}: perto de Brisbane, fora da Grande Brisbane'})[lang]
+    page(lang, path, 'geography', title + ' · ' + T(UI['site'], lang), lede, body, ld, LEAFLET if n.get('lat') else '')
+
+
+def animal_card(a, lang, rel):
+    im = media_img(a.get('image'))
+    nm = T(a['name'], lang)
+    return (f'<article class="card animal"><a href="{rel}{path_animal(a, lang)}">{card_media(im, nm, rel)}<div class="card-body">'
+            f'<h3>{esc(nm)}</h3><p class="sci"><i>{esc(a.get("sci", ""))}</i></p><p class="sum">{esc(short_text(a.get("text"), lang))}</p></div></a></article>')
+
+
+def animal_page(a, lang):
+    path = path_animal(a, lang)
+    rel = rel_prefix(path)
+    nm = T(a['name'], lang)
+    kind = a.get('_kind', 'wildlife')
+    data = BIO[kind]
+    g = next(x for x in data['groups'] if x['id'] == a['group'])
+    gname = T(g['name'], lang)
+    im = media_img(a.get('image'))
+    lede = short_text(a.get('text'), lang, 260)
+    info = f'<div><dt>{esc(L("group", lang))}</dt><dd><a href="{rel}{ROUTES[kind][lang]}#{g["id"]}">{esc(gname)}</a></dd></div>'
+    if a.get('sci'):
+        info += f'<div><dt>{esc(L("sci_name", lang))}</dt><dd><i>{esc(a["sci"])}</i></dd></div>'
+    where = f'<section class="facts"><h2>{esc(L("where", lang))}</h2><p>{esc(T(a.get("where"), lang))}</p></section>' if a.get('where') else ''
+    same = [x for x in g['animals'] if x is not a]
+    i = g['animals'].index(a)
+    related = ''.join(animal_card(x, lang, rel) for x in (same[i:] + same[:i])[:4])
+    kicker = f'<p class="kind">{esc(gname)}</p>'
+    body = (page_head(lang, path, kind, esc(nm), esc(lede), f'<dl class="ev-info">{info}</dl>', nm, kicker)
+            + f'''<div class="wrap detail-grid">
+  <div class="detail-main">
+    {figure(im, nm, rel, lang, 'fig hero-fig', True)}
+    <section class="body">{paras(a.get('text'), lang)}</section>
+    {where}
+    {sources_block(a.get('sources'), lang)}
+    <p class="checked">{esc(L('checked', lang))} {esc(data.get('checked', TODAY))}</p>
+  </div>
+  <aside class="detail-side">{widgets(lang, path)}</aside>
+</div>
+{f'<section class="wrap block"><h2 class="line-h">{esc(L("more_in", lang))} {esc(gname)}</h2><div class="grid cards animals">{related}</div></section>' if related else ''}''')
+    ld = {'@context': 'https://schema.org', '@type': 'Article', 'headline': nm, 'description': lede, 'url': BASE + path, 'inLanguage': HTML_LANG[lang],
+          'about': {'@type': 'Taxon', 'name': a.get('sci') or nm, 'alternateName': nm}}
+    if im:
+        ld['image'] = BASE + im['src']
+    page(lang, path, kind, nm + ' · ' + T(UI['site'], lang), lede, body, ld, '', (BASE + im['src']) if im else None)
+
+
+def wildlife_page(lang, key='wildlife'):
+    data = BIO[key]
+    path = ROUTES[key][lang]
+    rel = rel_prefix(path)
+    title, desc = page_title(key, lang), T(UI['section_lede'][key], lang)
+    secs, toc = [], []
+    for g in data['groups']:
+        toc.append((g['id'], esc(T(g['name'], lang)), ''))
+        cards = ''
+        for a in g['animals']:
+            cards += animal_card(a, lang, rel)
+        secs.append(f'<section class="art-sec" id="{g["id"]}"><h2>{esc(T(g["name"], lang))}</h2>{paras(g.get("intro"), lang)}<div class="grid cards animals">{cards}</div></section>')
+    main = paras(data.get('intro'), lang) + ''.join(secs) + sources_block(data.get('sources'), lang)
+    ld = {'@context': 'https://schema.org', '@type': 'Article', 'headline': title, 'url': BASE + path, 'about': {'@type': 'City', 'name': 'Brisbane'}, 'inLanguage': HTML_LANG[lang]}
+    page(lang, path, key, title, desc, page_head(lang, path, key, esc(nav_label(key, lang)), esc(desc)) + doc_layout(lang, path, toc, main).replace('class="doc"', 'class="doc doc-wide"', 1), ld)
+
+
+# ---------------------------------------------------------------- people -----
+
+def person_years(x, lang):
+    if x.get('born') and x.get('died'):
+        return f"{x['born']}–{x['died']}"
+    if x.get('born'):
+        return ('b. ' if lang == 'en' else 'n. ') + str(x['born'])
+    if x.get('died'):
+        return ('d. ' if lang == 'en' else 'm. ') + str(x['died'])
+    return ''
+
+
+def people_sorted():
+    order = list(UI['people_cats'].keys())
+    return sorted(PEOPLE, key=lambda x: (order.index(x['cat']) if x['cat'] in order else 99, x['name']))
+
+
+def person_card(x, lang):
+    cat = T(UI['people_cats'].get(x['cat'], {'en': x['cat']}), lang)
+    have = {l['u'] for l in x.get('links', [])}
+    allk = list(x.get('links', [])) + [s for s in SOCIAL.get(x['slug'], []) if s['u'] not in have]
+    links = ''.join(f'<a href="{esc(l["u"])}" rel="noopener nofollow me" target="_blank">{esc(l["t"])} ↗</a>' for l in allk)
+    search = ' '.join([x['name'], T(x.get('role'), lang), T(x.get('tie'), lang), cat]).lower()
+    yv = x.get('born') or x.get('died') or 0
+    sid = esc(x['slug'])
+    return (f'<tbody class="card person" id="{sid}" data-type="{esc(x["cat"])}" data-name="{esc(search)}">'
+            f'<tr class="p-row"><td data-v="{esc(x["name"])}"><button type="button" class="p-name" aria-expanded="false" aria-controls="d-{sid}">{esc(x["name"])}</button></td>'
+            f'<td class="p-role" data-v="{esc(T(x.get("role"), lang))}">{esc(T(x.get("role"), lang))}</td>'
+            f'<td class="p-cat" data-v="{esc(cat)}"><span>{esc(cat)}</span></td>'
+            f'<td class="p-yr" data-v="{yv}">{esc(person_years(x, lang))}</td><td class="p-tog" aria-hidden="true"></td></tr>'
+            f'<tr class="p-detail" id="d-{sid}" hidden><td colspan="5"><div class="p-more">'
+            f'<p class="sum">{esc(T(x.get("desc"), lang))}</p>'
+            + (f'<p class="tie"><b>{esc(L("tie_label", lang))}:</b> {esc(T(x.get("tie"), lang))}</p>' if x.get('tie') else '')
+            + (f'<p class="plinks">{links}</p>' if links else '')
+            + f'{sources_block(x.get("sources"), lang)}</div></td></tr></tbody>')
+
+def mayors_block(lang):
+    """Chronological table of every Mayor and Lord Mayor of Brisbane (tools/data/mayors.json)."""
+    if not MAYORS or not MAYORS.get('mayors'):
+        return ''
+    slugs = {x['slug'] for x in PEOPLE}
+    rows = ''
+    for m in MAYORS['mayors']:
+        yrs = f"{m['from']}–{m['to']}" if m.get('to') and m['to'] != m['from'] else (f"{m['from']}–" if m.get('to') is None else str(m['from']))
+        if m.get('slug') in slugs:
+            nm = f'<a href="#{esc(m["slug"])}">{esc(m["name"])}</a>'
+        elif m.get('wiki'):
+            nm = f'<a href="{esc(m["wiki"])}" rel="noopener nofollow" target="_blank">{esc(m["name"])} ↗</a>'
+        else:
+            nm = esc(m['name'])
+        title = T(UI['mayor_titles'].get(m.get('title', 'mayor'), {'en': ''}), lang)
+        note = T(m.get('note'), lang) if m.get('note') else ''
+        rows += (f'<tr class="card" data-title="{esc(m.get("title", "mayor"))}" data-party="{esc(m.get("party", "") or "none")}" data-name="{esc(m["name"].lower())}"><td data-v="{m["from"]:04d}">{esc(yrs)}</td><td data-v="{esc(m["name"])}">{nm}</td>'
+                 f'<td data-v="{esc(title)}">{esc(title)}</td><td data-v="{esc(m.get("party", ""))}">{esc(m.get("party", ""))}</td><td>{esc(note)}</td></tr>')
+    heads = [L('mayor_years', lang), L('mayor_name', lang), L('mayor_title', lang), L('mayor_party', lang)]
+    th = ''.join(f'<th><button type="button" data-sort="{i}">{esc(h)}<i aria-hidden="true"></i></button></th>' for i, h in enumerate(heads)) + f'<th>{esc(L("mayor_note", lang))}</th>'
+    parties = sorted({m['party'] for m in MAYORS['mayors'] if m.get('party')})
+    groups = [chips(lang, 'title', [(k, T(UI['mayor_titles'][k], lang)) for k in ('mayor', 'lord_mayor') if any(m.get('title') == k for m in MAYORS['mayors'])], L('mayor_title', lang))]
+    if parties:
+        groups.append(chips(lang, 'party', [(p_, p_) for p_ in parties], L('mayor_party', lang)))
+    return (f'<div data-fscope><section class="wrap block mayors" id="mayors"><h2 class="line-h">{esc(L("mayors_h", lang))}</h2>'
+            f'{paras(MAYORS.get("intro"), lang)}<p class="count"><b data-count>{len(MAYORS["mayors"])}</b> {esc(L("mayor_terms", lang))}</p></section>'
+            + filter_bar(lang, groups)
+            + f'<section class="wrap block mayors"><div class="tbl-wrap"><table class="geo sortable mayors-t"><thead><tr>{th}</tr></thead><tbody data-cards>{rows}</tbody></table></div>'
+            f'<p class="empty" data-empty hidden>{esc(L("no_results", lang))}</p>'
+            f'{sources_block(MAYORS.get("sources"), lang)}<p class="checked">{esc(L("checked", lang))} {esc(MAYORS.get("checked", TODAY))}</p></section></div>')
+
+
+def people_page(lang):
+    key = 'people'
+    path = ROUTES[key][lang]
+    title, desc = page_title(key, lang), T(UI['section_lede'][key], lang)
+    ppl = people_sorted()
+    cats = [c for c in UI['people_cats'] if any(x['cat'] == c for x in ppl)]
+    groups = [chips(lang, 'type', [(c, T(UI['people_cats'][c], lang)) for c in cats], L('kind', lang))]
+    cards = ''.join(person_card(x, lang) for x in ppl)
+    stats = (f'<p class="stats"><span><b>{len(ppl)}</b>{esc(L("people_n", lang))}</span>'
+             f'<span><b>{len(cats)}</b>{esc(L("people_cats_n", lang))}</span></p>')
+    ld = {'@context': 'https://schema.org', '@type': 'ItemList', 'name': title, 'url': BASE + path, 'numberOfItems': len(ppl),
+          'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'item': {'@type': 'Person', 'name': x['name'], 'description': T(x.get('role'), 'en'),
+                                **({'sameAs': [l['u'] for l in x.get('links', []) if 'wikipedia.org' in l['u']]} if any('wikipedia.org' in l['u'] for l in x.get('links', [])) else {})}}
+                              for i, x in enumerate(ppl)]}
+    jump = (f'<nav class="jump"><a href="#all">{esc(L("people_all", lang))}</a><a href="#mayors">{esc(L("mayors_h", lang))}</a></nav>'
+            if MAYORS and MAYORS.get('mayors') else '')
+    body = (page_head(lang, path, key, esc(nav_label(key, lang)), esc(desc), stats + jump)
+            + (f'<section class="wrap article people-rules"><h2>{esc(L("people_rules_h", lang))}</h2><p>{esc(L("people_rules_p", lang))}</p><ul>'
+               + ''.join(f'<li>{esc(T(r, lang))}</li>' for r in UI['people_rules'])
+               + f'</ul><p class="note">{esc(L("people_note", lang))}</p></section>')
+            + '<div data-fscope>'
+            + f'<div class="wrap sec-h" id="all"><h2>{esc(L("people_all", lang))}</h2><p class="count"><b data-count>{len(ppl)}</b> {esc(L("people_n", lang))}</p></div>'
+            + filter_bar(lang, groups)
+            + (f'<section class="wrap tbl-wrap"><table class="people-t sortable multi" data-cards><thead><tr>'
+               + ''.join(f'<th><button type="button" data-sort="{i}"{" data-num=\"1\"" if i == 3 else ""}>{esc(h)}<i aria-hidden="true"></i></button></th>'
+                         for i, h in enumerate([L('mayor_name', lang), L('p_role', lang), L('kind', lang), L('mayor_years', lang)]))
+               + f'<th><span class="vh">{esc(L("p_more", lang))}</span></th></tr></thead>{cards}</table></section>')
+            + f'<p class="wrap empty" data-empty hidden>{esc(L("no_results", lang))}</p></div>'
+            + mayors_block(lang))
+    page(lang, path, key, title, desc, body, ld)
+
+
+def edu_items():
+    return [(g, x) for g in (EDU or {}).get('groups', []) for x in g.get('items', [])]
+
+
+def education_page(lang):
+    """Universities, TAFE, English colleges and schools: one filterable, sortable table per group."""
+    key = 'education'
+    path = ROUTES[key][lang]
+    rel = rel_prefix(path)
+    title, desc = page_title(key, lang), T(UI['section_lede'][key], lang)
+    ET, EL, EG = UI['edu_types'], UI['edu_levels'], UI['edu_gender']
+    secs, toc, total = '', '', 0
+    for g in EDU['groups']:
+        items = sorted(g.get('items', []), key=lambda x: x['name'])
+        if not items:
+            continue
+        total += len(items)
+        toc += f'<a href="#{g["id"]}">{esc(T(g["name"], lang))}</a>'
+        rows = ''
+        for x in items:
+            sector = T(ET.get(x.get('type'), {'en': x.get('type', '')}), lang)
+            extra = ' · '.join(T(d[k], lang) for d, k in ((EL, x.get('level')), (EG, x.get('gender'))) if k and k in d)
+            _k = x.get('suburb', '').lower()
+            loc = LOC_BY_NAME.get(LOC_ALIAS.get(_k, _k))
+            sub = (f'<a href="{rel}{path_suburb(loc, lang)}">{esc(x.get("suburb", ""))}</a>' if loc else esc(x.get('suburb', '')))
+            if x.get('campuses'):
+                sub += f'<small>+ {esc(", ".join(c for c in x["campuses"] if c != x.get("suburb")))}</small>'
+            nm = (f'<a href="{esc(x["website"])}" rel="noopener nofollow" target="_blank"><b>{esc(x["name"])}</b> ↗</a>' if x.get('website') else f'<b>{esc(x["name"])}</b>')
+            rows += (f'<tr class="card" id="{esc(x["slug"])}" data-type="{esc(x.get("type", ""))}" data-level="{esc(x.get("level", ""))}" data-region="{esc(x.get("region", "brisbane"))}"'
+                     f' data-name="{esc((x["name"] + " " + x.get("suburb", "") + " " + " ".join(x.get("campuses", []))).lower())}">'
+                     f'<td data-v="{esc(x["name"])}">{nm}<small>{esc(T(x.get("summary"), lang))}</small></td>'
+                     f'<td data-v="{esc(sector)}">{esc(sector)}{f"<small>{esc(extra)}</small>" if extra else ""}</td>'
+                     f'<td data-v="{esc(x.get("suburb", ""))}">{sub}</td>'
+                     f'<td data-v="{x.get("founded") or 0}">{x.get("founded") or ""}</td></tr>')
+        groups = []
+        types = [t for t in ET if any(x.get('type') == t for x in items)]
+        if len(types) > 1:
+            groups.append(chips(lang, 'type', [(t, T(ET[t], lang)) for t in types], L('edu_sector', lang)))
+        levels = [t for t in EL if any(x.get('level') == t for x in items)]
+        if len(levels) > 1:
+            groups.append(chips(lang, 'level', [(t, T(EL[t], lang)) for t in levels], L('edu_level', lang)))
+        regions = [r for r in UI['regions'] if any(x.get('region') == r for x in items)]
+        if len(regions) > 1:
+            groups.append(chips(lang, 'region', [(r, T(UI['regions'][r], lang)) for r in regions], L('region', lang)))
+        heads = [L('mayor_name', lang), L('edu_sector', lang), L('edu_where', lang), L('edu_founded', lang)]
+        th = ''.join(f'<th><button type="button" data-sort="{i}"{" data-num=\"1\"" if i == 3 else ""}>{esc(h)}<i aria-hidden="true"></i></button></th>' for i, h in enumerate(heads))
+        secs += ('<div data-fscope>'
+                 f'<div class="wrap sec-h" id="{g["id"]}"><h2>{esc(T(g["name"], lang))}</h2>{paras(g.get("intro"), lang)}'
+                 f'<p class="count"><b data-count>{len(items)}</b> {esc(L("edu_items", lang))} · {esc(L("sort_hint", lang))}</p></div>'
+                 + (filter_bar(lang, groups) if len(items) > 8 else '')
+                 + f'<section class="wrap tbl-wrap"><table class="geo edu-t sortable"><thead><tr>{th}</tr></thead><tbody data-cards>{rows}</tbody></table></section>'
+                 f'<p class="wrap empty" data-empty hidden>{esc(L("no_results", lang))}</p></div>')
+    stats = f'<p class="stats"><span><b>{total}</b>{esc(L("edu_items", lang))}</span></p>'
+    body = (page_head(lang, path, key, esc(nav_label(key, lang)), esc(desc), stats + f'<nav class="jump">{toc}</nav>')
+            + f'<section class="wrap article">{paras(EDU.get("intro"), lang)}</section>'
+            + secs
+            + f'<section class="wrap article">{sources_block(EDU.get("sources"), lang)}<p class="checked">{esc(L("checked", lang))} {esc(EDU.get("checked", TODAY))}</p></section>')
+    ld = {'@context': 'https://schema.org', '@type': 'ItemList', 'name': title, 'url': BASE + path, 'numberOfItems': total,
+          'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'item': {'@type': 'EducationalOrganization', 'name': x['name'],
+                               **({'url': x['website']} if x.get('website') else {})}} for i, (g, x) in enumerate(edu_items())]}
+    page(lang, path, key, title, desc, body, ld)
+
+
+QHR_URL = 'https://apps.des.qld.gov.au/heritage-register/detail/?id='
+
+
+def site_place_for(name, wiki=None):
+    """A place on this site that matches a listed name or Wikipedia article, if any."""
+    if wiki:
+        w = wiki.split('#')[0].rstrip('/').lower()
+        for q in PLACES:
+            if any(s.get('u', '').split('#')[0].rstrip('/').lower() == w for s in q.get('sources', [])):
+                return q
+    n = re.sub(r'[^a-z0-9]+', ' ', name.lower()).strip()
+    for q in PLACES:
+        if re.sub(r'[^a-z0-9]+', ' ', T(q['name'], 'en').lower()).strip() == n:
+            return q
+    return None
+
+
+def heritage_name_html(h, lang, rel):
+    q = site_place_for(h['name'], h.get('wiki'))
+    if q:
+        return f'<a href="{rel}{path_place(q, lang)}"><b>{esc(h["name"])}</b></a>'
+    if h.get('wiki'):
+        return f'<a href="{esc(h["wiki"])}" rel="noopener nofollow" target="_blank"><b>{esc(h["name"])}</b> ↗</a>'
+    return f'<b>{esc(h["name"])}</b>'
+
+
+def heritage_in(x):
+    k = x['name'].lower()
+    return [h for h in (HERITAGE or {}).get('items', []) if LOC_ALIAS.get(h.get('suburb', '').lower(), h.get('suburb', '').lower()) == k]
+
+
+def facts_link(lang, path):
+    if not available('facts'):
+        return ''
+    return f'<p class="dyk-more"><a class="btn" href="{rel_prefix(path)}{ROUTES["facts"][lang]}">{esc(L("more_facts", lang))} →</a></p>'
+
+
+def facts_page(lang):
+    key = 'facts'
+    path = ROUTES[key][lang]
+    rel = rel_prefix(path)
+    title, desc = page_title(key, lang), T(FACTS.get('lede'), lang)
+    secs, toc, srcs, n = [], [], [], 0
+    for g in FACTS['groups']:
+        toc.append((g['id'], esc(T(g['h'], lang)), ''))
+        lis = ''
+        for f in g['items']:
+            n += 1
+            srcs += f.get('sources') or []
+            more = ''
+            lk = f.get('link')
+            if lk and lk.get('route') in ROUTES and available(lk['route']):
+                more = f'<a class="fact-more" href="{rel}{ROUTES[lk["route"]][lang]}{("#" + lk["hash"]) if lk.get("hash") else ""}">{esc(nav_label(lk["route"], lang))} →</a>'
+            elif lk and lk.get('place') in PLACE_BY_SLUG:
+                pl = PLACE_BY_SLUG[lk['place']]
+                more = f'<a class="fact-more" href="{rel}{path_place(pl, lang)}">{esc(T(pl["name"], lang))} →</a>'
+            lis += (f'<li class="fact" id="{f["id"]}"><span class="fact-n">{n:02d}</span><div><h3>{esc(T(f["title"], lang))}</h3>'
+                    f'{paras(f["text"], lang)}{more}</div></li>')
+        secs.append(f'<section class="art-sec" id="{g["id"]}"><h2>{esc(T(g["h"], lang))}</h2><ol class="fact-list">{lis}</ol></section>')
+    intro = f'<div class="post-intro">{paras(FACTS.get("intro"), lang)}</div>' if FACTS.get('intro') else ''
+    main = intro + ''.join(secs) + sources_block(srcs + (FACTS.get('sources') or []), lang) + f'<p class="checked">{esc(L("checked", lang))} {esc(FACTS.get("checked", TODAY))}</p>'
+    stats = f'<p class="count"><b>{n}</b> {esc(L("facts_n", lang))}</p>'
+    ld = {'@context': 'https://schema.org', '@type': 'Article', 'headline': title, 'description': desc, 'url': BASE + path,
+          'about': {'@type': 'City', 'name': 'Brisbane'}, 'inLanguage': HTML_LANG[lang]}
+    page(lang, path, key, title, desc, page_head(lang, path, key, esc(T(FACTS['title'], lang)), esc(desc), stats) + doc_layout(lang, path, toc, main), ld)
+
+
+def heritage_page(lang):
+    key = 'heritage'
+    path = ROUTES[key][lang]
+    rel = rel_prefix(path)
+    title, desc = page_title(key, lang), T(UI['section_lede'][key], lang)
+    items = HERITAGE['items']
+    lg_names = {g['key']: re.sub(r'\s*\(.*?\)', '', T(g['name'], lang)) for g in GEO['lgas']}
+    rows = ''
+    for h in items:
+        _k = h.get('suburb', '').lower()
+        loc = LOC_BY_NAME.get(LOC_ALIAS.get(_k, _k))
+        sub = f'<a href="{rel}{path_suburb(loc, lang)}">{esc(h.get("suburb", ""))}</a>' if loc else esc(h.get('suburb', ''))
+        reg = f'<a href="{QHR_URL}{esc(h["id"])}" rel="noopener nofollow" target="_blank">{esc(h["id"])} ↗</a>'
+        rows += (f'<tr class="card" data-region="{esc(h.get("lga", ""))}" data-type="{esc(h.get("kind", ""))}" data-name="{esc((h["name"] + " " + h.get("suburb", "") + " " + h.get("address", "")).lower())}">'
+                 f'<td data-v="{esc(h["name"])}">{heritage_name_html(h, lang, rel)}<small>{esc(h.get("address", ""))}</small></td>'
+                 f'<td data-v="{esc(h.get("suburb", ""))}">{sub}<small>{esc(lg_names.get(h.get("lga"), ""))}</small></td>'
+                 f'<td data-v="{h.get("listed") or 0}">{h.get("listed") or ""}</td><td>{reg}</td></tr>')
+    groups = [chips(lang, 'region', [(g['key'], lg_names[g['key']]) for g in GEO['lgas'] if any(h.get('lga') == g['key'] for h in items)], L('lga', lang))]
+    kinds = sorted({h['kind'] for h in items if h.get('kind')})
+    if 1 < len(kinds) <= 14:
+        groups.append(chips(lang, 'type', [(k, k) for k in kinds], L('kind', lang)))
+    heads = [L('mayor_name', lang), L('edu_where', lang), L('h_listed', lang)]
+    th = ''.join(f'<th><button type="button" data-sort="{i}"{" data-num=\"1\"" if i == 2 else ""}>{esc(h_)}<i aria-hidden="true"></i></button></th>' for i, h_ in enumerate(heads)) + f'<th>{esc(L("h_register", lang))}</th>'
+    per = {g['key']: sum(1 for h in items if h.get('lga') == g['key']) for g in GEO['lgas']}
+    stats = (f'<p class="stats"><span><b>{fmt_int(len(items), lang)}</b>{esc(L("h_items", lang))}</span>'
+             f'<span><b>{len({h.get("suburb") for h in items})}</b>{esc(L("localities", lang))}</span>'
+             f'<span><b>{fmt_int(per.get("brisbane", 0), lang)}</b>{esc(lg_names.get("brisbane", ""))}</span></p>')
+    body = (page_head(lang, path, key, esc(nav_label(key, lang)), esc(desc), stats)
+            + f'<section class="wrap article">{paras(HERITAGE.get("intro"), lang)}<p class="note">{esc(L("h_private", lang))}</p></section>'
+            + '<div data-fscope>'
+            + f'<div class="wrap sec-h" id="all"><h2>{esc(L("h_all", lang))}</h2><p class="count"><b data-count>{len(items)}</b> {esc(L("h_items", lang))} · {esc(L("sort_hint", lang))}</p></div>'
+            + filter_bar(lang, groups)
+            + f'<section class="wrap tbl-wrap"><table class="geo edu-t sortable"><thead><tr>{th}</tr></thead><tbody data-cards>{rows}</tbody></table></section>'
+            + f'<p class="wrap empty" data-empty hidden>{esc(L("no_results", lang))}</p></div>'
+            + f'<section class="wrap article">{sources_block(HERITAGE.get("sources"), lang)}<p class="checked">{esc(L("checked", lang))} {esc(HERITAGE.get("checked", TODAY))}</p></section>')
+    ld = {'@context': 'https://schema.org', '@type': 'ItemList', 'name': title, 'url': BASE + path, 'numberOfItems': len(items)}
+    page(lang, path, key, title, desc, body, ld)
+
+
+def buildings_table(items, lang, rel, ranked=True):
+    U = UI['b_uses']
+    rows = ''
+    for x in items:
+        q = site_place_for(x['name'], x.get('wiki'))
+        if q:
+            nm = f'<a href="{rel}{path_place(q, lang)}"><b>{esc(x["name"])}</b></a>'
+        elif x.get('wiki'):
+            nm = f'<a href="{esc(x["wiki"])}" rel="noopener nofollow" target="_blank"><b>{esc(x["name"])}</b> ↗</a>'
+        else:
+            nm = f'<b>{esc(x["name"])}</b>'
+        note = T(x.get('note'), lang) if x.get('note') else ''
+        _k = x.get('suburb', '').lower()
+        loc = LOC_BY_NAME.get(LOC_ALIAS.get(_k, _k))
+        sub = f'<a href="{rel}{path_suburb(loc, lang)}">{esc(x.get("suburb", ""))}</a>' if loc else esc(x.get('suburb', ''))
+        use = T(U.get(x.get('use'), {'en': x.get('use', '')}), lang)
+        h = x.get('height_m')
+        hs = (f'{h:g}'.replace('.', ',') if lang == 'pt' else f'{h:g}') if h else ''
+        yr = f'{x["year"]}{"*" if x.get("planned") else ""}' if x.get('year') else ''
+        rows += (f'<tr class="card" data-type="{esc(x.get("use", ""))}" data-name="{esc((x["name"] + " " + x.get("suburb", "")).lower())}">'
+                 + (f'<td data-v="{x["rank"]}">{x["rank"]}</td>' if ranked else '')
+                 + f'<td data-v="{esc(x["name"])}">{nm}{f"<small>{esc(note)}</small>" if note else ""}</td>'
+                 f'<td data-v="{h or 0}"><b>{hs}</b></td><td data-v="{x.get("floors") or 0}">{x.get("floors") or ""}</td>'
+                 f'<td data-v="{x.get("year") or 0}">{yr}</td><td data-v="{esc(use)}">{esc(use)}</td><td data-v="{esc(x.get("suburb", ""))}">{sub}</td></tr>')
+    heads = ([('#', True)] if ranked else []) + [(L('mayor_name', lang), False), (L('b_height', lang), True), (L('b_floors', lang), True),
+                                                  (L('b_year', lang), True), (L('b_use', lang), False), (L('edu_where', lang), False)]
+    th = ''.join(f'<th><button type="button" data-sort="{i}"{" data-num=\"1\"" if num else ""}>{esc(h_)}<i aria-hidden="true"></i></button></th>' for i, (h_, num) in enumerate(heads))
+    return f'<section class="wrap tbl-wrap"><table class="geo edu-t bld-t sortable"><thead><tr>{th}</tr></thead><tbody data-cards>{rows}</tbody></table></section>'
+
+
+def buildings_page(lang):
+    key = 'buildings'
+    path = ROUTES[key][lang]
+    rel = rel_prefix(path)
+    title, desc = page_title(key, lang), T(UI['section_lede'][key], lang)
+    items = sorted(BUILDINGS['items'], key=lambda x: x['rank'])
+    cons = BUILDINGS.get('construction') or []
+    top = items[0]
+    hs = lambda h: (f'{h:g}'.replace('.', ',') if lang == 'pt' else f'{h:g}')
+    stats = (f'<p class="stats"><span><b>{hs(top["height_m"])} m</b>{esc(top["name"])}</span>'
+             f'<span><b>{sum(1 for x in items if (x.get("height_m") or 0) >= 200)}</b>{esc(L("b_200", lang))}</span>'
+             f'<span><b>{len(items)}</b>{esc(L("b_items", lang))}</span></p>')
+    uses = [u for u in UI['b_uses'] if any(x.get('use') == u for x in items)]
+    groups = [chips(lang, 'type', [(u, T(UI['b_uses'][u], lang)) for u in uses], L('b_use', lang))]
+    jump = f'<nav class="jump"><a href="#all">{esc(L("b_all", lang))}</a>' + (f'<a href="#construction">{esc(L("b_construction", lang))}</a>' if cons else '') + '</nav>'
+    body = (page_head(lang, path, key, esc(nav_label(key, lang)), esc(desc), stats + jump)
+            + f'<section class="wrap article">{paras(BUILDINGS.get("intro"), lang)}</section>'
+            + '<div data-fscope>'
+            + f'<div class="wrap sec-h" id="all"><h2>{esc(L("b_all", lang))}</h2><p class="count"><b data-count>{len(items)}</b> {esc(L("b_items", lang))} · {esc(L("sort_hint", lang))}</p></div>'
+            + filter_bar(lang, groups)
+            + buildings_table(items, lang, rel)
+            + f'<p class="wrap empty" data-empty hidden>{esc(L("no_results", lang))}</p></div>'
+            + (f'<div data-fscope><div class="wrap sec-h" id="construction"><h2>{esc(L("b_construction", lang))}</h2><p class="count">{esc(L("b_planned_note", lang))}</p></div>'
+               + buildings_table(cons, lang, rel, ranked=False) + '</div>' if cons else '')
+            + f'<section class="wrap article">{sources_block(BUILDINGS.get("sources"), lang)}<p class="checked">{esc(L("checked", lang))} {esc(BUILDINGS.get("checked", TODAY))}</p></section>')
+    ld = {'@context': 'https://schema.org', '@type': 'ItemList', 'name': title, 'url': BASE + path, 'numberOfItems': len(items),
+          'itemListElement': [{'@type': 'ListItem', 'position': x['rank'], 'item': {'@type': 'LandmarksOrHistoricalBuildings', 'name': x['name']}} for x in items]}
+    page(lang, path, key, title, desc, body, ld)
+
+
+def sites_cards(group, lang):
+    cards = []
+    for s in group['sites']:
+        url = T(s['url'], lang) if isinstance(s['url'], dict) else s['url']
+        host = re.sub(r'^https?://(www\.)?', '', url).rstrip('/').split('/')[0]
+        cards.append(f'<article class="card site"><a href="{esc(url)}" rel="noopener nofollow" target="_blank"><div class="card-body"><div class="card-top"><span class="typ">{esc(host)}</span><span class="yr">↗</span></div>'
+                     f'<h3>{esc(T(s["name"], lang))}</h3><p class="sum">{esc(T(s["desc"], lang))}</p></div></a></article>')
+    return ''.join(cards)
+
+
+def sites_page(lang):
+    key = 'sites'
+    path = ROUTES[key][lang]
+    rel = rel_prefix(path)
+    title, desc = page_title(key, lang), T(UI['section_lede'][key], lang)
+    groups = [g for g in SITES if g['id'] != 'news' and g.get('only') in (None, lang)]
+    toc = ''.join(f'<a href="#{g["id"]}">{esc(T(g["name"], lang))}</a>' for g in groups)
+    if available('news'):
+        toc += f'<a href="{rel}{ROUTES["news"][lang]}">{esc(nav_label("news", lang))} →</a>'
+    secs = ''.join(f'<section class="site-group" id="{g["id"]}"><h2>{esc(T(g["name"], lang))}</h2>{paras(g.get("desc"), lang)}<div class="grid cards">{sites_cards(g, lang)}</div></section>' for g in groups)
+    page(lang, path, key, title, desc, page_head(lang, path, key, esc(nav_label(key, lang)), esc(desc), f'<nav class="jump">{toc}</nav>') + f'<div class="wrap sites">{secs}</div>')
+
+
+def az_entries(lang):
+    out = []
+    for p in PLACES:
+        out.append((T(p['name'], lang), type_label(p['type'], lang), path_place(p, lang)))
+    for e in EVENTS:
+        out.append((T(e['name'], lang), L('az_kinds', lang) if False else T(UI['labels']['az_kinds']['event'], lang), path_event(e, lang)))
+    for t in TIMELINE:
+        out.append((T(t['title'], lang), f"{T(UI['labels']['az_kinds']['history'], lang)} · {t.get('label') or t['year']}", f"{ROUTES['history'][lang]}#y{t['year']}"))
+    for po in POSTS:
+        out.append((T(po['title'], lang), 'Blog', path_post(po, lang)))
+    for a in BIO_LIST:
+        out.append((T(a['name'], lang), nav_label(a['_kind'], lang), path_animal(a, lang)))
+    for g in (GEO or {}).get('lgas', []):
+        out.append((re.sub(r'\s*\(.*?\)', '', T(g['name'], lang)), L('lga', lang), path_council(g, lang)))
+    for x in PEOPLE:
+        out.append((x['name'], T(UI['people_cats'].get(x['cat'], {'en': ''}), lang), f"{ROUTES['people'][lang]}#{x['slug']}"))
+    for m in MAJOR_LIST:
+        out.append((T(m['name'], lang), L('major_h', lang), path_major(m, lang)))
+    for x in LOCS:
+        out.append((x['name'], T(UI['kinds'].get(x.get('kind', 'suburb'), {'en': ''}), lang), path_suburb(x, lang)))
+    for n in NBS:
+        out.append((n['name'], L('beyond', lang), path_beyond(n, lang)))
+    for p_ in NAV_GROUPS.values():
+        for k in p_:
+            if available(k) and k != 'az':
+                out.append((nav_label(k, lang), T(UI['labels']['az_kinds']['page'], lang), ROUTES[k][lang]))
+
+    def skey(n):
+        n = re.sub(r'^(the|a|o|os|as)\s+', '', n.strip(), flags=re.I)
+        return unicodedata.normalize('NFKD', n).encode('ascii', 'ignore').decode().lower()
+    seen, uniq = set(), []
+    for n, k_, h in sorted(out, key=lambda x: skey(x[0])):
+        if (n, h) not in seen:
+            seen.add((n, h))
+            uniq.append((n, k_, h, skey(n)))
+    return uniq
+
+
+def az_page(lang):
+    key = 'az'
+    path = ROUTES[key][lang]
+    rel = rel_prefix(path)
+    title, desc = page_title(key, lang), T(UI['section_lede'][key], lang)
+    items = az_entries(lang)
+    by = {}
+    for n, k, h, s in items:
+        by.setdefault(s[:1].upper() if s[:1].isalpha() else '#', []).append((n, k, h))
+    letters = sorted(by, key=lambda x: (x == '#', x))
+    jump = ''.join(f'<a href="#az-{c}">{c}</a>' if c in by else f'<span>{c}</span>' for c in [chr(i) for i in range(65, 91)])
+    blocks = ''.join(f'<section class="az-letter" id="az-{c}"><h2>{c}</h2><ul>'
+                     + ''.join(f'<li class="card" data-name="{esc(n.lower())} {esc(k.lower())}"><a href="{rel}{h}"><b>{esc(n)}</b><span>{esc(k)}</span></a></li>' for n, k, h in by[c])
+                     + '</ul></section>' for c in letters)
+    ld = {'@context': 'https://schema.org', '@type': 'ItemList', 'name': title, 'url': BASE + path, 'numberOfItems': len(items),
+          'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': n, 'url': BASE + h} for i, (n, k, h, s) in enumerate(items)]}
+    body = (page_head(lang, path, key, esc(nav_label(key, lang)), esc(desc), f'<p class="count"><b data-count>{len(items)}</b> {esc(L("entries", lang))}</p><nav class="az-jump" aria-label="A-Z">{jump}</nav>')
+            + filter_bar(lang, []) + f'<div class="wrap az" data-cards>{blocks}</div><p class="wrap empty" data-empty hidden>{esc(L("no_results", lang))}</p>')
+    page(lang, path, key, title, desc, body, ld)
+
+
+# ================================================================ To Live =====
+
+def live_tiles(lang, path, exclude=()):
+    rel = rel_prefix(path)
+    out = ''
+    for k in [k for k in nav_keys('live') if k not in exclude] + (['geography'] if available('geography') else []):
+        lede = T(ARTICLES[k].get('lede'), lang) if k in ARTICLES else T(UI['section_lede'].get(k), lang)
+        out += f'<a class="live-tile lt-{k}" href="{rel}{ROUTES[k][lang]}"><b>{esc(nav_label(k, lang))}</b><span>{esc(lede[:150] + ("…" if len(lede) > 150 else ""))}</span></a>'
+    return f'<div class="live-tiles">{out}</div>'
+
+
+def live_page(lang):
+    key = 'live'
+    path = ROUTES[key][lang]
+    a = ARTICLES.get('living')
+    title = page_title(key, lang)
+    desc = T(a.get('lede'), lang) if a else T(UI['section_lede'][key], lang)
+    top = (f'<section class="wrap block">{widgets(lang, path, True)}</section>'
+           f'<section class="wrap block"><h2 class="line-h">{esc(L("explore_live", lang))}</h2>{live_tiles(lang, path, ("live",))}</section>')
+    body = page_head(lang, path, key, esc(nav_label(key, lang)), esc(desc)) + top
+    if a:
+        secs, toc = article_sections(a, lang)
+        body += doc_layout(lang, path, toc, ''.join(secs) + sources_block(a.get('sources'), lang) + f'<p class="checked">{esc(L("checked", lang))} {esc(a.get("checked", TODAY))}</p>')
+    page(lang, path, key, title, desc, body, {'@context': 'https://schema.org', '@type': 'Article', 'headline': title, 'url': BASE + path, 'inLanguage': HTML_LANG[lang]})
+
+
+def weather_board(lang):
+    return (f'<section class="wrap block"><div class="wx-board" data-wx="full"><p class="wg-sub">…</p></div>'
+            f'<p class="note small">{esc(L("weather_credit", lang))} <a href="https://www.bom.gov.au/location/australia/queensland/southeast-coast/bqld_pt001-brisbane" rel="noopener" target="_blank">bom.gov.au ↗</a></p></section>')
+
+
+def weather_page(lang):
+    key = 'weather'
+    if 'weather' in ARTICLES:
+        return article_page(key, lang, weather_board(lang))
+    path = ROUTES[key][lang]
+    title, desc = page_title(key, lang), T(UI['section_lede'][key], lang)
+    page(lang, path, key, title, desc, page_head(lang, path, key, esc(nav_label(key, lang)), esc(desc)) + weather_board(lang))
+
+
+def news_page(lang):
+    key = 'news'
+    path = ROUTES[key][lang]
+    title, desc = page_title(key, lang), T(UI['section_lede'][key], lang)
+    g = next(g for g in SITES if g['id'] == 'news')
+    body = (page_head(lang, path, key, esc(nav_label(key, lang)), esc(desc))
+            + f'<div class="wrap sites"><section class="site-group">{paras(g.get("desc"), lang)}<div class="grid cards">{sites_cards(g, lang)}</div></section></div>')
+    page(lang, path, key, title, desc, body)
+
+
+# ================================================================ blog ========
+
+def latest_posts(n):
+    """The n most recent posts, newest first (same order as the blog's 'newest first')."""
+    return sorted(POSTS, key=lambda po: (po.get('date', ''), po.get('order', 99), po['slug']), reverse=True)[:n]
+
+
+def post_cover(po):
+    im = media_img(po.get('image'))
+    if im:
+        return im
+    for it in po.get('items', []):
+        im = media_img(it.get('image')) or (place_img(it['place_slug']) if it.get('place_slug') else None)
+        if im:
+            return im
+    return None
+
+
+def post_date(po, lang):
+    d = po.get('date', TODAY)
+    y, m, dd = d.split('-')
+    months = {'en': 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec', 'pt': 'jan fev mar abr mai jun jul ago set out nov dez'}[lang].split()
+    return f'<time class="post-date" datetime="{d}">{int(dd)} {months[int(m) - 1]} {y}</time>'
+
+
+def post_card(po, lang, path, cls='', n=None):
+    rel = rel_prefix(path)
+    t = T(po['title'], lang)
+    data = f' data-n="{n}"' if n is not None else ''
+    return (f'<article class="card post{(" " + cls) if cls else ""}"{data}><a href="{rel}{path_post(po, lang)}">{card_media(post_cover(po), t, rel)}<div class="card-body">'
+            f'{post_date(po, lang) if n is not None else ""}<h3>{esc(t)}</h3><p class="sum">{esc(T(po.get("dek"), lang))}</p></div></a></article>')
+
+
+def blog_page(lang):
+    key = 'blog'
+    path = ROUTES[key][lang]
+    title, desc = page_title(key, lang), T(UI['section_lede'][key], lang)
+    # newest first by default; the sort buttons reorder the cards in the browser (data-n = publication order)
+    chrono = sorted(POSTS, key=lambda p: (p.get('date', TODAY), p.get('order', 99), p['slug']))
+    newest = list(reversed(chrono))
+    cards = ''.join(post_card(po, lang, path, 'feature' if i == 0 else '', chrono.index(po)) for i, po in enumerate(newest))
+    sort = (f'<div class="chips blog-sort" role="group" aria-label="{esc(L("sort_posts", lang))}">'
+            f'<button type="button" class="on" data-bsort="new" aria-pressed="true">{esc(L("newest_first", lang))}</button>'
+            f'<button type="button" data-bsort="old" aria-pressed="false">{esc(L("oldest_first", lang))}</button></div>')
+    body = (page_head(lang, path, key, esc(nav_label(key, lang)), esc(desc), f'<p class="count"><b>{len(POSTS)}</b> {esc(L("posts", lang))}</p>')
+            + f'<section class="wrap block">{sort}<div class="grid cards feat-grid posts" data-blog>{cards}</div></section>')
+    ld = {'@context': 'https://schema.org', '@type': 'Blog', 'name': title, 'url': BASE + path, 'inLanguage': HTML_LANG[lang],
+          'blogPost': [{'@type': 'BlogPosting', 'headline': T(po['title'], lang), 'url': BASE + path_post(po, lang), 'datePublished': po.get('date', TODAY)} for po in POSTS]}
+    page(lang, path, key, title, desc, body, ld)
+
+
+def post_page(po, lang):
+    path = path_post(po, lang)
+    rel = rel_prefix(path)
+    t = T(po['title'], lang)
+    dek = T(po.get('dek'), lang)
+    items, toc, srcs = [], [], list(po.get('sources') or [])
+    for i, it in enumerate(po.get('items', []), 1):
+        sid = f'i{i}'
+        it_t = T(it['title'], lang)
+        toc.append((sid, f'<b>{i:02d}</b> {esc(it_t)}', 'toc-tl'))
+        pl = PLACE_BY_SLUG.get(it.get('place_slug', ''))
+        im = media_img(it.get('image')) or (place_img(pl['slug']) if pl else None)
+        link = f'<p class="pi-link"><a href="{rel}{path_place(pl, lang)}">{esc(L("see_page", lang))}: {esc(T(pl["name"], lang))} →</a></p>' if pl else ''
+        srcs += it.get('sources') or []
+        im2 = media_img(it.get('image2'))
+        figs = f'<div class="fig-pair">{figure(im, it_t, rel, lang)}{figure(im2, it_t, rel, lang)}</div>' if im and im2 else figure(im, it_t, rel, lang)
+        # official site and social accounts of the thing the item is about (each checked on the official site)
+        follow = ''.join(f'<a class="btn small" href="{esc(l["u"])}" rel="noopener" target="_blank">{esc(L("official_site", lang) if l.get("k") == "site" else l.get("k", "").capitalize())}'
+                         f'{(" " + esc(l["h"])) if l.get("h") else ""} ↗</a>' for l in it.get('links') or [])
+        follow = f'<p class="pi-follow">{follow}</p>' if follow else ''
+        items.append(f'<li class="pi" id="{sid}"><span class="pi-n">{i:02d}</span><h2>{esc(it_t)}</h2>{figs}{paras(it.get("text"), lang)}{follow}{link}</li>')
+    cta = ''
+    if po.get('cta') and po['cta'].get('route') in ROUTES and available(po['cta']['route']):
+        c = po['cta']
+        cta = f'<p class="post-cta"><a class="btn big" href="{rel}{ROUTES[c["route"]][lang]}{("#" + c["hash"]) if c.get("hash") else ""}">{esc(T(c["label"], lang))} →</a></p>'
+    cover = media_img(po.get('image'))
+    others = [x for x in POSTS if x['slug'] != po['slug']]
+    idx = next((i for i, x in enumerate(POSTS) if x['slug'] == po['slug']), 0)
+    nxt = (others[idx:] + others[:idx])[:3]
+    main = (figure(cover, t, rel, lang, 'fig hero-fig', True) + f'<div class="post-intro">{paras(po.get("intro"), lang)}</div>'
+            + f'<ol class="post-items">{"".join(items)}</ol>' + paras(po.get('outro'), lang) + cta + sources_block(srcs, lang))
+    meta = ''
+    body = (page_head(lang, path, 'blog', esc(t), esc(dek), meta, t) + doc_layout(lang, path, toc, main)
+            + f'<section class="wrap block"><h2 class="line-h">{esc(L("related", lang))}</h2><div class="grid cards">{"".join(post_card(x, lang, path) for x in nxt)}</div></section>')
+    ld = {'@context': 'https://schema.org', '@type': 'BlogPosting', 'headline': t, 'description': dek, 'url': BASE + path,
+          'inLanguage': HTML_LANG[lang], 'publisher': {'@type': 'Organization', 'name': 'BiblioVerse', 'url': 'https://biblioverse.org'}}
+    cv = post_cover(po)
+    if cv:
+        ld['image'] = BASE + cv['src']
+    page(lang, path, 'blog', t + ' · ' + T(UI['site'], lang), dek, body, ld, '', (BASE + cv['src']) if cv else None)
+
+
+# ================================================================ other =======
+
+def home_page(lang):
+    key = 'home'
+    path = ROUTES[key][lang]
+    rel = rel_prefix(path)
+    title, desc = T(UI['site_title'], lang), T(UI['site_desc'], lang)
+    h = HOME
+    nums = ''.join(f'<div class="num"><b>{esc(T(n["v"], lang))}</b><span>{esc(T(n["l"], lang))}</span></div>' for n in h.get('numbers', []))
+    pillars = ''.join(f'<div class="pillar {pk}"><h2>{esc(T(UI["pillars"][pk], lang))}</h2><p>{esc(T(UI["pillar_desc"][pk], lang))}</p>'
+                      f'<div class="plinks">{"".join(f"<a href=\"{rel}{ROUTES[k][lang]}\">{esc(nav_label(k, lang))}</a>" for k in nav_keys(pk))}</div></div>' for pk in ('know', 'do', 'live'))
+    feat = [PLACE_BY_SLUG[s] for s in h.get('featured', []) if s in PLACE_BY_SLUG]
+    feat_cards = ''.join(place_card(p, lang, path) for p in feat)
+    tiles = []
+    for s in SECTIONS:
+        cover = section_cover(s)
+        bg = f' style="--tile-img:url({rel}{cover["src"]})"' if cover else ''
+        tiles.append(f'<a class="tile {s}{" has-img" if cover else ""}" href="{rel}{ROUTES[s][lang]}"{bg}><b>{len(sec_items(s))}</b><span>{esc(nav_label(s, lang))}</span></a>')
+    ev_cover = next((im for im in [event_img(e) for k in ('new-years-eve-fireworks', 'riverfire', 'brisbane-festival') for e in EVENTS if e.get('slug') == k] + [major_img(m) for m in MAJOR_LIST] if im), None)
+    ev_bg = f' style="--tile-img:url({rel}{ev_cover["src"]})"' if ev_cover else ''
+    tiles.append(f'<a class="tile events{" has-img" if ev_cover else ""}" href="{rel}{ROUTES["events"][lang]}"{ev_bg}><b>{len(EVENTS)}</b><span>{esc(nav_label("events", lang))}</span></a>')
+    blog = ''
+    if POSTS:
+        blog = (f'<div class="band"><section class="wrap block rv"><div class="sec-h"><h2 class="line-h">Blog</h2><a href="{rel}{ROUTES["blog"][lang]}">{esc(L("all_posts", lang))} →</a></div>'
+                f'<div class="grid cards four-up">{"".join(post_card(po, lang, path) for po in latest_posts(4))}</div></section></div>')
+    ld = {'@context': 'https://schema.org', '@graph': [
+        {'@type': 'WebSite', '@id': BASE + '#website', 'url': BASE, 'name': 'Brisbanised', 'alternateName': ['Brisbanised: the encyclopedia and guide to Brisbane'], 'inLanguage': ['en-AU', 'pt-BR'],
+         'publisher': {'@type': 'Organization', 'name': 'BiblioVerse', 'url': 'https://biblioverse.org'},
+         'potentialAction': {'@type': 'SearchAction', 'target': BASE + ROUTES['az']['en'] + '?q={search_term_string}', 'query-input': 'required name=search_term_string'}},
+        {'@type': 'WebPage', '@id': BASE + path + '#page', 'url': BASE + ('' if lang == 'en' else path), 'name': title, 'description': desc, 'inLanguage': HTML_LANG[lang],
+         'isPartOf': {'@id': BASE + '#website'}, 'about': {'@type': 'City', 'name': 'Brisbane', 'sameAs': 'https://en.wikipedia.org/wiki/Brisbane'}, 'dateModified': TODAY}]}
+    body = f'''
+<section class="hero" id="hero">
+  <div class="wrap hero-in">
+    <div class="hero-text">
+      <h1>{T(h['h1'], lang)}</h1>
+      <p class="lede">{esc(T(h['lede'], lang))}</p>
+      <div class="actions"><a class="btn" href="{rel}{ROUTES['visit'][lang]}">{esc(L('explore', lang))}</a><a class="btn ghost" href="{rel}{ROUTES['bucket'][lang]}">{esc(nav_label('bucket', lang))}</a></div>
+    </div>
+  </div>
+  <figure class="hero-art"><img src="{rel}images/hero-art-1400.webp" srcset="{rel}images/hero-art-800.webp 800w, {rel}images/hero-art-1400.webp 1400w" sizes="(min-width: 900px) 65vw, 100vw" width="1400" height="970" fetchpriority="high" alt="{esc(L('hero_art_alt', lang))}"/></figure>
+</section>
+<div class="band lime"><section class="wrap numbers rv" aria-label="{esc(L('in_numbers', lang))}">{nums}</section></div>
+<div class="band"><section class="wrap pillars rv">{pillars}</section></div>
+<div class="band"><section class="wrap block rv"><h2 class="line-h">{esc(L('featured', lang))}</h2><div class="grid cards feat-grid feat-even">{feat_cards}</div></section></div>
+<div class="band cyan"><section class="wrap tiles rv">{''.join(tiles)}</section></div>
+<div class="band pink"><section class="wrap coming rv"><h2 class="line-h">{esc(L('coming_up', lang))}</h2><div class="grid cards four-up" data-coming></div></section></div>
+{blog}
+<div class="band"><section class="wrap block home-live rv"><h2 class="line-h">{esc(nav_label('live', lang))}</h2>{widgets(lang, path, True)}</section></div>
+<div class="band"><section class="wrap intro rv">{paras(h.get('intro'), lang)}</section></div>
+'''
+    page(lang, path, key, title, desc, body, ld)
+
+
+def about_page(lang):
+    key = 'about'
+    path = ROUTES[key][lang]
+    a = ARTICLES['about']
+    title, desc = page_title(key, lang), T(a.get('lede'), lang)
+    secs, toc = article_sections(a, lang)
+    main = ''.join(secs)
+    page(lang, path, key, title, desc, page_head(lang, path, key, esc(nav_label(key, lang)), esc(desc)) + doc_layout(lang, path, toc, main))
+
+
+def credits_page(lang):
+    key = 'credits'
+    path = ROUTES[key][lang]
+    rel = rel_prefix(path)
+    title = L('credits', lang) + ' · ' + T(UI['site'], lang)
+    desc = L('credits_lede', lang)
+    rows = []
+    for slug, im in sorted(IMAGES.items()):
+        p = PLACE_BY_SLUG.get(slug)
+        if p:
+            rows.append((T(p['name'], lang), f'{rel}{path_place(p, lang)}', im))
+    for x in LOCS + NBS:
+        im = SUB_IMAGES.get(x['slug'])
+        if im:
+            rows.append((re.sub(r'<[^>]+>', '', x['name']), f'{rel}{path_suburb(x, lang) if x in LOCS else path_beyond(x, lang)}', im))
+    by_img = {a.get('image'): a for a in BIO_LIST}
+    by_img.update({m.get('image'): m for m in MAJOR_LIST if m.get('image')})
+    by_img.update({e.get('image'): e for e in EVENTS if e.get('image')})
+    used = set(by_img) | {po.get('image') for po in POSTS} | {it.get('image') for po in POSTS for it in po.get('items', [])} | {it.get('image2') for po in POSTS for it in po.get('items', [])}
+    for name, im in sorted(MEDIA.items()):
+        if name not in used:
+            continue
+        a = by_img.get(name)
+        if a and a in MAJOR_LIST:
+            rows.append((T(a['name'], lang), f'{rel}{path_major(a, lang)}', im))
+        elif a and a in EVENTS:
+            rows.append((T(a['name'], lang), f'{rel}{path_event(a, lang)}', im))
+        elif a:
+            rows.append((T(a['name'], lang), f'{rel}{path_animal(a, lang)}', im))
+        else:
+            rows.append((name.replace('File:', '').rsplit('.', 1)[0].replace('_', ' '), None, im))
+    lis = ''.join(f'<li>{card_media(im, n, rel)}<p>{f"<a href=\"{h}\">{esc(n)}</a>" if h else esc(n)}<br/><small>{credit_html(im, lang)}</small></p></li>' for n, h, im in rows)
+    page(lang, path, key, title, desc, page_head(lang, path, key, esc(L('credits', lang)), esc(desc)) + f'<section class="wrap block"><ul class="credits">{lis}</ul></section>')
+
+
+def not_found():
+    body = '<section class="page-head wrap"><h1>404</h1><p class="lede">This page does not exist. · Esta página não existe.</p><p><a class="btn" href="/">Brisbanised (English)</a> <a class="btn ghost" href="/pt/">Brisbanised (Português)</a></p></section>'
+    write('404.html', head('en', '404.html', '404 · Brisbanised', 'Page not found') + header('en', '404.html', '404') + body + footer('en', '404.html'))
+
+
+# ================================================================ assets ======
+
+def search_index(lang):
+    out = []
+    for p in PLACES:
+        out.append([T(p['name'], lang), type_label(p['type'], lang), path_place(p, lang), p.get('suburb', '')])
+    for e in EVENTS:
+        out.append([T(e['name'], lang), T(UI['labels']['az_kinds']['event'], lang), path_event(e, lang), T(e.get('when'), lang)])
+    for po in POSTS:
+        out.append([T(po['title'], lang), 'Blog', path_post(po, lang), ''])
+    for t in TIMELINE:
+        out.append([T(t['title'], lang), f"{T(UI['labels']['az_kinds']['history'], lang)} · {t.get('label') or t['year']}", f"{ROUTES['history'][lang]}#y{t['year']}", ''])
+    for a in BIO_LIST:
+        out.append([T(a['name'], lang), nav_label(a['_kind'], lang), path_animal(a, lang), a.get('sci', '')])
+    for keys in list(NAV_GROUPS.values()) + [['az']]:
+        for k in keys:
+            if available(k):
+                out.append([nav_label(k, lang), T(UI['labels']['az_kinds']['page'], lang), ROUTES[k][lang], ''])
+    for k in ('transport', 'driving', 'climate', 'living', 'weather', 'work', 'taxes', 'documents', 'waste'):
+        rk = 'live' if k == 'living' else k
+        if k in ARTICLES:
+            for i, s in enumerate(ARTICLES[k].get('sections', [])):
+                out.append([T(s['h'], lang), nav_label(rk, lang), f"{ROUTES[rk][lang]}#{s.get('id') or 's' + str(i + 1)}", ''])
+    if GEO:
+        for x in GEO['localities']:
+            out.append([x['name'], T(UI['kinds'].get(x.get('kind', 'suburb'), {'en': ''}), lang) + ' · ' + x.get('postcode', ''), path_suburb(x, lang), x.get('postcode', '')])
+    for n in NBS:
+        out.append([n['name'], L('beyond', lang), path_beyond(n, lang), n.get('lga', '')])
+    for g in (GEO or {}).get('lgas', []):
+        out.append([re.sub(r'\s*\(.*?\)', '', T(g['name'], lang)), L('lga', lang), path_council(g, lang), g.get('seat', '')])
+    for x in PEOPLE:
+        out.append([x['name'], T(UI['people_cats'].get(x['cat'], {'en': ''}), lang), f"{ROUTES['people'][lang]}#{x['slug']}", T(x.get('role'), lang)])
+    for m in MAJOR_LIST:
+        out.append([T(m['name'], lang), L('major_h', lang), path_major(m, lang), str(m.get('year', ''))])
+    for g, x in edu_items():
+        out.append([x['name'], T(UI['edu_types'].get(x.get('type'), {'en': ''}), lang), f"{ROUTES['education'][lang]}#{x['slug']}", x.get('suburb', '')])
+    for x in (BUILDINGS or {}).get('items', []):
+        if not site_place_for(x['name'], x.get('wiki')):
+            out.append([x['name'], nav_label('buildings', lang), ROUTES['buildings'][lang], x.get('suburb', '')])
+    return out
+
+
+def data_js():
+    items = [{'slug': p['slug'], 's': p['section'], **({'a': list(p['also'])} if p.get('also') else {}), 't': p['type'], 'n': p['name'], 'sub': p.get('suburb', ''), 'r': p.get('region', 'brisbane'),
+              'lat': p['lat'], 'lng': p['lng'], 'u': {lg: path_place(p, lg) for lg in LANGS}, 'b': p.get('bucket'), 'sum': p.get('summary'),
+              'img': (place_img(p['slug']) or {}).get('src')} for p in PLACES if 'lat' in p]
+    events = [{'slug': e['slug'], 'n': e['name'], 'm': e.get('months', []), 'w': e.get('when'), 'k': e.get('kind'), 'sum': e.get('summary'),
+               'u': {lg: path_event(e, lg) for lg in LANGS}} for e in EVENTS]
+    ui = {'types': UI['types'], 'regions': UI['regions'], 'nav': UI['nav'], 'labels': UI['labels'], 'months': UI['months']}
+    data = {'built': TODAY, 'base': BASE, 'items': items, 'events': events, 'cal': cal_data(), 'bucket': [p['slug'] for p in bucket_items()], 'ui': ui,
+            'search': {lg: search_index(lg) for lg in LANGS}}
+    write('data.js', 'window.BNE=' + json.dumps(data, ensure_ascii=False, separators=(',', ':')) + ';\n')
+
+
+def all_paths():
+    urls = [r[lg] for k, r in ROUTES.items() if available(k) for lg in LANGS]
+    urls += [path_place(p, lg) for p in PLACES for lg in LANGS]
+    urls += [path_event(e, lg) for e in EVENTS for lg in LANGS]
+    urls += [path_post(po, lg) for po in POSTS for lg in LANGS]
+    urls += [path_animal(a, lg) for a in BIO_LIST for lg in LANGS]
+    urls += [path_suburb(x, lg) for x in LOCS for lg in LANGS]
+    urls += [path_beyond(n, lg) for n in NBS for lg in LANGS]
+    urls += [path_council(g, lg) for g in (GEO or {}).get('lgas', []) for lg in LANGS]
+    urls += [path_major(m, lg) for m in MAJOR_LIST for lg in LANGS]
+    return urls
+
+
+def sitemap():
+    body = ''.join(f'<url><loc>{BASE}{"" if u == "index.html" else u}</loc><lastmod>{TODAY}</lastmod></url>' for u in all_paths())
+    write('sitemap.xml', f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{body}</urlset>\n')
+    write('robots.txt', f'User-agent: *\nAllow: /\nSitemap: {BASE}sitemap.xml\n')
+
+
+def manifest():
+    m = {'name': 'Brisbanised', 'short_name': 'Brisbanised', 'start_url': '/', 'scope': '/', 'display': 'standalone',
+         'background_color': '#ffffff', 'theme_color': '#2A5AEA', 'lang': 'en-AU',
+         'icons': [{'src': '/images/icon-192.png', 'sizes': '192x192', 'type': 'image/png'}, {'src': '/images/icon-512.png', 'sizes': '512x512', 'type': 'image/png'},
+                   {'src': '/images/icon-maskable-512.png', 'sizes': '512x512', 'type': 'image/png', 'purpose': 'maskable'}, {'src': '/images/icon.svg', 'sizes': 'any', 'type': 'image/svg+xml'}]}
+    write('manifest.webmanifest', json.dumps(m, ensure_ascii=False, indent=1))
+    write('service-worker.js', f'''const V='bne-{VERSION}';const CORE=['/','/styles.css?v={VERSION}','/script.js?v={VERSION}','/data.js?v={VERSION}','/images/icon.svg','/fonts/Basteleur-Bold.woff2','/fonts/Basteleur-Moonlight.woff2','/fonts/Questrial-Regular.woff2'];
+self.addEventListener('install',e=>{{e.waitUntil(caches.open(V).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting()))}});
+self.addEventListener('activate',e=>{{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==V).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))}});
+self.addEventListener('fetch',e=>{{const u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==location.origin)return;
+e.respondWith(fetch(e.request).then(r=>{{const c=r.clone();caches.open(V).then(x=>x.put(e.request,c));return r}}).catch(()=>caches.match(e.request).then(r=>r||caches.match('/'))))}});
+''')
+    write('sw-register.js', "if('serviceWorker' in navigator&&location.protocol==='https:'){window.addEventListener('load',()=>navigator.serviceWorker.register('/service-worker.js').catch(()=>{}))}\n")
+
+
+def llms():
+    out = [f"# Brisbanised · to know, to do, to live\n\n> {T(UI['site_desc'], 'en')}\n",
+           "English at the root, Portuguese under /pt/. Every entry cites its sources.\n"]
+    for s in SECTIONS:
+        out.append(f"\n## {nav_label(s, 'en')} ({BASE}{ROUTES[s]['en']})\n")
+        out += [f"- [{T(p['name'], 'en')}]({BASE}{path_place(p, 'en')}): {T(p.get('summary'), 'en')}" for p in PLACES if p['section'] == s]
+    out.append(f"\n## {nav_label('events', 'en')} ({BASE}{ROUTES['events']['en']})\n")
+    out += [f"- [{T(e['name'], 'en')}]({BASE}{path_event(e, 'en')}): {T(e.get('when'), 'en')}. {T(e.get('summary'), 'en')}" for e in EVENTS]
+    if POSTS:
+        out.append(f"\n## Blog ({BASE}{ROUTES['blog']['en']})\n")
+        out += [f"- [{T(po['title'], 'en')}]({BASE}{path_post(po, 'en')}): {T(po.get('dek'), 'en')}" for po in POSTS]
+    out.append('\n## Pages\n')
+    out += [f"- [{nav_label(k, 'en')}]({BASE}{ROUTES[k]['en']})" for keys in list(NAV_GROUPS.values()) + [['az']] for k in keys if available(k)]
+    write('llms.txt', '\n'.join(out) + '\n')
+    for lg in LANGS:
+        full = [f"# {T(UI['site'], lg)} · {T(UI['tagline'], lg)}\n"]
+        for s in SECTIONS:
+            full.append(f"\n## {nav_label(s, lg)}\n")
+            for p in PLACES:
+                if p['section'] == s:
+                    full.append(f"\n### {T(p['name'], lg)}\n{type_label(p['type'], lg)} · {p.get('suburb', '')}\n\n{strip_tags(T(p.get('desc'), lg))}\n")
+                    full += [f"- {strip_tags(T(f, lg))}" for f in p.get('facts', [])]
+        full.append(f"\n## {nav_label('events', lg)}\n")
+        for e in EVENTS:
+            full.append(f"\n### {T(e['name'], lg)}\n{T(e.get('when'), lg)}\n\n{strip_tags(T(e.get('desc'), lg))}\n")
+            if e.get('first_nations'):
+                full.append(f"{L('first_nations', lg)}: {strip_tags(T(e['first_nations'], lg))}\n")
+        full.append(f"\n## {nav_label('history', lg)}\n")
+        full += [f"- {t.get('label') or t['year']}: {T(t['title'], lg)}. {strip_tags(T(t['text'], lg))}" for t in TIMELINE]
+        for k, a in sorted(ARTICLES.items()):
+            if k in ('history', 'about'):
+                continue
+            full.append(f"\n## {T(a['title'], lg)}\n\n{T(a.get('lede'), lg)}\n")
+            for s in a.get('sections', []):
+                full.append(f"\n### {T(s['h'], lg)}\n\n{strip_tags(T(s.get('p'), lg))}\n")
+                full += [f"- {strip_tags(T(x, lg))}" for x in s.get('list', [])]
+        for po in POSTS:
+            full.append(f"\n## {T(po['title'], lg)}\n\n{strip_tags(T(po.get('intro'), lg))}\n")
+            full += [f"- {T(it['title'], lg)}: {strip_tags(T(it.get('text'), lg))}" for it in po.get('items', [])]
+        write('llms-full.txt' if lg == 'en' else 'pt/llms-full.txt', '\n'.join(full) + '\n')
+
+
+# ================================================================ main ========
+
+def check():
+    problems, slugs = [], set()
+    for p in PLACES:
+        for k in ('slug', 'section', 'type', 'name', 'summary', 'desc', 'sources'):
+            if k not in p:
+                problems.append(f"{p.get('slug', '?')}: missing {k}")
+        if p['slug'] in slugs:
+            problems.append(f"duplicate slug {p['slug']}")
+        slugs.add(p['slug'])
+        if p.get('section') not in SECTIONS:
+            problems.append(f"{p['slug']}: bad section")
+        if p.get('type') not in UI['types']:
+            problems.append(f"{p['slug']}: unknown type {p.get('type')}")
+    for po in POSTS:
+        for it in po.get('items', []):
+            if it.get('place_slug') and it['place_slug'] not in PLACE_BY_SLUG:
+                problems.append(f"post {po['slug']}: unknown place_slug {it['place_slug']}")
+    missing_media = sorted({x for x in [po.get('image') for po in POSTS] + [it.get('image') for po in POSTS for it in po.get('items', [])]
+                            + [a.get('image') for a in BIO_LIST] + [m.get('image') for m in MAJOR_LIST] if x and x not in MEDIA})
+    if missing_media:
+        problems.append(f'{len(missing_media)} Commons images not downloaded yet (run tools/media.py)')
+    return problems
+
+
+def clean():
+    for d in ('places', 'pt/lugares', 'events', 'pt/eventos', 'blog', 'pt/blog', 'wildlife', 'pt/fauna', 'flora', 'pt/flora', 'suburbs', 'pt/bairros', 'beyond', 'pt/arredores', 'councils', 'pt/prefeituras', 'major-events', 'pt/grandes-eventos'):
+        full = os.path.join(ROOT, d)
+        if os.path.isdir(full):
+            shutil.rmtree(full)
+
+
+def check_subtxt():
+    out = []
+    slugs = {x['slug'] for x in LOCS}
+    for s, d in SUBTXT.items():
+        if s not in slugs:
+            out.append(f'suburbs/{s}.json: no locality with this slug')
+        for k in ('intro',):
+            if not all((d.get(k) or {}).get(lg) for lg in LANGS):
+                out.append(f'suburbs/{s}.json: {k} missing a language')
+        if len(d.get('sources') or []) < 2:
+            out.append(f'suburbs/{s}.json: fewer than 2 sources')
+        for kf in d.get('known_for', []):
+            if not all(kf.get(lg) for lg in LANGS):
+                out.append(f'suburbs/{s}.json: known_for line missing a language')
+    return out
+
+
+def check_people():
+    out, seen = [], set()
+    for x in PEOPLE:
+        s = x.get('slug')
+        if not s or s in seen:
+            out.append(f'people: missing or duplicate slug {s} ({x.get("name")})')
+        seen.add(s)
+        if x.get('cat') not in UI['people_cats']:
+            out.append(f'people/{s}: unknown category {x.get("cat")}')
+        for k in ('role', 'desc'):
+            if not all((x.get(k) or {}).get(lg) for lg in LANGS):
+                out.append(f'people/{s}: {k} missing a language')
+        if len(x.get('sources') or []) < 2:
+            out.append(f'people/{s}: fewer than 2 sources')
+    return out
+
+
+def main():
+    probs = check() + check_subtxt() + check_people()
+    for p in probs:
+        print('WARN', p)
+    clean()
+    for lg in LANGS:
+        home_page(lg)
+        visit_page(lg)
+        for s in SECTIONS:
+            section_page(s, lg)
+        for p in PLACES:
+            detail_page(p, lg)
+        events_page(lg)
+        for e in EVENTS:
+            event_page(e, lg)
+        for m in MAJOR_LIST:
+            major_page(m, lg)
+        map_page(lg)
+        bucket_page(lg)
+        history_page(lg)
+        if GEO:
+            geography_page(lg)
+            for x in LOCS:
+                suburb_page(x, lg)
+            for n in NBS:
+                beyond_page(n, lg)
+            for g in GEO['lgas']:
+                council_page(g, lg)
+        if 'climate' in ARTICLES:
+            article_page('climate', lg)
+        if ANIMALS:
+            wildlife_page(lg)
+        if PLANTS:
+            wildlife_page(lg, 'flora')
+        for a in BIO_LIST:
+            animal_page(a, lg)
+        sites_page(lg)
+        if PEOPLE:
+            people_page(lg)
+        if EDU:
+            education_page(lg)
+        if available('heritage'):
+            heritage_page(lg)
+        if available('facts'):
+            facts_page(lg)
+        if available('buildings'):
+            buildings_page(lg)
+        az_page(lg)
+        live_page(lg)
+        for k in ('transport', 'driving', 'work', 'taxes', 'documents', 'waste'):
+            if k in ARTICLES:
+                article_page(k, lg)
+        weather_page(lg)
+        calendar_page(lg)
+        if available('news'):
+            news_page(lg)
+        if POSTS:
+            blog_page(lg)
+            for po in POSTS:
+                post_page(po, lg)
+        about_page(lg)
+        credits_page(lg)
+    not_found()
+    data_js()
+    sitemap()
+    manifest()
+    llms()
+    write('CNAME', 'brisbanised.com\n')
+    print(f'built {len(PLACES)} places, {len(EVENTS)} events, {len(POSTS)} posts, {len(ANIMAL_LIST)} animals, {len(PLANT_LIST)} plants, {len(PEOPLE)} people, {len(LOCS)} suburbs ({len(SUBTXT)} described), {len(NBS)} neighbours, {len(ARTICLES)} articles, '
+          f'wildlife={"yes" if ANIMALS else "no"}, neighbours={"yes" if NEIGHBOURS else "no"}, {len(probs)} warnings')
+
+
+if __name__ == '__main__':
+    main()

@@ -1,0 +1,3246 @@
+[
+ {
+  "slug": "westfield-chermside",
+  "section": "shopping",
+  "type": "mall",
+  "name": {
+   "en": "Westfield Chermside",
+   "pt": "Westfield Chermside"
+  },
+  "suburb": "Chermside",
+  "region": "brisbane",
+  "lat": -27.3829,
+  "lng": 153.0322,
+  "year": 1957,
+  "tags": [
+   "shopping",
+   "free",
+   "history"
+  ],
+  "summary": {
+   "en": "Brisbane's northside giant, which began in 1957 as Australia's first drive-in shopping centre and is now regularly listed among the largest in the country.",
+   "pt": "O gigante da zona norte de Brisbane, que nasceu em 1957 como o primeiro shopping drive-in da Austrália e hoje aparece sempre entre os maiores do país."
+  },
+  "desc": {
+   "en": "Westfield Chermside started life as the Chermside Drive-In Shopping Centre, opened by Premier Vince Gair on 30 May 1957. The State Library of Queensland notes it was hailed as the first of its kind in Australia: 26 shops around an Allan & Stark department store, with parking for 700 cars that filled before the doors even opened.\n\nSix decades of expansions later, it has close to 500 stores over four levels, plus cinemas and a dining strip. When a 2017 redevelopment wrapped up, owner Scentre Group called it the biggest centre in its portfolio, and it sits near the top of lists of Australia's largest shopping centres. Bring comfortable shoes.",
+   "pt": "O Westfield Chermside nasceu como Chermside Drive-In Shopping Centre, inaugurado pelo premiê Vince Gair em 30 de maio de 1957. A State Library of Queensland lembra que ele foi saudado como o primeiro do gênero na Austrália: 26 lojas em volta de uma loja de departamentos Allan & Stark, com estacionamento para 700 carros, que lotou antes mesmo de as portas abrirem.\n\nDepois de seis décadas de ampliações, são perto de 500 lojas em quatro pisos, além de cinemas e uma área de restaurantes. Ao concluir a reforma de 2017, a dona, Scentre Group, disse que era o maior shopping da sua carteira, e ele aparece no topo das listas dos maiores shoppings da Austrália. Vá de tênis confortável."
+  },
+  "facts": [
+   {
+    "en": "Opened on 30 May 1957 as the Chermside Drive-In Shopping Centre, with 26 shops and parking for 700 cars.",
+    "pt": "Inaugurado em 30 de maio de 1957 como Chermside Drive-In Shopping Centre, com 26 lojas e vagas para 700 carros."
+   },
+   {
+    "en": "More than 15,000 people visited on opening day, according to the Telegraph newspaper cited by the State Library.",
+    "pt": "Mais de 15.000 pessoas foram no dia da inauguração, segundo o jornal Telegraph, citado pela State Library."
+   },
+   {
+    "en": "Wikipedia lists about 486 stores and 176,585 m² of floor area across four levels.",
+    "pt": "A Wikipedia registra cerca de 486 lojas e 176.585 m² de área em quatro pisos."
+   },
+   {
+    "en": "Scentre Group called it the biggest centre in its portfolio in June 2017.",
+    "pt": "Em junho de 2017, a Scentre Group o chamou de maior shopping da sua carteira."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Centre hours are generally 9:00–17:30 on weekdays as of November 2026, with late-night trading on Thursdays and shorter weekend hours; supermarkets, cinemas and restaurants keep their own. Check the website before you go.",
+    "pt": "O shopping abre em geral das 9h às 17h30 nos dias úteis (novembro de 2026), com horário estendido às quintas e mais curto nos fins de semana; supermercados, cinemas e restaurantes têm horário próprio. Confira no site antes de ir."
+   },
+   "price": {
+    "en": "Free to enter.",
+    "pt": "Entrada livre."
+   },
+   "access": {
+    "en": "Chermside bus station is part of the centre, with frequent buses from the CBD.",
+    "pt": "A estação de ônibus Chermside fica no próprio shopping, com ônibus frequentes do centro."
+   },
+   "address": "Gympie Road and Hamilton Road, Chermside",
+   "website": "https://www.westfield.com.au/chermside"
+  },
+  "sources": [
+   {
+    "t": "Westfield Chermside — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Westfield_Chermside"
+   },
+   {
+    "t": "60th anniversary: Australia's first drive-in shopping centre — State Library of Queensland",
+    "u": "https://www.slq.qld.gov.au/blog/60th-anniversary-australias-first-drive-shopping-centre"
+   },
+   {
+    "t": "Eye on Indooroopilly heritage trail — Brisbane City Council",
+    "u": "https://brisbane.qld.gov.au/content/dam/brisbanecitycouncil/corpwebsite/events,-arts-and-culture/documents/eye-on-indooroopilly.pdf.coredownload.pdf"
+   },
+   {
+    "t": "Westfield Chermside redevelopment opening, 22 June 2017 — Scentre Group",
+    "u": "https://www.scentregroup.com/news-and-media/our-stories/22-jun-2017"
+   },
+   {
+    "t": "List of largest shopping centres in Australia — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/List_of_largest_shopping_centres_in_Australia"
+   }
+  ],
+  "checked": "2026-11-30"
+ },
+ {
+  "slug": "westfield-carindale",
+  "section": "shopping",
+  "type": "mall",
+  "name": {
+   "en": "Westfield Carindale",
+   "pt": "Westfield Carindale"
+  },
+  "suburb": "Carindale",
+  "region": "brisbane",
+  "lat": -27.5028,
+  "lng": 153.102,
+  "year": 1979,
+  "tags": [
+   "shopping",
+   "free"
+  ],
+  "summary": {
+   "en": "The eastern suburbs' big shopping centre, opened in 1979 as Brisbane's largest, with more than 450 stores, a cinema, a dining precinct and a council library.",
+   "pt": "O grande shopping da zona leste, aberto em 1979 como o maior de Brisbane, com mais de 450 lojas, cinema, área gastronômica e uma biblioteca municipal."
+  },
+  "desc": {
+   "en": "Carindale opened on 14 November 1979 and, according to Wikipedia, was Brisbane's largest shopping centre at the time. It stands on the site of Belmont House, an old homestead remembered in a State Library of Queensland post about the area's history.\n\nToday it is one of the big regional centres on the southside, with more than 450 specialty stores across three levels. A redevelopment finished in 2012 added a parallel mall, a cinema complex, The Glasshouse dining precinct and a Brisbane City Council library, so there is a quiet corner to read in when the shopping gets too much.",
+   "pt": "O Carindale abriu em 14 de novembro de 1979 e, segundo a Wikipedia, era então o maior shopping de Brisbane. Ele ocupa o terreno da Belmont House, uma antiga sede de fazenda lembrada num texto da State Library of Queensland sobre a história da região.\n\nHoje é um dos grandes shoppings regionais do lado sul, com mais de 450 lojas em três pisos. Uma reforma concluída em 2012 acrescentou um corredor paralelo, um complexo de cinemas, a área de restaurantes The Glasshouse e uma biblioteca da prefeitura, então há um canto tranquilo para ler quando as compras cansarem."
+  },
+  "facts": [
+   {
+    "en": "Opened on 14 November 1979.",
+    "pt": "Inaugurado em 14 de novembro de 1979."
+   },
+   {
+    "en": "Built on the site of Belmont House.",
+    "pt": "Construído no terreno da Belmont House."
+   },
+   {
+    "en": "Stage two of the 2010–2012 redevelopment opened on 9 August 2012, with a cinema, The Glasshouse dining precinct and a council library.",
+    "pt": "A segunda etapa da reforma de 2010–2012 abriu em 9 de agosto de 2012, com cinema, a área gastronômica The Glasshouse e uma biblioteca municipal."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Centre hours are generally 9:00–17:30 on weekdays as of November 2026, with late-night trading on Thursdays and shorter weekend hours; supermarkets, cinemas and restaurants keep their own. Check the website before you go.",
+    "pt": "O shopping abre em geral das 9h às 17h30 nos dias úteis (novembro de 2026), com horário estendido às quintas e mais curto nos fins de semana; supermercados, cinemas e restaurantes têm horário próprio. Confira no site antes de ir."
+   },
+   "price": {
+    "en": "Free to enter.",
+    "pt": "Entrada livre."
+   },
+   "access": {
+    "en": "Carindale bus station at the centre, with services to the CBD, universities and the Redlands.",
+    "pt": "Estação de ônibus Carindale no shopping, com linhas para o centro, universidades e Redlands."
+   },
+   "address": "1151 Creek Road, Carindale",
+   "website": "https://www.westfield.com.au/carindale"
+  },
+  "sources": [
+   {
+    "t": "Westfield Carindale — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Westfield_Carindale"
+   },
+   {
+    "t": "Carindale Shopping Centre — State Library of Queensland",
+    "u": "https://www.slq.qld.gov.au/blog/carindale-shopping-centre"
+   },
+   {
+    "t": "Westfield Carindale — Westfield",
+    "u": "https://www.westfield.com.au/carindale"
+   }
+  ],
+  "checked": "2026-11-30"
+ },
+ {
+  "slug": "westfield-mt-gravatt",
+  "section": "shopping",
+  "type": "mall",
+  "name": {
+   "en": "Westfield Mt Gravatt (Garden City)",
+   "pt": "Westfield Mt Gravatt (Garden City)"
+  },
+  "suburb": "Upper Mount Gravatt",
+  "region": "brisbane",
+  "lat": -27.5633,
+  "lng": 153.0831,
+  "year": 1970,
+  "tags": [
+   "shopping",
+   "free"
+  ],
+  "summary": {
+   "en": "The southside's big centre, opened in 1970 as Garden City and renamed in 2022, though plenty of locals still call it Garden City.",
+   "pt": "O grande shopping do lado sul, aberto em 1970 como Garden City e rebatizado em 2022, embora muita gente do bairro ainda o chame de Garden City."
+  },
+  "desc": {
+   "en": "Garden City opened on 1 October 1970 at the corner of Logan and Kessels Roads, with a three-level David Jones as its first big drawcard. It grew in stages over the next five decades, adding a food court in 1982, a Town Square dining area and cinemas in 2000, and a major extension in 2014.\n\nOn 8 August 2022 the centre became Westfield Mt Gravatt, a change that drew a local petition of more than 1,000 signatures, partly because the centre actually sits in Upper Mount Gravatt. With about 470 stores, a council library and a busway station next door, it remains the southside's main shopping hub. If someone gives you directions to 'Garbo', this is where they mean.",
+   "pt": "O Garden City abriu em 1º de outubro de 1970, na esquina da Logan Road com a Kessels Road, tendo uma David Jones de três andares como grande atração. Ele cresceu por etapas nas cinco décadas seguintes: praça de alimentação em 1982, a área de restaurantes Town Square e cinemas em 2000 e uma grande ampliação em 2014.\n\nEm 8 de agosto de 2022 o shopping passou a se chamar Westfield Mt Gravatt, mudança que gerou um abaixo-assinado local com mais de 1.000 assinaturas, em parte porque ele fica, na verdade, em Upper Mount Gravatt. Com cerca de 470 lojas, uma biblioteca municipal e uma estação de busway ao lado, segue como o principal polo de compras do lado sul. Se alguém indicar o caminho para o 'Garbo', é aqui."
+  },
+  "facts": [
+   {
+    "en": "Opened on 1 October 1970 as Garden City.",
+    "pt": "Inaugurado em 1º de outubro de 1970 como Garden City."
+   },
+   {
+    "en": "Renamed Westfield Mt Gravatt on 8 August 2022.",
+    "pt": "Rebatizado Westfield Mt Gravatt em 8 de agosto de 2022."
+   },
+   {
+    "en": "Its David Jones store closed in January 2023 after 52 years.",
+    "pt": "A loja da David Jones fechou em janeiro de 2023, depois de 52 anos."
+   },
+   {
+    "en": "Brisbane City Council's Garden City Library is on Level R4.",
+    "pt": "A Garden City Library, da prefeitura de Brisbane, fica no piso R4."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Centre hours are generally 9:00–17:30 on weekdays as of November 2026, with late-night trading on Thursdays and shorter weekend hours; supermarkets, cinemas and restaurants keep their own. Check the website before you go.",
+    "pt": "O shopping abre em geral das 9h às 17h30 nos dias úteis (novembro de 2026), com horário estendido às quintas e mais curto nos fins de semana; supermercados, cinemas e restaurantes têm horário próprio. Confira no site antes de ir."
+   },
+   "price": {
+    "en": "Free to enter.",
+    "pt": "Entrada livre."
+   },
+   "access": {
+    "en": "Garden City bus station at the centre and Upper Mount Gravatt busway station next door.",
+    "pt": "Estação de ônibus Garden City no shopping e estação de busway Upper Mount Gravatt ao lado."
+   },
+   "address": "Corner Logan and Kessels Roads, Upper Mount Gravatt",
+   "website": "https://www.westfield.com.au/mtgravatt"
+  },
+  "sources": [
+   {
+    "t": "Westfield Mt Gravatt — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Westfield_Mt_Gravatt"
+   },
+   {
+    "t": "Garden City Library — Brisbane City Council",
+    "u": "https://www.brisbane.qld.gov.au/libraries-venues-and-facilities/libraries/library-locations/garden-city-library"
+   },
+   {
+    "t": "Westfield Mt Gravatt — Westfield",
+    "u": "https://www.westfield.com.au/mtgravatt"
+   }
+  ],
+  "checked": "2026-11-30"
+ },
+ {
+  "slug": "indooroopilly-shopping-centre",
+  "section": "shopping",
+  "type": "mall",
+  "name": {
+   "en": "Indooroopilly Shopping Centre",
+   "pt": "Indooroopilly Shopping Centre"
+  },
+  "suburb": "Indooroopilly",
+  "region": "brisbane",
+  "lat": -27.4996,
+  "lng": 152.9728,
+  "year": 1970,
+  "tags": [
+   "shopping",
+   "free"
+  ],
+  "summary": {
+   "en": "The western suburbs' main shopping centre, opened by Westfield in 1970 and now home to about 300 stores, department stores, a cinema and a library.",
+   "pt": "O principal shopping da zona oeste, aberto pela Westfield em 1970 e hoje com cerca de 300 lojas, lojas de departamentos, cinema e biblioteca."
+  },
+  "desc": {
+   "en": "Indooroopilly was Westfield's second Brisbane centre after Toombul. Brisbane City Council records that the company bought more than 60 properties and cleared the houses to build it, and that when it opened in 1970, with a department store and more than 250 specialty shops, it was declared the largest shopping centre in the Southern Hemisphere. The council says it turned the suburb into one of Brisbane's foremost shopping destinations.\n\nUntil 2000 it was called Westfield Shoppingtown Indooroopilly. A redevelopment of about A$300 million in 2014 added a new mall and some 30,000 m² of shops. Today it is the largest centre in Brisbane's west, with Myer, David Jones, a cinema and a council library, and the train station is a short walk downhill.",
+   "pt": "O Indooroopilly foi o segundo shopping da Westfield em Brisbane, depois do de Toombul. A prefeitura de Brisbane registra que a empresa comprou mais de 60 imóveis e demoliu as casas para construí-lo, e que, ao abrir em 1970, com uma loja de departamentos e mais de 250 lojas menores, ele foi declarado o maior shopping do Hemisfério Sul. Segundo a prefeitura, ele transformou o bairro num dos principais destinos de compras de Brisbane.\n\nAté 2000 chamava-se Westfield Shoppingtown Indooroopilly. Uma reforma de cerca de A$300 milhões em 2014 acrescentou um novo corredor e uns 30.000 m² de lojas. Hoje é o maior shopping da zona oeste de Brisbane, com Myer, David Jones, cinema e biblioteca municipal, e a estação de trem fica a uma curta caminhada morro abaixo."
+  },
+  "facts": [
+   {
+    "en": "Opened on 8 July 1970, developed by Westfield; at opening it was declared the largest shopping centre in the Southern Hemisphere.",
+    "pt": "Inaugurado em 8 de julho de 1970, construído pela Westfield; na abertura, foi declarado o maior shopping do Hemisfério Sul."
+   },
+   {
+    "en": "Known as Westfield Shoppingtown Indooroopilly until 2000.",
+    "pt": "Chamava-se Westfield Shoppingtown Indooroopilly até 2000."
+   },
+   {
+    "en": "A 2014 redevelopment of about A$300 million added roughly 30,000 m² of retail space.",
+    "pt": "Uma reforma de cerca de A$300 milhões em 2014 acrescentou uns 30.000 m² de lojas."
+   },
+   {
+    "en": "Managed by Dexus; Wikipedia gives a floor area of about 117,500 m².",
+    "pt": "Administrado pela Dexus; a Wikipedia indica cerca de 117.500 m² de área."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Centre hours are generally 9:00–17:30 on weekdays as of November 2026, with late-night trading on Thursdays and shorter weekend hours; supermarkets, cinemas and restaurants keep their own. Check the website before you go.",
+    "pt": "O shopping abre em geral das 9h às 17h30 nos dias úteis (novembro de 2026), com horário estendido às quintas e mais curto nos fins de semana; supermercados, cinemas e restaurantes têm horário próprio. Confira no site antes de ir."
+   },
+   "price": {
+    "en": "Free to enter.",
+    "pt": "Entrada livre."
+   },
+   "access": {
+    "en": "Bus interchange at the centre; Indooroopilly station is about 400 m away.",
+    "pt": "Terminal de ônibus no shopping; a estação Indooroopilly fica a uns 400 m."
+   },
+   "address": "322 Moggill Road, Indooroopilly",
+   "website": "https://www.indooroopilly.com.au/"
+  },
+  "sources": [
+   {
+    "t": "Indooroopilly Shopping Centre — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Indooroopilly_Shopping_Centre"
+   },
+   {
+    "t": "Eye on Indooroopilly — Brisbane City Council",
+    "u": "https://brisbane.qld.gov.au/content/dam/brisbanecitycouncil/corpwebsite/events,-arts-and-culture/documents/eye-on-indooroopilly.pdf.coredownload.pdf"
+   },
+   {
+    "t": "Indooroopilly Shopping Centre — Dexus",
+    "u": "https://dexus.com/investor-centre/properties/indooroopilly-shopping-centre"
+   }
+  ],
+  "checked": "2026-11-30"
+ },
+ {
+  "slug": "westfield-north-lakes",
+  "section": "shopping",
+  "type": "mall",
+  "name": {
+   "en": "Westfield North Lakes",
+   "pt": "Westfield North Lakes"
+  },
+  "suburb": "North Lakes",
+  "region": "moreton-bay",
+  "lat": -27.2421,
+  "lng": 153.0164,
+  "year": 2003,
+  "tags": [
+   "shopping",
+   "free"
+  ],
+  "summary": {
+   "en": "Moreton Bay's big regional centre, opened in 2003 and home since 2016 to one of Queensland's IKEA stores, inside the centre itself.",
+   "pt": "O grande shopping regional de Moreton Bay, aberto em 2003 e, desde 2016, sede de uma das lojas da IKEA em Queensland, dentro do próprio shopping."
+  },
+  "desc": {
+   "en": "Westfield North Lakes opened on 7 August 2003 as the commercial heart of the then-new North Lakes development, with around 80 stores. It has grown in stages since, adding a Myer in 2008.\n\nThe big moment came on 17 November 2016, when a A$170 million stage opened with a new 60-store mall and an IKEA, which Scentre Group described as Brisbane's second. So yes, you can buy a flat-pack bookcase and a pair of jeans under the same roof. Today the centre has around 270 stores, with the North Lakes bus station a short walk away.",
+   "pt": "O Westfield North Lakes abriu em 7 de agosto de 2003 como o centro comercial do então novo bairro planejado de North Lakes, com umas 80 lojas. Desde então cresceu por etapas e ganhou uma Myer em 2008.\n\nO grande momento veio em 17 de novembro de 2016, quando abriu uma etapa de A$170 milhões com um novo corredor de 60 lojas e uma IKEA, que a Scentre Group descreveu como a segunda de Brisbane. Ou seja: dá para comprar uma estante de montar e uma calça jeans debaixo do mesmo teto. Hoje são cerca de 270 lojas, com a estação de ônibus North Lakes a poucos passos."
+  },
+  "facts": [
+   {
+    "en": "Opened on 7 August 2003 with around 80 stores.",
+    "pt": "Inaugurado em 7 de agosto de 2003, com umas 80 lojas."
+   },
+   {
+    "en": "A A$170 million stage with IKEA and a 60-store mall opened on 17 November 2016.",
+    "pt": "Uma etapa de A$170 milhões, com IKEA e um corredor de 60 lojas, abriu em 17 de novembro de 2016."
+   },
+   {
+    "en": "Its Myer opened in 2008, replacing the one that closed at Strathpine.",
+    "pt": "A Myer abriu em 2008, substituindo a que fechou em Strathpine."
+   },
+   {
+    "en": "Co-owned by Scentre Group and Dexus.",
+    "pt": "Pertence em conjunto à Scentre Group e à Dexus."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Centre hours are generally 9:00–17:30 on weekdays as of November 2026, with late-night trading on Thursdays and shorter weekend hours; supermarkets, cinemas and restaurants keep their own. Check the website before you go.",
+    "pt": "O shopping abre em geral das 9h às 17h30 nos dias úteis (novembro de 2026), com horário estendido às quintas e mais curto nos fins de semana; supermercados, cinemas e restaurantes têm horário próprio. Confira no site antes de ir."
+   },
+   "price": {
+    "en": "Free to enter.",
+    "pt": "Entrada livre."
+   },
+   "access": {
+    "en": "North Lakes bus station is about 350 m away; Mango Hill station is about 1.4 km away (bus 687 connects).",
+    "pt": "A estação de ônibus North Lakes fica a uns 350 m; a estação de trem Mango Hill fica a cerca de 1,4 km (o ônibus 687 faz a ligação)."
+   },
+   "address": "1 North Lakes Drive, North Lakes",
+   "website": "https://www.westfield.com.au/northlakes"
+  },
+  "sources": [
+   {
+    "t": "Westfield North Lakes — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Westfield_North_Lakes"
+   },
+   {
+    "t": "Westfield North Lakes Stage 2 opens with IKEA, 17 November 2016 — Scentre Group",
+    "u": "https://www.scentregroup.com/news-and-media/our-stories/17-november-2016-queensland"
+   },
+   {
+    "t": "Westfield North Lakes — Westfield",
+    "u": "https://www.westfield.com.au/northlakes"
+   }
+  ],
+  "checked": "2026-11-30"
+ },
+ {
+  "slug": "logan-hyperdome",
+  "section": "shopping",
+  "type": "mall",
+  "name": {
+   "en": "Logan Hyperdome",
+   "pt": "Logan Hyperdome"
+  },
+  "suburb": "Shailer Park",
+  "region": "logan",
+  "lat": -27.6587,
+  "lng": 153.1714,
+  "year": 1989,
+  "tags": [
+   "shopping",
+   "free"
+  ],
+  "summary": {
+   "en": "Logan's largest shopping centre, opened in 1989 and spread across one very long level, with more than 200 stores, a cinema and a bus station inside.",
+   "pt": "O maior shopping de Logan, aberto em 1989 e espalhado num único piso bem comprido, com mais de 200 lojas, cinema e uma estação de ônibus dentro."
+  },
+  "desc": {
+   "en": "The Hyperdome opened its doors in August 1989 with 144 retailers, and Shopping Centre News later described it as Queensland's first fully themed retail centre. It is Logan's largest shopping centre and, according to Wikipedia, one of the largest single-storey centres in Australia, which makes it an excellent place to get your daily steps.\n\nToday it has more than 200 retailers, including supermarkets and discount department stores, a cinema, bowling and a council library. In November 2025 MA Financial agreed to buy the wider 44-hectare Hyperdome Town Centre from QIC for A$678.7 million, so changes may follow.",
+   "pt": "O Hyperdome abriu as portas em agosto de 1989 com 144 lojas, e a revista Shopping Centre News o descreveu depois como o primeiro shopping totalmente temático de Queensland. É o maior shopping de Logan e, segundo a Wikipedia, um dos maiores shoppings de um só piso da Austrália, o que faz dele um ótimo lugar para bater a meta de passos do dia.\n\nHoje são mais de 200 lojas, entre elas supermercados e lojas de departamentos populares, além de cinema, boliche e uma biblioteca municipal. Em novembro de 2025 a MA Financial acertou a compra do Hyperdome Town Centre, área de 44 hectares, da QIC por A$678,7 milhões, então mudanças podem vir."
+  },
+  "facts": [
+   {
+    "en": "Opened in August 1989 with 144 retailers (Wikipedia gives July 1989 for the official opening).",
+    "pt": "Abriu em agosto de 1989 com 144 lojas (a Wikipedia dá julho de 1989 para a inauguração oficial)."
+   },
+   {
+    "en": "Described as Logan's largest shopping centre.",
+    "pt": "Descrito como o maior shopping de Logan."
+   },
+   {
+    "en": "Loganholme bus station is inside the centre.",
+    "pt": "A estação de ônibus Loganholme fica dentro do shopping."
+   },
+   {
+    "en": "In November 2025 MA Financial agreed to buy the 44 ha Hyperdome Town Centre from QIC for A$678.7 million.",
+    "pt": "Em novembro de 2025 a MA Financial acertou a compra do Hyperdome Town Centre, de 44 ha, da QIC por A$678,7 milhões."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Centre hours are generally 9:00–17:30 on weekdays as of November 2026, with late-night trading on Thursdays and shorter weekend hours; supermarkets, cinemas and restaurants keep their own. Check the website before you go.",
+    "pt": "O shopping abre em geral das 9h às 17h30 nos dias úteis (novembro de 2026), com horário estendido às quintas e mais curto nos fins de semana; supermercados, cinemas e restaurantes têm horário próprio. Confira no site antes de ir."
+   },
+   "price": {
+    "en": "Free to enter.",
+    "pt": "Entrada livre."
+   },
+   "access": {
+    "en": "Loganholme bus station is inside the centre.",
+    "pt": "A estação de ônibus Loganholme fica dentro do shopping."
+   },
+   "address": "Pacific Highway and Bryants Road, Shailer Park"
+  },
+  "sources": [
+   {
+    "t": "Logan Hyperdome — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Logan_Hyperdome"
+   },
+   {
+    "t": "Hyperdome celebrates 30 years as Logan's largest shopping destination — Shopping Centre News",
+    "u": "https://shoppingcentrenews.com.au/latest-news/industry-news/hyperdome-celebrates-30-years-as-logans-largest-shopping-destination/"
+   },
+   {
+    "t": "MA Financial buys Loganholme Hyperdome from QIC — The Urban Developer",
+    "u": "https://www.theurbandeveloper.com/articles/ma-financial-loganholme-hyperdome-queensland-sold-qic"
+   }
+  ],
+  "checked": "2026-11-30"
+ },
+ {
+  "slug": "grand-plaza-browns-plains",
+  "section": "shopping",
+  "type": "mall",
+  "name": {
+   "en": "Grand Plaza, Browns Plains",
+   "pt": "Grand Plaza, Browns Plains"
+  },
+  "suburb": "Browns Plains",
+  "region": "logan",
+  "lat": -27.6627,
+  "lng": 153.0408,
+  "year": 1994,
+  "tags": [
+   "shopping",
+   "free"
+  ],
+  "summary": {
+   "en": "A single-level regional centre in Logan, opened in 1994 with a fountain and live palm trees, and later a pioneer of drone deliveries from its rooftop.",
+   "pt": "Um shopping regional de um piso só em Logan, aberto em 1994 com fonte e palmeiras de verdade, e depois pioneiro em entregas por drone a partir do telhado."
+  },
+  "desc": {
+   "en": "Grand Plaza opened in October 1994 to serve the fast-growing Browns Plains area, with a fountain, live palm trees and a bright central atrium. A A$55 million development finished in 2006 added Kmart, Aldi, new shops and a multi-deck car park, giving it six major stores under one roof.\n\nIt has also had a taste of the future: owner Vicinity Centres says it was the first shopping centre in the world to trial drone deliveries from its roof, a trial Wikipedia dates to 2021. Everything sits on one level, which makes it easy going with a pram or a trolley.",
+   "pt": "O Grand Plaza abriu em outubro de 1994 para atender a região de Browns Plains, que crescia rápido, com fonte, palmeiras de verdade e um átrio central bem iluminado. Uma obra de A$55 milhões concluída em 2006 acrescentou Kmart, Aldi, novas lojas e um estacionamento de vários andares, somando seis grandes lojas sob o mesmo teto.\n\nEle também já provou um pouco do futuro: a dona, Vicinity Centres, diz que foi o primeiro shopping do mundo a testar entregas por drone a partir do telhado, teste que a Wikipedia situa em 2021. Tudo fica num só piso, o que facilita a vida de quem anda com carrinho de bebê ou de compras."
+  },
+  "facts": [
+   {
+    "en": "Opened in October 1994.",
+    "pt": "Inaugurado em outubro de 1994."
+   },
+   {
+    "en": "A A$55 million expansion was completed in 2006.",
+    "pt": "Uma ampliação de A$55 milhões foi concluída em 2006."
+   },
+   {
+    "en": "Vicinity Centres says it was the first shopping centre in the world to pilot drone deliveries from its rooftop.",
+    "pt": "A Vicinity Centres diz que foi o primeiro shopping do mundo a testar entregas por drone a partir do telhado."
+   },
+   {
+    "en": "Its anchors are Big W, Kmart, Target, Aldi, Coles and Woolworths.",
+    "pt": "As lojas-âncora são Big W, Kmart, Target, Aldi, Coles e Woolworths."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Centre hours are generally 9:00–17:30 on weekdays as of November 2026, with late-night trading on Thursdays and shorter weekend hours; supermarkets, cinemas and restaurants keep their own. Check the website before you go.",
+    "pt": "O shopping abre em geral das 9h às 17h30 nos dias úteis (novembro de 2026), com horário estendido às quintas e mais curto nos fins de semana; supermercados, cinemas e restaurantes têm horário próprio. Confira no site antes de ir."
+   },
+   "price": {
+    "en": "Free to enter.",
+    "pt": "Entrada livre."
+   },
+   "access": {
+    "en": "A terminus for several bus routes from Logan and Brisbane; check the Translink Journey Planner.",
+    "pt": "Ponto final de várias linhas de ônibus de Logan e Brisbane; confira no Translink Journey Planner."
+   },
+   "address": "27–49 Browns Plains Road, Browns Plains",
+   "website": "https://www.grandplaza.com.au/"
+  },
+  "sources": [
+   {
+    "t": "Grand Plaza celebrates 30 years — Vicinity Centres",
+    "u": "https://www.vicinity.com.au/about-us/newsroom/vicinity-news/grand-plaza-celebrates-30-years"
+   },
+   {
+    "t": "Browns Plains, Queensland — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Browns_Plains,_Queensland"
+   },
+   {
+    "t": "Grand Plaza — Grand Plaza",
+    "u": "https://www.grandplaza.com.au/"
+   }
+  ],
+  "checked": "2026-11-30"
+ },
+ {
+  "slug": "orion-springfield-central",
+  "section": "shopping",
+  "type": "mall",
+  "name": {
+   "en": "Orion Springfield Central",
+   "pt": "Orion Springfield Central"
+  },
+  "suburb": "Springfield Central",
+  "region": "ipswich",
+  "lat": -27.6778,
+  "lng": 152.9026,
+  "year": 2007,
+  "tags": [
+   "shopping",
+   "free",
+   "family"
+  ],
+  "summary": {
+   "en": "The shopping heart of the planned city of Springfield, opened in 2007 as a showcase of green design and linked to the train station and Orion Lagoon.",
+   "pt": "O coração comercial da cidade planejada de Springfield, aberto em 2007 como vitrine de construção sustentável e ligado à estação de trem e à Orion Lagoon."
+  },
+  "desc": {
+   "en": "Premier Peter Beattie opened the first stage of Orion on 16 March 2007, and the Queensland Government billed the finished project as set to become the largest eco-friendly shopping centre in the world. Natural ventilation and smart air-conditioning design cut its power demand by 42 per cent, according to the government's statement.\n\nA second stage roughly doubled the centre in the mid-2010s. Developer and owner Mirvac now lists more than 150 specialty stores, the major supermarkets and discount department stores, a cinema and Timezone. The centre connects directly to Springfield Central station and to Orion Lagoon, a free public swimming lagoon, so a shopping trip can end with a dip.",
+   "pt": "O premiê Peter Beattie inaugurou a primeira etapa do Orion em 16 de março de 2007, e o governo de Queensland anunciou que o projeto completo seria o maior shopping ecológico do mundo. Ventilação natural e um projeto esperto de ar-condicionado cortaram em 42% a demanda de energia, segundo o comunicado do governo.\n\nUma segunda etapa praticamente dobrou o shopping em meados da década de 2010. A Mirvac, que o construiu e é a dona, lista hoje mais de 150 lojas, os grandes supermercados e lojas de departamentos populares, cinema e Timezone. O shopping se liga direto à estação Springfield Central e à Orion Lagoon, uma lagoa pública e gratuita para nadar, então as compras podem terminar com um mergulho."
+  },
+  "facts": [
+   {
+    "en": "Stage one was opened by Premier Peter Beattie on 16 March 2007 and cost A$155 million.",
+    "pt": "A primeira etapa foi inaugurada pelo premiê Peter Beattie em 16 de março de 2007 e custou A$155 milhões."
+   },
+   {
+    "en": "The government said its design cut power demand by 42 per cent.",
+    "pt": "O governo disse que o projeto reduziu em 42% a demanda de energia."
+   },
+   {
+    "en": "Mirvac lists a gross lettable area of 73,699 m² and more than 150 specialty stores.",
+    "pt": "A Mirvac informa 73.699 m² de área locável e mais de 150 lojas."
+   },
+   {
+    "en": "Connected directly to Springfield Central station and Orion Lagoon.",
+    "pt": "Ligado diretamente à estação Springfield Central e à Orion Lagoon."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Centre hours are generally 9:00–17:30 on weekdays as of November 2026, with late-night trading on Thursdays and shorter weekend hours; supermarkets, cinemas and restaurants keep their own. Check the website before you go.",
+    "pt": "O shopping abre em geral das 9h às 17h30 nos dias úteis (novembro de 2026), com horário estendido às quintas e mais curto nos fins de semana; supermercados, cinemas e restaurantes têm horário próprio. Confira no site antes de ir."
+   },
+   "price": {
+    "en": "Free to enter.",
+    "pt": "Entrada livre."
+   },
+   "access": {
+    "en": "Springfield Central station (Springfield line) connects to the centre.",
+    "pt": "A estação Springfield Central (linha Springfield) se liga ao shopping."
+   },
+   "address": "1 Main Street, Springfield Central",
+   "website": "https://www.orionspringfieldcentral.com.au/"
+  },
+  "sources": [
+   {
+    "t": "Orion Springfield Central — Mirvac",
+    "u": "https://mirvac.com/investor-centre/property-portfolio/retail/orion-springfield-central"
+   },
+   {
+    "t": "Premier opens Orion at Springfield, 16 March 2007 — Queensland Government Ministerial Media Statements",
+    "u": "https://statements.qld.gov.au/statements/45952"
+   },
+   {
+    "t": "Orion Springfield Central — Orion Springfield Central",
+    "u": "https://www.orionspringfieldcentral.com.au/"
+   }
+  ],
+  "checked": "2026-11-30"
+ },
+ {
+  "slug": "riverlink-ipswich",
+  "section": "shopping",
+  "type": "mall",
+  "name": {
+   "en": "Riverlink Shopping Centre",
+   "pt": "Riverlink Shopping Centre"
+  },
+  "suburb": "North Ipswich",
+  "region": "ipswich",
+  "lat": -27.6077,
+  "lng": 152.7579,
+  "year": 2007,
+  "tags": [
+   "shopping",
+   "free",
+   "riverside"
+  ],
+  "summary": {
+   "en": "Ipswich's riverside shopping centre on the Bremer, split in two by a railway line and linked by a footbridge to the heritage city centre.",
+   "pt": "O shopping de Ipswich à beira do rio Bremer, dividido em dois por uma linha de trem e ligado por uma passarela ao centro histórico da cidade."
+  },
+  "desc": {
+   "en": "Riverlink opened in 2007 in two stages, Riverlink West on 5 April and Riverlink East on 31 May. A railway line runs right between the two halves. Visit Brisbane says the site was Ipswich's first railway workshop and that restored steam trains still cross between the malls; Queensland Places links the site instead to the old gasworks beside the line.\n\nWhatever stood here before, today's centre has more than 150 stores, the major supermarkets, a cinema and a riverside dining strip with sunset views over the Bremer. A footbridge crosses the river to the Ipswich city centre, so it pairs easily with a walk among the old town's heritage buildings.",
+   "pt": "O Riverlink abriu em 2007 em duas etapas: Riverlink West em 5 de abril e Riverlink East em 31 de maio. Uma linha de trem passa bem no meio das duas metades. O Visit Brisbane diz que o terreno foi a primeira oficina ferroviária de Ipswich e que trens a vapor restaurados ainda cruzam entre os dois blocos; o Queensland Places liga o terreno, em vez disso, à antiga usina de gás ao lado da linha.\n\nSeja o que for que existia ali, o shopping de hoje tem mais de 150 lojas, os grandes supermercados, cinema e uma área de restaurantes à beira do rio, com pôr do sol sobre o Bremer. Uma passarela atravessa o rio até o centro de Ipswich, então dá para combinar com um passeio entre os prédios históricos da cidade."
+  },
+  "facts": [
+   {
+    "en": "Riverlink West opened on 5 April 2007 and Riverlink East on 31 May 2007.",
+    "pt": "O Riverlink West abriu em 5 de abril de 2007 e o Riverlink East em 31 de maio de 2007."
+   },
+   {
+    "en": "A railway line divides the centre into two parts.",
+    "pt": "Uma linha de trem divide o shopping em duas partes."
+   },
+   {
+    "en": "Owned and managed by Leda Group; more than 150 stores.",
+    "pt": "Pertence à Leda Group, que o administra; mais de 150 lojas."
+   },
+   {
+    "en": "Queensland Places lists Riverlink among the casualties of the January 2011 Bremer River flood.",
+    "pt": "O Queensland Places cita o Riverlink entre os atingidos pela cheia do rio Bremer em janeiro de 2011."
+   },
+   {
+    "en": "Visit Brisbane says the site was Ipswich's first railway workshop; Queensland Places ties it to the former gasworks.",
+    "pt": "O Visit Brisbane diz que ali foi a primeira oficina ferroviária de Ipswich; o Queensland Places liga o terreno à antiga usina de gás."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Centre hours are generally 9:00–17:30 on weekdays as of November 2026, with late-night trading on Thursdays and shorter weekend hours; supermarkets, cinemas and restaurants keep their own. Check the website before you go.",
+    "pt": "O shopping abre em geral das 9h às 17h30 nos dias úteis (novembro de 2026), com horário estendido às quintas e mais curto nos fins de semana; supermercados, cinemas e restaurantes têm horário próprio. Confira no site antes de ir."
+   },
+   "price": {
+    "en": "Free to enter.",
+    "pt": "Entrada livre."
+   },
+   "access": {
+    "en": "Bus interchange at the centre; a footbridge across the Bremer leads to the Ipswich city centre.",
+    "pt": "Terminal de ônibus no shopping; uma passarela sobre o Bremer leva ao centro de Ipswich."
+   },
+   "address": "Corner Downs Street and The Terrace, North Ipswich",
+   "website": "https://www.riverlink.net.au/"
+  },
+  "sources": [
+   {
+    "t": "Riverlink Shopping Centre — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Riverlink_Shopping_Centre"
+   },
+   {
+    "t": "Ipswich Riverlink Shopping Centre — Visit Brisbane",
+    "u": "https://visit.brisbane.qld.au/things-to-do/ipswich/eat-and-drink/ipswich-riverlink-shopping-centre-79aa"
+   },
+   {
+    "t": "North Ipswich — Queensland Places",
+    "u": "https://queenslandplaces.com.au/node/649"
+   },
+   {
+    "t": "Riverlink Shopping Centre — Riverlink",
+    "u": "https://www.riverlink.net.au/"
+   }
+  ],
+  "checked": "2026-11-30",
+  "photo": "Riverlink Shopping Centre, North Ipswich, Queensland 02.jpg"
+ },
+ {
+  "slug": "capalaba-park",
+  "section": "shopping",
+  "type": "mall",
+  "name": {
+   "en": "Capalaba Park Shopping Centre",
+   "pt": "Capalaba Park Shopping Centre"
+  },
+  "suburb": "Capalaba",
+  "region": "redlands",
+  "lat": -27.5235,
+  "lng": 153.1907,
+  "tags": [
+   "shopping",
+   "free",
+   "history"
+  ],
+  "summary": {
+   "en": "The Redlands' main shopping centre, opened in the early 1980s on the site of one of Queensland's earliest drive-in cinemas.",
+   "pt": "O principal shopping de Redlands, aberto no início dos anos 1980 no terreno de um dos primeiros cinemas drive-in de Queensland."
+  },
+  "desc": {
+   "en": "Before the shops, there were the movies. A drive-in theatre opened here in December 1955 at the corner of Redland Bay and Mount Cotton Roads. Wikipedia calls it Queensland's first drive-in, while other sources describe it as Brisbane's first. It closed in 1979 to make way for the shopping centre, which Wikipedia says opened in 1981, and moved to a new site nearby until 1997.\n\nToday Capalaba Park is an everyday centre for the Redlands, with supermarkets, discount department stores and a range of specialty shops. Capalaba bus station and the library are right beside it, making it a handy stop on the way to the bay.",
+   "pt": "Antes das lojas, vieram os filmes. Um cinema drive-in abriu aqui em dezembro de 1955, na esquina da Redland Bay Road com a Mount Cotton Road. A Wikipedia o chama de primeiro drive-in de Queensland, enquanto outras fontes o descrevem como o primeiro de Brisbane. Ele fechou em 1979 para dar lugar ao shopping, que segundo a Wikipedia abriu em 1981, e funcionou num terreno vizinho até 1997.\n\nHoje o Capalaba Park é o shopping do dia a dia de Redlands, com supermercados, lojas de departamentos populares e várias lojas menores. A estação de ônibus Capalaba e a biblioteca ficam ao lado, o que faz dele uma parada prática a caminho da baía."
+  },
+  "facts": [
+   {
+    "en": "A drive-in theatre opened on the site in December 1955.",
+    "pt": "Um cinema drive-in abriu no terreno em dezembro de 1955."
+   },
+   {
+    "en": "The drive-in closed in 1979 for the shopping centre and reopened nearby in 1980, closing for good in 1997.",
+    "pt": "O drive-in fechou em 1979 por causa do shopping e reabriu ao lado em 1980, fechando de vez em 1997."
+   },
+   {
+    "en": "Wikipedia gives 1981 as the centre's opening year.",
+    "pt": "A Wikipedia dá 1981 como o ano de abertura do shopping."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Centre hours are generally 9:00–17:30 on weekdays as of November 2026, with late-night trading on Thursdays and shorter weekend hours; supermarkets, cinemas and restaurants keep their own. Check the website before you go.",
+    "pt": "O shopping abre em geral das 9h às 17h30 nos dias úteis (novembro de 2026), com horário estendido às quintas e mais curto nos fins de semana; supermercados, cinemas e restaurantes têm horário próprio. Confira no site antes de ir."
+   },
+   "price": {
+    "en": "Free to enter.",
+    "pt": "Entrada livre."
+   },
+   "access": {
+    "en": "Capalaba bus station is next to the centre.",
+    "pt": "A estação de ônibus Capalaba fica ao lado do shopping."
+   },
+   "address": "45 Redland Bay Road, Capalaba",
+   "website": "https://www.capalabapark.com.au/"
+  },
+  "sources": [
+   {
+    "t": "Capalaba, Queensland — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Capalaba,_Queensland"
+   },
+   {
+    "t": "Capalaba Drive-In — Cinema Treasures",
+    "u": "https://cinematreasures.org/theaters/53346"
+   },
+   {
+    "t": "Capalaba Park Shopping Centre — Capalaba Park",
+    "u": "https://www.capalabapark.com.au/"
+   }
+  ],
+  "checked": "2026-11-30"
+ },
+ {
+  "slug": "dfo-brisbane",
+  "section": "shopping",
+  "type": "mall",
+  "name": {
+   "en": "DFO Brisbane",
+   "pt": "DFO Brisbane"
+  },
+  "suburb": "Brisbane Airport",
+  "region": "brisbane",
+  "lat": -27.415,
+  "lng": 153.0796,
+  "year": 2005,
+  "tags": [
+   "shopping",
+   "free"
+  ],
+  "summary": {
+   "en": "A big factory-outlet centre at Brisbane Airport's Skygate precinct, minutes from the terminals and handy for a last shopping run before a flight.",
+   "pt": "Um grande outlet no complexo Skygate do aeroporto de Brisbane, a poucos minutos dos terminais, ótimo para uma última rodada de compras antes do voo."
+  },
+  "desc": {
+   "en": "DFO Brisbane opened to the public on 8 September 2005 as the first building in the airport's commercial precinct: a 24,000 m² outlet centre with more than 100 brand stores selling fashion, footwear and homewares at discounted prices. An expansion completed in 2017 added about 30 more stores.\n\nIt sits in the Skygate precinct alongside a homemaker centre and other shops. Brisbane Airport runs a free Skygate Loop bus from both terminals, so a long layover can turn into an outlet hunt. Leave room in your suitcase.",
+   "pt": "O DFO Brisbane abriu ao público em 8 de setembro de 2005 como o primeiro prédio do polo comercial do aeroporto: um outlet de 24.000 m² com mais de 100 lojas de marca vendendo moda, calçados e artigos para casa com desconto. Uma ampliação concluída em 2017 acrescentou cerca de 30 lojas.\n\nEle fica no complexo Skygate, ao lado de um centro de decoração e de outras lojas. O aeroporto de Brisbane tem um ônibus gratuito, o Skygate Loop, que sai dos dois terminais, então uma conexão longa pode virar uma caça às pechinchas. Deixe espaço na mala."
+  },
+  "facts": [
+   {
+    "en": "Opened to the public on 8 September 2005, with more than 100 brand stores in 24,000 m².",
+    "pt": "Abriu ao público em 8 de setembro de 2005, com mais de 100 lojas de marca em 24.000 m²."
+   },
+   {
+    "en": "An expansion with 30 new stores was completed in 2017 as part of a A$35 million Skygate redevelopment.",
+    "pt": "Uma ampliação com 30 novas lojas foi concluída em 2017, dentro de uma reforma de A$35 milhões do Skygate."
+   },
+   {
+    "en": "A free Skygate Loop bus links it with the Domestic and International terminals.",
+    "pt": "Um ônibus gratuito, o Skygate Loop, liga o outlet aos terminais doméstico e internacional."
+   },
+   {
+    "en": "Open 10:00–18:00 daily as of November 2026.",
+    "pt": "Aberto todos os dias das 10h às 18h (novembro de 2026)."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Daily 10:00–18:00 as of November 2026; check the website for public holidays.",
+    "pt": "Todos os dias das 10h às 18h (novembro de 2026); confira feriados no site."
+   },
+   "price": {
+    "en": "Free to enter.",
+    "pt": "Entrada livre."
+   },
+   "access": {
+    "en": "Free Skygate Loop bus from both airport terminals; Translink bus 590 also serves Skygate.",
+    "pt": "Ônibus gratuito Skygate Loop a partir dos dois terminais do aeroporto; a linha 590 da Translink também passa pelo Skygate."
+   },
+   "address": "18th Avenue, Skygate, Brisbane Airport",
+   "website": "https://www.brisbane.dfo.com.au/"
+  },
+  "sources": [
+   {
+    "t": "'Australia's most innovative on-airport retail development' opens at Brisbane Airport — The Moodie Davitt Report",
+    "u": "https://moodiedavittreport.com/australias-most-innovative-on-airport-retail-development-opens-at-brisbane-airport-070905"
+   },
+   {
+    "t": "New large format retail centre for Skygate — Brisbane Airport Newsroom",
+    "u": "https://newsroom.bne.com.au/new-large-format-retail-centre-for-skygate-brisbane-airport/"
+   },
+   {
+    "t": "Terminal transfers — Brisbane Airport",
+    "u": "https://bne.com.au/passenger/to-and-from/terminal-transfers"
+   },
+   {
+    "t": "DFO Brisbane — DFO",
+    "u": "https://www.brisbane.dfo.com.au/"
+   }
+  ],
+  "checked": "2026-11-30",
+  "photo": "DFO Brisbane at Brisbane Airport, Queensland.jpg"
+ },
+ {
+  "slug": "wintergarden-brisbane",
+  "section": "shopping",
+  "type": "mall",
+  "name": {
+   "en": "Wintergarden",
+   "pt": "Wintergarden"
+  },
+  "suburb": "Brisbane City",
+  "region": "brisbane",
+  "lat": -27.4693,
+  "lng": 153.0264,
+  "year": 1982,
+  "tags": [
+   "shopping",
+   "free",
+   "history"
+  ],
+  "summary": {
+   "en": "The Queen Street Mall's first shopping centre, opened in 1982 on the site of the old Wintergarden Theatre and expanded with a Harry Seidler-designed second stage.",
+   "pt": "O primeiro shopping da Queen Street Mall, aberto em 1982 no lugar do antigo Wintergarden Theatre e ampliado com uma segunda etapa projetada por Harry Seidler."
+  },
+  "desc": {
+   "en": "The name is a nod to the past: the 2,000-seat Wintergarden Theatre screened films here from 1924 until 1973. Premier Joh Bjelke-Petersen opened the shopping centre in 1982, ahead of the Brisbane Commonwealth Games. Its first stage, designed by Robin Gibson, introduced the CBD's first food courts.\n\nA second stage designed by Harry Seidler followed in 1987, along with a hotel above, and a refurbishment was completed in 2012. Today it has more than 60 stores over three levels, with fashion and beauty flagships. Owner IFM Investors has proposed a mixed-use redevelopment, so the centre may change in coming years.",
+   "pt": "O nome é uma homenagem ao passado: o Wintergarden Theatre, com 2.000 lugares, exibiu filmes aqui de 1924 a 1973. O premiê Joh Bjelke-Petersen inaugurou o shopping em 1982, pouco antes dos Jogos da Commonwealth em Brisbane. A primeira etapa, projetada por Robin Gibson, trouxe as primeiras praças de alimentação do centro da cidade.\n\nUma segunda etapa, projetada por Harry Seidler, veio em 1987, com um hotel em cima, e uma reforma foi concluída em 2012. Hoje são mais de 60 lojas em três pisos, com lojas-conceito de moda e beleza. A dona, IFM Investors, propôs um projeto de uso misto, então o shopping pode mudar nos próximos anos."
+  },
+  "facts": [
+   {
+    "en": "The Wintergarden Theatre on the site operated as a cinema from 1924 to 1973.",
+    "pt": "O Wintergarden Theatre, que ficava ali, funcionou como cinema de 1924 a 1973."
+   },
+   {
+    "en": "The shopping centre opened in 1982 with the CBD's first food courts.",
+    "pt": "O shopping abriu em 1982 com as primeiras praças de alimentação do centro."
+   },
+   {
+    "en": "Stage one was designed by Robin Gibson, stage two (1987) by Harry Seidler.",
+    "pt": "A primeira etapa foi projetada por Robin Gibson; a segunda (1987), por Harry Seidler."
+   },
+   {
+    "en": "IFM Investors lists a gross lettable area of 13,951 m² and a refurbishment in 2012.",
+    "pt": "A IFM Investors informa 13.951 m² de área locável e uma reforma em 2012."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Centre hours are generally 9:00–17:30 on weekdays as of November 2026, with late-night trading on Thursdays and shorter weekend hours; supermarkets, cinemas and restaurants keep their own. Check the website before you go.",
+    "pt": "O shopping abre em geral das 9h às 17h30 nos dias úteis (novembro de 2026), com horário estendido às quintas e mais curto nos fins de semana; supermercados, cinemas e restaurantes têm horário próprio. Confira no site antes de ir."
+   },
+   "price": {
+    "en": "Free to enter.",
+    "pt": "Entrada livre."
+   },
+   "access": {
+    "en": "On the Queen Street Mall; Central station and Queen Street bus station are a short walk away.",
+    "pt": "Na Queen Street Mall; a estação Central e a estação de ônibus Queen Street ficam a poucos passos."
+   },
+   "address": "171–209 Queen Street, Brisbane City",
+   "website": "https://wgarden.com.au/"
+  },
+  "sources": [
+   {
+    "t": "Wintergarden, Brisbane — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Wintergarden,_Brisbane"
+   },
+   {
+    "t": "Our Story — Wintergarden",
+    "u": "https://wgarden.com.au/our-story/"
+   },
+   {
+    "t": "Wintergarden — IFM Investors",
+    "u": "https://www.ifminvestors.com/en-au/capabilities/real-estate/our-real-estate-portfolio/wintergarden/"
+   }
+  ],
+  "checked": "2026-11-30"
+ },
+ {
+  "slug": "macarthur-central",
+  "section": "shopping",
+  "type": "mall",
+  "name": {
+   "en": "MacArthur Central",
+   "pt": "MacArthur Central"
+  },
+  "suburb": "Brisbane City",
+  "region": "brisbane",
+  "lat": -27.4685,
+  "lng": 153.0279,
+  "tags": [
+   "shopping",
+   "free",
+   "heritage"
+  ],
+  "summary": {
+   "en": "A city-block shopping centre at Queen and Edward Streets wrapped around heritage-listed MacArthur Chambers, mixing luxury watches and jewellery with an everyday supermarket.",
+   "pt": "Um shopping que ocupa um quarteirão inteiro na esquina da Queen com a Edward Street, em volta do tombado MacArthur Chambers, misturando relógios e joias de luxo com um supermercado do dia a dia."
+  },
+  "desc": {
+   "en": "MacArthur Central fills an entire city block around MacArthur Chambers, the heritage-listed 1930s AMP building that served as General Douglas MacArthur's headquarters during the Second World War. The block was redeveloped in the late 1990s, and a 2009–10 upgrade brought Woolworths, which Wikipedia describes as the first full-line supermarket in the CBD.\n\nThe ground floor is pure Edward Street polish, with Apple on the corner and names such as Paspaley, Longines and TAG Heuer, while the levels above cover groceries, discount stores and a food court. The MacArthur Museum on the eighth floor makes a fine detour between shops.",
+   "pt": "O MacArthur Central ocupa um quarteirão inteiro em volta do MacArthur Chambers, o prédio tombado da AMP dos anos 1930 que serviu de quartel-general ao general Douglas MacArthur na Segunda Guerra Mundial. O quarteirão foi remodelado no fim dos anos 1990, e uma reforma em 2009–10 trouxe a Woolworths, que a Wikipedia descreve como o primeiro supermercado completo do centro da cidade.\n\nO térreo tem todo o brilho da Edward Street, com a Apple na esquina e nomes como Paspaley, Longines e TAG Heuer, enquanto os pisos de cima reúnem mercado, lojas populares e praça de alimentação. O MacArthur Museum, no oitavo andar, é um ótimo desvio entre uma loja e outra."
+  },
+  "facts": [
+   {
+    "en": "Occupies a whole city block, including heritage-listed MacArthur Chambers (Queensland Heritage Register 600147).",
+    "pt": "Ocupa um quarteirão inteiro, incluindo o tombado MacArthur Chambers (Registro de Patrimônio de Queensland 600147)."
+   },
+   {
+    "en": "Woolworths opened in 2009–10, described as the first full-line supermarket in the CBD.",
+    "pt": "A Woolworths abriu em 2009–10, descrita como o primeiro supermercado completo do centro."
+   },
+   {
+    "en": "The Apple store on the Queen and Edward corner opened in January 2014.",
+    "pt": "A loja da Apple na esquina da Queen com a Edward abriu em janeiro de 2014."
+   },
+   {
+    "en": "Owned by Precision Group since 2006.",
+    "pt": "Pertence à Precision Group desde 2006."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Centre open Monday–Saturday 7:00–21:00 and Sunday 9:00–18:00 as of November 2026; individual shops keep shorter hours.",
+    "pt": "O centro abre de segunda a sábado das 7h às 21h e aos domingos das 9h às 18h (novembro de 2026); cada loja tem horário próprio, mais curto."
+   },
+   "price": {
+    "en": "Free to enter.",
+    "pt": "Entrada livre."
+   },
+   "access": {
+    "en": "A short walk from Central station and the Queen Street Mall.",
+    "pt": "A poucos passos da estação Central e da Queen Street Mall."
+   },
+   "address": "255 Queen Street, Brisbane City",
+   "website": "https://www.macarthurcentral.com.au/"
+  },
+  "sources": [
+   {
+    "t": "MacArthur Central — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/MacArthur_Central"
+   },
+   {
+    "t": "MacArthur Central Shopping Centre — MacArthur Central",
+    "u": "https://www.macarthurcentral.com.au/"
+   },
+   {
+    "t": "Edward Street, Brisbane — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Edward_Street,_Brisbane"
+   }
+  ],
+  "checked": "2026-11-30"
+ },
+ {
+  "slug": "queensplaza",
+  "section": "shopping",
+  "type": "mall",
+  "name": {
+   "en": "QueensPlaza",
+   "pt": "QueensPlaza"
+  },
+  "suburb": "Brisbane City",
+  "region": "brisbane",
+  "lat": -27.4683,
+  "lng": 153.0261,
+  "year": 2005,
+  "tags": [
+   "shopping",
+   "free"
+  ],
+  "summary": {
+   "en": "Brisbane's luxury shopping address, opened in 2005 between the Queen Street Mall and Edward Street, with international fashion houses and Queensland's flagship David Jones.",
+   "pt": "O endereço do luxo em Brisbane, aberto em 2005 entre a Queen Street Mall e a Edward Street, com grifes internacionais e a principal David Jones de Queensland."
+  },
+  "desc": {
+   "en": "QueensPlaza opened its first stage on 1 June 2005, with frontages to the Queen Street Mall, Edward Street and Adelaide Street. A second stage followed in 2007, and an expanded David Jones opened in February 2008. Building it cost the city an old favourite: the Shingle Inn café was demolished in 2002, though its fittings were saved and reinstalled in City Hall in 2013.\n\nVisit Brisbane describes the ground floor as a mecca of luxury labels, from Louis Vuitton and Gucci to Tiffany & Co. and Dior, with Australian designers on the level above. Window-shopping here costs nothing at all.",
+   "pt": "O QueensPlaza abriu a primeira etapa em 1º de junho de 2005, com entradas pela Queen Street Mall, pela Edward Street e pela Adelaide Street. Uma segunda etapa veio em 2007, e uma David Jones ampliada abriu em fevereiro de 2008. A obra custou à cidade um velho favorito: o café Shingle Inn foi demolido em 2002, mas a decoração foi guardada e remontada na City Hall em 2013.\n\nO Visit Brisbane descreve o térreo como a meca das grifes de luxo, de Louis Vuitton e Gucci a Tiffany & Co. e Dior, com estilistas australianos no piso de cima. Olhar vitrine aqui não custa nada."
+  },
+  "facts": [
+   {
+    "en": "Stage one opened on 1 June 2005; the expanded David Jones opened in February 2008.",
+    "pt": "A primeira etapa abriu em 1º de junho de 2005; a David Jones ampliada abriu em fevereiro de 2008."
+   },
+   {
+    "en": "About 36,000 m² over five floors, with five levels of basement parking.",
+    "pt": "Cerca de 36.000 m² em cinco pisos, com cinco níveis de estacionamento no subsolo."
+   },
+   {
+    "en": "The Shingle Inn café at 254 Edward Street was demolished in 2002 to make way for it.",
+    "pt": "O café Shingle Inn, na Edward Street 254, foi demolido em 2002 para dar lugar ao shopping."
+   },
+   {
+    "en": "Home to Queensland's flagship David Jones, according to Visit Brisbane.",
+    "pt": "Abriga a principal David Jones de Queensland, segundo o Visit Brisbane."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Centre hours are generally 9:00–17:30 on weekdays as of November 2026, with late-night trading on Thursdays and shorter weekend hours; supermarkets, cinemas and restaurants keep their own. Check the website before you go.",
+    "pt": "O shopping abre em geral das 9h às 17h30 nos dias úteis (novembro de 2026), com horário estendido às quintas e mais curto nos fins de semana; supermercados, cinemas e restaurantes têm horário próprio. Confira no site antes de ir."
+   },
+   "price": {
+    "en": "Free to enter.",
+    "pt": "Entrada livre."
+   },
+   "access": {
+    "en": "On the Queen Street Mall; Central station is a few minutes' walk up Edward Street.",
+    "pt": "Na Queen Street Mall; a estação Central fica a poucos minutos a pé pela Edward Street."
+   },
+   "address": "226 Queen Street, Brisbane City",
+   "website": "https://www.queensplaza.com.au/"
+  },
+  "sources": [
+   {
+    "t": "QueensPlaza — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/QueensPlaza"
+   },
+   {
+    "t": "Luxury shopping in Brisbane City — Visit Brisbane",
+    "u": "https://visit.brisbane.qld.au/inspiration/luxury-shopping-brisbane-city"
+   },
+   {
+    "t": "Edward Street, Brisbane — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Edward_Street,_Brisbane"
+   }
+  ],
+  "checked": "2026-11-30",
+  "photo": "Christmas tree at QueensPlaza, Brisbane, 2025.jpg"
+ },
+ {
+  "slug": "edward-street",
+  "section": "shopping",
+  "type": "shopping-street",
+  "name": {
+   "en": "Edward Street",
+   "pt": "Edward Street"
+  },
+  "suburb": "Brisbane City",
+  "region": "brisbane",
+  "lat": -27.469,
+  "lng": 153.0276,
+  "tags": [
+   "shopping",
+   "free",
+   "heritage"
+  ],
+  "summary": {
+   "en": "The CBD's high-fashion street, where luxury houses, jewellers and menswear tailors fill the blocks around the Queen Street Mall.",
+   "pt": "A rua da alta moda no centro, onde grifes de luxo, joalherias e alfaiatarias masculinas ocupam os quarteirões em volta da Queen Street Mall."
+  },
+  "desc": {
+   "en": "Edward Street runs one way through the CBD from Upper Edward Street down to Alice Street and the City Botanic Gardens. The stretch around the Queen Street Mall is what Wikipedia calls the central avenue of Brisbane's upmarket shopping district, and Visit Brisbane ranks it among the city's premier high-fashion streets.\n\nExpect international jewellers and watchmakers, a two-storey Hermès flagship at the Elizabeth Street corner, and menswear names such as Canali and M.J. Bale. Heritage buildings add character: the Rowes Building, Tattersall's Club with its public arcade, and MacArthur Chambers. Even if the price tags are out of reach, it is a handsome walk.",
+   "pt": "A Edward Street corta o centro em mão única, da Upper Edward Street até a Alice Street e o City Botanic Gardens. O trecho em volta da Queen Street Mall é o que a Wikipedia chama de avenida central do distrito de compras sofisticadas de Brisbane, e o Visit Brisbane a coloca entre as principais ruas de alta moda da cidade.\n\nEspere joalherias e relojoarias internacionais, uma Hermès de dois andares na esquina com a Elizabeth Street e marcas de moda masculina como Canali e M.J. Bale. Prédios históricos dão charme: o Rowes Building, o Tattersall's Club, com sua galeria aberta ao público, e o MacArthur Chambers. Mesmo que as etiquetas assustem, o passeio vale a pena."
+  },
+  "facts": [
+   {
+    "en": "A one-way street running from Upper Edward Street to Alice Street.",
+    "pt": "Rua de mão única, da Upper Edward Street até a Alice Street."
+   },
+   {
+    "en": "Hermès has a two-storey flagship at the corner of Edward and Elizabeth Streets.",
+    "pt": "A Hermès tem uma loja de dois andares na esquina da Edward com a Elizabeth Street."
+   },
+   {
+    "en": "Heritage-listed buildings along it include the Rowes Building (235 Edward Street) and Tattersall's Club (206 Edward Street).",
+    "pt": "Entre os prédios tombados estão o Rowes Building (Edward Street 235) e o Tattersall's Club (Edward Street 206)."
+   },
+   {
+    "en": "Central station sits at its upper end and the City Botanic Gardens at its lower end.",
+    "pt": "A estação Central fica na parte alta da rua e o City Botanic Gardens na parte baixa."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "A public street, open at all times; shops roughly 9:00–17:30, often later on Fridays.",
+    "pt": "Rua pública, aberta a qualquer hora; lojas mais ou menos das 9h às 17h30, muitas vezes até mais tarde às sextas."
+   },
+   "price": {
+    "en": "Free to wander.",
+    "pt": "Passear é grátis."
+   },
+   "access": {
+    "en": "Central station is at the top of the street; Queen Street bus station is a short walk away.",
+    "pt": "A estação Central fica no alto da rua; a estação de ônibus Queen Street fica a poucos passos."
+   },
+   "address": "Edward Street, between Ann and Charlotte Streets, Brisbane City"
+  },
+  "sources": [
+   {
+    "t": "Edward Street, Brisbane — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Edward_Street,_Brisbane"
+   },
+   {
+    "t": "Luxury shopping in Brisbane City — Visit Brisbane",
+    "u": "https://visit.brisbane.qld.au/inspiration/luxury-shopping-brisbane-city"
+   }
+  ],
+  "checked": "2026-11-30"
+ },
+ {
+  "slug": "rosalie-village",
+  "section": "shopping",
+  "type": "shopping-street",
+  "name": {
+   "en": "Rosalie Village",
+   "pt": "Rosalie Village"
+  },
+  "suburb": "Paddington",
+  "region": "brisbane",
+  "lat": -27.4658,
+  "lng": 152.9967,
+  "tags": [
+   "shopping",
+   "free",
+   "food"
+  ],
+  "summary": {
+   "en": "A compact village of cafés, restaurants, delis and boutiques around Baroona Road and Nash Street, in a pocket of Paddington that locals still call Rosalie.",
+   "pt": "Uma vilinha compacta de cafés, restaurantes, delicatessens e butiques em volta da Baroona Road com a Nash Street, num canto de Paddington que os moradores ainda chamam de Rosalie."
+  },
+  "desc": {
+   "en": "Rosalie was a suburb in its own right until 1975, when it became a neighbourhood within Paddington. Its shops cluster around the junction of Baroona Road and Nash Street and promote themselves together as Rosalie Village.\n\nVisit Brisbane calls it a well-kept local secret: renovated Queenslander houses hold international restaurants, cafés, a delicatessen, dessert and gelato spots, boutiques and a small boutique cinema. It is especially pretty in the evening when the street lights come on. The council's Rosalie Heritage Trail, a 2.1 km walk with 19 points of interest, starts at the same corner.",
+   "pt": "Rosalie foi um bairro próprio até 1975, quando passou a ser uma vizinhança dentro de Paddington. As lojas se concentram no cruzamento da Baroona Road com a Nash Street e se apresentam juntas como Rosalie Village.\n\nO Visit Brisbane a chama de segredo bem guardado dos moradores: casas Queenslander reformadas abrigam restaurantes de várias cozinhas do mundo, cafés, uma delicatessen, casas de sobremesa e gelato, butiques e um pequeno cinema de rua. Fica especialmente bonita à noite, quando as luzes da rua se acendem. A Rosalie Heritage Trail, trilha histórica da prefeitura com 2,1 km e 19 pontos de interesse, começa na mesma esquina."
+  },
+  "facts": [
+   {
+    "en": "Rosalie has been an official neighbourhood within Paddington since 1975.",
+    "pt": "Rosalie é oficialmente uma vizinhança dentro de Paddington desde 1975."
+   },
+   {
+    "en": "The shops cluster around the corner of Baroona Road and Nash Street.",
+    "pt": "As lojas se concentram na esquina da Baroona Road com a Nash Street."
+   },
+   {
+    "en": "Brisbane City Council's Rosalie Heritage Trail (2.1 km, 19 points of interest) starts at that corner.",
+    "pt": "A Rosalie Heritage Trail da prefeitura (2,1 km, 19 pontos de interesse) começa nessa esquina."
+   },
+   {
+    "en": "The village includes a boutique cinema with in-cinema dining, according to Visit Brisbane.",
+    "pt": "A vila tem um cinema pequeno com serviço de comida na sala, segundo o Visit Brisbane."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Shop and restaurant hours; many places open for dinner.",
+    "pt": "Horário de cada loja e restaurante; muitos abrem para o jantar."
+   },
+   "price": {
+    "en": "Free to wander.",
+    "pt": "Passear é grátis."
+   },
+   "access": {
+    "en": "Local buses run along Baroona Road; check the Translink Journey Planner.",
+    "pt": "Ônibus locais passam pela Baroona Road; confira no Translink Journey Planner."
+   },
+   "address": "160 Baroona Road, Paddington",
+   "website": "https://visit.brisbane.qld.au/things-to-do/western-suburbs/arts-and-culture/rosalie-village-3ac1"
+  },
+  "sources": [
+   {
+    "t": "Rosalie, Queensland — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Rosalie,_Queensland"
+   },
+   {
+    "t": "Rosalie Village — Visit Brisbane",
+    "u": "https://visit.brisbane.qld.au/things-to-do/western-suburbs/arts-and-culture/rosalie-village-3ac1"
+   },
+   {
+    "t": "Rosalie Heritage Trail — Brisbane City Council",
+    "u": "https://brisbane.qld.gov.au/things-to-see-and-do/outdoor-activities/walking-in-brisbane/heritage-trails/rosalie-heritage-trail"
+   }
+  ],
+  "checked": "2026-11-30"
+ },
+ {
+  "slug": "racecourse-road",
+  "section": "shopping",
+  "type": "shopping-street",
+  "name": {
+   "en": "Racecourse Road",
+   "pt": "Racecourse Road"
+  },
+  "suburb": "Hamilton",
+  "region": "brisbane",
+  "lat": -27.437,
+  "lng": 153.0645,
+  "tags": [
+   "shopping",
+   "free",
+   "food"
+  ],
+  "summary": {
+   "en": "A 900-metre strip of boutiques, gift shops, cafés and restaurants running from the river at Hamilton into Ascot.",
+   "pt": "Uma rua de 900 metros com butiques, lojas de presentes, cafés e restaurantes, que vai do rio em Hamilton até Ascot."
+  },
+  "desc": {
+   "en": "Racecourse Road runs for about 900 metres from Kingsford Smith Drive at Hamilton into Ascot, and Visit Brisbane calls it the area's original promenade, shopping street and dining hub. Trams ran along it from 1899 until 1969.\n\nToday more than 130 businesses line the road, around 30 of them restaurants and cafés, alongside clothing boutiques, gift and homewares shops, florists, a post office and a council library. Come for brunch, stay for a browse, and finish with gelato. The CityCat stops at Bretts Wharf, at the river end of the street.",
+   "pt": "A Racecourse Road segue por cerca de 900 metros da Kingsford Smith Drive, em Hamilton, até Ascot, e o Visit Brisbane a chama de passeio original, rua de compras e polo gastronômico da região. Bondes circularam por ela de 1899 a 1969.\n\nHoje mais de 130 negócios ocupam a rua, uns 30 deles restaurantes e cafés, ao lado de butiques de roupa, lojas de presentes e decoração, floriculturas, agência dos correios e uma biblioteca municipal. Venha para o brunch, fique para olhar as lojas e termine com um gelato. O CityCat para no Bretts Wharf, na ponta da rua junto ao rio."
+  },
+  "facts": [
+   {
+    "en": "About 900 m long, from Kingsford Smith Drive at Hamilton into Ascot.",
+    "pt": "Cerca de 900 m, da Kingsford Smith Drive, em Hamilton, até Ascot."
+   },
+   {
+    "en": "Served by a Brisbane tram line from 1899 until 1969.",
+    "pt": "Atendida por uma linha de bonde de 1899 a 1969."
+   },
+   {
+    "en": "Home to more than 130 businesses, including about 30 restaurants and cafés.",
+    "pt": "Reúne mais de 130 negócios, entre eles cerca de 30 restaurantes e cafés."
+   },
+   {
+    "en": "Bretts Wharf CityCat terminal is at the river end.",
+    "pt": "O terminal do CityCat Bretts Wharf fica na ponta junto ao rio."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Shop and restaurant hours.",
+    "pt": "Horário de cada loja e restaurante."
+   },
+   "price": {
+    "en": "Free to wander.",
+    "pt": "Passear é grátis."
+   },
+   "access": {
+    "en": "CityCat to Bretts Wharf; buses 300–305 stop along the road.",
+    "pt": "CityCat até o Bretts Wharf; os ônibus 300 a 305 param ao longo da rua."
+   },
+   "address": "Racecourse Road, Hamilton"
+  },
+  "sources": [
+   {
+    "t": "Racecourse Road, Brisbane — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Racecourse_Road,_Brisbane"
+   },
+   {
+    "t": "Things to do in Ascot and Hamilton — Visit Brisbane",
+    "u": "https://visit.brisbane.qld.au/inspiration/things-to-do-in-ascot-and-hamilton"
+   }
+  ],
+  "checked": "2026-11-30"
+ },
+ {
+  "slug": "carseldine-markets",
+  "section": "shopping",
+  "type": "market",
+  "name": {
+   "en": "Carseldine Farmers and Artisan Markets",
+   "pt": "Carseldine Farmers and Artisan Markets"
+  },
+  "suburb": "Carseldine",
+  "region": "brisbane",
+  "lat": -27.3495,
+  "lng": 153.0235,
+  "year": 2014,
+  "tags": [
+   "markets",
+   "food",
+   "free",
+   "family"
+  ],
+  "summary": {
+   "en": "A big Saturday-morning market on the former QUT Carseldine campus, with more than 180 stalls of produce, food, crafts and live music.",
+   "pt": "Uma grande feira de sábado de manhã no antigo campus da QUT em Carseldine, com mais de 180 barracas de hortifrúti, comida, artesanato e música ao vivo."
+  },
+  "desc": {
+   "en": "The Carseldine Farmers and Artisan Markets opened in June 2014 on the grounds of the former QUT Carseldine campus, and Visit Brisbane now counts more than 180 stalls spread across three precincts. The operator, Goodwill Projects, calls it North Brisbane's own produce, foodie and craft market.\n\nExpect in-season fruit and vegetables from South East Queensland growers, bakers and food made on the spot, plus handmade homewares, clothing and crafts. There is live music, activities for children and plenty of seating, and the market trades rain, hail or shine. Arrive early for the best produce and the shortest coffee queues.",
+   "pt": "A Carseldine Farmers and Artisan Markets abriu em junho de 2014 no terreno do antigo campus da QUT em Carseldine, e o Visit Brisbane conta hoje mais de 180 barracas, distribuídas em três áreas. A organizadora, Goodwill Projects, a chama de feira de produtos frescos, comida e artesanato da zona norte de Brisbane.\n\nEspere frutas e verduras da estação de produtores do sudeste de Queensland, padeiros e comida feita na hora, além de artigos para casa feitos à mão, roupas e artesanato. Tem música ao vivo, atividades para crianças e muito lugar para sentar, e a feira acontece faça chuva ou faça sol. Chegue cedo para pegar os melhores produtos e a fila mais curta do café."
+  },
+  "facts": [
+   {
+    "en": "Opened in June 2014 on the former QUT Carseldine campus.",
+    "pt": "Aberta em junho de 2014 no antigo campus da QUT em Carseldine."
+   },
+   {
+    "en": "More than 180 stalls across three precincts, according to Visit Brisbane.",
+    "pt": "Mais de 180 barracas em três áreas, segundo o Visit Brisbane."
+   },
+   {
+    "en": "Runs every Saturday, 6:00–12:00, as of November 2026.",
+    "pt": "Acontece todo sábado, das 6h ao meio-dia (novembro de 2026)."
+   },
+   {
+    "en": "Entry and parking are free.",
+    "pt": "Entrada e estacionamento gratuitos."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Saturdays 6:00–12:00 as of November 2026.",
+    "pt": "Sábados das 6h ao meio-dia (novembro de 2026)."
+   },
+   "price": {
+    "en": "Free entry and free parking.",
+    "pt": "Entrada e estacionamento gratuitos."
+   },
+   "access": {
+    "en": "Easiest by car, with free parking on site; for buses and trains use the Translink Journey Planner.",
+    "pt": "Mais fácil de carro, com estacionamento gratuito no local; para ônibus e trem, use o Translink Journey Planner."
+   },
+   "address": "133 Dorville Road, Carseldine",
+   "website": "https://goodwillprojects.com.au/markets/carseldine/"
+  },
+  "sources": [
+   {
+    "t": "Carseldine Markets — Visit Brisbane",
+    "u": "https://visit.brisbane.qld.au/whats-on/northern-suburbs/eat-and-drink-events/carseldine-markets-926d"
+   },
+   {
+    "t": "Carseldine Markets — Goodwill Projects",
+    "u": "https://goodwillprojects.com.au/markets/carseldine/"
+   }
+  ],
+  "checked": "2026-11-30"
+ },
+ {
+  "slug": "manly-creative-markets",
+  "section": "shopping",
+  "type": "market",
+  "name": {
+   "en": "Manly Creative Markets",
+   "pt": "Manly Creative Markets"
+  },
+  "suburb": "Manly",
+  "region": "brisbane",
+  "lat": -27.4538,
+  "lng": 153.1868,
+  "year": 1991,
+  "tags": [
+   "markets",
+   "free",
+   "bayside"
+  ],
+  "summary": {
+   "en": "A Sunday arts and crafts market under the fig trees beside Manly Pool, running since 1991 on the bayside esplanade.",
+   "pt": "Uma feira de arte e artesanato aos domingos sob as figueiras ao lado da Manly Pool, funcionando desde 1991 na orla da baía."
+  },
+  "desc": {
+   "en": "Every Sunday morning, Little Bayside Park on The Esplanade at Manly fills with stalls of art, jewellery, clothing, timber, pottery, glass and metalwork, plus plants and pop-up food. Visit Brisbane says the market was established in late 1991 and calls it Brisbane's oldest creative market to have run continuously from the same spot, which makes for well over three decades of Sunday mornings by the bay.\n\nIt sits right beside Manly Pool, a short stroll from the boat harbour, with live entertainers and rides for children. Pair it with a walk along the foreshore and a coffee overlooking Moreton Bay.",
+   "pt": "Todo domingo de manhã, o Little Bayside Park, na The Esplanade de Manly, se enche de barracas de arte, joias, roupas, madeira, cerâmica, vidro e metal, além de plantas e comida. O Visit Brisbane diz que a feira foi criada no fim de 1991 e a chama de a feira criativa mais antiga de Brisbane a funcionar sem interrupção no mesmo lugar, o que dá mais de três décadas de domingos à beira da baía.\n\nEla fica ao lado da Manly Pool, a uma curta caminhada da marina, com artistas ao vivo e brinquedos para as crianças. Combine com um passeio pela orla e um café de frente para a Moreton Bay."
+  },
+  "facts": [
+   {
+    "en": "Established in late 1991, according to Visit Brisbane.",
+    "pt": "Criada no fim de 1991, segundo o Visit Brisbane."
+   },
+   {
+    "en": "Held every Sunday at Little Bayside Park, beside Manly Pool.",
+    "pt": "Acontece todo domingo no Little Bayside Park, ao lado da Manly Pool."
+   },
+   {
+    "en": "Runs every Sunday from 8:00 to 14:00, except when Christmas Day falls on a Sunday (as of November 2026).",
+    "pt": "Funciona todo domingo das 8h às 14h, exceto quando o Natal cai num domingo (novembro de 2026)."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Sundays 8:00–14:00 as of November 2026 (not when Christmas Day falls on a Sunday); check before you go.",
+    "pt": "Domingos das 8h às 14h (novembro de 2026), menos quando o Natal cai num domingo; confira antes de ir."
+   },
+   "price": {
+    "en": "Free entry.",
+    "pt": "Entrada gratuita."
+   },
+   "access": {
+    "en": "Manly station on the Cleveland line, then a walk down to the waterfront.",
+    "pt": "Estação Manly, na linha Cleveland, e depois uma caminhada até a orla."
+   },
+   "address": "Little Bayside Park, The Esplanade, Manly",
+   "website": "https://visit.brisbane.qld.au/whats-on/eastern-suburbs/eat-and-drink-events/manly-creative-markets-6ac0"
+  },
+  "sources": [
+   {
+    "t": "Manly Creative Markets — Visit Brisbane",
+    "u": "https://visit.brisbane.qld.au/whats-on/eastern-suburbs/eat-and-drink-events/manly-creative-markets-6ac0"
+   },
+   {
+    "t": "Manly Creative Markets, Little Bayside Park — Via Brisbane",
+    "u": "https://www.viabrisbane.com/events/manly-creative-markets-little-bayside-park-road-reserve"
+   }
+  ],
+  "checked": "2026-11-30"
+ },
+ {
+  "slug": "saturday-fresh-market-rocklea",
+  "section": "shopping",
+  "type": "market",
+  "name": {
+   "en": "Saturday Fresh Market (Rocklea Markets)",
+   "pt": "Saturday Fresh Market (Rocklea Markets)"
+  },
+  "suburb": "Rocklea",
+  "region": "brisbane",
+  "lat": -27.5342,
+  "lng": 153.001,
+  "tags": [
+   "markets",
+   "food"
+  ],
+  "summary": {
+   "en": "A Saturday-morning public market under the roof of Brisbane's wholesale produce markets at Rocklea, known locally as the Rocklea Markets.",
+   "pt": "Uma feira pública de sábado de manhã sob o telhado do mercado atacadista de hortifrúti de Brisbane, em Rocklea, conhecida no bairro como Rocklea Markets."
+  },
+  "desc": {
+   "en": "Brisbane's wholesale fruit and vegetable markets moved out of the crowded city streets around Roma and Turbot Streets to Rocklea, where Premier Frank Nicklin opened them on 26 August 1964. During the week the site belongs to growers, wholesalers and greengrocers; on Saturday mornings the public gets a turn.\n\nThe Saturday Fresh Market, affectionately called the Rocklea Markets, sets up under cover with over 100 stalls, according to Visit Brisbane: fresh fruit and vegetables, bakery and deli lines, plants and flowers, homewares and a food-truck court. Being fully undercover, it runs in any weather. Bring bags and come early.",
+   "pt": "O mercado atacadista de frutas e verduras de Brisbane deixou as ruas congestionadas do centro, em volta da Roma Street e da Turbot Street, e foi para Rocklea, onde o premiê Frank Nicklin o inaugurou em 26 de agosto de 1964. Durante a semana, o espaço é de produtores, atacadistas e quitandeiros; nas manhãs de sábado, é a vez do público.\n\nA Saturday Fresh Market, carinhosamente chamada de Rocklea Markets, monta suas barracas debaixo de telhado, mais de 100 segundo o Visit Brisbane: frutas e verduras frescas, padaria e delicatessen, plantas e flores, artigos para casa e uma área de food trucks. Como é toda coberta, funciona com qualquer tempo. Leve sacolas e chegue cedo."
+  },
+  "facts": [
+   {
+    "en": "The Brisbane Markets at Rocklea were officially opened on 26 August 1964 by Premier Frank Nicklin, replacing the city markets on Roma and Turbot Streets.",
+    "pt": "O mercado de Brisbane em Rocklea foi inaugurado oficialmente em 26 de agosto de 1964 pelo premiê Frank Nicklin, substituindo o mercado do centro, nas ruas Roma e Turbot."
+   },
+   {
+    "en": "Traders bought the site from the Queensland Government in 2002 and formed Brisbane Markets Limited.",
+    "pt": "Os comerciantes compraram o terreno do governo de Queensland em 2002 e criaram a Brisbane Markets Limited."
+   },
+   {
+    "en": "The Saturday market has over 100 stalls and is fully undercover, according to Visit Brisbane.",
+    "pt": "A feira de sábado tem mais de 100 barracas e é toda coberta, segundo o Visit Brisbane."
+   },
+   {
+    "en": "Every Saturday, 6:00–12:00, as of November 2026.",
+    "pt": "Todo sábado, das 6h ao meio-dia (novembro de 2026)."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Saturdays 6:00–12:00 as of November 2026.",
+    "pt": "Sábados das 6h ao meio-dia (novembro de 2026)."
+   },
+   "price": {
+    "en": "As of November 2026, pedestrian entry is A$2 per adult (children under 15 free), and premium parking at A$6.50 per car includes entry for everyone in it; check the website.",
+    "pt": "Em novembro de 2026, a entrada a pé custa A$2 por adulto (menores de 15 não pagam), e o estacionamento premium, a A$6,50 por carro, inclui a entrada de todos os ocupantes; confira no site."
+   },
+   "access": {
+    "en": "Easiest by car; for buses use the Translink Journey Planner.",
+    "pt": "Mais fácil de carro; para ônibus, use o Translink Journey Planner."
+   },
+   "address": "385 Sherwood Road, Rocklea",
+   "website": "https://brisbanemarkets.com.au/saturday-fresh-market/"
+  },
+  "sources": [
+   {
+    "t": "Saturday Fresh Market — Brisbane Markets",
+    "u": "https://brisbanemarkets.com.au/saturday-fresh-market/"
+   },
+   {
+    "t": "60 Years at Rocklea — Brisbane Markets",
+    "u": "https://brisbanemarkets.com.au/60-years-at-rocklea/"
+   },
+   {
+    "t": "Saturday Fresh Market — Visit Brisbane",
+    "u": "https://visit.brisbane.qld.au/things-to-do/southern-suburbs/eat-and-drink/saturday-fresh-market-ccb7"
+   }
+  ],
+  "checked": "2026-11-30",
+  "photo": "Saturday Fresh Market at Rocklea, Queensland, 2024, 04.jpg"
+ },
+ {
+  "slug": "jan-powers-farmers-markets",
+  "section": "shopping",
+  "type": "market",
+  "name": {
+   "en": "Jan Powers Farmers Markets",
+   "pt": "Jan Powers Farmers Markets"
+  },
+  "suburb": "New Farm",
+  "region": "brisbane",
+  "lat": -27.46907,
+  "lng": 153.05436,
+  "tags": [
+   "markets",
+   "food"
+  ],
+  "summary": {
+   "en": "Brisbane's best-known farmers' market brand, with its main Saturday market on the riverfront at the Brisbane Powerhouse.",
+   "pt": "A marca de feira de produtores mais conhecida de Brisbane, com a feira principal aos sábados à beira-rio, no Brisbane Powerhouse."
+  },
+  "desc": {
+   "en": "Jan Powers runs farmers' markets in several parts of Brisbane. The best known sets up beside the Brisbane Powerhouse at New Farm every Saturday morning, with fresh produce and food stalls on the riverfront. It is also the easiest to reach by public transport, a short walk from the New Farm Park CityCat terminal.\n\nThe same organisers run a Saturday market at Manly and a newer Sunday market at Eagle Farm.",
+   "pt": "A Jan Powers organiza feiras de produtores em vários pontos de Brisbane. A mais conhecida se instala ao lado do Brisbane Powerhouse, em New Farm, toda manhã de sábado, com hortifrúti fresco e barracas de comida à beira-rio. É também a mais fácil de alcançar de transporte público, a poucos passos do terminal New Farm Park do CityCat.\n\nOs mesmos organizadores fazem uma feira de sábado em Manly e uma mais nova, aos domingos, em Eagle Farm."
+  },
+  "facts": [
+   {
+    "en": "The Powerhouse market runs on Saturdays from 6am to midday (November 2026).",
+    "pt": "A feira do Powerhouse funciona aos sábados, das 6h ao meio-dia (novembro de 2026)."
+   },
+   {
+    "en": "Other markets run at Manly on Saturdays and at Eagle Farm on Sundays.",
+    "pt": "Há outras feiras em Manly, aos sábados, e em Eagle Farm, aos domingos."
+   },
+   {
+    "en": "According to the organisers, the last markets of 2026 are on 19 and 20 December, resuming on 16 and 17 January 2027.",
+    "pt": "Segundo os organizadores, as últimas feiras de 2026 são em 19 e 20 de dezembro, com retorno em 16 e 17 de janeiro de 2027."
+   },
+   {
+    "en": "The Powerhouse market is the easiest to reach by public transport.",
+    "pt": "A feira do Powerhouse é a mais fácil de alcançar de transporte público."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Powerhouse market Saturdays 6am to midday (November 2026).",
+    "pt": "Feira do Powerhouse aos sábados, das 6h ao meio-dia (novembro de 2026)."
+   },
+   "price": {
+    "en": "Free entry.",
+    "pt": "Entrada gratuita."
+   },
+   "access": {
+    "en": "CityCat to New Farm Park; buses 195 and 196.",
+    "pt": "CityCat até New Farm Park; ônibus 195 e 196."
+   },
+   "website": "https://www.janpowersfarmersmarkets.com.au"
+  },
+  "sources": [
+   {
+    "t": "Jan Powers Farmers Markets",
+    "u": "https://www.janpowersfarmersmarkets.com.au"
+   },
+   {
+    "t": "17 things you absolutely must do in Brisbane — Little Grey Box",
+    "u": "https://littlegreybox.net/17-things-you-absolutely-must-do-in-brisbane"
+   },
+   {
+    "t": "New Farm, Queensland — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/New_Farm,_Queensland"
+   },
+   {
+    "t": "Brisbane essential info — Travel Unpacked",
+    "u": "https://www.travelunpacked.com.au/brisbane-essential-info"
+   }
+  ],
+  "checked": "2026-11-30",
+  "no_photo": true
+ },
+ {
+  "slug": "davies-park-market",
+  "section": "shopping",
+  "type": "market",
+  "name": {
+   "en": "West End Markets at Davies Park",
+   "pt": "West End Markets em Davies Park"
+  },
+  "suburb": "West End",
+  "region": "brisbane",
+  "lat": -27.47861,
+  "lng": 153.005,
+  "tags": [
+   "free",
+   "markets",
+   "food"
+  ],
+  "summary": {
+   "en": "A big Saturday market of produce, street food and crafts under the trees of Davies Park, by the river in West End.",
+   "pt": "Grande feira de sábado com hortifrúti, comida de rua e artesanato sob as árvores de Davies Park, à beira do rio em West End."
+  },
+  "desc": {
+   "en": "Every Saturday morning, Davies Park in West End fills with more than 150 stalls of fresh produce, street food and crafts. Long known as the Davies Park Market, it now trades as the West End Markets, run by Goodwill Projects, and entry is free.\n\nThe park itself dates from 1901 and is home to the Souths Logan Magpies rugby league club. It sits on Montague Road near the river, and the market is as much a social gathering for the neighbourhood as a place to shop.",
+   "pt": "Toda manhã de sábado, o Davies Park, em West End, se enche com mais de 150 barracas de hortifrúti, comida de rua e artesanato. Conhecida por muito tempo como Davies Park Market, hoje a feira se chama West End Markets, é organizada pela Goodwill Projects, e a entrada é gratuita.\n\nO parque em si é de 1901 e é a casa do clube de rugby league Souths Logan Magpies. Fica na Montague Road, perto do rio, e a feira é tanto um ponto de encontro do bairro quanto um lugar de compras."
+  },
+  "facts": [
+   {
+    "en": "Held every Saturday from 6am to 2pm (November 2026).",
+    "pt": "Acontece todo sábado, das 6h às 14h (novembro de 2026)."
+   },
+   {
+    "en": "More than 150 vendors of produce, street food and crafts.",
+    "pt": "Mais de 150 barracas de hortifrúti, comida de rua e artesanato."
+   },
+   {
+    "en": "Formerly the Davies Park Market, now the West End Markets, run by Goodwill Projects.",
+    "pt": "Antes Davies Park Market, hoje West End Markets, organizada pela Goodwill Projects."
+   },
+   {
+    "en": "Davies Park was developed in 1901.",
+    "pt": "O Davies Park foi criado em 1901."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Saturdays 6am to 2pm (November 2026).",
+    "pt": "Sábados, das 6h às 14h (novembro de 2026)."
+   },
+   "price": {
+    "en": "Free entry.",
+    "pt": "Entrada gratuita."
+   },
+   "access": {
+    "en": "CityGlider bus along Montague Road, or the riverside path from Orleigh Park.",
+    "pt": "Ônibus CityGlider pela Montague Road, ou o caminho à beira-rio desde o Orleigh Park."
+   },
+   "address": "277 Montague Road, West End"
+  },
+  "sources": [
+   {
+    "t": "West End Markets — Time Out",
+    "u": "https://www.timeout.com/brisbane/things-to-do/west-end-markets"
+   },
+   {
+    "t": "Davies Park — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Davies_Park"
+   },
+   {
+    "t": "Best free things to do in Brisbane — Time Out",
+    "u": "https://www.timeout.com/brisbane/things-to-do/best-free-things-to-do-in-brisbane"
+   },
+   {
+    "t": "17 things you absolutely must do in Brisbane — Little Grey Box",
+    "u": "https://littlegreybox.net/17-things-you-absolutely-must-do-in-brisbane"
+   }
+  ],
+  "checked": "2026-11-30"
+ },
+ {
+  "slug": "eat-street-northshore",
+  "section": "shopping",
+  "type": "market",
+  "name": {
+   "en": "Eat Street Northshore",
+   "pt": "Eat Street Northshore"
+  },
+  "suburb": "Hamilton",
+  "region": "brisbane",
+  "lat": -27.44415,
+  "lng": 153.08025,
+  "year": 2013,
+  "tags": [
+   "markets",
+   "food",
+   "night",
+   "river"
+  ],
+  "summary": {
+   "en": "A weekend night market of food stalls and bars built from shipping containers on the river at Hamilton, running since 2013.",
+   "pt": "Feira noturna de fim de semana com barracas de comida e bares montados em contêineres, à beira do rio em Hamilton, desde 2013."
+  },
+  "desc": {
+   "en": "Eat Street Northshore opened in 2013 on the riverfront at Hamilton. It is a night market built from shipping containers, with dozens of small kitchens and bars; the operator counts more than 60 micro-kitchens and bars, while one guide puts the number of vendors above 70.\n\nIt opens on Friday, Saturday and Sunday evenings, charges a small entry fee and takes cards only. The Northshore Hamilton ferry terminal is two minutes from the east gate, so arriving by CityCat is the easy option.",
+   "pt": "A Eat Street Northshore abriu em 2013 à beira do rio em Hamilton. É uma feira noturna montada em contêineres, com dezenas de pequenas cozinhas e bares; a operadora fala em mais de 60 microcozinhas e bares, enquanto um guia conta mais de 70 expositores.\n\nFunciona nas noites de sexta, sábado e domingo, cobra uma pequena entrada e só aceita cartão. O terminal de balsas Northshore Hamilton fica a dois minutos do portão leste, então chegar de CityCat é o caminho mais fácil."
+  },
+  "facts": [
+   {
+    "en": "Opened in 2013; the operator marked its 13th birthday in September 2026.",
+    "pt": "Aberta em 2013; a operadora comemorou 13 anos em setembro de 2026."
+   },
+   {
+    "en": "More than 60 micro-kitchens and bars according to the operator; Little Grey Box counts 70+ vendors.",
+    "pt": "Mais de 60 microcozinhas e bares, segundo a operadora; o Little Grey Box conta mais de 70 expositores."
+   },
+   {
+    "en": "As of November 2026: Friday and Saturday 4pm to 10pm, Sunday 4pm to 9pm; $6 entry, under-13s free, with dynamic pricing.",
+    "pt": "Em novembro de 2026: sexta e sábado das 16h às 22h, domingo das 16h às 21h; entrada de 6 dólares, menores de 13 anos grátis, com preço variável."
+   },
+   {
+    "en": "Card payments only.",
+    "pt": "Só aceita cartão."
+   },
+   {
+    "en": "Closes for the season after 20 December 2026, with special openings on Boxing Day and New Year's Eve, according to the operator.",
+    "pt": "Fecha para a temporada depois de 20 de dezembro de 2026, com aberturas especiais no Boxing Day e no Réveillon, segundo a operadora."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Friday and Saturday 4pm to 10pm, Sunday 4pm to 9pm (November 2026).",
+    "pt": "Sexta e sábado das 16h às 22h, domingo das 16h às 21h (novembro de 2026)."
+   },
+   "price": {
+    "en": "$6 entry; under-13s free (November 2026).",
+    "pt": "Entrada de 6 dólares; menores de 13 anos grátis (novembro de 2026)."
+   },
+   "access": {
+    "en": "CityCat to Northshore Hamilton, two minutes from the east gate; about 1,400 free parking spaces.",
+    "pt": "CityCat até Northshore Hamilton, a dois minutos do portão leste; cerca de 1.400 vagas gratuitas de estacionamento."
+   },
+   "address": "221D MacArthur Avenue, Hamilton",
+   "website": "https://www.eatstreetnorthshore.com.au"
+  },
+  "sources": [
+   {
+    "t": "Eat Street Northshore",
+    "u": "https://www.eatstreetnorthshore.com.au"
+   },
+   {
+    "t": "17 things you absolutely must do in Brisbane — Little Grey Box",
+    "u": "https://littlegreybox.net/17-things-you-absolutely-must-do-in-brisbane"
+   },
+   {
+    "t": "Best things to do in Brisbane — Time Out",
+    "u": "https://www.timeout.com/brisbane/attractions/best-things-to-do-in-brisbane"
+   }
+  ],
+  "checked": "2026-11-30",
+  "photo": "Eat street northshore.jpg"
+ },
+ {
+  "slug": "collective-markets-south-bank",
+  "section": "shopping",
+  "type": "market",
+  "name": {
+   "en": "Collective Markets South Bank",
+   "pt": "Collective Markets South Bank"
+  },
+  "suburb": "South Bank",
+  "region": "brisbane",
+  "lat": -27.4787,
+  "lng": 153.0229,
+  "tags": [
+   "free",
+   "markets",
+   "shopping"
+  ],
+  "summary": {
+   "en": "A weekend market of design, craft and food stalls in the middle of South Bank Parklands, open from Friday evening to Sunday afternoon.",
+   "pt": "Feira de fim de semana com barracas de design, artesanato e comida no meio do South Bank Parklands, aberta da noite de sexta à tarde de domingo."
+  },
+  "desc": {
+   "en": "The Collective Markets set up along Little Stanley Street and Stanley Street Plaza in the heart of South Bank Parklands. Stalls sell art, design, fashion and food, and the market runs from Friday evening through Sunday afternoon.\n\nIt pauses on the busiest event nights at South Bank, such as Riverfire and New Year's Eve. In the weeks before Christmas the same organisers run a daily gift market.",
+   "pt": "A Collective Markets se instala ao longo da Little Stanley Street e da Stanley Street Plaza, no coração do South Bank Parklands. As barracas vendem arte, design, moda e comida, e a feira vai da noite de sexta à tarde de domingo.\n\nEla para nas noites de grandes eventos em South Bank, como o Riverfire e o Réveillon. Nas semanas antes do Natal, os mesmos organizadores fazem uma feira de presentes diária."
+  },
+  "facts": [
+   {
+    "en": "Open Friday 5pm to 9pm, Saturday 10am to 9pm and Sunday 9am to 4pm (November 2026).",
+    "pt": "Abre sexta das 17h às 21h, sábado das 10h às 21h e domingo das 9h às 16h (novembro de 2026)."
+   },
+   {
+    "en": "Closed on Riverfire night and New Year's Eve.",
+    "pt": "Fecha na noite do Riverfire e no Réveillon."
+   },
+   {
+    "en": "According to the organisers, the South Bank Gift Markets run daily from 12 to 23 December 2026, 10am to 8pm.",
+    "pt": "Segundo os organizadores, a South Bank Gift Markets funciona todos os dias de 12 a 23 de dezembro de 2026, das 10h às 20h."
+   },
+   {
+    "en": "Located on Little Stanley Street and Stanley Street Plaza.",
+    "pt": "Fica na Little Stanley Street e na Stanley Street Plaza."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Friday 5pm to 9pm, Saturday 10am to 9pm, Sunday 9am to 4pm (November 2026).",
+    "pt": "Sexta das 17h às 21h, sábado das 10h às 21h, domingo das 9h às 16h (novembro de 2026)."
+   },
+   "price": {
+    "en": "Free entry.",
+    "pt": "Entrada gratuita."
+   },
+   "access": {
+    "en": "South Bank station.",
+    "pt": "Estação South Bank."
+   },
+   "website": "https://www.collectivemarkets.com.au"
+  },
+  "sources": [
+   {
+    "t": "Collective Markets",
+    "u": "https://www.collectivemarkets.com.au"
+   },
+   {
+    "t": "Brisbane essential info — Travel Unpacked",
+    "u": "https://www.travelunpacked.com.au/brisbane-essential-info"
+   },
+   {
+    "t": "Visit South Bank — South Bank Corporation",
+    "u": "https://www.visitsouthbank.com.au"
+   }
+  ],
+  "checked": "2026-11-30",
+  "photo": "The Collective Market South Bank, Brisbane.jpg"
+ },
+ {
+  "slug": "uptown-brisbane",
+  "section": "shopping",
+  "type": "mall",
+  "name": {
+   "en": "Uptown (former Myer Centre)",
+   "pt": "Uptown (antigo Myer Centre)"
+  },
+  "suburb": "Brisbane City",
+  "region": "brisbane",
+  "lat": -27.4706,
+  "lng": 153.0249,
+  "year": 1988,
+  "tags": [
+   "shopping",
+   "free",
+   "history"
+  ],
+  "summary": {
+   "en": "The Queen Street Mall centre that opened as the Myer Centre in 1988 behind a row of kept heritage facades, renamed Uptown in 2023 and now awaiting a major rebuild.",
+   "pt": "O centro da Queen Street Mall que abriu em 1988 como Myer Centre, atrás de uma fileira de fachadas históricas preservadas, virou Uptown em 2023 e agora aguarda uma grande reforma."
+  },
+  "desc": {
+   "en": "For 35 years Brisbane knew this place as the Myer Centre. It opened in 1988, shortly before World Expo 88, filling most of a city block behind the kept facades of older Queen Street buildings, among them two former hotels and the home of the Telegraph newspaper. In its early years the top level held Tops, an indoor fun park with a dragon-themed roller coaster, which closed in 2000 to make way for cinemas. Myer traded here for the last time on 31 July 2023, and days later the centre was renamed Uptown.\n\nToday it is a shopping centre in transition. The lower levels stay busy with a supermarket, Target, fashion chains, a food court and the cinemas up top, but much of the old department store space is empty. Vicinity Centres took full ownership in 2026 and has announced a rebuild worth hundreds of millions of dollars.",
+   "pt": "Durante 35 anos, Brisbane conheceu este lugar como Myer Centre. Ele abriu em 1988, pouco antes da World Expo 88, ocupando boa parte de um quarteirão atrás das fachadas preservadas de prédios antigos da Queen Street, entre eles dois antigos hotéis e a sede do jornal Telegraph. Nos primeiros anos, o último andar abrigava o Tops, um parque de diversões coberto com uma montanha-russa em forma de dragão, fechado em 2000 para dar lugar a cinemas. A Myer funcionou aqui pela última vez em 31 de julho de 2023 e, dias depois, o centro passou a se chamar Uptown.\n\nHoje é um shopping em transição. Os andares de baixo seguem movimentados, com supermercado, Target, redes de moda, praça de alimentação e os cinemas no alto, mas boa parte do espaço da antiga loja de departamentos está vazia. A Vicinity Centres assumiu a propriedade integral em 2026 e anunciou uma reconstrução de centenas de milhões de dólares."
+  },
+  "facts": [
+   {
+    "en": "Opened in 1988 as The Myer Centre, shortly before World Expo 88.",
+    "pt": "Abriu em 1988 como The Myer Centre, pouco antes da World Expo 88."
+   },
+   {
+    "en": "The top level once held Tops, an indoor fun park with a dragon roller coaster; it closed in 2000 and cinemas took its place.",
+    "pt": "O último andar já abrigou o Tops, um parque de diversões coberto com uma montanha-russa de dragão; fechou em 2000 e deu lugar a cinemas."
+   },
+   {
+    "en": "Myer's last day of trading was 31 July 2023, and the centre became Uptown at the start of August 2023.",
+    "pt": "O último dia de funcionamento da Myer foi 31 de julho de 2023, e o centro virou Uptown no início de agosto de 2023."
+   },
+   {
+    "en": "In 2026 Vicinity Centres bought out its partner to own the whole centre ahead of a planned redevelopment.",
+    "pt": "Em 2026 a Vicinity Centres comprou a parte da sócia e passou a ser dona de todo o centro, antes de uma reforma planejada."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Monday to Thursday 9am–5.30pm, Friday 9am–9pm, Saturday 9am–5pm, Sunday 10am–5pm (as of December 2026).",
+    "pt": "Segunda a quinta, das 9h às 17h30; sexta, das 9h às 21h; sábado, das 9h às 17h; domingo, das 10h às 17h (dezembro de 2026)."
+   },
+   "price": {
+    "en": "Free to enter.",
+    "pt": "Entrada gratuita."
+   },
+   "access": {
+    "en": "At the top end of Queen Street Mall; the Queen Street bus station is beneath the centre and Central station is a short walk away.",
+    "pt": "Na ponta alta da Queen Street Mall; a estação de ônibus Queen Street fica embaixo do centro e a estação Central está a poucos minutos a pé."
+   },
+   "address": "91 Queen Street, Brisbane City",
+   "website": "https://www.uptownbrisbane.com.au/"
+  },
+  "sources": [
+   {
+    "t": "Top of Queen Street Mall: Brisbane City Shopping — Uptown",
+    "u": "https://www.uptownbrisbane.com.au/"
+   },
+   {
+    "t": "Uptown, Brisbane — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Uptown,_Brisbane"
+   },
+   {
+    "t": "Uptown: the former Myer Centre — Concrete Playground",
+    "u": "https://concreteplayground.com/brisbane/design-style/uptown-myer-centre-brisbane"
+   },
+   {
+    "t": "Vicinity's Uptown Plans Up Retail Ante in Brisbane's Queen Street Mall — The Urban Developer",
+    "u": "https://www.theurbandeveloper.com/articles/vicinity-uptown-brisbane-queen-street-mall-retail-qld"
+   },
+   {
+    "t": "Vicinity Takes Full Ownership Of Brisbane's Uptown Mall Ahead Of Major Redevelopment — ChannelNews",
+    "u": "https://www.channelnews.com.au/vicinity-takes-full-ownership-of-brisbanes-uptown-mall-ahead-of-major-redevelopment/"
+   },
+   {
+    "t": "Fresh Coat of Paint: Is $300 Million Really Enough to Reposition Uptown Brisbane? — Brisbane Development",
+    "u": "https://brisbanedevelopment.com.au/fresh-coat-of-paint-is-300-million-dollars-really-enough-to-reposition-uptown-brisbane/"
+   }
+  ],
+  "checked": "2026-12-04"
+ },
+ {
+  "slug": "tattersalls-arcade",
+  "section": "shopping",
+  "type": "arcade",
+  "name": {
+   "en": "Tattersall's Arcade",
+   "pt": "Tattersall's Arcade"
+  },
+  "suburb": "Brisbane City",
+  "region": "brisbane",
+  "lat": -27.4687,
+  "lng": 153.0272,
+  "tags": [
+   "shopping",
+   "free",
+   "heritage",
+   "architecture"
+  ],
+  "summary": {
+   "en": "A short, polished arcade of jewellers and boutiques running under the heritage-listed Tattersall's Club, linking Queen Street Mall with Edward Street.",
+   "pt": "Uma galeria curta e elegante de joalherias e butiques sob o Tattersall's Club, prédio tombado como patrimônio, ligando a Queen Street Mall à Edward Street."
+  },
+  "desc": {
+   "en": "This small arcade cuts the corner between Queen Street Mall and Edward Street at ground level, beneath one of the city's grand private clubs. The clubhouse went up in two stages: the Edward Street building, opened on 28 July 1926 and designed by Hall and Prentice, the architects of City Hall, and an Art Deco wing facing Queen Street, added in 1939 by Hall and Phillips. Look up as you walk through: the plaster friezes above the shopfronts are the work of Queensland sculptor Daphne Mayo and once lined the club's original Queen Street entrance passage.\n\nThe club says its arcade has traded since 1926, while the Queensland Heritage Register dates the present ground-floor arcade to a refurbishment in 1990. Either way, it is one of the quieter and more polished corners of the city centre, with around twenty businesses that lean towards jewellers and luxury fashion.",
+   "pt": "Esta pequena galeria corta a esquina entre a Queen Street Mall e a Edward Street no nível da rua, embaixo de um dos grandes clubes privados da cidade. A sede foi erguida em duas etapas: o prédio da Edward Street, inaugurado em 28 de julho de 1926 e projetado por Hall e Prentice, os arquitetos do City Hall, e uma ala art déco voltada para a Queen Street, acrescentada em 1939 por Hall e Phillips. Olhe para cima ao atravessar: os frisos de gesso sobre as vitrines são da escultora de Queensland Daphne Mayo e antes decoravam o corredor da entrada original do clube pela Queen Street.\n\nO clube diz que a galeria funciona desde 1926, enquanto o Queensland Heritage Register data a galeria térrea atual de uma reforma de 1990. Seja como for, é um dos cantos mais tranquilos e refinados do centro, com cerca de vinte negócios, a maioria joalherias e moda de luxo."
+  },
+  "facts": [
+   {
+    "en": "The Edward Street clubhouse above the arcade opened on 28 July 1926, designed by Hall and Prentice, the architects of Brisbane City Hall.",
+    "pt": "A sede da Edward Street, acima da galeria, foi inaugurada em 28 de julho de 1926, com projeto de Hall e Prentice, os arquitetos do Brisbane City Hall."
+   },
+   {
+    "en": "The Art Deco wing facing Queen Street was added in 1939 by architects Hall and Phillips.",
+    "pt": "A ala art déco voltada para a Queen Street foi acrescentada em 1939 pelos arquitetos Hall e Phillips."
+   },
+   {
+    "en": "The plaster friezes above the shopfronts are by sculptor Daphne Mayo and came from the club's original Queen Street entrance.",
+    "pt": "Os frisos de gesso sobre as vitrines são da escultora Daphne Mayo e vieram da entrada original do clube pela Queen Street."
+   },
+   {
+    "en": "The club dates the arcade to 1926; the Queensland Heritage Register says the present ground-floor arcade dates from a 1990 refurbishment.",
+    "pt": "O clube data a galeria de 1926; o Queensland Heritage Register diz que a galeria térrea atual vem de uma reforma de 1990."
+   },
+   {
+    "en": "The Tattersall's Club building has been on the Queensland Heritage Register since 21 October 1992.",
+    "pt": "O prédio do Tattersall's Club está no Queensland Heritage Register desde 21 de outubro de 1992."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Shops keep their own hours, mostly city retail hours from Monday to Saturday; check with individual stores.",
+    "pt": "Cada loja tem seu horário, em geral o do comércio do centro, de segunda a sábado; confira com as lojas."
+   },
+   "price": {
+    "en": "Free to enter.",
+    "pt": "Entrada gratuita."
+   },
+   "access": {
+    "en": "Entrances on Queen Street Mall and on Edward Street; Central station is a short walk away.",
+    "pt": "Entradas pela Queen Street Mall e pela Edward Street; a estação Central fica a poucos minutos a pé."
+   },
+   "address": "215 Queen Street, Brisbane City",
+   "website": "https://tattersallsclub.com.au/the-club/arcade/"
+  },
+  "sources": [
+   {
+    "t": "Arcade — Tattersall's Club",
+    "u": "https://tattersallsclub.com.au/the-club/arcade/"
+   },
+   {
+    "t": "Tattersalls Club — Queensland Heritage Register",
+    "u": "http://web.archive.org/web/20250412195713/https://apps.des.qld.gov.au/heritage-register/detail/?id=600093"
+   },
+   {
+    "t": "Tattersalls Club — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Tattersalls_Club"
+   },
+   {
+    "t": "Tattersalls Arcade: History of Brisbane — Must Do Brisbane",
+    "u": "https://www.mustdobrisbane.com/node/1172"
+   }
+  ],
+  "checked": "2026-12-04",
+  "photo": "Tattersalls Arcade, Brisbane, December 2019.jpg"
+ },
+ {
+  "slug": "toowong-village",
+  "section": "shopping",
+  "type": "mall",
+  "name": {
+   "en": "Toowong Village",
+   "pt": "Toowong Village"
+  },
+  "suburb": "Toowong",
+  "region": "brisbane",
+  "lat": -27.4848,
+  "lng": 152.9927,
+  "year": 1986,
+  "tags": [
+   "shopping",
+   "free"
+  ],
+  "summary": {
+   "en": "A three-level shopping centre under a glass office tower, built over Toowong railway station in 1986 and reworked after its department store left in 2021.",
+   "pt": "Um shopping de três andares sob uma torre de escritórios envidraçada, construído em 1986 sobre a estação de trem de Toowong e reformulado depois da saída da loja de departamentos em 2021."
+  },
+  "desc": {
+   "en": "Toowong Village opened in 1986 on a former sawmill site beside the railway, and it is one of the few Brisbane shopping centres you can reach by train without stepping outside: Toowong station lies directly beneath, with an entrance from the centre itself. Three retail levels are topped by a glass-clad office tower that has become a familiar marker of the inner west.\n\nFor 35 years the upper floors belonged to a David Jones department store. When it left in mid-2021 the space was carved up for a second supermarket, an off-price fashion store and a fresh food grocer, and the centre was named Queensland Shopping Centre of the Year for 2023. Today there are about 84 retailers on a compact footprint, plus a Brisbane City Council library, which makes it a practical one-stop errand run for anyone staying around Toowong, Auchenflower or the University of Queensland side of town.",
+   "pt": "O Toowong Village abriu em 1986 no terreno de uma antiga serraria ao lado da ferrovia, e é um dos poucos shoppings de Brisbane aonde se chega de trem sem pisar na rua: a estação Toowong fica bem embaixo, com entrada por dentro do próprio centro. Sobre os três andares de lojas ergue-se uma torre de escritórios envidraçada que virou um marco conhecido da zona oeste central.\n\nDurante 35 anos, os andares de cima foram da loja de departamentos David Jones. Quando ela saiu, em meados de 2021, o espaço foi dividido entre um segundo supermercado, uma loja de moda com descontos e um mercado de alimentos frescos, e o centro foi eleito Shopping Centre do Ano de Queensland em 2023. Hoje são cerca de 84 lojas em uma área compacta, além de uma biblioteca da prefeitura de Brisbane, o que resolve várias tarefas de uma vez para quem está pelos lados de Toowong, Auchenflower ou da University of Queensland."
+  },
+  "facts": [
+   {
+    "en": "Opened in 1986 as an air-rights development over Toowong railway station, which has an entrance from inside the centre.",
+    "pt": "Abriu em 1986, construído no espaço aéreo sobre a estação de trem de Toowong, que tem entrada por dentro do centro."
+   },
+   {
+    "en": "David Jones left in mid-2021 after 35 years; its two floors were re-let to a supermarket, an off-price fashion store and a grocer.",
+    "pt": "A David Jones saiu em meados de 2021, depois de 35 anos; seus dois andares foram ocupados por um supermercado, uma loja de moda com descontos e um mercado."
+   },
+   {
+    "en": "Shopping Centre News profiled it as Queensland Shopping Centre of the Year for 2023, with about 84 retailers.",
+    "pt": "A Shopping Centre News o apresentou como Shopping Centre do Ano de Queensland em 2023, com cerca de 84 lojas."
+   },
+   {
+    "en": "A Brisbane City Council library operates inside the centre.",
+    "pt": "Uma biblioteca da prefeitura de Brisbane funciona dentro do centro."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Centre hours are generally 9am–5.30pm on weekdays, with one late night to 9pm and shorter hours at weekends (as of December 2026); supermarkets and cinemas keep longer hours, so check the website.",
+    "pt": "O centro abre em geral das 9h às 17h30 nos dias úteis, com uma noite por semana até as 21h e horário reduzido no fim de semana (dezembro de 2026); supermercados e cinemas ficam abertos por mais tempo, então confira o site."
+   },
+   "price": {
+    "en": "Free to enter.",
+    "pt": "Entrada gratuita."
+   },
+   "access": {
+    "en": "Directly above Toowong station on the Ipswich and Springfield lines; buses stop close by and there is a car park in the centre.",
+    "pt": "Fica bem em cima da estação Toowong, nas linhas Ipswich e Springfield; há pontos de ônibus bem perto e estacionamento no próprio centro."
+   },
+   "address": "9 Sherwood Road, Toowong",
+   "website": "https://www.toowongvillage.com.au/"
+  },
+  "sources": [
+   {
+    "t": "Toowong Village: Love the Village — Toowong Village",
+    "u": "https://www.toowongvillage.com.au/"
+   },
+   {
+    "t": "Toowong Village — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Toowong_Village"
+   },
+   {
+    "t": "SCN Profile: Toowong Village — Shopping Centre News",
+    "u": "https://shoppingcentrenews.com.au/shopping-centre-news/profile/scn-profile-toowong-village/"
+   },
+   {
+    "t": "Toowong — Queensland Places",
+    "u": "https://queenslandplaces.com.au/toowong"
+   }
+  ],
+  "checked": "2026-12-04",
+  "photo": "Toowong Village Shopping Centre Benson St Toowong P1340599.jpg"
+ },
+ {
+  "slug": "brookside-shopping-centre",
+  "section": "shopping",
+  "type": "mall",
+  "name": {
+   "en": "Brookside Shopping Centre",
+   "pt": "Brookside Shopping Centre"
+  },
+  "suburb": "Mitchelton",
+  "region": "brisbane",
+  "lat": -27.409,
+  "lng": 152.9798,
+  "year": 1971,
+  "tags": [
+   "shopping",
+   "free",
+   "history"
+  ],
+  "summary": {
+   "en": "Mitchelton's big shopping centre, trading since September 1971 and still the main retail hub of Brisbane's north-western suburbs, with its own bus station.",
+   "pt": "O grande shopping de Mitchelton, em funcionamento desde setembro de 1971 e ainda o principal polo de compras dos bairros do noroeste de Brisbane, com estação de ônibus própria."
+  },
+  "desc": {
+   "en": "When Brookside opened in September 1971, the post-war suburbs north-west of the city had outgrown their local strips of shops, and this drive-in centre on Osborne Road was one of the first large ones on the northside. More than fifty years and two rounds of redevelopment later, it is still where Mitchelton and the surrounding suburbs come for the weekly shop.\n\nUnder its roof are supermarkets, discount department stores and around 120 specialty shops. A bus station is built into the centre, and Mitchelton railway station on the Ferny Grove line is a short walk away, so it is easy to reach without a car. The State Library of Queensland notes that Chinese market gardens faced this site in the 1930s, a reminder of how recently this part of Brisbane was farmland on the edge of town.",
+   "pt": "Quando o Brookside abriu, em setembro de 1971, os bairros do pós-guerra a noroeste do centro já tinham crescido além do comércio de rua local, e este shopping com estacionamento na Osborne Road foi um dos primeiros grandes da zona norte. Mais de cinquenta anos e duas etapas de reforma depois, continua sendo o lugar aonde Mitchelton e os bairros vizinhos vão para as compras da semana.\n\nSob o mesmo teto há supermercados, lojas de departamentos populares e cerca de 120 lojas especializadas. Uma estação de ônibus faz parte do centro, e a estação de trem Mitchelton, na linha Ferny Grove, fica a uma curta caminhada, então dá para chegar sem carro. A State Library of Queensland registra que, nos anos 1930, havia hortas comerciais de famílias chinesas em frente a este terreno, lembrança de que esta parte de Brisbane era zona rural até pouco tempo atrás."
+  },
+  "facts": [
+   {
+    "en": "Opened in September 1971, according to the State Library of Queensland.",
+    "pt": "Abriu em setembro de 1971, segundo a State Library of Queensland."
+   },
+   {
+    "en": "Queensland Places counts about 120 specialty shops and two stages of redevelopment since opening.",
+    "pt": "O Queensland Places conta cerca de 120 lojas especializadas e duas etapas de reforma desde a abertura."
+   },
+   {
+    "en": "A bus station is part of the centre, and Mitchelton station on the Ferny Grove line is nearby.",
+    "pt": "Uma estação de ônibus faz parte do centro, e a estação Mitchelton, na linha Ferny Grove, fica perto."
+   },
+   {
+    "en": "Chinese market gardens faced the site in the 1930s.",
+    "pt": "Nos anos 1930 havia hortas comerciais chinesas em frente ao terreno."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Centre hours are generally 9am–5.30pm on weekdays, with one late night to 9pm and shorter hours at weekends (as of December 2026); supermarkets and cinemas keep longer hours, so check the website.",
+    "pt": "O centro abre em geral das 9h às 17h30 nos dias úteis, com uma noite por semana até as 21h e horário reduzido no fim de semana (dezembro de 2026); supermercados e cinemas ficam abertos por mais tempo, então confira o site."
+   },
+   "price": {
+    "en": "Free to enter.",
+    "pt": "Entrada gratuita."
+   },
+   "access": {
+    "en": "Bus station at the centre; Mitchelton station (Ferny Grove line) is about 10 minutes away on foot; parking on site.",
+    "pt": "Estação de ônibus no próprio centro; a estação Mitchelton (linha Ferny Grove) fica a uns 10 minutos a pé; estacionamento no local."
+   },
+   "address": "159 Osborne Road, Mitchelton",
+   "website": "https://www.brookside.com.au/"
+  },
+  "sources": [
+   {
+    "t": "Brookside Shopping Centre — Brookside",
+    "u": "https://www.brookside.com.au/"
+   },
+   {
+    "t": "Brookside Shopping Centre — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Brookside_Shopping_Centre"
+   },
+   {
+    "t": "Mitchelton — Queensland Places",
+    "u": "https://queenslandplaces.com.au/mitchelton"
+   },
+   {
+    "t": "Mitchelton — State Library of Queensland",
+    "u": "https://www.slq.qld.gov.au/blog/mitchelton"
+   }
+  ],
+  "checked": "2026-12-04",
+  "photo": "Brookside Shopping Centre-2023-03-31 17-31-18.jpg"
+ },
+ {
+  "slug": "mt-ommaney-centre",
+  "section": "shopping",
+  "type": "mall",
+  "name": {
+   "en": "Mt Ommaney Centre",
+   "pt": "Mt Ommaney Centre"
+  },
+  "suburb": "Mount Ommaney",
+  "region": "brisbane",
+  "lat": -27.5493,
+  "lng": 152.938,
+  "year": 1979,
+  "tags": [
+   "shopping",
+   "free"
+  ],
+  "summary": {
+   "en": "The main shopping centre of Brisbane's Centenary suburbs, opened in 1979 beside the Centenary Motorway and home to a council library and a bus station.",
+   "pt": "O principal shopping dos Centenary suburbs de Brisbane, aberto em 1979 ao lado da Centenary Motorway, com biblioteca da prefeitura e estação de ônibus."
+  },
+  "desc": {
+   "en": "The Centenary suburbs grew up in a bend of the Brisbane River after the Centenary Bridge opened in 1964, and this centre has been their marketplace since 1979. It began as a drive-in shopping centre just west of the highway, at a time when Mount Ommaney itself had only a few hundred residents, and has been enlarged several times since, most recently in a major expansion around 2010.\n\nToday it is a large enclosed centre with discount department stores, supermarkets and a long list of specialty shops, and it doubles as the district's civic heart: Brisbane City Council runs a library here, and a bus station at the door links the suburbs of Jindalee, Jamboree Heights, Middle Park and Riverhills with the city. For visitors it is the obvious place to stock up before a walk in the riverside parks and bushland that edge this part of the south-west.",
+   "pt": "Os Centenary suburbs cresceram em uma curva do Rio Brisbane depois da abertura da Centenary Bridge, em 1964, e este centro é o mercado da região desde 1979. Começou como um shopping com estacionamento logo a oeste da rodovia, numa época em que Mount Ommaney tinha apenas algumas centenas de moradores, e foi ampliado várias vezes desde então, a última delas em uma grande expansão por volta de 2010.\n\nHoje é um centro grande e coberto, com lojas de departamentos populares, supermercados e uma longa lista de lojas especializadas, e funciona também como o coração cívico da região: a prefeitura de Brisbane mantém uma biblioteca aqui, e uma estação de ônibus na porta liga os bairros de Jindalee, Jamboree Heights, Middle Park e Riverhills ao centro da cidade. Para quem visita, é o lugar óbvio para se abastecer antes de uma caminhada pelos parques à beira-rio e pelas matas que cercam esta parte do sudoeste."
+  },
+  "facts": [
+   {
+    "en": "The centre dates from 1979, when Mount Ommaney's population was approaching 500.",
+    "pt": "O centro é de 1979, quando a população de Mount Ommaney se aproximava de 500 pessoas."
+   },
+   {
+    "en": "Mount Ommaney is one of the Centenary suburbs, developed after the Centenary Bridge opened in 1964.",
+    "pt": "Mount Ommaney é um dos Centenary suburbs, urbanizados depois da abertura da Centenary Bridge, em 1964."
+   },
+   {
+    "en": "A Brisbane City Council library operates at the centre.",
+    "pt": "Uma biblioteca da prefeitura de Brisbane funciona no centro."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Centre hours are generally 9am–5.30pm on weekdays, with one late night to 9pm and shorter hours at weekends (as of December 2026); supermarkets and cinemas keep longer hours, so check the website.",
+    "pt": "O centro abre em geral das 9h às 17h30 nos dias úteis, com uma noite por semana até as 21h e horário reduzido no fim de semana (dezembro de 2026); supermercados e cinemas ficam abertos por mais tempo, então confira o site."
+   },
+   "price": {
+    "en": "Free to enter.",
+    "pt": "Entrada gratuita."
+   },
+   "access": {
+    "en": "Just off the Centenary Motorway; bus station at the centre; parking on site.",
+    "pt": "Ao lado da Centenary Motorway; estação de ônibus no próprio centro; estacionamento no local."
+   },
+   "address": "171 Dandenong Road, Mount Ommaney",
+   "website": "https://www.mtommaneycentre.com.au/"
+  },
+  "sources": [
+   {
+    "t": "Mt Ommaney Centre — Mt Ommaney Centre",
+    "u": "https://www.mtommaneycentre.com.au/"
+   },
+   {
+    "t": "Mt Ommaney Centre — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Mt_Ommaney_Centre"
+   },
+   {
+    "t": "Mount Ommaney — Queensland Places",
+    "u": "https://queenslandplaces.com.au/mount-ommaney"
+   }
+  ],
+  "checked": "2026-12-04",
+  "photo": "Mt Ommaney Centre main entrance, Queensland, 2021, 01.jpg"
+ },
+ {
+  "slug": "sunnybank-plaza-market-square",
+  "section": "shopping",
+  "type": "mall",
+  "name": {
+   "en": "Sunnybank Plaza and Market Square",
+   "pt": "Sunnybank Plaza e Market Square"
+  },
+  "suburb": "Sunnybank",
+  "region": "brisbane",
+  "lat": -27.5712,
+  "lng": 153.0642,
+  "tags": [
+   "shopping",
+   "free",
+   "food",
+   "night"
+  ],
+  "summary": {
+   "en": "Two neighbouring shopping centres on Mains Road that form the heart of Sunnybank, the southside suburb known across Brisbane for its Asian shops and eateries.",
+   "pt": "Dois shoppings vizinhos na Mains Road que formam o coração de Sunnybank, o bairro da zona sul conhecido em toda Brisbane pelo comércio e pelos restaurantes asiáticos."
+  },
+  "desc": {
+   "en": "Sunnybank is where much of Brisbane heads for an evening among Asian grocers, bakeries, tea shops and restaurants, and its centre of gravity is this pair of shopping centres on opposite sides of Mains Road, at the McCullough Street corner. The local state school's history notes that Market Square and the Sunnybank Hotel came first and Sunnybank Plaza followed, part of the wave of neighbourhood drive-in centres built in the suburb from the 1970s.\n\nThe Plaza is the conventional half, an enclosed centre with a supermarket, Kmart and a Hoyts cinema. Market Square, across the road, is the livelier one: an open-air cluster of mostly Asian-run shops and eateries that stays busy well after dark, enlarged under a redevelopment approved in 2016. The precinct is at its liveliest in the evening. The Plaza also runs guided food discovery tours.",
+   "pt": "Sunnybank é o lugar aonde boa parte de Brisbane vai para passar a noite entre mercearias, padarias, casas de chá e restaurantes asiáticos, e o centro de tudo é esta dupla de shoppings em lados opostos da Mains Road, na esquina com a McCullough Street. A escola estadual do bairro registra que o Market Square e o Sunnybank Hotel vieram primeiro e o Sunnybank Plaza depois, parte da leva de pequenos centros de compras com estacionamento erguidos no bairro a partir dos anos 1970.\n\nO Plaza é a metade convencional, um centro coberto com supermercado, Kmart e um cinema Hoyts. O Market Square, do outro lado da rua, é o mais animado: um conjunto a céu aberto de lojas e restaurantes, em sua maioria de donos asiáticos, que segue cheio até bem depois de escurecer e foi ampliado em uma reforma aprovada em 2016. O movimento é maior à noite. O Plaza também organiza passeios gastronômicos guiados."
+  },
+  "facts": [
+   {
+    "en": "Market Square and the Sunnybank Hotel came first and Sunnybank Plaza followed, creating a hub at the corner of Mains Road and McCullough Street.",
+    "pt": "O Market Square e o Sunnybank Hotel vieram primeiro e o Sunnybank Plaza depois, formando um polo na esquina da Mains Road com a McCullough Street."
+   },
+   {
+    "en": "Sunnybank Plaza's anchors include Coles, Kmart and a Hoyts cinema.",
+    "pt": "Entre as âncoras do Sunnybank Plaza estão Coles, Kmart e um cinema Hoyts."
+   },
+   {
+    "en": "A redevelopment of Market Square worth about $40 million was approved in 2016, adding shops and car parking.",
+    "pt": "Uma reforma do Market Square, de cerca de 40 milhões de dólares, foi aprovada em 2016, com mais lojas e vagas de estacionamento."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Sunnybank Plaza keeps regular centre hours with one late night a week (as of December 2026); many eateries in both centres open into the evening, so check the websites.",
+    "pt": "O Sunnybank Plaza segue o horário normal de shopping, com uma noite por semana até mais tarde (dezembro de 2026); muitos restaurantes dos dois centros abrem até a noite, então confira os sites."
+   },
+   "price": {
+    "en": "Free to enter.",
+    "pt": "Entrada gratuita."
+   },
+   "access": {
+    "en": "On Mains Road at McCullough Street; buses run along Mains Road, Altandi station (Beenleigh line) is a little over 1 km away, and both centres have car parks.",
+    "pt": "Na Mains Road, esquina com a McCullough Street; há ônibus pela Mains Road, a estação Altandi (linha Beenleigh) fica a pouco mais de 1 km e os dois centros têm estacionamento."
+   },
+   "address": "Corner of Mains Road and McCullough Street, Sunnybank",
+   "website": "https://www.sunnybankplaza.com.au/"
+  },
+  "sources": [
+   {
+    "t": "Sunnybank Plaza: You'll Love Sunnybank — Sunnybank Plaza",
+    "u": "https://www.sunnybankplaza.com.au/"
+   },
+   {
+    "t": "Sunnybank, Queensland — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Sunnybank,_Queensland"
+   },
+   {
+    "t": "A Look Into Sunnybank's Market Square Redevelopment — Brisbane Development",
+    "u": "https://brisbanedevelopment.com.au/look-sunnybanks-market-square-redevelopment/"
+   },
+   {
+    "t": "Sunnybank — Queensland Places",
+    "u": "https://queenslandplaces.com.au/sunnybank"
+   },
+   {
+    "t": "Sunnybank local area — Sunnybank State School",
+    "u": "https://sunnybankss.eq.edu.au/our-community/our-local-area"
+   }
+  ],
+  "checked": "2026-12-04",
+  "photo": "Sunnybank Plaza sign from footbridge.jpg"
+ },
+ {
+  "slug": "strathpine-centre",
+  "section": "shopping",
+  "type": "mall",
+  "name": {
+   "en": "Strathpine Centre",
+   "pt": "Strathpine Centre"
+  },
+  "suburb": "Strathpine",
+  "region": "moreton-bay",
+  "lat": -27.307,
+  "lng": 152.9923,
+  "year": 1983,
+  "tags": [
+   "shopping",
+   "free",
+   "history"
+  ],
+  "summary": {
+   "en": "The Pine Rivers district's main shopping centre, opened as a Westfield by the Queensland premier in August 1983 and still home to more than 100 shops and a cinema.",
+   "pt": "O principal shopping da região de Pine Rivers, inaugurado como Westfield pelo premiê de Queensland em agosto de 1983 e ainda hoje com mais de 100 lojas e um cinema."
+  },
+  "desc": {
+   "en": "Strathpine went from a township of fewer than 2,000 people to a suburb of more than 10,000 in about twenty years, and in 1983 it gained a shopping centre to match. Premier Joh Bjelke-Petersen officially opened the complex on the evening of Monday 22 August 1983, and the doors opened to shoppers the following day. Built by Westfield, it traded as Westfield Strathpine for more than three decades, until a change of owner in 2015 brought the present name.\n\nSet along Gympie Road, the centre gathers discount department stores, supermarkets, a cinema and more than 100 specialty shops under one roof, and remains the everyday shopping hub for the suburbs along the Pine River. Strathpine railway station is about ten minutes away on foot and buses stop at the centre. Moreton Bay's local history collection keeps a photograph of the building lit up on its opening night.",
+   "pt": "Strathpine passou de um povoado com menos de 2.000 pessoas a um bairro de mais de 10.000 em cerca de vinte anos e, em 1983, ganhou um shopping à altura. O premiê Joh Bjelke-Petersen inaugurou o complexo na noite de segunda-feira, 22 de agosto de 1983, e as portas se abriram ao público no dia seguinte. Construído pela Westfield, funcionou como Westfield Strathpine por mais de três décadas, até que uma troca de dono, em 2015, trouxe o nome atual.\n\nÀs margens da Gympie Road, o centro reúne sob o mesmo teto lojas de departamentos populares, supermercados, um cinema e mais de 100 lojas especializadas, e continua sendo o polo de compras do dia a dia dos bairros ao longo do Pine River. A estação de trem Strathpine fica a uns dez minutos a pé e há ônibus que param no centro. O acervo de história local de Moreton Bay guarda uma fotografia do prédio iluminado na noite de inauguração."
+  },
+  "facts": [
+   {
+    "en": "Officially opened by Premier Joh Bjelke-Petersen on 22 August 1983; the public was let in the next day.",
+    "pt": "Inaugurado oficialmente pelo premiê Joh Bjelke-Petersen em 22 de agosto de 1983; o público entrou no dia seguinte."
+   },
+   {
+    "en": "Built by Westfield and known as Westfield Strathpine until the centre was sold in 2015.",
+    "pt": "Construído pela Westfield e conhecido como Westfield Strathpine até a venda do centro, em 2015."
+   },
+   {
+    "en": "Strathpine's population grew from under 2,000 to over 10,000 within about 20 years from the 1960s.",
+    "pt": "A população de Strathpine cresceu de menos de 2.000 para mais de 10.000 em cerca de 20 anos, a partir da década de 1960."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Centre hours are generally 9am–5.30pm on weekdays, with one late night to 9pm and shorter hours at weekends (as of December 2026); supermarkets and cinemas keep longer hours, so check the website.",
+    "pt": "O centro abre em geral das 9h às 17h30 nos dias úteis, com uma noite por semana até as 21h e horário reduzido no fim de semana (dezembro de 2026); supermercados e cinemas ficam abertos por mais tempo, então confira o site."
+   },
+   "price": {
+    "en": "Free to enter.",
+    "pt": "Entrada gratuita."
+   },
+   "access": {
+    "en": "On Gympie Road; Strathpine station is about a 10-minute walk away, buses stop at the centre and there is parking on site.",
+    "pt": "Na Gympie Road; a estação Strathpine fica a uns 10 minutos a pé, há ônibus que param no centro e estacionamento no local."
+   },
+   "address": "295 Gympie Road, Strathpine",
+   "website": "https://www.strathpinecentre.com.au/"
+  },
+  "sources": [
+   {
+    "t": "Strathpine Centre: Shopping at Strathpine — Strathpine Centre",
+    "u": "https://www.strathpinecentre.com.au/"
+   },
+   {
+    "t": "Strathpine Centre — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Strathpine_Centre"
+   },
+   {
+    "t": "Night view of Westfield Shopping Centre, Gympie Road Strathpine, 22 August 1983 — Moreton Bay Our Story",
+    "u": "https://ourstory.moretonbay.qld.gov.au/nodes/view/34809"
+   },
+   {
+    "t": "Strathpine — Queensland Places",
+    "u": "https://queenslandplaces.com.au/strathpine"
+   }
+  ],
+  "checked": "2026-12-04",
+  "photo": "Strathpine Centre 20250922 091638.jpg"
+ },
+ {
+  "slug": "redbank-plaza",
+  "section": "shopping",
+  "type": "mall",
+  "name": {
+   "en": "Redbank Plaza",
+   "pt": "Redbank Plaza"
+  },
+  "suburb": "Redbank",
+  "region": "ipswich",
+  "lat": -27.6055,
+  "lng": 152.8679,
+  "year": 1985,
+  "tags": [
+   "shopping",
+   "free"
+  ],
+  "summary": {
+   "en": "A multi-level enclosed shopping centre opened in 1985 for the growing suburbs of eastern Ipswich, with a cinema and a city library branch inside.",
+   "pt": "Um shopping coberto de vários andares, aberto em 1985 para os bairros em crescimento do leste de Ipswich, com cinema e uma biblioteca municipal."
+  },
+  "desc": {
+   "en": "By the 1980s new housing estates such as Collingwood Park had spread across the hills south of Redbank, cut off from the old shops around the railway station by the Ipswich Motorway. Redbank Plaza opened in 1985 to serve them, and four decades on it is still the main shopping centre for the eastern end of Ipswich, about halfway between the Ipswich and Brisbane city centres.\n\nThe centre is fully enclosed and stacked over several levels, anchored by Kmart, Big W, Coles and Aldi, with more than 80 specialty stores and a Cineplex cinema. Ipswich Libraries runs a branch inside, with collections for adults and children and public computers, which makes the Plaza a community stop as much as a place to shop. It sits just south of the motorway, so it is also a convenient break on the drive between Brisbane and Ipswich.",
+   "pt": "Nos anos 1980, novos loteamentos como Collingwood Park já tinham se espalhado pelas colinas ao sul de Redbank, separados do comércio antigo perto da estação de trem pela Ipswich Motorway. O Redbank Plaza abriu em 1985 para atendê-los e, quatro décadas depois, continua sendo o principal shopping do lado leste de Ipswich, mais ou menos na metade do caminho entre os centros de Ipswich e de Brisbane.\n\nO centro é totalmente coberto e distribuído em vários andares, ancorado por Kmart, Big W, Coles e Aldi, com mais de 80 lojas especializadas e um cinema Cineplex. A rede Ipswich Libraries mantém uma unidade lá dentro, com acervo para adultos e crianças e computadores de uso público, o que faz do Plaza um ponto de encontro da comunidade tanto quanto um lugar de compras. Fica logo ao sul da rodovia, então também é uma parada prática na viagem entre Brisbane e Ipswich."
+  },
+  "facts": [
+   {
+    "en": "Opened in 1985, after new estates south of the Ipswich Motorway were left cut off from Redbank's older shops.",
+    "pt": "Abriu em 1985, depois que os novos loteamentos ao sul da Ipswich Motorway ficaram isolados do comércio antigo de Redbank."
+   },
+   {
+    "en": "Anchored by Kmart, Big W, Coles and Aldi, with a Cineplex cinema and more than 80 specialty stores.",
+    "pt": "Tem como âncoras Kmart, Big W, Coles e Aldi, além de um cinema Cineplex e mais de 80 lojas especializadas."
+   },
+   {
+    "en": "Redbank Plaza Library, a branch of Ipswich Libraries, is inside the centre.",
+    "pt": "A Redbank Plaza Library, unidade da rede Ipswich Libraries, fica dentro do centro."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Monday to Wednesday and Friday 9am–5.30pm, Thursday 9am–9pm, Saturday 9am–4pm, Sunday 10am–4pm (as of December 2026).",
+    "pt": "Segunda a quarta e sexta, das 9h às 17h30; quinta, das 9h às 21h; sábado, das 9h às 16h; domingo, das 10h às 16h (dezembro de 2026)."
+   },
+   "price": {
+    "en": "Free to enter.",
+    "pt": "Entrada gratuita."
+   },
+   "access": {
+    "en": "Just south of the Ipswich Motorway at Redbank, with parking on site; Redbank station (Ipswich line) is on the other side of the motorway, under 1 km away.",
+    "pt": "Logo ao sul da Ipswich Motorway, em Redbank, com estacionamento no local; a estação Redbank (linha Ipswich) fica do outro lado da rodovia, a menos de 1 km."
+   },
+   "address": "1 Collingwood Drive, Redbank",
+   "website": "https://www.redbankplaza.com.au/"
+  },
+  "sources": [
+   {
+    "t": "Redbank Plaza — Redbank Plaza",
+    "u": "https://www.redbankplaza.com.au/"
+   },
+   {
+    "t": "Redbank — Queensland Places",
+    "u": "https://queenslandplaces.com.au/redbank"
+   },
+   {
+    "t": "Redbank Plaza — Visit Brisbane",
+    "u": "https://visit.brisbane.qld.au/things-to-do/ipswich/eat-and-drink/redbank-plaza-ab22"
+   },
+   {
+    "t": "Redbank Plaza Library — Ipswich Libraries",
+    "u": "https://www.ipswichlibraries.com.au/branches/redbank-plaza-library/"
+   },
+   {
+    "t": "Redbank, Queensland — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Redbank,_Queensland"
+   }
+  ],
+  "checked": "2026-12-04",
+  "no_photo": true
+ },
+ {
+  "slug": "gasworks-plaza",
+  "section": "shopping",
+  "type": "mall",
+  "name": {
+   "en": "Gasworks Plaza",
+   "pt": "Gasworks Plaza"
+  },
+  "suburb": "Newstead",
+  "region": "brisbane",
+  "lat": -27.4508,
+  "lng": 153.0444,
+  "year": 2013,
+  "tags": [
+   "shopping",
+   "free",
+   "heritage",
+   "history",
+   "architecture"
+  ],
+  "summary": {
+   "en": "A shopping and dining precinct in Newstead wrapped around the iron frame of an 1870s gasholder, which now shelters a public plaza and is lit up at night.",
+   "pt": "Um polo de compras e restaurantes em Newstead em volta da estrutura de ferro de um gasômetro dos anos 1870, que hoje abriga uma praça pública e fica iluminada à noite."
+  },
+  "desc": {
+   "en": "For more than a century this stretch of Newstead made Brisbane's gas. The Brisbane Gas Company opened its second works here in 1887 and brought along a gasholder first built at Petrie Bight in 1873: a ring of iron columns that guided a giant tank up and down as it filled and emptied. The works are long gone, but the frame of the No. 2 gasholder was kept, and the site has been on the Queensland Heritage Register since 2005.\n\nToday the frame is the centrepiece of the Gasworks Newstead development, with a round public plaza inside it and lighting that plays over the ironwork after dark. Around it, the first stage of Gasworks Plaza opened in August 2013, with a supermarket, a fresh food market, shops, cafés and restaurants at the foot of new office and apartment buildings. The riverside parks of Newstead and Teneriffe are a short walk away.",
+   "pt": "Durante mais de um século, este trecho de Newstead produziu o gás de Brisbane. A Brisbane Gas Company abriu aqui sua segunda usina em 1887 e trouxe junto um gasômetro construído em Petrie Bight em 1873: um anel de colunas de ferro que guiava um tanque gigante para cima e para baixo conforme ele enchia e esvaziava. A usina se foi há muito tempo, mas a estrutura do gasômetro nº 2 foi mantida, e o local está no Queensland Heritage Register desde 2005.\n\nHoje a estrutura é a peça central do empreendimento Gasworks Newstead, com uma praça pública redonda no interior e uma iluminação que percorre o ferro depois que escurece. Ao redor, a primeira etapa do Gasworks Plaza abriu em agosto de 2013, com supermercado, mercado de alimentos frescos, lojas, cafés e restaurantes ao pé de novos prédios de escritórios e apartamentos. Os parques à beira-rio de Newstead e Teneriffe ficam a uma curta caminhada."
+  },
+  "facts": [
+   {
+    "en": "The gasholder frame was first erected at Petrie Bight in 1873 and re-erected at Newstead in 1887.",
+    "pt": "A estrutura do gasômetro foi montada primeiro em Petrie Bight, em 1873, e remontada em Newstead em 1887."
+   },
+   {
+    "en": "The Newstead Gasworks site was added to the Queensland Heritage Register on 24 June 2005.",
+    "pt": "O local da Newstead Gasworks entrou no Queensland Heritage Register em 24 de junho de 2005."
+   },
+   {
+    "en": "The first stage of the Gasworks retail precinct opened in August 2013.",
+    "pt": "A primeira etapa do polo comercial Gasworks abriu em agosto de 2013."
+   },
+   {
+    "en": "The inside of the gasholder frame is now a public plaza, lit at night.",
+    "pt": "O interior da estrutura do gasômetro é hoje uma praça pública, iluminada à noite."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Open seven days; the plaza inside the gasholder is always accessible, and shops and eateries keep their own hours (check the website).",
+    "pt": "Abre todos os dias; a praça dentro do gasômetro fica sempre acessível, e lojas e restaurantes têm horários próprios (confira o site)."
+   },
+   "price": {
+    "en": "Free to enter.",
+    "pt": "Entrada gratuita."
+   },
+   "access": {
+    "en": "On Skyring Terrace, Newstead; buses stop nearby, Teneriffe ferry terminal is about 500 m away and there is a car park under the centre.",
+    "pt": "Na Skyring Terrace, em Newstead; há ônibus por perto, o terminal de balsa Teneriffe fica a uns 500 m e há estacionamento sob o centro."
+   },
+   "address": "76 Skyring Terrace, Newstead",
+   "website": "https://gasworksplaza.com.au/"
+  },
+  "sources": [
+   {
+    "t": "Gasworks — Gasworks Plaza",
+    "u": "https://gasworksplaza.com.au/"
+   },
+   {
+    "t": "Gasworks Newstead — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Gasworks_Newstead"
+   },
+   {
+    "t": "Newstead Gasworks — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Newstead_Gasworks"
+   },
+   {
+    "t": "Gasworks Plaza Brisbane — Weekend Notes",
+    "u": "https://www.weekendnotes.com/gasworks-plaza-brisbane/"
+   }
+  ],
+  "checked": "2026-12-04",
+  "photo": "Gasometer, Newstead, Brisbane in March 2019, 01.jpg"
+ },
+ {
+  "slug": "skygate",
+  "section": "shopping",
+  "type": "mall",
+  "name": {
+   "en": "Skygate, Brisbane Airport",
+   "pt": "Skygate, Brisbane Airport"
+  },
+  "suburb": "Brisbane Airport",
+  "region": "brisbane",
+  "lat": -27.415,
+  "lng": 153.0816,
+  "tags": [
+   "shopping",
+   "free",
+   "family"
+  ],
+  "summary": {
+   "en": "A shopping and leisure precinct at Brisbane Airport with outlet stores, a homemaker centre and a 24-hour supermarket, linked to both terminals by a free shuttle bus.",
+   "pt": "Um polo de compras e lazer no Brisbane Airport, com lojas de outlet, um centro de artigos para casa e um supermercado 24 horas, ligado aos dois terminais por um ônibus gratuito."
+  },
+  "desc": {
+   "en": "Most airports keep their shops behind security; Brisbane's built a whole neighbourhood of them outside. Skygate lies a few minutes from the terminals and brings together the outlet stores of DFO Brisbane, the Skygate Centre and Skygate Home & Life, a large-format homewares centre that opened in November 2018. Together they hold more than 160 specialty stores, and the Woolworths here trades around the clock, a first for Queensland.\n\nIt works equally well as a way to fill a long layover and as a last stop before an early flight. A free shuttle bus runs between the precinct and the Domestic and International terminals, and around the shops there are hotels, a 24-hour gym, mini golf and a golf driving range. The airport has also announced a large indoor play and entertainment centre, Area 51, due to open at Skygate in late 2027.",
+   "pt": "A maioria dos aeroportos deixa as lojas depois do controle de segurança; o de Brisbane construiu um bairro inteiro delas do lado de fora. O Skygate fica a poucos minutos dos terminais e reúne as lojas de outlet do DFO Brisbane, o Skygate Centre e o Skygate Home & Life, um centro de grandes lojas de artigos para casa aberto em novembro de 2018. Juntos, somam mais de 160 lojas especializadas, e o Woolworths daqui funciona 24 horas por dia, o primeiro de Queensland a fazer isso.\n\nServe tanto para preencher uma conexão longa quanto como última parada antes de um voo de madrugada. Um ônibus gratuito circula entre o Skygate e os terminais doméstico e internacional, e em volta das lojas há hotéis, uma academia 24 horas, minigolfe e um campo de treino de golfe. O aeroporto também anunciou um grande centro coberto de recreação e entretenimento, o Area 51, previsto para abrir no Skygate no fim de 2027."
+  },
+  "facts": [
+   {
+    "en": "The precinct combines DFO Brisbane, the Skygate Centre and Skygate Home & Life, with more than 160 specialty stores.",
+    "pt": "O polo reúne o DFO Brisbane, o Skygate Centre e o Skygate Home & Life, com mais de 160 lojas especializadas."
+   },
+   {
+    "en": "Skygate Home & Life opened on 10 November 2018 after an investment of about $18 million.",
+    "pt": "O Skygate Home & Life abriu em 10 de novembro de 2018, depois de um investimento de cerca de 18 milhões de dólares."
+   },
+   {
+    "en": "The Woolworths at Skygate trades 24 hours a day, seven days a week.",
+    "pt": "O Woolworths do Skygate funciona 24 horas por dia, sete dias por semana."
+   },
+   {
+    "en": "A free shuttle bus links Skygate with the Domestic and International terminals.",
+    "pt": "Um ônibus gratuito liga o Skygate aos terminais doméstico e internacional."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Hours vary by store; the supermarket is open 24 hours (as of December 2026). Check the website for each centre.",
+    "pt": "O horário varia conforme a loja; o supermercado abre 24 horas (dezembro de 2026). Confira no site o horário de cada centro."
+   },
+   "price": {
+    "en": "Free to enter.",
+    "pt": "Entrada gratuita."
+   },
+   "access": {
+    "en": "Free shuttle bus from the Domestic and International terminals; by car via Airport Drive, with parking on site.",
+    "pt": "Ônibus gratuito a partir dos terminais doméstico e internacional; de carro, pela Airport Drive, com estacionamento no local."
+   },
+   "address": "The Circuit, Skygate, Brisbane Airport",
+   "website": "https://www.bne.com.au/skygate"
+  },
+  "sources": [
+   {
+    "t": "Skygate — Brisbane Airport",
+    "u": "https://www.bne.com.au/skygate"
+   },
+   {
+    "t": "Skygate Home & Life Centre is now open at Brisbane Airport — Brisbane Airport Newsroom",
+    "u": "https://newsroom.bne.com.au/18-million-skygate-home--life-centre-opens-at-brisbane-airport/"
+   },
+   {
+    "t": "Area 51 joins Skygate entertainment precinct — Brisbane Airport Newsroom",
+    "u": "https://newsroom.bne.com.au/area-51-joins-skygate-entertainment-precinct/"
+   },
+   {
+    "t": "Skygate At Brisbane Airport Offers Prime Sites For Commercial Development — The Urban Developer",
+    "u": "https://www.theurbandeveloper.com/articles/skygate-brisbane-airport-offers-prime-sites-commercial-development"
+   }
+  ],
+  "checked": "2026-12-04",
+  "photo": "Skygate Shopping Center, Brisbane 01.jpg"
+ },
+ {
+  "slug": "northey-street-organic-market",
+  "section": "shopping",
+  "type": "market",
+  "name": {
+   "en": "Northey Street Organic Farmers Market",
+   "pt": "Northey Street Organic Farmers Market"
+  },
+  "suburb": "Windsor",
+  "region": "brisbane",
+  "lat": -27.4436,
+  "lng": 153.0274,
+  "tags": [
+   "markets",
+   "food",
+   "free",
+   "gardens"
+  ],
+  "summary": {
+   "en": "A Sunday-morning organic farmers market held among the garden beds of Northey Street City Farm, a community permaculture farm by the creek in Windsor.",
+   "pt": "Uma feira orgânica de produtores nas manhãs de domingo, entre os canteiros da Northey Street City Farm, uma fazenda comunitária de permacultura à beira do riacho, em Windsor."
+  },
+  "desc": {
+   "en": "Every Sunday from 6am, rain or shine, growers set up among the trees and garden beds of Northey Street City Farm and sell organic fruit and vegetables, bread, plants and pantry goods. The farm calls it Brisbane's only organic farmers market, and produce has to be certified organic or on the way to certification. Most stallholders begin packing up around 11am, while the farm's own plant nursery stays open until midday.\n\nThe setting is half the attraction. Local residents founded the non-profit farm in 1994 on creekside land leased from Brisbane City Council and turned it into a working demonstration of permaculture, planting more than 1,500 fruit trees and bush food plants alongside vegetable gardens. Visitors are welcome to wander the paths before or after shopping. Windsor railway station is within walking distance.",
+   "pt": "Todo domingo a partir das 6h, com chuva ou com sol, os produtores se instalam entre as árvores e os canteiros da Northey Street City Farm e vendem frutas e verduras orgânicas, pães, mudas e produtos de despensa. A fazenda diz que esta é a única feira de produtores orgânicos de Brisbane, e o que se vende precisa ter certificação orgânica ou estar em processo de certificação. A maioria das bancas começa a desmontar por volta das 11h, mas o viveiro de plantas da própria fazenda fica aberto até o meio-dia.\n\nO cenário é metade da graça. Moradores da região fundaram a fazenda sem fins lucrativos em 1994, em um terreno à beira do riacho arrendado da prefeitura de Brisbane, e a transformaram em uma demonstração viva de permacultura, plantando mais de 1.500 árvores frutíferas e plantas alimentícias nativas ao lado das hortas. Quem visita pode passear pelas trilhas antes ou depois das compras. Dá para ir a pé da estação de trem Windsor."
+  },
+  "facts": [
+   {
+    "en": "Held every Sunday from 6am to 11am, rain or shine.",
+    "pt": "Acontece todo domingo, das 6h às 11h, com chuva ou com sol."
+   },
+   {
+    "en": "Northey Street City Farm was founded by local residents in 1994 on land leased from Brisbane City Council.",
+    "pt": "A Northey Street City Farm foi fundada por moradores em 1994, em um terreno arrendado da prefeitura de Brisbane."
+   },
+   {
+    "en": "More than 1,500 fruit trees and bush food plants have been planted on the farm.",
+    "pt": "Mais de 1.500 árvores frutíferas e plantas alimentícias nativas foram plantadas na fazenda."
+   },
+   {
+    "en": "The farm describes the market as the only organic farmers market in Brisbane.",
+    "pt": "A fazenda descreve a feira como a única feira de produtores orgânicos de Brisbane."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Sundays 6am–11am; the farm nursery stays open until 12pm (as of December 2026).",
+    "pt": "Domingos, das 6h às 11h; o viveiro da fazenda fica aberto até as 12h (dezembro de 2026)."
+   },
+   "price": {
+    "en": "Free entry.",
+    "pt": "Entrada gratuita."
+   },
+   "access": {
+    "en": "Windsor station and the RBWH busway station are within walking distance; limited street parking nearby.",
+    "pt": "A estação Windsor e a estação de ônibus RBWH ficam a uma distância que dá para fazer a pé; poucas vagas na rua por perto."
+   },
+   "address": "16 Victoria Street, Windsor",
+   "website": "https://www.nscf.org.au/organic-farmers-market/"
+  },
+  "sources": [
+   {
+    "t": "Northey Street Organic Farmers Market — Northey Street City Farm",
+    "u": "https://www.nscf.org.au/organic-farmers-market/"
+   },
+   {
+    "t": "About — Northey Street City Farm",
+    "u": "https://www.nscf.org.au/about/"
+   },
+   {
+    "t": "Northey Street Organic Farmers Market — Brisbane City Council",
+    "u": "https://www.brisbane.qld.gov.au/events/northey-street-organic-farmers-market/213667230"
+   },
+   {
+    "t": "Northey Street City Farm — Healthy Active by Design",
+    "u": "https://www.healthyactivebydesign.com.au/case-studies/northey-street-city-farm"
+   }
+  ],
+  "checked": "2026-12-04"
+ },
+ {
+  "slug": "redcliffe-markets",
+  "section": "shopping",
+  "type": "market",
+  "name": {
+   "en": "Redcliffe Markets",
+   "pt": "Redcliffe Markets"
+  },
+  "suburb": "Redcliffe",
+  "region": "moreton-bay",
+  "lat": -27.231,
+  "lng": 153.1166,
+  "tags": [
+   "markets",
+   "free",
+   "bayside",
+   "family"
+  ],
+  "summary": {
+   "en": "A big Sunday market that closes Redcliffe Parade to traffic and fills the waterfront beside Redcliffe Jetty with stalls, buskers and views of Moreton Bay.",
+   "pt": "Uma grande feira de domingo que fecha a Redcliffe Parade para os carros e enche a orla ao lado do Redcliffe Jetty de bancas, artistas de rua e vista para a Moreton Bay."
+  },
+  "desc": {
+   "en": "Every Sunday the main street of Redcliffe's waterfront is closed to cars and handed over to stallholders. The market stretches along Redcliffe Parade beside the jetty, with Moreton Bay on one side and the shopfronts of the strip on the other, and sells fresh produce, baked goods, plants, handmade homewares, clothing, art and craft, with buskers and live music along the way.\n\nIt makes an easy day out by the bay. Entry is free, and the jetty, the beach and the foreshore paths are a few steps away for a walk or a swim once the bags are full. Hours follow the seasons: the market starts and finishes an hour earlier in the summer months to beat the heat. The Redcliffe Peninsula railway line ends at Kippa-Ring, from where buses continue to the waterfront, and drivers will find parking in the surrounding streets.",
+   "pt": "Todo domingo, a rua principal da orla de Redcliffe é fechada para os carros e entregue aos feirantes. A feira se estende pela Redcliffe Parade ao lado do píer, com a Moreton Bay de um lado e as fachadas do comércio do outro, e vende frutas e verduras frescas, pães e doces, plantas, objetos artesanais para a casa, roupas, arte e artesanato, com artistas de rua e música ao vivo pelo caminho.\n\nÉ um passeio fácil à beira da baía. A entrada é gratuita, e o píer, a praia e os caminhos da orla ficam a poucos passos para uma caminhada ou um mergulho depois que as sacolas estiverem cheias. O horário acompanha as estações: nos meses de verão a feira começa e termina uma hora mais cedo, para fugir do calor. A linha de trem Redcliffe Peninsula termina em Kippa-Ring, de onde os ônibus seguem até a orla, e quem vai de carro encontra vagas nas ruas ao redor."
+  },
+  "facts": [
+   {
+    "en": "Held every Sunday along Redcliffe Parade, which is closed to traffic for the market.",
+    "pt": "Acontece todo domingo na Redcliffe Parade, que fica fechada ao trânsito durante a feira."
+   },
+   {
+    "en": "Hours are 8am–2pm from March to November and 7am–1pm from December to February.",
+    "pt": "O horário é das 8h às 14h de março a novembro e das 7h às 13h de dezembro a fevereiro."
+   },
+   {
+    "en": "Entry is free, and the market sits beside Redcliffe Jetty on the Moreton Bay foreshore.",
+    "pt": "A entrada é gratuita, e a feira fica ao lado do Redcliffe Jetty, na orla da Moreton Bay."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Sundays 8am–2pm from March to November and 7am–1pm from December to February (as of December 2026).",
+    "pt": "Domingos, das 8h às 14h de março a novembro e das 7h às 13h de dezembro a fevereiro (dezembro de 2026)."
+   },
+   "price": {
+    "en": "Free entry.",
+    "pt": "Entrada gratuita."
+   },
+   "access": {
+    "en": "Buses run to the Redcliffe waterfront from Kippa-Ring station; parking in nearby streets.",
+    "pt": "Há ônibus da estação Kippa-Ring até a orla de Redcliffe; estacionamento nas ruas próximas."
+   },
+   "address": "Redcliffe Parade, Redcliffe",
+   "website": "https://www.redcliffemarkets.com.au/"
+  },
+  "sources": [
+   {
+    "t": "Redcliffe Markets — Goodwill Projects",
+    "u": "https://www.redcliffemarkets.com.au/"
+   },
+   {
+    "t": "Redcliffe Jetty Market — Must Do Brisbane",
+    "u": "https://www.mustdobrisbane.com/node/990"
+   },
+   {
+    "t": "Redcliffe Markets — The Weekend Edition, InDaily Queensland",
+    "u": "https://www.indailyqld.com.au/theweekendedition-brisbane/events/redcliffe-markets"
+   }
+  ],
+  "checked": "2026-12-04"
+ },
+ {
+  "slug": "global-food-markets",
+  "section": "shopping",
+  "type": "market",
+  "name": {
+   "en": "Global Food Markets, Woodridge",
+   "pt": "Global Food Markets, Woodridge"
+  },
+  "suburb": "Woodridge",
+  "region": "logan",
+  "lat": -27.6377,
+  "lng": 153.1045,
+  "tags": [
+   "markets",
+   "food",
+   "free",
+   "culture"
+  ],
+  "summary": {
+   "en": "A Sunday-morning street market beside Woodridge station where Logan's many communities sell fresh produce and street food from around the world.",
+   "pt": "Uma feira de rua nas manhãs de domingo, ao lado da estação Woodridge, onde as muitas comunidades de Logan vendem produtos frescos e comida de rua do mundo inteiro."
+  },
+  "desc": {
+   "en": "Logan is home to people from all over the world, and this is where many of them do the weekly shop. Every Sunday from 6am to midday Croydon Road, beside Woodridge railway station, is closed off for around 50 stalls. Growers bring everyday fruit and vegetables along with crops that rarely reach supermarket shelves, such as cassava, jackfruit and a wide range of Asian greens.\n\nStreet food stalls run alongside the produce, and the crowd, the mix of languages and the piles of unfamiliar vegetables give the street the feel of a market somewhere in Asia or the Pacific. The organisers say it has been running for more than 20 years, and Logan City Council lists it among the city's best markets. Entry is free and there is free parking nearby, but the simplest way to arrive from Brisbane is by train on the Beenleigh line, which stops next door.",
+   "pt": "Logan abriga gente do mundo inteiro, e é aqui que muitos fazem a feira da semana. Todo domingo, das 6h ao meio-dia, a Croydon Road, ao lado da estação de trem Woodridge, é fechada para cerca de 50 bancas. Os produtores trazem as frutas e verduras de todo dia e também cultivos que raramente chegam às prateleiras dos supermercados, como mandioca, jaca e uma grande variedade de verduras asiáticas.\n\nBarracas de comida de rua funcionam ao lado das de hortifrúti, e a multidão, a mistura de idiomas e as pilhas de vegetais pouco conhecidos dão à rua o clima de uma feira em algum lugar da Ásia ou do Pacífico. Os organizadores dizem que ela existe há mais de 20 anos, e a prefeitura de Logan a coloca entre as melhores feiras da cidade. A entrada é gratuita e há estacionamento grátis por perto, mas o jeito mais simples de chegar é de trem, pela linha Beenleigh, que para ao lado."
+  },
+  "facts": [
+   {
+    "en": "Held every Sunday from 6am to 12pm on Croydon Road, next to Woodridge station.",
+    "pt": "Acontece todo domingo, das 6h às 12h, na Croydon Road, ao lado da estação Woodridge."
+   },
+   {
+    "en": "The organisers count roughly 50 stalls and say the market began more than 20 years ago.",
+    "pt": "Os organizadores contam cerca de 50 bancas e dizem que a feira começou há mais de 20 anos."
+   },
+   {
+    "en": "Entry and parking are free.",
+    "pt": "A entrada e o estacionamento são gratuitos."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Sundays 6am–12pm (as of December 2026).",
+    "pt": "Domingos, das 6h às 12h (dezembro de 2026)."
+   },
+   "price": {
+    "en": "Free entry and free parking.",
+    "pt": "Entrada e estacionamento gratuitos."
+   },
+   "access": {
+    "en": "Next to Woodridge station on the Beenleigh line; free parking nearby.",
+    "pt": "Ao lado da estação Woodridge, na linha Beenleigh; estacionamento gratuito por perto."
+   },
+   "address": "Corner of Croydon Road and Station Road, Woodridge",
+   "website": "https://globalfoodmarkets.com.au/"
+  },
+  "sources": [
+   {
+    "t": "Global Food Markets: Farmer's Market & Street Food — Global Food Markets",
+    "u": "https://globalfoodmarkets.com.au/"
+   },
+   {
+    "t": "Global Food Markets — Must Do Brisbane",
+    "u": "https://www.mustdobrisbane.com/node/997"
+   },
+   {
+    "t": "Logan's best markets — Our Logan, Logan City Council",
+    "u": "https://ourlogan.com.au/leisure/logan-best-markets"
+   }
+  ],
+  "checked": "2026-12-04"
+ },
+ {
+  "slug": "winn-lane-bakery-lane",
+  "section": "shopping",
+  "type": "laneway",
+  "name": {
+   "en": "Winn Lane and Bakery Lane",
+   "pt": "Winn Lane e Bakery Lane"
+  },
+  "suburb": "Fortitude Valley",
+  "region": "brisbane",
+  "lat": -27.4579,
+  "lng": 153.0357,
+  "year": 2010,
+  "tags": [
+   "shopping",
+   "free",
+   "hidden",
+   "walking"
+  ],
+  "summary": {
+   "en": "Two pocket-sized laneways off Ann Street in Fortitude Valley, filled with independent boutiques, studios, galleries and small eateries.",
+   "pt": "Duas vielas minúsculas junto à Ann Street, em Fortitude Valley, cheias de butiques independentes, estúdios, galerias e pequenos restaurantes."
+  },
+  "desc": {
+   "en": "Blink and you could walk past both. Winn Lane hides behind Ann Street, reached from Winn Street, and since 2010 it has been a tight cluster of independent businesses: fashion designers, hair stylists, jewellers, a gallery, places to eat. It was the first laneway project of brothers Charlie and Arthur Apostolos, who grew up in the Valley and took their cue from the tiny laneway businesses of Tokyo and Hong Kong.\n\nBakery Lane, a block away at 694 Ann Street, followed in 2015 with the same idea on a bigger scale. A narrow entrance opens into a quiet courtyard with about ten small shops and eateries at ground level, and two floors of studio suites and loft apartments above, so that makers can work, and even live, over the shop. Tenants change often, which is rather the point: the lanes are meant as a nursery for young Brisbane businesses. A third sibling, California Lane, is close by.",
+   "pt": "É só piscar para passar direto pelas duas. A Winn Lane se esconde atrás da Ann Street, com acesso pela Winn Street, e desde 2010 é um amontoado de negócios independentes: estilistas, cabeleireiros, joalherias, uma galeria, lugares para comer. Foi o primeiro projeto de viela dos irmãos Charlie e Arthur Apostolos, que cresceram no Valley e se inspiraram nos negócios minúsculos das vielas de Tóquio e de Hong Kong.\n\nA Bakery Lane, a um quarteirão dali, no número 694 da Ann Street, veio em 2015 com a mesma ideia em escala maior. Uma entrada estreita dá em um pátio tranquilo com cerca de dez lojinhas e restaurantes no térreo e dois andares de salas de estúdio e apartamentos tipo loft em cima, para que os criadores possam trabalhar, e até morar, sobre a loja. Os inquilinos mudam com frequência, e a ideia é essa: as vielas são um viveiro de jovens negócios de Brisbane. Uma terceira irmã, a California Lane, fica bem perto."
+  },
+  "facts": [
+   {
+    "en": "Winn Lane was launched in 2010 by Fortitude Valley developers Charlie and Arthur Apostolos.",
+    "pt": "A Winn Lane foi lançada em 2010 pelos empreendedores Charlie e Arthur Apostolos, de Fortitude Valley."
+   },
+   {
+    "en": "Bakery Lane has about ten small shops and eateries around a courtyard, with two floors of studios and loft apartments above.",
+    "pt": "A Bakery Lane tem cerca de dez lojinhas e restaurantes em volta de um pátio, com dois andares de estúdios e lofts em cima."
+   },
+   {
+    "en": "The developers cite the small laneway businesses of Tokyo and Hong Kong as their model.",
+    "pt": "Os empreendedores citam os pequenos negócios das vielas de Tóquio e de Hong Kong como modelo."
+   },
+   {
+    "en": "Winn Lane, Bakery Lane and California Lane are run together as The Lanes.",
+    "pt": "Winn Lane, Bakery Lane e California Lane são administradas em conjunto como The Lanes."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "The lanes are open-air and each business keeps its own hours; most shops trade by day and eateries into the evening.",
+    "pt": "As vielas são a céu aberto e cada negócio tem seu horário; a maioria das lojas abre de dia e os restaurantes vão até a noite."
+   },
+   "price": {
+    "en": "Free to enter.",
+    "pt": "Entrada gratuita."
+   },
+   "access": {
+    "en": "Winn Lane is off Winn Street, behind Ann Street; Bakery Lane is at 694 Ann Street. Fortitude Valley station is a 5 to 10-minute walk away.",
+    "pt": "A Winn Lane fica na Winn Street, atrás da Ann Street; a Bakery Lane, no número 694 da Ann Street. A estação Fortitude Valley está a 5 a 10 minutos a pé."
+   },
+   "address": "Winn Street and 694 Ann Street, Fortitude Valley",
+   "website": "https://www.winnlane.com.au/"
+  },
+  "sources": [
+   {
+    "t": "The Lanes: Winn Lane, Bakery Lane and California Lane — The Lanes",
+    "u": "https://www.winnlane.com.au/"
+   },
+   {
+    "t": "Bakery Lane: Discovering Brisbane's Innovative Retail Hub — Monocle",
+    "u": "https://monocle.com/business/bakery-lane-brisbane-retail/"
+   },
+   {
+    "t": "Bakery Lane to Become Fortitude Valley's New Food and Fashion Precinct — Concrete Playground",
+    "u": "https://concreteplayground.com/brisbane/food-drink/food-2/bakery-lane-to-become-fortitude-valleys-new-food-and-fashion-precinct"
+   },
+   {
+    "t": "Brisbane's Best Laneways — Must Do Brisbane",
+    "u": "https://www.mustdobrisbane.com/features/brisbanes-best-laneways"
+   }
+  ],
+  "checked": "2026-12-04"
+ },
+ {
+  "slug": "archives-fine-books",
+  "section": "shopping",
+  "type": "bookshop",
+  "name": {
+   "en": "Archives Fine Books",
+   "pt": "Archives Fine Books"
+  },
+  "suburb": "Brisbane City",
+  "region": "brisbane",
+  "lat": -27.4719,
+  "lng": 153.0257,
+  "year": 1985,
+  "tags": [
+   "shopping",
+   "free",
+   "heritage",
+   "culture"
+  ],
+  "summary": {
+   "en": "A vast second-hand bookshop filling the ground floor of a heritage-listed 1919 printery building in the city centre, trading since 1985.",
+   "pt": "Um sebo enorme que ocupa o térreo de uma antiga gráfica de 1919, prédio tombado como patrimônio no centro da cidade, em funcionamento desde 1985."
+  },
+  "desc": {
+   "en": "Step in from Charlotte Street and the shelves seem to go on forever. Archives has traded since 1985 and describes itself as the largest second-hand bookshop in Queensland, big enough to work like a string of specialist stores under one roof, from literature, philosophy and military history to Australiana, law and science fiction. How many books that makes is a matter of opinion: the shop speaks of a million, while a local guide puts the figure at more than half a million.\n\nThe building is part of the visit. Printer and stationer John Mills had the three-storey brick premises built in 1919 and named them, with some swagger, John Mills Himself; they have been on the Queensland Heritage Register since 1992. The shop belongs to the Australian and international associations of antiquarian booksellers, so rare and collectable volumes sit alongside the paperbacks. Allow more time than you think you need.",
+   "pt": "Entre pela Charlotte Street e as estantes parecem não ter fim. A Archives funciona desde 1985 e se apresenta como o maior sebo de Queensland, grande o bastante para reunir várias livrarias especializadas sob o mesmo teto, de literatura, filosofia e história militar a temas australianos, direito e ficção científica. Quantos livros isso dá é questão de opinião: a loja fala em um milhão, enquanto um guia local estima mais de meio milhão.\n\nO prédio faz parte da visita. O gráfico e papeleiro John Mills mandou construir o edifício de tijolos de três andares em 1919 e o batizou, com certa ousadia, de John Mills Himself; ele está no Queensland Heritage Register desde 1992. A loja integra as associações australiana e internacional de livreiros antiquários, então volumes raros e de coleção dividem espaço com os livros de bolso. Reserve mais tempo do que você acha que vai precisar."
+  },
+  "facts": [
+   {
+    "en": "Trading since 1985 and a member of the Australian and New Zealand Association of Antiquarian Booksellers and of the international league, ILAB.",
+    "pt": "Funciona desde 1985 e é membro da Australian and New Zealand Association of Antiquarian Booksellers e da liga internacional, a ILAB."
+   },
+   {
+    "en": "The shop occupies the John Mills Himself building, built in 1919 for printer John Mills and heritage-listed in 1992.",
+    "pt": "A loja ocupa o prédio John Mills Himself, construído em 1919 para o gráfico John Mills e tombado como patrimônio em 1992."
+   },
+   {
+    "en": "The shop claims a stock of a million books; Must Do Brisbane says more than half a million.",
+    "pt": "A loja afirma ter um milhão de livros; o Must Do Brisbane fala em mais de meio milhão."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Monday to Saturday 10am–5pm (as of December 2026); check the website before a special trip.",
+    "pt": "Segunda a sábado, das 10h às 17h (dezembro de 2026); confira o site antes de ir só para isso."
+   },
+   "price": {
+    "en": "Free to browse.",
+    "pt": "Entrada gratuita."
+   },
+   "access": {
+    "en": "In the city centre, a short walk from Queen Street Mall and from Central station.",
+    "pt": "No centro da cidade, a poucos minutos a pé da Queen Street Mall e da estação Central."
+   },
+   "address": "40 Charlotte Street, Brisbane City",
+   "website": "https://www.archivesfinebooks.com.au/"
+  },
+  "sources": [
+   {
+    "t": "Archives Fine Books — Archives Fine Books",
+    "u": "https://www.archivesfinebooks.com.au/"
+   },
+   {
+    "t": "Archives Fine Books — International League of Antiquarian Booksellers",
+    "u": "https://ilab.org/affiliate/archives-fine-books"
+   },
+   {
+    "t": "Archives Fine Books — Australian and New Zealand Association of Antiquarian Booksellers",
+    "u": "https://anzaab.com/bookstores/archives-fine-books"
+   },
+   {
+    "t": "John Mills Himself Building — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/John_Mills_Himself_Building"
+   },
+   {
+    "t": "Archives Fine Books — Must Do Brisbane",
+    "u": "https://www.mustdobrisbane.com/node/899"
+   }
+  ],
+  "checked": "2026-12-04"
+ },
+ {
+  "slug": "avid-reader",
+  "section": "shopping",
+  "type": "bookshop",
+  "name": {
+   "en": "Avid Reader",
+   "pt": "Avid Reader"
+  },
+  "suburb": "West End",
+  "region": "brisbane",
+  "lat": -27.4805,
+  "lng": 153.0121,
+  "year": 1997,
+  "tags": [
+   "shopping",
+   "free",
+   "culture"
+  ],
+  "summary": {
+   "en": "West End's much-loved independent bookshop, open since 1997, with a courtyard café and a year-round calendar of author talks and book clubs.",
+   "pt": "A querida livraria independente de West End, aberta desde 1997, com um café no pátio e uma agenda de conversas com autores e clubes de leitura o ano inteiro."
+  },
+  "desc": {
+   "en": "Avid Reader opened on Boundary Street in 1997, modelled on the events-driven bookshop its founders admired in Sydney, and it has been part of West End's daily life ever since. The shop is compact and densely stocked, and out the back a leafy courtyard café doubles as the stage for book launches, author conversations and the meetings of well over a dozen in-house book clubs.\n\nNext door is its sibling for young readers, Where the Wild Things Are, a dedicated children's bookshop. In 2023 the owners also took over Riverbend Books in Bulimba, keeping two of the city's best-known independent bookshops in the same local hands. It is worth checking the events calendar before a visit: most weeks something is on, and popular sessions book out. Boundary Street's cafés and shops start at the door, so the bookshop fits easily into a wander through West End.",
+   "pt": "A Avid Reader abriu na Boundary Street em 1997, inspirada em uma livraria de Sydney movida a eventos que os fundadores admiravam, e desde então faz parte do dia a dia de West End. A loja é compacta e abarrotada de títulos, e nos fundos um café em um pátio arborizado serve também de palco para lançamentos, conversas com autores e os encontros de bem mais de uma dúzia de clubes de leitura da casa.\n\nAo lado fica a irmã voltada aos pequenos leitores, a Where the Wild Things Are, uma livraria só de livros infantis. Em 2023 os donos também assumiram a Riverbend Books, em Bulimba, mantendo nas mesmas mãos duas das livrarias independentes mais conhecidas da cidade. Vale olhar a agenda antes de ir: quase toda semana tem alguma coisa, e os eventos mais procurados lotam. Os cafés e as lojas da Boundary Street começam na porta, e a livraria cabe fácil em um passeio pelo bairro."
+  },
+  "facts": [
+   {
+    "en": "Opened in 1997 by Fiona Stager and Kevin Guy.",
+    "pt": "Aberta em 1997 por Fiona Stager e Kevin Guy."
+   },
+   {
+    "en": "A courtyard café at the back hosts book launches, author talks and the shop's many book clubs.",
+    "pt": "Um café no pátio dos fundos recebe lançamentos, conversas com autores e os muitos clubes de leitura da loja."
+   },
+   {
+    "en": "The children's bookshop Where the Wild Things Are, next door, is run by the same owners.",
+    "pt": "A livraria infantil Where the Wild Things Are, ao lado, é dos mesmos donos."
+   },
+   {
+    "en": "The owners took over Riverbend Books in Bulimba in 2023.",
+    "pt": "Os donos assumiram a Riverbend Books, em Bulimba, em 2023."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Open daily, with evening events on many nights; check the website for hours and the events calendar.",
+    "pt": "Abre todos os dias, com eventos à noite em muitas datas; confira no site os horários e a agenda."
+   },
+   "price": {
+    "en": "Free to browse; some events are ticketed.",
+    "pt": "Entrada gratuita; alguns eventos são pagos."
+   },
+   "access": {
+    "en": "On Boundary Street, West End; buses run from the city centre and South Brisbane station is roughly 1 km away.",
+    "pt": "Na Boundary Street, em West End; há ônibus a partir do centro, e a estação South Brisbane fica a mais ou menos 1 km."
+   },
+   "address": "193 Boundary Street, West End",
+   "website": "https://avidreader.com.au/"
+  },
+  "sources": [
+   {
+    "t": "Avid Reader Bookshop — Avid Reader",
+    "u": "https://avidreader.com.au/"
+   },
+   {
+    "t": "Avid Reader — Broadsheet Brisbane",
+    "u": "https://www.broadsheet.com.au/brisbane/west-end/shops/avid-reader"
+   },
+   {
+    "t": "Avid Reader Bookshop — Must Do Brisbane",
+    "u": "https://www.mustdobrisbane.com/shopping-books-independent/avid-reader-bookshop-west-end"
+   },
+   {
+    "t": "Riverbend Books and Avid Reader unite for a new chapter in Bulimba — Westender",
+    "u": "https://westender.com.au/?p=34079"
+   }
+  ],
+  "checked": "2026-12-04"
+ },
+ {
+  "slug": "riverbend-books",
+  "section": "shopping",
+  "type": "bookshop",
+  "name": {
+   "en": "Riverbend Books",
+   "pt": "Riverbend Books"
+  },
+  "suburb": "Bulimba",
+  "region": "brisbane",
+  "lat": -27.4511,
+  "lng": 153.056,
+  "year": 1998,
+  "tags": [
+   "shopping",
+   "free",
+   "culture"
+  ],
+  "summary": {
+   "en": "Bulimba's independent bookshop on Oxford Street, founded in 1998 and the birthplace of the project that grew into the Indigenous Literacy Foundation.",
+   "pt": "A livraria independente de Bulimba, na Oxford Street, fundada em 1998 e berço do projeto que deu origem à Indigenous Literacy Foundation."
+  },
+  "desc": {
+   "en": "Riverbend opened in 1998 on the corner of Oxford and Cambridge Streets and soon became a meeting place for Bulimba's main street, known for its book clubs, author events and a team that works closely with schools. Founder Suzy Wilson started a reading fundraiser here in 2004 that grew into the national Indigenous Literacy Foundation. By its own count the shop has been named Queensland's independent bookshop of the year nine times, and Australia's twice.\n\nIn 2023, after the original building was sold and the search for a new home proved difficult, the business passed to the owners of West End's Avid Reader instead of closing. It now trades from 4/77 Oxford Street, a few minutes' walk from the Bulimba ferry terminal, which makes a CityCat ride along the river the most enjoyable way to arrive.",
+   "pt": "A Riverbend abriu em 1998 na esquina da Oxford Street com a Cambridge Street e logo virou ponto de encontro da rua principal de Bulimba, conhecida pelos clubes de leitura, pelos eventos com autores e por uma equipe que trabalha de perto com as escolas. A fundadora, Suzy Wilson, começou aqui, em 2004, uma campanha de leitura para arrecadar fundos que acabou se tornando a Indigenous Literacy Foundation, hoje nacional. Pelas contas da própria loja, ela foi eleita nove vezes a livraria independente do ano em Queensland e duas vezes na Austrália.\n\nEm 2023, depois da venda do prédio original e de uma busca difícil por um novo endereço, o negócio passou para os donos da Avid Reader, de West End, em vez de fechar. Hoje ela funciona no número 4/77 da Oxford Street, a poucos minutos a pé do terminal de balsa de Bulimba, o que faz do passeio de CityCat pelo rio o jeito mais gostoso de chegar."
+  },
+  "facts": [
+   {
+    "en": "Opened in 1998 on the corner of Oxford and Cambridge Streets; founded by Suzy Wilson.",
+    "pt": "Aberta em 1998 na esquina da Oxford Street com a Cambridge Street; fundada por Suzy Wilson."
+   },
+   {
+    "en": "Sold in 2023 to Fiona Stager and Kevin Guy, the owners of Avid Reader in West End.",
+    "pt": "Vendida em 2023 a Fiona Stager e Kevin Guy, donos da Avid Reader, em West End."
+   },
+   {
+    "en": "A reading fundraiser started at the shop in 2004 grew into the Indigenous Literacy Foundation.",
+    "pt": "Uma campanha de leitura iniciada na loja em 2004 deu origem à Indigenous Literacy Foundation."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Monday to Saturday 8.30am–5.30pm, Sunday 9am–5pm (as of December 2026).",
+    "pt": "Segunda a sábado, das 8h30 às 17h30; domingo, das 9h às 17h (dezembro de 2026)."
+   },
+   "price": {
+    "en": "Free to browse; some events are ticketed.",
+    "pt": "Entrada gratuita; alguns eventos são pagos."
+   },
+   "access": {
+    "en": "About 350 m from the Bulimba ferry terminal (CityCat and cross-river ferry); street parking on and around Oxford Street.",
+    "pt": "A uns 350 m do terminal de balsa de Bulimba (CityCat e balsa de travessia); estacionamento na Oxford Street e nas ruas ao redor."
+   },
+   "address": "4/77 Oxford Street, Bulimba",
+   "website": "https://riverbendbooks.com.au/"
+  },
+  "sources": [
+   {
+    "t": "About & Contact — Riverbend Books",
+    "u": "https://riverbendbooks.com.au/contact-about"
+   },
+   {
+    "t": "Stager to take over Riverbend Books — Books+Publishing",
+    "u": "https://www.booksandpublishing.com.au/articles/2023/09/05/237059/stager-to-take-over-riverbend-books/"
+   },
+   {
+    "t": "Riverbend Books and Avid Reader unite for a new chapter in Bulimba — Westender",
+    "u": "https://westender.com.au/?p=34079"
+   }
+  ],
+  "checked": "2026-12-04"
+ },
+ {
+  "slug": "empire-revival",
+  "section": "shopping",
+  "type": "market",
+  "name": {
+   "en": "Empire Revival (former Plaza Theatre)",
+   "pt": "Empire Revival (antigo Plaza Theatre)"
+  },
+  "suburb": "Paddington",
+  "region": "brisbane",
+  "lat": -27.4581,
+  "lng": 152.9948,
+  "year": 1929,
+  "tags": [
+   "shopping",
+   "free",
+   "heritage",
+   "architecture",
+   "history"
+  ],
+  "summary": {
+   "en": "An antiques and vintage emporium of dozens of traders inside Paddington's heritage-listed Plaza Theatre, a 1929 'atmospheric' cinema with a night-sky ceiling.",
+   "pt": "Um empório de antiguidades e peças vintage com dezenas de comerciantes dentro do Plaza Theatre, em Paddington, cinema \"atmosférico\" de 1929 tombado como patrimônio, com teto de céu noturno."
+  },
+  "desc": {
+   "en": "The Plaza Theatre opened on Latrobe Terrace around 1929 as one of Brisbane's rare 'atmospheric' cinemas, built to make the audience feel they were seated in a Spanish courtyard at dusk. The vaulted ceiling was painted a deep blue to imitate the night sky, and twisted columns framed the walls. The pictures stopped in 1961, the hall spent some years as an indoor basketball court, and in 1985 it reopened as the Paddington Antique Centre.\n\nRenamed Empire Revival in 2018, it now houses the stalls of more than 50 independent dealers beneath that same blue ceiling: furniture, vintage clothing, jewellery, china, records, books and curiosities from every decade. Even visitors with no intention of buying come for the building, which has been on the Queensland Heritage Register since 2003. It stands on the Latrobe Terrace shopping strip, so an hour among the cabinets is easily followed by a walk along Paddington's ridge-top shops.",
+   "pt": "O Plaza Theatre abriu na Latrobe Terrace por volta de 1929 como um dos raros cinemas \"atmosféricos\" de Brisbane, feito para dar à plateia a sensação de estar sentada em um pátio espanhol ao anoitecer. O teto abobadado foi pintado de azul profundo para imitar o céu noturno, e colunas torcidas emolduravam as paredes. As sessões acabaram em 1961, o salão passou alguns anos como quadra coberta de basquete e, em 1985, reabriu como Paddington Antique Centre.\n\nRebatizado de Empire Revival em 2018, ele abriga hoje as bancas de mais de 50 comerciantes independentes sob o mesmo teto azul: móveis, roupas vintage, joias, louças, discos, livros e curiosidades de todas as décadas. Até quem não pretende comprar nada vem pelo prédio, que está no Queensland Heritage Register desde 2003. Fica no trecho comercial da Latrobe Terrace, então uma hora entre as vitrines emenda fácil com uma caminhada pelas lojas do alto de Paddington."
+  },
+  "facts": [
+   {
+    "en": "Built around 1929 as the Plaza Theatre, an 'atmospheric' cinema with a blue vaulted ceiling imitating the night sky.",
+    "pt": "Construído por volta de 1929 como Plaza Theatre, um cinema \"atmosférico\" com teto abobadado azul que imita o céu noturno."
+   },
+   {
+    "en": "The cinema closed in 1961 and the hall was used for indoor basketball before the antique centre opened in 1985.",
+    "pt": "O cinema fechou em 1961, e o salão foi usado para basquete antes da abertura do centro de antiguidades, em 1985."
+   },
+   {
+    "en": "The Paddington Antique Centre was renamed Empire Revival in 2018.",
+    "pt": "O Paddington Antique Centre passou a se chamar Empire Revival em 2018."
+   },
+   {
+    "en": "The building was added to the Queensland Heritage Register on 28 March 2003.",
+    "pt": "O prédio entrou no Queensland Heritage Register em 28 de março de 2003."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Open daily; check the website for current hours.",
+    "pt": "Abre todos os dias; confira o horário atual no site."
+   },
+   "price": {
+    "en": "Free to enter.",
+    "pt": "Entrada gratuita."
+   },
+   "access": {
+    "en": "On Latrobe Terrace, Paddington; buses run from the city centre along Given and Latrobe Terraces; street parking nearby.",
+    "pt": "Na Latrobe Terrace, em Paddington; há ônibus a partir do centro pelas Given e Latrobe Terraces; estacionamento nas ruas próximas."
+   },
+   "address": "167 Latrobe Terrace, Paddington",
+   "website": "https://www.empirerevival.com.au/"
+  },
+  "sources": [
+   {
+    "t": "Empire Revival — Empire Revival",
+    "u": "https://www.empirerevival.com.au/"
+   },
+   {
+    "t": "Paddington Antiques Centre — Queensland Heritage Register",
+    "u": "http://web.archive.org/web/20250412195802/https://apps.des.qld.gov.au/heritage-register/detail/?id=601654"
+   },
+   {
+    "t": "Plaza Theatre, Paddington — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Plaza_Theatre,_Paddington"
+   },
+   {
+    "t": "Empire Revival 40th Anniversary Celebrations — Must Do Brisbane",
+    "u": "https://www.mustdobrisbane.com/node/92606"
+   },
+   {
+    "t": "Empire Revival — Concrete Playground",
+    "u": "https://concreteplayground.com/brisbane/shop/empire-revival"
+   }
+  ],
+  "checked": "2026-12-04",
+  "photo": "Empire Revival, Paddington Antique Centre, 2020, 01.jpg"
+ }
+]

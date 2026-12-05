@@ -1,0 +1,954 @@
+{
+ "group": "scientists",
+ "checked": "2026-11-30",
+ "people": [
+  {
+   "name": "Frederick Manson Bailey",
+   "slug": "frederick-manson-bailey",
+   "cat": "science",
+   "born": 1827,
+   "died": 1915,
+   "role": {
+    "en": "Botanist, Queensland's colonial botanist",
+    "pt": "Botânico, botânico colonial de Queensland"
+   },
+   "desc": {
+    "en": "As Queensland's colonial botanist from 1881 until his death he described much of the state's flora, publishing the multi-volume The Queensland Flora (1899–1902). Around 50 plants are named after him. Awarded the Clarke Medal (1902) and made CMG (1911).",
+    "pt": "Como botânico colonial de Queensland, de 1881 até morrer, descreveu boa parte da flora do estado e publicou a obra em vários volumes The Queensland Flora (1899–1902). Cerca de 50 plantas levam o seu nome. Recebeu a Medalha Clarke (1902) e o título de CMG (1911)."
+   },
+   "tie": {
+    "en": "Settled in Brisbane in 1861; died at Kangaroo Point",
+    "pt": "Fixou-se em Brisbane em 1861; morreu em Kangaroo Point"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Frederick_Manson_Bailey"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Frederick Manson Bailey — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Frederick_Manson_Bailey"
+    },
+    {
+     "t": "Bailey, Frederick Manson (1827–1915) — Australian National Botanic Gardens",
+     "u": "https://www.anbg.gov.au/biography/bailey-frederick.html"
+    },
+    {
+     "t": "Bailey, Frederick Manson (1827–1915) — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/bailey-frederick-manson-2918"
+    }
+   ]
+  },
+  {
+   "name": "Clement Wragge",
+   "slug": "clement-wragge",
+   "cat": "science",
+   "born": 1852,
+   "died": 1922,
+   "role": {
+    "en": "Meteorologist, first to name cyclones",
+    "pt": "Meteorologista, o primeiro a dar nome a ciclones"
+   },
+   "desc": {
+    "en": "Appointed Queensland Government Meteorologist in 1887, he built a network of weather stations and issued weather maps and forecasts for the whole continent. He was the first meteorologist to give storms and cyclones personal names.",
+    "pt": "Nomeado meteorologista do governo de Queensland em 1887, montou uma rede de estações e passou a publicar mapas e previsões do tempo para todo o continente. Foi o primeiro meteorologista a dar nomes de pessoas a tempestades e ciclones."
+   },
+   "tie": {
+    "en": "Ran his weather bureau from an observatory on Wickham Terrace, Brisbane, and lived at Taringa",
+    "pt": "Dirigia seu serviço meteorológico de um observatório na Wickham Terrace, em Brisbane, e morava em Taringa"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Clement_Lindley_Wragge"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Clement Wragge — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Clement_Lindley_Wragge"
+    },
+    {
+     "t": "Inclement Wragge: pioneer weather forecaster — State Library of Queensland",
+     "u": "https://www.slq.qld.gov.au/blog/inclement-wragge-pioneer-weather-forecaster"
+    },
+    {
+     "t": "Wragge, Clement Lindley (1852–1922) — Encyclopedia of Australian Science and Innovation",
+     "u": "https://www.eoas.info/biogs/P001471b.htm"
+    }
+   ]
+  },
+  {
+   "name": "Alfred Jefferis Turner",
+   "slug": "alfred-jefferis-turner",
+   "cat": "science",
+   "born": 1861,
+   "died": 1947,
+   "role": {
+    "en": "Paediatrician and children's health pioneer",
+    "pt": "Pediatra e pioneiro da saúde infantil"
+   },
+   "desc": {
+    "en": "First resident medical officer of Brisbane's Hospital for Sick Children (1889). He introduced diphtheria antitoxin in Queensland in 1895, and with colleagues documented lead poisoning among Brisbane children, a problem later traced to house paint. He also campaigned for maternal and infant health.",
+    "pt": "Primeiro médico residente do Hospital for Sick Children de Brisbane (1889). Introduziu a antitoxina diftérica em Queensland em 1895 e, com colegas, documentou casos de intoxicação por chumbo em crianças de Brisbane, problema depois ligado à tinta das casas. Também lutou pela saúde de mães e bebês."
+   },
+   "tie": {
+    "en": "Worked in Brisbane from 1889; died in Brisbane",
+    "pt": "Trabalhou em Brisbane a partir de 1889; morreu em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Alfred_Jefferis_Turner"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Alfred Jefferis Turner — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Alfred_Jefferis_Turner"
+    },
+    {
+     "t": "Turner, Alfred Jefferis (1861–1947) — Encyclopedia of Australian Science and Innovation",
+     "u": "https://www.eoas.info/biogs/P002695b.htm"
+    },
+    {
+     "t": "Turner, Alfred Jefferis (1861–1947) — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/turner-alfred-jefferis-8883"
+    }
+   ]
+  },
+  {
+   "name": "Henry Caselli Richards",
+   "slug": "henry-caselli-richards",
+   "cat": "science",
+   "born": 1884,
+   "died": 1947,
+   "role": {
+    "en": "Geologist, UQ's first professor of geology",
+    "pt": "Geólogo, primeiro professor de geologia da UQ"
+   },
+   "desc": {
+    "en": "Became the University of Queensland's first professor of geology in 1919 and encouraged his student Dorothy Hill. In 1922 he helped found the Great Barrier Reef Committee, which promoted scientific study of the reef, and he later chaired it.",
+    "pt": "Tornou-se em 1919 o primeiro professor de geologia da University of Queensland e incentivou a aluna Dorothy Hill. Em 1922 ajudou a fundar o Great Barrier Reef Committee, que promoveu o estudo científico do recife, e depois o presidiu."
+   },
+   "tie": {
+    "en": "Taught in Brisbane from 1910 and at UQ from 1911",
+    "pt": "Lecionou em Brisbane a partir de 1910 e na UQ a partir de 1911"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Henry_Caselli_Richards"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Henry Caselli Richards — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Henry_Caselli_Richards"
+    },
+    {
+     "t": "Richards, Henry Caselli (1884–1947) — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/richards-henry-caselli-8193"
+    },
+    {
+     "t": "Richards, Henry Caselli (1884–1947) — Encyclopedia of Australian Science and Innovation",
+     "u": "https://www.eoas.info/biogs/P007006b.htm"
+    }
+   ]
+  },
+  {
+   "name": "Thomas Parnell",
+   "slug": "thomas-parnell",
+   "cat": "science",
+   "born": 1881,
+   "died": 1948,
+   "role": {
+    "en": "Physicist, creator of the pitch drop experiment",
+    "pt": "Físico, criador do experimento da gota de piche"
+   },
+   "desc": {
+    "en": "UQ's first professor of physics (1919–1948). In 1927 he began the pitch drop experiment, showing that pitch, which looks solid, is an extremely slow liquid. Listed by Guinness as the longest-running laboratory experiment, it won him a posthumous share of the 2005 Ig Nobel Prize in physics.",
+    "pt": "Primeiro professor de física da UQ (1919–1948). Em 1927 iniciou o experimento da gota de piche, que mostra que o piche, aparentemente sólido, é um líquido extremamente lento. Registrado pelo Guinness como o experimento de laboratório mais longo em andamento, rendeu-lhe, após a morte, parte do Ig Nobel de Física de 2005."
+   },
+   "tie": {
+    "en": "Lectured at UQ from 1911; died at Indooroopilly",
+    "pt": "Lecionou na UQ a partir de 1911; morreu em Indooroopilly"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Thomas_Parnell_(scientist)"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Thomas Parnell — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Thomas_Parnell_(scientist)"
+    },
+    {
+     "t": "Improbable award for long-term experiment — UQ News",
+     "u": "https://news.uq.edu.au/2005-10-07-improbable-award-long-term-experiment"
+    },
+    {
+     "t": "Pitch drop experiment — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Pitch_drop_experiment"
+    }
+   ]
+  },
+  {
+   "name": "Heber Longman",
+   "slug": "heber-longman",
+   "cat": "science",
+   "born": 1880,
+   "died": 1954,
+   "role": {
+    "en": "Palaeontologist and Queensland Museum director",
+    "pt": "Paleontólogo e diretor do Queensland Museum"
+   },
+   "desc": {
+    "en": "Director of the Queensland Museum from 1918 to 1945. He described fossil species from Queensland, including the giant marine reptile Kronosaurus queenslandicus (1924) and the sauropod dinosaur Rhoetosaurus brownei. Awarded the Mueller Medal in 1952.",
+    "pt": "Diretor do Queensland Museum de 1918 a 1945. Descreveu espécies fósseis de Queensland, entre elas o enorme réptil marinho Kronosaurus queenslandicus (1924) e o dinossauro saurópode Rhoetosaurus brownei. Recebeu a Medalha Mueller em 1952."
+   },
+   "tie": {
+    "en": "Moved to Brisbane in 1911 to join the Queensland Museum; died in Brisbane",
+    "pt": "Mudou-se para Brisbane em 1911 para trabalhar no Queensland Museum; morreu em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Albert_Heber_Longman"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Heber Longman — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Albert_Heber_Longman"
+    },
+    {
+     "t": "Longman, Heber Albert (1880–1954) — Australian National Botanic Gardens",
+     "u": "https://www.anbg.gov.au/biography/longman-heber-albert.html"
+    },
+    {
+     "t": "Longman, Albert Heber (1880–1954) — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/longman-albert-heber-7227"
+    },
+    {
+     "t": "King of the sea — National Museum of Australia",
+     "u": "https://recollections.nma.gov.au/issues/vol_5_no_1/papers/king_of_the_sea"
+    }
+   ]
+  },
+  {
+   "name": "Edward Derrick",
+   "slug": "edward-derrick",
+   "cat": "science",
+   "born": 1898,
+   "died": 1976,
+   "role": {
+    "en": "Pathologist who identified Q fever",
+    "pt": "Patologista que identificou a febre Q"
+   },
+   "desc": {
+    "en": "Investigating a fever among Brisbane abattoir workers from 1935, he described it as a new disease and in 1937 named it Q fever, for 'query'; Macfarlane Burnet then identified the microbe. He later directed QIMR (1961–1966) and was made CBE in 1961.",
+    "pt": "Ao investigar, a partir de 1935, uma febre entre trabalhadores de um abatedouro de Brisbane, descreveu-a como doença nova e em 1937 a chamou de febre Q, de 'query' (dúvida); Macfarlane Burnet identificou depois o micróbio. Mais tarde dirigiu o QIMR (1961–1966) e recebeu o título de CBE em 1961."
+   },
+   "tie": {
+    "en": "Directed the state health laboratory in Brisbane from 1935, then QIMR; died in Brisbane",
+    "pt": "Dirigiu o laboratório estadual de saúde em Brisbane a partir de 1935 e depois o QIMR; morreu em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Edward_Holbrook_Derrick"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Edward Derrick — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Edward_Holbrook_Derrick"
+    },
+    {
+     "t": "Q fever: was Edward Derrick's contribution undervalued? — Medical Journal of Australia",
+     "u": "https://www.mja.com.au/journal/2008/189/11/q-fever-was-edward-derricks-contribution-undervalued"
+    },
+    {
+     "t": "Derrick, Edward Holbrook (1898–1976) — Encyclopedia of Australian Science and Innovation",
+     "u": "https://www.eoas.info/biogs/P000362b.htm"
+    },
+    {
+     "t": "Q fever — WEHI",
+     "u": "https://www.wehi.edu.au/about/history/q-fever/"
+    }
+   ]
+  },
+  {
+   "name": "Len Webb",
+   "slug": "len-webb",
+   "cat": "science",
+   "died": 2008,
+   "role": {
+    "en": "Rainforest ecologist",
+    "pt": "Ecólogo de florestas tropicais"
+   },
+   "desc": {
+    "en": "CSIRO scientist who published the first systematic classification of Australian rainforests (1959) and, with Geoff Tracey, gathered evidence that the tropical rainforests descend from Gondwana, groundwork for the World Heritage listing of the Wet Tropics. Ecological Society of Australia Gold Medal (1983); AO (1987).",
+    "pt": "Cientista do CSIRO que publicou a primeira classificação sistemática das florestas tropicais australianas (1959) e, com Geoff Tracey, reuniu evidências de que elas descendem de Gondwana, base para a inscrição dos Wet Tropics como Patrimônio Mundial. Medalha de Ouro da Ecological Society of Australia (1983); AO (1987)."
+   },
+   "tie": {
+    "en": "Moved to Brisbane at 15; studied at UQ; later honorary professor at Griffith University",
+    "pt": "Mudou-se para Brisbane aos 15 anos; estudou na UQ; depois foi professor honorário na Griffith University"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Leonard_Webb_(academic)"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Len Webb — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Leonard_Webb_(academic)"
+    },
+    {
+     "t": "Webb, Leonard James (1920–2008) — Australian National Botanic Gardens",
+     "u": "https://www.anbg.gov.au/biography/webb-leonard-james.html"
+    },
+    {
+     "t": "A physiognomic classification of Australian rain forests — Journal of Ecology",
+     "u": "https://doi.org/10.2307/2257290"
+    }
+   ]
+  },
+  {
+   "name": "John Kerr",
+   "slug": "john-kerr-pathologist",
+   "cat": "science",
+   "born": 1934,
+   "died": 2024,
+   "role": {
+    "en": "Pathologist, co-discoverer of apoptosis",
+    "pt": "Patologista, codescobridor da apoptose"
+   },
+   "desc": {
+    "en": "Showed that cells can die by an orderly, built-in process distinct from injury-driven necrosis; in 1972, with Andrew Wyllie and Alastair Currie, he named it apoptosis. Awarded the Paul Ehrlich and Ludwig Darmstaedter Prize (2000); AO (1996); Fellow of the Australian Academy of Science (1998).",
+    "pt": "Mostrou que as células podem morrer por um processo ordenado e programado, distinto da necrose causada por lesão; em 1972, com Andrew Wyllie e Alastair Currie, deu a ele o nome de apoptose. Recebeu o Prêmio Paul Ehrlich e Ludwig Darmstaedter (2000), o AO (1996) e foi eleito para a Australian Academy of Science (1998)."
+   },
+   "tie": {
+    "en": "Studied medicine at UQ; taught pathology there from 1965 to 1995",
+    "pt": "Estudou medicina na UQ e lecionou patologia lá de 1965 a 1995"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/John_Kerr_(pathologist)"
+    }
+   ],
+   "sources": [
+    {
+     "t": "John Kerr — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/John_Kerr_(pathologist)"
+    },
+    {
+     "t": "Emeritus Professor John Kerr AO — UQ Alumni",
+     "u": "https://alumni.uq.edu.au/node/1613"
+    },
+    {
+     "t": "John Foxton Ross Kerr 1934–2024 — Australian Academy of Science",
+     "u": "https://science.org.au/our-focus/history-australian-science/fellows-biographical-memoirs/john-foxton-ross-kerr-1934-2024"
+    }
+   ]
+  },
+  {
+   "name": "Lawrie Powell",
+   "slug": "lawrie-powell",
+   "cat": "science",
+   "born": 1934,
+   "died": 2022,
+   "role": {
+    "en": "Hepatologist, haemochromatosis researcher",
+    "pt": "Hepatologista, pesquisador da hemocromatose"
+   },
+   "desc": {
+    "en": "Researched inherited liver disease, especially haemochromatosis (iron overload), in more than 400 publications. He directed QIMR from 1990 to 2000. Companion of the Order of Australia (1990) and Queensland Great (2002).",
+    "pt": "Pesquisou doenças hereditárias do fígado, sobretudo a hemocromatose (excesso de ferro), em mais de 400 publicações. Dirigiu o QIMR de 1990 a 2000. Companheiro da Ordem da Austrália (1990) e Queensland Great (2002)."
+   },
+   "tie": {
+    "en": "Went to Brisbane State High School; worked at the Royal Brisbane Hospital for six decades",
+    "pt": "Estudou na Brisbane State High School; trabalhou no Royal Brisbane Hospital por seis décadas"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Lawrie_Powell"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Lawrie Powell — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Lawrie_Powell"
+    },
+    {
+     "t": "Vale Professor Powell — Liver Foundation",
+     "u": "https://liver.org.au/news/vale-professor-powell/"
+    },
+    {
+     "t": "Message from the Acting Executive Director — Metro North Health",
+     "u": "https://metronorth.health.qld.gov.au/extranet/facility-messages/ed-rbwh-20220928"
+    }
+   ]
+  },
+  {
+   "name": "Adele Green",
+   "slug": "adele-green",
+   "cat": "science",
+   "role": {
+    "en": "Epidemiologist, skin cancer researcher",
+    "pt": "Epidemiologista, pesquisadora do câncer de pele"
+   },
+   "desc": {
+    "en": "Led the Nambour trial (1992–1996), in which 1,621 residents were randomly assigned daily sunscreen or their usual habits; follow-up showed daily use halved melanoma. Queensland Australian of the Year (2013); Companion of the Order of Australia; Fellow of the Australian Academy of Science (2020).",
+    "pt": "Liderou o estudo de Nambour (1992–1996), em que 1.621 moradores foram sorteados para usar protetor solar todo dia ou manter o hábito de sempre; o acompanhamento mostrou que o uso diário reduziu o melanoma pela metade. Australiana do Ano de Queensland (2013); Companheira da Ordem da Austrália; membro da Australian Academy of Science (2020)."
+   },
+   "tie": {
+    "en": "Studied medicine at UQ; at QIMR Berghofer in Brisbane since 1996",
+    "pt": "Estudou medicina na UQ; no QIMR Berghofer, em Brisbane, desde 1996"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Adele_Green"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Adele Green — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Adele_Green"
+    },
+    {
+     "t": "Sunscreen can prevent melanoma — QIMR Berghofer",
+     "u": "https://www.qimrb.edu.au/whats-on/news/sunscreen-can-prevent-melanoma"
+    },
+    {
+     "t": "Professor Adele Green AC — Australian of the Year Awards",
+     "u": "https://australianoftheyear.org.au/recipients/professor-adele-green-ac"
+    },
+    {
+     "t": "Adele Green — Australian Academy of Science",
+     "u": "https://science.org.au/about-us/academy-fellows/discover-our-fellows/adele-green"
+    }
+   ]
+  },
+  {
+   "name": "Michael Good",
+   "slug": "michael-good",
+   "cat": "science",
+   "role": {
+    "en": "Medical researcher, malaria vaccine developer",
+    "pt": "Pesquisador médico, criador de vacina contra a malária"
+   },
+   "desc": {
+    "en": "Researches vaccines against malaria and against the streptococcus behind rheumatic fever. He directed QIMR from 2000 to 2010 and chaired the National Health and Medical Research Council from 2006. Appointed to the Order of Australia in 2008; Queensland Great (2010).",
+    "pt": "Pesquisa vacinas contra a malária e contra o estreptococo que causa a febre reumática. Dirigiu o QIMR de 2000 a 2010 e presidiu o National Health and Medical Research Council a partir de 2006. Nomeado para a Ordem da Austrália em 2008; Queensland Great (2010)."
+   },
+   "tie": {
+    "en": "UQ medical graduate (1978); led QIMR in Brisbane, 2000–2010",
+    "pt": "Formado em medicina pela UQ (1978); dirigiu o QIMR, em Brisbane, de 2000 a 2010"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Michael_F._Good"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Michael Good — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Michael_F._Good"
+    },
+    {
+     "t": "QIMR's director wins prestigious Australia Fellowship — QIMR Berghofer",
+     "u": "https://www.qimrb.edu.au/whats-on/news/qimr's-director-wins-prestigious-australia-fellowship"
+    },
+    {
+     "t": "Professor Michael Good — Australian Academy of Health and Medical Sciences",
+     "u": "https://aahms.org/fellowship/professor-michael-good"
+    }
+   ]
+  },
+  {
+   "name": "John Mattick",
+   "slug": "john-mattick",
+   "cat": "science",
+   "role": {
+    "en": "Molecular biologist, RNA researcher",
+    "pt": "Biólogo molecular, pesquisador do RNA"
+   },
+   "desc": {
+    "en": "Known for arguing that much of the human genome once dismissed as 'junk' produces regulatory RNA. Recruited to UQ in 1988, he built the centre that grew into the Institute for Molecular Bioscience and was its founding co-director. AO (2001); Fellow of the Australian Academy of Science (2008).",
+    "pt": "Conhecido por defender que boa parte do genoma humano antes tratada como 'lixo' produz RNA regulador. Contratado pela UQ em 1988, criou o centro que deu origem ao Institute for Molecular Bioscience e foi seu codiretor fundador. AO (2001); membro da Australian Academy of Science (2008)."
+   },
+   "tie": {
+    "en": "Based at the University of Queensland, 1988–2012",
+    "pt": "Trabalhou na University of Queensland de 1988 a 2012"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/John_Mattick"
+    }
+   ],
+   "sources": [
+    {
+     "t": "John Mattick — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/John_Mattick"
+    },
+    {
+     "t": "Inaugural Mattick lecture: 'the junk ain't junk' — UQ Alumni",
+     "u": "https://alumni.uq.edu.au/node/25323"
+    },
+    {
+     "t": "Professor John Mattick — UNSW Sydney",
+     "u": "https://research.unsw.edu.au/people/professor-john-stanley-mattick"
+    }
+   ]
+  },
+  {
+   "name": "Gerard Milburn",
+   "slug": "gerard-milburn",
+   "cat": "science",
+   "role": {
+    "en": "Theoretical quantum physicist",
+    "pt": "Físico quântico teórico"
+   },
+   "desc": {
+    "en": "Co-author of the 2001 Knill–Laflamme–Milburn scheme, which showed that a quantum computer can be built from single photons and linear optics. He directed the ARC Centre of Excellence for Engineered Quantum Systems (2011–2017). Fellow of the Australian Academy of Science (1999) and of the Royal Society (2017).",
+    "pt": "Coautor do esquema Knill–Laflamme–Milburn, de 2001, que mostrou ser possível construir um computador quântico com fótons isolados e óptica linear. Dirigiu o ARC Centre of Excellence for Engineered Quantum Systems (2011–2017). Membro da Australian Academy of Science (1999) e da Royal Society (2017)."
+   },
+   "tie": {
+    "en": "Studied at Griffith University; at UQ from 1988",
+    "pt": "Estudou na Griffith University; na UQ a partir de 1988"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Gerard_J._Milburn"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Gerard Milburn — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Gerard_J._Milburn"
+    },
+    {
+     "t": "Royal Society elects UQ physicist Fellow — UQ News",
+     "u": "https://news.uq.edu.au/2017-05-11-royal-society-elects-uq-physicist-fellow"
+    },
+    {
+     "t": "Professor Gerard Milburn FRS — The Royal Society",
+     "u": "https://royalsociety.org/people/gerard-milburn-13405/"
+    }
+   ]
+  },
+  {
+   "name": "Halina Rubinsztein-Dunlop",
+   "slug": "halina-rubinsztein-dunlop",
+   "cat": "science",
+   "role": {
+    "en": "Physicist, optical tweezers pioneer",
+    "pt": "Física, pioneira das pinças ópticas"
+   },
+   "desc": {
+    "en": "Polish-born laser physicist whose group was the first to show that light can transfer angular momentum to microscopic particles, setting them spinning in optical tweezers. She also works on ultracold atoms. Fellow of the Australian Academy of Science (2016); AO (2018); Optica's C.E.K. Mees Medal (2021).",
+    "pt": "Física de lasers nascida na Polônia cujo grupo foi o primeiro a mostrar que a luz pode transferir momento angular a partículas microscópicas, fazendo-as girar em pinças ópticas. Também pesquisa átomos ultrafrios. Membro da Australian Academy of Science (2016); AO (2018); Medalha C.E.K. Mees da Optica (2021)."
+   },
+   "tie": {
+    "en": "At UQ since 1989; head of its School of Mathematics and Physics, 2006–2013",
+    "pt": "Na UQ desde 1989; chefiou a School of Mathematics and Physics de 2006 a 2013"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Halina_Rubinsztein-Dunlop"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Halina Rubinsztein-Dunlop — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Halina_Rubinsztein-Dunlop"
+    },
+    {
+     "t": "Halina Rubinsztein-Dunlop — Optica",
+     "u": "https://www.optica.org/History/Biographies/bios/Halina_Rubinsztein-Dunlop"
+    },
+    {
+     "t": "UQ physicist named Fellow Member of international optical society — UQ News",
+     "u": "https://news.uq.edu.au/2012-02-15-uq-physicist-named-fellow-member-international-optical-society"
+    }
+   ]
+  },
+  {
+   "name": "Peter Visscher",
+   "slug": "peter-visscher",
+   "cat": "science",
+   "role": {
+    "en": "Geneticist of complex human traits",
+    "pt": "Geneticista de características humanas complexas"
+   },
+   "desc": {
+    "en": "Dutch-born geneticist who developed statistical methods to measure how much of the variation between people, including disease risk, comes from differences in their DNA. Fellow of the Australian Academy of Science (2010) and of the Royal Society (2018); ARC Laureate Fellow (2018).",
+    "pt": "Geneticista nascido nos Países Baixos que criou métodos estatísticos para medir quanto da variação entre as pessoas, inclusive o risco de doenças, vem de diferenças no DNA. Membro da Australian Academy of Science (2010) e da Royal Society (2018); bolsista ARC Laureate (2018)."
+   },
+   "tie": {
+    "en": "Professor at the University of Queensland from 2011",
+    "pt": "Professor na University of Queensland a partir de 2011"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Peter_Visscher"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Peter Visscher — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Peter_Visscher"
+    },
+    {
+     "t": "UQ geneticist elected Fellow of the Royal Society — UQ News",
+     "u": "https://news.uq.edu.au/2018-05-15-uq-geneticist-elected-fellow-royal-society"
+    },
+    {
+     "t": "Professor Peter Visscher FRS — The Royal Society",
+     "u": "https://royalsociety.org/people/peter-visscher-13850"
+    }
+   ]
+  },
+  {
+   "name": "Naomi Wray",
+   "slug": "naomi-wray",
+   "cat": "science",
+   "role": {
+    "en": "Statistical geneticist, psychiatric genetics",
+    "pt": "Geneticista estatística, genética psiquiátrica"
+   },
+   "desc": {
+    "en": "Helped pioneer polygenic scores, which combine many DNA variants to estimate a person's risk of disease, and contributed to studies that found risk genes for depression and motor neurone disease. Fellow of the Australian Academy of Science (2016); Ming Tsuang Lifetime Achievement Award (2021).",
+    "pt": "Ajudou a criar os escores poligênicos, que combinam muitas variantes de DNA para estimar o risco de uma pessoa ter uma doença, e participou de estudos que acharam genes de risco para depressão e doença do neurônio motor. Membro da Australian Academy of Science (2016); Prêmio Ming Tsuang pelo conjunto da obra (2021)."
+   },
+   "tie": {
+    "en": "At UQ from 2011, at the Queensland Brain Institute and then the Institute for Molecular Bioscience",
+    "pt": "Na UQ a partir de 2011, no Queensland Brain Institute e depois no Institute for Molecular Bioscience"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Naomi_Wray"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Naomi Wray — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Naomi_Wray"
+    },
+    {
+     "t": "Professor Naomi Wray — University of Queensland",
+     "u": "https://about.uq.edu.au/experts/2006"
+    }
+   ]
+  },
+  {
+   "name": "Jenny Martin",
+   "slug": "jenny-martin",
+   "cat": "science",
+   "role": {
+    "en": "Structural biologist, protein crystallographer",
+    "pt": "Bióloga estrutural, cristalógrafa de proteínas"
+   },
+   "desc": {
+    "en": "Set up Queensland's first protein crystallography laboratory in 1993 and studies the 3D structures of bacterial proteins to design drugs against antibiotic-resistant infections. One of the first ARC Laureate Fellows (2009); Fellow of the Australian Academy of Science (2017); Companion of the Order of Australia (2018).",
+    "pt": "Montou em 1993 o primeiro laboratório de cristalografia de proteínas de Queensland e estuda a estrutura 3D de proteínas bacterianas para criar remédios contra infecções resistentes a antibióticos. Uma das primeiras bolsistas ARC Laureate (2009); membro da Australian Academy of Science (2017); Companheira da Ordem da Austrália (2018)."
+   },
+   "tie": {
+    "en": "At UQ from 1993 to 2015, then director of Griffith University's drug discovery institute",
+    "pt": "Na UQ de 1993 a 2015; depois dirigiu o instituto de descoberta de fármacos da Griffith University"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Jennifer_L._Martin"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Jenny Martin — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Jennifer_L._Martin"
+    },
+    {
+     "t": "Professor Jennifer Martin receives 2023 Ralph Slatyer Medal — ANU",
+     "u": "https://biology.anu.edu.au/news-events/news/professor-jennifer-martin-receives-2023-ralph-slatyer-medal"
+    },
+    {
+     "t": "Professor Jenny Martin — University of Queensland",
+     "u": "https://about.uq.edu.au/experts/385"
+    }
+   ]
+  },
+  {
+   "name": "Tamara Davis",
+   "slug": "tamara-davis",
+   "cat": "science",
+   "role": {
+    "en": "Astrophysicist, dark energy researcher",
+    "pt": "Astrofísica, pesquisadora da energia escura"
+   },
+   "desc": {
+    "en": "Cosmologist who studies dark energy, which drives the accelerating expansion of the universe, and leads the Australian part of the international Dark Energy Survey. Nancy Millis Medal (2015); Member of the Order of Australia (2020); Fellow of the Australian Academy of Science (2025).",
+    "pt": "Cosmóloga que estuda a energia escura, responsável pela expansão acelerada do universo, e lidera a parte australiana do Dark Energy Survey internacional. Medalha Nancy Millis (2015); membro da Ordem da Austrália (2020); membro da Australian Academy of Science (2025)."
+   },
+   "tie": {
+    "en": "Professor at the University of Queensland",
+    "pt": "Professora na University of Queensland"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Tamara_Davis"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Tamara Davis — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Tamara_Davis"
+    },
+    {
+     "t": "Award-winning astrophysicist prioritises lay-speak to support science — UQ News",
+     "u": "https://news.uq.edu.au/2025-09-award-winning-astrophysicist-prioritises-lay-speak-support-science"
+    },
+    {
+     "t": "Milestone Moyal Medal awarded to astrophysicist Tamara Davis — Macquarie University",
+     "u": "https://lighthouse.mq.edu.au/media-releases/2025/august-2025/milestone-moyal-medal-awarded-to-astrophysicist-tamara-davis"
+    }
+   ]
+  },
+  {
+   "name": "Kerrie Mengersen",
+   "slug": "kerrie-mengersen",
+   "cat": "science",
+   "role": {
+    "en": "Statistician, Bayesian methods",
+    "pt": "Estatística, métodos bayesianos"
+   },
+   "desc": {
+    "en": "Develops Bayesian statistical methods and applies them to health, environmental and biosecurity problems. The first woman to receive the Statistical Society of Australia's Pitman Medal; Fellow of the Australian Academy of Science and of the Academy of the Social Sciences (2018); Ruby Payne-Scott Medal (2024).",
+    "pt": "Desenvolve métodos estatísticos bayesianos e os aplica a problemas de saúde, meio ambiente e biossegurança. Primeira mulher a receber a Medalha Pitman da Statistical Society of Australia; membro da Australian Academy of Science e da Academy of the Social Sciences (2018); Medalha Ruby Payne-Scott (2024)."
+   },
+   "tie": {
+    "en": "Distinguished professor at QUT in Brisbane",
+    "pt": "Professora titular distinta na QUT, em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Kerrie_Mengersen"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Kerrie Mengersen — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Kerrie_Mengersen"
+    },
+    {
+     "t": "Remarkable achievements in research recognised with Academy awards — Australian Academy of Science",
+     "u": "https://science.org.au/news-events/news-views/remarkable-achievements-research-recognised-academy-awards"
+    },
+    {
+     "t": "Distinguished Professor Kerrie Mengersen — QUT",
+     "u": "https://www.qut.edu.au/about/our-people/academic-profiles/k.mengersen"
+    }
+   ]
+  },
+  {
+   "name": "Max Lu",
+   "slug": "max-lu",
+   "cat": "science",
+   "role": {
+    "en": "Chemical engineer, nanomaterials researcher",
+    "pt": "Engenheiro químico, pesquisador de nanomateriais"
+   },
+   "desc": {
+    "en": "Chinese-born engineer known for nanomaterials for clean energy and the environment. He founded UQ's ARC Centre of Excellence for Functional Nanomaterials and later became vice-chancellor of the University of Surrey (2016). Fellow of the Australian Academy of Science (2013) and of the Royal Academy of Engineering (2019); Queensland Great.",
+    "pt": "Engenheiro nascido na China, conhecido por nanomateriais para energia limpa e meio ambiente. Fundou na UQ o ARC Centre of Excellence for Functional Nanomaterials e depois se tornou reitor da University of Surrey (2016). Membro da Australian Academy of Science (2013) e da Royal Academy of Engineering (2019); Queensland Great."
+   },
+   "tie": {
+    "en": "PhD at UQ (1991); worked at UQ from 1994 to 2016, rising to provost",
+    "pt": "Doutorado na UQ (1991); trabalhou na UQ de 1994 a 2016, chegando a pró-reitor"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Max_Lu"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Max Lu — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Max_Lu"
+    },
+    {
+     "t": "UQ tops country in prestigious science fellowships — UQ News",
+     "u": "https://news.uq.edu.au/2013-03-27-uq-tops-country-prestigious-science-fellowships"
+    },
+    {
+     "t": "Nanomaterials Centre — University of Queensland",
+     "u": "https://nanomaterials.centre.uq.edu.au/node/383"
+    }
+   ]
+  },
+  {
+   "name": "Aileen Moreton-Robinson",
+   "slug": "aileen-moreton-robinson",
+   "cat": "science",
+   "role": {
+    "en": "Goenpul scholar of Indigenous studies",
+    "pt": "Pesquisadora goenpul de estudos indígenas"
+   },
+   "desc": {
+    "en": "A leading figure in critical Indigenous studies, author of Talkin' Up to the White Woman and The White Possessive. Australia's first Indigenous Distinguished Professor (QUT, 2016) and, in 2020, the first Indigenous scholar from outside the US elected to the American Academy of Arts and Sciences.",
+    "pt": "Referência nos estudos indígenas críticos, autora de Talkin' Up to the White Woman e The White Possessive. Primeira professora indígena a receber o título de Distinguished Professor na Austrália (QUT, 2016) e, em 2020, a primeira acadêmica indígena de fora dos EUA eleita para a American Academy of Arts and Sciences."
+   },
+   "tie": {
+    "en": "Goenpul woman from Minjerribah (North Stradbroke Island); PhD at Griffith; worked at QUT and UQ",
+    "pt": "Mulher goenpul de Minjerribah (North Stradbroke Island); doutorado na Griffith; trabalhou na QUT e na UQ"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Aileen_Moreton-Robinson"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Aileen Moreton-Robinson — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Aileen_Moreton-Robinson"
+    },
+    {
+     "t": "Aboriginal scholar elected to leading global intellectual society — SBS NITV",
+     "u": "https://www.sbs.com.au/nitv/article/aboriginal-scholar-elected-to-leading-global-intellectual-society/vgrv9jovm"
+    },
+    {
+     "t": "Aileen Moreton-Robinson — University of Queensland Press",
+     "u": "https://www.uqp.com.au/authors/aileen-moreton-robinson"
+    }
+   ]
+  },
+  {
+   "name": "John Quiggin",
+   "slug": "john-quiggin",
+   "cat": "science",
+   "role": {
+    "en": "Economist",
+    "pt": "Economista"
+   },
+   "desc": {
+    "en": "Developed rank-dependent expected utility (1982), a widely used model of how people decide under risk, and wrote the book Zombie Economics. Fellow of the Academy of the Social Sciences in Australia (1996); ARC Laureate Fellow (2012); former member of the Climate Change Authority.",
+    "pt": "Criou a teoria da utilidade esperada dependente de ordem (1982), um modelo muito usado de como as pessoas decidem sob risco, e escreveu o livro Zombie Economics. Membro da Academy of the Social Sciences in Australia (1996); bolsista ARC Laureate (2012); ex-membro da Climate Change Authority."
+   },
+   "tie": {
+    "en": "Professor at the University of Queensland since 2003",
+    "pt": "Professor na University of Queensland desde 2003"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/John_Quiggin"
+    }
+   ],
+   "sources": [
+    {
+     "t": "John Quiggin — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/John_Quiggin"
+    },
+    {
+     "t": "Rank-dependent expected utility — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Rank-dependent_expected_utility"
+    },
+    {
+     "t": "Professor John Quiggin — University of Queensland",
+     "u": "https://about.uq.edu.au/experts/1211"
+    }
+   ]
+  },
+  {
+   "name": "Ian Lowe",
+   "slug": "ian-lowe",
+   "cat": "science",
+   "role": {
+    "en": "Scholar of science, technology and environment",
+    "pt": "Estudioso de ciência, tecnologia e meio ambiente"
+   },
+   "desc": {
+    "en": "Physics graduate who turned to the study of science and technology in society, writing books and columns on energy and the environment and advising all levels of government. President of the Australian Conservation Foundation (2004–2014); AO (2001).",
+    "pt": "Formado em física, passou a estudar a ciência e a tecnologia na sociedade, escrevendo livros e colunas sobre energia e meio ambiente e assessorando os três níveis de governo. Presidente da Australian Conservation Foundation (2004–2014); AO (2001)."
+   },
+   "tie": {
+    "en": "Emeritus professor at Griffith University in Brisbane, where he headed the School of Science",
+    "pt": "Professor emérito da Griffith University, em Brisbane, onde chefiou a School of Science"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Ian_Lowe"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Ian Lowe — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Ian_Lowe"
+    },
+    {
+     "t": "Professor Ian Lowe AO — University of the Sunshine Coast",
+     "u": "https://www.unisc.edu.au/about/honour-roll/professor-ian-lowe-ao"
+    },
+    {
+     "t": "Em. Professor Ian Lowe — Australian Academy of Technological Sciences and Engineering",
+     "u": "https://atse.org.au/who-we-are/our-fellows/all-fellows/ian-lowe/"
+    }
+   ]
+  },
+  {
+   "name": "Jolanda Jetten",
+   "slug": "jolanda-jetten",
+   "cat": "science",
+   "role": {
+    "en": "Social psychologist",
+    "pt": "Psicóloga social"
+   },
+   "desc": {
+    "en": "Dutch-born researcher of social identity, known for work on the 'social cure': how belonging to social groups protects health and wellbeing. Kurt Lewin Medal of the European Association of Social Psychology (2014); Fellow of the Academy of the Social Sciences in Australia (2015); ARC Laureate Fellow.",
+    "pt": "Pesquisadora da identidade social nascida nos Países Baixos, conhecida pelo trabalho sobre a 'cura social': como pertencer a grupos protege a saúde e o bem-estar. Medalha Kurt Lewin da European Association of Social Psychology (2014); membro da Academy of the Social Sciences in Australia (2015); bolsista ARC Laureate."
+   },
+   "tie": {
+    "en": "Professor at the University of Queensland since 2007",
+    "pt": "Professora na University of Queensland desde 2007"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Jolanda_Jetten"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Jolanda Jetten — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Jolanda_Jetten"
+    },
+    {
+     "t": "Professor Jolanda Jetten — University of Queensland",
+     "u": "https://about.uq.edu.au/experts/900"
+    }
+   ]
+  }
+ ]
+}

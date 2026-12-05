@@ -1,0 +1,3068 @@
+[
+ {
+  "slug": "streets-beach",
+  "section": "beaches",
+  "type": "beach",
+  "name": {
+   "en": "Streets Beach",
+   "pt": "Streets Beach"
+  },
+  "suburb": "South Brisbane",
+  "region": "brisbane",
+  "lat": -27.47826,
+  "lng": 153.0236,
+  "year": 1992,
+  "tags": [
+   "free",
+   "swimming",
+   "lifeguards",
+   "family",
+   "city"
+  ],
+  "order": 1,
+  "summary": {
+   "en": "A free, lifeguarded lagoon beach in South Bank Parklands, with white sand and the CBD towers across the river.",
+   "pt": "Praia de lagoa gratuita e com salva-vidas no South Bank Parklands, com areia branca e as torres do centro do outro lado do rio."
+  },
+  "desc": {
+   "en": "Streets Beach is a man-made lagoon with a sandy shore, built into South Bank Parklands and opened with them on 20 June 1992. Tourism bodies bill it as Australia's only inner-city man-made beach, a promotional line rather than an audited claim, but the setting is what people come for: you swim in a sheltered lagoon while the office towers of the CBD rise across the Brisbane River.\n\nIt started life as Kodak Beach and was later renamed for its sponsor, Streets Ice Cream. Lifeguards patrol it all year, with hours that change by season, and entry is free. Riverside Green's lawns and barbecues are next door, which makes it an easy place to spend a hot day in the city without leaving the centre.",
+   "pt": "A Streets Beach é uma lagoa artificial com faixa de areia, construída dentro do South Bank Parklands e inaugurada junto com ele, em 20 de junho de 1992. Órgãos de turismo a apresentam como a única praia artificial em centro de cidade da Austrália, frase de divulgação e não uma afirmação auditada, mas é o cenário que atrai: você nada numa lagoa protegida enquanto as torres de escritórios do centro se erguem do outro lado do Brisbane River.\n\nEla começou como Kodak Beach e depois ganhou o nome do patrocinador, a Streets Ice Cream. Salva-vidas fazem a vigilância o ano todo, com horário que muda conforme a estação, e a entrada é gratuita. Os gramados e churrasqueiras do Riverside Green ficam ao lado, o que facilita passar um dia quente na cidade sem sair do centro."
+  },
+  "facts": [
+   {
+    "en": "Man-made lagoon beach in South Bank Parklands, opened with the parklands on 20 June 1992.",
+    "pt": "Praia de lagoa artificial no South Bank Parklands, inaugurada com o parque em 20 de junho de 1992."
+   },
+   {
+    "en": "Described by tourism bodies as Australia's only inner-city man-made beach.",
+    "pt": "Descrita por órgãos de turismo como a única praia artificial em centro de cidade da Austrália."
+   },
+   {
+    "en": "Originally Kodak Beach; renamed for sponsor Streets Ice Cream.",
+    "pt": "Originalmente Kodak Beach; rebatizada pelo patrocinador, a Streets Ice Cream."
+   },
+   {
+    "en": "Patrolled by lifeguards all year, with seasonal hours.",
+    "pt": "Vigiada por salva-vidas o ano todo, com horário sazonal."
+   },
+   {
+    "en": "Free to use (as of November 2026).",
+    "pt": "Uso gratuito (em novembro de 2026)."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Lifeguard hours vary by season; the lagoon closes periodically for maintenance, so check South Bank's site before going (as of November 2026).",
+    "pt": "O horário dos salva-vidas muda conforme a estação; a lagoa fecha periodicamente para manutenção, então confira o site de South Bank antes de ir (em novembro de 2026)."
+   },
+   "price": {
+    "en": "Free (as of November 2026).",
+    "pt": "Gratuita (em novembro de 2026)."
+   },
+   "access": {
+    "en": "South Bank CityCat terminal; South Brisbane station; Cultural Centre busway.",
+    "pt": "Terminal do CityCat em South Bank; estação South Brisbane; estação de ônibus Cultural Centre."
+   },
+   "website": "https://www.visitsouthbank.com.au/places/streets-beach-at-south-bank-parklands"
+  },
+  "bucket": {
+   "en": "Swim at Streets Beach with the CBD skyline across the river",
+   "pt": "Nadar na Streets Beach com o skyline do centro do outro lado do rio"
+  },
+  "bucket_order": 1,
+  "sources": [
+   {
+    "t": "South Bank Parklands — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/South_Bank_Parklands"
+   },
+   {
+    "t": "Streets Beach — Visit Brisbane",
+    "u": "https://visit.brisbane.qld.au/things-to-do/inner-city/natural-attractions/streets-beach-3528"
+   },
+   {
+    "t": "Swimming at South Bank — Visit Brisbane",
+    "u": "https://visit.brisbane.qld.au/inspiration/swimming-at-south-bank"
+   },
+   {
+    "t": "Streets Beach — Queensland.com",
+    "u": "https://www.queensland.com/au/en/things-to-do/attractions/p-5773737f10b7b6c858c53528-streets-beach"
+   },
+   {
+    "t": "Streets Beach at South Bank Parklands — Visit South Bank",
+    "u": "https://www.visitsouthbank.com.au/places/streets-beach-at-south-bank-parklands"
+   },
+   {
+    "t": "Streets Beach — Atlas Obscura",
+    "u": "https://assets.atlasobscura.com/places/streets-beach"
+   }
+  ],
+  "checked": "2026-11-30"
+ },
+ {
+  "slug": "wynnum",
+  "section": "beaches",
+  "type": "beach",
+  "name": {
+   "en": "Wynnum foreshore and Wading Pool",
+   "pt": "Orla de Wynnum e Wading Pool"
+  },
+  "suburb": "Wynnum",
+  "region": "brisbane",
+  "lat": -27.4421,
+  "lng": 153.1772,
+  "tags": [
+   "free",
+   "family",
+   "bayside",
+   "heritage"
+  ],
+  "order": 7,
+  "summary": {
+   "en": "An old-style bayside esplanade with a heritage-listed tidal wading pool from 1933, a man-made beach, a jetty and free whale-shaped water play.",
+   "pt": "Uma orla de baía à moda antiga, com uma piscina de maré tombada de 1933, praia artificial, píer e brinquedos de água gratuitos em forma de baleia."
+  },
+  "desc": {
+   "en": "Wynnum's foreshore on Moreton Bay is set up for a family day by the water. Its centrepiece is the Wynnum Wading Pool, built by Depression relief workers in 1932 and opened in 1933: a shallow basin about 128 by 54 metres, never deeper than 75 centimetres, filled with seawater from the bay at high tide through three pipes. It is free and has been on the Queensland Heritage Register since 1998.\n\nNext to it, Pandanus Beach is man-made, created in 1987 with sand brought from North Stradbroke Island and held in place by rock groynes. Further along the Esplanade, the Wynnum Aqua Park, known locally as Whale Park, has free water-spraying whales and a playground. A mangrove boardwalk is part of the Bayside Parklands, which give access to about 16 kilometres of shoreline.\n\nThe first jetty was built in the 1850s with the help of Aboriginal men from a nearby camp, and the railway arrived in the late 1880s.",
+   "pt": "A orla de Wynnum, na Moreton Bay, é preparada para um dia em família à beira da água. A peça central é a Wynnum Wading Pool, construída por trabalhadores de frentes de emprego da Grande Depressão em 1932 e aberta em 1933: um tanque raso de cerca de 128 por 54 metros, com no máximo 75 centímetros de profundidade, abastecido com água do mar na maré alta por três canos. É gratuita e está no Queensland Heritage Register desde 1998.\n\nAo lado, a Pandanus Beach é artificial, criada em 1987 com areia trazida de North Stradbroke Island e contida por espigões de pedra. Mais adiante na Esplanade, o Wynnum Aqua Park, conhecido como Whale Park, tem baleias que esguicham água, de graça, e um playground. Uma passarela no mangue faz parte dos Bayside Parklands, que dão acesso a cerca de 16 quilômetros de litoral.\n\nO primeiro píer foi construído nos anos 1850 com a ajuda de homens aborígenes de um acampamento próximo, e a ferrovia chegou no fim dos anos 1880."
+  },
+  "facts": [
+   {
+    "en": "Wynnum Wading Pool built in 1932 by Depression relief workers and opened in 1933.",
+    "pt": "A Wynnum Wading Pool foi construída em 1932 por trabalhadores de frentes de emprego da Depressão e aberta em 1933."
+   },
+   {
+    "en": "About 128 × 54 m, maximum depth 75 cm, filled from the bay at high tide through three pipes.",
+    "pt": "Cerca de 128 × 54 m, profundidade máxima de 75 cm, abastecida pela baía na maré alta por três canos."
+   },
+   {
+    "en": "Queensland Heritage Register since 5 October 1998 (entry 602040).",
+    "pt": "No Queensland Heritage Register desde 5 de outubro de 1998 (registro 602040)."
+   },
+   {
+    "en": "Pandanus Beach is man-made (1987), with sand from North Stradbroke Island.",
+    "pt": "A Pandanus Beach é artificial (1987), com areia de North Stradbroke Island."
+   },
+   {
+    "en": "Wynnum Aqua Park at 137 Wynnum Esplanade: free water-spray whales and playground, open 24 hours.",
+    "pt": "Wynnum Aqua Park, no 137 da Wynnum Esplanade: baleias que esguicham água e playground, de graça e abertos 24 horas."
+   },
+   {
+    "en": "The Bayside Parklands give access to about 16 km of shoreline.",
+    "pt": "Os Bayside Parklands dão acesso a cerca de 16 km de litoral."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Foreshore open 24 hours (as of November 2026).",
+    "pt": "Orla aberta 24 horas (em novembro de 2026)."
+   },
+   "price": {
+    "en": "Free, including the wading pool and water park (as of November 2026).",
+    "pt": "Gratuito, inclusive a piscina de maré e o parque aquático (em novembro de 2026)."
+   },
+   "access": {
+    "en": "Wynnum Esplanade; Wynnum Central or Wynnum stations.",
+    "pt": "Wynnum Esplanade; estações Wynnum Central ou Wynnum."
+   },
+   "website": "https://www.brisbane.qld.gov.au/clean-and-green/natural-environment-and-water/bushland-reserves/bayside-parklands"
+  },
+  "bucket": {
+   "en": "Paddle in the 1930s tidal Wading Pool on the Wynnum foreshore",
+   "pt": "Molhar os pés na Wading Pool de maré dos anos 1930, na orla de Wynnum"
+  },
+  "bucket_order": 7,
+  "sources": [
+   {
+    "t": "Wynnum Wading Pool — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Wynnum_Wading_Pool"
+   },
+   {
+    "t": "Wynnum Wading Pool, entry 602040 — Queensland Heritage Register",
+    "u": "https://environment.ehp.qld.gov.au/heritage-register/detail/?id=602040"
+   },
+   {
+    "t": "Wynnum, Queensland — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Wynnum,_Queensland"
+   },
+   {
+    "t": "Bayside Parklands — Brisbane City Council",
+    "u": "https://www.brisbane.qld.gov.au/clean-and-green/natural-environment-and-water/bushland-reserves/bayside-parklands"
+   },
+   {
+    "t": "Wynnum Aqua Park — Brisbane City Council",
+    "u": "https://www.brisbane.qld.gov.au/parks-and-recreation/sports-and-leisure/find-pools-and-water-parks/wynnum-aqua-park"
+   },
+   {
+    "t": "Wynnum kids water park — Brisbane Kids",
+    "u": "https://brisbanekids.com.au/wynnum-kids-water-park-wynnum/"
+   }
+  ],
+  "checked": "2026-11-30"
+ },
+ {
+  "slug": "manly-brisbane",
+  "section": "beaches",
+  "type": "beach",
+  "name": {
+   "en": "Manly foreshore and Boat Harbour",
+   "pt": "Orla de Manly e Boat Harbour"
+  },
+  "suburb": "Manly",
+  "region": "brisbane",
+  "lat": -27.4536,
+  "lng": 153.1916,
+  "tags": [
+   "free",
+   "bayside",
+   "sailing",
+   "cafes"
+  ],
+  "summary": {
+   "en": "A bayside village with a 41.8-hectare marina, home of the Royal Queensland Yacht Squadron, and a heritage esplanade looking out to the bay islands.",
+   "pt": "Vila à beira da baía com uma marina de 41,8 hectares, sede do Royal Queensland Yacht Squadron, e uma orla tombada voltada para as ilhas da baía."
+  },
+  "desc": {
+   "en": "Manly sits just south of Wynnum on Moreton Bay, and the two were once known as the twin towns. The suburb grew from the Manly Beach Estate, put up for sale in 1882 and probably named after Manly in Sydney.\n\nThe Manly Boat Harbour, a marina of about 41.8 hectares south of Norfolk Point, gives the place its character: it is home to the Royal Queensland Yacht Squadron and several other clubs, and cruises to St Helena Island leave from here. Along the Royal Esplanade, a heritage-listed sea wall and gardens face the bay, and the cafes and shops of Manly Harbour Village are a short walk inland.",
+   "pt": "Manly fica logo ao sul de Wynnum, na Moreton Bay, e as duas já foram chamadas de cidades gêmeas. O bairro nasceu do Manly Beach Estate, loteamento posto à venda em 1882 e provavelmente batizado em homenagem a Manly, em Sydney.\n\nO Manly Boat Harbour, marina de cerca de 41,8 hectares ao sul de Norfolk Point, dá o tom do lugar: é sede do Royal Queensland Yacht Squadron e de outros clubes, e daqui saem os passeios para St Helena Island. Ao longo da Royal Esplanade, um muro de contenção e jardins tombados olham para a baía, e os cafés e lojas da Manly Harbour Village ficam a poucos passos."
+  },
+  "facts": [
+   {
+    "en": "Manly Boat Harbour is a marina of about 41.8 ha south of Norfolk Point.",
+    "pt": "O Manly Boat Harbour é uma marina de cerca de 41,8 ha ao sul de Norfolk Point."
+   },
+   {
+    "en": "Home of the Royal Queensland Yacht Squadron and several other clubs.",
+    "pt": "Sede do Royal Queensland Yacht Squadron e de outros clubes."
+   },
+   {
+    "en": "The Manly Beach Estate of 1882 was probably named after Manly in Sydney.",
+    "pt": "O Manly Beach Estate, de 1882, provavelmente homenageia Manly, em Sydney."
+   },
+   {
+    "en": "Wynnum and Manly were once called the twin towns.",
+    "pt": "Wynnum e Manly já foram chamadas de cidades gêmeas."
+   },
+   {
+    "en": "Heritage-listed sea wall and gardens on the Royal Esplanade.",
+    "pt": "Muro de contenção e jardins tombados na Royal Esplanade."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Foreshore open 24 hours (as of November 2026).",
+    "pt": "Orla aberta 24 horas (em novembro de 2026)."
+   },
+   "price": {
+    "en": "Free (as of November 2026).",
+    "pt": "Gratuito (em novembro de 2026)."
+   },
+   "access": {
+    "en": "Manly station, about 500 m from the Esplanade.",
+    "pt": "Estação Manly, a cerca de 500 m da Esplanade."
+   },
+   "website": "https://manlyharbourvillage.com/"
+  },
+  "sources": [
+   {
+    "t": "Manly, Queensland — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Manly,_Queensland"
+   },
+   {
+    "t": "Queensland place names search — Queensland Government",
+    "u": "https://www.qld.gov.au/environment/land/title/place-names/queensland-place-names-search"
+   },
+   {
+    "t": "Manly wall and gardens, place 2053 — Brisbane Heritage Register",
+    "u": "https://heritage.brisbane.qld.gov.au/heritage-places/2053"
+   },
+   {
+    "t": "Wynnum, Queensland — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Wynnum,_Queensland"
+   }
+  ],
+  "checked": "2026-11-30"
+ },
+ {
+  "slug": "sandgate-shorncliffe",
+  "section": "beaches",
+  "type": "beach",
+  "name": {
+   "en": "Sandgate and Shorncliffe foreshore",
+   "pt": "Orla de Sandgate e Shorncliffe"
+  },
+  "suburb": "Sandgate / Shorncliffe",
+  "region": "brisbane",
+  "lat": -27.3219,
+  "lng": 153.0858,
+  "tags": [
+   "free",
+   "bayside",
+   "pier",
+   "heritage",
+   "walking"
+  ],
+  "order": 4,
+  "summary": {
+   "en": "Brisbane's old seaside resort on Bramble Bay, with a rebuilt 351-metre timber pier, a cliff-top walk and the start of the Brisbane to Gladstone yacht race.",
+   "pt": "O antigo balneário de Brisbane na Bramble Bay, com um píer de madeira reconstruído de 351 metros, uma trilha no alto das falésias e a largada da regata Brisbane–Gladstone."
+  },
+  "desc": {
+   "en": "Sandgate and Shorncliffe face Bramble Bay about 20 kilometres north-north-east of the CBD. Land in Sandgate was first sold in 1853, the town was named after Sandgate in Kent, it became a borough in 1880 and the railway arrived in 1882. It joined Brisbane in 1925. The cliffs at Shorncliffe were named by surveyor Burnett after the Shorncliffe army camp, also in Kent.\n\nThe Shorncliffe Pier is the landmark. Built in 1883–84 to a design by F.D.G. Stanley, it was later extended; marine-borer damage forced its closure in 2012 (some accounts say 2014), and the rebuilt pier, 351.5 metres long, reopened on Good Friday, 25 March 2016. It is among the longest recreational piers in Australia.\n\nThe coastal path called Lovers Walk links the two suburbs along the water, and every Easter the Brisbane to Gladstone yacht race starts off Shorncliffe. In Sandgate's town centre, Einbunpin and Dowse lagoons and the 1911 Town Hall are worth the short detour.",
+   "pt": "Sandgate e Shorncliffe ficam de frente para a Bramble Bay, a cerca de 20 quilômetros a norte-nordeste do centro. Os primeiros lotes de Sandgate foram vendidos em 1853, a cidade ganhou o nome de Sandgate, em Kent, virou município em 1880, e a ferrovia chegou em 1882. Foi incorporada a Brisbane em 1925. As falésias de Shorncliffe foram batizadas pelo agrimensor Burnett em referência ao acampamento militar de Shorncliffe, também em Kent.\n\nO Shorncliffe Pier é o marco do lugar. Construído em 1883–84 com projeto de F.D.G. Stanley, foi ampliado depois; danos causados por moluscos perfuradores levaram ao fechamento em 2012 (alguns relatos dizem 2014), e o píer reconstruído, com 351,5 metros, reabriu na Sexta-feira Santa, 25 de março de 2016. Está entre os píeres recreativos mais longos da Austrália.\n\nO caminho costeiro chamado Lovers Walk liga os dois bairros pela beira da água, e toda Páscoa a regata Brisbane–Gladstone larga em frente a Shorncliffe. No centro de Sandgate, as lagoas Einbunpin e Dowse e a prefeitura de 1911 valem o pequeno desvio."
+  },
+  "facts": [
+   {
+    "en": "Shorncliffe Pier built in 1883–84 to a design by F.D.G. Stanley.",
+    "pt": "O Shorncliffe Pier foi construído em 1883–84 com projeto de F.D.G. Stanley."
+   },
+   {
+    "en": "Closed for marine-borer damage in 2012 (some accounts say 2014); rebuilt and reopened on 25 March 2016, 351.5 m long.",
+    "pt": "Fechado por danos de moluscos perfuradores em 2012 (alguns relatos dizem 2014); reconstruído e reaberto em 25 de março de 2016, com 351,5 m."
+   },
+   {
+    "en": "Start line of the Brisbane to Gladstone yacht race each Easter.",
+    "pt": "Largada da regata Brisbane–Gladstone toda Páscoa."
+   },
+   {
+    "en": "Sandgate: land sales 1853, borough 1880, railway 1882, part of Brisbane since 1925.",
+    "pt": "Sandgate: venda de lotes em 1853, município em 1880, ferrovia em 1882, parte de Brisbane desde 1925."
+   },
+   {
+    "en": "Sandgate Town Hall (1911) is on the Queensland Heritage Register (entry 601566).",
+    "pt": "A prefeitura de Sandgate (1911) está no Queensland Heritage Register (registro 601566)."
+   },
+   {
+    "en": "About 20–21 km north-north-east of the CBD on Bramble Bay.",
+    "pt": "Cerca de 20–21 km a norte-nordeste do centro, na Bramble Bay."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Foreshore and pier open 24 hours (as of November 2026).",
+    "pt": "Orla e píer abertos 24 horas (em novembro de 2026)."
+   },
+   "price": {
+    "en": "Free (as of November 2026).",
+    "pt": "Gratuito (em novembro de 2026)."
+   },
+   "access": {
+    "en": "Sandgate and Shorncliffe stations, at the end of the Shorncliffe line.",
+    "pt": "Estações Sandgate e Shorncliffe, no fim da linha Shorncliffe."
+   }
+  },
+  "bucket": {
+   "en": "Walk to the end of the Shorncliffe Pier and back along Lovers Walk",
+   "pt": "Ir até a ponta do Shorncliffe Pier e voltar pela Lovers Walk"
+  },
+  "bucket_order": 4,
+  "sources": [
+   {
+    "t": "Shorncliffe pier — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Shorncliffe_pier"
+   },
+   {
+    "t": "New Shorncliffe Pier — State Library of Queensland",
+    "u": "https://www.slq.qld.gov.au/blog/new-shorncliffe-pier"
+   },
+   {
+    "t": "Shorncliffe, Queensland — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Shorncliffe,_Queensland"
+   },
+   {
+    "t": "Sandgate, Queensland — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Sandgate,_Queensland"
+   },
+   {
+    "t": "Sandgate Town Hall, entry 601566 — Queensland Heritage Register",
+    "u": "https://environment.ehp.qld.gov.au/heritage-register/detail/?id=601566"
+   }
+  ],
+  "checked": "2026-11-30"
+ },
+ {
+  "slug": "nudgee-beach",
+  "section": "beaches",
+  "type": "beach",
+  "name": {
+   "en": "Nudgee Beach",
+   "pt": "Nudgee Beach"
+  },
+  "suburb": "Nudgee Beach",
+  "region": "brisbane",
+  "lat": -27.35376,
+  "lng": 153.09576,
+  "tags": [
+   "free",
+   "bayside",
+   "birds",
+   "cycling"
+  ],
+  "summary": {
+   "en": "A small bayside settlement of mudflats and mangroves at the end of the Boondall Wetlands bikeway, partly inside the wetlands reserve.",
+   "pt": "Pequena localidade à beira da baía, de planícies de lama e mangues, no fim da ciclovia do Boondall Wetlands e em parte dentro da reserva."
+  },
+  "desc": {
+   "en": "Nudgee Beach is one of Brisbane's smallest suburbs, home to 308 people at the 2021 census, on the shore of Moreton Bay between the mouth of Kedron Brook (Schulz Canal) and Nudgee Creek. The northern part lies within the Boondall Wetlands, so this is a shoreline of tidal flats and mangroves rather than surf.\n\nThe shared bikeway from the Boondall Wetlands Environment Centre ends here, 13 kilometres return, and there is a boat ramp. The Nudgee Beach Environmental Education Centre occupies the old state school, which closed in 1988, became a field study centre in 1989 and took its current name in 1992.",
+   "pt": "Nudgee Beach é um dos menores bairros de Brisbane, com 308 moradores no censo de 2021, na beira da Moreton Bay entre a foz do Kedron Brook (Schulz Canal) e o Nudgee Creek. A parte norte fica dentro do Boondall Wetlands, então o litoral é de planícies de maré e mangues, e não de ondas.\n\nA ciclovia compartilhada que sai do Environment Centre do Boondall Wetlands termina aqui, 13 quilômetros ida e volta, e há uma rampa para barcos. O Nudgee Beach Environmental Education Centre ocupa a antiga escola estadual, que fechou em 1988, virou centro de estudos de campo em 1989 e ganhou o nome atual em 1992."
+  },
+  "facts": [
+   {
+    "en": "Bayside suburb of 308 people (2021 census) between Kedron Brook / Schulz Canal and Nudgee Creek.",
+    "pt": "Bairro à beira da baía com 308 moradores (censo de 2021), entre o Kedron Brook / Schulz Canal e o Nudgee Creek."
+   },
+   {
+    "en": "The northern part lies within the Boondall Wetlands.",
+    "pt": "A parte norte fica dentro do Boondall Wetlands."
+   },
+   {
+    "en": "End point of the Boondall Wetlands bikeway (13 km return); boat ramp.",
+    "pt": "Ponto final da ciclovia do Boondall Wetlands (13 km ida e volta); rampa para barcos."
+   },
+   {
+    "en": "Nudgee Beach Environmental Education Centre in the former school (closed 1988; field centre 1989; renamed 1992).",
+    "pt": "Nudgee Beach Environmental Education Centre na antiga escola (fechada em 1988; centro de campo em 1989; renomeado em 1992)."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Open 24 hours (as of November 2026).",
+    "pt": "Aberto 24 horas (em novembro de 2026)."
+   },
+   "price": {
+    "en": "Free (as of November 2026).",
+    "pt": "Gratuito (em novembro de 2026)."
+   },
+   "access": {
+    "en": "Nudgee Road; by bike along the Boondall Wetlands bikeway.",
+    "pt": "Nudgee Road; de bicicleta pela ciclovia do Boondall Wetlands."
+   },
+   "website": "https://www.brisbane.qld.gov.au/clean-and-green/natural-environment-and-water/bushland-reserves/boondall-wetlands"
+  },
+  "sources": [
+   {
+    "t": "Nudgee Beach, Queensland — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Nudgee_Beach,_Queensland"
+   },
+   {
+    "t": "Boondall Wetlands — Brisbane City Council",
+    "u": "https://www.brisbane.qld.gov.au/clean-and-green/natural-environment-and-water/bushland-reserves/boondall-wetlands"
+   },
+   {
+    "t": "Our history — Nudgee Beach Environmental Education Centre",
+    "u": "https://nudgeebeacheec.eq.edu.au/about-us/our-history"
+   },
+   {
+    "t": "Kedron Brook — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Kedron_Brook"
+   }
+  ],
+  "checked": "2026-11-30"
+ },
+ {
+  "slug": "redcliffe",
+  "section": "beaches",
+  "type": "beach",
+  "name": {
+   "en": "Redcliffe: Suttons Beach and Settlement Cove",
+   "pt": "Redcliffe: Suttons Beach e Settlement Cove"
+  },
+  "suburb": "Redcliffe",
+  "region": "moreton-bay",
+  "lat": -27.23637,
+  "lng": 153.11484,
+  "tags": [
+   "free",
+   "swimming",
+   "lifeguards",
+   "family",
+   "history"
+  ],
+  "order": 5,
+  "summary": {
+   "en": "Site of Queensland's first European settlement in 1824, now a seaside town with a patrolled beach, a free lifeguarded lagoon and the Bee Gees Way.",
+   "pt": "Local do primeiro assentamento europeu de Queensland, em 1824, hoje uma cidade litorânea com praia vigiada, uma lagoa gratuita com salva-vidas e o Bee Gees Way."
+  },
+  "desc": {
+   "en": "Matthew Flinders landed on the Redcliffe Peninsula on 17 July 1799, and the name comes from Red Cliff Point. On 13 September 1824 a penal settlement was set up here, the first European settlement in what is now Queensland; it was abandoned after about a year and moved to the Brisbane River, where the city grew instead.\n\nToday Redcliffe is a bayside town built around its waterfront. Suttons Beach is patrolled, with a surf club and beach-access matting. Nearby, Settlement Cove Lagoon is a free saltwater swimming lagoon with lifeguards, opened in November 1993 on land that held a Luna Park amusement ground from 1944 to 1966. Along Redcliffe Parade there are the jetty and a Sunday market.\n\nThe Bee Gees spent their early years in the area, and Bee Gees Way, a walkway with a statue of the brothers, opened on 14 February 2013, with a second stage added on 9 September 2015.",
+   "pt": "Matthew Flinders desembarcou na península de Redcliffe em 17 de julho de 1799, e o nome vem da Red Cliff Point. Em 13 de setembro de 1824 foi instalada aqui uma colônia penal, o primeiro assentamento europeu no que hoje é Queensland; foi abandonada depois de cerca de um ano e transferida para o Brisbane River, onde a cidade acabou crescendo.\n\nHoje Redcliffe é uma cidade de baía organizada em torno da orla. A Suttons Beach é vigiada, com clube de salva-vidas e esteiras de acesso à areia. Perto dali, a Settlement Cove Lagoon é uma lagoa de água salgada gratuita e com salva-vidas, aberta em novembro de 1993 num terreno que abrigou um parque de diversões Luna Park de 1944 a 1966. Na Redcliffe Parade ficam o píer e uma feira aos domingos.\n\nOs Bee Gees passaram os primeiros anos na região, e o Bee Gees Way, passarela com uma estátua dos irmãos, foi inaugurado em 14 de fevereiro de 2013, com uma segunda etapa em 9 de setembro de 2015."
+  },
+  "facts": [
+   {
+    "en": "Penal settlement founded on 13 September 1824, Queensland's first European settlement; abandoned after about a year for the Brisbane River.",
+    "pt": "Colônia penal fundada em 13 de setembro de 1824, primeiro assentamento europeu de Queensland; abandonada após cerca de um ano em favor do Brisbane River."
+   },
+   {
+    "en": "Matthew Flinders landed on 17 July 1799; the name comes from Red Cliff Point.",
+    "pt": "Matthew Flinders desembarcou em 17 de julho de 1799; o nome vem da Red Cliff Point."
+   },
+   {
+    "en": "Suttons Beach: patrolled, with a surf club and beach-access matting; Luna Park stood nearby from 1944 to 1966.",
+    "pt": "Suttons Beach: vigiada, com clube de salva-vidas e esteiras de acesso; um Luna Park funcionou ali perto de 1944 a 1966."
+   },
+   {
+    "en": "Settlement Cove Lagoon: free saltwater lagoon with lifeguards, opened in November 1993.",
+    "pt": "Settlement Cove Lagoon: lagoa de água salgada gratuita e com salva-vidas, aberta em novembro de 1993."
+   },
+   {
+    "en": "Bee Gees Way opened on 14 February 2013; stage two on 9 September 2015.",
+    "pt": "O Bee Gees Way foi inaugurado em 14 de fevereiro de 2013; a segunda etapa em 9 de setembro de 2015."
+   },
+   {
+    "en": "The Hornibrook Bridge linked Clontarf to Brighton from 1935.",
+    "pt": "A Hornibrook Bridge ligou Clontarf a Brighton a partir de 1935."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Beach open 24 hours; lagoon lifeguard hours set by Moreton Bay council, with periodic maintenance closures (as of November 2026).",
+    "pt": "Praia aberta 24 horas; o horário dos salva-vidas da lagoa é definido pela prefeitura de Moreton Bay, com fechamentos periódicos para manutenção (em novembro de 2026)."
+   },
+   "price": {
+    "en": "Free, including the lagoon (as of November 2026).",
+    "pt": "Gratuito, inclusive a lagoa (em novembro de 2026)."
+   },
+   "access": {
+    "en": "Redcliffe Parade; train to Kippa-Ring, then bus.",
+    "pt": "Redcliffe Parade; trem até Kippa-Ring e depois ônibus."
+   },
+   "website": "https://www.moretonbay.qld.gov.au/Services/Sport-Recreation/Pools/Settlement-Cove"
+  },
+  "bucket": {
+   "en": "Swim at Settlement Cove Lagoon, then walk the Bee Gees Way in Redcliffe",
+   "pt": "Nadar na Settlement Cove Lagoon e depois percorrer o Bee Gees Way, em Redcliffe"
+  },
+  "bucket_order": 5,
+  "sources": [
+   {
+    "t": "Redcliffe, Queensland — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Redcliffe,_Queensland"
+   },
+   {
+    "t": "Settlement Cove Lagoon — City of Moreton Bay",
+    "u": "https://www.moretonbay.qld.gov.au/Services/Sport-Recreation/Pools/Settlement-Cove"
+   },
+   {
+    "t": "Settlement Cove — Our Story, Moreton Bay Libraries",
+    "u": "https://ourstory.moretonbay.qld.gov.au/nodes/view/51845"
+   },
+   {
+    "t": "Redcliffe — The Sydney Morning Herald",
+    "u": "https://www.smh.com.au/lifestyle/redcliffe-20040208-gdkqgx.html"
+   },
+   {
+    "t": "Settlement Cove, Redcliffe lagoon — Redcliffe Guide",
+    "u": "https://redcliffeguide.com.au/settlement-cove-redcliffe-lagoon/"
+   }
+  ],
+  "checked": "2026-11-30"
+ },
+ {
+  "slug": "scarborough-qld",
+  "section": "beaches",
+  "type": "beach",
+  "name": {
+   "en": "Scarborough Beach and Harbour",
+   "pt": "Scarborough Beach e Harbour"
+  },
+  "suburb": "Scarborough",
+  "region": "moreton-bay",
+  "lat": -27.2049,
+  "lng": 153.1102,
+  "tags": [
+   "free",
+   "swimming",
+   "family",
+   "cafes"
+  ],
+  "summary": {
+   "en": "The calm family beach and boat harbour at the northern tip of the Redcliffe Peninsula, with cafes looking across the bay to Moreton Island.",
+   "pt": "A praia tranquila para famílias e o porto de barcos na ponta norte da península de Redcliffe, com cafés de frente para Moreton Island, do outro lado da baía."
+  },
+  "desc": {
+   "en": "Scarborough is the northernmost suburb of the Redcliffe Peninsula. Scarborough Beach is a safe swimming beach with a playground behind it; it was named Queensland's Friendliest Beach in 2003 and Australia's Friendliest Beach in 2004. To the south, Queens Beach runs on towards Redcliffe, and some scenes of the 2002 film <em>Scooby-Doo</em> were shot along this shore.\n\nThe Scarborough Boat Harbour, covers 13.7 hectares, and the cafes on Landsborough Avenue look straight across the water to Moreton Island.",
+   "pt": "Scarborough é o bairro mais ao norte da península de Redcliffe. A Scarborough Beach é uma praia segura para nadar, com playground atrás da areia; foi eleita a praia mais simpática de Queensland em 2003 e da Austrália em 2004. Ao sul, a Queens Beach segue em direção a Redcliffe, e algumas cenas do filme <em>Scooby-Doo</em>, de 2002, foram gravadas neste litoral.\n\nO Scarborough Boat Harbour, marina de 13,7 hectares, fica ao lado, e os cafés da Landsborough Avenue olham direto para Moreton Island, do outro lado da água."
+  },
+  "facts": [
+   {
+    "en": "Northernmost suburb of the Redcliffe Peninsula.",
+    "pt": "Bairro mais ao norte da península de Redcliffe."
+   },
+   {
+    "en": "Scarborough Beach: safe swimming beach with a playground.",
+    "pt": "Scarborough Beach: praia segura para nadar, com playground."
+   },
+   {
+    "en": "Named Queensland's Friendliest Beach in 2003 and Australia's Friendliest Beach in 2004.",
+    "pt": "Eleita a praia mais simpática de Queensland em 2003 e da Austrália em 2004."
+   },
+   {
+    "en": "Scarborough Boat Harbour marina covers 13.7 ha.",
+    "pt": "A marina Scarborough Boat Harbour tem 13,7 ha."
+   },
+   {
+    "en": "Scenes of the 2002 film <em>Scooby-Doo</em> were shot here.",
+    "pt": "Cenas do filme <em>Scooby-Doo</em>, de 2002, foram gravadas aqui."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Open 24 hours (as of November 2026).",
+    "pt": "Aberto 24 horas (em novembro de 2026)."
+   },
+   "price": {
+    "en": "Free (as of November 2026).",
+    "pt": "Gratuito (em novembro de 2026)."
+   },
+   "access": {
+    "en": "Landsborough Avenue; bus from Kippa-Ring station.",
+    "pt": "Landsborough Avenue; ônibus a partir da estação Kippa-Ring."
+   }
+  },
+  "sources": [
+   {
+    "t": "Scarborough, Queensland — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Scarborough,_Queensland"
+   },
+   {
+    "t": "Scarborough Beach, Redcliffe — Visit Moreton Bay Region",
+    "u": "https://web.archive.org/web/20250316013736/https://www.visitmoretonbayregion.com.au/natural-attractions/scarborough-beach-redcliffe"
+   }
+  ],
+  "checked": "2026-11-30"
+ },
+ {
+  "slug": "margate-woody-point",
+  "section": "beaches",
+  "type": "beach",
+  "name": {
+   "en": "Margate and Woody Point",
+   "pt": "Margate e Woody Point"
+  },
+  "suburb": "Margate / Woody Point",
+  "region": "moreton-bay",
+  "lat": -27.2544,
+  "lng": 153.1016,
+  "tags": [
+   "free",
+   "bayside",
+   "history",
+   "jetty"
+  ],
+  "summary": {
+   "en": "The south side of the Redcliffe Peninsula: a 2-km boardwalk beach, a jetty first built in 1888 and the wreck of a colonial gunboat.",
+   "pt": "O lado sul da península de Redcliffe: uma praia com passarela de 2 km, um píer construído pela primeira vez em 1888 e o casco de uma canhoneira colonial."
+  },
+  "desc": {
+   "en": "Margate and Woody Point share the southern shore of the Redcliffe Peninsula. Margate Beach runs for about 2 kilometres, with a timber boardwalk completed in 2002 and views across the bay to Moreton Island. Margate's Humpybong Provisional School opened in 1876, and both suburbs belonged to Redcliffe City until 2008.\n\nWoody Point, a headland also known as Ningeryoun, has a jetty first built in 1888 and rebuilt in 2008 for $9.6 million; it now runs 240 metres into the bay. At Picnic Point, the rusting hull of HMQS <em>Gayundah</em>, a colonial gunboat run aground in 1958 as a breakwater, is still visible.",
+   "pt": "Margate e Woody Point dividem a margem sul da península de Redcliffe. A Margate Beach se estende por cerca de 2 quilômetros, com passarela de madeira concluída em 2002 e vista para Moreton Island, do outro lado da baía. A Humpybong Provisional School, em Margate, abriu em 1876, e os dois bairros pertenceram à Redcliffe City até 2008.\n\nWoody Point, promontório também chamado de Ningeryoun, tem um píer construído pela primeira vez em 1888 e refeito em 2008 por 9,6 milhões de dólares australianos; hoje avança 240 metros baía adentro. Em Picnic Point, o casco enferrujado do HMQS <em>Gayundah</em>, canhoneira colonial encalhada em 1958 para servir de quebra-mar, continua visível."
+  },
+  "facts": [
+   {
+    "en": "Margate Beach: about 2 km of foreshore with a timber boardwalk completed in 2002.",
+    "pt": "Margate Beach: cerca de 2 km de orla com passarela de madeira concluída em 2002."
+   },
+   {
+    "en": "Woody Point Jetty built in 1888, rebuilt in 2008 for $9.6 million, 240 m long.",
+    "pt": "Woody Point Jetty construído em 1888, refeito em 2008 por 9,6 milhões de dólares australianos, com 240 m."
+   },
+   {
+    "en": "HMQS <em>Gayundah</em> was run aground in 1958 as a breakwater; the wreck is visible at Picnic Point.",
+    "pt": "O HMQS <em>Gayundah</em> foi encalhado em 1958 como quebra-mar; o casco é visível em Picnic Point."
+   },
+   {
+    "en": "The Woody Point headland is also known as Ningeryoun.",
+    "pt": "O promontório de Woody Point também é chamado de Ningeryoun."
+   },
+   {
+    "en": "Part of Redcliffe City until 2008.",
+    "pt": "Fez parte da Redcliffe City até 2008."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Open 24 hours (as of November 2026).",
+    "pt": "Aberto 24 horas (em novembro de 2026)."
+   },
+   "price": {
+    "en": "Free (as of November 2026).",
+    "pt": "Gratuito (em novembro de 2026)."
+   },
+   "access": {
+    "en": "Hornibrook Esplanade and Oxley Avenue; buses from Kippa-Ring station.",
+    "pt": "Hornibrook Esplanade e Oxley Avenue; ônibus a partir da estação Kippa-Ring."
+   }
+  },
+  "sources": [
+   {
+    "t": "Margate, Queensland — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Margate,_Queensland"
+   },
+   {
+    "t": "Woody Point, Queensland — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Woody_Point,_Queensland"
+   },
+   {
+    "t": "Woody Point Jetty, Redcliffe — Visit Moreton Bay Region",
+    "u": "https://web.archive.org/web/20250316013510/https://www.visitmoretonbayregion.com.au/natural-attractions/woody-point-jetty-redcliffe"
+   },
+   {
+    "t": "HMQS Gayundah, Redcliffe — Visit Moreton Bay Region",
+    "u": "https://web.archive.org/web/20250316014005/https://www.visitmoretonbayregion.com.au/natural-attractions/hmqs-gayundah-redcliffe"
+   },
+   {
+    "t": "Redcliffe district history: First Nations — City of Moreton Bay",
+    "u": "https://www.moretonbay.qld.gov.au/libraries/Discover/History-and-Heritage/Moreton-Bay-History/Redcliffe-District-History/First-Nations"
+   }
+  ],
+  "checked": "2026-11-30"
+ },
+ {
+  "slug": "bribie-island",
+  "section": "beaches",
+  "type": "island",
+  "name": {
+   "en": "Bribie Island",
+   "pt": "Bribie Island"
+  },
+  "suburb": "Bongaree / Woorim",
+  "region": "moreton-bay",
+  "lat": -26.965,
+  "lng": 153.125,
+  "tags": [
+   "swimming",
+   "surf",
+   "camping",
+   "national-park"
+  ],
+  "order": 8,
+  "summary": {
+   "en": "The northernmost of Moreton Bay's three big sand islands, linked to the mainland by a bridge since 1963, with surf on one side and a calm passage on the other.",
+   "pt": "A mais ao norte das três grandes ilhas de areia da Moreton Bay, ligada ao continente por uma ponte desde 1963, com ondas de um lado e um canal calmo do outro."
+  },
+  "desc": {
+   "en": "Bribie Island is the smallest and northernmost of the three large sand islands that shelter Moreton Bay, about 148 square kilometres, 34 kilometres long and up to 8 kilometres wide. Its Joondaburri name is Yarun. In 1799 Matthew Flinders had a skirmish with local people here, which gave Point Skirmish its name. Since 1963 a bridge from Sandstone Point has carried traffic onto the island, which is often described as the only Moreton Bay island you can drive to.\n\nThe island has two very different shores. Woorim, on the ocean side, is a surf beach; Bongaree faces the sheltered Pumicestone Passage, part of a marine park where wild dugongs, turtles and dolphins live. Much of the island is national park, established in 1994, with 63 campsites along Ocean Beach, four-wheel-drive access from Woorim by permit, and the ruins of Fort Bribie from the Second World War.\n\nMost of the island belongs to the City of Moreton Bay, with the northern tip in the Sunshine Coast Region. In 2022 a storm broke through the northern end, opening a new channel to the sea.",
+   "pt": "Bribie Island é a menor e mais ao norte das três grandes ilhas de areia que protegem a Moreton Bay, com cerca de 148 quilômetros quadrados, 34 quilômetros de comprimento e até 8 de largura. O nome joondaburri é Yarun. Em 1799 Matthew Flinders teve um confronto com moradores locais ali, o que deu nome à Point Skirmish. Desde 1963 uma ponte a partir de Sandstone Point leva o trânsito à ilha, frequentemente descrita como a única da Moreton Bay aonde se chega de carro.\n\nA ilha tem duas margens muito diferentes. Woorim, do lado do oceano, é praia de surfe; Bongaree fica de frente para o abrigado Pumicestone Passage, parte de um parque marinho onde vivem dugongos, tartarugas e golfinhos selvagens. Boa parte da ilha é parque nacional, criado em 1994, com 63 áreas de camping ao longo da Ocean Beach, acesso de 4x4 a partir de Woorim com permissão e as ruínas do Fort Bribie, da Segunda Guerra.\n\nA maior parte da ilha pertence ao município de Moreton Bay, e a ponta norte fica na Sunshine Coast Region. Em 2022 uma tempestade rompeu a extremidade norte, abrindo um novo canal para o mar."
+  },
+  "facts": [
+   {
+    "en": "About 148 km², 34 km long and up to 7–8 km wide.",
+    "pt": "Cerca de 148 km², 34 km de comprimento e até 7–8 km de largura."
+   },
+   {
+    "en": "Bribie Island Bridge from Sandstone Point opened in 1963; the island is often described as the only Moreton Bay island reachable by road.",
+    "pt": "A Bribie Island Bridge, a partir de Sandstone Point, foi aberta em 1963; a ilha é muitas vezes descrita como a única da Moreton Bay acessível por estrada."
+   },
+   {
+    "en": "Joondaburri name Yarun; Point Skirmish is named for Flinders' 1799 clash with local people.",
+    "pt": "Nome joondaburri Yarun; a Point Skirmish lembra o confronto de Flinders com moradores locais em 1799."
+   },
+   {
+    "en": "Bribie Island National Park established in 1994; its area is given as 49 to 55.8 km² depending on the source.",
+    "pt": "Bribie Island National Park criado em 1994; a área varia entre 49 e 55,8 km² conforme a fonte."
+   },
+   {
+    "en": "Ocean Beach has 63 campsites; 4WD access from Woorim by permit; Fort Bribie WWII ruins are heritage-listed (entry 601143).",
+    "pt": "A Ocean Beach tem 63 áreas de camping; acesso 4x4 a partir de Woorim com permissão; as ruínas do Fort Bribie, da Segunda Guerra, são tombadas (registro 601143)."
+   },
+   {
+    "en": "A 2022 storm breakthrough created a new channel at the northern end.",
+    "pt": "Uma ruptura causada por tempestade em 2022 abriu um novo canal na extremidade norte."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Always open (as of November 2026).",
+    "pt": "Sempre aberta (em novembro de 2026)."
+   },
+   "price": {
+    "en": "Free to visit; camping and vehicle permits are paid (as of November 2026).",
+    "pt": "Visita gratuita; camping e permissões para veículos são pagos (em novembro de 2026)."
+   },
+   "access": {
+    "en": "Bribie Island Road via Caboolture; bus from Caboolture station.",
+    "pt": "Bribie Island Road, via Caboolture; ônibus a partir da estação Caboolture."
+   },
+   "website": "https://parks.qld.gov.au/parks/bribie-island"
+  },
+  "bucket": {
+   "en": "Swim in the calm Pumicestone Passage at Bongaree, then cross the island to the surf at Woorim",
+   "pt": "Nadar no calmo Pumicestone Passage em Bongaree e depois atravessar a ilha até as ondas de Woorim"
+  },
+  "bucket_order": 8,
+  "sources": [
+   {
+    "t": "Bribie Island — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Bribie_Island"
+   },
+   {
+    "t": "Bribie Island National Park — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Bribie_Island_National_Park"
+   },
+   {
+    "t": "Fort Bribie, entry 601143 — Queensland Heritage Register",
+    "u": "https://environment.ehp.qld.gov.au/heritage-register/detail/?id=601143"
+   },
+   {
+    "t": "Bribie Island changes could create new Caloundra bar — ABC News",
+    "u": "https://www.abc.net.au/news/2022-01-27/bribie-island-changes-could-create-new-caloundra-bar/100777038"
+   },
+   {
+    "t": "Bribie Island bridge opening (1963) — Trove, National Library of Australia",
+    "u": "http://nla.gov.au/nla.news-article104284733"
+   }
+  ],
+  "checked": "2026-11-30"
+ },
+ {
+  "slug": "wellington-point",
+  "section": "beaches",
+  "type": "beach",
+  "name": {
+   "en": "Wellington Point and King Island",
+   "pt": "Wellington Point e King Island"
+  },
+  "suburb": "Wellington Point",
+  "region": "redlands",
+  "lat": -27.46968,
+  "lng": 153.23755,
+  "tags": [
+   "free",
+   "bayside",
+   "tidal-walk",
+   "family"
+  ],
+  "order": 6,
+  "summary": {
+   "en": "A headland reserve on the Redlands coast where a sandbar appears at low tide, letting you walk across the bay to King Island.",
+   "pt": "Reserva num promontório do litoral de Redlands onde, na maré baixa, surge uma faixa de areia que permite atravessar a baía a pé até King Island."
+  },
+  "desc": {
+   "en": "Wellington Point is a narrow headland pushing into Moreton Bay about 25 kilometres east of Brisbane. Surveyors Dixon and Warner named it in 1842 after the Duke of Wellington, and the tip was set aside as a public reserve in April 1888. The jetty, completed in 1937, is managed by Redland City Council.\n\nThe best-known outing here is the walk to King Island. At low tide a sandbar emerges from the end of the point, and you can stroll across the seabed to the small island; when the tide turns, the bar floods quickly, so the timing matters. Back on the mainland, Whepstead Manor, built in 1889 and heritage-listed, stands nearby.",
+   "pt": "Wellington Point é um promontório estreito que avança sobre a Moreton Bay, a cerca de 25 quilômetros a leste de Brisbane. Os agrimensores Dixon e Warner o batizaram em 1842 em homenagem ao duque de Wellington, e a ponta foi reservada como área pública em abril de 1888. O píer, concluído em 1937, é administrado pela prefeitura de Redland.\n\nO passeio mais conhecido é a caminhada até King Island. Na maré baixa surge uma faixa de areia na ponta do promontório, e dá para atravessar o fundo do mar a pé até a pequena ilha; quando a maré vira, a faixa alaga depressa, então o horário faz diferença. De volta ao continente, a Whepstead Manor, de 1889 e tombada, fica ali perto."
+  },
+  "facts": [
+   {
+    "en": "Headland reserve set aside in April 1888; jetty completed in 1937, managed by Redland City Council.",
+    "pt": "Reserva do promontório criada em abril de 1888; píer concluído em 1937, administrado pela prefeitura de Redland."
+   },
+   {
+    "en": "A sandbar walk to King Island emerges at low tide.",
+    "pt": "Uma faixa de areia até King Island aparece na maré baixa."
+   },
+   {
+    "en": "Named in 1842 by surveyors Dixon and Warner after the Duke of Wellington.",
+    "pt": "Batizado em 1842 pelos agrimensores Dixon e Warner em homenagem ao duque de Wellington."
+   },
+   {
+    "en": "Whepstead Manor (1889) nearby is on the Queensland Heritage Register (entry 600776).",
+    "pt": "A Whepstead Manor (1889), ali perto, está no Queensland Heritage Register (registro 600776)."
+   },
+   {
+    "en": "About 25 km east of Brisbane.",
+    "pt": "Cerca de 25 km a leste de Brisbane."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Open 24 hours; check tide tables before crossing to King Island, as the sandbar floods quickly (as of November 2026).",
+    "pt": "Aberto 24 horas; confira a tábua de marés antes de ir a King Island, porque a faixa de areia alaga depressa (em novembro de 2026)."
+   },
+   "price": {
+    "en": "Free (as of November 2026).",
+    "pt": "Gratuito (em novembro de 2026)."
+   },
+   "access": {
+    "en": "Main Road, Wellington Point; Wellington Point station is about 2 km away.",
+    "pt": "Main Road, Wellington Point; a estação Wellington Point fica a cerca de 2 km."
+   },
+   "website": "https://visit.brisbane.qld.au/things-to-do/redlands-coast/natural-attractions/king-island-walk-c961"
+  },
+  "bucket": {
+   "en": "Walk across the sandbar to King Island at low tide",
+   "pt": "Atravessar a pé a faixa de areia até King Island na maré baixa"
+  },
+  "bucket_order": 6,
+  "sources": [
+   {
+    "t": "Wellington Point, Queensland — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Wellington_Point,_Queensland"
+   },
+   {
+    "t": "King Island walk — Visit Brisbane",
+    "u": "https://visit.brisbane.qld.au/things-to-do/redlands-coast/natural-attractions/king-island-walk-c961"
+   },
+   {
+    "t": "Wellington Point timeline (archived) — Redland City Council",
+    "u": "https://web.archive.org/web/20110302071152/http://www.redland.qld.gov.au/AboutRedlands/History/OurSuburbs/Pages/Wellington-Point-timeline.aspx"
+   },
+   {
+    "t": "Whepstead, entry 600776 — Queensland Heritage Register",
+    "u": "https://environment.ehp.qld.gov.au/heritage-register/detail/?id=600776"
+   }
+  ],
+  "checked": "2026-11-30"
+ },
+ {
+  "slug": "cleveland-raby-bay",
+  "section": "beaches",
+  "type": "beach",
+  "name": {
+   "en": "Cleveland, Raby Bay and Cleveland Point",
+   "pt": "Cleveland, Raby Bay e Cleveland Point"
+  },
+  "suburb": "Cleveland",
+  "region": "redlands",
+  "lat": -27.5122,
+  "lng": 153.2749,
+  "tags": [
+   "free",
+   "bayside",
+   "heritage",
+   "ferries"
+  ],
+  "summary": {
+   "en": "The Redlands' administrative centre and ferry gateway to North Stradbroke Island, with a heritage lighthouse point and the Raby Bay canal foreshore.",
+   "pt": "O centro administrativo de Redlands e porta de saída dos ferries para North Stradbroke Island, com um promontório de farol tombado e a orla dos canais de Raby Bay."
+  },
+  "desc": {
+   "en": "Cleveland was proclaimed a township on 13 December 1850. Cleveland Point was for a time a candidate to become the colony's main port, until Governor George Gipps, inspecting it in 1842, famously sank into the mudflats and the idea lapsed. The point keeps two heritage-listed landmarks: the Cleveland Point Light, first built in 1864 and replaced in 1969, and the Grand View Hotel, built in 1852.\n\nWest of the point, Raby Bay is a canal estate approved in 1979, begun in 1983 and opened in stages from 23 November 1984, with a foreshore park and harbour restaurants. Cleveland, with about 15,850 residents in 2021, is the seat of Redland City.\n\nToondah Harbour is the terminal for ferries to North Stradbroke Island. A $1.3 billion marina and housing plan by Walker Corporation, which would have covered about 58.7 hectares of Ramsar-listed wetland, was withdrawn in April 2024 after the federal environment minister signalled she would refuse it, and the council ended its partnership on the project on 24 April 2026.",
+   "pt": "Cleveland foi proclamada vila em 13 de dezembro de 1850. A Cleveland Point chegou a ser candidata a principal porto da colônia, até que o governador George Gipps, ao inspecioná-la em 1842, afundou nas planícies de lama, episódio que ficou famoso, e a ideia morreu. A ponta guarda dois marcos tombados: o farol Cleveland Point Light, construído em 1864 e substituído em 1969, e o Grand View Hotel, de 1852.\n\nA oeste da ponta, Raby Bay é um condomínio de canais aprovado em 1979, iniciado em 1983 e aberto em etapas a partir de 23 de novembro de 1984, com um parque na orla e restaurantes à beira do porto. Cleveland, com cerca de 15.850 moradores em 2021, é a sede de Redland City.\n\nToondah Harbour é o terminal dos ferries para North Stradbroke Island. Um projeto de marina e moradias de 1,3 bilhão de dólares australianos da Walker Corporation, que ocuparia cerca de 58,7 hectares de área úmida protegida pela Convenção de Ramsar, foi retirado em abril de 2024 depois que a ministra federal do Meio Ambiente sinalizou que o rejeitaria, e a prefeitura encerrou sua parceria no projeto em 24 de abril de 2026."
+  },
+  "facts": [
+   {
+    "en": "Cleveland township proclaimed on 13 December 1850.",
+    "pt": "Cleveland proclamada vila em 13 de dezembro de 1850."
+   },
+   {
+    "en": "Cleveland Point was considered for the colony's main port until Governor Gipps sank into the mudflats in 1842.",
+    "pt": "A Cleveland Point foi cogitada como porto principal da colônia até o governador Gipps afundar na lama em 1842."
+   },
+   {
+    "en": "Cleveland Point Light (1864, replaced 1969) and the Grand View Hotel (1852) are heritage-listed.",
+    "pt": "O Cleveland Point Light (1864, substituído em 1969) e o Grand View Hotel (1852) são tombados."
+   },
+   {
+    "en": "Raby Bay canal estate approved in 1979; first stage opened on 23 November 1984.",
+    "pt": "Condomínio de canais de Raby Bay aprovado em 1979; primeira etapa aberta em 23 de novembro de 1984."
+   },
+   {
+    "en": "Toondah Harbour marina plan withdrawn in April 2024; the council ended its partnership on 24 April 2026.",
+    "pt": "O projeto de marina em Toondah Harbour foi retirado em abril de 2024; a prefeitura encerrou a parceria em 24 de abril de 2026."
+   },
+   {
+    "en": "Redland City's administrative centre, about 15,850 people (2021).",
+    "pt": "Centro administrativo de Redland City, cerca de 15.850 habitantes (2021)."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Foreshore open 24 hours (as of November 2026).",
+    "pt": "Orla aberta 24 horas (em novembro de 2026)."
+   },
+   "price": {
+    "en": "Free (as of November 2026).",
+    "pt": "Gratuito (em novembro de 2026)."
+   },
+   "access": {
+    "en": "Cleveland station (end of the Cleveland line); ferries to North Stradbroke Island from Toondah Harbour.",
+    "pt": "Estação Cleveland (fim da linha Cleveland); ferries para North Stradbroke Island em Toondah Harbour."
+   },
+   "website": "https://www.redland.qld.gov.au"
+  },
+  "sources": [
+   {
+    "t": "Cleveland, Queensland — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Cleveland,_Queensland"
+   },
+   {
+    "t": "Raby Bay, Queensland — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Raby_Bay,_Queensland"
+   },
+   {
+    "t": "Cleveland timeline — Redland City Council",
+    "u": "https://www.redland.qld.gov.au/download/downloads/id/900/cleveland_timeline.pdf"
+   },
+   {
+    "t": "Statement on Toondah Harbour — Minister for the Environment and Water",
+    "u": "https://minister.dcceew.gov.au/plibersek/media-releases/statement-toondah-harbour"
+   },
+   {
+    "t": "Toondah Harbour is saved — BirdLife Australia",
+    "u": "https://birdlife.org.au/news/toondah-harbour-is-saved/"
+   },
+   {
+    "t": "Toondah Harbour PDA — Redland City Council",
+    "u": "https://www.redland.qld.gov.au/Business-and-investment/Priority-Development-Areas/Toondah-Harbour-PDA"
+   }
+  ],
+  "checked": "2026-11-30"
+ },
+ {
+  "slug": "victoria-point",
+  "section": "beaches",
+  "type": "beach",
+  "name": {
+   "en": "Victoria Point and Thompson's Beach",
+   "pt": "Victoria Point e Thompson's Beach"
+  },
+  "suburb": "Victoria Point",
+  "region": "redlands",
+  "lat": -27.5891,
+  "lng": 153.2888,
+  "tags": [
+   "free",
+   "family",
+   "bayside",
+   "ferries"
+  ],
+  "summary": {
+   "en": "A bayside suburb on the southern Redlands coast with a very shallow, child-friendly beach and the jetty for the short ferry to Coochiemudlo Island.",
+   "pt": "Bairro à beira da baía no sul de Redlands, com uma praia muito rasa boa para crianças e o píer do ferry curto para Coochiemudlo Island."
+  },
+  "desc": {
+   "en": "Victoria Point lies on the southern Redlands coast, about 37 kilometres south-east of the CBD, with about 15,140 residents in 2021. Thompson's Beach is small and very shallow, which makes it a gentle place for young children to paddle.\n\nThe suburb is best known as a departure point: a passenger ferry runs from the Victoria Point jetty to Coochiemudlo Island, a few minutes across the water. There are also two boat ramps and a Volunteer Marine Rescue base.",
+   "pt": "Victoria Point fica no litoral sul de Redlands, a cerca de 37 quilômetros a sudeste do centro, com uns 15.140 moradores em 2021. A Thompson's Beach é pequena e muito rasa, um lugar tranquilo para crianças pequenas brincarem na água.\n\nO bairro é mais conhecido como ponto de partida: um ferry de passageiros sai do píer de Victoria Point para Coochiemudlo Island, a poucos minutos de travessia. Há também duas rampas para barcos e uma base do Volunteer Marine Rescue."
+  },
+  "facts": [
+   {
+    "en": "Thompson's Beach is small, very shallow and child-friendly.",
+    "pt": "A Thompson's Beach é pequena, muito rasa e boa para crianças."
+   },
+   {
+    "en": "Passenger ferry to Coochiemudlo Island from the Victoria Point jetty.",
+    "pt": "Ferry de passageiros para Coochiemudlo Island a partir do píer de Victoria Point."
+   },
+   {
+    "en": "Two boat ramps and a Volunteer Marine Rescue base.",
+    "pt": "Duas rampas para barcos e uma base do Volunteer Marine Rescue."
+   },
+   {
+    "en": "About 37 km south-east of the CBD; 15,140 residents (2021).",
+    "pt": "Cerca de 37 km a sudeste do centro; 15.140 moradores (2021)."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Open 24 hours (as of November 2026).",
+    "pt": "Aberto 24 horas (em novembro de 2026)."
+   },
+   "price": {
+    "en": "Free; the Coochiemudlo ferry is paid (as of November 2026).",
+    "pt": "Gratuito; o ferry para Coochiemudlo é pago (em novembro de 2026)."
+   },
+   "access": {
+    "en": "Colburn Avenue and Masters Avenue; local buses.",
+    "pt": "Colburn Avenue e Masters Avenue; ônibus locais."
+   }
+  },
+  "sources": [
+   {
+    "t": "Victoria Point, Queensland — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Victoria_Point,_Queensland"
+   },
+   {
+    "t": "Ferry schedule — Amity Trader",
+    "u": "https://web.archive.org/web/20251209202156/https://amitytrader.com/schedule-ferry/"
+   }
+  ],
+  "checked": "2026-11-30"
+ },
+ {
+  "slug": "coochiemudlo-island",
+  "section": "beaches",
+  "type": "island",
+  "name": {
+   "en": "Coochiemudlo Island",
+   "pt": "Coochiemudlo Island"
+  },
+  "suburb": "Coochiemudlo Island",
+  "region": "redlands",
+  "lat": -27.5725,
+  "lng": 153.3302,
+  "tags": [
+   "swimming",
+   "walking",
+   "history",
+   "ferries"
+  ],
+  "summary": {
+   "en": "A small island of beaches and wetland 2 km off Victoria Point, about eight minutes by ferry, where Matthew Flinders landed in 1799.",
+   "pt": "Pequena ilha de praias e áreas úmidas a 2 km de Victoria Point, a uns oito minutos de ferry, onde Matthew Flinders desembarcou em 1799."
+  },
+  "desc": {
+   "en": "Coochiemudlo Island, 'Coochie' to locals, covers just 4.1 square kilometres and lies about 2 kilometres off Victoria Point. Its name is drawn from Yuggera words for red and stone. About 850 people lived there at the 2021 census.\n\nMatthew Flinders came ashore on 19 July 1799, and every year, on the Sunday nearest that date, Flinders Day marks it with a re-enactment of the landing on Norfolk Beach. The island's beaches run around its south, east and north sides, and a walk through the Melaleuca Wetlands reserve leads into the interior.\n\nGetting there is part of the appeal: a passenger ferry crosses from Victoria Point in about eight minutes.",
+   "pt": "Coochiemudlo Island, 'Coochie' para os moradores, tem só 4,1 quilômetros quadrados e fica a cerca de 2 quilômetros de Victoria Point. O nome vem de palavras yuggera para vermelho e pedra. Cerca de 850 pessoas moravam ali no censo de 2021.\n\nMatthew Flinders desembarcou em 19 de julho de 1799, e todo ano, no domingo mais próximo dessa data, o Flinders Day relembra o fato com uma encenação do desembarque na Norfolk Beach. As praias da ilha contornam os lados sul, leste e norte, e uma trilha pela reserva Melaleuca Wetlands leva ao interior.\n\nChegar lá já faz parte do passeio: um ferry de passageiros cruza a partir de Victoria Point em cerca de oito minutos."
+  },
+  "facts": [
+   {
+    "en": "4.1 km² island about 2 km off Victoria Point.",
+    "pt": "Ilha de 4,1 km² a cerca de 2 km de Victoria Point."
+   },
+   {
+    "en": "Matthew Flinders landed on 19 July 1799; Flinders Day re-enacts the landing on Norfolk Beach on the Sunday nearest that date.",
+    "pt": "Matthew Flinders desembarcou em 19 de julho de 1799; o Flinders Day encena o desembarque na Norfolk Beach no domingo mais próximo dessa data."
+   },
+   {
+    "en": "Name from Yuggera words for red and stone.",
+    "pt": "Nome vindo de palavras yuggera para vermelho e pedra."
+   },
+   {
+    "en": "Beaches on the south, east and north sides; Melaleuca Wetlands reserve walk.",
+    "pt": "Praias nos lados sul, leste e norte; trilha na reserva Melaleuca Wetlands."
+   },
+   {
+    "en": "About 850 residents (2021 census).",
+    "pt": "Cerca de 850 moradores (censo de 2021)."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Passenger ferry about every half hour, roughly 5am to 11pm; crossing about 8 minutes (as of November 2026).",
+    "pt": "Ferry de passageiros mais ou menos a cada meia hora, das 5h às 23h aproximadamente; travessia de cerca de 8 minutos (em novembro de 2026)."
+   },
+   "price": {
+    "en": "Ferry fare applies; the island itself is free (as of November 2026).",
+    "pt": "O ferry é pago; a ilha em si é gratuita (em novembro de 2026)."
+   },
+   "access": {
+    "en": "Amity Trader passenger ferry from the Victoria Point jetty.",
+    "pt": "Ferry de passageiros Amity Trader a partir do píer de Victoria Point."
+   },
+   "website": "https://www.redland.qld.gov.au/info/20125/our_suburbs_and_islands/161/coochiemudlo_island"
+  },
+  "sources": [
+   {
+    "t": "Coochiemudlo Island — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Coochiemudlo_Island"
+   },
+   {
+    "t": "Coochiemudlo Island Flinders Day markets and re-enactment — Visit Brisbane",
+    "u": "https://visit.brisbane.qld.au/whats-on/redlands-coast/eat-and-drink-events/coochiemudlo-island-flinders-day-markets-and-reenactment-of-flinders-landing-b2f4"
+   },
+   {
+    "t": "Flinders beach landing re-enactment on Coochie — Redland City Bulletin",
+    "u": "https://www.redlandcitybulletin.com.au/story/6276493/flinders-beach-landing-re-enactment-on-coochie/"
+   },
+   {
+    "t": "Coochiemudlo Island 2021 Census QuickStats — Australian Bureau of Statistics",
+    "u": "https://www.abs.gov.au/census/find-census-data/quickstats/2021/SAL30670"
+   }
+  ],
+  "checked": "2026-11-30"
+ },
+ {
+  "slug": "north-stradbroke-island",
+  "section": "beaches",
+  "type": "island",
+  "name": {
+   "en": "North Stradbroke Island / Minjerribah",
+   "pt": "North Stradbroke Island / Minjerribah"
+  },
+  "suburb": "Dunwich / Point Lookout",
+  "region": "redlands",
+  "lat": -27.583,
+  "lng": 153.467,
+  "tags": [
+   "surf",
+   "swimming",
+   "whales",
+   "first-nations",
+   "national-park"
+  ],
+  "order": 2,
+  "summary": {
+   "en": "Quandamooka country and a large sand island off Cleveland, with surf beaches, freshwater lakes and humpback whales passing Point Lookout in winter and spring.",
+   "pt": "Território quandamooka e grande ilha de areia ao largo de Cleveland, com praias de surfe, lagos de água doce e baleias-jubarte passando por Point Lookout no inverno e na primavera."
+  },
+  "desc": {
+   "en": "North Stradbroke Island, Minjerribah to its Traditional Owners, covers about 275 square kilometres and is often called the world's second-largest sand island. It is Quandamooka country: native title was recognised in July 2011 after a claim that ran for 16 years, and the Naree Budjong Djara National Park, declared on 27 March 2011, is jointly managed with the Quandamooka people. Decades of sand mining have wound down, with the Enterprise mine closing in 2019 and the Vance mine's lease ending in 2025.\n\nFerries from Toondah Harbour in Cleveland cross to Dunwich, home to a museum and a University of Queensland research station; Amity Point is a small fishing village on the north-west tip. On the ocean side, Main Beach runs for about 32 kilometres and is open to four-wheel drives by permit. Inland lie freshwater lakes: Brown Lake, stained the colour of tea, and Blue Lake (Karboora), a spring-fed lake inside the national park.\n\nPoint Lookout, on the north-eastern headland, is Queensland's most easterly point, named by James Cook on 17 May 1770. The 1.2-kilometre North Gorge Walk follows the cliffs there, and from roughly June to November humpback whales can be seen passing offshore on their migration. Below the headland, Cylinder Beach is the sheltered swimming beach.",
+   "pt": "North Stradbroke Island, Minjerribah para seus donos tradicionais, tem cerca de 275 quilômetros quadrados e costuma ser chamada de segunda maior ilha de areia do mundo. É território quandamooka: o título nativo foi reconhecido em julho de 2011, depois de uma reivindicação que durou 16 anos, e o Naree Budjong Djara National Park, criado em 27 de março de 2011, é administrado em conjunto com o povo quandamooka. Décadas de mineração de areia chegaram ao fim, com o fechamento da mina Enterprise em 2019 e o fim da concessão da mina Vance em 2025.\n\nFerries saem de Toondah Harbour, em Cleveland, para Dunwich, que tem um museu e uma estação de pesquisa da University of Queensland; Amity Point é um pequeno vilarejo de pescadores na ponta noroeste. Do lado do oceano, a Main Beach se estende por cerca de 32 quilômetros e é aberta a veículos 4x4 com permissão. No interior ficam lagos de água doce: o Brown Lake, cor de chá, e o Blue Lake (Karboora), alimentado por nascente, dentro do parque nacional.\n\nPoint Lookout, no promontório nordeste, é o ponto mais a leste de Queensland, batizado por James Cook em 17 de maio de 1770. A North Gorge Walk, de 1,2 quilômetro, segue as falésias ali, e mais ou menos de junho a novembro dá para ver baleias-jubarte passando ao largo em migração. Abaixo do promontório, a Cylinder Beach é a praia abrigada para nadar."
+  },
+  "facts": [
+   {
+    "en": "About 275.2 km²; often described as the world's second-largest sand island.",
+    "pt": "Cerca de 275,2 km²; costuma ser descrita como a segunda maior ilha de areia do mundo."
+   },
+   {
+    "en": "Quandamooka native title recognised in July 2011 after a 16-year claim.",
+    "pt": "Título nativo quandamooka reconhecido em julho de 2011, após uma reivindicação de 16 anos."
+   },
+   {
+    "en": "Naree Budjong Djara National Park declared on 27 March 2011 and jointly managed with the Quandamooka people.",
+    "pt": "Naree Budjong Djara National Park criado em 27 de março de 2011 e administrado em conjunto com o povo quandamooka."
+   },
+   {
+    "en": "Sand mining ended: the Enterprise mine closed in 2019 and the Vance lease ended in 2025.",
+    "pt": "A mineração de areia acabou: a mina Enterprise fechou em 2019 e a concessão Vance terminou em 2025."
+   },
+   {
+    "en": "Point Lookout is Queensland's most easterly point, named by Cook on 17 May 1770; lighthouse built in 1932.",
+    "pt": "Point Lookout é o ponto mais a leste de Queensland, batizado por Cook em 17 de maio de 1770; farol de 1932."
+   },
+   {
+    "en": "North Gorge Walk: a 1.2 km loop by most accounts (one trail guide gives 1.5 km).",
+    "pt": "North Gorge Walk: circuito de 1,2 km na maioria das fontes (um guia de trilhas indica 1,5 km)."
+   },
+   {
+    "en": "Main Beach is about 32 km of surf beach, open to 4WD by permit.",
+    "pt": "A Main Beach tem cerca de 32 km de praia de surfe, aberta a 4x4 com permissão."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Always open; humpback whales pass roughly June to November (as of November 2026).",
+    "pt": "Sempre aberta; as jubartes passam mais ou menos de junho a novembro (em novembro de 2026)."
+   },
+   "price": {
+    "en": "Ferry fares; 4WD and camping permits are paid (as of November 2026).",
+    "pt": "Ferries pagos; permissões de 4x4 e camping são pagas (em novembro de 2026)."
+   },
+   "access": {
+    "en": "Vehicle and passenger ferries from Toondah Harbour, Cleveland, to Dunwich; Cleveland station.",
+    "pt": "Ferries de veículos e passageiros de Toondah Harbour, em Cleveland, para Dunwich; estação Cleveland."
+   },
+   "website": "https://parks.qld.gov.au/parks/naree-budjong-djara"
+  },
+  "bucket": {
+   "en": "Walk the North Gorge at Point Lookout and watch for passing humpbacks",
+   "pt": "Fazer a North Gorge Walk em Point Lookout e procurar jubartes passando ao largo"
+  },
+  "bucket_order": 2,
+  "sources": [
+   {
+    "t": "North Stradbroke Island — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/North_Stradbroke_Island"
+   },
+   {
+    "t": "Point Lookout, Queensland — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Point_Lookout,_Queensland"
+   },
+   {
+    "t": "Guide to North Stradbroke Island — Tourism Australia",
+    "u": "https://australia.com/en/places/brisbane-and-surrounds/guide-to-north-stradbroke-island.html"
+   },
+   {
+    "t": "North Gorge Walk, Point Lookout — Queensland.com",
+    "u": "https://www.queensland.com/au/en/journey/north-gorge-walk-point-lookout"
+   },
+   {
+    "t": "Naree Budjong Djara National Park — Queensland Parks and Wildlife Service",
+    "u": "https://web.archive.org/web/20170414174501/https://www.nprsr.qld.gov.au/parks/naree-budjong-djara/"
+   },
+   {
+    "t": "Native title dispute: court extends Queensland mining lease — The Guardian",
+    "u": "https://www.theguardian.com/world/2014/jun/06/native-title-dispute-court-queensland-mining-lease-extended"
+   }
+  ],
+  "checked": "2026-11-30",
+  "photo": "View of Main Beach from Point Lookout (North Stradbroke Island).JPG"
+ },
+ {
+  "slug": "cylinder-beach",
+  "section": "beaches",
+  "type": "beach",
+  "name": {
+   "en": "Cylinder Beach",
+   "pt": "Cylinder Beach"
+  },
+  "suburb": "Point Lookout",
+  "region": "redlands",
+  "lat": -27.42539,
+  "lng": 153.53239,
+  "tags": [
+   "free",
+   "swimming",
+   "surf",
+   "camping",
+   "family"
+  ],
+  "summary": {
+   "en": "Straddie's sheltered family beach below Point Lookout, patrolled in season, with smaller waves than Main Beach and a campground behind the dunes.",
+   "pt": "A praia abrigada e familiar de Straddie, abaixo de Point Lookout, vigiada na temporada, com ondas menores que a Main Beach e um camping atrás das dunas."
+  },
+  "desc": {
+   "en": "Cylinder Beach curves along the north coast of North Stradbroke Island just below Point Lookout. It is sheltered from the larger ocean swell that hits Main Beach, so the water is calmer, and it is patrolled by lifesavers in season. A camping area sits behind the dunes.\n\nThe headland above has a long history. Matthew Flinders came ashore here for water in 1803, helped by Aboriginal people, and on 15 May 1994 a memorial to the AHS <em>Centaur</em>, the Second World War hospital ship, was unveiled on the point.",
+   "pt": "A Cylinder Beach se curva pela costa norte de North Stradbroke Island, logo abaixo de Point Lookout. Fica protegida das ondulações maiores que batem na Main Beach, então a água é mais calma, e tem guarda-vidas na temporada. Uma área de camping fica atrás das dunas.\n\nO promontório acima tem história longa. Matthew Flinders desembarcou ali em 1803 para buscar água, com a ajuda de aborígenes, e em 15 de maio de 1994 foi inaugurado na ponta um memorial ao AHS <em>Centaur</em>, navio-hospital da Segunda Guerra."
+  },
+  "facts": [
+   {
+    "en": "Sheltered beach with a smaller swell than Main Beach.",
+    "pt": "Praia abrigada, com ondulação menor que a Main Beach."
+   },
+   {
+    "en": "Patrolled in season.",
+    "pt": "Vigiada na temporada."
+   },
+   {
+    "en": "Camping area behind the dunes.",
+    "pt": "Área de camping atrás das dunas."
+   },
+   {
+    "en": "Matthew Flinders came ashore here for water in 1803 with Aboriginal help.",
+    "pt": "Matthew Flinders desembarcou aqui em 1803 para buscar água, com ajuda de aborígenes."
+   },
+   {
+    "en": "AHS <em>Centaur</em> memorial unveiled on the headland on 15 May 1994.",
+    "pt": "Memorial ao AHS <em>Centaur</em> inaugurado no promontório em 15 de maio de 1994."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Always open; lifesaver patrols in season only (as of November 2026).",
+    "pt": "Sempre aberta; guarda-vidas só na temporada (em novembro de 2026)."
+   },
+   "price": {
+    "en": "Free; camping is paid (as of November 2026).",
+    "pt": "Gratuita; o camping é pago (em novembro de 2026)."
+   },
+   "access": {
+    "en": "East Coast Road, Point Lookout; island buses from the Dunwich ferry terminal.",
+    "pt": "East Coast Road, Point Lookout; ônibus da ilha a partir do terminal de ferry de Dunwich."
+   },
+   "website": "https://www.sealink.com.au/north-stradbroke-island/things-to-do/best-beaches-north-stradbroke-island/"
+  },
+  "sources": [
+   {
+    "t": "Point Lookout, Queensland — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Point_Lookout,_Queensland"
+   },
+   {
+    "t": "North Stradbroke Island — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/North_Stradbroke_Island"
+   },
+   {
+    "t": "Best beaches on North Stradbroke Island — SeaLink",
+    "u": "https://www.sealink.com.au/north-stradbroke-island/things-to-do/best-beaches-north-stradbroke-island/"
+   },
+   {
+    "t": "A.H.S. Centaur memorial — Monument Australia",
+    "u": "https://www.monumentaustralia.org/themes/conflict/ww2/display/92271-a.h.s.-centaur-memorial"
+   }
+  ],
+  "checked": "2026-11-30"
+ },
+ {
+  "slug": "brown-lake-bummiera",
+  "section": "beaches",
+  "type": "lagoon",
+  "name": {
+   "en": "Brown Lake / Bummiera",
+   "pt": "Brown Lake / Bummiera"
+  },
+  "suburb": "Dunwich",
+  "region": "redlands",
+  "lat": -27.48972,
+  "lng": 153.43227,
+  "tags": [
+   "free",
+   "swimming",
+   "freshwater"
+  ],
+  "summary": {
+   "en": "A perched freshwater lake near Dunwich on North Stradbroke Island, its water stained tea-brown by paperbark and tea-tree tannins.",
+   "pt": "Lago suspenso de água doce perto de Dunwich, em North Stradbroke Island, com a água tingida cor de chá pelos taninos das melaleucas."
+  },
+  "desc": {
+   "en": "Brown Lake, Bummiera, is a perched lake: a layer of leaves and organic matter on its bed holds the water above the island's water table. Tannins from the paperbarks and tea-trees around it stain the water a deep tea-brown.\n\nIt lies a short drive or about a 20-minute bike ride from Dunwich, so it is easy to reach straight off the ferry. Swimming is allowed; dogs are not.",
+   "pt": "O Brown Lake, Bummiera, é um lago suspenso: uma camada de folhas e matéria orgânica no fundo segura a água acima do lençol freático da ilha. Os taninos das melaleucas em volta tingem a água de um marrom-chá intenso.\n\nFica a uma curta viagem de carro ou a uns 20 minutos de bicicleta de Dunwich, então dá para ir direto do ferry. Nadar é permitido; cães, não."
+  },
+  "facts": [
+   {
+    "en": "A perched freshwater lake held above the water table by a layer of leaves and organic matter.",
+    "pt": "Lago suspenso de água doce, sustentado acima do lençol freático por uma camada de folhas e matéria orgânica."
+   },
+   {
+    "en": "Water stained brown by paperbark and tea-tree tannins.",
+    "pt": "Água tingida de marrom pelos taninos das melaleucas."
+   },
+   {
+    "en": "A short drive or about a 20-minute cycle from Dunwich.",
+    "pt": "A uma curta viagem de carro ou cerca de 20 minutos de bicicleta de Dunwich."
+   },
+   {
+    "en": "Swimming allowed; dogs not permitted.",
+    "pt": "Natação permitida; cães proibidos."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Daylight hours (as of November 2026).",
+    "pt": "Durante o dia (em novembro de 2026)."
+   },
+   "price": {
+    "en": "Free (as of November 2026).",
+    "pt": "Gratuito (em novembro de 2026)."
+   },
+   "access": {
+    "en": "Off Alfred Martin Way, near Dunwich.",
+    "pt": "Pela Alfred Martin Way, perto de Dunwich."
+   },
+   "website": "https://www.queensland.com/au/en/things-to-do/attractions/p-5bbec87febfecbfd4032c16f-brown-lake-bummiera"
+  },
+  "sources": [
+   {
+    "t": "Brown Lake (Bummiera) — Queensland.com",
+    "u": "https://www.queensland.com/au/en/things-to-do/attractions/p-5bbec87febfecbfd4032c16f-brown-lake-bummiera"
+   },
+   {
+    "t": "North Stradbroke Island — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/North_Stradbroke_Island"
+   },
+   {
+    "t": "Brown Lake, Stradbroke Island — Aquarius Traveller",
+    "u": "https://aquariustraveller.com/brown-lake-stradbroke-island/"
+   }
+  ],
+  "checked": "2026-11-30"
+ },
+ {
+  "slug": "moreton-island",
+  "section": "beaches",
+  "type": "island",
+  "name": {
+   "en": "Moreton Island / Mulgumpin",
+   "pt": "Moreton Island / Mulgumpin"
+  },
+  "suburb": "Moreton Island",
+  "region": "brisbane",
+  "lat": -27.167,
+  "lng": 153.4,
+  "tags": [
+   "snorkelling",
+   "camping",
+   "4wd",
+   "national-park",
+   "first-nations"
+  ],
+  "order": 3,
+  "summary": {
+   "en": "A sand island that is almost all national park, with high dunes, freshwater lakes, Queensland's oldest lighthouse and wrecks to snorkel over.",
+   "pt": "Ilha de areia quase toda parque nacional, com dunas altas, lagos de água doce, o farol mais antigo de Queensland e naufrágios para snorkel."
+  },
+  "desc": {
+   "en": "Moreton Island lies across the bay from the mouth of the Brisbane River and falls within the City of Brisbane. It covers about 186 square kilometres; sources put its length at between 37 and 44 kilometres. It is Ngugi country, known to the Quandamooka people as Mulgumpin, and in 2021 land on the island was returned to Quandamooka ownership. About 98 per cent of it is national park, first declared in 1966 and now called Gheebulum Kunungai (Moreton Island) National Park.\n\nThe island is built of sand. Mount Tempest, at 280 metres, is reputed to be the highest stabilised coastal sand dune in the world, and bare dune fields such as The Desert and the Big Sandhills are used for sand tobogganing. Blue Lagoon, on the east side, is the largest of the lakes, and the Champagne Pools sit near Cape Moreton, where the Cape Moreton Light was first lit in February 1857: Queensland's oldest lighthouse and its only stone one, built with prison labour.\n\nOff the west coast, the Tangalooma Wrecks are 15 vessels scuttled between the 1960s and 1980s to shelter small boats, now a snorkelling site with more than 200 fish species. Visitor guides describe an island with no sealed roads; vehicles cross on the MICAT barge from the Port of Brisbane at Lytton, and a catamaran runs from Holt Street Wharf at Pinkenba in about 75 minutes. The small settlements of Bulwer, Cowan Cowan and Kooringal sit along the shore.",
+   "pt": "Moreton Island fica do outro lado da baía, em frente à foz do Brisbane River, e pertence ao município de Brisbane. Tem cerca de 186 quilômetros quadrados; as fontes dão de 37 a 44 quilômetros de comprimento. É território ngugi, chamado Mulgumpin pelo povo quandamooka, e em 2021 terras da ilha voltaram à propriedade quandamooka. Cerca de 98% dela é parque nacional, criado em 1966 e hoje chamado Gheebulum Kunungai (Moreton Island) National Park.\n\nA ilha é feita de areia. O Mount Tempest, com 280 metros, teria a duna costeira estabilizada mais alta do mundo, e campos de dunas nuas como The Desert e os Big Sandhills são usados para descer de prancha na areia. O Blue Lagoon, no lado leste, é o maior dos lagos, e as Champagne Pools ficam perto do Cape Moreton, onde o Cape Moreton Light foi aceso em fevereiro de 1857: o farol mais antigo de Queensland e o único de pedra, construído com mão de obra de presos.\n\nNa costa oeste, os Tangalooma Wrecks são 15 embarcações afundadas de propósito entre os anos 1960 e 1980 para abrigar barcos pequenos, hoje um ponto de snorkel com mais de 200 espécies de peixes. Guias de visita descrevem a ilha como sem estradas asfaltadas; veículos atravessam na balsa MICAT a partir do Port of Brisbane, em Lytton, e um catamarã sai do Holt Street Wharf, em Pinkenba, em cerca de 75 minutos. As pequenas localidades de Bulwer, Cowan Cowan e Kooringal ficam ao longo da costa."
+  },
+  "facts": [
+   {
+    "en": "About 186 km²; length given as 37 to 44 km depending on the source.",
+    "pt": "Cerca de 186 km²; comprimento de 37 a 44 km conforme a fonte."
+   },
+   {
+    "en": "Ngugi country, Quandamooka name Mulgumpin; land returned to the Quandamooka people in 2021.",
+    "pt": "Território ngugi, nome quandamooka Mulgumpin; terras devolvidas ao povo quandamooka em 2021."
+   },
+   {
+    "en": "About 98% national park (declared 1966), now Gheebulum Kunungai (Moreton Island) National Park.",
+    "pt": "Cerca de 98% parque nacional (criado em 1966), hoje Gheebulum Kunungai (Moreton Island) National Park."
+   },
+   {
+    "en": "Mount Tempest, 280 m, is reputedly the world's highest stabilised coastal sand dune.",
+    "pt": "O Mount Tempest, de 280 m, teria a duna costeira estabilizada mais alta do mundo."
+   },
+   {
+    "en": "Cape Moreton Light, first lit in February 1857, is Queensland's oldest lighthouse and only stone one (heritage entry 600257).",
+    "pt": "O Cape Moreton Light, aceso em fevereiro de 1857, é o farol mais antigo de Queensland e o único de pedra (registro 600257)."
+   },
+   {
+    "en": "Tangalooma Wrecks: 15 vessels scuttled from the 1960s to the 1980s, now a snorkelling site with 200+ fish species.",
+    "pt": "Tangalooma Wrecks: 15 embarcações afundadas entre os anos 1960 e 1980, hoje ponto de snorkel com mais de 200 espécies de peixes."
+   },
+   {
+    "en": "Bulwer had 59 residents in 2021 and was a pilot station from 1848.",
+    "pt": "Bulwer tinha 59 moradores em 2021 e foi estação de práticos a partir de 1848."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Always open (as of November 2026).",
+    "pt": "Sempre aberta (em novembro de 2026)."
+   },
+   "price": {
+    "en": "Barge or ferry fares; vehicle and camping permits are paid (as of November 2026).",
+    "pt": "Balsa ou ferry pagos; permissões de veículo e camping são pagas (em novembro de 2026)."
+   },
+   "access": {
+    "en": "MICAT vehicle barge from Lytton; passenger catamaran from Holt Street Wharf, Pinkenba, about 75 minutes. Visitor guides say vehicles need four-wheel drive.",
+    "pt": "Balsa de veículos MICAT a partir de Lytton; catamarã de passageiros do Holt Street Wharf, em Pinkenba, cerca de 75 minutos. Guias de visita dizem que veículos precisam ser 4x4."
+   },
+   "website": "https://parks.qld.gov.au/parks/gheebulum-kunungai-moreton-island"
+  },
+  "bucket": {
+   "en": "Snorkel over the Tangalooma Wrecks off Moreton Island",
+   "pt": "Fazer snorkel sobre os Tangalooma Wrecks, em Moreton Island"
+  },
+  "bucket_order": 3,
+  "sources": [
+   {
+    "t": "Moreton Island — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Moreton_Island"
+   },
+   {
+    "t": "Moreton Island National Park — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Moreton_Island_National_Park"
+   },
+   {
+    "t": "Cape Moreton Light — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Cape_Moreton_Light"
+   },
+   {
+    "t": "Moreton Island — Queensland.com",
+    "u": "https://www.queensland.com/au/en/places-to-see/destinations/brisbane/moreton-island.html"
+   },
+   {
+    "t": "Ministerial media statement 92090 — Queensland Government",
+    "u": "https://statements.qld.gov.au/statements/92090"
+   },
+   {
+    "t": "Cape Moreton Lighthouse, entry 600257 — Queensland Heritage Register",
+    "u": "https://environment.ehp.qld.gov.au/heritage-register/detail/?id=600257"
+   }
+  ],
+  "checked": "2026-11-30",
+  "photo": "openverse:2bbaca21-0477-4645-b234-5fb40ee9a5df"
+ },
+ {
+  "slug": "tangalooma",
+  "section": "beaches",
+  "type": "beach",
+  "name": {
+   "en": "Tangalooma",
+   "pt": "Tangalooma"
+  },
+  "suburb": "Moreton Island",
+  "region": "brisbane",
+  "lat": -27.17667,
+  "lng": 153.37583,
+  "tags": [
+   "snorkelling",
+   "kayaking",
+   "history"
+  ],
+  "summary": {
+   "en": "A bay beach on Moreton Island's west coast, beside the Tangalooma Wrecks, a line of scuttled ships now used for snorkelling and kayaking.",
+   "pt": "Praia de baía na costa oeste de Moreton Island, ao lado dos Tangalooma Wrecks, uma fileira de navios afundados hoje usada para snorkel e caiaque."
+  },
+  "desc": {
+   "en": "Tangalooma, a name usually translated as 'where the fish gather', is a stretch of calm, west-facing beach on Moreton Island, about 70 to 75 minutes by catamaran from Brisbane. Just north of it lie the Tangalooma Wrecks, 15 vessels scuttled from the 1960s onwards to make a sheltered anchorage. Fish have colonised the hulls, and the clear bay water makes them a popular spot for snorkelling and kayaking.\n\nThe site has a darker history. From 1952 to 1962 it held Queensland's only whaling station, which killed and processed 6,277 humpback whales before closing; a resort now occupies the old station site.",
+   "pt": "Tangalooma, nome geralmente traduzido como 'onde os peixes se reúnem', é um trecho de praia calma, voltada para oeste, em Moreton Island, a uns 70 a 75 minutos de catamarã de Brisbane. Logo ao norte ficam os Tangalooma Wrecks, 15 embarcações afundadas de propósito a partir dos anos 1960 para formar um ancoradouro abrigado. Peixes colonizaram os cascos, e a água clara da baía faz deles um ponto procurado para snorkel e caiaque.\n\nO lugar tem uma história mais sombria. De 1952 a 1962 funcionou ali a única estação baleeira de Queensland, que matou e processou 6.277 baleias-jubarte antes de fechar; um resort ocupa hoje o terreno da antiga estação."
+  },
+  "facts": [
+   {
+    "en": "The name is usually given as 'where the fish gather'.",
+    "pt": "O nome é geralmente traduzido como 'onde os peixes se reúnem'."
+   },
+   {
+    "en": "The Tangalooma Wrecks, just north of the beach, are 15 scuttled vessels used for snorkelling and kayaking.",
+    "pt": "Os Tangalooma Wrecks, logo ao norte da praia, são 15 embarcações afundadas usadas para snorkel e caiaque."
+   },
+   {
+    "en": "Queensland's only whaling station operated here from 1952 to 1962 and killed 6,277 humpback whales.",
+    "pt": "A única estação baleeira de Queensland funcionou aqui de 1952 a 1962 e matou 6.277 baleias-jubarte."
+   },
+   {
+    "en": "About 70 to 75 minutes by catamaran from Brisbane.",
+    "pt": "Cerca de 70 a 75 minutos de catamarã a partir de Brisbane."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Always open (as of November 2026).",
+    "pt": "Sempre aberta (em novembro de 2026)."
+   },
+   "price": {
+    "en": "Ferry fares apply (as of November 2026).",
+    "pt": "O ferry é pago (em novembro de 2026)."
+   },
+   "access": {
+    "en": "Passenger catamaran from Holt Street Wharf, Pinkenba; or by 4WD from the MICAT barge landing.",
+    "pt": "Catamarã de passageiros do Holt Street Wharf, em Pinkenba; ou de 4x4 a partir do desembarque da balsa MICAT."
+   },
+   "website": "https://parks.qld.gov.au/parks/gheebulum-kunungai-moreton-island"
+  },
+  "sources": [
+   {
+    "t": "Tangalooma, Queensland — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Tangalooma,_Queensland"
+   },
+   {
+    "t": "Moreton Island — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Moreton_Island"
+   },
+   {
+    "t": "Old whaling station (archived) — Tangalooma Island Resort",
+    "u": "https://web.archive.org/web/20170803052134/http://www.tangalooma.com/moreton-island/old-whaling-station"
+   }
+  ],
+  "checked": "2026-11-30"
+ },
+ {
+  "slug": "st-helena-island",
+  "section": "beaches",
+  "type": "island",
+  "name": {
+   "en": "St Helena Island",
+   "pt": "St Helena Island"
+  },
+  "suburb": "Moreton Bay",
+  "region": "brisbane",
+  "lat": -27.3917,
+  "lng": 153.2328,
+  "tags": [
+   "history",
+   "heritage",
+   "national-park",
+   "tours"
+  ],
+  "summary": {
+   "en": "A small Moreton Bay island that held a colonial prison from the 1860s to 1933, now a national park whose ruins are visited on guided tours.",
+   "pt": "Pequena ilha da Moreton Bay que abrigou uma prisão colonial dos anos 1860 até 1933, hoje parque nacional cujas ruínas são visitadas em passeios guiados."
+  },
+  "desc": {
+   "en": "St Helena Island is a 75-hectare island about 21 kilometres east of Brisbane, some 4 kilometres off the mouth of the river; its Aboriginal name is Noogoon. Its English name has a bleak origin: in 1827 an Aboriginal man called Eulope, nicknamed 'Napoleon' by the colonists, was exiled here, and the island was named after Napoleon's own island of exile.\n\nA penal establishment was proclaimed on 14 May 1867, and the island served as a prison until its last prisoner left on 15 February 1933. Ruins of the prison buildings, the bakery and the butcher's shop survive. It became a national park on 4 October 1979 and Queensland's first Historic Area in September 1980, and it is on the Queensland Heritage Register.\n\nThe ruins can only be visited on commercial tours, including day trips and night ghost tours from Manly; private boats may land only at the picnic area on the south-west shore.",
+   "pt": "St Helena Island é uma ilha de 75 hectares a cerca de 21 quilômetros a leste de Brisbane, uns 4 quilômetros ao largo da foz do rio; seu nome aborígene é Noogoon. O nome em inglês tem origem sombria: em 1827 um aborígene chamado Eulope, apelidado de 'Napoleão' pelos colonos, foi exilado ali, e a ilha recebeu o nome da ilha de exílio do próprio Napoleão.\n\nUm estabelecimento penal foi proclamado em 14 de maio de 1867, e a ilha funcionou como prisão até que o último detento saiu, em 15 de fevereiro de 1933. Restam ruínas dos prédios da prisão, da padaria e do açougue. Virou parque nacional em 4 de outubro de 1979 e a primeira Historic Area de Queensland em setembro de 1980, e está no Queensland Heritage Register.\n\nAs ruínas só podem ser visitadas em passeios comerciais, entre eles excursões diurnas e passeios noturnos de fantasmas saindo de Manly; barcos particulares só podem desembarcar na área de piquenique da costa sudoeste."
+  },
+  "facts": [
+   {
+    "en": "75 ha island about 21 km east of Brisbane; Aboriginal name Noogoon.",
+    "pt": "Ilha de 75 ha a cerca de 21 km a leste de Brisbane; nome aborígene Noogoon."
+   },
+   {
+    "en": "Named after Napoleon's island of exile when the Aboriginal man Eulope ('Napoleon') was exiled here in 1827.",
+    "pt": "Batizada em referência à ilha de exílio de Napoleão quando o aborígene Eulope ('Napoleão') foi exilado ali em 1827."
+   },
+   {
+    "en": "Penal establishment proclaimed on 14 May 1867; the last prisoner left on 15 February 1933.",
+    "pt": "Estabelecimento penal proclamado em 14 de maio de 1867; o último preso saiu em 15 de fevereiro de 1933."
+   },
+   {
+    "en": "National park from 4 October 1979; Queensland's first Historic Area, gazetted on 11 September 1980.",
+    "pt": "Parque nacional desde 4 de outubro de 1979; primeira Historic Area de Queensland, oficializada em 11 de setembro de 1980."
+   },
+   {
+    "en": "Queensland Heritage Register since 1992 (entry 600315).",
+    "pt": "No Queensland Heritage Register desde 1992 (registro 600315)."
+   },
+   {
+    "en": "Ruins visited only on commercial tours; private boats limited to the south-west picnic area.",
+    "pt": "Ruínas visitadas só em passeios comerciais; barcos particulares limitados à área de piquenique do sudoeste."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "By tour only (as of November 2026).",
+    "pt": "Só com passeio guiado (em novembro de 2026)."
+   },
+   "price": {
+    "en": "Tour fare (as of November 2026).",
+    "pt": "Passeio pago (em novembro de 2026)."
+   },
+   "access": {
+    "en": "Tour boats from Manly Boat Harbour.",
+    "pt": "Barcos de passeio saindo do Manly Boat Harbour."
+   },
+   "website": "https://parks.qld.gov.au/parks/st-helena-island"
+  },
+  "sources": [
+   {
+    "t": "St Helena Island National Park — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/St_Helena_Island_National_Park"
+   },
+   {
+    "t": "Eulope — Indigenous Australia, Australian National University",
+    "u": "https://web.archive.org/web/20251206124206/https://ia.anu.edu.au/biography/eulope-32070"
+   },
+   {
+    "t": "St Helena Island: culture (archived) — Queensland Department of Environment and Resource Management",
+    "u": "https://web.archive.org/web/20110314193223/http://www.derm.qld.gov.au/parks/st-helena-island/culture.html"
+   },
+   {
+    "t": "St Helena Island, entry 600315 — Queensland Heritage Register",
+    "u": "https://environment.ehp.qld.gov.au/heritage-register/detail/?id=600315"
+   },
+   {
+    "t": "St Helena Island tours",
+    "u": "https://web.archive.org/web/20251227212904/https://www.sthelenaisland.com.au/"
+   }
+  ],
+  "checked": "2026-11-30"
+ },
+ {
+  "slug": "peel-island",
+  "section": "beaches",
+  "type": "island",
+  "name": {
+   "en": "Peel Island / Teerk Roo Ra",
+   "pt": "Peel Island / Teerk Roo Ra"
+  },
+  "suburb": "Moreton Bay",
+  "region": "redlands",
+  "lat": -27.498,
+  "lng": 153.3538,
+  "tags": [
+   "history",
+   "heritage",
+   "national-park",
+   "boating"
+  ],
+  "summary": {
+   "en": "A Moreton Bay island that held a quarantine station and a leprosarium until 1959, now a jointly managed national park reached only by private boat.",
+   "pt": "Ilha da Moreton Bay que abrigou uma estação de quarentena e um leprosário até 1959, hoje parque nacional de gestão conjunta, acessível só de barco particular."
+  },
+  "desc": {
+   "en": "Peel Island, Teerk Roo Ra in the Janday language, sits in Moreton Bay between Cleveland and North Stradbroke Island; sources give its area as either about 400 or 590 hectares. For about a century the island was used to keep people apart: a quarantine station operated from the mid-1800s to 1906, an inebriate asylum from 1910 to 1916, and a lazaret, or leprosarium, from 1907 to 1959. The island is on the Queensland Heritage Register.\n\nIn December 2007 it became the Teerk Roo Ra National Park and Conservation Park, jointly managed since 2011 with the Quandamooka Yoolooburrabee Aboriginal Corporation. Horseshoe Bay, on the south side, is a sheltered sandy anchorage popular with boats and kayaks. There is no public ferry, so access is by private watercraft only, and the lazaret precinct is restricted.",
+   "pt": "Peel Island, Teerk Roo Ra na língua janday, fica na Moreton Bay entre Cleveland e North Stradbroke Island; as fontes dão sua área como cerca de 400 ou 590 hectares. Por cerca de um século a ilha serviu para isolar pessoas: uma estação de quarentena funcionou de meados do século XIX até 1906, um asilo para alcoólatras de 1910 a 1916, e um lazareto, ou leprosário, de 1907 a 1959. A ilha está no Queensland Heritage Register.\n\nEm dezembro de 2007 virou o Teerk Roo Ra National Park and Conservation Park, administrado desde 2011 em conjunto com a Quandamooka Yoolooburrabee Aboriginal Corporation. A Horseshoe Bay, no lado sul, é um ancoradouro de areia abrigado, procurado por barcos e caiaques. Não há ferry público, então o acesso é só por embarcação particular, e a área do lazareto tem acesso restrito."
+  },
+  "facts": [
+   {
+    "en": "Janday name Teerk Roo Ra; area given as about 400 ha or 590 ha depending on the source.",
+    "pt": "Nome janday Teerk Roo Ra; área de cerca de 400 ha ou 590 ha conforme a fonte."
+   },
+   {
+    "en": "Quarantine station from the mid-1800s to 1906; inebriate asylum 1910–1916; lazaret (leprosarium) 1907–1959.",
+    "pt": "Estação de quarentena de meados do século XIX até 1906; asilo para alcoólatras 1910–1916; lazareto (leprosário) 1907–1959."
+   },
+   {
+    "en": "Teerk Roo Ra National Park and Conservation Park declared in December 2007; jointly managed with the Quandamooka Yoolooburrabee Aboriginal Corporation since 2011.",
+    "pt": "Teerk Roo Ra National Park and Conservation Park criado em dezembro de 2007; gestão conjunta com a Quandamooka Yoolooburrabee Aboriginal Corporation desde 2011."
+   },
+   {
+    "en": "Queensland Heritage Register since 21 June 1993 (entry 601091).",
+    "pt": "No Queensland Heritage Register desde 21 de junho de 1993 (registro 601091)."
+   },
+   {
+    "en": "Horseshoe Bay on the south side is a sheltered anchorage; access by private watercraft only.",
+    "pt": "A Horseshoe Bay, no lado sul, é um ancoradouro abrigado; acesso só por embarcação particular."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Always open; the lazaret precinct is restricted (as of November 2026).",
+    "pt": "Sempre aberta; a área do lazareto tem acesso restrito (em novembro de 2026)."
+   },
+   "price": {
+    "en": "Free (as of November 2026).",
+    "pt": "Gratuito (em novembro de 2026)."
+   },
+   "access": {
+    "en": "Private boat or kayak only, from Cleveland or Victoria Point.",
+    "pt": "Só de barco particular ou caiaque, a partir de Cleveland ou Victoria Point."
+   },
+   "website": "https://parks.qld.gov.au/parks/teerk-roo-ra"
+  },
+  "sources": [
+   {
+    "t": "Peel Island (Queensland) — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Peel_Island_(Queensland)"
+   },
+   {
+    "t": "Teerk Roo Ra National Park — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Teerk_Roo_Ra_National_Park"
+   },
+   {
+    "t": "Leper colony becomes Qld national park — The Sydney Morning Herald",
+    "u": "https://www.smh.com.au/national/leper-colony-becomes-qld-national-park-20071218-1htm.html"
+   },
+   {
+    "t": "Peel Island lazaret, entry 601091 — Queensland Heritage Register",
+    "u": "https://environment.ehp.qld.gov.au/heritage-register/detail/?id=601091"
+   },
+   {
+    "t": "Leprosariums and the medical incarceration of Indigenous Australians — ABC News",
+    "u": "https://www.abc.net.au/news/2022-07-11/leprosariums-medically-incarcerated-indigenous-australians/101213394"
+   }
+  ],
+  "checked": "2026-11-30"
+ },
+ {
+  "slug": "woorim-beach",
+  "section": "beaches",
+  "type": "beach",
+  "name": {
+   "en": "Woorim Beach",
+   "pt": "Woorim Beach"
+  },
+  "suburb": "Woorim",
+  "region": "moreton-bay",
+  "lat": -27.0699,
+  "lng": 153.2052,
+  "tags": [
+   "free",
+   "surf",
+   "swimming",
+   "family",
+   "history"
+  ],
+  "summary": {
+   "en": "Bribie Island's ocean-facing surf beach, a long sweep of sand at Woorim where lifesavers have kept watch since the summer of 1923–24.",
+   "pt": "A praia de surfe de Bribie Island voltada para o mar aberto: uma longa faixa de areia em Woorim, vigiada por salva-vidas desde o verão de 1923–24."
+  },
+  "desc": {
+   "en": "Bribie Island has a calm side and a wild side, and Woorim is the wild one. The village sits on the south-eastern corner of the island, facing the open Coral Sea, so this is where the swell arrives and where the island's surf club stands. Visitors once called it simply Ocean Beach: in the 1920s the Brisbane Tug and Steamship Company landed day-trippers at its jetty in Bongaree and sent them across the island on a road finished in 1924.\n\nThe first patrols were kept in the summer of 1923–24 by two brothers, Harold and Bert Blake, and the Bribie Island Surf Life Saving Club was formally set up in October 1933; the club celebrated a century of patrols in 2023. Today the beach has parkland, a small cluster of shops and a flagged swimming area when lifesavers are on duty. North of the village the sand runs on into Bribie Island National Park, where four-wheel drives need a permit.",
+   "pt": "Bribie Island tem um lado calmo e um lado bravo, e Woorim é o bravo. A vila fica no canto sudeste da ilha, de frente para o Mar de Coral aberto: é aqui que as ondas chegam e que fica o clube de salvamento da ilha. Antigamente os visitantes a chamavam apenas de Ocean Beach: nos anos 1920, a Brisbane Tug and Steamship Company desembarcava os turistas em seu píer em Bongaree e os mandava atravessar a ilha por uma estrada concluída em 1924.\n\nAs primeiras patrulhas foram feitas no verão de 1923–24 por dois irmãos, Harold e Bert Blake, e o Bribie Island Surf Life Saving Club foi criado oficialmente em outubro de 1933; em 2023 o clube comemorou cem anos de patrulhas. Hoje a praia tem área verde, um pequeno grupo de lojas e uma faixa sinalizada para banho quando os salva-vidas estão de plantão. Ao norte da vila a areia continua pelo Bribie Island National Park, onde veículos 4x4 precisam de autorização."
+  },
+  "facts": [
+   {
+    "en": "The first surf patrols on what was then called Ocean Beach were kept in the summer of 1923–24 by brothers Harold and Bert Blake.",
+    "pt": "As primeiras patrulhas na então chamada Ocean Beach foram feitas no verão de 1923–24 pelos irmãos Harold e Bert Blake."
+   },
+   {
+    "en": "The Bribie Island Surf Life Saving Club was formed in October 1933 and held its first carnival in 1934.",
+    "pt": "O Bribie Island Surf Life Saving Club foi criado em outubro de 1933 e fez sua primeira competição em 1934."
+   },
+   {
+    "en": "The road across the island from the Bongaree jetty to the ocean beach was completed in 1924.",
+    "pt": "A estrada que cruza a ilha, do píer de Bongaree até a praia oceânica, foi concluída em 1924."
+   },
+   {
+    "en": "Second World War fortifications built from 1939 to 1943 survive north of the village and are heritage-listed.",
+    "pt": "Fortificações da Segunda Guerra, construídas de 1939 a 1943, sobrevivem ao norte da vila e são patrimônio tombado."
+   },
+   {
+    "en": "Woorim had 1,843 residents at the 2021 census.",
+    "pt": "Woorim tinha 1.843 moradores no censo de 2021."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "The beach is open at all times; swim between the red and yellow flags when a patrol is on duty.",
+    "pt": "A praia fica aberta o tempo todo; entre na água entre as bandeiras vermelhas e amarelas quando houver patrulha."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Grátis."
+   },
+   "access": {
+    "en": "By car over the Bribie Island Bridge, then along First Avenue across the island from Bongaree.",
+    "pt": "De carro pela Bribie Island Bridge e depois pela First Avenue, que cruza a ilha a partir de Bongaree."
+   },
+   "address": "Woorim, Bribie Island"
+  },
+  "sources": [
+   {
+    "t": "Surf Lifesavers Club — Bribie Island Historical Society",
+    "u": "https://www.bribiehistoricalsociety.org.au/records/surf-lifesavers-club"
+   },
+   {
+    "t": "Bribie lifesavers celebrate a century of sun, sand and saving lives — Moreton Daily",
+    "u": "https://www.moretondaily.com.au/news/bribie-lifesavers-celebrate-a-century-of-sun-sand-and-saving-lives"
+   },
+   {
+    "t": "Woorim, Queensland — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Woorim,_Queensland"
+   },
+   {
+    "t": "Bribie Island Second World War Fortifications, entry 601143 — Queensland Heritage Register",
+    "u": "https://apps.des.qld.gov.au/heritage-register/detail/?id=601143"
+   }
+  ],
+  "checked": "2026-12-04",
+  "photo": "Woorim Beach, Bribie Island, Queensland 01.JPG"
+ },
+ {
+  "slug": "bongaree-jetty",
+  "section": "beaches",
+  "type": "landmark",
+  "name": {
+   "en": "Bongaree Jetty and foreshore",
+   "pt": "Bongaree Jetty e a orla de Bongaree"
+  },
+  "suburb": "Bongaree",
+  "region": "moreton-bay",
+  "lat": -27.0846,
+  "lng": 153.1583,
+  "year": 1912,
+  "tags": [
+   "free",
+   "history",
+   "family",
+   "picnic",
+   "walking",
+   "bayside"
+  ],
+  "summary": {
+   "en": "The calm, west-facing side of Bribie Island: a jetty first built in 1912 for Brisbane's excursion steamers, on a sheltered foreshore along the Pumicestone Passage.",
+   "pt": "O lado calmo de Bribie Island, voltado para o oeste: um píer erguido em 1912 para os vapores de excursão de Brisbane, numa orla abrigada à beira da Pumicestone Passage."
+  },
+  "desc": {
+   "en": "Bongaree looks west across the Pumicestone Passage to the mainland, so the water is flat and the beach narrow and gentle. The suburb is named after Bungaree, the Aboriginal man who sailed with Matthew Flinders. Its jetty is where the island's holiday trade began: the Brisbane Tug and Steamship Company obtained a lease in December 1911, and in 1912 Taylor Bros built a 216-foot (about 66 m) timber jetty with a T-shaped head. The steamer Koopa landed her first passengers that May, and by 1926 the jetty had three walkways and a little tramway for luggage.\n\nCyclones had cut it back to a single walkway by the 1950s, and the bridge that opened in 1963 ended the steamer era. The jetty and esplanade were renewed in a $4.5 million project opened on 5 December 2004. Today it is a place to stroll, picnic under the trees and paddle at the water's edge. The Bribie Island Seaside Museum is a short walk south, and beyond it Buckleys Hole Conservation Park protects a freshwater lagoon, woodland and beach.",
+   "pt": "Bongaree olha para o oeste, para o continente do outro lado da Pumicestone Passage; por isso a água é parada e a praia, estreita e tranquila. O bairro leva o nome de Bungaree, o aborígene que navegou com Matthew Flinders. Foi no píer que começou o turismo da ilha: a Brisbane Tug and Steamship Company obteve a concessão em dezembro de 1911 e, em 1912, a Taylor Bros construiu um píer de madeira de 216 pés (cerca de 66 m) com a ponta em T. O vapor Koopa desembarcou os primeiros passageiros naquele mês de maio, e em 1926 o píer já tinha três passarelas e um trilho para bagagens.\n\nOs ciclones o reduziram a uma só passarela até os anos 1950, e a ponte inaugurada em 1963 encerrou a era dos vapores. O píer e a orla foram renovados num projeto de 4,5 milhões de dólares inaugurado em 5 de dezembro de 2004. Hoje é lugar de caminhar, fazer piquenique sob as árvores e molhar os pés na beira da água. O Bribie Island Seaside Museum fica a uma curta caminhada ao sul e, mais adiante, o Buckleys Hole Conservation Park protege uma lagoa de água doce, mata e praia."
+  },
+  "facts": [
+   {
+    "en": "The lease was granted in December 1911 and Taylor Bros built the jetty in 1912: 216 feet long with a T-head of 75 by 16 feet.",
+    "pt": "A concessão saiu em dezembro de 1911 e a Taylor Bros construiu o píer em 1912: 216 pés de comprimento, com a ponta em T de 75 por 16 pés."
+   },
+   {
+    "en": "The steamer Koopa landed her first passengers in May 1912 (the Bribie Island Historical Society gives 12 May).",
+    "pt": "O vapor Koopa desembarcou os primeiros passageiros em maio de 1912 (a Bribie Island Historical Society indica o dia 12)."
+   },
+   {
+    "en": "In 1926 two more walkways and a narrow-gauge luggage tramway were added.",
+    "pt": "Em 1926 o píer ganhou mais duas passarelas e um trilho de bitola estreita para bagagens."
+   },
+   {
+    "en": "The $4.5 million Bongaree Jetty and Foreshore Improvement Project was opened by Premier Peter Beattie on 5 December 2004.",
+    "pt": "O projeto de melhoria do píer e da orla de Bongaree, de 4,5 milhões de dólares, foi inaugurado pelo premiê Peter Beattie em 5 de dezembro de 2004."
+   },
+   {
+    "en": "The Bribie Island Seaside Museum at 1 South Esplanade opened on 14 May 2010.",
+    "pt": "O Bribie Island Seaside Museum, na 1 South Esplanade, abriu em 14 de maio de 2010."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Outdoors and open at all times.",
+    "pt": "Ao ar livre, aberto o tempo todo."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Grátis."
+   },
+   "access": {
+    "en": "About 2 km south of the Bribie Island Bridge, along Welsby Parade.",
+    "pt": "Cerca de 2 km ao sul da Bribie Island Bridge, pela Welsby Parade."
+   },
+   "address": "Welsby Parade, Bongaree"
+  },
+  "sources": [
+   {
+    "t": "The Jetty — Bribie Island Historical Society",
+    "u": "https://www.bribiehistoricalsociety.org.au/records/the-jetty"
+   },
+   {
+    "t": "Bongaree, Queensland — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Bongaree,_Queensland"
+   },
+   {
+    "t": "Surf Lifesavers Club — Bribie Island Historical Society",
+    "u": "https://www.bribiehistoricalsociety.org.au/records/surf-lifesavers-club"
+   },
+   {
+    "t": "Bribie Island — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Bribie_Island"
+   }
+  ],
+  "checked": "2026-12-04",
+  "photo": "Bongaree Jetty looking north, 2006.jpg"
+ },
+ {
+  "slug": "main-beach-minjerribah",
+  "section": "beaches",
+  "type": "beach",
+  "name": {
+   "en": "Main Beach, Minjerribah (North Stradbroke Island)",
+   "pt": "Main Beach, Minjerribah (North Stradbroke Island)"
+  },
+  "suburb": "Point Lookout",
+  "region": "redlands",
+  "lat": -27.439,
+  "lng": 153.543,
+  "tags": [
+   "free",
+   "surf",
+   "swimming",
+   "camping",
+   "views"
+  ],
+  "summary": {
+   "en": "The 32 km ocean beach that runs down Minjerribah's east coast from Point Lookout, with a patrolled surf break at its northern end.",
+   "pt": "A praia oceânica de 32 km que desce a costa leste de Minjerribah a partir de Point Lookout, com um trecho de surfe patrulhado na ponta norte."
+  },
+  "desc": {
+   "en": "Main Beach is the long one. From the foot of the Point Lookout headland it runs south for about 32 kilometres, almost the whole Pacific side of the island, in an unbroken line of surf, sand and dunes. The northern corner is where most people swim and surf: the Point Lookout Surf Life Saving Club patrols a flagged area there, and the break is known for consistent swell.\n\nBeyond the flags the beach is empty and wild, so swim only where it is patrolled. Four-wheel drives reach the sand from George Nothling Drive at Point Lookout or from Alfred Martin Way out of Dunwich, and need a vehicle access permit from Minjerribah Camping; beach camping areas lie further south. Behind the dunes stretches the Eighteen Mile Swamp, a vast freshwater wetland. The view down the beach from the headland above is one of the island's classic photographs.",
+   "pt": "Main Beach é a praia comprida. Do pé do promontório de Point Lookout ela segue para o sul por cerca de 32 quilômetros, quase todo o lado da ilha voltado para o Pacífico, numa linha contínua de ondas, areia e dunas. É no canto norte que a maioria nada e surfa: o Point Lookout Surf Life Saving Club patrulha ali uma área sinalizada, e as ondas são conhecidas pela regularidade.\n\nAlém das bandeiras a praia é deserta e selvagem, então só entre na água onde houver patrulha. Os 4x4 chegam à areia pela George Nothling Drive, em Point Lookout, ou pela Alfred Martin Way, vindo de Dunwich, e precisam de autorização de veículo da Minjerribah Camping; as áreas de camping na praia ficam mais ao sul. Atrás das dunas se estende o Eighteen Mile Swamp, um enorme alagado de água doce. A vista da praia a partir do promontório é uma das fotos clássicas da ilha."
+  },
+  "facts": [
+   {
+    "en": "The island's tourism body and most references give the length as 32 km; one camping listing says 38 km.",
+    "pt": "O órgão de turismo da ilha e a maioria das referências dão 32 km de extensão; um guia de camping fala em 38 km."
+   },
+   {
+    "en": "The Point Lookout Surf Life Saving Club patrols the northern end.",
+    "pt": "O Point Lookout Surf Life Saving Club patrulha a ponta norte."
+   },
+   {
+    "en": "Four-wheel-drive access is from George Nothling Drive (Point Lookout) or Alfred Martin Way (Dunwich), with a vehicle access permit from Minjerribah Camping.",
+    "pt": "O acesso de 4x4 é pela George Nothling Drive (Point Lookout) ou pela Alfred Martin Way (Dunwich), com autorização de veículo da Minjerribah Camping."
+   },
+   {
+    "en": "The Eighteen Mile Swamp lies behind the dunes; Blue Lake (Kaboora) overflows into it.",
+    "pt": "O Eighteen Mile Swamp fica atrás das dunas; o Blue Lake (Kaboora) deságua nele."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Open at all times; patrol times vary, so check with the surf club before swimming.",
+    "pt": "Aberta o tempo todo; os horários de patrulha variam, então confirme com o clube de salvamento antes de nadar."
+   },
+   "price": {
+    "en": "Free on foot; driving on the beach requires a paid vehicle access permit.",
+    "pt": "Grátis a pé; para dirigir na praia é preciso uma autorização de veículo paga."
+   },
+   "access": {
+    "en": "At Point Lookout, reached by road from Dunwich, where the ferries from Cleveland arrive.",
+    "pt": "Em Point Lookout, por estrada a partir de Dunwich, onde chegam as balsas de Cleveland."
+   },
+   "address": "Main Beach, Point Lookout",
+   "website": "https://stradbrokeisland.com/main-beach/"
+  },
+  "sources": [
+   {
+    "t": "Main Beach, North Stradbroke Island (Minjerribah) — Stradbroke Island",
+    "u": "https://stradbrokeisland.com/main-beach/"
+   },
+   {
+    "t": "North Stradbroke Island — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/North_Stradbroke_Island"
+   },
+   {
+    "t": "Vehicle access permits — Queensland Government",
+    "u": "https://parks.qld.gov.au/management/managed-areas/recreation/vehicle-permits"
+   }
+  ],
+  "checked": "2026-12-04",
+  "photo": "Main Beach from Mooloomba (Point Lookout) (50709012262).jpg"
+ },
+ {
+  "slug": "frenchmans-beach",
+  "section": "beaches",
+  "type": "beach",
+  "name": {
+   "en": "Frenchmans Beach",
+   "pt": "Frenchmans Beach"
+  },
+  "suburb": "Point Lookout",
+  "region": "redlands",
+  "lat": -27.4289,
+  "lng": 153.543,
+  "tags": [
+   "free",
+   "surf",
+   "views",
+   "walking",
+   "hidden"
+  ],
+  "summary": {
+   "en": "A 500 m pocket of surf and rock below the bluffs at Point Lookout, reached by a steep track: lovely to walk and watch, but unpatrolled and too rough for swimming.",
+   "pt": "Um recanto de 500 m de ondas e pedras abaixo das encostas de Point Lookout, aonde se chega por uma trilha íngreme: lindo para caminhar e contemplar, mas sem salva-vidas e bravo demais para banho."
+  },
+  "desc": {
+   "en": "Frenchmans Beach hides below steep, densely vegetated bluffs between Deadmans Beach and the Point Lookout headland. It faces due east and takes the south-easterly swell almost unprotected, so waves average a metre or more and rips cut through the sandbar, including a permanent one against Dune Rocks. No lifesavers work here, and the island's tourism body, drawing on Surf Life Saving, calls the beach hazardous: come for the scenery, the rock pools and the surf-watching, and swim at Cylinder Beach instead.\n\nGetting down is half the appeal. A signed, steep walking track drops from the main road through the scrub, or the sand can be reached around the rocks from Deadmans Beach. Local history says the name remembers four men who sailed west from French-speaking Pacific islands in the late 19th century and landed here; they settled at the Myora mission, and their descendants still live on the island.",
+   "pt": "Frenchmans Beach se esconde abaixo de encostas íngremes e cobertas de mata, entre Deadmans Beach e o promontório de Point Lookout. Fica de frente para o leste e recebe a ondulação de sudeste quase sem proteção: as ondas têm em média um metro ou mais e correntes de retorno cortam o banco de areia, uma delas permanente, junto às Dune Rocks. Não há salva-vidas, e o órgão de turismo da ilha, com base no Surf Life Saving, classifica a praia como perigosa: venha pela paisagem, pelas piscinas naturais entre as pedras e para ver o mar, e deixe o banho para Cylinder Beach.\n\nDescer é metade da graça. Uma trilha sinalizada e íngreme desce da estrada principal pelo meio da mata, ou se chega à areia contornando as pedras a partir de Deadmans Beach. Conta a história local que o nome lembra quatro homens que navegaram para o oeste, vindos de ilhas francófonas do Pacífico, no fim do século 19, e desembarcaram aqui; eles se fixaram na missão de Myora, e seus descendentes ainda vivem na ilha."
+  },
+  "facts": [
+   {
+    "en": "The beach is 500 m long and faces due east; waves average 1 to 1.5 m.",
+    "pt": "A praia tem 500 m e fica de frente para o leste; as ondas têm em média de 1 a 1,5 m."
+   },
+   {
+    "en": "It is unpatrolled and rip-dominated, with a permanent rip against Dune Rocks.",
+    "pt": "Não tem salva-vidas e é dominada por correntes de retorno, com uma corrente permanente junto às Dune Rocks."
+   },
+   {
+    "en": "Access is by a signed steep track from the main road, or around Dune Rocks from Deadmans Beach.",
+    "pt": "O acesso é por uma trilha íngreme e sinalizada a partir da estrada principal, ou contornando as Dune Rocks desde Deadmans Beach."
+   },
+   {
+    "en": "The island's tourism body names the four men behind the name as Jack Newfong, John Lifu, George Fenoch and Richard Martin.",
+    "pt": "O órgão de turismo da ilha identifica os quatro homens que deram origem ao nome: Jack Newfong, John Lifu, George Fenoch e Richard Martin."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Open at all times.",
+    "pt": "Aberta o tempo todo."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Grátis."
+   },
+   "access": {
+    "en": "Signed walking track from Mooloomba Road, Point Lookout; the climb back up is steep.",
+    "pt": "Trilha sinalizada a partir da Mooloomba Road, em Point Lookout; a subida de volta é puxada."
+   },
+   "address": "Mooloomba Road, Point Lookout"
+  },
+  "sources": [
+   {
+    "t": "Frenchman's Beach — Stradbroke Island",
+    "u": "https://stradbrokeisland.com/?p=5131"
+   },
+   {
+    "t": "Frenchmans Bay — Beachsafe, Surf Life Saving Australia",
+    "u": "https://beachsafe.org.au/beach/qld/redland/point-lookout/frenchmans-bay"
+   },
+   {
+    "t": "North Stradbroke Island — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/North_Stradbroke_Island"
+   },
+   {
+    "t": "Point Lookout, Queensland — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Point_Lookout,_Queensland"
+   }
+  ],
+  "checked": "2026-12-04",
+  "no_photo": true
+ },
+ {
+  "slug": "amity-point",
+  "section": "beaches",
+  "type": "beach",
+  "name": {
+   "en": "Amity Point (Pulan)",
+   "pt": "Amity Point (Pulan)"
+  },
+  "suburb": "Amity",
+  "region": "redlands",
+  "lat": -27.4005,
+  "lng": 153.4378,
+  "tags": [
+   "free",
+   "swimming",
+   "family",
+   "history",
+   "first-nations",
+   "bayside",
+   "camping"
+  ],
+  "summary": {
+   "en": "A quiet village on Minjerribah's north-west tip, with a jetty for bay sunsets, a netted swimming enclosure, and wild dolphins and koalas often in sight.",
+   "pt": "Uma vila sossegada na ponta noroeste de Minjerribah, com píer para ver o pôr do sol na baía, área de banho cercada por rede e golfinhos e coalas selvagens quase sempre à vista."
+  },
+  "desc": {
+   "en": "Amity Point, Pulan to the Quandamooka people, sits where Moreton Bay meets the South Passage, looking across to Moreton Island. It is the smallest and sleepiest of Minjerribah's three townships. Life centres on the jetty, the favourite place to watch the sun go down over the mainland while wild dolphins cruise the Rainbow Channel; koalas are regularly seen in the gum trees of the foreshore parks. The channel runs fast just off the beach, so swimming is in the netted enclosure at Cabarita Park, which is not patrolled.\n\nThe point has a long story. John Oxley named it in 1824 after the brig Amity, and from 1825 it held Moreton Bay's first pilot station. When the steamer Sovereign broke up in the passage in 1847, with 44 lives lost, Aboriginal crewmen of the pilot boat rescued most of the ten survivors; the station moved to Moreton Island the next year. Erosion has since taken some 200 metres of the old shoreline.",
+   "pt": "Amity Point, Pulan para o povo Quandamooka, fica onde a Moreton Bay encontra a South Passage, de frente para Moreton Island. É o menor e mais pacato dos três povoados de Minjerribah. A vida gira em torno do píer, o lugar preferido para ver o sol se pôr sobre o continente enquanto golfinhos selvagens passam pelo Rainbow Channel; coalas aparecem com frequência nos eucaliptos dos parques da orla. O canal corre forte logo depois da praia, por isso o banho é na área cercada por rede do Cabarita Park, que não tem salva-vidas.\n\nA ponta tem uma longa história. John Oxley a batizou em 1824 com o nome do brigue Amity, e a partir de 1825 ela abrigou a primeira estação de práticos da Moreton Bay. Quando o vapor Sovereign se despedaçou na passagem em 1847, com 44 mortos, tripulantes aborígenes do barco dos práticos resgataram a maioria dos dez sobreviventes; a estação foi transferida para Moreton Island no ano seguinte. Desde então a erosão levou cerca de 200 metros da antiga linha da costa."
+  },
+  "facts": [
+   {
+    "en": "John Oxley named the point in 1824 after the brig Amity; a pilot station operated here from 1825 to 1848.",
+    "pt": "John Oxley deu nome à ponta em 1824, por causa do brigue Amity; uma estação de práticos funcionou aqui de 1825 a 1848."
+   },
+   {
+    "en": "The wreck of the Sovereign in 1847 cost 44 lives; most of the ten survivors were saved by Aboriginal crewmen of the pilot boat, among them Toompani.",
+    "pt": "O naufrágio do Sovereign, em 1847, matou 44 pessoas; a maioria dos dez sobreviventes foi salva por tripulantes aborígenes do barco dos práticos, entre eles Toompani."
+   },
+   {
+    "en": "A township reserve was declared in 1884 and the first land sales were held in 1886.",
+    "pt": "A reserva para o povoado foi declarada em 1884 e os primeiros lotes foram vendidos em 1886."
+   },
+   {
+    "en": "About 200 m of shoreline was lost between the 1890s and the mid-20th century; rock seawalls were completed in 1993.",
+    "pt": "Cerca de 200 m de costa se perderam entre os anos 1890 e meados do século 20; os muros de pedra ficaram prontos em 1993."
+   },
+   {
+    "en": "The council's netted swimming enclosure is at Cabarita Park on Claytons Road; Amity had 453 residents in 2021.",
+    "pt": "A área de banho com rede da prefeitura fica no Cabarita Park, na Claytons Road; Amity tinha 453 moradores em 2021."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Open at all times; the swimming enclosure is not patrolled.",
+    "pt": "Aberto o tempo todo; a área de banho não tem salva-vidas."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Grátis."
+   },
+   "access": {
+    "en": "By road from Dunwich, where the ferries from Cleveland arrive.",
+    "pt": "Por estrada a partir de Dunwich, onde chegam as balsas de Cleveland."
+   },
+   "address": "Claytons Road, Amity",
+   "website": "https://stradbrokeisland.com/amity-point-pulan/"
+  },
+  "sources": [
+   {
+    "t": "Amity Point (Pulan) — Stradbroke Island",
+    "u": "https://stradbrokeisland.com/amity-point-pulan/"
+   },
+   {
+    "t": "Amity, Queensland — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Amity,_Queensland"
+   },
+   {
+    "t": "Amity Enclosure — Stradbroke Island",
+    "u": "https://stradbrokeisland.com/amity-enclosure/"
+   },
+   {
+    "t": "Swimming enclosures — Redland City Council",
+    "u": "https://www.redland.qld.gov.au/Parks-venues-and-sport/Sport-and-recreation/Water-recreation/Swimming-enclosures"
+   },
+   {
+    "t": "Your Perfect Day at Amity Point, North Stradbroke Island — Redlands Coast",
+    "u": "https://www.redlandscoast.com.au/Stories/Visit-stories/Your-Perfect-Day-at-Amity-Point-North-Stradbroke-Island"
+   },
+   {
+    "t": "Cape Moreton Lighthouse — Lighthouses of Australia",
+    "u": "https://lighthouses.org.au/qld/cape-moreton-lighthouse/"
+   }
+  ],
+  "checked": "2026-12-04",
+  "photo": "Amity Point Jetty at Sunset. North Stradbroke Island, Queensland, Australia.jpg"
+ },
+ {
+  "slug": "north-gorge-walk",
+  "section": "beaches",
+  "type": "trail",
+  "name": {
+   "en": "North Gorge Walk, Point Lookout",
+   "pt": "North Gorge Walk, Point Lookout"
+  },
+  "suburb": "Point Lookout",
+  "region": "redlands",
+  "lat": -27.434,
+  "lng": 153.5452,
+  "tags": [
+   "free",
+   "walking",
+   "views",
+   "boardwalk",
+   "family"
+  ],
+  "summary": {
+   "en": "A 1.2 km clifftop boardwalk circuit around the Point Lookout headland, past sea gorges and a blowhole, and the island's best perch for watching humpback whales.",
+   "pt": "Circuito de 1,2 km em passarelas no alto das falésias de Point Lookout, passando por gargantas do mar e um respiradouro, e o melhor mirante da ilha para ver baleias-jubarte."
+  },
+  "desc": {
+   "en": "The Gorge Walk loops around the rocky tip of Point Lookout (Mulumba), Queensland's most easterly point, on boardwalks and paths that hug the cliff edge. In about 1.2 kilometres it passes North Gorge, a deep cleft where the swell surges in, a blowhole, Whale Rock and lookouts over South Gorge and the long line of Main Beach. Allow half an hour, and more if the sea is putting on a show.\n\nIt often is. From roughly June to November humpback whales pass close to the headland on their migration, and turtles, dolphins and manta rays are regularly seen in the clear water below. James Cook named the point on 17 May 1770; a monument near the walk recalls it, and another on the track marks a wartime radar station. The council rebuilt the boardwalk in stages, opening the second in October 2012, and repaired a rain-damaged section in 2021.",
+   "pt": "O Gorge Walk contorna a ponta rochosa de Point Lookout (Mulumba), o ponto mais a leste de Queensland, por passarelas e caminhos colados à beira da falésia. Em cerca de 1,2 quilômetro ele passa pela North Gorge, uma fenda profunda onde o mar entra com força, por um respiradouro, pela Whale Rock e por mirantes sobre a South Gorge e a longa linha de Main Beach. Reserve meia hora, ou mais se o mar estiver dando espetáculo.\n\nE ele costuma dar. De mais ou menos junho a novembro, as baleias-jubarte passam perto do promontório em sua migração, e tartarugas, golfinhos e raias-manta são vistos com frequência na água clara lá embaixo. James Cook deu nome à ponta em 17 de maio de 1770; um monumento perto da trilha lembra o fato, e outro, no caminho, marca uma estação de radar da guerra. A prefeitura reconstruiu a passarela em etapas, abrindo a segunda em outubro de 2012, e consertou em 2021 um trecho danificado pela chuva."
+  },
+  "facts": [
+   {
+    "en": "The council and most guides give the circuit as 1.2 km; one trail guide lists 1.5 km.",
+    "pt": "A prefeitura e a maioria dos guias indicam 1,2 km de circuito; um guia de trilhas fala em 1,5 km."
+   },
+   {
+    "en": "Stage 2 of the upgraded boardwalk was officially opened in October 2012.",
+    "pt": "A segunda etapa da passarela reformada foi inaugurada oficialmente em outubro de 2012."
+   },
+   {
+    "en": "A 25 m section damaged by heavy rain in 2021 was rebuilt, and the full circuit reopened in November 2021.",
+    "pt": "Um trecho de 25 m danificado por chuvas fortes em 2021 foi reconstruído, e o circuito completo reabriu em novembro de 2021."
+   },
+   {
+    "en": "Point Lookout, Queensland's most easterly point, was named by James Cook on 17 May 1770.",
+    "pt": "Point Lookout, o ponto mais a leste de Queensland, foi batizado por James Cook em 17 de maio de 1770."
+   },
+   {
+    "en": "Humpback whales pass the headland from roughly June to November.",
+    "pt": "As baleias-jubarte passam pelo promontório de mais ou menos junho a novembro."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Open at all times; best walked in daylight.",
+    "pt": "Aberto o tempo todo; o ideal é ir de dia."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Grátis."
+   },
+   "access": {
+    "en": "Starts beside Headland Park on Mooloomba Road, Point Lookout.",
+    "pt": "Começa ao lado do Headland Park, na Mooloomba Road, em Point Lookout."
+   },
+   "address": "Mooloomba Road, Point Lookout"
+  },
+  "sources": [
+   {
+    "t": "Point Lookout Gorge Walk reopens after restoration — Redland City Council",
+    "u": "https://news.redland.qld.gov.au/2021/11/point-lookout-gorge-walk-reopens-after-restoration"
+   },
+   {
+    "t": "Point Lookout Gorge Walk officially opened — Redland City Council",
+    "u": "https://news.redland.qld.gov.au/2012/10/point-lookout-gorge-walk-officially-opened"
+   },
+   {
+    "t": "Point Lookout, Queensland — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Point_Lookout,_Queensland"
+   },
+   {
+    "t": "North Gorge Walk — Lonely Planet",
+    "u": "https://www.lonelyplanet.com/points-of-interest/north-gorge-walk/1615347"
+   },
+   {
+    "t": "North Gorge Walk, Point Lookout — Queensland.com",
+    "u": "https://www.queensland.com/au/en/journey/north-gorge-walk-point-lookout"
+   }
+  ],
+  "checked": "2026-12-04",
+  "photo": "North Gorge North Stradbroke Island.JPG",
+  "also": {
+   "lookouts": "lookout"
+  }
+ },
+ {
+  "slug": "blue-lake-kaboora",
+  "section": "beaches",
+  "type": "lagoon",
+  "name": {
+   "en": "Blue Lake (Kaboora)",
+   "pt": "Blue Lake (Kaboora)"
+  },
+  "suburb": "North Stradbroke Island",
+  "region": "redlands",
+  "lat": -27.5309,
+  "lng": 153.4768,
+  "tags": [
+   "free",
+   "bushwalking",
+   "national-park",
+   "first-nations",
+   "walking"
+  ],
+  "summary": {
+   "en": "A deep, clear freshwater lake in Naree Budjong Djara National Park, reached by a sandy 3 km forest track and sacred to the Quandamooka people.",
+   "pt": "Lago de água doce, fundo e cristalino, no Naree Budjong Djara National Park, aonde se chega por uma trilha de areia de 3 km na mata; é sagrado para o povo Quandamooka."
+  },
+  "desc": {
+   "en": "Kaboora, 'deep silent pool', is a window lake: a hollow in the sand island deep enough to expose the water table, so clear groundwater fills it and spills out at the eastern end towards the Eighteen Mile Swamp. It is about ten metres deep and ringed by forest. The lake is a place of great cultural significance to the Quandamooka people, who ask visitors not to swim in it; a viewing platform lets everyone take in the stillness instead.\n\nThe Kaboora track leaves a car park about 9 kilometres from Dunwich on Alfred Martin Way and runs roughly 3 kilometres each way through wallum woodland, twisted eucalypts, banksias and grasstrees, passing Tortoise Lagoon, a perched lake that swings between lagoon and swamp with the rain. The track is sandy and exposed, so start early. In 2013 University of Adelaide researchers reported that the lake had changed remarkably little in 7,500 years, calling it a refuge from shifts in climate.",
+   "pt": "Kaboora, 'poço profundo e silencioso', é um lago-janela: uma depressão na ilha de areia funda o bastante para expor o lençol freático, de modo que a água subterrânea, cristalina, o enche e transborda pela ponta leste rumo ao Eighteen Mile Swamp. Tem cerca de dez metros de profundidade e é cercado de mata. O lago tem grande importância cultural para o povo Quandamooka, que pede aos visitantes que não nadem nele; uma plataforma de observação permite a todos apreciar a quietude.\n\nA trilha Kaboora sai de um estacionamento a uns 9 quilômetros de Dunwich, na Alfred Martin Way, e percorre cerca de 3 quilômetros em cada sentido por mata de wallum, eucaliptos retorcidos, banksias e grasstrees, passando pela Tortoise Lagoon, um lago suspenso que alterna entre lagoa e brejo conforme a chuva. A trilha é de areia e sem sombra, então comece cedo. Em 2013, pesquisadores da University of Adelaide relataram que o lago mudou muito pouco em 7.500 anos e o chamaram de refúgio diante das mudanças do clima."
+  },
+  "facts": [
+   {
+    "en": "Kaboora means 'deep silent pool'; the Quandamooka people ask visitors not to swim in the lake.",
+    "pt": "Kaboora significa 'poço profundo e silencioso'; o povo Quandamooka pede que os visitantes não nadem no lago."
+   },
+   {
+    "en": "The parks service lists the Kaboora track as 3 km one way (allow 1.5 hours, Grade 3); the island's tourism site gives 5.2 km return.",
+    "pt": "O serviço de parques indica 3 km só de ida para a trilha Kaboora (1h30, grau 3); o site de turismo da ilha fala em 5,2 km ida e volta."
+   },
+   {
+    "en": "Depth is given as just under 10 m to about 11 m, depending on the source.",
+    "pt": "A profundidade varia de pouco menos de 10 m a cerca de 11 m, conforme a fonte."
+   },
+   {
+    "en": "A 2013 University of Adelaide study found the lake had changed little over about 7,500 years.",
+    "pt": "Um estudo de 2013 da University of Adelaide concluiu que o lago pouco mudou em cerca de 7.500 anos."
+   },
+   {
+    "en": "The former Blue Lake National Park has been part of Naree Budjong Djara National Park since 2011.",
+    "pt": "O antigo Blue Lake National Park faz parte do Naree Budjong Djara National Park desde 2011."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "The national park is open at all times; walk in daylight.",
+    "pt": "O parque nacional fica aberto o tempo todo; faça a trilha de dia."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Grátis."
+   },
+   "access": {
+    "en": "From the Kaboora car park, about 9 km from Dunwich along Alfred Martin Way; dogs are not allowed in the national park.",
+    "pt": "A partir do estacionamento Kaboora, a uns 9 km de Dunwich pela Alfred Martin Way; cães não são permitidos no parque nacional."
+   },
+   "address": "Alfred Martin Way, North Stradbroke Island",
+   "website": "https://parks.qld.gov.au/parks/naree-budjong-djara"
+  },
+  "sources": [
+   {
+    "t": "Things to do, Naree Budjong Djara National Park — Queensland Parks and Wildlife Service",
+    "u": "https://parks.qld.gov.au/parks/naree-budjong-djara/things-to-do"
+   },
+   {
+    "t": "Blue Lake — Stradbroke Island",
+    "u": "https://stradbrokeisland.com/blue-lake/"
+   },
+   {
+    "t": "Australian lake untouched by climate change — University of Adelaide",
+    "u": "https://www.adelaide.edu.au/news/news61741.html"
+   },
+   {
+    "t": "Blue Lake (Queensland) — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Blue_Lake_(Queensland)"
+   }
+  ],
+  "checked": "2026-12-04",
+  "photo": "Blue Lake (Kaboora), North Stradbroke Island (Minjerribah), south-east Queensland.jpg"
+ },
+ {
+  "slug": "southern-moreton-bay-islands",
+  "section": "beaches",
+  "type": "island",
+  "name": {
+   "en": "Southern Moreton Bay Islands",
+   "pt": "Southern Moreton Bay Islands"
+  },
+  "suburb": "Russell Island / Macleay Island",
+  "region": "redlands",
+  "lat": -27.6333,
+  "lng": 153.3833,
+  "tags": [
+   "bayside",
+   "swimming",
+   "family",
+   "history",
+   "birds"
+  ],
+  "summary": {
+   "en": "Four lived-in islands off Redland Bay (Russell, Macleay, Lamb and Karragarra) linked by passenger ferry, with netted swimming beaches, bushland and a slow pace.",
+   "pt": "Quatro ilhas habitadas em frente a Redland Bay (Russell, Macleay, Lamb e Karragarra), ligadas por balsa de passageiros, com praias de banho protegidas por rede, mata e ritmo tranquilo."
+  },
+  "desc": {
+   "en": "Between the Redlands mainland and Minjerribah lie four small inhabited islands that many Brisbane people have never visited. Russell Island (Canaipa) is the largest, about eight kilometres long; Macleay (Jencoomercha) comes next; Lamb (Ngudooroo) and tiny Karragarra, roughly two kilometres long and 500 metres wide, sit between them. Together they had 7,635 residents at the 2021 census. Passenger ferries on the Translink network leave Redland Bay Marina and call at each island, and vehicle barges run too.\n\nThere are no resorts here, just quiet streets, foreshore parks and mangrove-fringed shores inside the Moreton Bay Marine Park. Each island has a netted swimming enclosure: beside the jetty on Russell, at Pat's Park on Macleay, Pioneer Park on Lamb and the foreshore park on Karragarra, a favourite for an easy day trip. History shows through in places such as Lamb Island's Pioneer Hall, a farmhouse of about 1924. The islands were carved into thousands of house blocks in the early 1970s, which explains the scattered settlement seen today.",
+   "pt": "Entre o continente de Redlands e Minjerribah ficam quatro pequenas ilhas habitadas que muita gente de Brisbane nunca visitou. Russell Island (Canaipa) é a maior, com cerca de oito quilômetros de comprimento; Macleay (Jencoomercha) vem em seguida; Lamb (Ngudooroo) e a minúscula Karragarra, com uns dois quilômetros de comprimento e 500 metros de largura, ficam entre as duas. Juntas somavam 7.635 moradores no censo de 2021. As balsas de passageiros da rede Translink saem da Redland Bay Marina e param em cada ilha, e também há balsas para veículos.\n\nAqui não há resorts: só ruas calmas, parques à beira da água e margens de manguezal dentro do Moreton Bay Marine Park. Cada ilha tem uma área de banho cercada por rede: ao lado do píer em Russell, no Pat's Park em Macleay, no Pioneer Park em Lamb e no parque da orla em Karragarra, a preferida para um bate-volta sem pressa. A história aparece em lugares como o Pioneer Hall de Lamb Island, uma casa de fazenda de cerca de 1924. As ilhas foram retalhadas em milhares de lotes no início dos anos 1970, o que explica a ocupação espalhada de hoje."
+  },
+  "facts": [
+   {
+    "en": "At the 2021 census Russell had 3,698 residents, Macleay 3,193, Lamb 504 and Karragarra 240.",
+    "pt": "No censo de 2021, Russell tinha 3.698 moradores, Macleay 3.193, Lamb 504 e Karragarra 240."
+   },
+   {
+    "en": "Russell Island is about 8 km long and nearly 3 km wide; Macleay is 6.5 km long and up to 4 km wide.",
+    "pt": "Russell Island tem cerca de 8 km de comprimento e quase 3 km de largura; Macleay tem 6,5 km de comprimento e até 4 km de largura."
+   },
+   {
+    "en": "Passenger ferries from Redland Bay joined the Translink network in 2013.",
+    "pt": "As balsas de passageiros de Redland Bay entraram para a rede Translink em 2013."
+   },
+   {
+    "en": "The council's swimming enclosures are at Lions Boulevard Park (Russell), Pat's Park (Macleay), Pioneer Park (Lamb) and Karragarra Island Foreshore Park.",
+    "pt": "As áreas de banho da prefeitura ficam no Lions Boulevard Park (Russell), no Pat's Park (Macleay), no Pioneer Park (Lamb) e no Karragarra Island Foreshore Park."
+   },
+   {
+    "en": "Lamb Island Pioneer Hall, built about 1924 as a farmhouse, is on the Queensland Heritage Register (entry 601493).",
+    "pt": "O Lamb Island Pioneer Hall, construído por volta de 1924 como casa de fazenda, está no Queensland Heritage Register (registro 601493)."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Ferries run daily from early morning until late at night; check the Translink timetable.",
+    "pt": "As balsas circulam todos os dias, de manhã cedo até tarde da noite; consulte os horários da Translink."
+   },
+   "price": {
+    "en": "Translink ferry fares apply; the parks and swimming enclosures are free.",
+    "pt": "Paga-se a tarifa da balsa da Translink; os parques e as áreas de banho são gratuitos."
+   },
+   "access": {
+    "en": "Passenger ferries and vehicle barges leave Redland Bay Marina; taxis operate only on Russell and Macleay.",
+    "pt": "As balsas de passageiros e de veículos saem da Redland Bay Marina; só há táxi em Russell e Macleay."
+   },
+   "address": "Redland Bay Marina, Banana Street, Redland Bay",
+   "website": "https://www.redlandscoast.com.au/ATDW/Attractions/Southern-Moreton-Bay-Islands-65bae06114f5be58224edbf6"
+  },
+  "sources": [
+   {
+    "t": "Southern Moreton Bay Islands — Redlands Coast",
+    "u": "https://www.redlandscoast.com.au/ATDW/Attractions/Southern-Moreton-Bay-Islands-65bae06114f5be58224edbf6"
+   },
+   {
+    "t": "Southern Moreton Bay Islands (Redland City) — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Southern_Moreton_Bay_Islands_(Redland_City)"
+   },
+   {
+    "t": "Swimming enclosures — Redland City Council",
+    "u": "https://www.redland.qld.gov.au/Parks-venues-and-sport/Sport-and-recreation/Water-recreation/Swimming-enclosures"
+   },
+   {
+    "t": "Russell Island (Moreton Bay) — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Russell_Island_(Moreton_Bay)"
+   },
+   {
+    "t": "Macleay Island — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Macleay_Island"
+   },
+   {
+    "t": "Lamb Island Pioneer Hall, entry 601493 — Queensland Heritage Register",
+    "u": "https://apps.des.qld.gov.au/heritage-register/detail/?id=601493"
+   }
+  ],
+  "checked": "2026-12-04"
+ },
+ {
+  "slug": "cape-moreton-lighthouse",
+  "section": "beaches",
+  "type": "lighthouse",
+  "name": {
+   "en": "Cape Moreton Lighthouse",
+   "pt": "Cape Moreton Lighthouse"
+  },
+  "suburb": "Moreton Island",
+  "region": "brisbane",
+  "lat": -27.0318,
+  "lng": 153.4659,
+  "year": 1857,
+  "tags": [
+   "heritage",
+   "history",
+   "views",
+   "walking",
+   "national-park",
+   "architecture"
+  ],
+  "summary": {
+   "en": "Queensland's oldest lighthouse and its only stone one: a sandstone tower lit in 1857 on the cliffs at the northern tip of Mulgumpin (Moreton Island).",
+   "pt": "O farol mais antigo de Queensland e o único de pedra: uma torre de arenito acesa em 1857 nas falésias da ponta norte de Mulgumpin (Moreton Island)."
+  },
+  "desc": {
+   "en": "Cape Moreton Lighthouse was first lit in February 1857, two years before Queensland existed as a colony: it was the New South Wales government that built it, to guide ships into the northern entrance of Moreton Bay after a run of wrecks. The colonial architect Edmund Blacket drew the design in 1854 and Alexander Beazeley saw it through, using sandstone quarried on the island. The tower was raised in 1928 and now stands 23 metres tall, with two red bands near the top; the light has run on solar power since 1993.\n\nThe tower itself is closed, but the 1.5-kilometre Cape Moreton track circles it and the old keepers' buildings, one of which is now an information centre on the island's nature and history. The headland is also the island's best whale-watching perch: humpbacks pass from about June to November, and dolphins, turtles and rays show up in the water below. Getting here means a four-wheel drive and a vehicle permit.",
+   "pt": "O Cape Moreton Lighthouse foi aceso pela primeira vez em fevereiro de 1857, dois anos antes de Queensland existir como colônia: quem o construiu foi o governo de New South Wales, para guiar os navios até a entrada norte da Moreton Bay depois de uma série de naufrágios. O arquiteto colonial Edmund Blacket fez o projeto em 1854 e Alexander Beazeley tocou a obra, com arenito extraído na própria ilha. A torre foi elevada em 1928 e hoje tem 23 metros de altura, com duas faixas vermelhas perto do topo; a luz funciona com energia solar desde 1993.\n\nA torre em si fica fechada, mas a trilha Cape Moreton, de 1,5 quilômetro, dá a volta nela e nas antigas casas dos faroleiros, uma das quais é hoje um centro de informações sobre a natureza e a história da ilha. O promontório também é o melhor ponto da ilha para ver baleias: as jubartes passam de mais ou menos junho a novembro, e golfinhos, tartarugas e raias aparecem na água lá embaixo. Para chegar é preciso um 4x4 e uma autorização de veículo."
+  },
+  "facts": [
+   {
+    "en": "First lit in February 1857, it was Queensland's first lighthouse, built by New South Wales before separation.",
+    "pt": "Aceso pela primeira vez em fevereiro de 1857, foi o primeiro farol de Queensland, construído por New South Wales antes da separação."
+   },
+   {
+    "en": "Edmund Blacket designed it in 1854; Alexander Beazeley finished the drawings and supervised the building.",
+    "pt": "Edmund Blacket o projetou em 1854; Alexander Beazeley concluiu os desenhos e supervisionou a obra."
+   },
+   {
+    "en": "The sandstone tower was extended in 1928 to 23 m and converted to solar power in 1993.",
+    "pt": "A torre de arenito foi elevada em 1928 para 23 m e convertida para energia solar em 1993."
+   },
+   {
+    "en": "It is on the Queensland Heritage Register (entry 600257).",
+    "pt": "Está no Queensland Heritage Register (registro 600257)."
+   },
+   {
+    "en": "The Cape Moreton track is a 1.5 km circuit of moderate grade; allow one hour.",
+    "pt": "A trilha Cape Moreton é um circuito de 1,5 km de dificuldade moderada; reserve uma hora."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "The headland and track are open at all times; the tower is not open to the public.",
+    "pt": "O promontório e a trilha ficam abertos o tempo todo; a torre não é aberta ao público."
+   },
+   "price": {
+    "en": "No entry fee; a paid vehicle access permit is needed to drive on the island.",
+    "pt": "Não há ingresso; é preciso uma autorização de veículo paga para dirigir na ilha."
+   },
+   "access": {
+    "en": "High-clearance 4WD only: 2 km along North Point–Cape Moreton Road from North Point Beach, or via Harpers Track from the eastern beach.",
+    "pt": "Só com 4x4 alto: 2 km pela North Point–Cape Moreton Road a partir de North Point Beach, ou pela Harpers Track a partir da praia leste."
+   },
+   "address": "Cape Moreton, Moreton Island",
+   "website": "https://parks.qld.gov.au/parks/gheebulum-kunungai-moreton-island/attractions/cape-moreton"
+  },
+  "sources": [
+   {
+    "t": "Cape Moreton track — Queensland Parks and Wildlife Service",
+    "u": "https://parks.qld.gov.au/parks/gheebulum-kunungai-moreton-island/journeys/cape-moreton-track"
+   },
+   {
+    "t": "Cape Moreton — Queensland Parks and Wildlife Service",
+    "u": "https://parks.qld.gov.au/parks/gheebulum-kunungai-moreton-island/attractions/cape-moreton"
+   },
+   {
+    "t": "Cape Moreton Lighthouse — Lighthouses of Australia",
+    "u": "https://lighthouses.org.au/qld/cape-moreton-lighthouse/"
+   },
+   {
+    "t": "Cape Moreton Light — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Cape_Moreton_Light"
+   },
+   {
+    "t": "Cape Moreton Lightstation, entry 600257 — Queensland Heritage Register",
+    "u": "https://apps.des.qld.gov.au/heritage-register/detail/?id=600257"
+   }
+  ],
+  "checked": "2026-12-04",
+  "photo": "Cape Moreton lighthouse cropped.jpg"
+ },
+ {
+  "slug": "blue-lagoon-moreton-island",
+  "section": "beaches",
+  "type": "lagoon",
+  "name": {
+   "en": "Blue Lagoon, Mulgumpin (Moreton Island)",
+   "pt": "Blue Lagoon, Mulgumpin (Moreton Island)"
+  },
+  "suburb": "Moreton Island",
+  "region": "brisbane",
+  "lat": -27.0883,
+  "lng": 153.4379,
+  "tags": [
+   "swimming",
+   "national-park",
+   "birds",
+   "paddling",
+   "kayaking",
+   "camping"
+  ],
+  "summary": {
+   "en": "The largest freshwater lake on Mulgumpin (Moreton Island): a clear, tea-tree-tinted lagoon behind the ocean beach, with white sand for swimming and paddling.",
+   "pt": "O maior lago de água doce de Mulgumpin (Moreton Island): uma lagoa límpida, tingida pelo tea tree, atrás da praia oceânica, com areia branca para nadar e remar."
+  },
+  "desc": {
+   "en": "Blue Lagoon lies in the heath behind the island's eastern surf beach, a freshwater surprise on an island surrounded by salt. It is a window lake, filled by the water table held within the sand rather than by streams, and it is the largest of the island's lakes. Tea-tree oils tint the water and leave it feeling cool and soft. A short track winds through flowering heathland to a sand blow on the shore, where white sand slopes into the lagoon.\n\nThe official track is 500 metres return; the water is about 200 metres from the car park and 400 metres from the Blue Lagoon camping area. Swimmers are asked to skip sunscreen, soap and insect repellent, which pollute the still water, and to cover up with a shirt and hat instead. Canoes, kayaks and paddleboards can be carried in, and the forest-fringed edges are good for spotting kingfishers. Nearby Honeyeater Lake has a viewing platform a few steps from its car park.",
+   "pt": "A Blue Lagoon fica na vegetação rasteira atrás da praia de surfe do lado leste da ilha, uma surpresa de água doce numa ilha cercada de sal. É um lago-janela, alimentado pelo lençol freático guardado na areia, e não por riachos, e é o maior dos lagos da ilha. Os óleos do tea tree tingem a água e a deixam fresca e macia. Uma trilha curta serpenteia pela vegetação florida até uma duna na margem, onde a areia branca desce para dentro da lagoa.\n\nA trilha oficial tem 500 metros ida e volta; a água fica a cerca de 200 metros do estacionamento e a 400 metros da área de camping Blue Lagoon. Pede-se a quem nada que deixe de lado protetor solar, sabonete e repelente, que poluem a água parada, e que se proteja com camiseta e chapéu. Dá para levar canoa, caiaque ou prancha de stand-up, e as margens cercadas de mata são boas para avistar martins-pescadores. O vizinho Honeyeater Lake tem uma plataforma de observação a poucos passos do estacionamento."
+  },
+  "facts": [
+   {
+    "en": "Blue Lagoon is the largest lake on the island, a window lake fed by the water table.",
+    "pt": "A Blue Lagoon é o maior lago da ilha, um lago-janela alimentado pelo lençol freático."
+   },
+   {
+    "en": "Tangalooma Island Resort gives its area as 42 hectares.",
+    "pt": "O Tangalooma Island Resort indica uma área de 42 hectares."
+   },
+   {
+    "en": "The Blue Lagoon track is 500 m return, graded easy; allow 20 minutes.",
+    "pt": "A trilha Blue Lagoon tem 500 m ida e volta e é de nível fácil; reserve 20 minutos."
+   },
+   {
+    "en": "The parks service asks swimmers not to use sunscreen, soap or insect repellent in the lagoon.",
+    "pt": "O serviço de parques pede que não se use protetor solar, sabonete nem repelente na lagoa."
+   },
+   {
+    "en": "The Honeyeater Lake track is 60 m return to a viewing platform.",
+    "pt": "A trilha do Honeyeater Lake tem 60 m ida e volta até uma plataforma de observação."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Open at all times.",
+    "pt": "Aberta o tempo todo."
+   },
+   "price": {
+    "en": "No entry fee; a paid vehicle access permit is needed to drive on the island, and camping needs a permit from Mulgumpin Camping.",
+    "pt": "Não há ingresso; é preciso uma autorização de veículo paga para dirigir na ilha, e o camping exige autorização da Mulgumpin Camping."
+   },
+   "access": {
+    "en": "High-clearance 4WD only: 450 m along the Blue Lagoon access track from the ocean beach to the car park.",
+    "pt": "Só com 4x4 alto: 450 m pela trilha de acesso Blue Lagoon, da praia oceânica até o estacionamento."
+   },
+   "address": "Blue Lagoon, Moreton Island",
+   "website": "https://parks.qld.gov.au/parks/gheebulum-kunungai-moreton-island/journeys/blue-lagoon-track"
+  },
+  "sources": [
+   {
+    "t": "Blue Lagoon track — Queensland Parks and Wildlife Service",
+    "u": "https://parks.qld.gov.au/parks/gheebulum-kunungai-moreton-island/journeys/blue-lagoon-track"
+   },
+   {
+    "t": "About Gheebulum Kunungai (Moreton Island) National Park — Queensland Parks and Wildlife Service",
+    "u": "https://parks.qld.gov.au/parks/gheebulum-kunungai-moreton-island/about"
+   },
+   {
+    "t": "Blue Lagoon — Tangalooma Island Resort",
+    "u": "https://www.tangalooma.com/things-to-do/about-moreton-island/blue-lagoon"
+   },
+   {
+    "t": "Moreton Island camping: everything you need to know — Brisbane City Council",
+    "u": "https://brisbane.qld.gov.au/brisbetter/explore/moreton-island-camping-everything-you-need-to-know"
+   },
+   {
+    "t": "Moreton Island — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Moreton_Island"
+   }
+  ],
+  "checked": "2026-12-04",
+  "no_photo": true
+ },
+ {
+  "slug": "the-desert-moreton-island",
+  "section": "beaches",
+  "type": "landmark",
+  "name": {
+   "en": "The Desert, Mulgumpin (Moreton Island)",
+   "pt": "The Desert, Mulgumpin (Moreton Island)"
+  },
+  "suburb": "Moreton Island",
+  "region": "brisbane",
+  "lat": -27.1919,
+  "lng": 153.3757,
+  "tags": [
+   "walking",
+   "national-park",
+   "family",
+   "views"
+  ],
+  "summary": {
+   "en": "A bare sand blow ringed by forest just south of Tangalooma, reached by a 1.1 km return walk along a dune crest and famous for sand tobogganing.",
+   "pt": "Um areal nu cercado de floresta logo ao sul de Tangalooma, aonde se chega por uma caminhada de 1,1 km ida e volta pela crista de uma duna; famoso pelo sandboard."
+  },
+  "desc": {
+   "en": "About a kilometre south-east of Tangalooma the forest suddenly stops and a bowl of bare golden sand opens up. This is The Desert, the island's big sand blow, where the wind keeps the dunes moving and reshapes them year by year. It is the best-known place on the island for sand tobogganing, sliding down the steep faces on a waxed board, and tours run from the resort; walkers can simply climb the ridges for the view and the odd quiet of the place.\n\nThe Desert track is 1.1 kilometres return and takes about an hour, climbing many steps along the crest of a forested dune and crossing shady gullies before it reaches the open sand. The entrance is on the western beach, 620 metres south of the Tangalooma Bypass, so the walk can be done on foot from the resort; a 1.2-kilometre alternative track starts at the resort's southern end. Go early or late in the day, because there is no shade out on the sand.",
+   "pt": "A cerca de um quilômetro a sudeste de Tangalooma, a floresta acaba de repente e surge uma bacia de areia dourada e nua. É The Desert, o grande areal da ilha, onde o vento mantém as dunas em movimento e as redesenha ano após ano. É o lugar mais conhecido da ilha para o sandboard, a descida das encostas íngremes numa prancha encerada, e há passeios saindo do resort; quem prefere caminhar pode simplesmente subir as cristas pela vista e pelo silêncio estranho do lugar.\n\nA trilha The Desert tem 1,1 quilômetro ida e volta e leva cerca de uma hora, subindo muitos degraus pela crista de uma duna coberta de mata e cruzando grotões sombreados antes de chegar à areia aberta. A entrada fica na praia oeste, 620 metros ao sul do Tangalooma Bypass, de modo que dá para ir a pé a partir do resort; uma trilha alternativa de 1,2 quilômetro começa na ponta sul do resort. Vá cedo ou no fim da tarde, porque não há sombra nenhuma na areia."
+  },
+  "facts": [
+   {
+    "en": "The Desert track is 1.1 km return, graded moderate; allow one hour.",
+    "pt": "A trilha The Desert tem 1,1 km ida e volta e dificuldade moderada; reserve uma hora."
+   },
+   {
+    "en": "The track entrance is on the western beach, 620 m south of the Tangalooma Bypass; a 1.2 km alternative starts at the southern end of the resort.",
+    "pt": "A entrada da trilha fica na praia oeste, 620 m ao sul do Tangalooma Bypass; uma alternativa de 1,2 km começa na ponta sul do resort."
+   },
+   {
+    "en": "The resort places The Desert about 1 km south-east of Tangalooma.",
+    "pt": "O resort situa The Desert a cerca de 1 km a sudeste de Tangalooma."
+   },
+   {
+    "en": "The parks service and Brisbane City Council both describe it as a popular spot for sand tobogganing.",
+    "pt": "O serviço de parques e a prefeitura de Brisbane o descrevem como um ponto popular de sandboard."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Open at all times; avoid the middle of the day in summer.",
+    "pt": "Aberto o tempo todo; evite o meio do dia no verão."
+   },
+   "price": {
+    "en": "No entry fee; tours and vehicle access permits cost extra.",
+    "pt": "Não há ingresso; passeios e autorizações de veículo são pagos à parte."
+   },
+   "access": {
+    "en": "On foot from Tangalooma along the western beach, or by 4WD to the track entrance.",
+    "pt": "A pé a partir de Tangalooma pela praia oeste, ou de 4x4 até a entrada da trilha."
+   },
+   "address": "The Desert, Moreton Island",
+   "website": "https://parks.qld.gov.au/parks/gheebulum-kunungai-moreton-island/journeys/the-desert-track"
+  },
+  "sources": [
+   {
+    "t": "The Desert track — Queensland Parks and Wildlife Service",
+    "u": "https://parks.qld.gov.au/parks/gheebulum-kunungai-moreton-island/journeys/the-desert-track"
+   },
+   {
+    "t": "Tangalooma Desert — Tangalooma Island Resort",
+    "u": "https://www.tangalooma.com/things-to-do/about-moreton-island/the-desert"
+   },
+   {
+    "t": "Moreton Island camping: everything you need to know — Brisbane City Council",
+    "u": "https://brisbane.qld.gov.au/brisbetter/explore/moreton-island-camping-everything-you-need-to-know"
+   }
+  ],
+  "checked": "2026-12-04",
+  "photo": "The desert on Moreton Island.jpg"
+ },
+ {
+  "slug": "bulwer",
+  "section": "beaches",
+  "type": "beach",
+  "name": {
+   "en": "Bulwer",
+   "pt": "Bulwer"
+  },
+  "suburb": "Bulwer",
+  "region": "brisbane",
+  "lat": -27.0767,
+  "lng": 153.3689,
+  "tags": [
+   "history",
+   "bayside",
+   "camping",
+   "hidden"
+  ],
+  "summary": {
+   "en": "A tiny bayside township on the north-west coast of Mulgumpin (Moreton Island), once Moreton Bay's pilot station, with a calm beach and three 1930s shipwrecks just offshore.",
+   "pt": "Um povoado minúsculo na costa noroeste de Mulgumpin (Moreton Island), antiga estação de práticos da Moreton Bay, com praia calma e três naufrágios dos anos 1930 bem perto da areia."
+  },
+  "desc": {
+   "en": "Bulwer is one of only three small townships on an island that is almost entirely national park: a few sandy streets of holiday houses, a general store and café, and a long, calm beach facing Moreton Bay. Just 59 people lived here at the 2021 census. No sealed road leads in or out, only sand tracks and the beach itself, and the Comboyuro Point campground is within walking distance.\n\nThe settlement dates from August 1848, when the bay's pilot station was moved here from Amity Point; the pilots and their families stayed until 1909. Its other landmark is the Bulwer Wrecks. Between 1933 and 1935 three old steamers, the Hopewell, the Mount Kembla and the Kallatina, were scuttled just off the beach to make a harbour for small boats, and their rusting hulls are still there. The name probably honours Edward Bulwer-Lytton, the British colonial secretary of 1858–59, when Queensland was separated from New South Wales.",
+   "pt": "Bulwer é um dos três únicos povoados de uma ilha que é quase toda parque nacional: algumas ruas de areia com casas de veraneio, um armazém com café e uma praia longa e calma de frente para a Moreton Bay. Só 59 pessoas moravam aqui no censo de 2021. Não há estrada asfaltada para entrar ou sair, apenas trilhas de areia e a própria praia, e o camping de Comboyuro Point fica a uma caminhada de distância.\n\nO povoado data de agosto de 1848, quando a estação de práticos da baía foi transferida de Amity Point para cá; os práticos e suas famílias ficaram até 1909. O outro marco do lugar são os Bulwer Wrecks. Entre 1933 e 1935, três velhos vapores, o Hopewell, o Mount Kembla e o Kallatina, foram afundados de propósito bem em frente à praia para formar um abrigo para barcos pequenos, e os cascos enferrujados continuam lá. O nome provavelmente homenageia Edward Bulwer-Lytton, secretário britânico das colônias em 1858–59, quando Queensland se separou de New South Wales."
+  },
+  "facts": [
+   {
+    "en": "Moreton Bay's pilot station moved from Amity Point to Bulwer in August 1848; in 1909 it was decided to base the pilots in Brisbane.",
+    "pt": "A estação de práticos da Moreton Bay foi transferida de Amity Point para Bulwer em agosto de 1848; em 1909 decidiu-se sediar os práticos em Brisbane."
+   },
+   {
+    "en": "The Hopewell (8 May 1933), the Mount Kembla (10 May 1933) and the Kallatina (September 1935) were scuttled to form a small-boat harbour.",
+    "pt": "O Hopewell (8 de maio de 1933), o Mount Kembla (10 de maio de 1933) e o Kallatina (setembro de 1935) foram afundados para formar um abrigo para barcos pequenos."
+   },
+   {
+    "en": "Bulwer had 59 residents at the 2021 census.",
+    "pt": "Bulwer tinha 59 moradores no censo de 2021."
+   },
+   {
+    "en": "It was probably named after Edward Bulwer-Lytton, Secretary of State for the Colonies in 1858–59.",
+    "pt": "Provavelmente recebeu o nome de Edward Bulwer-Lytton, secretário de Estado das Colônias em 1858–59."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Open at all times.",
+    "pt": "Aberto o tempo todo."
+   },
+   "price": {
+    "en": "No entry fee; a paid vehicle access permit is needed to drive on the island.",
+    "pt": "Não há ingresso; é preciso uma autorização de veículo paga para dirigir na ilha."
+   },
+   "access": {
+    "en": "By 4WD north along the western beach from the vehicle barge landing near the Tangalooma Wrecks; the barge leaves from the Port of Brisbane.",
+    "pt": "De 4x4 rumo ao norte pela praia oeste, a partir do desembarque da balsa de veículos perto dos Tangalooma Wrecks; a balsa sai do Port of Brisbane."
+   },
+   "address": "Moreton Street, Bulwer"
+  },
+  "sources": [
+   {
+    "t": "Bulwer, Queensland — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Bulwer,_Queensland"
+   },
+   {
+    "t": "Amity, Queensland — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Amity,_Queensland"
+   },
+   {
+    "t": "About Gheebulum Kunungai (Moreton Island) National Park — Queensland Parks and Wildlife Service",
+    "u": "https://parks.qld.gov.au/parks/gheebulum-kunungai-moreton-island/about"
+   },
+   {
+    "t": "Castaways Moreton Island — Castaways",
+    "u": "https://www.castawaysmoretonisland.com.au/"
+   },
+   {
+    "t": "Moreton Island camping: everything you need to know — Brisbane City Council",
+    "u": "https://brisbane.qld.gov.au/brisbetter/explore/moreton-island-camping-everything-you-need-to-know"
+   }
+  ],
+  "checked": "2026-12-04"
+ },
+ {
+  "slug": "deception-bay-sea-baths",
+  "section": "beaches",
+  "type": "landmark",
+  "name": {
+   "en": "Deception Bay Sea Baths and foreshore",
+   "pt": "Deception Bay Sea Baths e a orla de Deception Bay"
+  },
+  "suburb": "Deception Bay",
+  "region": "moreton-bay",
+  "lat": -27.1804,
+  "lng": 153.0302,
+  "tags": [
+   "free",
+   "heritage",
+   "history",
+   "boardwalk",
+   "walking",
+   "bayside"
+  ],
+  "summary": {
+   "en": "Two small baths cut into the foreshore sandstone in the 1880s or 1890s by Dr Joseph Bancroft, thought to be Queensland's only surviving 19th-century sea baths of their kind.",
+   "pt": "Duas pequenas piscinas escavadas no arenito da orla nos anos 1880 ou 1890 pelo Dr. Joseph Bancroft, tidas como os únicos banhos de mar do século 19 desse tipo que restam em Queensland."
+  },
+  "desc": {
+   "en": "Deception Bay was named in 1823 by John Oxley, who had taken the shallow bay for a river. Its tide goes out a very long way, leaving a broad expanse of mud, which is why Dr Joseph Bancroft, a Brisbane physician and scientist with a large property here, is believed to have had bathing pools cut into the foreshore rock in the 1880s or 1890s. Family tradition says the smaller one was shaped from a natural tidal pool for his wife Ann, who found that sea bathing eased a chronic illness.\n\nBoth survive. The Boardwalk Bath, 3 metres by 1.8, sits right beside the foreshore boardwalk near the corner of Captain Cook Parade and Seymour Street; the larger Fisheries Bath, 4.3 by 2.7 metres, lies in the intertidal zone further along. They silt up between clean-outs, so do not expect a swim, but they are a curious find on a waterfront walk. In nearby Bancroft Park a granite monument unveiled in 1963 honours Joseph and his son Thomas, both noted medical researchers.",
+   "pt": "Deception Bay recebeu o nome em 1823 de John Oxley, que tinha confundido a baía rasa com um rio. A maré recua muito, deixando uma larga faixa de lama, e por isso se acredita que o Dr. Joseph Bancroft, médico e cientista de Brisbane que tinha uma grande propriedade aqui, mandou escavar piscinas de banho na rocha da orla nos anos 1880 ou 1890. Segundo a tradição da família, a menor foi moldada a partir de uma poça natural de maré para sua esposa Ann, a quem os banhos de mar aliviavam uma doença crônica.\n\nAs duas sobrevivem. A Boardwalk Bath, de 3 metros por 1,8, fica bem ao lado da passarela da orla, perto da esquina da Captain Cook Parade com a Seymour Street; a Fisheries Bath, maior, de 4,3 por 2,7 metros, fica na zona entremarés, mais adiante. Elas se enchem de lodo entre uma limpeza e outra, então não conte com um mergulho, mas são um achado curioso numa caminhada à beira da água. No vizinho Bancroft Park, um monumento de granito inaugurado em 1963 homenageia Joseph e seu filho Thomas, ambos pesquisadores médicos de renome."
+  },
+  "facts": [
+   {
+    "en": "The baths were entered on the Queensland Heritage Register on 4 July 2006 (entry 602509).",
+    "pt": "Os banhos entraram no Queensland Heritage Register em 4 de julho de 2006 (registro 602509)."
+   },
+   {
+    "en": "The Boardwalk Bath measures 3 by 1.8 m; the Fisheries Bath is 4.3 by 2.7 m and up to 1.3 m deep.",
+    "pt": "A Boardwalk Bath mede 3 por 1,8 m; a Fisheries Bath tem 4,3 por 2,7 m e até 1,3 m de profundidade."
+   },
+   {
+    "en": "They are believed to be the only surviving 19th-century baths of their type in Queensland.",
+    "pt": "Acredita-se que sejam os únicos banhos do século 19 desse tipo ainda existentes em Queensland."
+   },
+   {
+    "en": "An archaeological survey recorded both baths in detail in November 2004.",
+    "pt": "Um levantamento arqueológico registrou as duas piscinas em detalhe em novembro de 2004."
+   },
+   {
+    "en": "The monument to Joseph and Thomas Bancroft in Bancroft Park was unveiled on 21 July 1963.",
+    "pt": "O monumento a Joseph e Thomas Bancroft, no Bancroft Park, foi inaugurado em 21 de julho de 1963."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Outdoors and visible at any time.",
+    "pt": "Ao ar livre, visíveis a qualquer hora."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Grátis."
+   },
+   "access": {
+    "en": "On the foreshore along Captain Cook Parade; the Boardwalk Bath is near the Seymour Street corner.",
+    "pt": "Na orla ao longo da Captain Cook Parade; a Boardwalk Bath fica perto da esquina com a Seymour Street."
+   },
+   "address": "Captain Cook Parade, Deception Bay"
+  },
+  "sources": [
+   {
+    "t": "Deception Bay Sea Baths, entry 602509 — Queensland Heritage Register",
+    "u": "https://apps.des.qld.gov.au/heritage-register/detail/?id=602509"
+   },
+   {
+    "t": "Deception Bay Sea Baths — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Deception_Bay_Sea_Baths"
+   },
+   {
+    "t": "Deception Bay, Queensland — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Deception_Bay,_Queensland"
+   }
+  ],
+  "checked": "2026-12-04"
+ },
+ {
+  "slug": "orion-lagoon",
+  "section": "beaches",
+  "type": "lagoon",
+  "name": {
+   "en": "Orion Lagoon",
+   "pt": "Orion Lagoon"
+  },
+  "suburb": "Springfield Central",
+  "region": "ipswich",
+  "lat": -27.6799,
+  "lng": 152.9017,
+  "year": 2015,
+  "tags": [
+   "free",
+   "swimming",
+   "family",
+   "kids",
+   "picnic"
+  ],
+  "summary": {
+   "en": "A free, lifeguarded swimming lagoon in the Robelle Domain parklands at Springfield Central, with a 50 m lap area, shallow play pools and barbecue lawns.",
+   "pt": "Lagoa de natação gratuita e com salva-vidas no parque Robelle Domain, em Springfield Central, com raia de 50 m, piscinas rasas para brincar e gramados com churrasqueiras."
+  },
+  "desc": {
+   "en": "Ipswich's 'beach' is in Springfield Central, beside the Orion shopping centre. Orion Lagoon is a free public pool in the shape of a lagoon, set among terraced lawns in the Robelle Domain parklands: a main pool up to 1.5 metres deep with a 50-metre lap area and a gently graded beach entry, a shallow sculpture pool fed by a waterfall, and a toddlers' area only 30 centimetres deep with squirting spouts and stepping stones. The builder puts the lagoon at about 3,800 square metres.\n\nIt was completed in 2015 as the centrepiece of the 24-hectare parkland, and its design won a Queensland landscape architecture award. Lifeguards are on duty, children under 13 must be actively supervised by an adult, and a few rules are strict: no dogs, no alcohol, no smoking and no tent pegs in the lawn. Around the water are covered barbecues, picnic shelters, shade sails and a café, with the rest of Robelle Domain's paths and play areas a short walk away.",
+   "pt": "A 'praia' de Ipswich fica em Springfield Central, ao lado do shopping Orion. A Orion Lagoon é uma piscina pública gratuita em forma de lagoa, encaixada entre gramados em degraus no parque Robelle Domain: uma piscina principal de até 1,5 metro de profundidade, com raia de 50 metros e entrada em rampa suave, como numa praia; uma piscina rasa de esculturas alimentada por uma cascata; e uma área para os pequenos, de só 30 centímetros, com jatos d'água e pedras para pular. A construtora calcula a lagoa em cerca de 3.800 metros quadrados.\n\nEla foi concluída em 2015 como peça central do parque de 24 hectares, e o projeto ganhou um prêmio de arquitetura paisagística de Queensland. Há salva-vidas, crianças com menos de 13 anos precisam estar sob supervisão ativa de um adulto, e algumas regras são rígidas: nada de cães, álcool, cigarro ou estacas de barraca no gramado. Em volta da água há churrasqueiras cobertas, quiosques de piquenique, velas de sombra e um café, com os caminhos e as áreas de lazer do Robelle Domain a uma curta caminhada."
+  },
+  "facts": [
+   {
+    "en": "Entry is free; the pools range from 0.3 m to 1.5 m deep.",
+    "pt": "A entrada é gratuita; as piscinas vão de 0,3 m a 1,5 m de profundidade."
+   },
+   {
+    "en": "The main pool includes a 50 m lap area.",
+    "pt": "A piscina principal inclui uma raia de 50 m."
+   },
+   {
+    "en": "The lagoon was completed in 2015 inside the 24-hectare Robelle Domain.",
+    "pt": "A lagoa foi concluída em 2015, dentro do Robelle Domain, de 24 hectares."
+   },
+   {
+    "en": "The project won an Australian Institute of Landscape Architects Queensland award.",
+    "pt": "O projeto ganhou um prêmio do Australian Institute of Landscape Architects em Queensland."
+   },
+   {
+    "en": "Children under 13 must be supervised by someone aged 18 or over; dogs, alcohol and smoking are not allowed.",
+    "pt": "Menores de 13 anos precisam estar acompanhados por alguém com 18 anos ou mais; cães, álcool e cigarro são proibidos."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "As of December 2026: 5.30am–9pm daily in summer (September to April); 7am–5pm daily in winter.",
+    "pt": "Em dezembro de 2026: todos os dias das 5h30 às 21h no verão (setembro a abril); das 7h às 17h no inverno."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Grátis."
+   },
+   "access": {
+    "en": "Next to Orion Springfield Central, with car parking on site.",
+    "pt": "Ao lado do Orion Springfield Central, com estacionamento no local."
+   },
+   "address": "155 Southern Cross Circuit, Springfield Central",
+   "website": "https://www.ipswich.qld.gov.au/Explore/Parks-and-Reserves/Parks-Search/Orion-Lagoon"
+  },
+  "sources": [
+   {
+    "t": "Orion Lagoon — Ipswich City Council",
+    "u": "https://www.ipswich.qld.gov.au/Explore/Parks-and-Reserves/Parks-Search/Orion-Lagoon"
+   },
+   {
+    "t": "Orion Lagoon, Springfield Town Centre — Australian Institute of Landscape Architects",
+    "u": "https://aila.org.au/AILAWeb/Australia_Best_Playground/Orion_Lagoon___Springfield_Town_Centre.aspx"
+   },
+   {
+    "t": "Robelle Domain Stage 2 — BMD Group",
+    "u": "https://www.bmdgroup.global/projects/robelle-domain-stage-2"
+   },
+   {
+    "t": "Lagoon and aquatic playground to be central feature of Robelle Domain — Australasian Leisure Management",
+    "u": "https://ausleisure.com.au/news/lagoon-and-aquatic-playground-to-be-central-feature-of-robelle-domain"
+   }
+  ],
+  "checked": "2026-12-04",
+  "photo": "Orion Lagoon.jpg"
+ },
+ {
+  "slug": "north-point-champagne-pools",
+  "section": "beaches",
+  "type": "beach",
+  "name": {
+   "en": "North Point and the Champagne Pools",
+   "pt": "North Point e as Champagne Pools"
+  },
+  "suburb": "Moreton Island",
+  "region": "brisbane",
+  "lat": -27.0249,
+  "lng": 153.4578,
+  "tags": [
+   "swimming",
+   "national-park",
+   "surf",
+   "family",
+   "walking",
+   "views"
+  ],
+  "summary": {
+   "en": "The northern tip of Mulgumpin (Moreton Island): a sheltered family beach, natural rock pools that fizz like a spa on the incoming tide, and little Honeymoon Bay.",
+   "pt": "A ponta norte de Mulgumpin (Moreton Island): uma praia abrigada para a família, piscinas naturais que borbulham como um spa na maré enchente e a pequena Honeymoon Bay."
+  },
+  "desc": {
+   "en": "At the very top of the island, just west of Cape Moreton, the coast bends around a rocky point and the sea calms down. North Point Beach is a protected, family-friendly stretch of sand with a small surf break off the point. A short walk away are the Champagne Pools, natural rock pools where, as the tide comes in, waves spill over the rocks and fill the pools with froth: a free ocean spa. Time the visit for the incoming tide.\n\nHoneymoon Bay, next door, is a small sheltered cove enclosed by a rocky headland that glows orange and yellow at sunset. The Honeymoon Bay track from the North Point camping area is an easy 700 metres return and passes a concrete magazine that stored ammunition for troops stationed here in the Second World War. The North Point Lighthouse stands on the headland, with the Cape Moreton Lighthouse in view beyond. This is four-wheel-drive country: from the western beach the way in is via Bulwer and Yellow Patch.",
+   "pt": "Bem no alto da ilha, logo a oeste do Cape Moreton, a costa contorna uma ponta rochosa e o mar se acalma. North Point Beach é uma faixa de areia protegida, boa para famílias, com uma pequena onda de surfe junto à ponta. A uma curta caminhada ficam as Champagne Pools, piscinas naturais entre as pedras onde, com a maré enchendo, as ondas passam por cima das rochas e enchem as piscinas de espuma: um spa de mar gratuito. Programe a visita para a maré enchente.\n\nA Honeymoon Bay, ao lado, é uma pequena enseada abrigada, fechada por um promontório rochoso que fica alaranjado e amarelo ao pôr do sol. A trilha Honeymoon Bay, que sai da área de camping de North Point, é fácil, tem 700 metros ida e volta e passa por um paiol de concreto que guardava munição para as tropas instaladas aqui na Segunda Guerra. O North Point Lighthouse fica no promontório, com o Cape Moreton Lighthouse à vista mais adiante. É território de 4x4: a partir da praia oeste, o caminho é por Bulwer e Yellow Patch."
+  },
+  "facts": [
+   {
+    "en": "The parks service recommends visiting the Champagne Pools as the tide comes in.",
+    "pt": "O serviço de parques recomenda visitar as Champagne Pools com a maré enchendo."
+   },
+   {
+    "en": "The Honeymoon Bay track is 700 m return, graded easy; allow 20 minutes.",
+    "pt": "A trilha Honeymoon Bay tem 700 m ida e volta e é de nível fácil; reserve 20 minutos."
+   },
+   {
+    "en": "A Second World War concrete ammunition magazine stands beside the track.",
+    "pt": "Um paiol de munição de concreto, da Segunda Guerra, fica ao lado da trilha."
+   },
+   {
+    "en": "North Point Beach is 2 km by road from the Cape Moreton car park.",
+    "pt": "North Point Beach fica a 2 km, por estrada, do estacionamento do Cape Moreton."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Open at all times.",
+    "pt": "Aberto o tempo todo."
+   },
+   "price": {
+    "en": "No entry fee; a paid vehicle access permit is needed to drive on the island.",
+    "pt": "Não há ingresso; é preciso uma autorização de veículo paga para dirigir na ilha."
+   },
+   "access": {
+    "en": "High-clearance 4WD only: from the western beach via Bulwer–North Point Road and Yellow Patch, or from the eastern beach via Harpers Track.",
+    "pt": "Só com 4x4 alto: da praia oeste pela Bulwer–North Point Road e Yellow Patch, ou da praia leste pela Harpers Track."
+   },
+   "address": "North Point, Moreton Island",
+   "website": "https://parks.qld.gov.au/parks/gheebulum-kunungai-moreton-island/attractions/north-point"
+  },
+  "sources": [
+   {
+    "t": "North Point — Queensland Parks and Wildlife Service",
+    "u": "https://parks.qld.gov.au/parks/gheebulum-kunungai-moreton-island/attractions/north-point"
+   },
+   {
+    "t": "Honeymoon Bay track — Queensland Parks and Wildlife Service",
+    "u": "https://parks.qld.gov.au/parks/gheebulum-kunungai-moreton-island/journeys/honeymoon-bay-track"
+   },
+   {
+    "t": "Cape Moreton — Queensland Parks and Wildlife Service",
+    "u": "https://parks.qld.gov.au/parks/gheebulum-kunungai-moreton-island/attractions/cape-moreton"
+   },
+   {
+    "t": "Moreton Island camping: everything you need to know — Brisbane City Council",
+    "u": "https://brisbane.qld.gov.au/brisbetter/explore/moreton-island-camping-everything-you-need-to-know"
+   }
+  ],
+  "checked": "2026-12-04"
+ }
+]

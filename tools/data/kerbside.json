@@ -1,0 +1,1481 @@
+{
+ "source": "Kerbside large item collection schedule — Brisbane City Council Open Data (CC BY 4.0)",
+ "source_url": "https://data.brisbane.qld.gov.au/explore/dataset/kerbside-large-item-collection-schedule/",
+ "api": "https://data.brisbane.qld.gov.au/api/explore/v2.1/catalog/datasets/kerbside-large-item-collection-schedule/records",
+ "snapshot": "2026-12-04",
+ "financial_year": "2026-27",
+ "rows": [
+  {
+   "week": 1,
+   "suburb": "ALGESTER",
+   "collection": "2026-07-13",
+   "items_out": "2026-07-11",
+   "lat": -27.612727879808254,
+   "lng": 153.032551901892
+  },
+  {
+   "week": 1,
+   "suburb": "CALAMVALE",
+   "collection": "2026-07-13",
+   "items_out": "2026-07-11",
+   "lat": -27.6225695591334,
+   "lng": 153.0482146517339
+  },
+  {
+   "week": 1,
+   "suburb": "PARKINSON",
+   "collection": "2026-07-13",
+   "items_out": "2026-07-11",
+   "lat": -27.64277604742004,
+   "lng": 153.03032666365846
+  },
+  {
+   "week": 2,
+   "suburb": "AUCHENFLOWER",
+   "collection": "2026-07-20",
+   "items_out": "2026-07-18",
+   "lat": -27.473916072578902,
+   "lng": 152.9952010395173
+  },
+  {
+   "week": 2,
+   "suburb": "MILTON",
+   "collection": "2026-07-20",
+   "items_out": "2026-07-18",
+   "lat": -27.468616141253193,
+   "lng": 153.00516857204335
+  },
+  {
+   "week": 2,
+   "suburb": "ST LUCIA",
+   "collection": "2026-07-20",
+   "items_out": "2026-07-18",
+   "lat": -27.498984546793032,
+   "lng": 153.00443579464655
+  },
+  {
+   "week": 2,
+   "suburb": "TARINGA",
+   "collection": "2026-07-20",
+   "items_out": "2026-07-18",
+   "lat": -27.49333436471349,
+   "lng": 152.98117240564886
+  },
+  {
+   "week": 3,
+   "suburb": "ANSTEAD",
+   "collection": "2026-07-27",
+   "items_out": "2026-07-25",
+   "lat": -27.537808543512046,
+   "lng": 152.86162736265086
+  },
+  {
+   "week": 3,
+   "suburb": "BELLBOWRIE",
+   "collection": "2026-07-27",
+   "items_out": "2026-07-25",
+   "lat": -27.559152528476073,
+   "lng": 152.88352202442184
+  },
+  {
+   "week": 3,
+   "suburb": "CHUWAR",
+   "collection": "2026-07-27",
+   "items_out": "2026-07-25",
+   "lat": -27.547235553802413,
+   "lng": 152.7735483232749
+  },
+  {
+   "week": 3,
+   "suburb": "KARANA DOWNS",
+   "collection": "2026-07-27",
+   "items_out": "2026-07-25",
+   "lat": -27.542195206658015,
+   "lng": 152.81901051113388
+  },
+  {
+   "week": 3,
+   "suburb": "KHOLO",
+   "collection": "2026-07-27",
+   "items_out": "2026-07-25",
+   "lat": -27.511999794568364,
+   "lng": 152.78125868207283
+  },
+  {
+   "week": 3,
+   "suburb": "LAKE MANCHESTER",
+   "collection": "2026-07-27",
+   "items_out": "2026-07-25",
+   "lat": -27.44495748001011,
+   "lng": 152.77943969904712
+  },
+  {
+   "week": 3,
+   "suburb": "MOGGILL",
+   "collection": "2026-07-27",
+   "items_out": "2026-07-25",
+   "lat": -27.57987839051348,
+   "lng": 152.8771493854027
+  },
+  {
+   "week": 3,
+   "suburb": "MOUNT CROSBY",
+   "collection": "2026-07-27",
+   "items_out": "2026-07-25",
+   "lat": -27.528448740107496,
+   "lng": 152.81125313790938
+  },
+  {
+   "week": 3,
+   "suburb": "PINJARRA HILLS",
+   "collection": "2026-07-27",
+   "items_out": "2026-07-25",
+   "lat": -27.537978923488144,
+   "lng": 152.90867392521736
+  },
+  {
+   "week": 4,
+   "suburb": "BROOKFIELD",
+   "collection": "2026-08-03",
+   "items_out": "2026-08-01",
+   "lat": -27.48347634901363,
+   "lng": 152.9034908199694
+  },
+  {
+   "week": 4,
+   "suburb": "KENMORE",
+   "collection": "2026-08-03",
+   "items_out": "2026-08-01",
+   "lat": -27.516532298005533,
+   "lng": 152.9379542139502
+  },
+  {
+   "week": 4,
+   "suburb": "KENMORE HILLS",
+   "collection": "2026-08-03",
+   "items_out": "2026-08-01",
+   "lat": -27.49471701160227,
+   "lng": 152.92784577895756
+  },
+  {
+   "week": 4,
+   "suburb": "PULLENVALE",
+   "collection": "2026-08-03",
+   "items_out": "2026-08-01",
+   "lat": -27.51737056950758,
+   "lng": 152.88413325406594
+  },
+  {
+   "week": 4,
+   "suburb": "UPPER BROOKFIELD",
+   "collection": "2026-08-03",
+   "items_out": "2026-08-01",
+   "lat": -27.473000836698922,
+   "lng": 152.85111516215778
+  },
+  {
+   "week": 5,
+   "suburb": "JAMBOREE HEIGHTS",
+   "collection": "2026-08-10",
+   "items_out": "2026-08-08",
+   "lat": -27.556280280014615,
+   "lng": 152.93406193578798
+  },
+  {
+   "week": 5,
+   "suburb": "JINDALEE",
+   "collection": "2026-08-10",
+   "items_out": "2026-08-08",
+   "lat": -27.533977031130323,
+   "lng": 152.93820789167756
+  },
+  {
+   "week": 5,
+   "suburb": "MIDDLE PARK",
+   "collection": "2026-08-10",
+   "items_out": "2026-08-08",
+   "lat": -27.555964303921186,
+   "lng": 152.92226788620994
+  },
+  {
+   "week": 5,
+   "suburb": "MOUNT OMMANEY",
+   "collection": "2026-08-10",
+   "items_out": "2026-08-08",
+   "lat": -27.54604586734353,
+   "lng": 152.93216579522937
+  },
+  {
+   "week": 5,
+   "suburb": "RIVERHILLS",
+   "collection": "2026-08-10",
+   "items_out": "2026-08-08",
+   "lat": -27.56189678940614,
+   "lng": 152.9087302605835
+  },
+  {
+   "week": 5,
+   "suburb": "SINNAMON PARK",
+   "collection": "2026-08-10",
+   "items_out": "2026-08-08",
+   "lat": -27.543881363096148,
+   "lng": 152.94924531041
+  },
+  {
+   "week": 5,
+   "suburb": "WESTLAKE",
+   "collection": "2026-08-10",
+   "items_out": "2026-08-08",
+   "lat": -27.54840886425805,
+   "lng": 152.91269371174153
+  },
+  {
+   "week": 6,
+   "suburb": "CHAPEL HILL",
+   "collection": "2026-08-17",
+   "items_out": "2026-08-15",
+   "lat": -27.498668735543234,
+   "lng": 152.9487531814461
+  },
+  {
+   "week": 6,
+   "suburb": "FIG TREE POCKET",
+   "collection": "2026-08-17",
+   "items_out": "2026-08-15",
+   "lat": -27.528481769783877,
+   "lng": 152.96235963884092
+  },
+  {
+   "week": 6,
+   "suburb": "INDOOROOPILLY",
+   "collection": "2026-08-17",
+   "items_out": "2026-08-15",
+   "lat": -27.507328313026765,
+   "lng": 152.97980789291816
+  },
+  {
+   "week": 6,
+   "suburb": "TOOWONG",
+   "collection": "2026-08-17",
+   "items_out": "2026-08-15",
+   "lat": -27.481140903229345,
+   "lng": 152.98418758390127
+  },
+  {
+   "week": 7,
+   "suburb": "CHELMER",
+   "collection": "2026-08-24",
+   "items_out": "2026-08-22",
+   "lat": -27.512832356763408,
+   "lng": 152.97527461018106
+  },
+  {
+   "week": 7,
+   "suburb": "CORINDA",
+   "collection": "2026-08-24",
+   "items_out": "2026-08-22",
+   "lat": -27.54355262609784,
+   "lng": 152.98236537938612
+  },
+  {
+   "week": 7,
+   "suburb": "GRACEVILLE",
+   "collection": "2026-08-24",
+   "items_out": "2026-08-22",
+   "lat": -27.52169372076086,
+   "lng": 152.98213021371
+  },
+  {
+   "week": 7,
+   "suburb": "OXLEY",
+   "collection": "2026-08-24",
+   "items_out": "2026-08-22",
+   "lat": -27.561801218193043,
+   "lng": 152.97559282930118
+  },
+  {
+   "week": 7,
+   "suburb": "SEVENTEEN MILE ROCKS",
+   "collection": "2026-08-24",
+   "items_out": "2026-08-22",
+   "lat": -27.548115806853883,
+   "lng": 152.95724487805944
+  },
+  {
+   "week": 7,
+   "suburb": "SHERWOOD",
+   "collection": "2026-08-24",
+   "items_out": "2026-08-22",
+   "lat": -27.530830159312426,
+   "lng": 152.98144172604265
+  },
+  {
+   "week": 7,
+   "suburb": "SUMNER",
+   "collection": "2026-08-24",
+   "items_out": "2026-08-22",
+   "lat": -27.56547378779842,
+   "lng": 152.9333455061241
+  },
+  {
+   "week": 8,
+   "suburb": "ACACIA RIDGE",
+   "collection": "2026-08-31",
+   "items_out": "2026-08-29",
+   "lat": -27.585353617787106,
+   "lng": 153.02359161901882
+  },
+  {
+   "week": 8,
+   "suburb": "ARCHERFIELD",
+   "collection": "2026-08-31",
+   "items_out": "2026-08-29",
+   "lat": -27.568521908504238,
+   "lng": 153.01128350776233
+  },
+  {
+   "week": 8,
+   "suburb": "COOPERS PLAINS",
+   "collection": "2026-08-31",
+   "items_out": "2026-08-29",
+   "lat": -27.566137170155514,
+   "lng": 153.0369144913076
+  },
+  {
+   "week": 8,
+   "suburb": "HEATHWOOD",
+   "collection": "2026-08-31",
+   "items_out": "2026-08-29",
+   "lat": -27.63984745377149,
+   "lng": 152.98839536185096
+  },
+  {
+   "week": 8,
+   "suburb": "LARAPINTA",
+   "collection": "2026-08-31",
+   "items_out": "2026-08-29",
+   "lat": -27.64158231447984,
+   "lng": 153.00947751470275
+  },
+  {
+   "week": 8,
+   "suburb": "MACGREGOR",
+   "collection": "2026-08-31",
+   "items_out": "2026-08-29",
+   "lat": -27.565483435930332,
+   "lng": 153.07342957998404
+  },
+  {
+   "week": 8,
+   "suburb": "PALLARA",
+   "collection": "2026-08-31",
+   "items_out": "2026-08-29",
+   "lat": -27.61937833294753,
+   "lng": 153.00729914584426
+  },
+  {
+   "week": 8,
+   "suburb": "ROBERTSON",
+   "collection": "2026-08-31",
+   "items_out": "2026-08-29",
+   "lat": -27.56495140394605,
+   "lng": 153.05709592864255
+  },
+  {
+   "week": 8,
+   "suburb": "WILLAWONG",
+   "collection": "2026-08-31",
+   "items_out": "2026-08-29",
+   "lat": -27.596346055397305,
+   "lng": 153.0065382386837
+  },
+  {
+   "week": 9,
+   "suburb": "DARRA",
+   "collection": "2026-09-07",
+   "items_out": "2026-09-05",
+   "lat": -27.568314318400194,
+   "lng": 152.95247475789623
+  },
+  {
+   "week": 9,
+   "suburb": "ELLEN GROVE",
+   "collection": "2026-09-07",
+   "items_out": "2026-09-05",
+   "lat": -27.615347414647076,
+   "lng": 152.94390159375234
+  },
+  {
+   "week": 9,
+   "suburb": "FOREST LAKE",
+   "collection": "2026-09-07",
+   "items_out": "2026-09-05",
+   "lat": -27.621652242770036,
+   "lng": 152.9633578938552
+  },
+  {
+   "week": 9,
+   "suburb": "RICHLANDS",
+   "collection": "2026-09-07",
+   "items_out": "2026-09-05",
+   "lat": -27.58880562575164,
+   "lng": 152.9535369211845
+  },
+  {
+   "week": 9,
+   "suburb": "WACOL",
+   "collection": "2026-09-07",
+   "items_out": "2026-09-05",
+   "lat": -27.586902782910506,
+   "lng": 152.92078684747517
+  },
+  {
+   "week": 10,
+   "suburb": "DOOLANDELLA",
+   "collection": "2026-09-14",
+   "items_out": "2026-09-12",
+   "lat": -27.613184990344564,
+   "lng": 152.98561631788667
+  },
+  {
+   "week": 10,
+   "suburb": "DURACK",
+   "collection": "2026-09-14",
+   "items_out": "2026-09-12",
+   "lat": -27.589505311825267,
+   "lng": 152.98613427456604
+  },
+  {
+   "week": 10,
+   "suburb": "INALA",
+   "collection": "2026-09-14",
+   "items_out": "2026-09-12",
+   "lat": -27.594546135254735,
+   "lng": 152.97121633765656
+  },
+  {
+   "week": 11,
+   "suburb": "BALD HILLS",
+   "collection": "2026-10-06",
+   "items_out": "2026-10-03",
+   "lat": -27.306457694849897,
+   "lng": 153.01989526999344
+  },
+  {
+   "week": 11,
+   "suburb": "BRACKEN RIDGE",
+   "collection": "2026-10-06",
+   "items_out": "2026-10-03",
+   "lat": -27.31981639869563,
+   "lng": 153.03386027196993
+  },
+  {
+   "week": 11,
+   "suburb": "SHORNCLIFFE",
+   "collection": "2026-10-06",
+   "items_out": "2026-10-03",
+   "lat": -27.327388222505185,
+   "lng": 153.0815998068489
+  },
+  {
+   "week": 12,
+   "suburb": "BRIGHTON",
+   "collection": "2026-10-12",
+   "items_out": "2026-10-10",
+   "lat": -27.29620947538093,
+   "lng": 153.05715349596423
+  },
+  {
+   "week": 12,
+   "suburb": "DEAGON",
+   "collection": "2026-10-12",
+   "items_out": "2026-10-10",
+   "lat": -27.32780099810344,
+   "lng": 153.05886042957206
+  },
+  {
+   "week": 12,
+   "suburb": "FITZGIBBON",
+   "collection": "2026-10-12",
+   "items_out": "2026-10-10",
+   "lat": -27.338771144428915,
+   "lng": 153.0318246727174
+  },
+  {
+   "week": 12,
+   "suburb": "SANDGATE",
+   "collection": "2026-10-12",
+   "items_out": "2026-10-10",
+   "lat": -27.316877525262438,
+   "lng": 153.06488342152284
+  },
+  {
+   "week": 12,
+   "suburb": "TAIGUM",
+   "collection": "2026-10-12",
+   "items_out": "2026-10-10",
+   "lat": -27.342516723055105,
+   "lng": 153.04659725957083
+  },
+  {
+   "week": 13,
+   "suburb": "BOONDALL",
+   "collection": "2026-10-19",
+   "items_out": "2026-10-17",
+   "lat": -27.349044746879844,
+   "lng": 153.06942713993627
+  },
+  {
+   "week": 13,
+   "suburb": "NUDGEE",
+   "collection": "2026-10-19",
+   "items_out": "2026-10-17",
+   "lat": -27.369339584392648,
+   "lng": 153.09138101151572
+  },
+  {
+   "week": 13,
+   "suburb": "NUDGEE BEACH",
+   "collection": "2026-10-19",
+   "items_out": "2026-10-17",
+   "lat": -27.349275183222566,
+   "lng": 153.0960589575776
+  },
+  {
+   "week": 13,
+   "suburb": "PINKENBA",
+   "collection": "2026-10-19",
+   "items_out": "2026-10-17",
+   "lat": -27.39793480985926,
+   "lng": 153.13726559490289
+  },
+  {
+   "week": 13,
+   "suburb": "VIRGINIA",
+   "collection": "2026-10-19",
+   "items_out": "2026-10-17",
+   "lat": -27.377308655841293,
+   "lng": 153.06306811405054
+  },
+  {
+   "week": 13,
+   "suburb": "ZILLMERE",
+   "collection": "2026-10-19",
+   "items_out": "2026-10-17",
+   "lat": -27.35822984678512,
+   "lng": 153.03911948308627
+  },
+  {
+   "week": 14,
+   "suburb": "ALBION",
+   "collection": "2026-10-26",
+   "items_out": "2026-10-24",
+   "lat": -27.432623421768312,
+   "lng": 153.04356394722055
+  },
+  {
+   "week": 14,
+   "suburb": "BANYO",
+   "collection": "2026-10-26",
+   "items_out": "2026-10-24",
+   "lat": -27.379132279045002,
+   "lng": 153.08239826867623
+  },
+  {
+   "week": 14,
+   "suburb": "GEEBUNG",
+   "collection": "2026-10-26",
+   "items_out": "2026-10-24",
+   "lat": -27.372053736252614,
+   "lng": 153.04818594846603
+  },
+  {
+   "week": 14,
+   "suburb": "KALINGA",
+   "collection": "2026-10-26",
+   "items_out": "2026-10-24",
+   "lat": -27.40999759796084,
+   "lng": 153.04757898473568
+  },
+  {
+   "week": 14,
+   "suburb": "NORTHGATE",
+   "collection": "2026-10-26",
+   "items_out": "2026-10-24",
+   "lat": -27.391535954091943,
+   "lng": 153.0734934013139
+  },
+  {
+   "week": 14,
+   "suburb": "WOOLOOWIN",
+   "collection": "2026-10-26",
+   "items_out": "2026-10-24",
+   "lat": -27.419356817270728,
+   "lng": 153.04219717297119
+  },
+  {
+   "week": 15,
+   "suburb": "ASCOT",
+   "collection": "2026-11-02",
+   "items_out": "2026-10-31",
+   "lat": -27.429736902998542,
+   "lng": 153.06518075631908
+  },
+  {
+   "week": 15,
+   "suburb": "CLAYFIELD",
+   "collection": "2026-11-02",
+   "items_out": "2026-10-31",
+   "lat": -27.419341721620075,
+   "lng": 153.05413532912866
+  },
+  {
+   "week": 15,
+   "suburb": "HAMILTON",
+   "collection": "2026-11-02",
+   "items_out": "2026-10-31",
+   "lat": -27.439338327066203,
+   "lng": 153.06831369760232
+  },
+  {
+   "week": 15,
+   "suburb": "HENDRA",
+   "collection": "2026-11-02",
+   "items_out": "2026-10-31",
+   "lat": -27.41814605215178,
+   "lng": 153.07062533678874
+  },
+  {
+   "week": 16,
+   "suburb": "GORDON PARK",
+   "collection": "2026-11-09",
+   "items_out": "2026-11-07",
+   "lat": -27.416536620121747,
+   "lng": 153.02756627088866
+  },
+  {
+   "week": 16,
+   "suburb": "LUTWYCHE",
+   "collection": "2026-11-09",
+   "items_out": "2026-11-07",
+   "lat": -27.42180458221297,
+   "lng": 153.03263849229168
+  },
+  {
+   "week": 16,
+   "suburb": "NUNDAH",
+   "collection": "2026-11-09",
+   "items_out": "2026-11-07",
+   "lat": -27.40289192592098,
+   "lng": 153.06312486232153
+  },
+  {
+   "week": 16,
+   "suburb": "WAVELL HEIGHTS",
+   "collection": "2026-11-09",
+   "items_out": "2026-11-07",
+   "lat": -27.39387273801275,
+   "lng": 153.04698468408674
+  },
+  {
+   "week": 17,
+   "suburb": "KEDRON",
+   "collection": "2026-11-16",
+   "items_out": "2026-11-14",
+   "lat": -27.403949313653015,
+   "lng": 153.0307717488495
+  },
+  {
+   "week": 17,
+   "suburb": "STAFFORD",
+   "collection": "2026-11-16",
+   "items_out": "2026-11-14",
+   "lat": -27.40962929735554,
+   "lng": 153.01056390019926
+  },
+  {
+   "week": 17,
+   "suburb": "STAFFORD HEIGHTS",
+   "collection": "2026-11-16",
+   "items_out": "2026-11-14",
+   "lat": -27.397455312817833,
+   "lng": 153.0089655306466
+  },
+  {
+   "week": 18,
+   "suburb": "CARSELDINE",
+   "collection": "2026-11-23",
+   "items_out": "2026-11-21",
+   "lat": -27.346240196095064,
+   "lng": 153.01605872953658
+  },
+  {
+   "week": 18,
+   "suburb": "CHERMSIDE",
+   "collection": "2026-11-23",
+   "items_out": "2026-11-21",
+   "lat": -27.385113587146538,
+   "lng": 153.03229837435725
+  },
+  {
+   "week": 18,
+   "suburb": "CHERMSIDE WEST",
+   "collection": "2026-11-23",
+   "items_out": "2026-11-21",
+   "lat": -27.383689728231452,
+   "lng": 153.01244225660494
+  },
+  {
+   "week": 19,
+   "suburb": "ASPLEY",
+   "collection": "2026-11-30",
+   "items_out": "2026-11-28",
+   "lat": -27.366647132129735,
+   "lng": 153.0179396916187
+  },
+  {
+   "week": 19,
+   "suburb": "BRIDGEMAN DOWNS",
+   "collection": "2026-11-30",
+   "items_out": "2026-11-28",
+   "lat": -27.351393999589966,
+   "lng": 152.9942751663374
+  },
+  {
+   "week": 19,
+   "suburb": "MCDOWALL",
+   "collection": "2026-11-30",
+   "items_out": "2026-11-28",
+   "lat": -27.381552418959735,
+   "lng": 152.99218164168857
+  },
+  {
+   "week": 20,
+   "suburb": "FERNY GROVE",
+   "collection": "2026-12-07",
+   "items_out": "2026-12-05",
+   "lat": -27.403406563534567,
+   "lng": 152.9274831011978
+  },
+  {
+   "week": 20,
+   "suburb": "GAYTHORNE",
+   "collection": "2026-12-07",
+   "items_out": "2026-12-05",
+   "lat": -27.416594288531247,
+   "lng": 152.98172988096124
+  },
+  {
+   "week": 20,
+   "suburb": "KEPERRA",
+   "collection": "2026-12-07",
+   "items_out": "2026-12-05",
+   "lat": -27.41460977200339,
+   "lng": 152.95092963355236
+  },
+  {
+   "week": 20,
+   "suburb": "MITCHELTON",
+   "collection": "2026-12-07",
+   "items_out": "2026-12-05",
+   "lat": -27.411929897615302,
+   "lng": 152.970394562474
+  },
+  {
+   "week": 20,
+   "suburb": "UPPER KEDRON",
+   "collection": "2026-12-07",
+   "items_out": "2026-12-05",
+   "lat": -27.41838987477804,
+   "lng": 152.9167456977048
+  },
+  {
+   "week": 21,
+   "suburb": "BRISBANE CITY",
+   "collection": "2027-01-11",
+   "items_out": "2027-01-09",
+   "lat": -27.469763837138,
+   "lng": 153.0251484375912
+  },
+  {
+   "week": 21,
+   "suburb": "FORTITUDE VALLEY",
+   "collection": "2027-01-11",
+   "items_out": "2027-01-09",
+   "lat": -27.456776507361578,
+   "lng": 153.0356055653374
+  },
+  {
+   "week": 21,
+   "suburb": "NEW FARM",
+   "collection": "2027-01-11",
+   "items_out": "2027-01-09",
+   "lat": -27.467465631055695,
+   "lng": 153.0462407498768
+  },
+  {
+   "week": 21,
+   "suburb": "NEWSTEAD",
+   "collection": "2027-01-11",
+   "items_out": "2027-01-09",
+   "lat": -27.447620156377358,
+   "lng": 153.04497419664744
+  },
+  {
+   "week": 21,
+   "suburb": "SPRING HILL",
+   "collection": "2027-01-11",
+   "items_out": "2027-01-09",
+   "lat": -27.45935249028792,
+   "lng": 153.0243817957606
+  },
+  {
+   "week": 21,
+   "suburb": "TENERIFFE",
+   "collection": "2027-01-11",
+   "items_out": "2027-01-09",
+   "lat": -27.45610505377594,
+   "lng": 153.04831324623137
+  },
+  {
+   "week": 22,
+   "suburb": "ALDERLEY",
+   "collection": "2027-01-18",
+   "items_out": "2027-01-16",
+   "lat": -27.425265453854376,
+   "lng": 153.0010123830175
+  },
+  {
+   "week": 22,
+   "suburb": "ASHGROVE",
+   "collection": "2027-01-18",
+   "items_out": "2027-01-16",
+   "lat": -27.44309427323265,
+   "lng": 152.9839876848564
+  },
+  {
+   "week": 22,
+   "suburb": "GRANGE",
+   "collection": "2027-01-18",
+   "items_out": "2027-01-16",
+   "lat": -27.422503052052477,
+   "lng": 153.01533241255123
+  },
+  {
+   "week": 22,
+   "suburb": "WILSTON",
+   "collection": "2027-01-18",
+   "items_out": "2027-01-16",
+   "lat": -27.434646840482642,
+   "lng": 153.01874086447748
+  },
+  {
+   "week": 23,
+   "suburb": "ENOGGERA",
+   "collection": "2027-01-25",
+   "items_out": "2027-01-23",
+   "lat": -27.428382032234378,
+   "lng": 152.97382006631517
+  },
+  {
+   "week": 23,
+   "suburb": "ENOGGERA RESERVOIR",
+   "collection": "2027-01-25",
+   "items_out": "2027-01-23",
+   "lat": -27.433372057762835,
+   "lng": 152.87068461584076
+  },
+  {
+   "week": 23,
+   "suburb": "NEWMARKET",
+   "collection": "2027-01-25",
+   "items_out": "2027-01-23",
+   "lat": -27.435269647270758,
+   "lng": 153.00791841639935
+  },
+  {
+   "week": 23,
+   "suburb": "THE GAP",
+   "collection": "2027-01-25",
+   "items_out": "2027-01-23",
+   "lat": -27.445536638012378,
+   "lng": 152.94148028377012
+  },
+  {
+   "week": 24,
+   "suburb": "BOWEN HILLS",
+   "collection": "2027-02-01",
+   "items_out": "2027-01-30",
+   "lat": -27.44472191930944,
+   "lng": 153.03667623865445
+  },
+  {
+   "week": 24,
+   "suburb": "EVERTON PARK",
+   "collection": "2027-02-01",
+   "items_out": "2027-01-30",
+   "lat": -27.400356271336456,
+   "lng": 152.9876687835053
+  },
+  {
+   "week": 24,
+   "suburb": "HERSTON",
+   "collection": "2027-02-01",
+   "items_out": "2027-01-30",
+   "lat": -27.44842502329167,
+   "lng": 153.02196599253548
+  },
+  {
+   "week": 24,
+   "suburb": "KELVIN GROVE",
+   "collection": "2027-02-01",
+   "items_out": "2027-01-30",
+   "lat": -27.449227008014233,
+   "lng": 153.01203914407182
+  },
+  {
+   "week": 24,
+   "suburb": "WINDSOR",
+   "collection": "2027-02-01",
+   "items_out": "2027-01-30",
+   "lat": -27.434440495359507,
+   "lng": 153.03014991392206
+  },
+  {
+   "week": 25,
+   "suburb": "BARDON",
+   "collection": "2027-02-08",
+   "items_out": "2027-02-06",
+   "lat": -27.460058882286244,
+   "lng": 152.97818534343864
+  },
+  {
+   "week": 25,
+   "suburb": "PADDINGTON",
+   "collection": "2027-02-08",
+   "items_out": "2027-02-06",
+   "lat": -27.460383474926655,
+   "lng": 152.99756045449732
+  },
+  {
+   "week": 25,
+   "suburb": "PETRIE TERRACE",
+   "collection": "2027-02-08",
+   "items_out": "2027-02-06",
+   "lat": -27.463195075160794,
+   "lng": 153.0131889376999
+  },
+  {
+   "week": 25,
+   "suburb": "RED HILL",
+   "collection": "2027-02-08",
+   "items_out": "2027-02-06",
+   "lat": -27.45212189731196,
+   "lng": 153.00240044435384
+  },
+  {
+   "week": 26,
+   "suburb": "BALMORAL",
+   "collection": "2027-02-15",
+   "items_out": "2027-02-13",
+   "lat": -27.45638500351107,
+   "lng": 153.06771943755274
+  },
+  {
+   "week": 26,
+   "suburb": "BULIMBA",
+   "collection": "2027-02-15",
+   "items_out": "2027-02-13",
+   "lat": -27.447942073988674,
+   "lng": 153.0592149440993
+  },
+  {
+   "week": 26,
+   "suburb": "CANNON HILL",
+   "collection": "2027-02-15",
+   "items_out": "2027-02-13",
+   "lat": -27.4723511634684,
+   "lng": 153.09495172879176
+  },
+  {
+   "week": 26,
+   "suburb": "MORNINGSIDE",
+   "collection": "2027-02-15",
+   "items_out": "2027-02-13",
+   "lat": -27.4615568549659,
+   "lng": 153.0765003935761
+  },
+  {
+   "week": 26,
+   "suburb": "MURARRIE",
+   "collection": "2027-02-15",
+   "items_out": "2027-02-13",
+   "lat": -27.452438973374843,
+   "lng": 153.10842337410867
+  },
+  {
+   "week": 27,
+   "suburb": "HAWTHORNE",
+   "collection": "2027-02-22",
+   "items_out": "2027-02-20",
+   "lat": -27.46374779593786,
+   "lng": 153.0586831273862
+  },
+  {
+   "week": 27,
+   "suburb": "HEMMANT",
+   "collection": "2027-02-22",
+   "items_out": "2027-02-20",
+   "lat": -27.446575704641237,
+   "lng": 153.13130462103524
+  },
+  {
+   "week": 27,
+   "suburb": "LOTA",
+   "collection": "2027-02-22",
+   "items_out": "2027-02-20",
+   "lat": -27.468138433159357,
+   "lng": 153.19083135841456
+  },
+  {
+   "week": 27,
+   "suburb": "LYTTON",
+   "collection": "2027-02-22",
+   "items_out": "2027-02-20",
+   "lat": -27.422292234000754,
+   "lng": 153.15064789628704
+  },
+  {
+   "week": 27,
+   "suburb": "WYNNUM",
+   "collection": "2027-02-22",
+   "items_out": "2027-02-20",
+   "lat": -27.438064076152983,
+   "lng": 153.1691348055277
+  },
+  {
+   "week": 28,
+   "suburb": "BELMONT",
+   "collection": "2027-03-01",
+   "items_out": "2027-02-27",
+   "lat": -27.509065456105194,
+   "lng": 153.1334674320583
+  },
+  {
+   "week": 28,
+   "suburb": "CHANDLER",
+   "collection": "2027-03-01",
+   "items_out": "2027-02-27",
+   "lat": -27.514987577638117,
+   "lng": 153.16842064347438
+  },
+  {
+   "week": 28,
+   "suburb": "GUMDALE",
+   "collection": "2027-03-01",
+   "items_out": "2027-02-27",
+   "lat": -27.49589055143568,
+   "lng": 153.15720404572158
+  },
+  {
+   "week": 28,
+   "suburb": "MANLY",
+   "collection": "2027-03-01",
+   "items_out": "2027-02-27",
+   "lat": -27.453650264729852,
+   "lng": 153.18716841557034
+  },
+  {
+   "week": 28,
+   "suburb": "RANSOME",
+   "collection": "2027-03-01",
+   "items_out": "2027-02-27",
+   "lat": -27.48665773195824,
+   "lng": 153.1822005322684
+  },
+  {
+   "week": 28,
+   "suburb": "WYNNUM WEST",
+   "collection": "2027-03-01",
+   "items_out": "2027-02-27",
+   "lat": -27.452241665617446,
+   "lng": 153.15180193572365
+  },
+  {
+   "week": 29,
+   "suburb": "MANLY WEST",
+   "collection": "2027-03-08",
+   "items_out": "2027-03-06",
+   "lat": -27.46713895164312,
+   "lng": 153.16630760825748
+  },
+  {
+   "week": 29,
+   "suburb": "TINGALPA",
+   "collection": "2027-03-08",
+   "items_out": "2027-03-06",
+   "lat": -27.473534639794046,
+   "lng": 153.12715084898835
+  },
+  {
+   "week": 29,
+   "suburb": "WAKERLEY",
+   "collection": "2027-03-08",
+   "items_out": "2027-03-06",
+   "lat": -27.482763528767936,
+   "lng": 153.1580257824947
+  },
+  {
+   "week": 30,
+   "suburb": "CARINA",
+   "collection": "2027-03-15",
+   "items_out": "2027-03-13",
+   "lat": -27.487774118043518,
+   "lng": 153.0990133638837
+  },
+  {
+   "week": 30,
+   "suburb": "CARINA HEIGHTS",
+   "collection": "2027-03-15",
+   "items_out": "2027-03-13",
+   "lat": -27.507430168419727,
+   "lng": 153.0910963699833
+  },
+  {
+   "week": 30,
+   "suburb": "MANSFIELD",
+   "collection": "2027-03-15",
+   "items_out": "2027-03-13",
+   "lat": -27.53553790120314,
+   "lng": 153.10421830975872
+  },
+  {
+   "week": 31,
+   "suburb": "CAMP HILL",
+   "collection": "2027-03-22",
+   "items_out": "2027-03-20",
+   "lat": -27.495778010223248,
+   "lng": 153.07785448105665
+  },
+  {
+   "week": 31,
+   "suburb": "CARINDALE",
+   "collection": "2027-03-22",
+   "items_out": "2027-03-20",
+   "lat": -27.511525110297427,
+   "lng": 153.1129860226307
+  },
+  {
+   "week": 32,
+   "suburb": "HIGHGATE HILL",
+   "collection": "2027-04-19",
+   "items_out": "2027-04-17",
+   "lat": -27.487665666216248,
+   "lng": 153.0172882327828
+  },
+  {
+   "week": 32,
+   "suburb": "KANGAROO POINT",
+   "collection": "2027-04-19",
+   "items_out": "2027-04-17",
+   "lat": -27.47542840239521,
+   "lng": 153.03616313073366
+  },
+  {
+   "week": 32,
+   "suburb": "SOUTH BRISBANE",
+   "collection": "2027-04-19",
+   "items_out": "2027-04-17",
+   "lat": -27.478054572494912,
+   "lng": 153.01941843334197
+  },
+  {
+   "week": 32,
+   "suburb": "WEST END",
+   "collection": "2027-04-19",
+   "items_out": "2027-04-17",
+   "lat": -27.483791069427593,
+   "lng": 153.0051992930676
+  },
+  {
+   "week": 33,
+   "suburb": "ANNERLEY",
+   "collection": "2027-04-26",
+   "items_out": "2027-04-24",
+   "lat": -27.51243633488643,
+   "lng": 153.03235099760514
+  },
+  {
+   "week": 33,
+   "suburb": "DUTTON PARK",
+   "collection": "2027-04-26",
+   "items_out": "2027-04-24",
+   "lat": -27.4954506266506,
+   "lng": 153.0258515561901
+  },
+  {
+   "week": 33,
+   "suburb": "FAIRFIELD",
+   "collection": "2027-04-26",
+   "items_out": "2027-04-24",
+   "lat": -27.50665165832281,
+   "lng": 153.0233511480431
+  },
+  {
+   "week": 33,
+   "suburb": "TENNYSON",
+   "collection": "2027-04-26",
+   "items_out": "2027-04-24",
+   "lat": -27.52684992698574,
+   "lng": 153.00022447313688
+  },
+  {
+   "week": 33,
+   "suburb": "YEERONGPILLY",
+   "collection": "2027-04-26",
+   "items_out": "2027-04-24",
+   "lat": -27.529526140308473,
+   "lng": 153.01225112863852
+  },
+  {
+   "week": 33,
+   "suburb": "YERONGA",
+   "collection": "2027-04-26",
+   "items_out": "2027-04-24",
+   "lat": -27.513408924829275,
+   "lng": 153.0126369047175
+  },
+  {
+   "week": 34,
+   "suburb": "EAST BRISBANE",
+   "collection": "2027-05-03",
+   "items_out": "2027-05-01",
+   "lat": -27.48333072921184,
+   "lng": 153.04672902208827
+  },
+  {
+   "week": 34,
+   "suburb": "MOOROOKA",
+   "collection": "2027-05-03",
+   "items_out": "2027-05-01",
+   "lat": -27.53424732694115,
+   "lng": 153.0245692763181
+  },
+  {
+   "week": 34,
+   "suburb": "ROCKLEA",
+   "collection": "2027-05-03",
+   "items_out": "2027-05-01",
+   "lat": -27.551070789606687,
+   "lng": 153.0018266367175
+  },
+  {
+   "week": 34,
+   "suburb": "WOOLLOONGABBA",
+   "collection": "2027-05-03",
+   "items_out": "2027-05-01",
+   "lat": -27.492927267220633,
+   "lng": 153.03685682518088
+  },
+  {
+   "week": 35,
+   "suburb": "COORPAROO",
+   "collection": "2027-05-10",
+   "items_out": "2027-05-08",
+   "lat": -27.499069698073644,
+   "lng": 153.0615403056655
+  },
+  {
+   "week": 35,
+   "suburb": "NORMAN PARK",
+   "collection": "2027-05-10",
+   "items_out": "2027-05-08",
+   "lat": -27.47912063991232,
+   "lng": 153.06173123359562
+  },
+  {
+   "week": 35,
+   "suburb": "SEVEN HILLS",
+   "collection": "2027-05-10",
+   "items_out": "2027-05-08",
+   "lat": -27.479794671812964,
+   "lng": 153.07804627138046
+  },
+  {
+   "week": 36,
+   "suburb": "GREENSLOPES",
+   "collection": "2027-05-17",
+   "items_out": "2027-05-15",
+   "lat": -27.50929010972273,
+   "lng": 153.04794046385192
+  },
+  {
+   "week": 36,
+   "suburb": "HOLLAND PARK",
+   "collection": "2027-05-17",
+   "items_out": "2027-05-15",
+   "lat": -27.518767570322723,
+   "lng": 153.07081108489493
+  },
+  {
+   "week": 36,
+   "suburb": "HOLLAND PARK WEST",
+   "collection": "2027-05-17",
+   "items_out": "2027-05-15",
+   "lat": -27.526625059625,
+   "lng": 153.06103801161646
+  },
+  {
+   "week": 36,
+   "suburb": "STONES CORNER",
+   "collection": "2027-05-17",
+   "items_out": "2027-05-15",
+   "lat": -27.499419147835123,
+   "lng": 153.04666906990354
+  },
+  {
+   "week": 37,
+   "suburb": "NATHAN",
+   "collection": "2027-05-24",
+   "items_out": "2027-05-22",
+   "lat": -27.548659130035993,
+   "lng": 153.05318990048607
+  },
+  {
+   "week": 37,
+   "suburb": "SALISBURY",
+   "collection": "2027-05-24",
+   "items_out": "2027-05-22",
+   "lat": -27.549693200133902,
+   "lng": 153.03298201653814
+  },
+  {
+   "week": 37,
+   "suburb": "TARRAGINDI",
+   "collection": "2027-05-24",
+   "items_out": "2027-05-22",
+   "lat": -27.52707293725184,
+   "lng": 153.04544244549933
+  },
+  {
+   "week": 38,
+   "suburb": "MOUNT GRAVATT",
+   "collection": "2027-05-31",
+   "items_out": "2027-05-29",
+   "lat": -27.540219199693812,
+   "lng": 153.07158078681852
+  },
+  {
+   "week": 38,
+   "suburb": "MOUNT GRAVATT EAST",
+   "collection": "2027-05-31",
+   "items_out": "2027-05-29",
+   "lat": -27.529969343801163,
+   "lng": 153.08719099908916
+  },
+  {
+   "week": 38,
+   "suburb": "UPPER MOUNT GRAVATT",
+   "collection": "2027-05-31",
+   "items_out": "2027-05-29",
+   "lat": -27.55371800489228,
+   "lng": 153.08120095123783
+  },
+  {
+   "week": 39,
+   "suburb": "BURBANK",
+   "collection": "2027-06-07",
+   "items_out": "2027-06-05",
+   "lat": -27.561212860705627,
+   "lng": 153.16037124562467
+  },
+  {
+   "week": 39,
+   "suburb": "EIGHT MILE PLAINS",
+   "collection": "2027-06-07",
+   "items_out": "2027-06-05",
+   "lat": -27.579773846372884,
+   "lng": 153.09268030314652
+  },
+  {
+   "week": 39,
+   "suburb": "MACKENZIE",
+   "collection": "2027-06-07",
+   "items_out": "2027-06-05",
+   "lat": -27.540383296006382,
+   "lng": 153.1287332532113
+  },
+  {
+   "week": 39,
+   "suburb": "ROCHEDALE",
+   "collection": "2027-06-07",
+   "items_out": "2027-06-05",
+   "lat": -27.570641833365674,
+   "lng": 153.1228227973849
+  },
+  {
+   "week": 39,
+   "suburb": "WISHART",
+   "collection": "2027-06-07",
+   "items_out": "2027-06-05",
+   "lat": -27.55502965881315,
+   "lng": 153.10120431935187
+  },
+  {
+   "week": 40,
+   "suburb": "DREWVALE",
+   "collection": "2027-06-14",
+   "items_out": "2027-06-12",
+   "lat": -27.647711533225884,
+   "lng": 153.05476468171486
+  },
+  {
+   "week": 40,
+   "suburb": "KURABY",
+   "collection": "2027-06-14",
+   "items_out": "2027-06-12",
+   "lat": -27.60719260709787,
+   "lng": 153.09357172563801
+  },
+  {
+   "week": 40,
+   "suburb": "RUNCORN",
+   "collection": "2027-06-14",
+   "items_out": "2027-06-12",
+   "lat": -27.597924491206502,
+   "lng": 153.07655819651973
+  },
+  {
+   "week": 40,
+   "suburb": "STRETTON",
+   "collection": "2027-06-14",
+   "items_out": "2027-06-12",
+   "lat": -27.62389021625782,
+   "lng": 153.06735421821833
+  },
+  {
+   "week": 41,
+   "suburb": "KARAWATHA",
+   "collection": "2027-06-21",
+   "items_out": "2027-06-19",
+   "lat": -27.63474756247109,
+   "lng": 153.08193759649694
+  },
+  {
+   "week": 41,
+   "suburb": "SUNNYBANK",
+   "collection": "2027-06-21",
+   "items_out": "2027-06-19",
+   "lat": -27.57816396318319,
+   "lng": 153.0593794443563
+  },
+  {
+   "week": 41,
+   "suburb": "SUNNYBANK HILLS",
+   "collection": "2027-06-21",
+   "items_out": "2027-06-19",
+   "lat": -27.596146834969304,
+   "lng": 153.0523796197162
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "slug": "monuments-of-brisbane",
+ "order": 12,
+ "date": "2026-11-30",
+ "title": {
+  "en": "Five monuments and memorials of Brisbane",
+  "pt": "Cinco monumentos e memoriais de Brisbane"
+ },
+ "dek": {
+  "en": "A convict windmill, an eternal flame, a pagoda carved in Kathmandu, a square of statues and a park named in the middle of a war: five places, five very different stories.",
+  "pt": "Um moinho erguido por condenados, uma chama eterna, um pagode entalhado em Katmandu, uma praça de estátuas e um parque batizado em plena guerra: cinco lugares, cinco histórias bem diferentes."
+ },
+ "image": "File:Shrine of Remembrance, seen from ANZAC Square, Brisbane, 2020.jpg",
+ "intro": {
+  "en": "Brisbane's monuments are not grand avenues of bronze. They are scattered and often surprising, which makes finding them half the pleasure: the oldest is a working structure from the penal colony, one is a survivor of a world's fair, and the most solemn sits across the road from the main railway station.\n\nAll five are free to see, and four of them are within walking distance of the CBD, so a comfortable pair of shoes is the only ticket you need.",
+  "pt": "Os monumentos de Brisbane não formam grandes avenidas de bronze. Estão espalhados e muitas vezes surpreendem, e encontrá-los já é metade da graça: o mais antigo é uma construção de trabalho da colônia penal, um é sobrevivente de uma exposição mundial, e o mais solene fica do outro lado da rua da principal estação de trem.\n\nOs cinco podem ser vistos de graça, e quatro deles ficam a uma caminhada do centro; o único ingresso necessário é um sapato confortável."
+ },
+ "items": [
+  {
+   "title": {
+    "en": "The Old Windmill",
+    "pt": "The Old Windmill"
+   },
+   "text": {
+    "en": "Convicts of the Moreton Bay penal settlement built this tower on Wickham Terrace in 1828, and it is the oldest surviving convict-built structure in Queensland and the oldest windmill tower in Australia. When the wind dropped, convicts worked a treadmill to grind the grain, and the treadmill doubled as a punishment. Milling ended in 1845; the interior is closed, but the tower can be seen at any time.",
+    "pt": "Condenados da colônia penal de Moreton Bay ergueram esta torre na Wickham Terrace em 1828, e ela é a construção feita por condenados mais antiga que resta em Queensland e a torre de moinho mais antiga da Austrália. Quando o vento parava, os condenados moviam uma roda de andar para moer o grão, e essa roda também servia de castigo. A moagem acabou em 1845; o interior é fechado, mas a torre pode ser vista a qualquer hora."
+   },
+   "image": "File:The Old Windmill, Brisbane, 2026.jpg",
+   "place_slug": "old-windmill"
+  },
+  {
+   "title": {
+    "en": "Anzac Square and the Shrine of Remembrance",
+    "pt": "Anzac Square e o Shrine of Remembrance"
+   },
+   "text": {
+    "en": "Queensland's main war memorial park faces Central station. At its heart, 18 Doric columns of Helidon sandstone ring an Eternal Flame in a bronze urn, dedicated on Armistice Day, 11 November 1930. A restoration finished in 2019 opened free memorial galleries beneath the Shrine, run by the State Library of Queensland.",
+    "pt": "O principal parque memorial de guerra de Queensland fica de frente para a estação Central. No centro, 18 colunas dóricas de arenito de Helidon cercam uma Chama Eterna numa urna de bronze, dedicada no Dia do Armistício, 11 de novembro de 1930. Uma restauração concluída em 2019 abriu galerias memoriais gratuitas sob o santuário, administradas pela State Library of Queensland."
+   },
+   "image": "File:Eternal flame, Shrine of Remembrance, ANZAC Square, Brisbane, Anzac Day 2019 02.jpg",
+   "place_slug": "anzac-square"
+  },
+  {
+   "title": {
+    "en": "Nepal Peace Pagoda",
+    "pt": "Nepal Peace Pagoda"
+   },
+   "text": {
+    "en": "Nepal's pavilion at World Expo 88 never left. Nepalese families in Kathmandu spent two years carving about 80 tonnes of timber for it, and Australian workers assembled the pieces under Nepalese supervision. It is the only international Expo pavilion still at South Bank, moved to its riverside spot in 1992 and now heritage-listed.",
+    "pt": "O pavilhão do Nepal na World Expo 88 nunca foi embora. Famílias nepalesas em Katmandu passaram dois anos entalhando cerca de 80 toneladas de madeira para ele, e operários australianos montaram as peças sob supervisão nepalesa. É o único pavilhão internacional da Expo que continua em South Bank; foi levado para a beira do rio em 1992 e hoje é tombado."
+   },
+   "image": "File:Nepalese Peace Pagoda Southbank Parklands South Brisbane P1100342.jpg",
+   "place_slug": "nepal-peace-pagoda"
+  },
+  {
+   "title": {
+    "en": "King George Square's statues",
+    "pt": "As estátuas da King George Square"
+   },
+   "text": {
+    "en": "The civic square in front of City Hall was named for King George V after his death in 1936, and his memorial was unveiled in 1938. Around the paving stand the Petrie Tableau and the Speakers' Corner figures of Steele Rudd, Emma Miller and Charles Lilley. Brass lions guard the City Hall steps.",
+    "pt": "A praça cívica em frente ao City Hall recebeu o nome do rei George V depois da morte dele, em 1936, e o memorial ao rei foi inaugurado em 1938. Em volta ficam o Petrie Tableau e as figuras do Speakers' Corner, Steele Rudd, Emma Miller e Charles Lilley. Leões de latão guardam a escadaria do City Hall."
+   },
+   "place_slug": "king-george-square"
+  },
+  {
+   "title": {
+    "en": "Anzac Park, Toowong",
+    "pt": "Anzac Park, Toowong"
+   },
+   "text": {
+    "en": "According to the council's heritage register, the Toowong Town Council bought this hillside in 1916, while the First World War was still being fought, and named it Anzac Park. The Australian War Memorial's Places of Pride register describes it as Australia's first Anzac Park. An Avenue of Honour lines Wool Street, and a memorial grove for defence chaplains was completed in 2024.",
+    "pt": "Segundo o registro de patrimônio da prefeitura, o conselho municipal de Toowong comprou esta encosta em 1916, com a Primeira Guerra ainda em curso, e a batizou de Anzac Park. O registro Places of Pride, do Australian War Memorial, a descreve como o primeiro Anzac Park da Austrália. Uma Avenue of Honour acompanha a Wool Street, e um bosque memorial aos capelães militares foi concluído em 2024."
+   },
+   "place_slug": "anzac-park-toowong"
+  }
+ ],
+ "outro": {
+  "en": "While you are at the Old Windmill, look at the lawn next door and imagine what lies underneath: the brick Spring Hill Reservoirs of 1871 and 1882, which open for performances and heritage days.",
+  "pt": "Quando for ao Old Windmill, repare no gramado ao lado e imagine o que existe embaixo dele: os reservatórios de tijolo de Spring Hill, de 1871 e 1882, que abrem para espetáculos e dias de portas abertas."
+ },
+ "cta": {
+  "route": "places",
+  "hash": "monument",
+  "label": {
+   "en": "See all 3 monuments in the landmarks list",
+   "pt": "Veja os 3 monumentos na lista de marcos"
+  }
+ },
+ "sources": [
+  {
+   "t": "The Old Windmill, Brisbane — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/The_Old_Windmill,_Brisbane"
+  },
+  {
+   "t": "ANZAC Square, Brisbane — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/ANZAC_Square,_Brisbane"
+  },
+  {
+   "t": "Nepalese Peace Pagoda — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Nepalese_Peace_Pagoda"
+  },
+  {
+   "t": "King George Square — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/King_George_Square"
+  },
+  {
+   "t": "Anzac Park, Toowong — Places of Pride, Australian War Memorial",
+   "u": "https://placesofpride.awm.gov.au/stories/271686/anzac-park-toowong"
+  }
+ ]
+}

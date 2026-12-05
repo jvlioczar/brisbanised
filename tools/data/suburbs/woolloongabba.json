@@ -1,0 +1,57 @@
+{
+ "slug": "woolloongabba",
+ "name": "Woolloongabba",
+ "checked": "2026-11-30",
+ "intro": {
+  "en": "Woolloongabba, south-east of the city across the river, gave its nickname to its most famous neighbour: the Gabba, the Brisbane Cricket Ground, which hosted its first cricket match in 1896 and has been the home of the AFL's Brisbane Lions since 1992. Around it, Stanley Street and the Fiveways junction, once Brisbane's busiest intersection according to the city council, carry the suburb's older shops and pubs.\n\nAn 1858 map shows a chain of waterholes here known as One Mile Swamp, and building lots were sold in 1855. Stanley Street grew into a major shopping strip from the 1860s, and rail yards and timber mills made the area a working hub until the yards closed in 1969. On Annerley Road, the Princess Theatre of 1889 is, in the council's words, the oldest surviving purpose-built theatre on the Australian mainland.\n\nThe suburb is in the middle of big changes. Under plans announced by the Queensland Government in March 2025, a new 63,000-seat stadium at Victoria Park will host the 2032 Olympic ceremonies and later take over the Gabba's cricket and football, and the Gabba will be demolished after the Games. In November 2026 the government named the consortium for a 17,000-seat Brisbane Arena beside the new underground Cross River Rail station, with almost 4,000 homes planned for the stadium site after 2032.",
+  "pt": "Woolloongabba, a sudeste do centro, do outro lado do rio, deu o apelido ao seu vizinho mais famoso: o Gabba, o Brisbane Cricket Ground, que recebeu sua primeira partida de críquete em 1896 e desde 1992 é a casa do Brisbane Lions, time da liga de futebol australiano (AFL). Ao redor, a Stanley Street e o cruzamento de Fiveways, que segundo a prefeitura já foi o mais movimentado de Brisbane, reúnem as lojas e os pubs mais antigos do bairro.\n\nUm mapa de 1858 mostra ali uma sequência de lagoas chamada One Mile Swamp, e os primeiros lotes foram vendidos em 1855. A Stanley Street virou uma grande rua comercial a partir dos anos 1860, e pátios ferroviários e serrarias fizeram da área um polo de trabalho até o fechamento dos pátios, em 1969. Na Annerley Road, o Princess Theatre, de 1889, é, nas palavras da prefeitura, o teatro construído para esse fim mais antigo ainda de pé no continente australiano.\n\nO bairro vive grandes mudanças. Pelo plano anunciado pelo governo de Queensland em março de 2025, um novo estádio de 63 mil lugares no Victoria Park vai receber as cerimônias olímpicas de 2032 e depois herdar o críquete e o futebol do Gabba, que será demolido após os Jogos. Em novembro de 2026, o governo anunciou o consórcio da Brisbane Arena, de 17 mil lugares, ao lado da nova estação subterrânea do Cross River Rail, e há quase 4 mil moradias previstas para o terreno do estádio depois de 2032."
+ },
+ "known_for": [
+  {
+   "en": "The Gabba, home ground of Queensland cricket and the Brisbane Lions",
+   "pt": "O Gabba, casa do críquete de Queensland e do Brisbane Lions"
+  },
+  {
+   "en": "The Princess Theatre (1889) on Annerley Road",
+   "pt": "O Princess Theatre (1889), na Annerley Road"
+  },
+  {
+   "en": "Stanley Street and the Fiveways, the historic shopping heart",
+   "pt": "A Stanley Street e o Fiveways, o centro comercial histórico"
+  },
+  {
+   "en": "The planned Brisbane Arena and Cross River Rail station",
+   "pt": "A futura Brisbane Arena e a estação do Cross River Rail"
+  }
+ ],
+ "name_origin": {
+  "en": "From an Aboriginal (Yuggera) expression whose meaning is disputed: the State Library of Queensland gives 'whirling water', for the waterholes once here, and notes a second reading, 'fighting place', while Brisbane City Council gives 'fight talk place'.",
+  "pt": "Vem de uma expressão aborígene (yuggera) de significado discutido: a State Library of Queensland traz 'água em redemoinho', por causa das lagoas que existiam ali, e cita uma segunda leitura, 'lugar de luta', enquanto a prefeitura de Brisbane traz 'lugar de conversa de briga'."
+ },
+ "sources": [
+  {
+   "t": "Woolloongabba — Queensland Places",
+   "u": "https://queenslandplaces.com.au/woolloongabba"
+  },
+  {
+   "t": "Aboriginal placenames of South-East Queensland — State Library of Queensland",
+   "u": "https://www.slq.qld.gov.au/sites/default/files/IYIL%20Factsheet%20-%20SEQ%20Placenames_0.pdf"
+  },
+  {
+   "t": "Woolloongabba heritage trail — Brisbane City Council",
+   "u": "https://www.brisbane.qld.gov.au/things-to-see-and-do/outdoor-activities/walking/walking-trails/heritage-trails/woolloongabba-heritage-trail"
+  },
+  {
+   "t": "Gabba's end date set with new Brisbane stadium announcement — cricket.com.au",
+   "u": "https://www.cricket.com.au/news/4238448/gabbas-end-date-set-with-new-brisbane-stadium-announcement"
+  },
+  {
+   "t": "Queensland government reveals successful tenderer for $1.4 billion Brisbane Arena — ABC News",
+   "u": "https://www.abc.net.au/news/2026-11-15/qld-government-reveals-brisbane-arena-gabba-olympics-tender/107387252"
+  },
+  {
+   "t": "Project overview — Cross River Rail",
+   "u": "https://crossriverrail.qld.gov.au/about/project-overview/"
+  }
+ ]
+}

@@ -1,0 +1,2849 @@
+[
+ {
+  "slug": "mount-coot-tha-lookout",
+  "section": "lookouts",
+  "type": "lookout",
+  "name": {
+   "en": "Mount Coot-tha Summit Lookout",
+   "pt": "Mirante do Mount Coot-tha"
+  },
+  "suburb": "Mount Coot-tha",
+  "region": "brisbane",
+  "lat": -27.4848,
+  "lng": 152.9592,
+  "tags": [
+   "free",
+   "views",
+   "night"
+  ],
+  "order": 1,
+  "summary": {
+   "en": "The classic panorama of Brisbane from the city's highest point, a heritage-listed lookout platform with a café, a short trip from the CBD.",
+   "pt": "O panorama clássico de Brisbane a partir do ponto mais alto da cidade, um mirante tombado com café, a pouca distância do centro."
+  },
+  "desc": {
+   "en": "Mount Coot-tha, on Yugara country west of the CBD, is the high point of Brisbane; travel guides give the summit as 287 m, while Wikipedia's lookout article gives 226 m for the peak. Europeans first called it One-Tree-Hill, and it took its current name around 1880. The name is often linked to an Aboriginal word for honey, though that origin is disputed.\n\nA kiosk has stood at the summit since about 1918, enlarged in 1928, and the octagonal lookout platform was designed in 1950 by Frank Costello. The lookout was entered on the Queensland Heritage Register in 1995. From the platform the view sweeps over the city and on clear days out to Moreton Bay, and the Summit Restaurant and Kuta Café sit beside it.\n\nThe summit is the crown of a forest reserve of about 1,500 hectares, with the Brisbane Botanic Gardens and the planetarium at its foot. It draws crowds at dawn and dusk, and on Riverfire night.",
+   "pt": "O Mount Coot-tha, em terra yugara a oeste do centro, é o ponto alto de Brisbane; guias de viagem dão 287 m para o cume, enquanto o artigo da Wikipedia sobre o mirante fala em 226 m. Os europeus o chamaram primeiro de One-Tree-Hill, e o nome atual veio por volta de 1880. Costuma-se ligar o nome a uma palavra aborígine para mel, mas essa origem é contestada.\n\nUm quiosque existe no alto desde cerca de 1918, ampliado em 1928, e a plataforma octogonal do mirante foi projetada em 1950 por Frank Costello. O mirante entrou no Registro de Patrimônio de Queensland em 1995. Da plataforma, a vista corre por cima da cidade e, em dias limpos, chega à baía de Moreton; o Summit Restaurant e o Kuta Café ficam ao lado.\n\nO cume coroa uma reserva florestal de cerca de 1.500 hectares, com o Brisbane Botanic Gardens e o planetário no sopé. Lota ao amanhecer e ao entardecer, e na noite do Riverfire."
+  },
+  "facts": [
+   {
+    "en": "Brisbane's highest point: 287 m according to travel guides; Wikipedia's lookout article gives 226 m.",
+    "pt": "O ponto mais alto de Brisbane: 287 m segundo guias de viagem; o artigo da Wikipedia sobre o mirante dá 226 m."
+   },
+   {
+    "en": "Formerly called One-Tree-Hill; renamed around 1880.",
+    "pt": "Antes chamado de One-Tree-Hill; rebatizado por volta de 1880."
+   },
+   {
+    "en": "The octagonal lookout platform was designed in 1950 by Frank Costello; the kiosk dates from about 1918.",
+    "pt": "A plataforma octogonal foi projetada em 1950 por Frank Costello; o quiosque é de cerca de 1918."
+   },
+   {
+    "en": "Entered on the Queensland Heritage Register on 13 January 1995.",
+    "pt": "Entrou no Registro de Patrimônio de Queensland em 13 de janeiro de 1995."
+   },
+   {
+    "en": "Part of a forest reserve of about 1,500 hectares that includes the Brisbane Botanic Gardens and planetarium at its base.",
+    "pt": "Faz parte de uma reserva florestal de cerca de 1.500 hectares que inclui o Brisbane Botanic Gardens e o planetário no sopé."
+   },
+   {
+    "en": "Bus 471 runs from the city; parking at the top is limited.",
+    "pt": "O ônibus 471 sai do centro; o estacionamento no alto é limitado."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Lookout open 24 hours; the café opens in the daytime.",
+    "pt": "Mirante aberto 24 horas; o café abre durante o dia."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Grátis."
+   },
+   "access": {
+    "en": "Bus 471 from the city, or by car along Sir Samuel Griffith Drive; a walking track climbs from the J.C. Slaughter Falls picnic area.",
+    "pt": "Ônibus 471 a partir do centro, ou de carro pela Sir Samuel Griffith Drive; uma trilha sobe a partir da área de piquenique J.C. Slaughter Falls."
+   }
+  },
+  "bucket": {
+   "en": "See the whole city from the Mount Coot-tha lookout at dusk",
+   "pt": "Ver a cidade inteira do mirante do Mount Coot-tha ao entardecer"
+  },
+  "bucket_order": 4,
+  "sources": [
+   {
+    "t": "Mount Coot-tha — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Mount_Coot-tha"
+   },
+   {
+    "t": "Mount Coot-tha Lookout — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Mount_Coot-tha_Lookout"
+   },
+   {
+    "t": "Brisbane — Wikivoyage",
+    "u": "https://en.wikivoyage.org/wiki/Brisbane"
+   },
+   {
+    "t": "17 things you absolutely must do in Brisbane — Little Grey Box",
+    "u": "https://littlegreybox.net/17-things-you-absolutely-must-do-in-brisbane"
+   },
+   {
+    "t": "Best free things to do in Brisbane — Time Out",
+    "u": "https://www.timeout.com/brisbane/things-to-do/best-free-things-to-do-in-brisbane"
+   }
+  ],
+  "checked": "2026-11-30",
+  "photo": "Skyline of Brisbane CBD seen from Mount Coot-tha Lookout 03.jpg",
+  "also": {
+   "places": "lookout"
+  }
+ },
+ {
+  "slug": "kangaroo-point-cliffs",
+  "section": "lookouts",
+  "type": "lookout",
+  "name": {
+   "en": "Kangaroo Point Cliffs",
+   "pt": "Penhascos de Kangaroo Point"
+  },
+  "suburb": "Kangaroo Point",
+  "region": "brisbane",
+  "lat": -27.47854,
+  "lng": 153.03404,
+  "tags": [
+   "free",
+   "views",
+   "night",
+   "adventure",
+   "river"
+  ],
+  "order": 2,
+  "summary": {
+   "en": "Old quarry cliffs of volcanic rock facing the CBD across the river, now a park for sunsets, climbing and abseiling.",
+   "pt": "Paredões de uma antiga pedreira de rocha vulcânica de frente para o centro, do outro lado do rio, hoje um parque para pôr do sol, escalada e rapel."
+  },
+  "desc": {
+   "en": "The Kangaroo Point Cliffs are about 18 m of Brisbane tuff, a volcanic rock formed some 230 million years ago. Convicts began quarrying the stone around 1826, under Captain Logan, for the penal settlement's buildings, and the quarry stayed in use until 1976. The cliffs were entered on the Queensland Heritage Register in 2003.\n\nThe quarry face now hosts some 408 climbing routes and is a popular abseiling spot, floodlit at night. Riverlife, at the base, runs climbing and kayaking sessions, and other operators offer guided abseils.\n\nAt the top, the Cliffs park has barbecues, sculptures and a wide view over the river to the CBD and the Story and Captain Cook bridges. It is one of the city's favourite sunset spots, and since 2024 the Kangaroo Point Bridge has made it a short walk from the City Botanic Gardens.",
+   "pt": "Os penhascos de Kangaroo Point são uns 18 m de tufo de Brisbane, rocha vulcânica formada há cerca de 230 milhões de anos. Condenados começaram a extrair pedra ali por volta de 1826, sob o comando do capitão Logan, para os prédios da colônia penal, e a pedreira funcionou até 1976. Os penhascos entraram no Registro de Patrimônio de Queensland em 2003.\n\nA face da pedreira tem hoje cerca de 408 vias de escalada e é um ponto concorrido de rapel, com iluminação à noite. A Riverlife, no pé do paredão, organiza escalada e caiaque, e outras empresas oferecem rapel guiado.\n\nLá em cima, o parque dos penhascos tem churrasqueiras, esculturas e uma vista ampla do rio, do centro e das pontes Story e Captain Cook. É um dos lugares preferidos da cidade para ver o pôr do sol, e desde 2024 a Kangaroo Point Bridge o deixa a uma caminhada curta do City Botanic Gardens."
+  },
+  "facts": [
+   {
+    "en": "The cliffs are about 18 m high, of Brisbane tuff about 230 million years old.",
+    "pt": "Os penhascos têm cerca de 18 m, de tufo de Brisbane com uns 230 milhões de anos."
+   },
+   {
+    "en": "Quarried from about 1826 for the penal settlement's buildings; the quarry closed in 1976.",
+    "pt": "Explorados como pedreira desde por volta de 1826 para os prédios da colônia penal; a pedreira fechou em 1976."
+   },
+   {
+    "en": "Some 408 climbing routes; the cliffs are floodlit at night.",
+    "pt": "Cerca de 408 vias de escalada; os penhascos são iluminados à noite."
+   },
+   {
+    "en": "As of November 2026 a guided abseil (1.5 hours) starts at $85 and outdoor rock climbing (2 hours) at $109 through Adrenaline.",
+    "pt": "Em novembro de 2026, o rapel guiado (1h30) custava a partir de 85 dólares e a escalada ao ar livre (2 horas), a partir de 109, pela Adrenaline."
+   },
+   {
+    "en": "Alcohol is banned in the cliff-top park, and parking fills early.",
+    "pt": "Bebida alcoólica é proibida no parque do alto, e o estacionamento lota cedo."
+   },
+   {
+    "en": "Entered on the Queensland Heritage Register in 2003.",
+    "pt": "Entrou no Registro de Patrimônio de Queensland em 2003."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Open 24 hours.",
+    "pt": "Aberto 24 horas."
+   },
+   "price": {
+    "en": "Free; guided climbing and abseiling from $85 to $109 (November 2026).",
+    "pt": "Grátis; escalada e rapel guiados de 85 a 109 dólares (novembro de 2026)."
+   },
+   "access": {
+    "en": "River Terrace at the top or Lower River Terrace at the base; on foot over the Kangaroo Point Bridge; CityCat to Thornton Street.",
+    "pt": "River Terrace, no alto, ou Lower River Terrace, embaixo; a pé pela Kangaroo Point Bridge; CityCat até Thornton Street."
+   },
+   "website": "https://www.riverlife.com.au"
+  },
+  "bucket": {
+   "en": "Watch the city lights come on from the Kangaroo Point Cliffs",
+   "pt": "Ver as luzes da cidade se acenderem dos penhascos de Kangaroo Point"
+  },
+  "bucket_order": 3,
+  "sources": [
+   {
+    "t": "Kangaroo Point Cliffs — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Kangaroo_Point_Cliffs"
+   },
+   {
+    "t": "Brisbane experiences — Adrenaline",
+    "u": "https://www.adrenaline.com.au/en/brisbane"
+   },
+   {
+    "t": "17 things you absolutely must do in Brisbane — Little Grey Box",
+    "u": "https://littlegreybox.net/17-things-you-absolutely-must-do-in-brisbane"
+   },
+   {
+    "t": "Brisbane — Wikivoyage",
+    "u": "https://en.wikivoyage.org/wiki/Brisbane"
+   },
+   {
+    "t": "Best things to do in Brisbane — Time Out",
+    "u": "https://www.timeout.com/brisbane/attractions/best-things-to-do-in-brisbane"
+   }
+  ],
+  "checked": "2026-11-30",
+  "also": {
+   "places": "lookout"
+  }
+ },
+ {
+  "slug": "mount-gravatt-outlook",
+  "section": "lookouts",
+  "type": "lookout",
+  "name": {
+   "en": "Mount Gravatt Lookout and Outlook Reserve",
+   "pt": "Mount Gravatt Lookout e Outlook Reserve"
+  },
+  "suburb": "Mount Gravatt",
+  "region": "brisbane",
+  "lat": -27.5428,
+  "lng": 153.0728,
+  "tags": [
+   "free",
+   "views",
+   "bushwalking",
+   "cafe"
+  ],
+  "summary": {
+   "en": "The southside's lookout: a bush reserve rising to about 195 metres, with a cafe at the top and views to the bay islands and the Glass House Mountains.",
+   "pt": "O mirante da zona sul: uma reserva de mata que sobe a cerca de 195 metros, com café no alto e vista para as ilhas da baía e as Glass House Mountains."
+  },
+  "desc": {
+   "en": "Mount Gravatt was named in 1840 by surveyor Robert Dixon after Lieutenant George Gravatt, who briefly commanded the Moreton Bay settlement in 1839. Its Aboriginal name, <em>kaggur-mabul</em>, is given as 'place of echidnas'. The council's heritage listing puts the summit at about 195 metres, though 194 is often quoted.\n\nThe 91-hectare reserve adjoins Toohey Forest. A road to the summit was first built in 1914, and today the top has a lookout, a cafe, a playground and toilets. On clear days the view takes in the Moreton Bay islands, the D'Aguilar Range and, far to the north, the Glass House Mountains. Walkers can skip the road and take the 1.2-kilometre Summit Track from Gertrude Petty Place, about 40 minutes up.",
+   "pt": "O Mount Gravatt foi batizado em 1840 pelo agrimensor Robert Dixon em homenagem ao tenente George Gravatt, que comandou por pouco tempo a colônia de Moreton Bay em 1839. O nome aborígene, <em>kaggur-mabul</em>, é traduzido como 'lugar das equidnas'. O registro de patrimônio da prefeitura dá ao cume cerca de 195 metros, embora 194 seja o número mais citado.\n\nA reserva de 91 hectares faz divisa com a Toohey Forest. A primeira estrada até o topo foi aberta em 1914, e hoje lá em cima há mirante, café, playground e banheiros. Em dias limpos, a vista alcança as ilhas da Moreton Bay, a D'Aguilar Range e, bem ao norte, as Glass House Mountains. Quem prefere caminhar pode trocar a estrada pela Summit Track, de 1,2 quilômetro, que sai da Gertrude Petty Place e leva uns 40 minutos."
+  },
+  "facts": [
+   {
+    "en": "91 ha reserve adjoining Toohey Forest.",
+    "pt": "Reserva de 91 ha vizinha à Toohey Forest."
+   },
+   {
+    "en": "Summit about 195 m according to the council's heritage listing; 194 m is often quoted.",
+    "pt": "Cume de cerca de 195 m segundo o registro de patrimônio da prefeitura; 194 m é o número mais citado."
+   },
+   {
+    "en": "Named in 1840 after Lieutenant George Gravatt, commandant of the Moreton Bay settlement from May to July 1839.",
+    "pt": "Batizado em 1840 em homenagem ao tenente George Gravatt, comandante da colônia de Moreton Bay de maio a julho de 1839."
+   },
+   {
+    "en": "Aboriginal name <em>kaggur-mabul</em>, 'place of echidnas'.",
+    "pt": "Nome aborígene <em>kaggur-mabul</em>, 'lugar das equidnas'."
+   },
+   {
+    "en": "Summit road first built in 1914.",
+    "pt": "A estrada até o cume foi aberta em 1914."
+   },
+   {
+    "en": "Summit Track: 1.2 km, about 40 minutes, from Gertrude Petty Place.",
+    "pt": "Summit Track: 1,2 km, cerca de 40 minutos, a partir da Gertrude Petty Place."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Lookout 6am to 11pm (as of November 2026).",
+    "pt": "Mirante das 6h às 23h (em novembro de 2026)."
+   },
+   "price": {
+    "en": "Free (as of November 2026).",
+    "pt": "Gratuito (em novembro de 2026)."
+   },
+   "access": {
+    "en": "Mount Gravatt Outlook Drive, off Shire Road.",
+    "pt": "Mount Gravatt Outlook Drive, saindo da Shire Road."
+   },
+   "address": "185 Shire Road, Mount Gravatt",
+   "website": "https://www.brisbane.qld.gov.au/clean-and-green/natural-environment-and-water/bushland-reserves/mount-gravatt-outlook-reserve"
+  },
+  "sources": [
+   {
+    "t": "Mount Gravatt Outlook Reserve — Brisbane City Council",
+    "u": "https://www.brisbane.qld.gov.au/clean-and-green/natural-environment-and-water/bushland-reserves/mount-gravatt-outlook-reserve"
+   },
+   {
+    "t": "Toohey Forest Park and Mt Gravatt Outlook Reserve — Brisbane City Council",
+    "u": "https://www.brisbane.qld.gov.au/clean-and-green/natural-environment-and-water/bushland-reserves/toohey-forest-park-and-mt-gravatt-outlook-reserve"
+   },
+   {
+    "t": "Mount Gravatt lookout, place 1095 — Brisbane Heritage Register",
+    "u": "https://heritage.brisbane.qld.gov.au/heritage-places/1095"
+   },
+   {
+    "t": "Mount Gravatt, Queensland — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Mount_Gravatt,_Queensland"
+   },
+   {
+    "t": "Indigenous history — Toohey Forest Environmental Education Centre",
+    "u": "https://tooheyforesteec.eq.edu.au/support-and-resources/student-resources/indigenous-history"
+   }
+  ],
+  "checked": "2026-11-30",
+  "order": 3,
+  "also": {
+   "parks": "lookout"
+  }
+ },
+ {
+  "slug": "jollys-lookout",
+  "section": "lookouts",
+  "type": "lookout",
+  "name": {
+   "en": "Jollys Lookout",
+   "pt": "Jollys Lookout"
+  },
+  "suburb": "Jollys Lookout",
+  "region": "moreton-bay",
+  "lat": -27.3995,
+  "lng": 152.8067,
+  "tags": [
+   "free",
+   "views",
+   "national-park",
+   "picnic",
+   "bushwalking"
+  ],
+  "summary": {
+   "en": "A national park lookout on Mount Nebo Road with a 180-degree view from the Glass House Mountains across Samford Valley to Moreton Bay, plus barbecues and bush tracks.",
+   "pt": "Mirante de parque nacional na Mount Nebo Road, com vista de 180 graus das Glass House Mountains ao Samford Valley e à Moreton Bay, além de churrasqueiras e trilhas."
+  },
+  "desc": {
+   "en": "Jollys Lookout is the classic first stop on the drive up Mount Nebo Road, about 28 kilometres from the city centre in the southern section of D'Aguilar National Park. From the top the view runs for 180 degrees: north along the D'Aguilar Range to the Glass House Mountains, and east over Samford Valley to Moreton Bay and its islands. The lookout is named after William Jolly, the Brisbane mayor who visited around 1927, and the forest around it was proclaimed as Jollys Lookout National Park in 1938.\n\nIt is an easy place to linger. There are barbecues, picnic tables, a large timber shelter, toilets and wheelchair access, and the road in is sealed. Walkers can set off on the Egernia circuit or the longer Thylogale track through the forest. The lookout is open around the clock, so early risers can catch the sun coming up over the bay.",
+   "pt": "O Jollys Lookout é a primeira parada clássica de quem sobe a Mount Nebo Road, a uns 28 quilômetros do centro, na parte sul do D'Aguilar National Park. Lá de cima a vista abre 180 graus: ao norte, pela D'Aguilar Range até as Glass House Mountains; a leste, sobre o Samford Valley até a Moreton Bay e suas ilhas. O mirante homenageia William Jolly, o prefeito de Brisbane que esteve ali por volta de 1927, e a mata ao redor foi declarada Jollys Lookout National Park em 1938.\n\nÉ um lugar que convida a ficar. Há churrasqueiras, mesas de piquenique, um grande abrigo de madeira, banheiros e acesso para cadeira de rodas, e a estrada até lá é asfaltada. Quem gosta de caminhar pode pegar o Egernia circuit ou a Thylogale track, mais longa, pela mata. O mirante fica aberto 24 horas, então quem madruga consegue ver o sol nascer sobre a baía."
+  },
+  "facts": [
+   {
+    "en": "The lookout gives 180-degree views over the D'Aguilar Range to the Glass House Mountains and across Samford Valley to Moreton Bay.",
+    "pt": "O mirante tem vista de 180 graus sobre a D'Aguilar Range até as Glass House Mountains e, do outro lado, sobre o Samford Valley até a Moreton Bay."
+   },
+   {
+    "en": "It is named after Brisbane mayor William Jolly, who visited around 1927.",
+    "pt": "Leva o nome de William Jolly, prefeito de Brisbane, que visitou o local por volta de 1927."
+   },
+   {
+    "en": "Jollys Lookout National Park was proclaimed in 1938; it is now part of D'Aguilar National Park.",
+    "pt": "O Jollys Lookout National Park foi declarado em 1938; hoje faz parte do D'Aguilar National Park."
+   },
+   {
+    "en": "The parks service puts the lookout about 28 km from Brisbane's city centre.",
+    "pt": "O serviço de parques situa o mirante a cerca de 28 km do centro de Brisbane."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Open 24 hours (as of December 2026).",
+    "pt": "Aberto 24 horas (dezembro de 2026)."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Grátis."
+   },
+   "access": {
+    "en": "Mount Nebo Road, via The Gap; sealed road, no public transport.",
+    "pt": "Mount Nebo Road, via The Gap; estrada asfaltada, sem transporte público."
+   },
+   "address": "Mount Nebo Road, Jollys Lookout",
+   "website": "https://parks.qld.gov.au/parks/daguilar/attractions/jollys-lookout"
+  },
+  "sources": [
+   {
+    "t": "Jollys Lookout, D'Aguilar National Park — Queensland Parks and Wildlife Service",
+    "u": "https://parks.qld.gov.au/parks/daguilar/attractions/jollys-lookout"
+   },
+   {
+    "t": "Jollys Lookout, Queensland — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Jollys_Lookout,_Queensland"
+   },
+   {
+    "t": "Jollys Lookout — Visit Brisbane",
+    "u": "https://visit.brisbane.qld.au/things-to-do/western-suburbs/natural-attractions/jollys-lookout-810a"
+   },
+   {
+    "t": "D'Aguilar National Park — National Parks Association of Queensland",
+    "u": "https://npaq.org.au/2018-1-31-daguilar-national-park/"
+   }
+  ],
+  "checked": "2026-12-04",
+  "order": 4,
+  "also": {
+   "parks": "lookout"
+  }
+ },
+ {
+  "slug": "bartleys-hill-lookout",
+  "section": "lookouts",
+  "type": "lookout",
+  "name": {
+   "en": "Bartleys Hill Lookout",
+   "pt": "Bartleys Hill Lookout"
+  },
+  "suburb": "Ascot",
+  "region": "brisbane",
+  "lat": -27.4319,
+  "lng": 153.0517,
+  "tags": [
+   "free",
+   "views",
+   "heritage",
+   "history",
+   "hidden"
+  ],
+  "summary": {
+   "en": "A hilltop lookout beside two old service reservoirs in Ascot, a public vantage point since the 1920s and named after the pioneer whose house was nicknamed Bartley's Folly.",
+   "pt": "Mirante no alto de um morro, ao lado de dois antigos reservatórios em Ascot, ponto de observação público desde os anos 1920; leva o nome do pioneiro cuja casa foi apelidada de Bartley's Folly."
+  },
+  "desc": {
+   "en": "Bartleys Hill is the high point of Ascot, and its story starts with Nehemiah Bartley, a businessman and author who arrived in Brisbane in 1854. Around 1860 he built a grand house on the summit, first called Bartley's Tower and soon mocked as Bartley's Folly. The house is long gone, though the council's heritage citation notes that a fragment of its stairs survives on the site. The waterworks board completed a service reservoir here on 23 February 1907 and a second one in 1920.\n\nIn June 1925 Brisbane City Council looked at securing the hill as one of the city's 'points of vantage', and people have been coming up for the view ever since. During the Second World War the summit also held an aircraft observation post. The reserve is small and simple: a place to stop for a few minutes and take in a wide sweep of Brisbane. It has been a local heritage place since 2004.",
+   "pt": "O Bartleys Hill é o ponto mais alto de Ascot, e sua história começa com Nehemiah Bartley, empresário e escritor que chegou a Brisbane em 1854. Por volta de 1860 ele ergueu no topo uma casa imponente, primeiro chamada de Bartley's Tower e logo ridicularizada como Bartley's Folly (a loucura de Bartley). A casa desapareceu faz tempo, mas a ficha de patrimônio da prefeitura registra que um trecho da escada sobrevive no terreno. A companhia de águas concluiu ali um reservatório em 23 de fevereiro de 1907 e um segundo em 1920.\n\nEm junho de 1925 a prefeitura de Brisbane estudou garantir o morro como um dos 'pontos de vista' da cidade, e desde então o povo sobe para apreciar a paisagem. Na Segunda Guerra o topo também abrigou um posto de observação de aeronaves. A reserva é pequena e simples: um lugar para parar alguns minutos e ver Brisbane se espalhar à frente. É patrimônio local desde 2004."
+  },
+  "facts": [
+   {
+    "en": "The first Bartley's Hill service reservoir was completed on 23 February 1907; a second was finished in 1920.",
+    "pt": "O primeiro reservatório do Bartley's Hill ficou pronto em 23 de fevereiro de 1907; o segundo, em 1920."
+   },
+   {
+    "en": "The hill has served as a public lookout since about 1925, when the council considered it as one of Brisbane's 'points of vantage'.",
+    "pt": "O morro funciona como mirante público desde cerca de 1925, quando a prefeitura o avaliou como um dos 'pontos de vista' de Brisbane."
+   },
+   {
+    "en": "Nehemiah Bartley (1830–1894) built his hilltop house around 1860; in 1858 he had married a sister of Edmund Barton, later Australia's first prime minister.",
+    "pt": "Nehemiah Bartley (1830–1894) construiu a casa no alto do morro por volta de 1860; em 1858 havia se casado com uma irmã de Edmund Barton, depois primeiro premiê da Austrália."
+   },
+   {
+    "en": "Bartley's Hill Reserve has been a local heritage place since 1 January 2004.",
+    "pt": "A Bartley's Hill Reserve é patrimônio local desde 1º de janeiro de 2004."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Open daily.",
+    "pt": "Aberto todos os dias."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Grátis."
+   },
+   "access": {
+    "en": "Massey Street, Ascot; street parking nearby.",
+    "pt": "Massey Street, em Ascot; estacione na rua."
+   },
+   "address": "6 Massey Street, Ascot"
+  },
+  "sources": [
+   {
+    "t": "Bartley's Hill Reserve — Brisbane City Council Heritage Register",
+    "u": "https://heritage.brisbane.qld.gov.au/heritage-places/159"
+   },
+   {
+    "t": "Bartley's Folly: Nehemiah Bartley and the house on the hill — State Library of Queensland",
+    "u": "https://www.slq.qld.gov.au/blog/bartleys-folly-nehemiah-bartley-and-house-hill"
+   },
+   {
+    "t": "Nehemiah Bartley — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Nehemiah_Bartley"
+   }
+  ],
+  "checked": "2026-12-04",
+  "order": 5,
+  "photo": "Brisbane from Bartley's Hill Hamilton IMGP4633.jpg",
+  "also": {
+   "parks": "lookout"
+  }
+ },
+ {
+  "slug": "mount-tempest",
+  "section": "lookouts",
+  "type": "lookout",
+  "name": {
+   "en": "Mount Tempest",
+   "pt": "Mount Tempest"
+  },
+  "suburb": "Moreton Island",
+  "region": "brisbane",
+  "lat": -27.1418,
+  "lng": 153.4038,
+  "tags": [
+   "views",
+   "bushwalking",
+   "national-park",
+   "walking"
+  ],
+  "summary": {
+   "en": "At about 280 m the highest point of Mulgumpin (Moreton Island) and, by Guinness World Records' reckoning, the tallest coastal sand dune in the world; a steep 2.2 km return climb.",
+   "pt": "Com cerca de 280 m, é o ponto mais alto de Mulgumpin (Moreton Island) e, segundo o Guinness World Records, a duna costeira mais alta do mundo; a subida, íngreme, tem 2,2 km ida e volta."
+  },
+  "desc": {
+   "en": "Mount Tempest is made of sand, held in place by forest, and it rises about 280 metres above the sea in the middle of Mulgumpin. Guinness World Records lists it as the tallest coastal sand dune in the world, and Queensland's parks service calls it the world's largest vegetated sand dune. Its neighbour Storm Mountain, at about 264 metres, ranks second. Height figures vary a little: 280 metres is the usual one, though 278 and 285 also appear.\n\nThe lookout track is short but earns its 'difficult' grade: 2.2 kilometres return, with long flights of steps through gums and grasstrees and seats for catching your breath. Allow two hours. The lookout on top takes in the whole island, Moreton Bay and the ocean, and on a clear day the Glass House Mountains stand out on the mainland horizon. Signs tell the story of the island's First Nations people. The car park is 2.4 kilometres off Middle Road, four-wheel drive only.",
+   "pt": "O Mount Tempest é feito de areia, mantida no lugar pela floresta, e se ergue a cerca de 280 metros acima do mar no meio de Mulgumpin. O Guinness World Records o registra como a duna costeira mais alta do mundo, e o serviço de parques de Queensland o chama de maior duna com vegetação do planeta. A vizinha Storm Mountain, com cerca de 264 metros, fica em segundo lugar. Os números da altura variam um pouco: 280 metros é o mais comum, mas também aparecem 278 e 285.\n\nA trilha do mirante é curta, mas faz jus à classificação de difícil: 2,2 quilômetros ida e volta, com longos lances de degraus entre eucaliptos e grasstrees e bancos para recuperar o fôlego. Reserve duas horas. Do mirante no topo se vê a ilha inteira, a Moreton Bay e o oceano, e em dia limpo as Glass House Mountains se destacam no horizonte do continente. Placas contam a história dos povos originários da ilha. O estacionamento fica a 2,4 quilômetros da Middle Road, só para 4x4."
+  },
+  "facts": [
+   {
+    "en": "Guinness World Records gives a height of at least 280 m; Britannica says 278 m and one Queensland parks page 285 m.",
+    "pt": "O Guinness World Records indica pelo menos 280 m de altura; a Britannica fala em 278 m e uma página dos parques de Queensland, em 285 m."
+   },
+   {
+    "en": "Guinness lists it as the tallest coastal sand dune in the world and the tallest sand dune in Australia.",
+    "pt": "O Guinness o registra como a duna costeira mais alta do mundo e a duna mais alta da Austrália."
+   },
+   {
+    "en": "Storm Mountain, also on the island, is about 264 m and ranks second.",
+    "pt": "A Storm Mountain, também na ilha, tem cerca de 264 m e fica em segundo lugar."
+   },
+   {
+    "en": "The Mount Tempest lookout track is 2.2 km return, graded difficult; allow two hours.",
+    "pt": "A trilha do mirante do Mount Tempest tem 2,2 km ida e volta e é classificada como difícil; reserve duas horas."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Open at all times; walk in daylight and carry water.",
+    "pt": "Aberto o tempo todo; faça a trilha de dia e leve água."
+   },
+   "price": {
+    "en": "No entry fee; a paid vehicle access permit is needed to drive on the island.",
+    "pt": "Não há ingresso; é preciso uma autorização de veículo paga para dirigir na ilha."
+   },
+   "access": {
+    "en": "High-clearance 4WD: from the western beach, 6 km along Middle Road to the turn-off, then 2.4 km to the car park.",
+    "pt": "Com 4x4 alto: a partir da praia oeste, 6 km pela Middle Road até a entrada e mais 2,4 km até o estacionamento."
+   },
+   "address": "Middle Road, Moreton Island",
+   "website": "https://parks.qld.gov.au/parks/gheebulum-kunungai-moreton-island/journeys/mount-tempest-lookout-track"
+  },
+  "sources": [
+   {
+    "t": "Mount Tempest lookout track — Queensland Parks and Wildlife Service",
+    "u": "https://parks.qld.gov.au/parks/gheebulum-kunungai-moreton-island/journeys/mount-tempest-lookout-track"
+   },
+   {
+    "t": "Tallest coastal sand dune — Guinness World Records",
+    "u": "https://www.guinnessworldrecords.com/world-records/543331-tallest-coastal-sand-dune"
+   },
+   {
+    "t": "Moreton Island — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Moreton_Island"
+   },
+   {
+    "t": "Mount Tempest — Encyclopaedia Britannica",
+    "u": "https://www.britannica.com/place/Mount-Tempest"
+   },
+   {
+    "t": "Moreton Island camping: everything you need to know — Brisbane City Council",
+    "u": "https://brisbane.qld.gov.au/brisbetter/explore/moreton-island-camping-everything-you-need-to-know"
+   }
+  ],
+  "checked": "2026-12-04",
+  "no_photo": true,
+  "also": {
+   "beaches": "lookout"
+  }
+ },
+ {
+  "slug": "sky-deck-the-star-brisbane",
+  "section": "lookouts",
+  "type": "sky-deck",
+  "name": {
+   "en": "Sky Deck, The Star Brisbane",
+   "pt": "Sky Deck, The Star Brisbane"
+  },
+  "suburb": "Brisbane City",
+  "region": "brisbane",
+  "lat": -27.4744,
+  "lng": 153.0251,
+  "year": 2024,
+  "tags": [
+   "free",
+   "views",
+   "river",
+   "night",
+   "family"
+  ],
+  "summary": {
+   "en": "A free open-air deck on level 23 at Queen's Wharf, 100 m above the CBD: a 250 m crescent with a glass-floor section and views from Mount Coot-tha to Moreton Bay.",
+   "pt": "Deque gratuito ao ar livre no 23º andar do Queen's Wharf, a 100 m acima do centro: um arco de 250 m com trecho de piso de vidro e vista do Mount Coot-tha até a baía de Moreton."
+  },
+  "desc": {
+   "en": "The Sky Deck is the curved platform that ties together the tops of the Queen's Wharf towers on William Street, 100 m above the river. Its steel frame went up in three pieces, the first a 175-tonne section lifted in September 2022 and the last in July 2023, and the deck opened to the public on 29 August 2024 with the first stage of the precinct.\n\nUp top is a 250 m open-air walkway with gardens, benches and a glass-floor panel that looks straight down, past your shoes, to the traffic on the Riverside Expressway. The view takes in the Brisbane River and its bridges, South Bank and the Wheel of Brisbane, the Kangaroo Point Cliffs and Mount Coot-tha, and on a clear day it runs east to Moreton Bay. Two restaurants and a bar share the deck, but walking it costs nothing, and it stays open after dark for the city lights.",
+   "pt": "O Sky Deck é a plataforma curva que une o topo das torres do Queen's Wharf, na William Street, 100 m acima do rio. A estrutura de aço subiu em três partes: a primeira, um trecho de 175 toneladas, foi içada em setembro de 2022, e a última, em julho de 2023. O deque abriu ao público em 29 de agosto de 2024, junto com a primeira etapa do complexo.\n\nLá em cima há uma passarela ao ar livre de 250 m, com jardins, bancos e um painel de piso de vidro de onde se vê, bem debaixo dos pés, o trânsito da Riverside Expressway. A vista alcança o rio Brisbane e suas pontes, South Bank e a Wheel of Brisbane, os Kangaroo Point Cliffs e o Mount Coot-tha; em dias limpos, vai até a baía de Moreton, a leste. Dois restaurantes e um bar dividem o espaço, mas caminhar pelo deque não custa nada, e ele fica aberto à noite para ver as luzes da cidade."
+  },
+  "facts": [
+   {
+    "en": "The deck is on level 23 of 33 William Street, about 100 m above the CBD.",
+    "pt": "O deque fica no 23º andar do número 33 da William Street, a cerca de 100 m acima do centro."
+   },
+   {
+    "en": "It is a crescent-shaped open-air platform 250 m long, with a glass-floor viewing section.",
+    "pt": "É uma plataforma ao ar livre em forma de arco, com 250 m de comprimento e um trecho de piso de vidro."
+   },
+   {
+    "en": "The first 175-tonne steel section was lifted into place in September 2022; the final piece followed in July 2023.",
+    "pt": "O primeiro trecho de aço, de 175 toneladas, foi içado em setembro de 2022; a última peça veio em julho de 2023."
+   },
+   {
+    "en": "It opened on 29 August 2024, with the first stage of the Queen's Wharf precinct.",
+    "pt": "Abriu em 29 de agosto de 2024, com a primeira etapa do complexo Queen's Wharf."
+   },
+   {
+    "en": "Entry is free, by public lifts from The Terrace on level 4 (December 2026).",
+    "pt": "A entrada é gratuita, pelos elevadores públicos que saem do The Terrace, no 4º andar (dezembro de 2026)."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "As of December 2026: Monday to Thursday and Sunday 6.30am–10.30pm; Friday and Saturday 6.30am–midnight. The viewing deck stays open on Christmas Day. Bad weather can close it at short notice.",
+    "pt": "Em dezembro de 2026: segunda a quinta e domingo, das 6h30 às 22h30; sexta e sábado, das 6h30 à meia-noite. O deque de observação abre também no Natal. O mau tempo pode fechá-lo sem aviso."
+   },
+   "price": {
+    "en": "Free: no ticket, no booking and no purchase needed to walk the deck (December 2026). Children are welcome.",
+    "pt": "Grátis: não precisa de ingresso, reserva nem consumo para caminhar pelo deque (dezembro de 2026). Crianças são bem-vindas."
+   },
+   "access": {
+    "en": "Take the public Sky Deck lifts from The Terrace on level 4, reached from George Street or across the Neville Bonner Bridge from South Bank. The lifts go to level 23 and the deck has ramps as well as stairs.",
+    "pt": "Pegue os elevadores públicos do Sky Deck no The Terrace, no 4º andar, com acesso pela George Street ou pela Neville Bonner Bridge, vindo de South Bank. Os elevadores vão até o 23º andar, e o deque tem rampas além de escadas."
+   },
+   "address": "Level 23, 33 William Street, Brisbane City",
+   "website": "https://www.star.com.au/brisbane/sky-deck"
+  },
+  "sources": [
+   {
+    "t": "Sky Deck — The Star Brisbane",
+    "u": "https://www.star.com.au/brisbane/sky-deck"
+   },
+   {
+    "t": "Brisbane culinary stakes soar to new heights as The Star opens Aloria on Sky Deck — Queen's Wharf Brisbane",
+    "u": "https://queenswharfbrisbane.com.au/media/brisbane-culinary-stakes-soar-to-new-heights-as-the-star-opens-aloria-on-sky-deck/"
+   },
+   {
+    "t": "Queen's Wharf Sky Deck takes shape — Queen's Wharf Brisbane",
+    "u": "https://queenswharfbrisbane.com.au/news/queens-wharf-sky-deck-takes-shape/"
+   },
+   {
+    "t": "Final piece of Sky Deck lifted into place at Queen's Wharf — Build Australia",
+    "u": "https://buildaustralia.com.au/projects/final-piece-of-sky-deck-lifted-into-place-at-queens-wharf"
+   },
+   {
+    "t": "Now Open: Queen's Wharf's Sky Deck Has Levelled Up Brisbane's Sky-High Bars and Eateries 100 Metres Above the City — Concrete Playground",
+    "u": "https://concreteplayground.com/brisbane/food-drink/now-open-sky-deck-cicada-blu-babblers"
+   },
+   {
+    "t": "Now Open: Brisbane's $3.6-Billion Queen's Wharf Precinct Has Revamped the River City's North Bank — Concrete Playground",
+    "u": "https://concreteplayground.com/global/travel-leisure/now-open-queens-wharf"
+   },
+   {
+    "t": "Sky Deck at Queen's Wharf Brisbane — Brisbane Kids",
+    "u": "https://brisbanekids.com.au/sky-deck-at-queens-wharf-brisbane/"
+   },
+   {
+    "t": "Queen's Wharf, Brisbane — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Queen%27s_Wharf,_Brisbane"
+   }
+  ],
+  "checked": "2026-12-04",
+  "photo": "Queen's Wharf, Brisbane CBD seen from South Bank, 2025, 04.jpg"
+ },
+ {
+  "slug": "city-hall-clock-tower",
+  "section": "lookouts",
+  "type": "observation-deck",
+  "name": {
+   "en": "City Hall Clock Tower",
+   "pt": "Torre do Relógio do City Hall"
+  },
+  "suburb": "Brisbane City",
+  "region": "brisbane",
+  "lat": -27.4689,
+  "lng": 153.0235,
+  "year": 1930,
+  "tags": [
+   "free",
+   "views",
+   "heritage",
+   "history",
+   "architecture"
+  ],
+  "summary": {
+   "en": "A free 15-minute tour up the 1930 clock tower of Brisbane City Hall, riding one of the city's oldest working cage lifts past the giant clock faces to an observation platform.",
+   "pt": "Visita gratuita de 15 minutos à torre do relógio do Brisbane City Hall, de 1930: um dos elevadores de gaiola mais antigos da cidade ainda em uso sobe por trás dos mostradores até a plataforma de observação."
+  },
+  "desc": {
+   "en": "When City Hall opened in 1930 its clock tower was the tallest thing in Brisbane, and it kept that title for decades. Said to be modelled on St Mark's Campanile in Venice, it rises 87.47 m above the street according to the Museum of Brisbane, or about 92 m according to the State Library of Queensland. Each of its four clock faces is close to 5 m across, and Westminster chimes still ring out every quarter hour.\n\nThe way up is the Museum of Brisbane's free tour, which leaves from the museum's reception on level 3. A guide takes seven visitors at a time into one of Brisbane's oldest working cage lifts, with a look behind the clock faces before the observation platform above them. Office towers have long since overtaken the tower, so the view today is a close-up one: King George Square directly below, the red-brick Albert Street Uniting Church and the skyline rising on every side.",
+   "pt": "Quando o City Hall foi inaugurado, em 1930, a torre do relógio era o ponto mais alto de Brisbane, título que manteve por décadas. Inspirada, segundo se conta, no campanário de São Marcos, em Veneza, ela se ergue a 87,47 m da rua de acordo com o Museum of Brisbane, ou a cerca de 92 m segundo a State Library of Queensland. Cada um dos quatro mostradores tem quase 5 m de diâmetro, e o carrilhão de Westminster ainda toca a cada quinze minutos.\n\nPara subir, é só entrar na visita gratuita do Museum of Brisbane, que parte da recepção do museu, no 3º andar. Um guia leva sete visitantes por vez em um dos elevadores de gaiola mais antigos de Brisbane ainda em funcionamento, com uma espiada por trás dos mostradores antes da plataforma de observação, que fica acima deles. Os prédios de escritórios há muito ultrapassaram a torre, então a vista hoje é de perto: a King George Square logo abaixo, a Albert Street Uniting Church, de tijolos vermelhos, e os arranha-céus por todos os lados."
+  },
+  "facts": [
+   {
+    "en": "The Museum of Brisbane gives the tower's height as 87.47 m above ground; the State Library of Queensland gives about 92 m.",
+    "pt": "O Museum of Brisbane informa 87,47 m de altura a partir do chão; a State Library of Queensland fala em cerca de 92 m."
+   },
+   {
+    "en": "The four clock faces are each about 4.8 m in diameter, with minute hands 3 m long, and were made in Brisbane by the Synchronome Electrical Company.",
+    "pt": "Os quatro mostradores têm cerca de 4,8 m de diâmetro cada um, com ponteiros de minutos de 3 m, e foram feitos em Brisbane pela Synchronome Electrical Company."
+   },
+   {
+    "en": "The tower's design is said to be based on St Mark's Campanile in Venice.",
+    "pt": "Conta-se que o desenho da torre se baseia no campanário de São Marcos, em Veneza."
+   },
+   {
+    "en": "As of December 2026, tours are free, run daily every 15 minutes from 10.15am to 4.45pm, last about 15 minutes and take seven visitors at a time.",
+    "pt": "Em dezembro de 2026, as visitas são gratuitas, saem todos os dias a cada 15 minutos, das 10h15 às 16h45, duram cerca de 15 minutos e levam sete visitantes por vez."
+   },
+   {
+    "en": "The tour includes 36 steps and is not wheelchair accessible.",
+    "pt": "A visita inclui 36 degraus e não é acessível para cadeiras de rodas."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "As of December 2026: tours daily, every 15 minutes from 10.15am to 4.45pm; arrive 15 minutes early. Tours can be cancelled in extreme heat.",
+    "pt": "Em dezembro de 2026: visitas todos os dias, a cada 15 minutos, das 10h15 às 16h45; chegue 15 minutos antes. Podem ser canceladas em dias de calor extremo."
+   },
+   "price": {
+    "en": "Free, but everyone needs a ticket, children included. Book online with the Museum of Brisbane, as places fill quickly; walk-ins depend on what is left on the day (December 2026).",
+    "pt": "Grátis, mas todos precisam de ingresso, inclusive crianças. Reserve on-line com o Museum of Brisbane, porque as vagas acabam rápido; sem reserva, só se sobrar lugar no dia (dezembro de 2026)."
+   },
+   "access": {
+    "en": "Meet at Museum of Brisbane reception on level 3 of City Hall. All ages are welcome; children 12 and under need an adult. Backpacks and large bags go in the lockers on level 3. King George Square busway station is beneath the square and Central station is about five minutes' walk.",
+    "pt": "O encontro é na recepção do Museum of Brisbane, no 3º andar do City Hall. Todas as idades são bem-vindas; crianças de até 12 anos precisam de um adulto. Mochilas e bolsas grandes ficam nos armários do 3º andar. A estação de ônibus King George Square fica sob a praça, e a estação Central, a uns cinco minutos a pé."
+   },
+   "address": "Museum of Brisbane, Level 3, Brisbane City Hall, 64 Adelaide Street, Brisbane City",
+   "website": "https://www.museumofbrisbane.com.au/whats-on/clock-tower-tour/"
+  },
+  "sources": [
+   {
+    "t": "Clock Tower Tours — Museum of Brisbane",
+    "u": "https://www.museumofbrisbane.com.au/whats-on/clock-tower-tour/"
+   },
+   {
+    "t": "Clock Tower Tour — Brisbane City Council",
+    "u": "https://www.brisbane.qld.gov.au/events/clock-tower-tour/194328713"
+   },
+   {
+    "t": "Brisbane City Hall: Style and Structure — Museum of Brisbane",
+    "u": "https://www.museumofbrisbane.com.au/brisbane-city-hall-style-and-structure/"
+   },
+   {
+    "t": "Tall and proud: Brisbane City Hall Clock Tower — State Library of Queensland",
+    "u": "https://www.slq.qld.gov.au/blog/tall-and-proud-brisbane-city-hall-clock-tower"
+   },
+   {
+    "t": "Brisbane City Hall — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Brisbane_City_Hall"
+   }
+  ],
+  "checked": "2026-12-04",
+  "photo": "Brisbane City Hall Clock Tower view Brisbane IMGP4719.jpg"
+ },
+ {
+  "slug": "siroco-rooftop",
+  "section": "lookouts",
+  "type": "rooftop",
+  "name": {
+   "en": "Siroco Rooftop",
+   "pt": "Siroco Rooftop"
+  },
+  "suburb": "Fortitude Valley",
+  "region": "brisbane",
+  "lat": -27.4563,
+  "lng": 153.0364,
+  "year": 2026,
+  "tags": [
+   "views",
+   "night"
+  ],
+  "summary": {
+   "en": "An adults-only rooftop on top of The Constance hotel in Fortitude Valley, opened in May 2026 with a retractable roof and a 180-degree outlook across the Valley to the city skyline.",
+   "pt": "Rooftop só para maiores de 18 anos no alto do hotel The Constance, em Fortitude Valley, aberto em maio de 2026 com teto retrátil e vista de 180 graus do Valley até os prédios do centro."
+  },
+  "desc": {
+   "en": "The roof of The Constance, a hotel on Constance Street a short walk from Fortitude Valley station, has been a bar under several names, most recently Dirty Sultan and then Taboo. In May 2026 the hospitality group behind the Soko and Lina rooftops reopened it as Siroco, a 120-seat space styled after a Mediterranean coastline: neutral tones, raw stone tables, textured rendered walls and long linen curtains.\n\nWhat you come up for is the outlook. The open side gives a 180-degree sweep over the rooftops of Fortitude Valley to the towers of the CBD, at its best late in the day as the city lights come on. A retractable roof, reported by the local press at the opening, keeps the terrace usable in any weather. It is a licensed, strictly 18+ venue with a smart-casual dress code, so this is a viewpoint for adults rather than a family stop.",
+   "pt": "A cobertura do The Constance, hotel na Constance Street a poucos passos da estação Fortitude Valley, já foi bar com vários nomes, os mais recentes Dirty Sultan e depois Taboo. Em maio de 2026, o grupo responsável pelos rooftops Soko e Lina reabriu o espaço como Siroco, com 120 lugares e clima de litoral mediterrâneo: tons neutros, mesas de pedra bruta, paredes de reboco texturizado e longas cortinas de linho.\n\nO que leva a gente lá para cima é a vista. O lado aberto oferece um panorama de 180 graus por cima dos telhados de Fortitude Valley até as torres do centro, melhor no fim do dia, quando as luzes da cidade começam a acender. O teto retrátil, noticiado pela imprensa local na inauguração, permite usar o terraço com qualquer tempo. É um lugar licenciado, estritamente para maiores de 18 anos e com traje esporte fino: um mirante para adultos, não um passeio em família."
+  },
+  "facts": [
+   {
+    "en": "Opened in May 2026 on the rooftop of The Constance hotel, 20 Constance Street.",
+    "pt": "Abriu em maio de 2026 na cobertura do hotel The Constance, no número 20 da Constance Street."
+   },
+   {
+    "en": "The same rooftop previously housed the bars Dirty Sultan and Taboo.",
+    "pt": "A mesma cobertura já abrigou os bares Dirty Sultan e Taboo."
+   },
+   {
+    "en": "It seats 120 and has a 180-degree view across Fortitude Valley towards the city.",
+    "pt": "Tem 120 lugares e vista de 180 graus sobre Fortitude Valley em direção ao centro."
+   },
+   {
+    "en": "Strictly 18+, with a smart-casual dress code (December 2026).",
+    "pt": "Estritamente para maiores de 18 anos, com traje esporte fino (dezembro de 2026)."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "As of December 2026: Wednesday to Friday 12pm–3pm and 5pm–late; Saturday and Sunday 12pm–late; closed Monday and Tuesday.",
+    "pt": "Em dezembro de 2026: quarta a sexta, das 12h às 15h e das 17h até tarde; sábado e domingo, das 12h até tarde; fecha segunda e terça."
+   },
+   "price": {
+    "en": "No entry fee is advertised, but this is a licensed bar and restaurant, not a free lookout: expect to order. Tables can be booked online. Strictly 18+ (December 2026).",
+    "pt": "Não há cobrança de entrada anunciada, mas é um bar e restaurante licenciado, não um mirante gratuito: conte com consumir. Dá para reservar mesa on-line. Só maiores de 18 anos (dezembro de 2026)."
+   },
+   "access": {
+    "en": "On the rooftop of The Constance hotel, a short walk from Fortitude Valley station.",
+    "pt": "Na cobertura do hotel The Constance, a poucos passos da estação Fortitude Valley."
+   },
+   "address": "The Constance, 20 Constance Street, Fortitude Valley",
+   "website": "https://siroco.com.au/"
+  },
+  "sources": [
+   {
+    "t": "Siroco — official site",
+    "u": "https://siroco.com.au/"
+   },
+   {
+    "t": "The team behind Lina and Soko has opened a new rooftop destination in The Valley — The Weekend Edition",
+    "u": "https://www.indailyqld.com.au/theweekendedition-brisbane/food-drink/2026/05/22/siroco-rooftop-fortitude-valley"
+   },
+   {
+    "t": "Siroco Rooftop, Fortitude Valley — Urban List",
+    "u": "https://www.theurbanlist.com/brisbane/directory/siroco-rooftop"
+   },
+   {
+    "t": "Siroco Rooftop, Brisbane — The Rooftop Guide",
+    "u": "https://www.therooftopguide.com/rooftop-bars-in-brisbane/siroco-rooftop.html"
+   }
+  ],
+  "checked": "2026-12-04",
+  "also": {
+   "entertainment": "bar"
+  }
+ },
+ {
+  "slug": "fox-rooftop-hotel-terminus",
+  "section": "lookouts",
+  "type": "rooftop",
+  "name": {
+   "en": "Fox Rooftop, Hotel Terminus",
+   "pt": "Fox Rooftop, Hotel Terminus"
+  },
+  "suburb": "South Brisbane",
+  "region": "brisbane",
+  "lat": -27.4742,
+  "lng": 153.0175,
+  "year": 1927,
+  "tags": [
+   "views",
+   "heritage",
+   "history",
+   "night"
+  ],
+  "summary": {
+   "en": "The open-air top level of the heritage-listed 1927 Hotel Terminus in South Brisbane, back in business since June 2026, looking over the cultural precinct to the CBD skyline.",
+   "pt": "O último andar, a céu aberto, do Hotel Terminus, pub de 1927 e patrimônio histórico de South Brisbane, reaberto em junho de 2026, com vista para o polo cultural e os prédios do centro."
+  },
+  "desc": {
+   "en": "The brick pub on the corner of Melbourne and Hope streets was finished in 1927 to a design by G.H.M. Addison and Son, replacing an older hotel on the same corner; the council's heritage register calls it one of the few new hotels built in Brisbane between the wars. Later generations knew it as The Fox, with a rooftop bar on top. The building closed in 2022 and stood empty for about three years, until the Ghanem Group restored it and reopened it in June 2026 under its original name, chosen by public vote.\n\nThe rooftop kept the Fox name. It is the top of the pub's four levels, open to the sky and stretching across the whole building, with the towers of the CBD and the South Bank cultural precinct in view. A new entrance on Fish Lane leads to the stairs and the lift.",
+   "pt": "O pub de tijolos na esquina das ruas Melbourne e Hope ficou pronto em 1927, com projeto de G.H.M. Addison and Son, no lugar de um hotel mais antigo que existia na mesma esquina; o registro de patrimônio da prefeitura o descreve como um dos poucos hotéis novos construídos em Brisbane entre as guerras. Gerações posteriores o conheceram como The Fox, com um bar na cobertura. O prédio fechou em 2022 e ficou vazio por cerca de três anos, até o Ghanem Group restaurá-lo e reabri-lo em junho de 2026 com o nome original, escolhido em votação popular.\n\nA cobertura manteve o nome Fox. É o último dos quatro andares do pub, a céu aberto e do tamanho do prédio inteiro, com as torres do centro e o polo cultural de South Bank à vista. Uma nova entrada pela Fish Lane leva à escada e ao elevador."
+  },
+  "facts": [
+   {
+    "en": "Hotel Terminus was completed in 1927 to a design by G.H.M. Addison and Son; the builder was S.S. Carrick.",
+    "pt": "O Hotel Terminus ficou pronto em 1927, com projeto de G.H.M. Addison and Son; o construtor foi S.S. Carrick."
+   },
+   {
+    "en": "Brisbane City Council entered it in the local heritage register on 30 October 2000.",
+    "pt": "A prefeitura de Brisbane o incluiu no registro de patrimônio local em 30 de outubro de 2000."
+   },
+   {
+    "en": "It reopened in June 2026, run by the Ghanem Group, after about three years closed; the original name was restored by public vote.",
+    "pt": "Reabriu em junho de 2026, sob o comando do Ghanem Group, depois de cerca de três anos fechado; o nome original voltou por votação popular."
+   },
+   {
+    "en": "Fox Rooftop is the top of the pub's four levels, above the Vixen Room lounge.",
+    "pt": "O Fox Rooftop é o último dos quatro andares do pub, acima do lounge Vixen Room."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "As of December 2026, Fox Rooftop opens Tuesday and Wednesday 4pm–late and Thursday to Sunday 12pm–late.",
+    "pt": "Em dezembro de 2026, o Fox Rooftop abre terça e quarta, das 16h até tarde, e de quinta a domingo, das 12h até tarde."
+   },
+   "price": {
+    "en": "No entry fee is advertised, but it is a licensed bar, not a free lookout: expect to order. Tables can be booked online. Age rules are not stated on the website; check before bringing anyone under 18.",
+    "pt": "Não há cobrança de entrada anunciada, mas é um bar licenciado, não um mirante gratuito: conte com consumir. Dá para reservar mesa on-line. O site não informa regras de idade; confirme antes de levar menores de 18 anos."
+   },
+   "access": {
+    "en": "Enter from Fish Lane; stairs and a lift go to the upper levels. South Brisbane station is about a block away.",
+    "pt": "A entrada é pela Fish Lane; escada e elevador levam aos andares de cima. A estação South Brisbane fica a cerca de um quarteirão."
+   },
+   "address": "71–73 Melbourne Street, South Brisbane",
+   "website": "https://www.hotelterminus.com.au/"
+  },
+  "sources": [
+   {
+    "t": "Hotel Terminus — official site",
+    "u": "https://www.hotelterminus.com.au/"
+   },
+   {
+    "t": "Hotel Terminus — Brisbane City Council Heritage Register",
+    "u": "https://heritage.brisbane.qld.gov.au/heritage-places/1507"
+   },
+   {
+    "t": "Inside Hotel Terminus: Ghanem Group reopens the former Fox Hotel in Fish Lane — The Weekend Edition",
+    "u": "https://www.indailyqld.com.au/theweekendedition-brisbane/food-drink/2026/06/25/hotel-terminus-south-brisbane"
+   },
+   {
+    "t": "Hotel Terminus Is Officially Opening The Doors To Its Four-Level Transformation This Month — Urban List",
+    "u": "https://www.theurbanlist.com/brisbane/a-list/hotel-terminus"
+   }
+  ],
+  "checked": "2026-12-04",
+  "photo": "The Fox Hotel, South Brisbane.jpg",
+  "also": {
+   "entertainment": "bar"
+  }
+ },
+ {
+  "slug": "soko-rooftop",
+  "section": "lookouts",
+  "type": "rooftop",
+  "name": {
+   "en": "SOKO Rooftop",
+   "pt": "SOKO Rooftop"
+  },
+  "suburb": "Fortitude Valley",
+  "region": "brisbane",
+  "lat": -27.4534,
+  "lng": 153.0338,
+  "year": 2022,
+  "tags": [
+   "views",
+   "night"
+  ],
+  "summary": {
+   "en": "An adults-only rooftop on level 14 of Jubilee Place, above the heritage Jubilee Hotel, with an open-air terrace looking over Fortitude Valley to the city skyline.",
+   "pt": "Rooftop só para maiores de 18 anos no 14º andar do Jubilee Place, acima do histórico Jubilee Hotel, com terraço ao ar livre voltado para Fortitude Valley e os prédios do centro."
+  },
+  "desc": {
+   "en": "Soko fills the top floor of Jubilee Place, the office building that rose above the Jubilee Hotel, a heritage-listed pub of 1887–88 designed by Richard Gailey on St Pauls Terrace. The rooftop opened on 11 November 2022, fourteen levels up, with room for about 500 people across a dim, plant-filled indoor room and an open-air terrace under striped umbrellas.\n\nThe terrace is the part to head for. From its edge the view runs over the roofs of Fortitude Valley to the Brisbane City skyline, framed by jungle-style planting inspired by the Amazon. It is a strictly 18+ venue with a smart-casual dress code and cashless payment, and the entrance is around the corner on Symes Street. Come before sunset to watch the towers light up.",
+   "pt": "O Soko ocupa o último andar do Jubilee Place, o prédio de escritórios que subiu acima do Jubilee Hotel, pub de 1887–88 projetado por Richard Gailey na St Pauls Terrace e hoje patrimônio histórico. O rooftop abriu em 11 de novembro de 2022, a catorze andares de altura, com lugar para cerca de 500 pessoas entre um salão interno à meia-luz, cheio de plantas, e um terraço ao ar livre sob guarda-sóis listrados.\n\nO terraço é o lugar certo para ir. Da borda, a vista corre por cima dos telhados de Fortitude Valley até os prédios do centro de Brisbane, emoldurada por um paisagismo de selva inspirado na Amazônia. É um lugar estritamente para maiores de 18 anos, com traje esporte fino e pagamento só por cartão, e a entrada fica virando a esquina, na Symes Street. Chegue antes do pôr do sol para ver as torres se acenderem."
+  },
+  "facts": [
+   {
+    "en": "On level 14 of Jubilee Place, 470 St Pauls Terrace, with the entrance at 7 Symes Street.",
+    "pt": "Fica no 14º andar do Jubilee Place, no número 470 da St Pauls Terrace, com entrada pelo número 7 da Symes Street."
+   },
+   {
+    "en": "Opened on 11 November 2022, with room for about 500 guests.",
+    "pt": "Abriu em 11 de novembro de 2022, com lugar para cerca de 500 pessoas."
+   },
+   {
+    "en": "The Jubilee Hotel below dates from 1887–88, was designed by Richard Gailey and has been on the Queensland Heritage Register since 21 October 1992.",
+    "pt": "O Jubilee Hotel, logo abaixo, é de 1887–88, foi projetado por Richard Gailey e está no Registro de Patrimônio de Queensland desde 21 de outubro de 1992."
+   },
+   {
+    "en": "Strictly 18+, with a smart-casual dress code (December 2026).",
+    "pt": "Estritamente para maiores de 18 anos, com traje esporte fino (dezembro de 2026)."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "As of December 2026: Monday and Tuesday 12pm–4pm; Wednesday to Sunday 12pm–late.",
+    "pt": "Em dezembro de 2026: segunda e terça, das 12h às 16h; quarta a domingo, das 12h até tarde."
+   },
+   "price": {
+    "en": "No entry fee is advertised, but this is a licensed bar and restaurant, not a free lookout: expect to order. Tables can be booked online. Strictly 18+ and cashless (December 2026).",
+    "pt": "Não há cobrança de entrada anunciada, mas é um bar e restaurante licenciado, não um mirante gratuito: conte com consumir. Dá para reservar mesa on-line. Só maiores de 18 anos e pagamento só por cartão (dezembro de 2026)."
+   },
+   "access": {
+    "en": "Entrance on Symes Street; about ten minutes' walk from Fortitude Valley station.",
+    "pt": "Entrada pela Symes Street; cerca de dez minutos a pé da estação Fortitude Valley."
+   },
+   "address": "Level 14, Jubilee Place, 7 Symes Street, Fortitude Valley",
+   "website": "https://sokobrisbane.com.au/"
+  },
+  "sources": [
+   {
+    "t": "Soko Rooftop — official site",
+    "u": "https://sokobrisbane.com.au/"
+   },
+   {
+    "t": "Now Open: Soko Rooftop, Fortitude Valley — Concrete Playground",
+    "u": "https://concreteplayground.com/brisbane/food-drink/soko-rooftop-person-peruvian-and-japanese-bar-now-open"
+   },
+   {
+    "t": "Soko Rooftop — Visit Brisbane",
+    "u": "https://visit.brisbane.qld.au/things-to-do/inner-city/eat-and-drink/soko-rooftop-8220"
+   },
+   {
+    "t": "The 14 Best Rooftop Bars in Brisbane Right Now — Time Out",
+    "u": "https://www.timeout.com/brisbane/bars/best-rooftop-bars-in-brisbane"
+   },
+   {
+    "t": "Jubilee Hotel — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Jubilee_Hotel"
+   }
+  ],
+  "checked": "2026-12-04",
+  "no_photo": true,
+  "also": {
+   "entertainment": "bar"
+  }
+ },
+ {
+  "slug": "iris-rooftop",
+  "section": "lookouts",
+  "type": "rooftop",
+  "name": {
+   "en": "Iris Rooftop",
+   "pt": "Iris Rooftop"
+  },
+  "suburb": "Fortitude Valley",
+  "region": "brisbane",
+  "lat": -27.4602,
+  "lng": 153.0377,
+  "year": 2021,
+  "tags": [
+   "views",
+   "night"
+  ],
+  "summary": {
+   "en": "The rooftop of Hotel X on Brunswick Street, open since 2021, with olive trees, a pool alongside and a view over the Valley and New Farm to the Story Bridge and the city skyline.",
+   "pt": "A cobertura do Hotel X, na Brunswick Street, aberta desde 2021, com oliveiras, piscina ao lado e vista sobre o Valley e New Farm até a Story Bridge e os prédios do centro."
+  },
+  "desc": {
+   "en": "Iris covers the roof of Hotel X, the hotel with the geometric white facade at 458 Brunswick Street, and it has been open since 2021. The way in is past exposed stonework hung with wisteria, and the terrace beyond is planted with olive trees and strung with fairy lights, with the hotel pool and its cabanas alongside. About 200 people fit across the rooftop.\n\nThe outlook is one of the broadest in the Valley. The apartment blocks of Fortitude Valley and New Farm give way to the steel span of the Story Bridge, with the towers of the CBD stacked up behind it, and the venue itself advertises 360-degree views of the skyline. Late afternoon is the time to come, as the light turns gold and the city switches on.",
+   "pt": "O Iris ocupa a cobertura do Hotel X, o hotel de fachada branca e geométrica no número 458 da Brunswick Street, e está aberto desde 2021. A entrada passa por paredes de pedra aparente cobertas de glicínias, e o terraço tem oliveiras e fios de luzinhas, com a piscina do hotel e suas cabanas ao lado. Cabem cerca de 200 pessoas na cobertura.\n\nA vista é uma das mais amplas do Valley. Os prédios residenciais de Fortitude Valley e New Farm dão lugar ao vão de aço da Story Bridge, com as torres do centro empilhadas atrás, e a própria casa anuncia vista de 360 graus do horizonte da cidade. O fim da tarde é a melhor hora, quando a luz fica dourada e a cidade se acende."
+  },
+  "facts": [
+   {
+    "en": "On the rooftop of Hotel X, 458 Brunswick Street; open since 2021.",
+    "pt": "Fica na cobertura do Hotel X, no número 458 da Brunswick Street; aberto desde 2021."
+   },
+   {
+    "en": "The view takes in Fortitude Valley, New Farm, the Story Bridge and the city skyline.",
+    "pt": "A vista abrange Fortitude Valley, New Farm, a Story Bridge e os prédios do centro."
+   },
+   {
+    "en": "Holds about 200 guests, beside the hotel's rooftop pool.",
+    "pt": "Recebe cerca de 200 pessoas, ao lado da piscina da cobertura do hotel."
+   },
+   {
+    "en": "Run by the Ghanem Group.",
+    "pt": "É administrado pelo Ghanem Group."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "As of December 2026: closed Monday; Tuesday to Thursday 4pm–late; Friday to Sunday 11.30am–late. Public-holiday hours differ.",
+    "pt": "Em dezembro de 2026: fecha segunda; terça a quinta, das 16h até tarde; sexta a domingo, das 11h30 até tarde. Em feriados o horário muda."
+   },
+   "price": {
+    "en": "No entry fee is advertised, but this is a licensed bar and restaurant, not a free lookout: expect to order. Tables can be booked online. Age rules are not stated on the website; check before bringing anyone under 18.",
+    "pt": "Não há cobrança de entrada anunciada, mas é um bar e restaurante licenciado, não um mirante gratuito: conte com consumir. Dá para reservar mesa on-line. O site não informa regras de idade; confirme antes de levar menores de 18 anos."
+   },
+   "access": {
+    "en": "On the top floor of Hotel X; a few minutes' walk from Fortitude Valley station.",
+    "pt": "No último andar do Hotel X; a poucos minutos a pé da estação Fortitude Valley."
+   },
+   "address": "Hotel X, 458 Brunswick Street, Fortitude Valley",
+   "website": "https://irisrooftop.com.au/"
+  },
+  "sources": [
+   {
+    "t": "Iris Rooftop — official site",
+    "u": "https://irisrooftop.com.au/"
+   },
+   {
+    "t": "Iris Rooftop Is Fortitude Valley's New Sky-High (and Poolside) Bar and Restaurant — Concrete Playground",
+    "u": "https://concreteplayground.com/brisbane/food-drink/iris-fortitude-valley-open"
+   },
+   {
+    "t": "Iris Rooftop, Fortitude Valley Review — Concrete Playground",
+    "u": "https://concreteplayground.com/brisbane/bars/iris-rooftop"
+   },
+   {
+    "t": "The 14 Best Rooftop Bars in Brisbane Right Now — Time Out",
+    "u": "https://www.timeout.com/brisbane/bars/best-rooftop-bars-in-brisbane"
+   }
+  ],
+  "checked": "2026-12-04",
+  "photo": "Hotel X Brisbane Fortitude Valley, Brunswick Street, Brisbane, 2023.jpg",
+  "also": {
+   "entertainment": "bar"
+  }
+ },
+ {
+  "slug": "maya-rooftop",
+  "section": "lookouts",
+  "type": "rooftop",
+  "name": {
+   "en": "MAYA Mexican",
+   "pt": "MAYA Mexican"
+  },
+  "suburb": "Fortitude Valley",
+  "region": "brisbane",
+  "lat": -27.457,
+  "lng": 153.0367,
+  "year": 2020,
+  "tags": [
+   "views",
+   "night"
+  ],
+  "summary": {
+   "en": "An open-air rooftop on level 11 of 757 Ann Street, in the space of the former Eleven Rooftop Bar, with a terrace that faces the Brisbane CBD skyline.",
+   "pt": "Rooftop ao ar livre no 11º andar do número 757 da Ann Street, no espaço do antigo Eleven Rooftop Bar, com terraço de frente para os prédios do centro de Brisbane."
+  },
+  "desc": {
+   "en": "Eleven floors above Ann Street, this open-air rooftop was for years Eleven Rooftop Bar, one of the best-known places in the Valley to look at the skyline. In July 2020 the same owners, the Coats Group, brightened it with white paint and reopened it as Maya, first billed as a pop-up, and it has stayed ever since. Stone columns, hanging ferns and a courtyard of cacti and olive trees set the scene.\n\nThe front of the terrace lines up with the CBD, and guides describe a 180-degree run of towers that glows through the late afternoon and lights up after dark. A lift runs from street level to the rooftop, and DJs play from golden hour, so evenings are the busy time.",
+   "pt": "Onze andares acima da Ann Street, este rooftop ao ar livre foi por anos o Eleven Rooftop Bar, um dos lugares mais conhecidos do Valley para olhar o horizonte da cidade. Em julho de 2020, os mesmos donos, o Coats Group, clarearam o espaço com tinta branca e o reabriram como Maya, anunciado de início como temporário, e ele nunca mais saiu. Colunas de pedra, samambaias suspensas e um pátio de cactos e oliveiras compõem o cenário.\n\nA frente do terraço fica alinhada com o centro, e os guias falam em uma fileira de torres em 180 graus que brilha no fim da tarde e se ilumina à noite. Um elevador leva da rua até a cobertura, e os DJs começam a tocar na hora dourada, então a noite é o período mais cheio."
+  },
+  "facts": [
+   {
+    "en": "On level 11 of 757 Ann Street, reached by lift.",
+    "pt": "Fica no 11º andar do número 757 da Ann Street, com acesso por elevador."
+   },
+   {
+    "en": "Opened on 11 July 2020 in the former Eleven Rooftop Bar.",
+    "pt": "Abriu em 11 de julho de 2020 no antigo Eleven Rooftop Bar."
+   },
+   {
+    "en": "Guides describe a 180-degree view of the CBD skyline.",
+    "pt": "Os guias descrevem uma vista de 180 graus dos prédios do centro."
+   },
+   {
+    "en": "It began as a pop-up and has stayed open since.",
+    "pt": "Começou como temporário e segue aberto desde então."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "As of December 2026: Wednesday and Thursday 12pm–11pm; Friday to Sunday 12pm–late; also Tuesdays in December, 5pm–11pm.",
+    "pt": "Em dezembro de 2026: quarta e quinta, das 12h às 23h; sexta a domingo, das 12h até tarde; também às terças de dezembro, das 17h às 23h."
+   },
+   "price": {
+    "en": "No entry fee is advertised, but this is a licensed bar and restaurant, not a free lookout: expect to order. Tables can be booked online. Age rules are not stated on the website; check before bringing anyone under 18.",
+    "pt": "Não há cobrança de entrada anunciada, mas é um bar e restaurante licenciado, não um mirante gratuito: conte com consumir. Dá para reservar mesa on-line. O site não informa regras de idade; confirme antes de levar menores de 18 anos."
+   },
+   "access": {
+    "en": "Lift to level 11; about five minutes' walk from Fortitude Valley station.",
+    "pt": "Elevador até o 11º andar; cerca de cinco minutos a pé da estação Fortitude Valley."
+   },
+   "address": "Level 11, 757 Ann Street, Fortitude Valley",
+   "website": "https://www.maya-mexican.com.au/"
+  },
+  "sources": [
+   {
+    "t": "MAYA Mexican — official site",
+    "u": "https://www.maya-mexican.com.au/"
+   },
+   {
+    "t": "Maya Opens in Fortitude Valley — Broadsheet",
+    "u": "https://www.broadsheet.com.au/brisbane/food-and-drink/article/maya-opens-fortitude-valley"
+   },
+   {
+    "t": "20 Of The Best Rooftop Bars In Brisbane In 2026 — Urban List",
+    "u": "https://www.theurbanlist.com/brisbane/a-list/best-rooftop-bars-in-brisbane"
+   },
+   {
+    "t": "The 14 Best Rooftop Bars in Brisbane Right Now — Time Out",
+    "u": "https://www.timeout.com/brisbane/bars/best-rooftop-bars-in-brisbane"
+   }
+  ],
+  "checked": "2026-12-04",
+  "photo": "MAYA Mexican rooftop restaurant, Fortitude Valley, 2020, 03.jpg",
+  "also": {
+   "entertainment": "bar"
+  }
+ },
+ {
+  "slug": "wilson-outlook-reserve",
+  "section": "lookouts",
+  "type": "lookout",
+  "name": {
+   "en": "Wilson Outlook Reserve",
+   "pt": "Wilson Outlook Reserve"
+  },
+  "suburb": "New Farm",
+  "region": "brisbane",
+  "lat": -27.4633,
+  "lng": 153.039,
+  "tags": [
+   "free",
+   "views",
+   "river",
+   "hidden"
+  ],
+  "summary": {
+   "en": "A small cliff-top park on Bowen Terrace, New Farm, looking straight at the Story Bridge and the city skyline, with a public lift down to Howard Smith Wharves.",
+   "pt": "Pequeno parque no alto do penhasco da Bowen Terrace, em New Farm, de frente para a Story Bridge e os prédios do centro, com elevador público até a Howard Smith Wharves."
+  },
+  "desc": {
+   "en": "Wilson Outlook Reserve is a narrow strip of lawn on the edge of the New Farm cliffs, at 231 Bowen Terrace. From the viewing fence the steel frame of the Story Bridge fills the foreground, with the city towers lined up behind it and Kangaroo Point on the far bank. Straight below are the old sheds of Howard Smith Wharves. The cliff is partly man-made: it was excavated and cut back in the 1930s, when the wharves and the road behind them were built.\n\nIt is one of the few Brisbane parks with a lift. The council notes that it runs straight down to the wharves precinct, so the lookout pairs easily with a riverside walk. Up top there are seats, a fitness station and drinking taps, the park has wheelchair access and it never closes. There is no car park, so come on foot or look for a space in nearby streets.",
+   "pt": "A Wilson Outlook Reserve é uma faixa estreita de gramado na beira dos penhascos de New Farm, no número 231 da Bowen Terrace. Da grade do mirante, a estrutura de aço da Story Bridge ocupa o primeiro plano, com as torres do centro enfileiradas atrás e Kangaroo Point na outra margem. Logo abaixo ficam os antigos galpões da Howard Smith Wharves. O penhasco é em parte obra humana: foi escavado e recuado nos anos 1930, quando construíram os cais e a rua atrás deles.\n\nÉ um dos poucos parques de Brisbane com elevador. A prefeitura informa que ele desce direto para o complexo dos cais, então dá para juntar o mirante com uma caminhada pela beira do rio. Lá em cima há bancos, aparelhos de ginástica e torneiras de água potável; o parque tem acesso para cadeira de rodas e nunca fecha. Não há estacionamento próprio: venha a pé ou procure vaga nas ruas vizinhas."
+  },
+  "facts": [
+   {
+    "en": "The council lists the reserve at 231 Bowen Terrace, New Farm, open 24 hours, with seating, a fitness station, drinking taps and wheelchair access.",
+    "pt": "A prefeitura registra a reserva no número 231 da Bowen Terrace, em New Farm, aberta 24 horas, com bancos, aparelhos de ginástica, torneiras de água e acesso para cadeira de rodas."
+   },
+   {
+    "en": "It is one of the few parks in Brisbane with a lift, which links the cliff top to Howard Smith Wharves.",
+    "pt": "É um dos poucos parques de Brisbane com elevador, que liga o alto do penhasco à Howard Smith Wharves."
+   },
+   {
+    "en": "The cliffs below Bowen Terrace were excavated and cut back in the 1930s for the wharves and the road behind them; that work was finished by 1938.",
+    "pt": "Os penhascos abaixo da Bowen Terrace foram escavados e recuados nos anos 1930 para os cais e a rua atrás deles; a obra terminou em 1938."
+   },
+   {
+    "en": "The heritage description of Howard Smith Wharves notes \"Wilson's Outlook\" overlooking the site from the south-east.",
+    "pt": "A descrição de patrimônio da Howard Smith Wharves cita o \"Wilson's Outlook\" dominando o local pelo sudeste."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Open 24 hours (as of December 2026).",
+    "pt": "Aberto 24 horas (dezembro de 2026)."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Grátis."
+   },
+   "access": {
+    "en": "By lift from Howard Smith Wharves or on foot along Bowen Terrace; no car park, street parking nearby.",
+    "pt": "De elevador a partir da Howard Smith Wharves ou a pé pela Bowen Terrace; sem estacionamento próprio, há vagas nas ruas próximas."
+   },
+   "address": "231 Bowen Terrace, New Farm",
+   "website": "https://www.brisbane.qld.gov.au/parks-and-recreation/parks-and-greenspaces/book-a-park-site/wilson-outlook-reserve"
+  },
+  "sources": [
+   {
+    "t": "Wilson Outlook Reserve — Brisbane City Council",
+    "u": "https://www.brisbane.qld.gov.au/parks-and-recreation/parks-and-greenspaces/book-a-park-site/wilson-outlook-reserve"
+   },
+   {
+    "t": "Wilson Outlook Reserve — Must Do Brisbane",
+    "u": "https://www.mustdobrisbane.com/outdoors-parks-parks-z-lookouts/wilson-outlook-reserve-new-farm"
+   },
+   {
+    "t": "Howard Smith Wharves — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Howard_Smith_Wharves"
+   },
+   {
+    "t": "Location and getting here — Howard Smith Wharves",
+    "u": "https://howardsmithwharves.com/location"
+   }
+  ],
+  "checked": "2026-12-04",
+  "photo": "Story Bridge seen from Wilson Outlook Reserve, Brisbane, Queensland.jpg",
+  "also": {
+   "parks": "park"
+  }
+ },
+ {
+  "slug": "highgate-hill-park",
+  "section": "lookouts",
+  "type": "lookout",
+  "name": {
+   "en": "Highgate Hill Park",
+   "pt": "Highgate Hill Park"
+  },
+  "suburb": "Highgate Hill",
+  "region": "brisbane",
+  "lat": -27.4867,
+  "lng": 153.0167,
+  "year": 1903,
+  "tags": [
+   "free",
+   "views",
+   "heritage",
+   "history",
+   "picnic"
+  ],
+  "summary": {
+   "en": "A hilltop park bought for the public in 1903, with a timber rotunda from about 1910 and a view over the rooftops of South Brisbane to the city towers.",
+   "pt": "Parque no alto de um morro, comprado para o público em 1903, com um coreto de madeira de cerca de 1910 e vista sobre os telhados de South Brisbane até as torres do centro."
+  },
+  "desc": {
+   "en": "People were climbing Highgate Hill for the view long before it was a park. By the 1860s the summit, where Dornoch Terrace meets Hampstead Road, was a favourite spot for watching South Brisbane grow, and in the floods of 1890 and 1893 residents gathered here to see the damage. The land was private, though, and in 1903 the South Brisbane council bought it from James Wilson for £1,250 so that it would stay open to everyone.\n\nLittle has changed since. Its landmark is the white and dark green timber rotunda, which the council's heritage citation dates to about 1910 and a local history to 1911, with bench seats inside and a direction dial at its centre. From the rotunda and the sloping lawn in front of it the city skyline rises beyond the rooftops, and a huge Moreton Bay fig gives shade. Benches and a picnic table under the fig make it easy to linger.",
+   "pt": "Muito antes de virar parque, o alto do Highgate Hill já atraía gente por causa da vista. Nos anos 1860 o topo, onde a Dornoch Terrace encontra a Hampstead Road, era ponto favorito para ver South Brisbane crescer, e nas enchentes de 1890 e 1893 os moradores subiam para ver o estrago. Só que o terreno era particular, e em 1903 a prefeitura de South Brisbane o comprou de James Wilson por 1.250 libras, para que continuasse aberto a todos.\n\nDesde então o parque quase não mudou. Seu símbolo é o coreto de madeira pintado de branco e verde-escuro, que a ficha de patrimônio da prefeitura data de cerca de 1910 e uma história local de 1911, com bancos por dentro e um disco de direções no centro. Do coreto e do gramado em declive à frente, os prédios do centro aparecem além dos telhados, e uma enorme figueira garante sombra. Com bancos e uma mesa de piquenique sob a figueira, dá vontade de ficar."
+  },
+  "facts": [
+   {
+    "en": "South Brisbane City Council bought the hilltop from James Wilson in 1903 for £1,250, in the same round of purchases as Mowbray Park.",
+    "pt": "A prefeitura de South Brisbane comprou o topo do morro de James Wilson em 1903 por 1.250 libras, na mesma leva de compras que deu origem ao Mowbray Park."
+   },
+   {
+    "en": "The council's heritage citation dates the band rotunda to about 1910; a local history gives 1911.",
+    "pt": "A ficha de patrimônio da prefeitura data o coreto de cerca de 1910; uma história local indica 1911."
+   },
+   {
+    "en": "During the floods of 1890 and 1893 residents used the hill to watch the water, and the citation says a flood relief centre operated there.",
+    "pt": "Nas enchentes de 1890 e 1893 os moradores usaram o morro para observar as águas, e a ficha diz que ali funcionou um centro de socorro."
+   },
+   {
+    "en": "Highgate Hill Park has been a local heritage place since 1 July 2002.",
+    "pt": "O Highgate Hill Park é patrimônio local desde 1º de julho de 2002."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Open daily.",
+    "pt": "Aberto todos os dias."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Grátis."
+   },
+   "access": {
+    "en": "Corner of Dornoch Terrace and Hampstead Road; street parking only.",
+    "pt": "Esquina da Dornoch Terrace com a Hampstead Road; estacionamento só na rua."
+   },
+   "address": "Corner of Dornoch Terrace and Hampstead Road, Highgate Hill"
+  },
+  "sources": [
+   {
+    "t": "Highgate Hill Park — Brisbane City Council Heritage Register",
+    "u": "https://heritage.brisbane.qld.gov.au/heritage-places/900"
+   },
+   {
+    "t": "Highgate Hill Park — Highgate Hill and Its History",
+    "u": "https://highgatehill-historical-vignettes.com/2017/04/09/highgate-hill-park/"
+   },
+   {
+    "t": "Park locations — Brisbane City Council Open Data",
+    "u": "https://data.brisbane.qld.gov.au/explore/dataset/park-locations/"
+   }
+  ],
+  "checked": "2026-12-04",
+  "photo": "Skylines in Brisbane seen from Highgate Hill Park in January 2019.jpg",
+  "also": {
+   "parks": "park"
+  }
+ },
+ {
+  "slug": "eildon-hill-reserve",
+  "section": "lookouts",
+  "type": "lookout",
+  "name": {
+   "en": "Eildon Hill Reserve",
+   "pt": "Eildon Hill Reserve"
+  },
+  "suburb": "Windsor",
+  "region": "brisbane",
+  "lat": -27.431,
+  "lng": 153.0242,
+  "tags": [
+   "free",
+   "views",
+   "heritage",
+   "history",
+   "walking",
+   "hidden"
+  ],
+  "summary": {
+   "en": "A bushy hilltop reserve in Windsor where you can walk onto the flat roof of a 1930 reservoir for views of the city, the ranges and Moreton Bay.",
+   "pt": "Reserva arborizada no alto de um morro em Windsor, onde se caminha sobre a laje de um reservatório de 1930 para ver o centro, as serras e a Moreton Bay."
+  },
+  "desc": {
+   "en": "Eildon Hill rises out of the streets of Windsor and Wilston, a few kilometres north of the city centre. People came up for the outlook well before anything was built here: in 1925 the new Brisbane City Council counted the hill among the city's \"points of vantage\", and mayor William Jolly argued that the summit should be kept purely for the public. A service reservoir was built on top anyway, and came into use in September 1930.\n\nIts designers expected the flat concrete roof to double as a lookout, and it still does. Go in through the white pillars and iron gates on Constitution Road and follow the drive as it curls up around the embankment, a short, steep walk or a couple of minutes by car. From the top you can pick out the city towers and the Taylor and D'Aguilar ranges, with glimpses towards Cunningham's Gap and Moreton Bay between the trees.",
+   "pt": "O Eildon Hill se ergue no meio das ruas de Windsor e Wilston, a poucos quilômetros ao norte do centro. O povo já subia pela vista bem antes de haver qualquer construção: em 1925 a recém-criada prefeitura de Brisbane incluiu o morro entre os \"pontos de vista\" da cidade, e o prefeito William Jolly defendia que o topo ficasse reservado só para o público. Mesmo assim construíram ali um reservatório, que entrou em operação em setembro de 1930.\n\nOs projetistas já previam que a laje plana de concreto serviria de mirante, e serve até hoje. Entre pelos pilares brancos e portões de ferro da Constitution Road e siga a pista que contorna o aterro até o alto: uma subida curta e íngreme a pé, ou uns dois minutos de carro. Lá de cima dá para identificar as torres do centro e as serras Taylor e D'Aguilar, com trechos da paisagem rumo ao Cunningham's Gap e à Moreton Bay entre as árvores."
+  },
+  "facts": [
+   {
+    "en": "The council's heritage citation records a reservoir of 5.38 million gallons (about 22 million litres), contracted in April 1929 and in service from September 1930.",
+    "pt": "A ficha de patrimônio da prefeitura registra um reservatório de 5,38 milhões de galões (cerca de 22 milhões de litros), contratado em abril de 1929 e em operação desde setembro de 1930."
+   },
+   {
+    "en": "In June 1925 the council named Eildon Hill among \"Brisbane's Points of Vantage\", with Mount Coot-tha, Mount Gravatt, White's Hill and Bartley's Hill.",
+    "pt": "Em junho de 1925 a prefeitura incluiu o Eildon Hill entre os \"Points of Vantage\" de Brisbane, com Mount Coot-tha, Mount Gravatt, White's Hill e Bartley's Hill."
+   },
+   {
+    "en": "The State Library of Queensland holds a 1925 photograph titled \"Enjoying the view from Eildon Hill, Windsor\".",
+    "pt": "A State Library of Queensland guarda uma foto de 1925 intitulada \"Enjoying the view from Eildon Hill, Windsor\"."
+   },
+   {
+    "en": "Eildon Hill Reservoir has been a local heritage place since 1 January 2004; the grounds are open to pedestrians and vehicles.",
+    "pt": "O Eildon Hill Reservoir é patrimônio local desde 1º de janeiro de 2004; a área é aberta a pedestres e veículos."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Open daily; the entrance has gates, so check the sign for closing time.",
+    "pt": "Aberto todos os dias; a entrada tem portões, então confira o horário de fechamento na placa."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Grátis."
+   },
+   "access": {
+    "en": "Enter from Constitution Road, Windsor, and walk or drive up the access road.",
+    "pt": "Entre pela Constitution Road, em Windsor, e suba a pé ou de carro pela pista de acesso."
+   },
+   "address": "Constitution Road, Windsor"
+  },
+  "sources": [
+   {
+    "t": "Eildon Hill Reservoir — Brisbane City Council Heritage Register",
+    "u": "https://heritage.brisbane.qld.gov.au/heritage-places/1805"
+   },
+   {
+    "t": "Eildon Hill Reserve — Windsor and Districts' Historical Society",
+    "u": "https://windsorhistorical.org.au/eildon-hill-reserve/"
+   },
+   {
+    "t": "Eildon Hill Reserve — WeekendNotes",
+    "u": "https://www.weekendnotes.com/eildon-hill-reserve/"
+   },
+   {
+    "t": "Bartley's Hill Reserve — Brisbane City Council Heritage Register",
+    "u": "https://heritage.brisbane.qld.gov.au/heritage-places/159"
+   },
+   {
+    "t": "Enjoying the view from Eildon Hill, Windsor, Brisbane, 1925 (State Library of Queensland) — Wikimedia Commons",
+    "u": "https://commons.wikimedia.org/wiki/File:StateLibQld_1_105404_Enjoying_the_view_from_Eildon_Hill,_Windsor,_Brisbane,_1925.jpg"
+   }
+  ],
+  "checked": "2026-12-04",
+  "photo": "Brisbane from Eildon Hill-04+ (200869095).jpg",
+  "also": {
+   "parks": "reserve"
+  }
+ },
+ {
+  "slug": "francis-lookout",
+  "section": "lookouts",
+  "type": "lookout",
+  "name": {
+   "en": "Francis Lookout",
+   "pt": "Francis Lookout"
+  },
+  "suburb": "Corinda",
+  "region": "brisbane",
+  "lat": -27.5368,
+  "lng": 152.9764,
+  "year": 1863,
+  "tags": [
+   "free",
+   "views",
+   "heritage",
+   "history",
+   "hidden"
+  ],
+  "summary": {
+   "en": "A hilltop park in Corinda that began in 1863 as a pioneer family's burial ground, with a carved timber lychgate, a handful of old graves and views towards Mount Coot-tha.",
+   "pt": "Parque no alto de um morro em Corinda, que nasceu em 1863 como cemitério de uma família pioneira, com um portal de madeira entalhada, alguns túmulos antigos e vista para o Mount Coot-tha."
+  },
+  "desc": {
+   "en": "Francis Lookout is two things at once: a tiny state heritage-listed cemetery and a neighbourhood lookout. Arthur and Angela Francis bought farmland here in 1862, and when their baby son Clement died the following year they set aside an acre on the hilltop, because the district had no public cemetery. Relatives and neighbours were buried here over the next century. The Francis graves sit together inside a white fence, with the others scattered nearby. The timber lychgate at the entrance was put up by Angela Francis in 1902 in memory of her husband, its barge boards carved by her friends.\n\nBrisbane City Council took over the ground in 1934 and has kept it as a park ever since. The hilltop is grassy and fairly level, shaded by eucalypts and a bunya pine, and it looks out across the Brisbane River and the western suburbs towards Mount Coot-tha. Tread gently around the graves.",
+   "pt": "O Francis Lookout é duas coisas ao mesmo tempo: um cemitério minúsculo, tombado pelo estado, e um mirante de bairro. Arthur e Angela Francis compraram terras aqui em 1862 e, quando o filho bebê Clement morreu no ano seguinte, separaram um acre no alto do morro, porque a região não tinha cemitério público. Parentes e vizinhos foram enterrados ali ao longo de um século. Os túmulos dos Francis ficam juntos dentro de uma cerca branca, e os demais se espalham por perto. O portal de madeira da entrada foi erguido por Angela Francis em 1902, em memória do marido, com frontões entalhados por amigas.\n\nA prefeitura de Brisbane assumiu o terreno em 1934 e desde então o mantém como parque. O topo é gramado e quase plano, com sombra de eucaliptos e de um pinheiro-bunya, e abre a vista sobre o Brisbane River e os bairros da zona oeste até o Mount Coot-tha. Caminhe com cuidado em volta dos túmulos."
+  },
+  "facts": [
+   {
+    "en": "Francis Lookout was entered on the Queensland Heritage Register on 7 September 2004.",
+    "pt": "O Francis Lookout entrou no Registro de Patrimônio de Queensland em 7 de setembro de 2004."
+   },
+   {
+    "en": "The burial ground dates from 1863, when the infant Clement Francis was buried on an acre of the family farm; the last interment was in 1966.",
+    "pt": "O cemitério é de 1863, quando o bebê Clement Francis foi enterrado em um acre da fazenda da família; o último sepultamento foi em 1966."
+   },
+   {
+    "en": "Angela Francis erected the lychgate in 1902 as a memorial to her husband, Arthur.",
+    "pt": "Angela Francis ergueu o portal em 1902 como memorial ao marido, Arthur."
+   },
+   {
+    "en": "Richard \"Dick\" Francis, buried here, died in 1893 after rescuing neighbours from the Brisbane River flood.",
+    "pt": "Richard \"Dick\" Francis, enterrado ali, morreu em 1893 depois de salvar vizinhos da enchente do Brisbane River."
+   },
+   {
+    "en": "Brisbane City Council resumed the reserve in 1934.",
+    "pt": "A prefeitura de Brisbane desapropriou a reserva em 1934."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Open daily.",
+    "pt": "Aberto todos os dias."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Grátis."
+   },
+   "access": {
+    "en": "Corner of Dewar Terrace and Hilda Street, Corinda; street parking.",
+    "pt": "Esquina da Dewar Terrace com a Hilda Street, em Corinda; estacione na rua."
+   },
+   "address": "157 Dewar Terrace, Corinda"
+  },
+  "sources": [
+   {
+    "t": "Francis Lookout — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Francis_Lookout"
+   },
+   {
+    "t": "Francis Lookout — Queensland Heritage Register",
+    "u": "https://apps.des.qld.gov.au/heritage-register/detail/?id=602441"
+   },
+   {
+    "t": "Francis Lookout — Must Do Brisbane",
+    "u": "https://www.mustdobrisbane.com/visitor-info-arts-culture-history/francis-lookout-corinda"
+   },
+   {
+    "t": "Dunalister — Brisbane City Council Heritage Register",
+    "u": "https://heritage.brisbane.qld.gov.au/heritage-places/1450"
+   }
+  ],
+  "checked": "2026-12-04",
+  "photo": "Francis Lookout lychgate.jpg"
+ },
+ {
+  "slug": "green-hill-reservoir-park",
+  "section": "lookouts",
+  "type": "lookout",
+  "name": {
+   "en": "Green Hill Reservoir Park (Gaffney lookout)",
+   "pt": "Green Hill Reservoir Park (mirante Gaffney)"
+  },
+  "suburb": "Chapel Hill",
+  "region": "brisbane",
+  "lat": -27.4953,
+  "lng": 152.9574,
+  "tags": [
+   "free",
+   "views",
+   "walking",
+   "hidden"
+  ],
+  "summary": {
+   "en": "A grassy hilltop around two big 1968 water reservoirs in Chapel Hill, with views to the city skyline and over the western suburbs, shared with off-leash dogs.",
+   "pt": "Topo gramado em volta de dois grandes reservatórios de água de 1968, em Chapel Hill, com vista para os prédios do centro e para a zona oeste, dividido com cães soltos."
+  },
+  "desc": {
+   "en": "Green Hill is a local high point in Chapel Hill, and since 1968 its summit has been occupied by two large concrete reservoirs, each holding 77 megalitres of drinking water. The parkland around them, at 176 Russell Terrace, is open to everyone. Walk around the tanks, whose walls carry murals of local wildlife, and the views open up: to the towers of the city centre in one direction and out across the western suburbs in the other.\n\nThe viewing spot is labelled Sir Thomas Gaffney Lookout by some guides and Tom Gaffney Lookout by others. Whatever you call it, it is a low-key local lookout rather than a tourist stop. The park is also one of the council's dog off-leash areas and, unusually for Brisbane, the off-leash area is unfenced, so you will be sharing the grass with plenty of dogs and their people. Lighting and drinking taps are provided.",
+   "pt": "O Green Hill é um ponto alto de Chapel Hill, e desde 1968 seu topo é ocupado por dois grandes reservatórios de concreto, cada um com 77 megalitros de água potável. O parque ao redor, no número 176 da Russell Terrace, é aberto a todos. Dê a volta nos tanques, cujas paredes têm murais de animais da região, e a vista se abre: de um lado, as torres do centro; do outro, os bairros da zona oeste.\n\nO ponto de observação aparece em alguns guias como Sir Thomas Gaffney Lookout e em outros como Tom Gaffney Lookout. Seja qual for o nome, é um mirante discreto, de moradores, e não uma parada turística. O parque também é uma das áreas da prefeitura para cães sem guia e, coisa rara em Brisbane, essa área não é cercada: prepare-se para dividir o gramado com muitos cães e seus tutores. Há iluminação e torneiras de água."
+  },
+  "facts": [
+   {
+    "en": "The two concrete reservoirs were built in 1968 and hold 77 megalitres each.",
+    "pt": "Os dois reservatórios de concreto foram construídos em 1968 e comportam 77 megalitros cada."
+   },
+   {
+    "en": "The council's park register lists Green Hill Reservoir Park at 176 Russell Terrace, Chapel Hill.",
+    "pt": "O cadastro de parques da prefeitura registra o Green Hill Reservoir Park no número 176 da Russell Terrace, em Chapel Hill."
+   },
+   {
+    "en": "Council data lists the park's dog off-leash area as unfenced and lit.",
+    "pt": "Os dados da prefeitura registram a área para cães sem guia do parque como não cercada e iluminada."
+   },
+   {
+    "en": "Sources disagree on the lookout's name: Tom Gaffney Lookout or Sir Thomas Gaffney Lookout.",
+    "pt": "As fontes divergem quanto ao nome do mirante: Tom Gaffney Lookout ou Sir Thomas Gaffney Lookout."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Open daily.",
+    "pt": "Aberto todos os dias."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Grátis."
+   },
+   "access": {
+    "en": "Russell Terrace, Chapel Hill; some parking beside the reservoirs.",
+    "pt": "Russell Terrace, em Chapel Hill; algumas vagas ao lado dos reservatórios."
+   },
+   "address": "176 Russell Terrace, Chapel Hill"
+  },
+  "sources": [
+   {
+    "t": "Green Hill Reservoir — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Green_Hill_Reservoir"
+   },
+   {
+    "t": "Green Hill Reservoir Rehabilitation No 1 & 2 — Seymour Whyte (archived)",
+    "u": "https://web.archive.org/web/20160302170748/https://www.seymourwhyte.com.au/projects/7ee2f409-3d45-43bc-9f75-c7a6d010e254"
+   },
+   {
+    "t": "Park dog off-leash areas — Brisbane City Council Open Data",
+    "u": "https://data.brisbane.qld.gov.au/explore/dataset/park-dog-off-leash-areas/"
+   },
+   {
+    "t": "Park locations — Brisbane City Council Open Data",
+    "u": "https://data.brisbane.qld.gov.au/explore/dataset/park-locations/"
+   },
+   {
+    "t": "Green Hill Reservoir (photographs, 2022) — Wikimedia Commons",
+    "u": "https://commons.wikimedia.org/wiki/Category:Green_Hill_Reservoir"
+   },
+   {
+    "t": "Best Brisbane Lookouts and Beyond — Aquarius Traveller",
+    "u": "https://aquariustraveller.com/brisbane-lookouts/"
+   }
+  ],
+  "checked": "2026-12-04",
+  "also": {
+   "parks": "park"
+  }
+ },
+ {
+  "slug": "westridge-outlook",
+  "section": "lookouts",
+  "type": "lookout",
+  "name": {
+   "en": "Westridge Outlook",
+   "pt": "Westridge Outlook"
+  },
+  "suburb": "Banks Creek (near Mount Nebo)",
+  "region": "brisbane",
+  "lat": -27.3632,
+  "lng": 152.7592,
+  "tags": [
+   "free",
+   "views",
+   "national-park",
+   "boardwalk"
+  ],
+  "summary": {
+   "en": "A boardwalk around a rocky outcrop off Mount Nebo Road, facing west over the England Creek valley to the Great Dividing Range: the D'Aguilar Range's sunset lookout.",
+   "pt": "Passarela em volta de um afloramento rochoso junto à Mount Nebo Road, voltada para oeste, sobre o vale do England Creek até a Great Dividing Range: o mirante do pôr do sol da D'Aguilar Range."
+  },
+  "desc": {
+   "en": "The best-known lookouts on the D'Aguilar Range face east, to the city and the bay. Westridge Outlook does the opposite. It sits on a rocky outcrop among grey gums, spotted gums and ironbarks, about 6 kilometres past Mount Nebo village, and looks west over the forested England Creek valley to the Great Dividing Range; the regional tourism body adds glimpses of Lake Wivenhoe. A boardwalk skirts the outcrop from the car park, and the sun sets over the ranges straight ahead.\n\nAccording to the parks service, locals once called the outcrop Fang Rock, after the death adders that sheltered among the rocks, and from the boardwalk you can still make out the remains of a timber-getter's wagon that bullock teams hauled through these gullies. There are no toilets, tables or barbecues. Guides disagree on wheelchair access: the tourism body calls the boardwalk accessible, while the parks service lists no wheelchair-accessible facilities.",
+   "pt": "Os mirantes mais conhecidos da D'Aguilar Range olham para leste, para a cidade e a baía. O Westridge Outlook faz o contrário. Fica sobre um afloramento rochoso entre eucaliptos, uns 6 quilômetros depois do vilarejo de Mount Nebo, e se abre para oeste, sobre o vale florestado do England Creek até a Great Dividing Range; o órgão regional de turismo fala ainda em trechos do Lake Wivenhoe. Uma passarela contorna a rocha a partir do estacionamento, e o sol se põe sobre as serras bem à frente.\n\nSegundo o serviço de parques, os moradores chamavam o afloramento de Fang Rock, por causa das cobras venenosas (death adders) que se abrigavam entre as pedras, e da passarela ainda se veem os restos de uma carroça de madeireiros que juntas de bois arrastavam por esses grotões. Não há banheiros, mesas nem churrasqueiras. Os guias divergem sobre cadeira de rodas: o órgão de turismo diz que a passarela é acessível, e o serviço de parques não lista nenhuma instalação acessível."
+  },
+  "facts": [
+   {
+    "en": "The lookout faces west over the England Creek valley towards the Great Dividing Range.",
+    "pt": "O mirante é voltado para oeste, sobre o vale do England Creek, na direção da Great Dividing Range."
+   },
+   {
+    "en": "The parks service puts it about 39 km from Brisbane's city centre, with the turn-off 6 km north of Mount Nebo township.",
+    "pt": "O serviço de parques o situa a cerca de 39 km do centro de Brisbane, com a entrada 6 km ao norte do vilarejo de Mount Nebo."
+   },
+   {
+    "en": "It is open 24 hours a day and has a built lookout and boardwalk, but no toilets, barbecues or picnic tables.",
+    "pt": "Fica aberto 24 horas e tem mirante construído e passarela, mas não tem banheiros, churrasqueiras nem mesas de piquenique."
+   },
+   {
+    "en": "Queensland boundary data places the outlook in the City of Brisbane part of Banks Creek, a locality split between Brisbane and the Somerset Region.",
+    "pt": "Os dados de limites de Queensland situam o mirante na parte de Banks Creek que pertence a Brisbane; a localidade se divide entre Brisbane e a Somerset Region."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Open 24 hours (as of December 2026).",
+    "pt": "Aberto 24 horas (dezembro de 2026)."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Grátis."
+   },
+   "access": {
+    "en": "Signposted turn-off on Mount Nebo Road, about 27 km past Walkabout Creek Discovery Centre at The Gap; sealed road, no public transport.",
+    "pt": "Entrada sinalizada na Mount Nebo Road, uns 27 km depois do Walkabout Creek Discovery Centre, em The Gap; estrada asfaltada, sem transporte público."
+   },
+   "address": "Mount Nebo Road, Banks Creek",
+   "website": "https://parks.qld.gov.au/parks/daguilar/attractions/westridge-outlook"
+  },
+  "sources": [
+   {
+    "t": "Westridge outlook, D'Aguilar National Park — Queensland Parks and Wildlife Service",
+    "u": "https://parks.qld.gov.au/parks/daguilar/attractions/westridge-outlook"
+   },
+   {
+    "t": "Accessible guide to the southern Moreton Bay hinterland — Visit Moreton Bay",
+    "u": "https://www.visitmoretonbay.com.au/blog/accessible-guide-to-the-southern-moreton-bay-hinterland"
+   },
+   {
+    "t": "Attractions, D'Aguilar National Park — Queensland Parks and Wildlife Service",
+    "u": "https://parks.qld.gov.au/parks/daguilar/attractions"
+   },
+   {
+    "t": "Administrative boundaries (local government and locality) — Queensland Government",
+    "u": "https://spatial-gis.information.qld.gov.au/arcgis/rest/services/Boundaries/AdministrativeBoundaries/MapServer"
+   },
+   {
+    "t": "Banks Creek, Queensland — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Banks_Creek,_Queensland"
+   }
+  ],
+  "checked": "2026-12-04",
+  "photo": "Westridge Outlook view, D'Aguilar National Park.jpg",
+  "also": {
+   "parks": "lookout"
+  }
+ },
+ {
+  "slug": "camp-mountain-lookout",
+  "section": "lookouts",
+  "type": "lookout",
+  "name": {
+   "en": "Camp Mountain Lookout",
+   "pt": "Camp Mountain Lookout"
+  },
+  "suburb": "Camp Mountain",
+  "region": "moreton-bay",
+  "lat": -27.4102,
+  "lng": 152.879,
+  "tags": [
+   "free",
+   "views",
+   "national-park",
+   "picnic",
+   "bushwalking"
+  ],
+  "summary": {
+   "en": "Two lookouts on a forested summit above Samford: one facing north over Samford Valley to the Glass House Mountains and Moreton Bay, the other framing Brisbane's skyline.",
+   "pt": "Dois mirantes em um topo florestado acima de Samford: um voltado para o norte, sobre o Samford Valley até as Glass House Mountains e a Moreton Bay; o outro enquadra os prédios de Brisbane."
+  },
+  "desc": {
+   "en": "Camp Mountain packs two views into one stop. The north-facing lookout takes in Samford Valley, the Glass House Mountains on the horizon and Moreton Bay away to the east. A short stroll away, the Bathersby lookout platform, named after John Bathersby, a former Catholic Archbishop of Brisbane, frames the city skyline, about 20 kilometres off, between the trees. The mountain's name goes back to the 1860s, when gold prospectors working the Enoggera goldfields made their camp here.\n\nThe lookout is in the southern section of D'Aguilar National Park, off Mount Nebo Road a few kilometres past the Bellbird Grove turn-off. The parks service currently describes the way in as a steep walk up the access track, also open to bicycles, so allow time for the climb and check park alerts before setting out; older guides describe driving to the top. There are picnic tables under tall eucalypts, but no toilets or wheelchair-accessible facilities.",
+   "pt": "O Camp Mountain junta duas vistas em uma parada só. O mirante voltado para o norte abrange o Samford Valley, as Glass House Mountains no horizonte e a Moreton Bay a leste. A poucos passos dali, a plataforma Bathersby, que homenageia John Bathersby, ex-arcebispo católico de Brisbane, enquadra entre as árvores os prédios do centro, a uns 20 quilômetros. O nome do morro vem dos anos 1860, quando garimpeiros que trabalhavam nos campos de ouro de Enoggera acampavam aqui.\n\nO mirante fica na parte sul do D'Aguilar National Park, saindo da Mount Nebo Road alguns quilômetros depois da entrada para Bellbird Grove. O serviço de parques descreve hoje o acesso como uma subida íngreme a pé pela pista de acesso, liberada também para bicicletas; reserve tempo para a subida e confira os alertas do parque antes de ir, pois guias mais antigos falam em chegar de carro até o topo. Há mesas de piquenique sob eucaliptos altos, mas não há banheiros nem instalações acessíveis."
+  },
+  "facts": [
+   {
+    "en": "There are two lookouts: one over Samford Valley to the Glass House Mountains and Moreton Bay, the other towards Brisbane's skyline.",
+    "pt": "São dois mirantes: um sobre o Samford Valley até as Glass House Mountains e a Moreton Bay, o outro na direção dos prédios de Brisbane."
+   },
+   {
+    "en": "The parks service says Camp Mountain lookout was constructed in the 1970s.",
+    "pt": "O serviço de parques informa que o mirante do Camp Mountain foi construído nos anos 1970."
+   },
+   {
+    "en": "Gold miners of the 1860s called the area their \"mountain camp\", the origin of the name.",
+    "pt": "Os garimpeiros dos anos 1860 chamavam a área de \"mountain camp\" (acampamento do morro), origem do nome."
+   },
+   {
+    "en": "It is about 20 km from Brisbane's city centre and open 24 hours a day.",
+    "pt": "Fica a cerca de 20 km do centro de Brisbane e abre 24 horas por dia."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Open 24 hours (as of December 2026).",
+    "pt": "Aberto 24 horas (dezembro de 2026)."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Grátis."
+   },
+   "access": {
+    "en": "Camp Mountain Road, off Mount Nebo Road. The parks service lists walk-in and bicycle access (December 2026); do not park in front of the gates.",
+    "pt": "Camp Mountain Road, saindo da Mount Nebo Road. O serviço de parques indica acesso a pé e de bicicleta (dezembro de 2026); não estacione em frente aos portões."
+   },
+   "address": "Camp Mountain Road, Camp Mountain",
+   "website": "https://parks.qld.gov.au/parks/daguilar/attractions/camp-mountain-lookout"
+  },
+  "sources": [
+   {
+    "t": "Camp Mountain lookout, D'Aguilar National Park — Queensland Parks and Wildlife Service",
+    "u": "https://parks.qld.gov.au/parks/daguilar/attractions/camp-mountain-lookout"
+   },
+   {
+    "t": "Nature, culture and history, D'Aguilar National Park — Queensland Parks and Wildlife Service",
+    "u": "https://parks.qld.gov.au/parks/daguilar/about/culture"
+   },
+   {
+    "t": "Camp Mountain, Queensland — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Camp_Mountain,_Queensland"
+   },
+   {
+    "t": "Mount Nebo Tourist Drive 8 — Brown Signs",
+    "u": "https://www.brownsigns.net.au/tourist-drive/mount-nebo-tourist-drive-8"
+   }
+  ],
+  "checked": "2026-12-04",
+  "photo": "City of Brisbane view from Camp Mountain Lookout, 2022, 01.jpg",
+  "also": {
+   "parks": "lookout"
+  }
+ },
+ {
+  "slug": "mount-nebo-lookout",
+  "section": "lookouts",
+  "type": "lookout",
+  "name": {
+   "en": "Mount Nebo Lookout (Morelia track)",
+   "pt": "Mount Nebo Lookout (trilha Morelia)"
+  },
+  "suburb": "Mount Nebo",
+  "region": "moreton-bay",
+  "lat": -27.3757,
+  "lng": 152.7916,
+  "tags": [
+   "free",
+   "views",
+   "national-park",
+   "bushwalking",
+   "walking"
+  ],
+  "summary": {
+   "en": "A natural rock-outcrop lookout at the end of the 6 km return Morelia track, with views over Samford Valley to Moreton Bay and the dunes of Moreton Island.",
+   "pt": "Mirante natural sobre um afloramento de rocha no fim da trilha Morelia (6 km ida e volta), com vista sobre o Samford Valley até a Moreton Bay e as dunas de Moreton Island."
+  },
+  "desc": {
+   "en": "This is the lookout you have to earn. The Morelia track leaves the Manorina trailhead on Mount Nebo Road, about 35 kilometres from the city centre, and runs for 3 kilometres through patches of cool rainforest, wet eucalypt forest and groves of cabbage tree palms, whose huge fan-shaped leaves spread overhead like umbrellas. It ends at a natural rock outcrop: Mount Nebo lookout.\n\nFrom the rocks the forest drops away to Samford Valley, with Moreton Bay beyond. The parks service says that on a clear day you can pick out Mount Tempest and the dunes of Moreton Island, which seem to hover on the horizon. This is a natural lookout with no built platform, so keep children close. The walk is a Grade 4 track, 6 kilometres return; allow about two hours. Listen on the way for the booming calls of wompoo fruit-doves in the canopy. There are no toilets at Manorina, and dogs are not allowed on the track.",
+   "pt": "Este é o mirante que se conquista a pé. A trilha Morelia sai do ponto de partida de Manorina, na Mount Nebo Road, a uns 35 quilômetros do centro, e avança 3 quilômetros por trechos de mata úmida e fresca, floresta de eucaliptos e bosques de palmeiras cabbage tree, cujas folhas enormes em leque se abrem no alto como guarda-chuvas. Termina em um afloramento natural de rocha: o Mount Nebo lookout.\n\nDas pedras, a mata desce até o Samford Valley, com a Moreton Bay ao fundo. O serviço de parques diz que em dia claro dá para distinguir o Mount Tempest e as dunas de Moreton Island, que parecem flutuar no horizonte. É um mirante natural, sem plataforma construída: fique de olho nas crianças. A trilha é de grau 4, com 6 quilômetros ida e volta; reserve umas duas horas. No caminho, preste atenção ao canto grave das pombas wompoo na copa das árvores. Não há banheiros em Manorina, e cães não são permitidos na trilha."
+  },
+  "facts": [
+   {
+    "en": "The Morelia track is 6 km return from Manorina; the parks service grades it 4 and suggests allowing two hours.",
+    "pt": "A trilha Morelia tem 6 km ida e volta a partir de Manorina; o serviço de parques a classifica como grau 4 e sugere reservar duas horas."
+   },
+   {
+    "en": "The lookout is a natural rock outcrop with views over Samford Valley to Moreton Bay.",
+    "pt": "O mirante é um afloramento natural de rocha com vista sobre o Samford Valley até a Moreton Bay."
+   },
+   {
+    "en": "Manorina is on Mount Nebo Road, 21 km past Walkabout Creek Discovery Centre or 21 km from Samford.",
+    "pt": "Manorina fica na Mount Nebo Road, 21 km depois do Walkabout Creek Discovery Centre ou a 21 km de Samford."
+   },
+   {
+    "en": "Manorina was declared a national park in 1949 and is now part of D'Aguilar National Park.",
+    "pt": "Manorina foi declarada parque nacional em 1949 e hoje faz parte do D'Aguilar National Park."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Open 24 hours (as of December 2026).",
+    "pt": "Aberto 24 horas (dezembro de 2026)."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Grátis."
+   },
+   "access": {
+    "en": "Park at Manorina on Mount Nebo Road and walk 3 km each way; sealed road, no public transport.",
+    "pt": "Estacione em Manorina, na Mount Nebo Road, e caminhe 3 km em cada sentido; estrada asfaltada, sem transporte público."
+   },
+   "address": "Manorina, Mount Nebo Road, Mount Nebo",
+   "website": "https://parks.qld.gov.au/parks/daguilar/journeys/morelia-track"
+  },
+  "sources": [
+   {
+    "t": "Morelia track, D'Aguilar National Park — Queensland Parks and Wildlife Service",
+    "u": "https://parks.qld.gov.au/parks/daguilar/journeys/morelia-track"
+   },
+   {
+    "t": "Morelia Track — Aussie Bushwalking",
+    "u": "https://aussiebushwalking.com/qld/se-qld/brisbane-forest-park-d-aguilar-np/d-aguilar-national-park/morelia-track"
+   },
+   {
+    "t": "Nature, culture and history, D'Aguilar National Park — Queensland Parks and Wildlife Service",
+    "u": "https://parks.qld.gov.au/parks/daguilar/about/culture"
+   },
+   {
+    "t": "Attractions, D'Aguilar National Park — Queensland Parks and Wildlife Service",
+    "u": "https://parks.qld.gov.au/parks/daguilar/attractions"
+   }
+  ],
+  "checked": "2026-12-04",
+  "also": {
+   "parks": "lookout"
+  },
+  "no_photo": true
+ },
+ {
+  "slug": "wivenhoe-outlook",
+  "section": "lookouts",
+  "type": "lookout",
+  "name": {
+   "en": "Wivenhoe Outlook",
+   "pt": "Wivenhoe Outlook"
+  },
+  "suburb": "Dundas (Somerset Region)",
+  "region": "beyond",
+  "lat": -27.2966,
+  "lng": 152.7284,
+  "tags": [
+   "free",
+   "views",
+   "national-park"
+  ],
+  "summary": {
+   "en": "A viewing platform 100 metres from the car park on the far side of Mount Glorious, looking west over the ridges of Northbrook Valley to Lake Wivenhoe.",
+   "pt": "Plataforma de observação a 100 metros do estacionamento, do outro lado de Mount Glorious, voltada para oeste, sobre as cristas do Northbrook Valley até o Lake Wivenhoe."
+  },
+  "desc": {
+   "en": "Keep driving past Mount Glorious village and the road starts to tip down the western side of the D'Aguilar Range. Wivenhoe Outlook is the reward: a car park, a 100-metre path and a large viewing platform facing west. Below are the green ridges of Northbrook Valley, and beyond them the long, pale sheet of Lake Wivenhoe, the reservoir that holds Brisbane's main water supply.\n\nThe outlook is in the southern section of D'Aguilar National Park, about 50 kilometres from the city centre: 38 kilometres along Mount Nebo Road from Walkabout Creek at The Gap, or 28 kilometres from Samford via Mount Glorious Road. Strictly speaking it lies just over the boundary in the Somerset Region, outside Greater Brisbane, but it makes a natural last stop on a day along the range. The roads are sealed. There are no toilets, tables or barbecues, so use the picnic areas back at Mount Glorious.",
+   "pt": "Siga de carro além do vilarejo de Mount Glorious e a estrada começa a descer pelo lado oeste da D'Aguilar Range. O Wivenhoe Outlook é a recompensa: um estacionamento, um caminho de 100 metros e uma grande plataforma voltada para oeste. Embaixo ficam as cristas verdes do Northbrook Valley e, mais além, a longa faixa clara do Lake Wivenhoe, o reservatório que guarda o principal abastecimento de água de Brisbane.\n\nO mirante fica na parte sul do D'Aguilar National Park, a uns 50 quilômetros do centro: 38 quilômetros pela Mount Nebo Road a partir do Walkabout Creek, em The Gap, ou 28 quilômetros de Samford pela Mount Glorious Road. A rigor ele está logo depois da divisa, na Somerset Region, fora da Grande Brisbane, mas é a última parada natural de um dia pela serra. As estradas são asfaltadas. Não há banheiros, mesas nem churrasqueiras: use as áreas de piquenique de Mount Glorious."
+  },
+  "facts": [
+   {
+    "en": "A large viewing platform stands about 100 metres from the car park.",
+    "pt": "Uma grande plataforma de observação fica a cerca de 100 metros do estacionamento."
+   },
+   {
+    "en": "The view takes in the ridges of Northbrook Valley and the waters of Lake Wivenhoe to the west.",
+    "pt": "A vista abrange as cristas do Northbrook Valley e as águas do Lake Wivenhoe, a oeste."
+   },
+   {
+    "en": "It is about 50 km from Brisbane's city centre: 38 km along Mount Nebo Road from Walkabout Creek, or 28 km from Samford.",
+    "pt": "Fica a cerca de 50 km do centro de Brisbane: 38 km pela Mount Nebo Road a partir do Walkabout Creek, ou 28 km de Samford."
+   },
+   {
+    "en": "The outlook is in the locality of Dundas, in the Somerset Region, most of which lies inside D'Aguilar National Park.",
+    "pt": "O mirante fica na localidade de Dundas, na Somerset Region, cuja maior parte está dentro do D'Aguilar National Park."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Open 24 hours (as of December 2026).",
+    "pt": "Aberto 24 horas (dezembro de 2026)."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Grátis."
+   },
+   "access": {
+    "en": "Car park on the road north-west of Mount Glorious village; sealed roads, no public transport.",
+    "pt": "Estacionamento na estrada a noroeste do vilarejo de Mount Glorious; estradas asfaltadas, sem transporte público."
+   },
+   "address": "Northbrook Parkway, Dundas",
+   "website": "https://parks.qld.gov.au/parks/daguilar/attractions/wivenhoe-outlook"
+  },
+  "sources": [
+   {
+    "t": "Wivenhoe outlook, D'Aguilar National Park — Queensland Parks and Wildlife Service",
+    "u": "https://parks.qld.gov.au/parks/daguilar/attractions/wivenhoe-outlook"
+   },
+   {
+    "t": "Wivenhoe Outlook — Visit Brisbane",
+    "u": "https://visit.brisbane.qld.au/things-to-do/moreton-bay-region/natural-attractions/wivenhoe-outlook-4289"
+   },
+   {
+    "t": "Dundas, Queensland — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Dundas,_Queensland"
+   }
+  ],
+  "checked": "2026-12-04",
+  "also": {
+   "parks": "lookout"
+  },
+  "no_photo": true
+ },
+ {
+  "slug": "mount-mee-lookout",
+  "section": "lookouts",
+  "type": "lookout",
+  "name": {
+   "en": "Mount Mee Lookout (Dahmongah Lookout Park)",
+   "pt": "Mount Mee Lookout (Dahmongah Lookout Park)"
+  },
+  "suburb": "Mount Mee",
+  "region": "moreton-bay",
+  "lat": -27.0654,
+  "lng": 152.781,
+  "tags": [
+   "free",
+   "views",
+   "picnic",
+   "history",
+   "family"
+  ],
+  "summary": {
+   "en": "A roadside lookout park on Mount Mee Road with a sweeping view from the Glass House Mountains to the coast, plus barbecues, shelters, toilets and a community war memorial.",
+   "pt": "Parque-mirante à beira da Mount Mee Road, com vista ampla das Glass House Mountains até o litoral, além de churrasqueiras, abrigos, banheiros e um memorial de guerra da comunidade."
+  },
+  "desc": {
+   "en": "On the scenic drive up Mount Mee, the road runs along the edge of an escarpment and the country falls away to the east. The council's small lookout park makes the most of it: from the lawn you look out to the volcanic peaks of the Glass House Mountains, the coastline and, far to the south, the towers of Brisbane. The park's other name, Dahmongah, is the name Aboriginal people gave the area, usually translated as flying squirrel or glider.\n\nIt is set up for a proper stop, with a car park, electric barbecues, tables, shelters, toilets and a wedding gazebo. Beside the view stands the Mount Mee Anzac memorial, begun by the community in 2008 with the planting of an Aleppo pine descended from Gallipoli's Lone Pine. Its honour roll is fixed to an ironbark log, a nod to the mountain's timber-getting past. The escarpment faces the sea and the rising sun, so early risers get the best of it.",
+   "pt": "Na estrada panorâmica que sobe o Mount Mee, a pista acompanha a borda de uma escarpa e o terreno despenca para leste. O pequeno parque-mirante da prefeitura aproveita bem o lugar: do gramado se veem os picos vulcânicos das Glass House Mountains, o litoral e, bem ao sul, as torres de Brisbane. O outro nome do parque, Dahmongah, é como os povos aborígenes chamavam a área, palavra geralmente traduzida como esquilo-voador ou planador.\n\nA estrutura convida a uma parada de verdade: estacionamento, churrasqueiras elétricas, mesas, abrigos, banheiros e um gazebo para casamentos. Ao lado da vista fica o memorial Anzac de Mount Mee, iniciado pela comunidade em 2008 com o plantio de um pinheiro-de-alepo descendente do Lone Pine de Gallipoli. A lista de honra está presa a um tronco de ironbark, uma lembrança do passado madeireiro da montanha. A escarpa fica de frente para o mar e o sol nascente, então quem madruga leva a melhor."
+  },
+  "facts": [
+   {
+    "en": "The council lists a car park, electric barbecues, seating, shelter, tables and toilets, and describes views of the Glass House Mountains, the coastline and Brisbane's CBD.",
+    "pt": "A prefeitura lista estacionamento, churrasqueiras elétricas, bancos, abrigo, mesas e banheiros, e descreve vista das Glass House Mountains, do litoral e do centro de Brisbane."
+   },
+   {
+    "en": "The Anzac memorial began with an Aleppo pine planted on Anzac Day 2008 and was dedicated in April 2009.",
+    "pt": "O memorial Anzac começou com um pinheiro-de-alepo plantado no Anzac Day de 2008 e foi inaugurado em abril de 2009."
+   },
+   {
+    "en": "Dahmongah, the Aboriginal name for the area, is translated as \"flying squirrel\" or glider.",
+    "pt": "Dahmongah, o nome aborígene da área, é traduzido como \"esquilo-voador\" ou planador."
+   },
+   {
+    "en": "The gazebo is a designated council wedding site of 10 by 10 metres.",
+    "pt": "O gazebo é um local oficial da prefeitura para casamentos, com 10 por 10 metros."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Open daily.",
+    "pt": "Aberto todos os dias."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Grátis."
+   },
+   "access": {
+    "en": "On Mount Mee Road (Tourist Drive 29), on the climb from Dayboro just before Mount Mee village; car park on site, no public transport.",
+    "pt": "Na Mount Mee Road (Tourist Drive 29), na subida a partir de Dayboro, pouco antes do vilarejo de Mount Mee; estacionamento no local, sem transporte público."
+   },
+   "address": "Mount Mee Road, Mount Mee",
+   "website": "https://moretonbay.qld.gov.au/Services/Sport-Recreation/Parks/Mt-Mee-Lookout-Dahmongah"
+  },
+  "sources": [
+   {
+    "t": "Mt Mee Lookout (Dahmongah) — City of Moreton Bay",
+    "u": "https://moretonbay.qld.gov.au/Services/Sport-Recreation/Parks/Mt-Mee-Lookout-Dahmongah"
+   },
+   {
+    "t": "Mount Mee Anzac War Memorial — Anzac Square and Memorial Galleries (State Library of Queensland)",
+    "u": "https://www.anzacsquare.qld.gov.au/memorials/mount-mee-anzac-war-memorial"
+   },
+   {
+    "t": "Mount Mee, Queensland — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Mount_Mee,_Queensland"
+   },
+   {
+    "t": "Dahmongah Lookout Park — WeekendNotes",
+    "u": "https://www.weekendnotes.com/dahmongah-lookout-park/"
+   }
+  ],
+  "checked": "2026-12-04",
+  "also": {
+   "parks": "lookout"
+  }
+ },
+ {
+  "slug": "falls-lookout-mount-mee",
+  "section": "lookouts",
+  "type": "lookout",
+  "name": {
+   "en": "Falls Lookout and Bulls Falls, Mount Mee",
+   "pt": "Falls Lookout e Bulls Falls, Mount Mee"
+  },
+  "suburb": "Mount Mee",
+  "region": "moreton-bay",
+  "lat": -27.0829,
+  "lng": 152.6965,
+  "tags": [
+   "free",
+   "views",
+   "national-park",
+   "bushwalking",
+   "walking"
+  ],
+  "summary": {
+   "en": "An easy 1 km return walk in the Mount Mee forest to a platform over Neurum Valley and the northern D'Aguilar Range, then on to a view into the rock pools of Bulls Falls.",
+   "pt": "Caminhada fácil de 1 km (ida e volta) na floresta de Mount Mee até uma plataforma sobre o Neurum Valley e o norte da D'Aguilar Range, seguindo até a vista das piscinas de pedra das Bulls Falls."
+  },
+  "desc": {
+   "en": "Deep in the Mount Mee section of D'Aguilar National Park, about 70 kilometres from Brisbane, a short track delivers two lookouts for the effort of one. The first is a built platform with a wide view over the ridges of the northern D'Aguilar Range and down into Neurum Valley. Carry on another 80 metres and the second looks into the gorge at Bulls Falls, where sheltered rock pools sit among rocky crags.\n\nThe walk is a Grade 2 track, 1 kilometre return, through scrubby forest; allow half an hour. There are a few steps near the end, so it does not suit prams or wheelchairs. Getting to the car park is the harder part: it is on the Mount Mee forest drive, about a kilometre beyond The Gantry day-use area, and the parks service recommends a four-wheel-drive or trail bike for these forest roads, which are closed after very heavy rain. Bring binoculars for bowerbirds, wompoo fruit-doves and yellow-tailed black-cockatoos.",
+   "pt": "No coração da seção Mount Mee do D'Aguilar National Park, a uns 70 quilômetros de Brisbane, uma trilha curta entrega dois mirantes pelo esforço de um. O primeiro é uma plataforma construída, com vista ampla sobre as cristas do norte da D'Aguilar Range e para dentro do Neurum Valley. Mais 80 metros e o segundo se debruça sobre o desfiladeiro das Bulls Falls, onde piscinas naturais abrigadas se encaixam entre paredões de pedra.\n\nA trilha é de grau 2, com 1 quilômetro ida e volta por mata baixa; reserve meia hora. Há alguns degraus perto do fim, então não serve para carrinhos de bebê nem cadeiras de rodas. Chegar ao estacionamento é a parte mais difícil: ele fica na Mount Mee forest drive, cerca de um quilômetro depois da área de uso diurno The Gantry, e o serviço de parques recomenda veículo 4x4 ou moto de trilha nessas estradas florestais, que são fechadas depois de chuva muito forte. Leve binóculos para ver bowerbirds, pombas wompoo e cacatuas-negras-de-cauda-amarela."
+  },
+  "facts": [
+   {
+    "en": "The Falls lookout track is 1 km return and Grade 2; the parks service suggests allowing 30 minutes.",
+    "pt": "A trilha do Falls lookout tem 1 km ida e volta e é de grau 2; o serviço de parques sugere reservar 30 minutos."
+   },
+   {
+    "en": "There are two lookouts: a platform over the northern D'Aguilar Range and Neurum Valley, and a second at Bulls Falls about 80 metres further on.",
+    "pt": "São dois mirantes: uma plataforma sobre o norte da D'Aguilar Range e o Neurum Valley, e um segundo nas Bulls Falls, cerca de 80 metros adiante."
+   },
+   {
+    "en": "The parks service recommends four-wheel-drive vehicles or trail bikes for the forest drive, and closes the access roads after more than 100 mm of rain in 24 hours.",
+    "pt": "O serviço de parques recomenda veículos 4x4 ou motos de trilha na estrada florestal e fecha os acessos depois de mais de 100 mm de chuva em 24 horas."
+   },
+   {
+    "en": "The track is open 24 hours a day and has no wheelchair-accessible facilities; the nearest are at The Gantry.",
+    "pt": "A trilha fica aberta 24 horas e não tem instalações acessíveis; as mais próximas ficam em The Gantry."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Open 24 hours (as of December 2026).",
+    "pt": "Aberto 24 horas (dezembro de 2026)."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Grátis."
+   },
+   "access": {
+    "en": "From Sellin Road, drive past The Gantry and follow the Mount Mee forest drive to the Falls lookout car park; four-wheel-drive recommended.",
+    "pt": "Pela Sellin Road, passe por The Gantry e siga a Mount Mee forest drive até o estacionamento do Falls lookout; recomenda-se veículo 4x4."
+   },
+   "address": "Mount Mee forest drive, Mount Mee",
+   "website": "https://parks.qld.gov.au/parks/daguilar/journeys/falls-lookout-track"
+  },
+  "sources": [
+   {
+    "t": "Falls lookout track, D'Aguilar National Park — Queensland Parks and Wildlife Service",
+    "u": "https://parks.qld.gov.au/parks/daguilar/journeys/falls-lookout-track"
+   },
+   {
+    "t": "Mount Mee, Queensland — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Mount_Mee,_Queensland"
+   },
+   {
+    "t": "Day trip to Mount Mee — Brisbane Kids",
+    "u": "https://brisbanekids.com.au/day-trip-to-mount-mee/"
+   }
+  ],
+  "checked": "2026-12-04",
+  "photo": "Bulls falls Mount Mee 01.jpg",
+  "also": {
+   "parks": "lookout"
+  }
+ },
+ {
+  "slug": "wickham-peak-lookout",
+  "section": "lookouts",
+  "type": "lookout",
+  "name": {
+   "en": "Wickham Peak lookout",
+   "pt": "Mirante do Wickham Peak"
+  },
+  "suburb": "Cedar Creek",
+  "region": "logan",
+  "lat": -27.8064,
+  "lng": 153.142,
+  "tags": [
+   "free",
+   "views",
+   "bushwalking",
+   "walking",
+   "hidden"
+  ],
+  "summary": {
+   "en": "A sandstone summit in the Plunkett and Wickham parks in Logan's south, reached by a steep bush track and rewarded with a near-360-degree view north to Brisbane's skyline.",
+   "pt": "Topo de arenito nos parques Plunkett e Wickham, no sul de Logan, alcançado por uma trilha íngreme e recompensado com vista de quase 360 graus, com os prédios de Brisbane ao norte."
+  },
+  "desc": {
+   "en": "In the far south of Logan, between Brisbane and the Gold Coast, Wickham Peak is a knob of sandstone rising out of the bush at Cedar Creek. Around it lie Plunkett Conservation Park and Wickham National Park, a landscape of sandstone ridges and heath that flowers white, yellow and pink in spring. From the top the view runs almost the full circle. To the north, on a clear day, Brisbane's skyscrapers stand on the horizon; one local guide adds Mount Barney to the south.\n\nThe parks service suggests starting from the end of Steele Road. From there the Wickham Peak trail is 4.2 kilometres return, Grade 3, through open eucalypt forest to the foot of the escarpment, where a single steep track climbs straight up to the lookout. Allow an hour, wear shoes with grip for the loose gravel and keep back from the unfenced cliff edges. There are no toilets or bins, so take your rubbish home.",
+   "pt": "No extremo sul de Logan, entre Brisbane e a Gold Coast, o Wickham Peak é um cocuruto de arenito que se ergue da mata em Cedar Creek. Em volta ficam o Plunkett Conservation Park e o Wickham National Park, uma paisagem de cristas de arenito e vegetação rasteira que floresce em branco, amarelo e rosa na primavera. Lá de cima a vista dá quase a volta completa. Ao norte, em dia claro, os arranha-céus de Brisbane aparecem no horizonte; um guia local acrescenta o Mount Barney ao sul.\n\nO serviço de parques sugere começar no fim da Steele Road. Dali a trilha Wickham Peak tem 4,2 quilômetros ida e volta, grau 3, por floresta aberta de eucaliptos até o pé da escarpa, onde uma única trilha íngreme sobe direto ao mirante. Reserve uma hora, use calçado com boa aderência por causa do cascalho solto e fique longe das bordas do penhasco, que não têm proteção. Não há banheiros nem lixeiras: leve seu lixo de volta."
+  },
+  "facts": [
+   {
+    "en": "The parks service describes nearly 360-degree views from Wickham Peak, with Brisbane's skyscrapers visible to the north on a clear day.",
+    "pt": "O serviço de parques descreve vista de quase 360 graus do Wickham Peak, com os arranha-céus de Brisbane visíveis ao norte em dia claro."
+   },
+   {
+    "en": "The Wickham Peak trail is listed as 4.2 km return, Grade 3, from the end of Steele Road; allow about an hour.",
+    "pt": "A trilha Wickham Peak consta com 4,2 km ida e volta, grau 3, a partir do fim da Steele Road; reserve cerca de uma hora."
+   },
+   {
+    "en": "The cliff edges at the top are unfenced.",
+    "pt": "As bordas do penhasco no topo não têm proteção."
+   },
+   {
+    "en": "Dogs are allowed on a leash in Plunkett Conservation Park but not in Wickham National Park.",
+    "pt": "Cães são permitidos na guia no Plunkett Conservation Park, mas não no Wickham National Park."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Open daily; walk in daylight.",
+    "pt": "Aberto todos os dias; caminhe com luz do dia."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Grátis."
+   },
+   "access": {
+    "en": "Trailheads at the end of Steele Road (the parks service's suggested start) and on Quinzeh Creek Road, Cedar Creek; no public transport.",
+    "pt": "Pontos de partida no fim da Steele Road (o início sugerido pelo serviço de parques) e na Quinzeh Creek Road, em Cedar Creek; sem transporte público."
+   },
+   "website": "https://parks.qld.gov.au/parks/plunkett-wickham"
+  },
+  "sources": [
+   {
+    "t": "Things to do, Plunkett Conservation Park and Wickham National Park — Queensland Parks and Wildlife Service",
+    "u": "https://parks.qld.gov.au/parks/plunkett-wickham/things-to-do"
+   },
+   {
+    "t": "About Plunkett and Wickham — Queensland Parks and Wildlife Service",
+    "u": "https://parks.qld.gov.au/parks/plunkett-wickham/about"
+   },
+   {
+    "t": "Plunkett Conservation Park — Must Do Brisbane",
+    "u": "https://www.mustdobrisbane.com/outdoors-walks-bush/plunkett-conservation-park-cedar-creek"
+   }
+  ],
+  "checked": "2026-12-04",
+  "also": {
+   "parks": "lookout"
+  }
+ },
+ {
+  "slug": "sunnys-rooftop-margate",
+  "section": "lookouts",
+  "type": "rooftop",
+  "name": {
+   "en": "Sunny's Rooftop at The Sebel Margate Beach",
+   "pt": "Sunny's Rooftop no The Sebel Margate Beach"
+  },
+  "suburb": "Margate",
+  "region": "moreton-bay",
+  "lat": -27.2412,
+  "lng": 153.1124,
+  "tags": [
+   "views"
+  ],
+  "summary": {
+   "en": "A rooftop terrace with a pool on top of a beachfront hotel at Margate, on the Redcliffe Peninsula, looking straight out over Moreton Bay.",
+   "pt": "Um terraço com piscina na cobertura de um hotel à beira-mar em Margate, na península de Redcliffe, de frente para a baía de Moreton."
+  },
+  "desc": {
+   "en": "The Sebel Brisbane Margate Beach stands on McCulloch Avenue, beside the sand at Margate on the Redcliffe Peninsula, and its roof holds a terrace with a pool and a bar. For a long time the terrace was mostly a place for hotel guests. According to The Rooftop Guide it is now run as part of Sunny's, the venue at the foot of the building, and anyone can go up. The hotel makes a point of saying that Sunny's is operated independently from it.\n\nWhat you come up for is the water. The terrace faces Moreton Bay, with nothing between the railing and the horizon but the beach and the bay, a very different outlook from the city rooftops further south. The Rooftop Guide places it on the fifth floor. It opens only at the end of the week, the bar is for over-18s and some days are kept for private functions, so check before making the trip.",
+   "pt": "O The Sebel Brisbane Margate Beach fica na McCulloch Avenue, ao lado da areia de Margate, na península de Redcliffe, e a cobertura tem um terraço com piscina e bar. Por muito tempo o terraço foi mais um espaço para os hóspedes. Segundo o The Rooftop Guide, hoje ele funciona como parte do Sunny's, a casa que ocupa o térreo do prédio, e qualquer pessoa pode subir. O hotel faz questão de dizer que o Sunny's é operado de forma independente.\n\nO que leva a gente lá para cima é a água. O terraço dá para a baía de Moreton, sem nada entre a grade e o horizonte além da praia e da baía, uma vista bem diferente da dos rooftops da cidade, mais ao sul. O The Rooftop Guide o situa no quinto andar. Só abre no fim da semana, o bar é para maiores de 18 anos e alguns dias ficam reservados para eventos privados, então confira antes de fazer a viagem."
+  },
+  "facts": [
+   {
+    "en": "On the roof of The Sebel Brisbane Margate Beach, at 1 McCulloch Avenue, Margate.",
+    "pt": "Fica na cobertura do The Sebel Brisbane Margate Beach, no número 1 da McCulloch Avenue, em Margate."
+   },
+   {
+    "en": "The terrace has a pool and looks out over Moreton Bay.",
+    "pt": "O terraço tem piscina e vista para a baía de Moreton."
+   },
+   {
+    "en": "It is run by Sunny's, which the hotel describes as operated independently from it.",
+    "pt": "É administrado pelo Sunny's, que o hotel descreve como operado de forma independente."
+   },
+   {
+    "en": "The Rooftop Guide places it on the fifth floor and says it is open to everyone, not only hotel guests.",
+    "pt": "O The Rooftop Guide o situa no quinto andar e diz que é aberto a todos, não só aos hóspedes."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "As of December 2026 the hotel lists the rooftop as open on Friday and Sunday afternoons, with Saturdays for private functions; The Rooftop Guide also lists Saturday from midday. Closed Monday to Thursday. Check before you go.",
+    "pt": "Em dezembro de 2026 o hotel informa que o rooftop abre nas tardes de sexta e domingo, com os sábados para eventos privados; o The Rooftop Guide também lista o sábado a partir do meio-dia. Fecha de segunda a quinta. Confira antes de ir."
+   },
+   "price": {
+    "en": "No entry fee is advertised, but this is a licensed bar, not a free lookout: expect to order. Over-18s only (hotel page, December 2026).",
+    "pt": "Não há cobrança de entrada anunciada, mas é um bar licenciado, não um mirante gratuito: conte com consumir. Só maiores de 18 anos (página do hotel, dezembro de 2026)."
+   },
+   "access": {
+    "en": "On the roof of the hotel, beside Margate Beach on the Redcliffe Peninsula.",
+    "pt": "Na cobertura do hotel, ao lado da praia de Margate, na península de Redcliffe."
+   },
+   "address": "The Sebel Brisbane Margate Beach, 1 McCulloch Avenue, Margate",
+   "website": "https://all.accor.com/hotel/B2R3/index.en.shtml"
+  },
+  "sources": [
+   {
+    "t": "The Sebel Brisbane Margate Beach — Accor",
+    "u": "https://all.accor.com/hotel/B2R3/index.en.shtml"
+   },
+   {
+    "t": "Sunny's at The Sebel — The Rooftop Guide",
+    "u": "https://therooftopguide.com/rooftop-bars-in-brisbane/rooftop-terrace-at-the-sebel.html"
+   },
+   {
+    "t": "The Sebel Brisbane Margate Beach — Visit Brisbane",
+    "u": "https://visit.brisbane.qld.au/accommodation/moreton-bay-region/hotels-and-resorts/the-sebel-brisbane-margate-beach-68ad"
+   }
+  ],
+  "checked": "2026-12-05",
+  "no_photo": true,
+  "also": {
+   "entertainment": "bar"
+  }
+ },
+ {
+  "slug": "glass-house-mountains-lookout",
+  "section": "lookouts",
+  "type": "lookout",
+  "name": {
+   "en": "Glass House Mountains Lookout",
+   "pt": "Mirante das Glass House Mountains"
+  },
+  "suburb": "Beerburrum (Sunshine Coast)",
+  "region": "beyond",
+  "lat": -26.9317,
+  "lng": 152.8947,
+  "tags": [
+   "free",
+   "views",
+   "picnic",
+   "walking",
+   "family"
+  ],
+  "summary": {
+   "en": "A roadside lookout in Beerburrum West State Forest with a fire tower, picnic tables and the whole line-up of the Glass House Mountains, about an hour north of Brisbane.",
+   "pt": "Mirante de beira de estrada na Beerburrum West State Forest, com torre de incêndio, mesas de piquenique e todas as Glass House Mountains enfileiradas, a cerca de uma hora ao norte de Brisbane."
+  },
+  "desc": {
+   "en": "This is the easy way to see the Glass House Mountains all at once. The lookout sits in Beerburrum West State Forest, west of the peaks, and from its platform the old volcanic plugs stand up one by one out of the plain: Beerwah, the tallest at 556 m, then Coonowrin, Tibrogargan and the rest. The view carries on to Caloundra, Maroochydore and Moreton Island, and as far as Brisbane. James Cook named the peaks in 1770; they are the hard cores of volcanoes that were active some 25 to 27 million years ago.\n\nThe day-use area has a fire tower with a display around its base, picnic tables, some of them under shelter, and toilets, with concrete paths to the lower lookout. An 800 m walking track drops into the forest below; allow about 45 minutes. The lookout is in the Sunshine Coast hinterland, outside Greater Brisbane, about 70 km by road from Brisbane's centre, and the roads are sealed all the way.",
+   "pt": "Este é o jeito fácil de ver todas as Glass House Mountains de uma vez. O mirante fica na Beerburrum West State Forest, a oeste dos picos, e da plataforma os antigos núcleos vulcânicos se erguem um a um da planície: o Beerwah, o mais alto, com 556 m, depois o Coonowrin, o Tibrogargan e os outros. A vista segue até Caloundra, Maroochydore e Moreton Island, e alcança Brisbane. James Cook batizou os picos em 1770; eles são o miolo duro de vulcões que estiveram ativos há uns 25 a 27 milhões de anos.\n\nA área de uso diurno tem uma torre de observação de incêndios com um painel informativo na base, mesas de piquenique, algumas cobertas, e banheiros, com caminhos de concreto até o mirante de baixo. Uma trilha de 800 m desce pela mata logo abaixo; reserve uns 45 minutos. O mirante fica no interior da Sunshine Coast, fora da Grande Brisbane, a cerca de 70 km do centro de Brisbane por estrada, e o asfalto vai até lá."
+  },
+  "facts": [
+   {
+    "en": "The lookout is a day-use area on Glass House–Woodford Road in Beerburrum West State Forest, managed by the Queensland Parks and Wildlife Service.",
+    "pt": "O mirante é uma área de uso diurno na Glass House–Woodford Road, na Beerburrum West State Forest, administrada pelo Queensland Parks and Wildlife Service."
+   },
+   {
+    "en": "The view takes in the Glass House Mountains, Caloundra, Maroochydore, Moreton Island and Brisbane.",
+    "pt": "A vista abrange as Glass House Mountains, Caloundra, Maroochydore, Moreton Island e Brisbane."
+   },
+   {
+    "en": "The Glass House Mountains lookout track is 800 m long and rated Grade 3; the park service suggests 45 minutes, another walking guide 40.",
+    "pt": "A trilha Glass House Mountains lookout track tem 800 m e é classificada como Grade 3; o serviço de parques sugere 45 minutos, outro guia de trilhas, 40."
+   },
+   {
+    "en": "Mount Beerwah, at 556 m, is the highest of the Glass House Mountains.",
+    "pt": "O Mount Beerwah, com 556 m, é o mais alto das Glass House Mountains."
+   },
+   {
+    "en": "The Glass House Mountains area is about 70 km north of Brisbane; a route calculation from the city centre to the lookout gives 71 km.",
+    "pt": "A região das Glass House Mountains fica a cerca de 70 km ao norte de Brisbane; um cálculo de rota do centro até o mirante dá 71 km."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Open 24 hours; the park service advises visiting the forest in daylight (as of December 2026). Check park alerts before you go.",
+    "pt": "Aberto 24 horas; o serviço de parques recomenda visitar a floresta durante o dia (dezembro de 2026). Confira os alertas do parque antes de ir."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Grátis."
+   },
+   "access": {
+    "en": "By car on sealed roads: the lookout is on Glass House–Woodford Road, about 3 km from the junction with Old Gympie Road.",
+    "pt": "De carro, por estradas asfaltadas: o mirante fica na Glass House–Woodford Road, a cerca de 3 km do cruzamento com a Old Gympie Road."
+   },
+   "address": "Glass House–Woodford Road, Beerburrum",
+   "website": "https://parks.qld.gov.au/parks/beerburrum-beerwah/attractions/glass-house-mountains-lookout-day-use-area"
+  },
+  "sources": [
+   {
+    "t": "Glass House Mountains lookout day-use area — Queensland Parks and Wildlife Service",
+    "u": "https://parks.qld.gov.au/parks/beerburrum-beerwah/attractions/glass-house-mountains-lookout-day-use-area"
+   },
+   {
+    "t": "Glass House Mountains lookout track — Queensland Parks and Wildlife Service",
+    "u": "https://parks.qld.gov.au/parks/beerburrum-beerwah/journeys/glass-house-mountains-lookout-track"
+   },
+   {
+    "t": "Glass House Mountains Lookout — ExplorOz",
+    "u": "https://www.exploroz.com/places/127173/qld+glasshouse-mountains-lookout"
+   },
+   {
+    "t": "Glass House Mountains lookout track — Trail Hiking Australia",
+    "u": "https://www.trailhiking.com.au/hikes/glass-house-mountains-lookout-track/"
+   },
+   {
+    "t": "Glass House Mountains National Park, Sunshine Coast and hinterland national parks — Queensland National Parks",
+    "u": "https://apps.des.qld.gov.au/park-brochures/sunshinecoast-hinterland-guide/16"
+   },
+   {
+    "t": "Glass House Mountains National Park — Visit Sunshine Coast",
+    "u": "https://www.visitsunshinecoast.com/guide/glass-house-mountains-national-park"
+   },
+   {
+    "t": "Glass House Mountains — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Glass_House_Mountains"
+   }
+  ],
+  "checked": "2026-12-05",
+  "photo": "Glasshouse Mountains from Glasshouse Mountains Lookout Queensland IMGP6670.jpg"
+ },
+ {
+  "slug": "mount-ngungun-summit",
+  "section": "lookouts",
+  "type": "lookout",
+  "name": {
+   "en": "Mount Ngungun summit",
+   "pt": "Cume do Mount Ngungun"
+  },
+  "suburb": "Glass House Mountains (Sunshine Coast)",
+  "region": "beyond",
+  "lat": -26.8998,
+  "lng": 152.935,
+  "tags": [
+   "free",
+   "views",
+   "bushwalking",
+   "national-park",
+   "first-nations"
+  ],
+  "summary": {
+   "en": "A 2.8 km return track in Glass House Mountains National Park climbs to a rocky summit with a 360-degree view and close-ups of Tibrogargan, Coonowrin and Beerwah.",
+   "pt": "Trilha de 2,8 km (ida e volta) no Glass House Mountains National Park que sobe até um cume rochoso com vista de 360 graus e os picos Tibrogargan, Coonowrin e Beerwah bem de perto."
+  },
+  "desc": {
+   "en": "Mount Ngungun is one of the smaller Glass House Mountains, 253 m high by most accounts, yet the bare rock at its top gives one of the widest views in the group. The track starts in open forest at the car park on Fullertons Road and steepens as it climbs, 2.8 km there and back. At the summit the view opens right around the compass, over the coast and the hinterland, with Mount Tibrogargan, Mount Coonowrin and Mount Beerwah standing close by.\n\nThe walk is rated Grade 4 and takes about two hours. The track passes close to cliff edges, so keep children within reach, and the rocks near the top turn very slippery when wet. Carry water and wear shoes with good grip. The mountain is in the Sunshine Coast hinterland, outside Greater Brisbane, about 70 km by road from Brisbane's centre and roughly 3 km from the township of Glass House Mountains.",
+   "pt": "O Mount Ngungun é um dos menores entre as Glass House Mountains, com 253 m segundo a maioria das fontes, mas a rocha nua do topo oferece uma das vistas mais amplas do grupo. A trilha começa em mata aberta, no estacionamento da Fullertons Road, e vai ficando íngreme: são 2,8 km entre ida e volta. No cume a vista se abre para todos os lados, sobre o litoral e o interior, com o Mount Tibrogargan, o Mount Coonowrin e o Mount Beerwah logo ali.\n\nA caminhada é classificada como Grade 4 e leva umas duas horas. A trilha passa rente a penhascos, então mantenha as crianças por perto, e as pedras perto do topo ficam muito escorregadias quando molhadas. Leve água e use calçado que agarre bem. O morro fica no interior da Sunshine Coast, fora da Grande Brisbane, a cerca de 70 km do centro de Brisbane por estrada e a uns 3 km da vila de Glass House Mountains."
+  },
+  "facts": [
+   {
+    "en": "The summit walking track is 2.8 km return; allow about two hours.",
+    "pt": "A trilha até o cume tem 2,8 km entre ida e volta; reserve cerca de duas horas."
+   },
+   {
+    "en": "Most sources give the mountain's height as 253 m; Wikipedia's article on Mount Ngungun gives 259 m.",
+    "pt": "A maioria das fontes dá 253 m de altura para o morro; o artigo da Wikipedia sobre o Mount Ngungun dá 259 m."
+   },
+   {
+    "en": "From the top there are views of Mount Tibrogargan, Mount Coonowrin and Mount Beerwah.",
+    "pt": "Do alto se veem o Mount Tibrogargan, o Mount Coonowrin e o Mount Beerwah."
+   },
+   {
+    "en": "The Glass House Mountains are volcanic plugs formed about 25 to 27 million years ago.",
+    "pt": "As Glass House Mountains são núcleos vulcânicos formados há cerca de 25 a 27 milhões de anos."
+   },
+   {
+    "en": "The Glass House Mountains area is about 70 km north of Brisbane.",
+    "pt": "A região das Glass House Mountains fica a cerca de 70 km ao norte de Brisbane."
+   }
+  ],
+  "first_nations": {
+   "en": "The Glass House Mountains have deep spiritual significance for the Jinibara and Kabi Kabi peoples, whose home these peaks and the surrounding plains are. Queensland's national parks guide says both peoples do not climb the mountains and ask visitors to refrain from climbing them too, pointing to the walking-track vantage points as a way to take in the peaks. The Mount Ngungun summit route is a formed walking track managed by the park service; anyone weighing up the walk should know about that request.",
+   "pt": "As Glass House Mountains têm profundo significado espiritual para os povos Jinibara e Kabi Kabi, que têm nesses picos e nas planícies ao redor a sua casa. O guia de parques nacionais de Queensland diz que os dois povos não sobem as montanhas e pedem que os visitantes também não subam, indicando os pontos de observação das trilhas como forma de apreciar os picos. A subida ao cume do Mount Ngungun é uma trilha estruturada, mantida pelo serviço de parques; quem pensa em fazer a caminhada deve saber desse pedido."
+  },
+  "fn_sources": [
+   {
+    "t": "Glass House Mountains National Park, Sunshine Coast and hinterland national parks — Queensland National Parks",
+    "u": "https://apps.des.qld.gov.au/park-brochures/sunshinecoast-hinterland-guide/16"
+   },
+   {
+    "t": "Glass House Mountains National Park — Visit Sunshine Coast",
+    "u": "https://www.visitsunshinecoast.com/guide/glass-house-mountains-national-park"
+   },
+   {
+    "t": "Glass House Mountains — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Glass_House_Mountains"
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Walk in daylight hours; check Queensland Parks alerts before you go.",
+    "pt": "Faça a trilha durante o dia; confira os alertas do Queensland Parks antes de ir."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Grátis."
+   },
+   "access": {
+    "en": "Car park at the trailhead on Fullertons Road, about 3 km from Glass House Mountains township via Coonowrin Road.",
+    "pt": "Estacionamento no início da trilha, na Fullertons Road, a cerca de 3 km da vila de Glass House Mountains pela Coonowrin Road."
+   },
+   "address": "Fullertons Road, Glass House Mountains",
+   "website": "https://parks.qld.gov.au/parks/glass-house-mountains/journeys"
+  },
+  "sources": [
+   {
+    "t": "Journeys, Glass House Mountains National Park — Queensland Parks and Wildlife Service",
+    "u": "https://parks.qld.gov.au/parks/glass-house-mountains/journeys"
+   },
+   {
+    "t": "Glass House Mountains National Park map and walks, Sunshine Coast and hinterland national parks — Queensland National Parks",
+    "u": "https://apps.des.qld.gov.au/park-brochures/sunshinecoast-hinterland-guide/17"
+   },
+   {
+    "t": "Glass House Mountains National Park, Sunshine Coast and hinterland national parks — Queensland National Parks",
+    "u": "https://apps.des.qld.gov.au/park-brochures/sunshinecoast-hinterland-guide/16"
+   },
+   {
+    "t": "Mount Ngungun summit walking track, Glass House Mountains National Park — Visit Sunshine Coast",
+    "u": "https://www.visitsunshinecoast.com/journey/56b262e92880253d74c4bb0e/mount-ngungun-summit-walking-track-glass-house-mountains-national-park"
+   },
+   {
+    "t": "Glass House Mountains National Park — Visit Sunshine Coast",
+    "u": "https://www.visitsunshinecoast.com/guide/glass-house-mountains-national-park"
+   },
+   {
+    "t": "Mount Ngungun Summit Track — Trail Hiking Australia",
+    "u": "https://www.trailhiking.com.au/hikes/mount-ngungun-summit-track/"
+   },
+   {
+    "t": "Glass House Mountains National Park — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Glass_House_Mountains_National_Park"
+   },
+   {
+    "t": "Mount Ngungun — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Mount_Ngungun"
+   }
+  ],
+  "checked": "2026-12-05",
+  "photo": "Glasshouse Mountains from Mt Ngungun 3.jpg"
+ },
+ {
+  "slug": "tamborine-rainforest-skywalk",
+  "section": "lookouts",
+  "type": "canopy-walk",
+  "name": {
+   "en": "Tamborine Rainforest Skywalk",
+   "pt": "Tamborine Rainforest Skywalk"
+  },
+  "suburb": "Tamborine Mountain (Scenic Rim)",
+  "region": "beyond",
+  "lat": -27.9097,
+  "lng": 153.1856,
+  "year": 2009,
+  "tags": [
+   "views",
+   "walking",
+   "family"
+  ],
+  "no_photo": true,
+  "summary": {
+   "en": "A 1.5 km rainforest walk on Tamborine Mountain with 300 m of steel bridges through the canopy and a 40 m cantilever hanging 30 m above Cedar Creek.",
+   "pt": "Caminhada de 1,5 km pela floresta tropical em Tamborine Mountain, com 300 m de passarelas de aço na copa das árvores e uma plataforma em balanço de 40 m, suspensa 30 m acima do Cedar Creek."
+  },
+  "desc": {
+   "en": "On Tamborine Mountain the rainforest can be walked at treetop height. The Skywalk is a 1.5 km route through 30 acres of privately owned forest beside Cedar Creek: trails on the forest floor lead onto 300 m of steel bridges set in the upper canopy, and then to the showpiece, a 40 m cantilever that reaches out 30 m above the creek and the valley below. It opened in 2009. Butterflies and rainforest birds live wild along the way, and an unhurried visit takes about 45 minutes.\n\nThis is a privately run attraction with paid entry, open every day except Christmas Day, with the last tickets sold at 4pm. Tamborine Mountain is in the Scenic Rim, outside Greater Brisbane, about 70 km by road from Brisbane's centre. The entrance is on Geissmann Drive, and the walk fits easily into a day spent among the plateau's other lookouts.",
+   "pt": "Em Tamborine Mountain dá para caminhar pela floresta tropical na altura das copas. O Skywalk é um percurso de 1,5 km por 30 acres de mata particular às margens do Cedar Creek: trilhas no chão da floresta levam a 300 m de passarelas de aço instaladas no alto das árvores e depois à grande atração, uma plataforma em balanço de 40 m que avança 30 m acima do riacho e do vale. Abriu em 2009. Borboletas e aves da floresta vivem soltas pelo caminho, e uma visita sem pressa leva uns 45 minutos.\n\nÉ uma atração particular, com entrada paga, aberta todos os dias, menos no Natal, com os últimos ingressos vendidos às 16h. Tamborine Mountain fica no Scenic Rim, fora da Grande Brisbane, a cerca de 70 km do centro de Brisbane por estrada. A entrada é pela Geissmann Drive, e o passeio cabe bem em um dia pelos outros mirantes do planalto."
+  },
+  "facts": [
+   {
+    "en": "The walk is 1.5 km in all, including 300 m of steel bridges through the upper canopy.",
+    "pt": "O percurso tem 1,5 km no total, incluindo 300 m de passarelas de aço na parte alta das copas."
+   },
+   {
+    "en": "The cantilever is 40 m long and stands 30 m above the creek and the rainforest floor.",
+    "pt": "A plataforma em balanço tem 40 m de comprimento e fica 30 m acima do riacho e do chão da floresta."
+   },
+   {
+    "en": "The Skywalk covers 30 acres (about 12 hectares) of privately owned rainforest beside Cedar Creek.",
+    "pt": "O Skywalk ocupa 30 acres (cerca de 12 hectares) de floresta tropical particular às margens do Cedar Creek."
+   },
+   {
+    "en": "It opened in 2009.",
+    "pt": "Abriu em 2009."
+   },
+   {
+    "en": "Adult entry costs $21.50 and a family of two adults and two children $54 (as of December 2026).",
+    "pt": "A entrada de adulto custa 21,50 dólares, e a de família com dois adultos e duas crianças, 54 dólares (dezembro de 2026)."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Daily 9.30am–5pm, last ticket sales 4pm; closed Christmas Day (as of December 2026).",
+    "pt": "Todos os dias, das 9h30 às 17h, com venda de ingressos até as 16h; fecha no Natal (dezembro de 2026)."
+   },
+   "price": {
+    "en": "Adult $21.50, child (6–17) $10.50, under 6 free, concession $18, family of two adults and two children $54 (as of December 2026).",
+    "pt": "Adulto 21,50 dólares, criança (6 a 17 anos) 10,50, menores de 6 grátis, concessão 18, família com dois adultos e duas crianças 54 dólares (dezembro de 2026)."
+   },
+   "access": {
+    "en": "By car; the entrance is at 333 Geissmann Drive.",
+    "pt": "De carro; a entrada fica na 333 Geissmann Drive."
+   },
+   "address": "333 Geissmann Drive, Tamborine Mountain",
+   "website": "https://skywalktamborine.com/"
+  },
+  "sources": [
+   {
+    "t": "Tamborine Rainforest Skywalk — Tamborine Rainforest Skywalk",
+    "u": "https://skywalktamborine.com/"
+   },
+   {
+    "t": "Admission prices — Tamborine Rainforest Skywalk",
+    "u": "https://skywalktamborine.com/prices/"
+   },
+   {
+    "t": "Tamborine Rainforest Skywalk — Visit Brisbane",
+    "u": "https://visit.brisbane.qld.au/things-to-do/scenic-rim/sport-and-recreation/tamborine-rainforest-skywalk-b39e"
+   },
+   {
+    "t": "Tamborine Rainforest Skywalk — Time Out Brisbane",
+    "u": "https://www.timeout.com/brisbane/attractions/tamborine-rainforest-skywalk"
+   },
+   {
+    "t": "Canopy walkway — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Canopy_walkway"
+   },
+   {
+    "t": "Tamborine Rainforest Skywalk — Scout Magazine",
+    "u": "https://www.scoutmagazine.com.au/?p=10392"
+   },
+   {
+    "t": "Tamborine Mountain — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Tamborine_Mountain"
+   }
+  ],
+  "checked": "2026-12-05"
+ },
+ {
+  "slug": "oreillys-tree-top-walk",
+  "section": "lookouts",
+  "type": "canopy-walk",
+  "name": {
+   "en": "O'Reilly's Tree Top Walk",
+   "pt": "O'Reilly's Tree Top Walk"
+  },
+  "suburb": "O'Reilly (Scenic Rim)",
+  "region": "beyond",
+  "lat": -28.2329,
+  "lng": 153.1377,
+  "year": 1987,
+  "tags": [
+   "free",
+   "views",
+   "walking",
+   "national-park",
+   "birds",
+   "family"
+  ],
+  "summary": {
+   "en": "Australia's first treetop walk: nine suspension bridges strung about 15 m up in the Lamington rainforest, with a ladder to a deck some 30 m up a strangler fig.",
+   "pt": "A primeira passarela entre copas de árvores da Austrália: nove pontes suspensas a cerca de 15 m do chão na floresta de Lamington, com uma escada até um deque a uns 30 m de altura em uma figueira-estranguladora."
+  },
+  "desc": {
+   "en": "Completed in 1987 at O'Reilly's, in the Green Mountains section of Lamington National Park, this was the first treetop walk built in Australia. Nine suspension bridges, 180 m from end to end, carry walkers about 15 m above the forest floor, in among vine-draped trees that flower and fruit at eye level. Along the way a ladder climbs a strangler fig to two observation decks, the higher one about 30 m off the ground, for a look across the top of the canopy.\n\nThe walk is free and needs no booking, and donations help with its upkeep. Wild rainforest birds are easiest to spot from the bridges early in the morning or late in the afternoon. The track starts opposite the retreat's reception. O'Reilly's is in the Scenic Rim, outside Greater Brisbane, about 110 km and two hours by road from Brisbane's centre; the last 40 minutes are a winding mountain road up from Canungra.",
+   "pt": "Concluída em 1987 no O'Reilly's, na seção Green Mountains do Lamington National Park, esta foi a primeira passarela entre copas de árvores construída na Austrália. Nove pontes suspensas, com 180 m de ponta a ponta, levam o visitante a cerca de 15 m do chão da floresta, no meio de árvores cobertas de cipós que florescem e frutificam na altura dos olhos. No caminho, uma escada sobe por uma figueira-estranguladora até dois deques de observação, o mais alto a uns 30 m do chão, para olhar por cima das copas.\n\nO passeio é gratuito e não exige reserva, e doações ajudam na manutenção. As aves da floresta, que vivem soltas, são mais fáceis de ver das pontes no começo da manhã ou no fim da tarde. A trilha começa em frente à recepção do hotel. O O'Reilly's fica no Scenic Rim, fora da Grande Brisbane, a cerca de 110 km e duas horas do centro de Brisbane por estrada; os últimos 40 minutos são de serra sinuosa, subindo de Canungra."
+  },
+  "facts": [
+   {
+    "en": "O'Reilly's own history dates the walk to 1987; Wikipedia's canopy walkway article gives 1988.",
+    "pt": "A história oficial do O'Reilly's data a passarela de 1987; o artigo da Wikipedia sobre passarelas de copa indica 1988."
+   },
+   {
+    "en": "It is 180 m long, made up of nine suspension bridges about 15 m above the rainforest floor.",
+    "pt": "Tem 180 m de comprimento, em nove pontes suspensas a cerca de 15 m do chão da floresta."
+   },
+   {
+    "en": "Two observation decks sit in a strangler fig, the higher one about 30 m above the ground.",
+    "pt": "Dois deques de observação ficam em uma figueira-estranguladora, o mais alto a cerca de 30 m do chão."
+   },
+   {
+    "en": "The walk is free, and donations towards its maintenance are welcome.",
+    "pt": "O passeio é gratuito, e doações para a manutenção são bem-vindas."
+   },
+   {
+    "en": "Lamington National Park was proclaimed in 1915.",
+    "pt": "O Lamington National Park foi criado em 1915."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "No opening hours are published for the walk; visit in daylight.",
+    "pt": "Não há horário de funcionamento divulgado para a passarela; visite durante o dia."
+   },
+   "price": {
+    "en": "Free; donations welcome.",
+    "pt": "Grátis; doações são bem-vindas."
+   },
+   "access": {
+    "en": "By car via Canungra, allowing about 40 minutes for the winding road up; the walk starts opposite O'Reilly's reception.",
+    "pt": "De carro, por Canungra, reservando uns 40 minutos para a subida sinuosa; a passarela começa em frente à recepção do O'Reilly's."
+   },
+   "address": "3582 Lamington National Park Road, O'Reilly",
+   "website": "https://oreillys.com.au/day-visitors/"
+  },
+  "sources": [
+   {
+    "t": "Tree Top Walk — O'Reilly's Rainforest Retreat",
+    "u": "https://oreillys.com.au/?p=1136"
+   },
+   {
+    "t": "A Century on the Mountain: The Story of O'Reilly's Rainforest Retreat — O'Reilly's Rainforest Retreat",
+    "u": "https://oreillys.com.au/?p=3560"
+   },
+   {
+    "t": "Day Visitors — O'Reilly's Rainforest Retreat",
+    "u": "https://oreillys.com.au/day-visitors/"
+   },
+   {
+    "t": "O'Reilly's Tree Top Walk — Visit Brisbane",
+    "u": "https://visit.brisbane.qld.au/things-to-do/scenic-rim/natural-attractions/oreillys-tree-top-walk-8a1b"
+   },
+   {
+    "t": "Lamington National Park — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Lamington_National_Park"
+   },
+   {
+    "t": "O'Reilly's Rainforest Retreat — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/O%27Reilly%27s_Rainforest_Retreat"
+   },
+   {
+    "t": "Canopy walkway — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Canopy_walkway"
+   },
+   {
+    "t": "Booyong Walk (Treetop Walk) — Aussie Bushwalking",
+    "u": "https://www.aussiebushwalking.com/qld/se-qld/lamington-np/booyong-walk-treetop-walk"
+   }
+  ],
+  "checked": "2026-12-05",
+  "photo": "Tree Top Walk Lamington National Park Queensland IMGP2683.jpg"
+ },
+ {
+  "slug": "oreillys-mountain-cafe",
+  "section": "lookouts",
+  "type": "cafe",
+  "name": {
+   "en": "O'Reilly's Mountain Café",
+   "pt": "O'Reilly's Mountain Café"
+  },
+  "suburb": "O'Reilly (Scenic Rim)",
+  "region": "beyond",
+  "lat": -28.2309,
+  "lng": 153.1359,
+  "tags": [
+   "views"
+  ],
+  "no_photo": true,
+  "summary": {
+   "en": "The day visitors' café at O'Reilly's Rainforest Retreat, high in the Lamington rainforest, with a long balcony looking out over the ranges of the Gold Coast hinterland.",
+   "pt": "O café dos visitantes de um dia no O'Reilly's Rainforest Retreat, no alto da floresta de Lamington, com uma varanda comprida voltada para as serras do interior da Gold Coast."
+  },
+  "desc": {
+   "en": "At the top of the long climb from Canungra, the Mountain Café is where day visitors to O'Reilly's catch their breath. Its wide balcony faces out from the plateau over the forested ridges of the Gold Coast hinterland and the Scenic Rim. The café adjoins the retreat's gift shop, and according to the retreat's own history the business began as the Green Mountain Store in 1951, a quarter of a century after the O'Reilly family welcomed their first paying guests at Easter 1926.\n\nThe café is open to anyone, not only to guests staying at the retreat, and the Tree Top Walk and the national park's walking tracks start nearby. The mountain can be up to 7°C cooler than the coast, so bring an extra layer for the balcony. O'Reilly's is in the Scenic Rim, outside Greater Brisbane, about 110 km and two hours by road from Brisbane's centre.",
+   "pt": "No alto da longa subida desde Canungra, o Mountain Café é onde quem vem passar o dia no O'Reilly's recupera o fôlego. A varanda larga se abre do planalto para as serras cobertas de mata do interior da Gold Coast e do Scenic Rim. O café fica colado à loja de presentes do hotel e, segundo a história contada pelo próprio O'Reilly's, o negócio começou como Green Mountain Store em 1951, um quarto de século depois de a família O'Reilly receber os primeiros hóspedes pagantes, na Páscoa de 1926.\n\nO café é aberto a qualquer pessoa, não só a quem está hospedado, e o Tree Top Walk e as trilhas do parque nacional começam ali perto. No alto da serra pode fazer até 7°C a menos que no litoral, então leve um agasalho para a varanda. O O'Reilly's fica no Scenic Rim, fora da Grande Brisbane, a cerca de 110 km e duas horas do centro de Brisbane por estrada."
+  },
+  "facts": [
+   {
+    "en": "The retreat lists it as O'Reilly's Mountain Café & Gift Shop and describes it as a stop for guests and day visitors alike.",
+    "pt": "O hotel o apresenta como O'Reilly's Mountain Café & Gift Shop e o descreve como parada tanto de hóspedes quanto de visitantes de um dia."
+   },
+   {
+    "en": "The balcony looks over the Gold Coast hinterland; the retreat describes the café as overlooking the Scenic Rim.",
+    "pt": "A varanda dá para o interior da Gold Coast; o hotel descreve o café como voltado para o Scenic Rim."
+   },
+   {
+    "en": "According to the retreat's history, the Green Mountain Store opened in 1951 and later became the Mountain Café and gift shop.",
+    "pt": "Segundo a história do hotel, a Green Mountain Store abriu em 1951 e mais tarde virou o Mountain Café e a loja de presentes."
+   },
+   {
+    "en": "O'Reilly's took in its first paying guests at Easter 1926.",
+    "pt": "O O'Reilly's recebeu os primeiros hóspedes pagantes na Páscoa de 1926."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Daily 8am–3pm (as of December 2026).",
+    "pt": "Todos os dias, das 8h às 15h (dezembro de 2026)."
+   },
+   "price": {
+    "en": "No charge to visit the retreat grounds; you pay only for what you order.",
+    "pt": "Não se paga para entrar na área do hotel; só o que for consumido."
+   },
+   "access": {
+    "en": "By car via Canungra, allowing about 40 minutes for the winding road up.",
+    "pt": "De carro, por Canungra, reservando uns 40 minutos para a subida sinuosa."
+   },
+   "address": "3582 Lamington National Park Road, O'Reilly",
+   "website": "https://oreillys.com.au/dining-at-oreillys/"
+  },
+  "sources": [
+   {
+    "t": "Dining at O'Reilly's Rainforest Retreat — O'Reilly's Rainforest Retreat",
+    "u": "https://oreillys.com.au/dining-at-oreillys/"
+   },
+   {
+    "t": "Day Visitors — O'Reilly's Rainforest Retreat",
+    "u": "https://oreillys.com.au/day-visitors/"
+   },
+   {
+    "t": "A Century on the Mountain: The Story of O'Reilly's Rainforest Retreat — O'Reilly's Rainforest Retreat",
+    "u": "https://oreillys.com.au/?p=3560"
+   },
+   {
+    "t": "O'Reilly's Rainforest Retreat — Brisbane Kids",
+    "u": "https://brisbanekids.com.au/?p=79297"
+   },
+   {
+    "t": "O'Reilly's Rainforest Retreat — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/O%27Reilly%27s_Rainforest_Retreat"
+   },
+   {
+    "t": "Lamington National Park — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Lamington_National_Park"
+   }
+  ],
+  "checked": "2026-12-05"
+ },
+ {
+  "slug": "skypoint-observation-deck",
+  "section": "lookouts",
+  "type": "observation-deck",
+  "name": {
+   "en": "SkyPoint Observation Deck",
+   "pt": "SkyPoint Observation Deck"
+  },
+  "suburb": "Surfers Paradise (Gold Coast)",
+  "region": "beyond",
+  "lat": -28.0063,
+  "lng": 153.4296,
+  "year": 2005,
+  "tags": [
+   "views",
+   "architecture",
+   "night",
+   "family"
+  ],
+  "summary": {
+   "en": "The observation deck on level 77 of Q1, Australia's tallest building, 230 m above Surfers Paradise with a 360-degree view of the Gold Coast.",
+   "pt": "O deque de observação no 77º andar do Q1, o prédio mais alto da Austrália, 230 m acima de Surfers Paradise, com vista de 360 graus da Gold Coast."
+  },
+  "desc": {
+   "en": "Q1 has been the tallest building in Australia since it was completed in 2005: 322.5 m to the tip of its spire, with 78 floors. SkyPoint is on level 77, 230 m above Surfers Paradise, and the lift gets there in well under a minute. Glass on every side gives a full-circle view: the long line of surf beaches and towers below, the green hinterland ranges inland and the coast running south to the New South Wales border.\n\nEntry is by paid ticket, and on most days the deck stays open into the evening, so sunset and the city lights are part of the visit. The same operator runs SkyPoint Climb, an open-air climb on the outside of the building's crown. Surfers Paradise is on the Gold Coast, outside Greater Brisbane, about 80 km by road from Brisbane's centre, and the G:link light rail stops right in front of the lobby.",
+   "pt": "O Q1 é o prédio mais alto da Austrália desde que ficou pronto, em 2005: 322,5 m até a ponta da agulha, com 78 andares. O SkyPoint fica no 77º andar, 230 m acima de Surfers Paradise, e o elevador chega lá em bem menos de um minuto. Com vidro por todos os lados, a vista dá a volta completa: a longa fila de praias de surfe e arranha-céus lá embaixo, as serras verdes do interior e o litoral seguindo para o sul até a divisa com New South Wales.\n\nA entrada é paga, e na maioria dos dias o deque fica aberto até a noite, então o pôr do sol e as luzes da cidade fazem parte da visita. A mesma empresa opera o SkyPoint Climb, uma escalada ao ar livre pelo lado de fora do topo do prédio. Surfers Paradise fica na Gold Coast, fora da Grande Brisbane, a cerca de 80 km do centro de Brisbane por estrada, e o trem leve G:link para bem em frente ao saguão."
+  },
+  "facts": [
+   {
+    "en": "SkyPoint is on level 77 of the Q1 building, 230 m above Surfers Paradise.",
+    "pt": "O SkyPoint fica no 77º andar do prédio Q1, 230 m acima de Surfers Paradise."
+   },
+   {
+    "en": "Q1 is 322.5 m tall with 78 floors and was completed in 2005.",
+    "pt": "O Q1 tem 322,5 m de altura e 78 andares e foi concluído em 2005."
+   },
+   {
+    "en": "Q1 is Australia's tallest building.",
+    "pt": "O Q1 é o prédio mais alto da Austrália."
+   },
+   {
+    "en": "The ride up takes 38 seconds according to SkyPoint; Wikipedia gives 43 seconds.",
+    "pt": "A subida leva 38 segundos segundo o SkyPoint; a Wikipedia fala em 43 segundos."
+   },
+   {
+    "en": "Fixed-date day tickets start at $33 (as of December 2026).",
+    "pt": "Os ingressos diurnos com data marcada custam a partir de 33 dólares (dezembro de 2026)."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Most days 7.30am–9pm, last entry 8.30pm, with early closing on some dates for private events; 7am–10pm from 26 December; closed Christmas Day (as of December 2026). Check the calendar on the official site.",
+    "pt": "Na maioria dos dias, das 7h30 às 21h, com última entrada às 20h30 e fechamento antecipado em algumas datas por eventos privados; das 7h às 22h a partir de 26 de dezembro; fecha no Natal (dezembro de 2026). Confira o calendário no site oficial."
+   },
+   "price": {
+    "en": "Fixed-date day tickets from $33 (as of December 2026).",
+    "pt": "Ingressos diurnos com data marcada a partir de 33 dólares (dezembro de 2026)."
+   },
+   "access": {
+    "en": "The G:link light rail stops in front of the SkyPoint lobby; visitor parking is under the building, entered from Hamilton Avenue.",
+    "pt": "O trem leve G:link para em frente ao saguão do SkyPoint; o estacionamento para visitantes fica sob o prédio, com entrada pela Hamilton Avenue."
+   },
+   "address": "Level 77, Q1 Building, 9 Hamilton Avenue, Surfers Paradise",
+   "website": "https://www.skypoint.com.au/"
+  },
+  "sources": [
+   {
+    "t": "Experience 360° views of the Gold Coast — SkyPoint",
+    "u": "https://www.skypoint.com.au/"
+   },
+   {
+    "t": "Visit SkyPoint — SkyPoint",
+    "u": "https://www.skypoint.com.au/visit"
+   },
+   {
+    "t": "Tickets — SkyPoint",
+    "u": "https://www.skypoint.com.au/tickets"
+   },
+   {
+    "t": "Q1 Tower — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Q1_Tower"
+   },
+   {
+    "t": "Q1 Tower — CTBUH Skyscraper Center",
+    "u": "https://www.skyscrapercenter.com/building/q1-tower/399"
+   }
+  ],
+  "checked": "2026-12-05",
+  "photo": "Skypoint Observation Deck looking north 1.jpg"
+ }
+]

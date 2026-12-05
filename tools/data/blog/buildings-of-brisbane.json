@@ -1,0 +1,117 @@
+{
+ "slug": "buildings-of-brisbane",
+ "order": 10,
+ "date": "2026-11-30",
+ "title": {
+  "en": "Five heritage buildings that shaped Brisbane",
+  "pt": "Cinco prédios históricos que moldaram Brisbane"
+ },
+ "dek": {
+  "en": "From a convict-built store of 1829 to a sandstone treasury turned casino turned campus (talk about a career change), the CBD keeps its history in plain sight.",
+  "pt": "De um armazém erguido por condenados em 1829 a um tesouro de arenito que virou cassino e agora vira campus (haja mudança de carreira), o centro guarda sua história à vista de todos."
+ },
+ "image": "File:Customs House, Brisbane, Queensland, 2019, 04.jpg",
+ "intro": {
+  "en": "Brisbane's centre is mostly glass and steel, but look between the towers and you will find a run of buildings that trace the city from penal settlement to colonial capital to modern council. Most are on the Queensland Heritage Register, and several can be visited for free, which is always welcome news.\n\nThese five tell that story in order of age, and all of them sit within a short walk of each other, so one good stroll (with a hat, for the sun) takes in the lot.",
+  "pt": "O centro de Brisbane é quase todo vidro e aço, mas, olhando bem entre as torres, aparece uma sequência de prédios que acompanha a cidade de colônia penal a capital colonial e a sede de prefeitura moderna. A maioria está no Queensland Heritage Register, e vários podem ser visitados de graça, o que é sempre uma ótima notícia.\n\nEstes cinco contam essa história em ordem de idade, e todos ficam a uma caminhada curta um do outro, então um bom passeio (de chapéu, que o sol daqui não brinca) dá conta de tudo."
+ },
+ "items": [
+  {
+   "title": {
+    "en": "Commissariat Store (1829)",
+    "pt": "Commissariat Store (1829)"
+   },
+   "text": {
+    "en": "Convicts built this stone provisions store on William Street in 1828 and 1829, and it is one of only two convict-era buildings left in Queensland, the oldest still in use. A third storey was added in 1912 and 1913. The Royal Historical Society of Queensland has made it its home since 1982 and runs a small museum inside, with an entry fee.",
+    "pt": "Condenados ergueram este armazém de pedra na William Street em 1828 e 1829, e ele é um dos dois únicos prédios da época dos condenados que restam em Queensland, o mais antigo ainda em uso. Um terceiro andar foi acrescentado em 1912 e 1913. A Royal Historical Society of Queensland ocupa o prédio desde 1982 e mantém ali um pequeno museu, com entrada paga."
+   },
+   "image": "File:Commissariat Store, Brisbane 10.jpg",
+   "place_slug": "commissariat-store"
+  },
+  {
+   "title": {
+    "en": "Parliament House (1868)",
+    "pt": "Parliament House (1868)"
+   },
+   "text": {
+    "en": "Queensland's Parliament has met in this sandstone building beside the City Botanic Gardens since it opened on 4 August 1868. Colonial Architect Charles Tiffin designed it, and the Alice Street wing followed in the late 1880s. According to the Parliament, free guided tours run on weekdays without booking (as of November 2026); bring photo ID.",
+    "pt": "O Parlamento de Queensland se reúne neste prédio de arenito ao lado dos City Botanic Gardens desde a inauguração, em 4 de agosto de 1868. O arquiteto colonial Charles Tiffin fez o projeto, e a ala da Alice Street veio no fim dos anos 1880. Segundo o Parlamento, há visitas guiadas gratuitas nos dias úteis, sem reserva (em novembro de 2026); leve documento com foto."
+   },
+   "image": "File:Queensland Parliament House George St Brisbane P1120239.jpg",
+   "place_slug": "parliament-house"
+  },
+  {
+   "title": {
+    "en": "Customs House (1889)",
+    "pt": "Customs House (1889)"
+   },
+   "text": {
+    "en": "The copper dome on the river bend below the Story Bridge belongs to the customs house opened on 2 September 1889, at a cost of £38,346. It closed in 1988 after the customs service moved out. The University of Queensland restored it in the early 1990s and now uses it as a venue with a restaurant.",
+    "pt": "A cúpula de cobre na curva do rio, logo abaixo da Story Bridge, é da alfândega inaugurada em 2 de setembro de 1889, ao custo de 38.346 libras. Ela fechou em 1988, depois que o serviço alfandegário saiu dali. A University of Queensland restaurou o prédio no começo dos anos 1990 e hoje o usa como espaço de eventos, com restaurante."
+   },
+   "place_slug": "customs-house"
+  },
+  {
+   "title": {
+    "en": "Treasury Building (1889 to 1928)",
+    "pt": "Treasury Building (1889 a 1928)"
+   },
+   "text": {
+    "en": "A whole city block of sandstone colonnades, built in stages finished in 1889, 1893 and 1928 to house the Queensland Treasury. From 1995 to August 2024 it was the Treasury Casino. Griffith University then took over the leasehold, and as of November 2026 it plans to open a campus there after Easter 2027.",
+    "pt": "Um quarteirão inteiro de colunatas de arenito, construído em etapas concluídas em 1889, 1893 e 1928 para abrigar o Tesouro de Queensland. De 1995 a agosto de 2024 funcionou ali o Treasury Casino. Depois, a Griffith University assumiu a concessão e, em novembro de 2026, planejava abrir um campus no prédio depois da Páscoa de 2027."
+   },
+   "image": "File:Treasury Building, Brisbane, 2023 (01).jpg",
+   "place_slug": "treasury-building"
+  },
+  {
+   "title": {
+    "en": "Brisbane City Hall (1930)",
+    "pt": "Brisbane City Hall (1930)"
+   },
+   "text": {
+    "en": "Opened on 8 April 1930, City Hall is the seat of Brisbane City Council and the backdrop of King George Square, with Westminster chimes ringing from its clock tower every quarter hour. It closed in 2009 for a restoration of about $215 million and reopened in 2013. As of November 2026, the Museum of Brisbane inside runs free clock tower tours in the original cage lift, a ride that alone is worth the trip; booking is advised.",
+    "pt": "Inaugurado em 8 de abril de 1930, o City Hall é a sede da prefeitura de Brisbane e o pano de fundo da King George Square, com os carrilhões de Westminster soando na torre do relógio a cada quinze minutos. Fechou em 2009 para uma restauração de cerca de 215 milhões de dólares e reabriu em 2013. Em novembro de 2026, o Museum of Brisbane, que funciona no prédio, oferecia visitas gratuitas à torre do relógio no elevador de grade original, um passeio que por si só já vale a ida; convém reservar."
+   },
+   "image": "File:Brisbane City Hall evening lights.JPG",
+   "place_slug": "brisbane-city-hall"
+  }
+ ],
+ "outro": {
+  "en": "Still curious? Keep walking and you will find Old Government House, MacArthur Chambers, General Douglas MacArthur's Allied headquarters from 1942 to 1945, the Regent Theatre foyer and the stone cats of The Mansions on George Street. Yes, stone cats.",
+  "pt": "Ainda com curiosidade? Siga caminhando e você encontra o Old Government House, o MacArthur Chambers, quartel-general aliado do general Douglas MacArthur de 1942 a 1945, o saguão do Regent Theatre e os gatos de pedra do The Mansions, na George Street. Isso mesmo, gatos de pedra."
+ },
+ "cta": {
+  "route": "places",
+  "hash": "building",
+  "label": {
+   "en": "See all 18 buildings",
+   "pt": "Veja os 18 prédios"
+  }
+ },
+ "sources": [
+  {
+   "t": "Commissariat Store, Brisbane — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Commissariat_Store,_Brisbane"
+  },
+  {
+   "t": "Free Guided Tour — Queensland Parliament",
+   "u": "https://www.parliament.qld.gov.au/Visit-and-learn/Visitors/Free-Guided-Tour"
+  },
+  {
+   "t": "Customs House, Brisbane — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Customs_House,_Brisbane"
+  },
+  {
+   "t": "Treasury Building, Brisbane — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Treasury_Building,_Brisbane"
+  },
+  {
+   "t": "Griffith to open CBD campus at iconic Treasury Building — Griffith News",
+   "u": "https://news.griffith.edu.au/2024/09/06/griffith-to-open-cbd-campus-at-iconic-treasury-building/"
+  },
+  {
+   "t": "Brisbane City Hall — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Brisbane_City_Hall"
+  }
+ ]
+}

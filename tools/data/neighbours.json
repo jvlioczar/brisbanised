@@ -1,0 +1,316 @@
+{
+  "intro": {
+    "en": "Greater Brisbane ends at the borders of its five councils, but daily life does not: people commute, shop, holiday and visit family well beyond them. The councils below are Brisbane's neighbours, and none of them is part of Greater Brisbane, the way the Australian Bureau of Statistics draws it. Populations are the Bureau's estimates for 30 June 2025. Distances are approximate, measured from the Brisbane CBD to each main centre; the drive is usually somewhat longer.",
+    "pt": "A Grande Brisbane termina na divisa das suas cinco prefeituras, mas a vida não para ali: muita gente vai trabalhar, fazer compras, passar férias e visitar a família bem além dela. As prefeituras abaixo são vizinhas de Brisbane, e nenhuma delas faz parte da Grande Brisbane do jeito que o Australian Bureau of Statistics a desenha. As populações são estimativas do Bureau para 30 de junho de 2025. As distâncias são aproximadas, medidas do centro de Brisbane até a cidade principal de cada região; de carro, o trajeto costuma ser um pouco mais longo."
+  },
+  "neighbours": [
+    {
+      "name": "Gold Coast",
+      "lga": "City of Gold Coast",
+      "kind": "city",
+      "population": 691230,
+      "population_year": 2025,
+      "distance_km": 78,
+      "direction": {
+        "en": "south-east",
+        "pt": "sudeste"
+      },
+      "lat": -28.0,
+      "lng": 153.4166,
+      "desc": {
+        "en": "A coastal city of high-rises and surf beaches running south to the New South Wales border, where Coolangatta meets Tweed Heads. By the ABS estimates for June 2025 it is the second most populous local government area in Australia, after the City of Brisbane. Behind the coast, the hinterland climbs to Springbrook, part of the Gondwana Rainforests of Australia World Heritage area.",
+        "pt": "Uma cidade litorânea de arranha-céus e praias de surfe que se estende para o sul até a divisa com Nova Gales do Sul, onde Coolangatta encontra Tweed Heads. Pelas estimativas do ABS de junho de 2025, é a segunda área de governo local mais populosa da Austrália, atrás apenas da City of Brisbane. Atrás da costa, o interior sobe até Springbrook, parte do patrimônio mundial Gondwana Rainforests of Australia."
+      },
+      "sources": [
+        {
+          "t": "Estimated resident population, local government areas, Queensland, 2001 to 2025p — Queensland Government Statistician's Office",
+          "u": "https://www.qgso.qld.gov.au/issues/5496/estimated-resident-population-local-government-area-qld-2001-2025p.csv"
+        },
+        {
+          "t": "Regional population, 2024-25 — Australian Bureau of Statistics",
+          "u": "https://www.abs.gov.au/statistics/people/population/regional-population/2024-25"
+        },
+        {
+          "t": "Surfers Paradise, Queensland — Wikipedia",
+          "u": "https://en.wikipedia.org/wiki/Surfers_Paradise,_Queensland"
+        },
+        {
+          "t": "Gondwana Rainforests of Australia World Heritage Area (Queensland Section) — Queensland Government",
+          "u": "https://environment.qld.gov.au/management/world-heritage-areas/current/gondwana-rainforests"
+        }
+      ]
+    },
+    {
+      "name": "Sunshine Coast",
+      "lga": "Sunshine Coast Region",
+      "kind": "region",
+      "population": 381957,
+      "population_year": 2025,
+      "distance_km": 104,
+      "direction": {
+        "en": "north",
+        "pt": "norte"
+      },
+      "lat": -26.6553,
+      "lng": 153.0932,
+      "desc": {
+        "en": "A chain of beach towns and hinterland villages north of Brisbane, with Maroochydore as its commercial centre and council seat. The region took its present shape on 1 January 2014, when Noosa voted to leave the amalgamated council and became a shire of its own again.",
+        "pt": "Uma sequência de cidades de praia e vilarejos do interior ao norte de Brisbane, com Maroochydore como centro comercial e sede da prefeitura. A região ganhou a forma atual em 1º de janeiro de 2014, quando Noosa votou para sair da prefeitura unificada e voltou a ser um condado próprio."
+      },
+      "sources": [
+        {
+          "t": "Estimated resident population, local government areas, Queensland, 2001 to 2025p — Queensland Government Statistician's Office",
+          "u": "https://www.qgso.qld.gov.au/issues/5496/estimated-resident-population-local-government-area-qld-2001-2025p.csv"
+        },
+        {
+          "t": "Regional population, 2024-25 — Australian Bureau of Statistics",
+          "u": "https://www.abs.gov.au/statistics/people/population/regional-population/2024-25"
+        },
+        {
+          "t": "Sunshine Coast Region — Wikipedia",
+          "u": "https://en.wikipedia.org/wiki/Sunshine_Coast_Region"
+        },
+        {
+          "t": "Maroochydore — Wikipedia",
+          "u": "https://en.wikipedia.org/wiki/Maroochydore"
+        }
+      ],
+      "no_photo": true
+    },
+    {
+      "name": "Noosa",
+      "lga": "Shire of Noosa",
+      "kind": "shire",
+      "population": 59551,
+      "population_year": 2025,
+      "distance_km": 135,
+      "direction": {
+        "en": "north",
+        "pt": "norte"
+      },
+      "lat": -26.387,
+      "lng": 153.0913,
+      "desc": {
+        "en": "The small shire at the northern end of the Sunshine Coast, run from Tewantin and best known for Noosa Heads, its national park and Hastings Street behind the beach. Residents voted by 81% in 2013 to leave the Sunshine Coast council, and the shire was re-established on 1 January 2014. According to Noosa Council, UNESCO declared the shire, with three kilometres of sea, a Biosphere Reserve on 20 September 2007, the first in Queensland.",
+        "pt": "O pequeno condado no extremo norte da Sunshine Coast, administrado a partir de Tewantin e conhecido sobretudo por Noosa Heads, com o seu parque nacional e a Hastings Street atrás da praia. Em 2013, 81% dos moradores votaram para sair da prefeitura da Sunshine Coast, e o condado foi restabelecido em 1º de janeiro de 2014. Segundo a Noosa Council, a UNESCO declarou o condado, junto com três quilômetros de mar, Reserva da Biosfera em 20 de setembro de 2007, a primeira de Queensland."
+      },
+      "sources": [
+        {
+          "t": "Estimated resident population, local government areas, Queensland, 2001 to 2025p — Queensland Government Statistician's Office",
+          "u": "https://www.qgso.qld.gov.au/issues/5496/estimated-resident-population-local-government-area-qld-2001-2025p.csv"
+        },
+        {
+          "t": "Shire of Noosa — Wikipedia",
+          "u": "https://en.wikipedia.org/wiki/Shire_of_Noosa"
+        },
+        {
+          "t": "Noosa Heads, Queensland — Wikipedia",
+          "u": "https://en.wikipedia.org/wiki/Noosa_Heads,_Queensland"
+        },
+        {
+          "t": "Noosa Biosphere — Noosa Council",
+          "u": "https://www.noosa.qld.gov.au/Environment-and-Waste/Environment/Noosa-biosphere"
+        },
+        {
+          "t": "UNESCO adds 23 new sites to global network of biosphere reserves — UN News",
+          "u": "https://news.un.org/en/story/2007/09/231952"
+        }
+      ]
+    },
+    {
+      "name": "Toowoomba",
+      "lga": "Toowoomba Region",
+      "kind": "region",
+      "population": 186276,
+      "population_year": 2025,
+      "distance_km": 127,
+      "direction": {
+        "en": "west",
+        "pt": "oeste"
+      },
+      "lat": -27.567,
+      "lng": 151.95,
+      "desc": {
+        "en": "The city sits about 700 metres up on the crest of the Great Dividing Range, at the edge of the Darling Downs farmland. Its gardens earned it the name Garden City, and the Carnival of Flowers, first held in 1950, fills the city every September. The present region was formed in 2008 from eight former councils.",
+        "pt": "A cidade fica a cerca de 700 metros de altitude, no alto da Great Dividing Range, na beira das terras agrícolas de Darling Downs. Os jardins lhe renderam o apelido de Garden City, e o Carnival of Flowers, realizado pela primeira vez em 1950, toma a cidade todo mês de setembro. A região atual foi formada em 2008 com a fusão de oito antigas prefeituras."
+      },
+      "sources": [
+        {
+          "t": "Estimated resident population, local government areas, Queensland, 2001 to 2025p — Queensland Government Statistician's Office",
+          "u": "https://www.qgso.qld.gov.au/issues/5496/estimated-resident-population-local-government-area-qld-2001-2025p.csv"
+        },
+        {
+          "t": "Toowoomba Region — Wikipedia",
+          "u": "https://en.wikipedia.org/wiki/Toowoomba_Region"
+        },
+        {
+          "t": "Toowoomba — Wikipedia",
+          "u": "https://en.wikipedia.org/wiki/Toowoomba"
+        },
+        {
+          "t": "The story of the Toowoomba Carnival of Flowers — State Library of Queensland",
+          "u": "https://www.slq.qld.gov.au/blog/story-toowoomba-carnival-flowers"
+        }
+      ]
+    },
+    {
+      "name": "Somerset",
+      "lga": "Somerset Region",
+      "kind": "region",
+      "population": 26936,
+      "population_year": 2025,
+      "distance_km": 98,
+      "direction": {
+        "en": "north-west",
+        "pt": "noroeste"
+      },
+      "lat": -27.2394,
+      "lng": 152.4197,
+      "desc": {
+        "en": "A rural region in the upper Brisbane Valley, run from the town of Esk. It holds Lake Wivenhoe and Lake Somerset, the two large reservoirs of the river system upstream of the city, where people camp, boat, paddle and fish.",
+        "pt": "Uma região rural no alto vale do rio Brisbane, administrada a partir da cidade de Esk. Ali ficam o Lake Wivenhoe e o Lake Somerset, os dois grandes reservatórios da bacia rio acima da cidade, onde se acampa, anda de barco, rema e pesca."
+      },
+      "sources": [
+        {
+          "t": "Estimated resident population, local government areas, Queensland, 2001 to 2025p — Queensland Government Statistician's Office",
+          "u": "https://www.qgso.qld.gov.au/issues/5496/estimated-resident-population-local-government-area-qld-2001-2025p.csv"
+        },
+        {
+          "t": "Regional population, 2024-25 — Australian Bureau of Statistics",
+          "u": "https://www.abs.gov.au/statistics/people/population/regional-population/2024-25"
+        },
+        {
+          "t": "Esk, Queensland — Wikipedia",
+          "u": "https://en.wikipedia.org/wiki/Esk,_Queensland"
+        },
+        {
+          "t": "Wivenhoe Dam — Wikipedia",
+          "u": "https://en.wikipedia.org/wiki/Wivenhoe_Dam"
+        }
+      ]
+    },
+    {
+      "name": "Lockyer Valley",
+      "lga": "Lockyer Valley Region",
+      "kind": "region",
+      "population": 46058,
+      "population_year": 2025,
+      "distance_km": 94,
+      "direction": {
+        "en": "west",
+        "pt": "oeste"
+      },
+      "lat": -27.5611,
+      "lng": 152.2755,
+      "desc": {
+        "en": "Farm country between Ipswich and Toowoomba, nicknamed a salad bowl for the vegetables its farms grow. The council, based in Gatton, was formed in 2008 when the Gatton and Laidley shires merged. The University of Queensland's Gatton campus, on the site of the old agricultural college, sits just east of the town.",
+        "pt": "Terra de lavouras entre Ipswich e Toowoomba, apelidada de 'saladeira' pelas hortaliças que as suas fazendas produzem. A prefeitura, com sede em Gatton, nasceu em 2008 da fusão dos condados de Gatton e Laidley. O campus de Gatton da University of Queensland, no terreno da antiga escola agrícola, fica logo a leste da cidade."
+      },
+      "sources": [
+        {
+          "t": "Estimated resident population, local government areas, Queensland, 2001 to 2025p — Queensland Government Statistician's Office",
+          "u": "https://www.qgso.qld.gov.au/issues/5496/estimated-resident-population-local-government-area-qld-2001-2025p.csv"
+        },
+        {
+          "t": "Gatton, Queensland — Wikipedia",
+          "u": "https://en.wikipedia.org/wiki/Gatton,_Queensland"
+        },
+        {
+          "t": "Lockyer Valley Region — Wikipedia",
+          "u": "https://en.wikipedia.org/wiki/Lockyer_Valley_Region"
+        },
+        {
+          "t": "Lockyer Valley — Queensland Places",
+          "u": "https://www.queenslandplaces.com.au/node/4869"
+        }
+      ]
+    },
+    {
+      "name": "Scenic Rim",
+      "lga": "Scenic Rim Region",
+      "kind": "region",
+      "population": 46947,
+      "population_year": 2025,
+      "distance_km": 70,
+      "direction": {
+        "en": "south",
+        "pt": "sul"
+      },
+      "lat": -27.988,
+      "lng": 152.9958,
+      "desc": {
+        "en": "The mountain arc south of Brisbane, run from Beaudesert, with Tamborine Mountain, farmland and small towns. Its ranges hold much of the Queensland part of the Gondwana Rainforests of Australia World Heritage area, in Lamington, Mount Barney and Main Range national parks.",
+        "pt": "O arco de montanhas ao sul de Brisbane, administrado a partir de Beaudesert, com Tamborine Mountain, áreas rurais e cidadezinhas. As suas serras abrigam boa parte do trecho de Queensland do patrimônio mundial Gondwana Rainforests of Australia, nos parques nacionais de Lamington, Mount Barney e Main Range."
+      },
+      "sources": [
+        {
+          "t": "Estimated resident population, local government areas, Queensland, 2001 to 2025p — Queensland Government Statistician's Office",
+          "u": "https://www.qgso.qld.gov.au/issues/5496/estimated-resident-population-local-government-area-qld-2001-2025p.csv"
+        },
+        {
+          "t": "Beaudesert, Queensland — Wikipedia",
+          "u": "https://en.wikipedia.org/wiki/Beaudesert,_Queensland"
+        },
+        {
+          "t": "Gondwana Rainforests of Australia World Heritage Area (Queensland Section) — Queensland Government",
+          "u": "https://environment.qld.gov.au/management/world-heritage-areas/current/gondwana-rainforests"
+        },
+        {
+          "t": "Gondwana Rainforests of Australia — IUCN World Heritage Outlook",
+          "u": "https://worldheritageoutlook.iucn.org/node/1015"
+        }
+      ]
+    },
+    {
+      "name": "Tweed",
+      "lga": "Tweed Shire (New South Wales)",
+      "kind": "shire",
+      "population": 101044,
+      "population_year": 2025,
+      "distance_km": 103,
+      "direction": {
+        "en": "south-east",
+        "pt": "sudeste"
+      },
+      "lat": -28.1833,
+      "lng": 153.55,
+      "desc": {
+        "en": "Across the state border in New South Wales, Tweed Heads runs straight into Coolangatta at the southern end of the Gold Coast. The shire council is based in Murwillumbah. New South Wales uses daylight saving and Queensland does not, so in summer the two sides of the border keep clocks an hour apart.",
+        "pt": "Do outro lado da divisa, em Nova Gales do Sul, Tweed Heads emenda direto em Coolangatta, no extremo sul da Gold Coast. A prefeitura do condado fica em Murwillumbah. Nova Gales do Sul adota horário de verão e Queensland não, então no verão os dois lados da divisa ficam com uma hora de diferença no relógio."
+      },
+      "sources": [
+        {
+          "t": "Regional population, 2024-25 — Australian Bureau of Statistics",
+          "u": "https://www.abs.gov.au/statistics/people/population/regional-population/2024-25"
+        },
+        {
+          "t": "Tweed Heads, New South Wales — Wikipedia",
+          "u": "https://en.wikipedia.org/wiki/Tweed_Heads,_New_South_Wales"
+        },
+        {
+          "t": "Tweed Shire — Wikipedia",
+          "u": "https://en.wikipedia.org/wiki/Tweed_Shire"
+        },
+        {
+          "t": "Time in Australia — Wikipedia",
+          "u": "https://en.wikipedia.org/wiki/Time_in_Australia"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "t": "Regional population, 2024-25 — Australian Bureau of Statistics",
+      "u": "https://www.abs.gov.au/statistics/people/population/regional-population/2024-25"
+    },
+    {
+      "t": "Population estimates: Regions — Queensland Government Statistician's Office",
+      "u": "https://www.qgso.qld.gov.au/statistics/theme/population/population-estimates/regions"
+    },
+    {
+      "t": "Estimated resident population, local government areas, Queensland, 2001 to 2025p — Queensland Government Statistician's Office",
+      "u": "https://www.qgso.qld.gov.au/issues/5496/estimated-resident-population-local-government-area-qld-2001-2025p.csv"
+    }
+  ],
+  "checked": "2026-11-30"
+}

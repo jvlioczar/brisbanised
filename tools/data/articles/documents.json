@@ -1,0 +1,230 @@
+{
+  "title": {
+    "en": "Documents",
+    "pt": "Documentos"
+  },
+  "lede": {
+    "en": "Settling in Brisbane means collecting a handful of documents, roughly in this order: visa proof, a Tax File Number, a bank account, Medicare if you are eligible, a Queensland licence or photo ID, and sometimes a blue card. This guide explains each one, who issues it and what it costs, as of November 2026. It is general information, not legal or migration advice, and the official pages linked here are the final word.",
+    "pt": "Se instalar em Brisbane significa juntar alguns documentos, mais ou menos nesta ordem: comprovante do visto, Tax File Number, conta em banco, Medicare se você tiver direito, carteira de motorista ou identidade com foto de Queensland e, às vezes, o blue card. Este guia explica cada um, quem emite e quanto custa, com a situação de novembro de 2026. São informações gerais, não aconselhamento jurídico ou migratório, e as páginas oficiais indicadas aqui têm a palavra final."
+  },
+  "sections": [
+    {
+      "id": "visa",
+      "h": {
+        "en": "Your visa and VEVO",
+        "pt": "O visto e o VEVO"
+      },
+      "p": {
+        "en": "Visas are issued by the federal Department of Home Affairs, and the <a href=\"https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-finder\">visa finder</a> on its website is the starting point for working out which one fits you. Australian visas are recorded electronically and linked to your passport; your proof is the grant notice and the record in the government's systems. Keep the grant notice, your visa conditions and your ImmiAccount login somewhere safe.\n\nThe free <a href=\"https://immi.homeaffairs.gov.au/visas/already-have-a-visa/check-visa-details-and-conditions/check-conditions-online\">VEVO</a> service (Visa Entitlement Verification Online) lets you check your visa details and conditions at any time and send proof of them to employers, landlords, schools or banks, and registered organisations can check them with your permission. Some people also receive an ImmiCard as evidence of identity. Australian citizens cannot use VEVO: Home Affairs says to show an Australian passport or a citizenship certificate instead. When you are ready to become a citizen, the <a href=\"https://immi.homeaffairs.gov.au/citizenship\">citizenship pages</a> explain eligibility and the test.\n\nStudents should know the rules that changed on 2 October 2026. Since then, most temporary visa holders, working holiday makers included, can no longer apply for a Student visa while in Australia, and Student visa holders generally cannot apply for a further one here either: they must apply from outside Australia and also be outside when the visa is granted. <a href=\"https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-student-visa-application-rules-500-590\">Home Affairs</a> lists the exemptions. A Student visa holder can still apply in Australia when they need up to 12 more months to finish their main course with the same provider; have completed their main course and are moving to a course at a higher Australian Qualifications Framework (AQF) level (after a higher education course, the next one must also be higher education); are moving from completed school studies to a course without an AQF level, or from a course without an AQF level to one with a level; are applying for a PhD or for primary or secondary school; are sponsored by the Department of Foreign Affairs and Trade or Defence; or cannot continue because their provider has defaulted. A move to a course at the same or a lower level is not on that list. The changes do not affect a visa you already hold, applications lodged before 2 October 2026 are decided under the old rules, and most new Student visa applications can no longer include family members. Check the official page before you enrol, pay fees or book travel.",
+        "pt": "Os vistos são emitidos pelo Departamento de Assuntos Internos (Home Affairs), do governo federal, e o <a href=\"https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-finder\">buscador de vistos</a> no site do órgão é o ponto de partida para descobrir qual se encaixa no seu caso. Os vistos australianos são registrados eletronicamente e ficam vinculados ao passaporte; a sua prova é a carta de concessão (grant notice) e o registro nos sistemas do governo. Guarde em lugar seguro a carta de concessão, as condições do visto e o acesso à sua ImmiAccount.\n\nO serviço gratuito <a href=\"https://immi.homeaffairs.gov.au/visas/already-have-a-visa/check-visa-details-and-conditions/check-conditions-online\">VEVO</a> (Visa Entitlement Verification Online) permite conferir os dados e as condições do visto a qualquer momento e mandar o comprovante para empregadores, imobiliárias, escolas ou bancos, e organizações cadastradas podem consultá-lo com a sua autorização. Algumas pessoas também recebem um ImmiCard como documento de identidade. Cidadãos australianos não usam o VEVO: o Home Affairs orienta mostrar o passaporte australiano ou o certificado de cidadania. Quando chegar a hora de se naturalizar, as <a href=\"https://immi.homeaffairs.gov.au/citizenship\">páginas de cidadania</a> explicam os requisitos e a prova.\n\nQuem estuda precisa conhecer as regras que mudaram em 2 de outubro de 2026. Desde então, a maioria dos portadores de visto temporário, inclusive quem está em working holiday, não pode mais pedir o visto de estudante estando na Austrália, e quem já tem visto de estudante em geral também não pode pedir um novo aqui: o pedido tem de ser feito de fora do país, e a pessoa precisa estar fora também quando o visto for concedido. O <a href=\"https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-student-visa-application-rules-500-590\">Home Affairs</a> lista as exceções. Quem tem visto de estudante ainda pode pedir outro dentro da Austrália se precisar de até 12 meses a mais para terminar o curso principal na mesma instituição; se concluiu o curso principal e vai para um curso de nível mais alto no Australian Qualifications Framework (AQF), o quadro nacional de qualificações (depois de um curso superior, o seguinte também precisa ser superior); se terminou a escola e vai para um curso sem nível AQF, ou de um curso sem nível AQF para um com nível; se vai fazer doutorado ou ensino fundamental ou médio; se é patrocinado pelo Departamento de Relações Exteriores e Comércio (DFAT) ou pela Defesa; ou se não pode continuar porque a instituição deixou de oferecer o curso (provider default). Trocar por um curso do mesmo nível ou de nível mais baixo não está na lista. As mudanças não afetam o visto que você já tem, pedidos feitos antes de 2 de outubro de 2026 seguem as regras antigas, e a maioria dos novos pedidos de visto de estudante não pode mais incluir familiares. Confira a página oficial antes de se matricular, pagar o curso ou comprar passagem."
+      }
+    },
+    {
+      "id": "medicare",
+      "h": {
+        "en": "Medicare and reciprocal health care",
+        "pt": "Medicare e acordos de saúde recíprocos"
+      },
+      "p": {
+        "en": "Medicare is Australia's public health insurance, run by Services Australia. According to <a href=\"https://www.servicesaustralia.gov.au/enrolling-medicare\">Services Australia</a>, you can enrol if you live in Australia and are an Australian or New Zealand citizen, a permanent resident, someone who has applied for permanent residency (with some conditions, and different rules for parent visas), or a temporary resident covered by a ministerial order. You must be in Australia when your enrolment is processed.\n\n<a href=\"https://www.servicesaustralia.gov.au/enrolling-medicare-if-youre-australian-permanent-resident\">Permanent residents</a> can enrol online through <a href=\"https://my.gov.au/\">myGov</a> with a current passport or ImmiCard and valid visa details, or with a paper form sent by post or email; the card then arrives by mail. Families can enrol together, and anyone 15 or older completes their own part. If you later live overseas for more than 12 months, your enrolment lapses and you need to enrol again when you return.\n\nAustralia has <a href=\"https://www.servicesaustralia.gov.au/when-reciprocal-health-care-agreements-apply-and-you-visit-australia\">Reciprocal Health Care Agreements</a> with 11 countries: Belgium, Finland, Ireland, Italy, Malta, the Netherlands, New Zealand, Norway, Slovenia, Sweden and the United Kingdom. Visitors from them may get medically necessary care under Medicare while here, with rules that vary by country (Italians, for example, for six months). Brazil is not on the list, so Brazilians on temporary visas rely on private health insurance, which many visas require.",
+        "pt": "O Medicare é o sistema público de saúde da Austrália, administrado pela Services Australia. Segundo a <a href=\"https://www.servicesaustralia.gov.au/enrolling-medicare\">Services Australia</a>, podem se inscrever as pessoas que moram na Austrália e são cidadãs australianas ou neozelandesas, residentes permanentes, quem já pediu a residência permanente (com algumas condições, e regras diferentes para vistos de pais) ou residentes temporários cobertos por portaria ministerial. É preciso estar na Austrália quando o pedido é processado.\n\n<a href=\"https://www.servicesaustralia.gov.au/enrolling-medicare-if-youre-australian-permanent-resident\">Residentes permanentes</a> podem se inscrever on-line pelo <a href=\"https://my.gov.au/\">myGov</a> com passaporte ou ImmiCard válido e os dados do visto, ou por formulário em papel enviado por correio ou e-mail; o cartão chega pelo correio. Famílias podem se inscrever juntas, e quem tem 15 anos ou mais completa a própria parte. Se depois você morar fora por mais de 12 meses, a inscrição caduca e é preciso se inscrever de novo na volta.\n\nA Austrália tem <a href=\"https://www.servicesaustralia.gov.au/when-reciprocal-health-care-agreements-apply-and-you-visit-australia\">acordos de saúde recíprocos</a> com 11 países: Bélgica, Eslovênia, Finlândia, Irlanda, Itália, Malta, Noruega, Nova Zelândia, Países Baixos, Reino Unido e Suécia. Visitantes desses países podem ter atendimento médico necessário pelo Medicare durante a estadia, com regras que variam (os italianos, por exemplo, por seis meses). O Brasil não está na lista, então brasileiros com visto temporário dependem de plano de saúde privado, que muitos vistos exigem."
+      }
+    },
+    {
+      "id": "tfn-bank",
+      "h": {
+        "en": "Tax File Number and a bank account",
+        "pt": "Tax File Number e conta em banco"
+      },
+      "p": {
+        "en": "Apply for your Tax File Number as soon as you arrive. If your visa allows you to work, the ATO's <a href=\"https://www.ato.gov.au/individuals-and-families/tax-file-number/apply-for-a-tfn/foreign-passport-holders-permanent-migrants-and-temporary-visitors-tfn-application\">online application</a> is free, needs no documents to be sent and the number arrives by post within 28 days; without one, your employer must withhold tax at the top rate. The taxes guide on this site covers the rest, and the ATO's overview <a href=\"https://www.ato.gov.au/individuals-and-families/coming-to-australia-or-going-overseas/coming-to-australia/tax-in-australia-what-you-need-to-know\">Tax in Australia</a> is written for newcomers.\n\nEach bank sets its own identity rules under Australia's anti-money-laundering laws. A passport generally counts as primary photo ID, and several of the big banks let newcomers start an application online before arriving or shortly after. Westpac, for example, says <a href=\"https://www.westpac.com.au/personal-banking/bank-accounts/idverification\">new arrivals</a> also need a valid visa and may have to visit a branch for an identity check. You will need an Australian address for cards and statements, and your TFN, which you can give the bank later, so that interest is not taxed at the top rate. Bring your passport and visa grant notice to the branch, and ask the bank which other documents it accepts.",
+        "pt": "Peça o Tax File Number assim que chegar. Se o seu visto permite trabalhar, o <a href=\"https://www.ato.gov.au/individuals-and-families/tax-file-number/apply-for-a-tfn/foreign-passport-holders-permanent-migrants-and-temporary-visitors-tfn-application\">pedido on-line</a> da ATO é gratuito, não exige envio de documentos e o número chega pelo correio em até 28 dias; sem ele, o empregador é obrigado a reter imposto pela alíquota máxima. O guia de impostos deste site cobre o resto, e o resumo da ATO <a href=\"https://www.ato.gov.au/individuals-and-families/coming-to-australia-or-going-overseas/coming-to-australia/tax-in-australia-what-you-need-to-know\">Tax in Australia</a> foi escrito para quem acabou de chegar.\n\nCada banco define as próprias regras de identificação, dentro das leis australianas contra lavagem de dinheiro. O passaporte em geral vale como documento principal com foto, e vários grandes bancos deixam quem está chegando começar o pedido on-line antes da viagem ou logo depois. O Westpac, por exemplo, diz que <a href=\"https://www.westpac.com.au/personal-banking/bank-accounts/idverification\">recém-chegados</a> também precisam de visto válido e podem ter de ir a uma agência para a verificação de identidade. Você vai precisar de um endereço australiano para cartões e extratos, e do TFN, que pode ser informado depois, para que os juros não sejam tributados pela alíquota máxima. Leve o passaporte e a carta do visto à agência e pergunte quais outros documentos o banco aceita."
+      }
+    },
+    {
+      "id": "licence",
+      "h": {
+        "en": "Driving: overseas licence and the Queensland licence",
+        "pt": "Dirigir: carteira estrangeira e carteira de Queensland"
+      },
+      "p": {
+        "en": "Visitors can <a href=\"https://www.qld.gov.au/transport/licensing/driver-licensing/overseas/driving\">drive in Queensland</a> on a valid overseas licence, in the vehicle class it allows; an overseas car licence covers vehicles up to 4.5 tonnes that carry up to 12 people. If your licence is not in English, carry an English translation by a NAATI-accredited translator and show it with the licence when police ask. You must follow Queensland road rules and can be suspended for demerit points like anyone else.\n\nMoving here changes things. According to the Department of Transport and Main Roads (TMR), you must <a href=\"https://www.qld.gov.au/transport/licensing/driver-licensing/overseas/transfer\">transfer to a Queensland licence</a> once you have lived in Queensland for three months if you are an Australian citizen, or if you hold a permanent or special category visa (three months after you move, or three months after the visa is granted if that happens later). TMR's definition of a resident visa excludes temporary visas. Once a Queensland licence is issued, your overseas licence can no longer be used here.\n\nTo transfer, go to a TMR customer service centre with your overseas licence, a NAATI translation if needed, original identity documents (copies are not accepted) including proof of a Queensland address, and a declaration that you are medically fit to drive. Holders of New Zealand licences and of licences from <a href=\"https://www.qld.gov.au/transport/licensing/driver-licensing/overseas/transfer/exempt-countries\">recognised countries</a> such as the United Kingdom, the United States, Canada, Japan, Singapore and most of Europe usually skip the tests for a car licence. Everyone else, including Brazilians, must pass a road rules test (online through PrepL or at a counter) and a practical driving test. Be careful: if you fail the practical test, your right to drive on the overseas licence is withdrawn until you pass. TMR's <a href=\"https://www.qld.gov.au/transport/licensing/driver-licensing/fees\">fees</a> from 1 July 2026 are $29.70 for the road rules test, $69.40 for the practical test and $212.00 for a five-year licence.",
+        "pt": "Visitantes podem <a href=\"https://www.qld.gov.au/transport/licensing/driver-licensing/overseas/driving\">dirigir em Queensland</a> com a carteira estrangeira válida, na categoria que ela permite; a habilitação estrangeira de carro cobre veículos de até 4,5 toneladas com até 12 pessoas. Se a carteira não estiver em inglês, leve uma tradução feita por tradutor credenciado pela NAATI e mostre junto com a carteira quando a polícia pedir. É preciso seguir as regras de trânsito de Queensland, e a suspensão por pontos vale como para qualquer motorista.\n\nMudar para cá muda as regras. Segundo o Departamento de Transporte e Estradas (TMR), é obrigatório <a href=\"https://www.qld.gov.au/transport/licensing/driver-licensing/overseas/transfer\">trocar pela carteira de Queensland</a> depois de três meses morando no estado se você é cidadão australiano ou tem visto permanente ou de categoria especial (três meses após a mudança, ou três meses após a concessão do visto, se ela vier depois). A definição de visto de residente do TMR exclui os vistos temporários. Depois que a carteira de Queensland é emitida, a estrangeira não pode mais ser usada aqui.\n\nPara fazer a troca, vá a um centro de atendimento do TMR com a carteira estrangeira, a tradução NAATI se precisar, documentos de identidade originais (cópias não valem), incluindo comprovante de endereço em Queensland, e uma declaração de que você está apto a dirigir. Quem tem carteira da Nova Zelândia ou de <a href=\"https://www.qld.gov.au/transport/licensing/driver-licensing/overseas/transfer/exempt-countries\">países reconhecidos</a>, como Reino Unido, Estados Unidos, Canadá, Japão, Singapura e a maior parte da Europa, em geral fica dispensado das provas para carro. Os demais, brasileiros incluídos, precisam passar na prova teórica de regras de trânsito (on-line pelo PrepL ou no balcão) e no exame prático de direção. Atenção: quem reprova no exame prático perde o direito de dirigir com a carteira estrangeira até ser aprovado. As <a href=\"https://www.qld.gov.au/transport/licensing/driver-licensing/fees\">taxas</a> do TMR desde 1º de julho de 2026 são A$ 29,70 pela prova teórica, A$ 69,40 pelo exame prático e A$ 212,00 por uma carteira de cinco anos."
+      }
+    },
+    {
+      "id": "photo-id",
+      "h": {
+        "en": "Proof of age: the photo identification card",
+        "pt": "Prova de idade: a identidade com foto"
+      },
+      "p": {
+        "en": "If you do not drive, the Queensland <a href=\"https://www.qld.gov.au/transport/licensing/proof-of-age\">photo identification card</a> is the official way to prove your age and identity without carrying your passport, for example at bars, clubs and bottle shops. It replaced the Adult Proof of Age card in April 2019; adult proof of age cards issued before then remain valid until the expiry date printed on them, and older 18+ cards are still valid too, according to TMR.\n\nAnyone aged 15 or over can apply in person at a TMR customer service centre, a participating Queensland Government Agent Program office or a licence-issuing police station, with the application form (F4772), evidence of identity and the fee: $82.70 as at 1 July 2026. The card is posted within 21 days, and you can also store it in the Service Queensland app. Note that the Australian Electoral Commission does not accept proof of age cards when you enrol to vote.",
+        "pt": "Se você não dirige, a <a href=\"https://www.qld.gov.au/transport/licensing/proof-of-age\">identidade com foto</a> de Queensland (photo identification card) é o jeito oficial de comprovar idade e identidade sem andar com o passaporte, por exemplo em bares, casas noturnas e lojas de bebida. Ela substituiu o Adult Proof of Age card em abril de 2019; os cartões emitidos antes disso valem até a data de validade impressa, e os antigos cartões 18+ também continuam válidos, segundo o TMR.\n\nQualquer pessoa a partir de 15 anos pode pedir pessoalmente num centro de atendimento do TMR, num posto do programa Queensland Government Agent ou numa delegacia que emita carteiras, com o formulário (F4772), documentos de identidade e a taxa: A$ 82,70 desde 1º de julho de 2026. O cartão chega pelo correio em até 21 dias, e também pode ser guardado no aplicativo Service Queensland. Atenção: a Comissão Eleitoral Australiana não aceita cartões de prova de idade na inscrição para votar."
+      }
+    },
+    {
+      "id": "id-check",
+      "h": {
+        "en": "The 100-point ID check",
+        "pt": "A verificação de 100 pontos"
+      },
+      "p": {
+        "en": "Australia has no national identity card. Instead, banks, employers, landlords, phone companies and government agencies often ask for a \"100-point check\": you present several original documents, each worth a number of points, until you reach 100. Primary documents such as a passport, a birth certificate or a citizenship certificate are worth the most, and most lists require at least one; secondary documents such as a Medicare card, a bank card, a driver licence or a utility bill with your address make up the rest.\n\nThere is no single official table. Each organisation publishes its own list and point values, and federal agencies use the same idea; the Department of Infrastructure's <a href=\"https://infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/rvs/rover-resources/identity-verification-guide\">identity guide</a>, for example, asks for 100 points including at least one primary document and lists a current foreign passport as primary. Queensland's TMR uses its own evidence-of-identity rules and accepts only originals. Getting a Medicare card, a bank card and a Queensland licence or photo ID early makes every later check easier.",
+        "pt": "A Austrália não tem carteira de identidade nacional. Em vez disso, bancos, empregadores, imobiliárias, operadoras de telefone e órgãos públicos costumam pedir a \"verificação de 100 pontos\": você apresenta vários documentos originais, cada um valendo certo número de pontos, até somar 100. Documentos principais, como passaporte, certidão de nascimento ou certificado de cidadania, valem mais, e a maioria das listas exige pelo menos um; documentos secundários, como cartão do Medicare, cartão de banco, carteira de motorista ou uma conta de luz ou água com o seu endereço, completam o total.\n\nNão existe uma tabela oficial única. Cada organização publica a própria lista e os próprios pontos, e órgãos federais usam a mesma lógica; o <a href=\"https://infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/rvs/rover-resources/identity-verification-guide\">guia de identificação</a> do Departamento de Infraestrutura, por exemplo, pede 100 pontos com pelo menos um documento principal e aceita passaporte estrangeiro válido como principal. O TMR de Queensland tem regras próprias de comprovação de identidade e só aceita originais. Conseguir cedo o cartão do Medicare, um cartão de banco e a carteira de motorista ou a identidade com foto de Queensland facilita todas as verificações seguintes."
+      }
+    },
+    {
+      "id": "blue-card",
+      "h": {
+        "en": "Working with children: the blue card",
+        "pt": "Trabalho com crianças: o blue card"
+      },
+      "p": {
+        "en": "The <a href=\"https://www.qld.gov.au/jobs/blue-card\">blue card</a> is Queensland's working with children check, run by Blue Card Services. You need one, or an exemption card, for paid or volunteer work and for businesses in regulated child-related areas: the state lists 18 categories of regulated employment and 15 of regulated business, from schools, childcare and tutoring to sport, churches, clubs, health services and some entertainment and photography work. The check goes beyond a police check, and card holders are monitored every day through Queensland Police information.\n\nApplying takes <a href=\"https://www.qld.gov.au/jobs/blue-card/applications/apply\">two steps</a>. First, visit a TMR customer service centre to get a Customer Reference Number (CRN) and have your photo taken (free; you may already have a CRN if you hold a Queensland licence or photo ID). Then register for an online account and apply. Volunteers and students pay <a href=\"https://www.qld.gov.au/jobs/blue-card/applications/payment\">no fee</a> but must be linked to their organisation first; for paid work or a business, the fee listed in November 2026 is $108.30 and is reviewed every year. Cards expire and must be <a href=\"https://www.qld.gov.au/jobs/blue-card/existing/renew\">renewed</a> if you keep working with children: Blue Card Services sends a reminder 10 weeks before the expiry date, and you can renew up to 16 weeks ahead.\n\nQueensland does <a href=\"https://www.qld.gov.au/jobs/blue-card/required/interstate-working-with-children-checks\">not recognise</a> working with children checks from other states, so a card from New South Wales or Victoria does not count here, and a blue card may not count elsewhere.",
+        "pt": "O <a href=\"https://www.qld.gov.au/jobs/blue-card\">blue card</a> é a verificação de antecedentes de Queensland para quem trabalha com crianças, administrada pela Blue Card Services. É preciso ter o cartão, ou um cartão de isenção, para trabalho pago ou voluntário e para negócios nas áreas regulamentadas: o estado lista 18 categorias de emprego e 15 de negócios, de escolas, creches e aulas particulares a esporte, igrejas, clubes, serviços de saúde e alguns trabalhos de entretenimento e fotografia. A análise vai além da ficha policial, e os portadores são monitorados diariamente com informações da polícia de Queensland.\n\nO pedido tem <a href=\"https://www.qld.gov.au/jobs/blue-card/applications/apply\">duas etapas</a>. Primeiro, vá a um centro de atendimento do TMR para obter o Customer Reference Number (CRN) e tirar a foto (de graça; você talvez já tenha um CRN se tem carteira de motorista ou identidade de Queensland). Depois, crie uma conta on-line e faça o pedido. Voluntários e estudantes <a href=\"https://www.qld.gov.au/jobs/blue-card/applications/payment\">não pagam taxa</a>, mas precisam antes ser vinculados à organização; para trabalho pago ou negócio, a taxa em novembro de 2026 é de A$ 108,30 e é revista todo ano. O cartão tem prazo de validade e precisa ser <a href=\"https://www.qld.gov.au/jobs/blue-card/existing/renew\">renovado</a> se você continuar trabalhando com crianças: a Blue Card Services manda um lembrete 10 semanas antes do vencimento, e a renovação pode ser feita com até 16 semanas de antecedência.\n\nQueensland <a href=\"https://www.qld.gov.au/jobs/blue-card/required/interstate-working-with-children-checks\">não reconhece</a> as verificações de outros estados, então um cartão de New South Wales ou de Victoria não vale aqui, e o blue card pode não valer em outros lugares."
+      }
+    },
+    {
+      "id": "voting",
+      "h": {
+        "en": "Enrolling to vote (citizens)",
+        "pt": "Inscrição eleitoral (cidadãos)"
+      },
+      "p": {
+        "en": "Voting is for Australian citizens, and for them it is compulsory: every citizen aged 18 or over who has lived at their address for at least a month must enrol and vote, the <a href=\"https://www.aec.gov.au/enrol/\">Australian Electoral Commission</a> says. You can enrol online in a few minutes, and 16- and 17-year-olds can enrol early so they are ready to vote at 18. One enrolment covers federal elections and referendums and also Queensland state and local council elections, which are run by the Electoral Commission of Queensland. Permanent residents cannot enrol, apart from a historical exception for some British subjects.\n\nTo enrol online you need one of these: an Australian driver licence number, an Australian passport number, your Medicare card details or your Australian citizenship number; otherwise, someone who is already enrolled can confirm your identity. Proof of age cards are not accepted. New citizens can enrol as soon as they have their citizenship number, and you must update your enrolment every time you move.",
+        "pt": "Votar é para cidadãos australianos, e para eles é obrigatório: todo cidadão com 18 anos ou mais que mora no endereço há pelo menos um mês deve se inscrever e votar, segundo a <a href=\"https://www.aec.gov.au/enrol/\">Comissão Eleitoral Australiana</a> (AEC). A inscrição on-line leva poucos minutos, e jovens de 16 e 17 anos podem se inscrever antes para já votar aos 18. Uma única inscrição vale para eleições federais e plebiscitos e também para as eleições estaduais de Queensland e as municipais, organizadas pela Comissão Eleitoral de Queensland. Residentes permanentes não podem se inscrever, salvo uma exceção histórica para alguns súditos britânicos.\n\nPara a inscrição on-line você precisa de um destes: número da carteira de motorista australiana, número do passaporte australiano, dados do cartão do Medicare ou número da cidadania australiana; se não tiver, alguém já inscrito pode confirmar a sua identidade. Cartões de prova de idade não são aceitos. Novos cidadãos podem se inscrever assim que tiverem o número da cidadania, e é preciso atualizar a inscrição a cada mudança de endereço."
+      }
+    },
+    {
+      "id": "certify-safe",
+      "h": {
+        "en": "Certified copies and keeping documents safe",
+        "pt": "Cópias autenticadas e documentos em segurança"
+      },
+      "p": {
+        "en": "Many applications ask for certified copies rather than originals. In Queensland, a Justice of the Peace (JP) or Commissioner for Declarations (Cdec) can <a href=\"https://www.qld.gov.au/justice/justices-peace-jps/get-document-copies-certified\">certify copies</a> of your original documents for free, the state government says. Volunteer JPs sit at libraries, shopping centres and courts across Brisbane, and the <a href=\"https://www.qld.gov.au/justice/justices-peace-jps/find-jp-or-cdec\">online search</a> shows where and when, including after-hours options. Bring the original, the copies and photo ID; it is usually done on the spot. Other professionals can certify some documents too, so check with the agency that will receive them. Documents in another language need a translation by a NAATI-certified translator.\n\nLook after the originals. Keep your passport, visa grant notice, birth and marriage certificates, qualifications and licences together in a safe place at home, with encrypted digital copies stored separately. Treat your TFN, Medicare number and myGov login like passwords, and turn on multi-factor sign-in wherever it is offered. If your documents are lost or stolen, or you suspect identity theft, report it to the issuing agency and to the police, and contact <a href=\"https://www.idcare.org/\">IDCARE</a>, Australia's national identity and cyber support service, for help with recovery.",
+        "pt": "Muitos pedidos exigem cópias autenticadas em vez dos originais. Em Queensland, um Justice of the Peace (JP) ou um Commissioner for Declarations (Cdec) pode <a href=\"https://www.qld.gov.au/justice/justices-peace-jps/get-document-copies-certified\">autenticar cópias</a> dos seus documentos originais de graça, segundo o governo estadual. JPs voluntários atendem em bibliotecas, shoppings e fóruns por toda Brisbane, e a <a href=\"https://www.qld.gov.au/justice/justices-peace-jps/find-jp-or-cdec\">busca on-line</a> mostra onde e quando, inclusive fora do horário comercial. Leve o original, as cópias e um documento com foto; em geral o atendimento é feito na hora. Outros profissionais também podem autenticar alguns documentos, então confirme com o órgão que vai recebê-los. Documentos em outro idioma precisam de tradução feita por tradutor certificado pela NAATI.\n\nCuide dos originais. Guarde juntos, em lugar seguro em casa, passaporte, carta do visto, certidões de nascimento e casamento, diplomas e carteiras, com cópias digitais criptografadas guardadas em outro lugar. Trate o TFN, o número do Medicare e o acesso ao myGov como senhas e ative a verificação em duas etapas onde houver. Se perder documentos, tiver documentos roubados ou suspeitar de roubo de identidade, comunique o órgão emissor e a polícia e procure o <a href=\"https://www.idcare.org/\">IDCARE</a>, o serviço nacional de apoio em identidade e segurança digital, para ajuda na recuperação."
+      }
+    },
+    {
+      "id": "brazilians",
+      "h": {
+        "en": "For Brazilians: the consulate and health cover",
+        "pt": "Para brasileiros: consulado e plano de saúde"
+      },
+      "p": {
+        "en": "Queensland falls under the <a href=\"https://www.gov.br/mre/pt-br/consulado-sydney\">Consulate-General of Brazil in Sydney</a>, which also serves New South Wales and the Northern Territory and is where passports and other Brazilian documents are issued for people living here. According to the consulate, passport renewal can be done entirely by post. Brisbane also has an honorary consulate that assists Brazilians in Queensland, but honorary consuls are not authorised to issue passports or visas or to perform notarial acts. With its support, the Sydney consulate holds periodic in-person service days in Brisbane: you book through the e-consular system, choosing the service marked \"Brisbane\", post your original documents to Sydney beforehand, and receive the finished documents by mail, as of November 2026.\n\nOn health, Brazil has no Reciprocal Health Care Agreement with Australia (see the Medicare section above), so Brazilians on temporary visas are not covered by Medicare. Student visa holders must keep <a href=\"https://www.privatehealth.gov.au/health_insurance/overseas/overseas_student_health_cover.htm\">Overseas Student Health Cover</a> (OSHC) for the length of their visa as a visa condition, and applicants for some work visas, such as subclasses 482 and 485, must hold Overseas Visitors Health Cover (OVHC) that meets set requirements. For everyone else, the government's <a href=\"https://www.privatehealth.gov.au/health_insurance/overseas/\">private health information site</a> recommends considering OVHC, since without it you may have to pay the full cost of any treatment.",
+        "pt": "Queensland fica sob a jurisdição do <a href=\"https://www.gov.br/mre/pt-br/consulado-sydney\">Consulado-Geral do Brasil em Sydney</a>, que também atende New South Wales e o Território do Norte e é onde se emitem passaportes e outros documentos brasileiros para quem mora aqui. Segundo o consulado, a renovação do passaporte pode ser feita inteiramente pelo correio. Brisbane também tem um consulado honorário, que presta assistência aos brasileiros em Queensland, mas cônsules honorários não estão autorizados a emitir passaportes ou vistos nem a lavrar atos notariais. Com esse apoio, o consulado de Sydney faz atendimentos presenciais periódicos em Brisbane: o agendamento é pelo sistema e-consular, escolhendo o serviço identificado como \"Brisbane\"; os documentos originais vão antes pelo correio para Sydney, e os documentos prontos voltam também pelo correio, com a situação de novembro de 2026.\n\nNa saúde, o Brasil não tem acordo de saúde recíproco com a Austrália (veja a seção sobre o Medicare acima), então brasileiros com visto temporário não têm cobertura do Medicare. Quem tem visto de estudante é obrigado, como condição do visto, a manter o <a href=\"https://www.privatehealth.gov.au/health_insurance/overseas/overseas_student_health_cover.htm\">Overseas Student Health Cover</a> (OSHC) durante toda a validade do visto, e quem pede alguns vistos de trabalho, como os das subclasses 482 e 485, precisa ter um Overseas Visitors Health Cover (OVHC) que cumpra requisitos definidos. Para os demais, o <a href=\"https://www.privatehealth.gov.au/health_insurance/overseas/\">site oficial de informações sobre planos de saúde</a> recomenda considerar um OVHC, porque sem ele você pode ter de pagar o custo integral de qualquer tratamento."
+      }
+    },
+    {
+      "id": "tips",
+      "h": {
+        "en": "Tips for newcomers",
+        "pt": "Dicas para quem está chegando"
+      },
+      "p": {
+        "en": "The short version, valid as of November 2026. Fees change every July and rules change often, so check the official pages linked above before you go.",
+        "pt": "A versão curta, válida em novembro de 2026. As taxas mudam todo mês de julho e as regras mudam com frequência, então confira as páginas oficiais indicadas acima antes de sair de casa."
+      },
+      "list": [
+        {
+          "en": "Week one: check your visa in VEVO, apply for a TFN, open a bank account and, if eligible, enrol in Medicare.",
+          "pt": "Primeira semana: confira o visto no VEVO, peça o TFN, abra a conta no banco e, se tiver direito, faça a inscrição no Medicare."
+        },
+        {
+          "en": "Create a myGov account early: it links Medicare, the ATO and other federal services in one place.",
+          "pt": "Crie logo a conta no myGov: ela reúne Medicare, ATO e outros serviços federais num só lugar."
+        },
+        {
+          "en": "Bring a NAATI translation of your licence if it is not in English, both for driving and for the transfer.",
+          "pt": "Tenha uma tradução NAATI da sua carteira, se não estiver em inglês, tanto para dirigir quanto para a troca."
+        },
+        {
+          "en": "From a country that is not on TMR's recognised list, such as Brazil? Book the road rules test and the practical test well before your three months run out.",
+          "pt": "Vem de um país fora da lista do TMR, como o Brasil? Agende a prova teórica e o exame prático bem antes de acabarem os três meses."
+        },
+        {
+          "en": "Bring originals to TMR, not copies: certified copies are not accepted for licences or photo ID.",
+          "pt": "Leve originais ao TMR, não cópias: cópias autenticadas não valem para carteira de motorista nem para identidade com foto."
+        },
+        {
+          "en": "Need a blue card for a job or volunteering? Start early, and get your CRN and photo at TMR first.",
+          "pt": "Precisa do blue card para trabalho ou voluntariado? Comece cedo e tire antes o CRN e a foto no TMR."
+        },
+        {
+          "en": "Certifying copies is free with a JP; there is usually one at the nearest library or shopping centre.",
+          "pt": "Autenticar cópias com um JP é de graça; quase sempre há um na biblioteca ou no shopping mais perto."
+        },
+        {
+          "en": "Update your address with Medicare, the ATO, TMR, your bank and, for citizens, the AEC every time you move.",
+          "pt": "Atualize o endereço no Medicare, na ATO, no TMR, no banco e, para cidadãos, na AEC a cada mudança."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "t": "Check visa conditions online (VEVO) — Department of Home Affairs",
+      "u": "https://immi.homeaffairs.gov.au/visas/already-have-a-visa/check-visa-details-and-conditions/check-conditions-online"
+    },
+    {
+      "t": "Enrolling in Medicare — Services Australia",
+      "u": "https://www.servicesaustralia.gov.au/enrolling-medicare"
+    },
+    {
+      "t": "When Reciprocal Health Care Agreements apply and you visit Australia — Services Australia",
+      "u": "https://www.servicesaustralia.gov.au/when-reciprocal-health-care-agreements-apply-and-you-visit-australia"
+    },
+    {
+      "t": "Transferring to a Queensland licence — Queensland Government",
+      "u": "https://www.qld.gov.au/transport/licensing/driver-licensing/overseas/transfer"
+    },
+    {
+      "t": "Apply for a blue card or exemption card — Queensland Government",
+      "u": "https://www.qld.gov.au/jobs/blue-card/applications/apply"
+    },
+    {
+      "t": "Enrol to vote — Australian Electoral Commission",
+      "u": "https://www.aec.gov.au/enrol/"
+    },
+    {
+      "t": "Changes to Student visa application rules (subclasses 500 & 590) — Department of Home Affairs",
+      "u": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-student-visa-application-rules-500-590"
+    },
+    {
+      "t": "Changes to Student visa application rules: fact sheet — Department of Home Affairs",
+      "u": "https://immi.homeaffairs.gov.au/Visa-subsite/files/changes-to-student-visa-applications-factsheet.pdf"
+    },
+    {
+      "t": "Student visa application changes: October 2026 update — Study Australia",
+      "u": "https://www.studyaustralia.gov.au/en/tools-and-resources/news/student-visa-changes-october-2026"
+    },
+    {
+      "t": "Migration Amendment (Student Visa Reform) Regulations 2026 — Federal Register of Legislation",
+      "u": "https://www.legislation.gov.au/F2026L01347/latest/text"
+    },
+    {
+      "t": "Jurisdição — Consulado-Geral do Brasil em Sydney",
+      "u": "https://www.gov.br/mre/pt-br/consulado-sydney/quem_somos/jurisdicao"
+    },
+    {
+      "t": "Cônsules Honorárias — Consulado-Geral do Brasil em Sydney",
+      "u": "https://www.gov.br/mre/pt-br/consulado-sydney/quem_somos/consules-honorarias-1/consules-honorarias"
+    },
+    {
+      "t": "Atendimento consular presencial com cônsules honorárias — Consulado-Geral do Brasil em Sydney",
+      "u": "https://www.gov.br/mre/pt-br/consulado-sydney/quem_somos/consules-honorarias-1/atendimento-consular-presencial-com-consules-honorarias"
+    },
+    {
+      "t": "Overseas visitors and overseas students — privatehealth.gov.au",
+      "u": "https://www.privatehealth.gov.au/health_insurance/overseas/"
+    },
+    {
+      "t": "Overseas Student Health Cover — privatehealth.gov.au",
+      "u": "https://www.privatehealth.gov.au/health_insurance/overseas/overseas_student_health_cover.htm"
+    }
+  ],
+  "checked": "2026-11-30"
+}

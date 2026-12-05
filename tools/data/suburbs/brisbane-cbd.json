@@ -1,0 +1,61 @@
+{
+ "slug": "brisbane-cbd",
+ "name": "Brisbane CBD",
+ "checked": "2026-11-30",
+ "intro": {
+  "en": "Brisbane's city centre fills a tongue of land inside a bend of the river known as Maiwar. The point is remembered as Meanjin, a name linked in different accounts to its spike-like shape or to the tulipwood trees that once grew here, and the Turrbal and Yuggera (Jagera) peoples are among those with ties to this country.\n\nIn 1825 the Moreton Bay penal settlement moved here from Redcliffe, and convicts built the stone windmill (1828) and the Commissariat Store (1828–29), both still standing. Free settlers were admitted from 1842, and the surveyed street grid of the early town still frames the centre. The river, and in time the city, took its name from Sir Thomas Brisbane, governor of New South Wales.\n\nOfficially the locality is called Brisbane City, and it is Queensland's business, legal and government heart: a grid of towers broken up by heritage stone and green space. Queen Street Mall, the largest pedestrian mall in the centre, is the shopping spine; City Hall, completed in 1930, still anchors King George Square; and the City Botanic Gardens, which grew out of the convict settlement's farm, curve along the river. Along William Street, the Queen's Wharf precinct has reshaped the riverfront around the old government buildings. More people now live here too: the census count rose by about 3,000 between 2016 and 2021.",
+  "pt": "O centro de Brisbane ocupa uma língua de terra dentro de uma curva do rio, conhecido como Maiwar. A ponta é lembrada como Meanjin, nome que diferentes relatos ligam ao seu formato de lança ou às árvores de tulipwood que cresciam ali, e os povos Turrbal e Yuggera (Jagera) estão entre os que têm laços com essa terra.\n\nEm 1825 o assentamento penal de Moreton Bay se mudou de Redcliffe para cá, e os condenados ergueram o moinho de pedra (1828) e o Commissariat Store (1828–29), que continuam de pé. Os colonos livres foram admitidos a partir de 1842, e o traçado em grade da cidade original ainda organiza o centro. O rio, e depois a cidade, recebeu o nome de Sir Thomas Brisbane, governador de Nova Gales do Sul.\n\nOficialmente a localidade se chama Brisbane City e é o coração dos negócios, da Justiça e do governo de Queensland: uma grade de torres entremeada por prédios históricos de pedra e áreas verdes. O Queen Street Mall, maior calçadão do centro, é o eixo das compras; a prefeitura, a City Hall, concluída em 1930, segue ancorando a King George Square; e o City Botanic Gardens, que nasceu da horta do assentamento penal, acompanha a curva do rio. Na William Street, o complexo Queen's Wharf transformou a orla em volta dos antigos prédios do governo. E cada vez mais gente mora aqui: a contagem do Censo subiu cerca de 3 mil pessoas entre 2016 e 2021."
+ },
+ "known_for": [
+  {
+   "en": "Queen Street Mall, the city's main pedestrian shopping street",
+   "pt": "Queen Street Mall, o principal calçadão de compras da cidade"
+  },
+  {
+   "en": "City Hall on King George Square, completed in 1930",
+   "pt": "City Hall na King George Square, concluída em 1930"
+  },
+  {
+   "en": "The City Botanic Gardens on the river bend",
+   "pt": "O City Botanic Gardens na curva do rio"
+  },
+  {
+   "en": "The convict-built Old Windmill and Commissariat Store",
+   "pt": "O Old Windmill e o Commissariat Store, construídos por condenados"
+  },
+  {
+   "en": "The Queen's Wharf riverfront precinct on William Street",
+   "pt": "O complexo Queen's Wharf, na orla da William Street"
+  }
+ ],
+ "name_origin": {
+  "en": "Named after the Brisbane River, which explorer John Oxley named in honour of Sir Thomas Brisbane, then governor of New South Wales. The locality's official name is Brisbane City.",
+  "pt": "Vem do rio Brisbane, que o explorador John Oxley batizou em homenagem a Sir Thomas Brisbane, então governador de Nova Gales do Sul. O nome oficial da localidade é Brisbane City."
+ },
+ "sources": [
+  {
+   "t": "John Oxley and the Brisbane River (Maiwar) — State Library of Queensland",
+   "u": "https://www.slq.qld.gov.au/blog/john-oxley-and-brisbane-river-maiwar"
+  },
+  {
+   "t": "Brisbane: central — Queensland Places",
+   "u": "https://queenslandplaces.com.au/brisbane-central"
+  },
+  {
+   "t": "The Moreton Bay convict settlement: origins of Queensland — State Library of Queensland",
+   "u": "https://www.slq.qld.gov.au/blog/moreton-bay-convict-settlement-origins-queensland"
+  },
+  {
+   "t": "Brisbane central business district — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Brisbane_central_business_district"
+  },
+  {
+   "t": "Cedric Flower — Museum of Brisbane",
+   "u": "https://www.museumofbrisbane.com.au/?p=7724"
+  },
+  {
+   "t": "Aboriginal Places of Inner Brisbane — Aboriginal Environments Research Centre, University of Queensland",
+   "u": "https://adp.uq.edu.au/files/13189/Aboriginal-Places-of-Inner-Brisbane-2022.pdf"
+  }
+ ]
+}

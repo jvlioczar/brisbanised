@@ -1,0 +1,275 @@
+{
+  "title": {
+    "en": "Bins, recycling and kerbside collection",
+    "pt": "Lixo, reciclagem e coleta de volumosos"
+  },
+  "lede": {
+    "en": "Greater Brisbane is five councils, and each one runs its own bins, tips and large-item pickups. The lid colours are mostly the same, but the green bin, the big clean-up and the free tip allowance all change when you cross a council boundary. This guide covers Brisbane, Logan, Ipswich, Moreton Bay and Redland, with rules and prices as of November 2026. Councils update these details every financial year, so the council page always has the final word.",
+    "pt": "A Grande Brisbane é formada por cinco prefeituras, e cada uma cuida das próprias lixeiras, dos próprios centros de descarte e da própria coleta de objetos grandes. As cores das tampas são quase sempre as mesmas, mas a lixeira verde, a grande coleta de volumosos e a cota gratuita no centro de descarte mudam de uma cidade para outra. Este guia cobre Brisbane, Logan, Ipswich, Moreton Bay e Redland, com regras e preços de novembro de 2026. As prefeituras atualizam esses dados a cada ano fiscal, então a página da prefeitura tem sempre a palavra final."
+  },
+  "sections": [
+    {
+      "id": "bins",
+      "h": {
+        "en": "Three bins, three lids",
+        "pt": "Três lixeiras, três tampas"
+      },
+      "p": {
+        "en": "Wheelie bins across the region follow the national colour code: a red lid for general waste, which goes to landfill, a yellow lid for recycling (paper, cardboard, firm plastic, metal and glass) and a lime green lid for garden organics. In most of the region the red bin is emptied every week and the yellow and green bins every fortnight, on alternate weeks, according to the councils' own pages. Older bins can break the code: Brisbane City Council is swapping old dark green or dark grey general waste lids for red ones at no cost, Moreton Bay has replaced its pale green general waste lids with red, and Logan says some older general waste bins still have dark green lids. Check the lid before you tip in the grass clippings.\n\nThe green bin is where the councils differ most. In <a href=\"https://www.brisbane.qld.gov.au/bins-waste-and-recycling/waste-and-recycling-bins/green-waste-recycling-service\">Brisbane</a>, it is part of the standard service for standalone houses (you can opt out), units and townhouses have to apply, and its cost sits inside the Waste Utility Charge, which the council lists at $576.08 a year for 2026-27; a second green bin is $12.82 a quarter. <a href=\"https://www.ipswich.qld.gov.au/live/waste-and-recycling/organics\">Ipswich</a> made the green bin part of its core service on 1 July 2025, at no extra charge. <a href=\"https://www.moretonbay.qld.gov.au/GO\">Moreton Bay</a> sends one automatically to free-standing houses on blocks of 300 to 2,000 square metres and charges $74 a year in 2026-27. In <a href=\"https://www.redland.qld.gov.au/Bins-waste-and-recycling/Bins-and-collections/Waste-recycle-and-green-bins\">Redland</a> it is optional, costs $75 a year for 2026-27 with no establishment fee and is offered on the mainland only. <a href=\"https://www.logan.qld.gov.au/greenwastebin\">Logan</a> also runs it as an extra service with annual fees by size ($98, $103 or $150 on the council page), and only owners or their agents can order it: the council says tenants can no longer do so.\n\nBins belong to the property and are paid for through the owner's rates, so renters should ask the landlord or agent about a missing, broken or extra bin. Whatever the council, keep recycling loose rather than bagged, and keep the lids closed.",
+        "pt": "As lixeiras com rodinhas (wheelie bins) da região seguem o código nacional de cores: tampa vermelha para o lixo comum, que vai para o aterro; tampa amarela para os recicláveis (papel, papelão, plástico rígido, metal e vidro); e tampa verde-limão para os resíduos de jardim. Na maior parte da região, a vermelha é recolhida toda semana, e a amarela e a verde a cada quinze dias, em semanas alternadas, segundo as páginas das próprias prefeituras. Lixeiras antigas podem fugir do padrão: a prefeitura de Brisbane está trocando de graça as tampas verde-escuras ou cinza-escuras do lixo comum por vermelhas, Moreton Bay já trocou as suas tampas verde-claras do lixo comum por vermelhas, e Logan avisa que algumas lixeiras antigas de lixo comum ainda têm tampa verde-escura. Confira a tampa antes de jogar a grama cortada.\n\nÉ na lixeira verde que as prefeituras mais diferem. Em <a href=\"https://www.brisbane.qld.gov.au/bins-waste-and-recycling/waste-and-recycling-bins/green-waste-recycling-service\">Brisbane</a>, ela faz parte do serviço padrão das casas (dá para recusar), apartamentos e sobrados geminados precisam pedir, e o custo está embutido na taxa de lixo (Waste Utility Charge), que a prefeitura informa ser de A$ 576,08 por ano em 2026-27; uma segunda lixeira verde custa A$ 12,82 por trimestre. <a href=\"https://www.ipswich.qld.gov.au/live/waste-and-recycling/organics\">Ipswich</a> incluiu a lixeira verde no serviço básico em 1º de julho de 2025, sem custo extra. <a href=\"https://www.moretonbay.qld.gov.au/GO\">Moreton Bay</a> manda uma automaticamente para casas em terrenos de 300 a 2.000 metros quadrados e cobra A$ 74 por ano em 2026-27. Em <a href=\"https://www.redland.qld.gov.au/Bins-waste-and-recycling/Bins-and-collections/Waste-recycle-and-green-bins\">Redland</a> ela é opcional, custa A$ 75 por ano em 2026-27, sem taxa de instalação, e só existe no continente, não nas ilhas. <a href=\"https://www.logan.qld.gov.au/greenwastebin\">Logan</a> também a oferece como serviço extra, com anuidade conforme o tamanho (A$ 98, A$ 103 ou A$ 150, segundo a página da prefeitura), e só o proprietário ou a imobiliária podem pedir: a prefeitura diz que inquilinos não podem mais fazer o pedido.\n\nAs lixeiras pertencem ao imóvel e são pagas pelo proprietário junto com o IPTU local (os rates), então quem aluga deve falar com o dono ou a imobiliária sobre lixeira faltando, quebrada ou extra. Em qualquer cidade, ponha os recicláveis soltos, nunca dentro de sacolas, e mantenha as tampas fechadas."
+      }
+    },
+    {
+      "id": "food",
+      "h": {
+        "en": "Food scraps and the FOGO question",
+        "pt": "Restos de comida e a questão do FOGO"
+      },
+      "p": {
+        "en": "FOGO stands for food organics and garden organics: one green bin that takes both kitchen scraps and garden waste. As of November 2026, none of the five councils accepts food in the green bin as a standard service. Brisbane's green bin page says food cannot go in it; the council ran a food waste pilot in selected suburbs, and its consultation page says food stopped being accepted in those green bins from 1 July 2024 until further notice. Ipswich, which once collected food in its green bins, says it has not taken food scraps since 30 September 2024. Moreton Bay lists food scraps among the things its green bin cannot take, and Redland tells residents to put food in the red bin.\n\nSo, for now, food goes in the red bin, or better, into a compost bin, worm farm or bokashi bucket. Brisbane City Council supports community composting hubs where you can drop off scraps, and Logan offers a $50 rebate on compost bins and worm farms, according to its new residents page. A regional food scrap trial led by the Council of Mayors (SEQ) with Queensland Government funding is testing collections in some apartment buildings and retirement communities, so watch your council's news if you live in a unit block.",
+        "pt": "FOGO é a sigla em inglês para resíduos orgânicos de comida e de jardim: uma única lixeira verde que recebe tanto os restos da cozinha quanto o que sai do quintal. Em novembro de 2026, nenhuma das cinco prefeituras aceita comida na lixeira verde como serviço padrão. A página de Brisbane diz que comida não pode ir na lixeira verde; a prefeitura fez um projeto-piloto de coleta de restos de comida em alguns bairros, e a página de consulta pública informa que, desde 1º de julho de 2024 e até segunda ordem, a comida deixou de ser aceita nessas lixeiras. Ipswich, que chegou a recolher comida nas lixeiras verdes, diz que não recolhe restos de comida desde 30 de setembro de 2024. Moreton Bay põe restos de comida na lista do que não pode ir na lixeira verde, e Redland orienta jogar comida na vermelha.\n\nPor enquanto, então, comida vai na lixeira vermelha, ou melhor ainda, numa composteira, num minhocário ou num balde de bokashi. A prefeitura de Brisbane apoia pontos de compostagem comunitária (community composting hubs) onde você pode deixar os restos, e Logan dá um reembolso de A$ 50 na compra de composteira ou minhocário, segundo a página para novos moradores. Um teste regional de coleta de restos de comida, liderado pelo Council of Mayors (SEQ), a associação dos prefeitos do sudeste de Queensland, com verba do governo estadual, está sendo feito em alguns prédios de apartamentos e residenciais para idosos; se você mora em prédio, acompanhe as notícias da sua prefeitura."
+      }
+    },
+    {
+      "id": "day",
+      "h": {
+        "en": "Bin day, public holidays and putting bins out",
+        "pt": "Dia da coleta, feriados e como pôr a lixeira na rua"
+      },
+      "p": {
+        "en": "Every council has an address look-up, and most have an app that sends a reminder the night before. Brisbane has the free <a href=\"https://www.brisbane.qld.gov.au/bins-waste-and-recycling/waste-education-programs-and-resources/brisbane-bin-and-recycling-app\">Brisbane Bin and Recycling app</a>, with collection calendars, a guide to what goes in each bin and directions to the tips; Logan has the City of Logan app and its MyLogan account; Ipswich has the Ipswich Bin App; Moreton Bay has a <a href=\"https://www.moretonbay.qld.gov.au/bindays/\">When are my bins collected?</a> page; and Redland has an online bin collection calendar. Your recycling week matters as much as your bin day, because the yellow and green bins take turns.\n\nPublic holidays rarely change anything. Brisbane City Council says bins are collected every day of the year, public holidays included; Logan says it still empties bins on public holidays; Moreton Bay says collections can happen between 6am and 6pm on your service day, public holidays included; and the Ipswich waste guide asks for bins out before 5am, public holidays included. Redland's bin page does not cover holidays, so check its calendar around Christmas.\n\nPut the bins at the kerb, not on the road, with the lid closed. <a href=\"https://www.brisbane.qld.gov.au/bins-waste-and-recycling/waste-and-recycling-bins/bin-collections\">Brisbane</a> wants them out by 5.30am, no more than 24 hours early, at least 30 cm apart, with the wheels facing your property, and back in within 24 hours; Logan says by 6am or the night before, and its local law limits bins to 24 hours out on either side of collection day; Moreton Bay says before 6am; Redland suggests the night before, with 50 cm between bins. Keep them clear of parked cars, footpaths and driveways, because the truck's mechanical arm needs room. In Brisbane, a missed red bin is reported after 4.30pm on collection day, and a yellow or green one within two working days, online or on 07 3403 8888.",
+        "pt": "Todas as prefeituras têm uma busca por endereço, e a maioria tem um aplicativo que avisa na véspera. Brisbane tem o aplicativo gratuito <a href=\"https://www.brisbane.qld.gov.au/bins-waste-and-recycling/waste-education-programs-and-resources/brisbane-bin-and-recycling-app\">Brisbane Bin and Recycling</a>, com o calendário de coletas, um guia do que vai em cada lixeira e o caminho até os centros de descarte; Logan tem o aplicativo City of Logan e a conta MyLogan; Ipswich tem o Ipswich Bin App; Moreton Bay tem a página <a href=\"https://www.moretonbay.qld.gov.au/bindays/\">When are my bins collected?</a>; e Redland tem um calendário de coleta on-line. Saber a sua semana de reciclagem importa tanto quanto saber o dia da coleta, porque a amarela e a verde se revezam.\n\nFeriado quase nunca muda nada. A prefeitura de Brisbane diz que as lixeiras são recolhidas todos os dias do ano, feriados incluídos; Logan diz que continua esvaziando as lixeiras nos feriados; Moreton Bay diz que a coleta pode acontecer entre 6h e 18h no seu dia de coleta, inclusive em feriados; e o guia de Ipswich pede as lixeiras na rua antes das 5h, feriados incluídos. A página de Redland não fala de feriados, então confira o calendário perto do Natal.\n\nDeixe as lixeiras no meio-fio, não na pista, com a tampa fechada. <a href=\"https://www.brisbane.qld.gov.au/bins-waste-and-recycling/waste-and-recycling-bins/bin-collections\">Brisbane</a> quer as lixeiras na rua até 5h30, com no máximo 24 horas de antecedência, a pelo menos 30 cm uma da outra, com as rodinhas viradas para o seu terreno, e de volta para dentro em até 24 horas; Logan pede até 6h ou na noite anterior, e a lei municipal limita a 24 horas na rua antes e depois do dia da coleta; Moreton Bay pede antes das 6h; Redland sugere a noite anterior, com 50 cm entre as lixeiras. Deixe espaço livre de carros estacionados, calçadas e entradas de garagem, porque o braço mecânico do caminhão precisa de lugar. Em Brisbane, a lixeira vermelha esquecida é comunicada depois das 16h30 do dia da coleta, e a amarela ou a verde em até dois dias úteis, pelo site ou pelo 07 3403 8888."
+      }
+    },
+    {
+      "id": "kerbside",
+      "h": {
+        "en": "Brisbane's kerbside collection week",
+        "pt": "A semana de coleta de volumosos em Brisbane"
+      },
+      "p": {
+        "en": "Once a year, every Brisbane suburb gets its kerbside large item collection: a week when residents can put out the heavy household things that will never fit in a wheelie bin, and council trucks take them away for free. The <a href=\"https://www.brisbane.qld.gov.au/bins-waste-and-recycling/kerbside-collection/kerbside-collection-calendar\">kerbside collection calendar</a> works by suburb name, not postcode, and as of November 2026 it lists dates up to June 2027, with the next financial year added each June. The council says you can put items out from the weekend before your collection period, and they must be in front of your property by 6am on the first day; anything put out later may be missed, and items left on the kerb outside your period can attract illegal dumping fines.\n\nThe <a href=\"https://www.brisbane.qld.gov.au/bins-waste-and-recycling/kerbside-collection/acceptable-kerbside-collection-items\">accepted items list</a> covers furniture, mattresses, white goods, small appliances, televisions and other e-waste, carpets and rugs, bath and laundry tubs, bikes and sporting gear, and wood products under 1.5 cubic metres. The council will not take batteries of any kind, bean bags, bricks and concrete, car parts and tyres, chemicals, oils and paint, builders' waste, dirt and stones, garden waste, gas bottles, glass and mirrors (glass-topped tables included), liquids, lino and fibro sheeting, or ordinary household rubbish and recycling. Each address gets a limited number of items, the pile cannot be bigger than 2 cubic metres, and everything must be light enough for two people to lift safely.\n\nThen there is the treasure hunt. Kerbside week turns streets into an open-air second-hand market, with slow-moving cars, utes and trailers scanning the piles for a decent bookcase or a fixable bike. The council's kerbside pages set no rule about picking things up, and many residents are glad to see their old furniture go to a new home. Good manners apply: take only what is on the kerb, never go into a yard, leave the rest stacked neatly and off the footpath, and handle broken glass or sharp edges with care. The council would rather you donate or sell usable items before kerbside week, and suggests friends and family, charities and its Treasure Troves shops.",
+        "pt": "Uma vez por ano, cada bairro de Brisbane tem a sua coleta de volumosos na calçada (kerbside collection, ou kerbside large item collection): uma semana em que os moradores podem pôr na frente de casa os objetos grandes que nunca caberiam na lixeira, e os caminhões da prefeitura levam tudo de graça. O <a href=\"https://www.brisbane.qld.gov.au/bins-waste-and-recycling/kerbside-collection/kerbside-collection-calendar\">calendário da coleta</a> funciona pelo nome do bairro, não pelo código postal, e em novembro de 2026 mostra as datas até junho de 2027; as do ano fiscal seguinte entram todo mês de junho. A prefeitura diz que você pode pôr os objetos na rua a partir do fim de semana anterior ao período de coleta, e eles precisam estar na frente do seu imóvel até as 6h do primeiro dia; o que for colocado depois pode ficar para trás, e objetos deixados na calçada fora do seu período podem render multa por descarte irregular.\n\nA <a href=\"https://www.brisbane.qld.gov.au/bins-waste-and-recycling/kerbside-collection/acceptable-kerbside-collection-items\">lista de itens aceitos</a> inclui móveis, colchões, eletrodomésticos grandes e pequenos, televisores e outros eletrônicos, carpetes e tapetes, banheiras e tanques, bicicletas e material esportivo, e peças de madeira até 1,5 metro cúbico. A prefeitura não leva pilhas e baterias de nenhum tipo, pufes de bolinhas (bean bags), tijolos e concreto, peças de carro e pneus, produtos químicos, óleos e tinta, entulho de obra, terra e pedras, restos de jardim, botijões de gás, vidro e espelhos (inclusive mesas com tampo de vidro), líquidos, piso vinílico e placas de fibrocimento, nem o lixo e os recicláveis do dia a dia. Cada endereço tem um limite de itens, a pilha não pode passar de 2 metros cúbicos, e tudo precisa ser leve o bastante para duas pessoas levantarem com segurança.\n\nE aí começa a caça ao tesouro. A semana da coleta transforma as ruas num brechó a céu aberto, com carros devagar, utilitários e reboques examinando as pilhas atrás de uma boa estante ou de uma bicicleta que dá para consertar. As páginas da prefeitura sobre a coleta não trazem nenhuma regra sobre pegar objetos, e muitos moradores ficam felizes de ver os móveis velhos ganharem uma casa nova. Vale a boa educação: pegue só o que está na calçada, nunca entre no terreno de ninguém, deixe o resto empilhado direitinho e fora do caminho dos pedestres, e cuidado com vidro quebrado e pontas afiadas. A prefeitura prefere que você doe ou venda o que ainda serve antes da semana da coleta, e sugere amigos e família, instituições de caridade e as suas lojas de usados Treasure Troves."
+      },
+      "widget": "kerbside"
+    },
+    {
+      "id": "large-items",
+      "h": {
+        "en": "Large items in Logan, Ipswich, Moreton Bay and Redland",
+        "pt": "Volumosos em Logan, Ipswich, Moreton Bay e Redland"
+      },
+      "p": {
+        "en": "<a href=\"https://www.logan.qld.gov.au/kerbside-cleanup-2\">Logan</a> runs the closest thing to Brisbane's system: an annual kerbside clean-up for every street that has bin collection, with each suburb given a set two-week period and a flyer letting residents know their date. According to the council's July 2026 guide, items can go out the weekend before, but never more than a week early, and must be on the kerb by 6am on the first day. The pile can be up to 2 cubic metres (2 m long, 1 m wide, 1 m high), each item must weigh under 25 kg, and garden waste is accepted if branches are cut to 1 m and tied in bundles, with grass and leaves in cardboard boxes. Batteries, chemicals, tyres, gas cylinders, anything with glass and food waste stay out, and the council notes that everything except green waste goes to landfill.\n\n<a href=\"https://ipswich.qld.gov.au/live/waste-and-recycling/large-item-kerbside-collection\">Ipswich</a> works on demand. Each eligible household gets one free option per financial year: a 2-cubic-metre bag for up to 165 kg, booked online or by phone with the council's contractor, delivered within ten business days, filled within 21 days and then collected; or a voucher for one free trip to the Riverview or Rosewood resource recovery centre with up to 500 kg of household waste, which the council said in June 2026 ratepayers could request online from September 2026. There is no upfront fee for the bag, but card details are needed in case the terms are broken. Unlike Brisbane, Ipswich accepts garden waste, bricks, concrete and clean, unbroken glass.\n\n<a href=\"https://www.moretonbay.qld.gov.au/bins\">Moreton Bay</a> has no kerbside large item collection: its on-demand service ran for three years and was discontinued in 2022, so residents take bulky items to a waste facility, where a generous free allowance applies (see below). <a href=\"https://www.redland.qld.gov.au/Waste-and-recycling/Guidance-on-different-types-of-waste/Bulky-household-waste\">Redland</a> has no kerbside collection for all residents either; instead, with STAR Community Services, it offers pension and DVA Gold Card holders one pickup per calendar year of up to three items, such as white goods, furniture, carpet and bikes, booked with an application form.",
+        "pt": "<a href=\"https://www.logan.qld.gov.au/kerbside-cleanup-2\">Logan</a> tem o sistema mais parecido com o de Brisbane: uma coleta anual de volumosos (kerbside clean-up) em todas as ruas atendidas pela coleta de lixo, com um período fixo de duas semanas para cada bairro e um folheto avisando os moradores da data. Segundo o guia da prefeitura de julho de 2026, os objetos podem ir para a calçada no fim de semana anterior, mas nunca mais de uma semana antes, e precisam estar lá até as 6h do primeiro dia. A pilha pode ter até 2 metros cúbicos (2 m de comprimento, 1 m de largura e 1 m de altura), cada item precisa pesar menos de 25 kg, e restos de jardim são aceitos se os galhos estiverem cortados em até 1 m e amarrados em feixes, com grama e folhas em caixas de papelão. Pilhas e baterias, produtos químicos, pneus, botijões de gás, qualquer coisa com vidro e restos de comida ficam de fora, e a prefeitura lembra que tudo, menos os restos de jardim, vai para o aterro.\n\n<a href=\"https://ipswich.qld.gov.au/live/waste-and-recycling/large-item-kerbside-collection\">Ipswich</a> funciona sob agendamento. Cada residência elegível tem direito a uma opção gratuita por ano fiscal: um saco de 2 metros cúbicos para até 165 kg, agendado on-line ou por telefone com a empresa contratada pela prefeitura, entregue em até dez dias úteis, enchido em até 21 dias e depois recolhido; ou um voucher para uma ida gratuita ao centro de descarte de Riverview ou de Rosewood com até 500 kg de lixo doméstico, que, segundo a prefeitura anunciou em junho de 2026, os proprietários poderiam pedir on-line a partir de setembro de 2026. O saco não tem custo antecipado, mas é preciso informar um cartão para o caso de descumprimento das regras. Ao contrário de Brisbane, Ipswich aceita restos de jardim, tijolos, concreto e vidro limpo e inteiro.\n\n<a href=\"https://www.moretonbay.qld.gov.au/bins\">Moreton Bay</a> não tem coleta de volumosos na calçada: o serviço sob agendamento durou três anos e foi encerrado em 2022, então os moradores levam os objetos grandes a um centro de descarte, onde vale uma cota gratuita generosa (veja abaixo). <a href=\"https://www.redland.qld.gov.au/Waste-and-recycling/Guidance-on-different-types-of-waste/Bulky-household-waste\">Redland</a> também não tem coleta de volumosos para todos; em vez disso, em parceria com a STAR Community Services, oferece a aposentados e pensionistas com cartão de concessão (Pension Concession Card) ou DVA Gold Card uma coleta por ano civil de até três itens, como eletrodomésticos grandes, móveis, carpete e bicicletas, pedida por formulário."
+      }
+    },
+    {
+      "id": "tips",
+      "h": {
+        "en": "The tip: resource recovery centres",
+        "pt": "O \"tip\": centros de descarte e reciclagem"
+      },
+      "p": {
+        "en": "Locals call it the tip; councils call it a resource recovery centre, a waste and recycling facility or a recycling and waste centre. Brisbane has four, at Chandler, Ferny Grove, Nudgee and Willawong, and recycling is free at all of them. Brisbane households, tenants included, get ten <a href=\"https://www.brisbane.qld.gov.au/bins-waste-and-recycling/waste-and-recycling-facilities/resource-recovery-centres/waste-vouchers\">waste vouchers</a> a financial year, each covering up to 100 kg of general or uncontaminated green waste; tenants receive theirs at the address, usually by the end of August. Without a voucher, the council's fee list shows $25.60 for up to 100 kg of general waste and $16 for up to 100 kg of green waste from a car or trailer, and $36.60 per mattress, as of November 2026.\n\nIn Logan, ratepayers with a residential bin service get four waste vouchers a year, each good for one visit with up to 2 cubic metres of general or building waste; they go to the owner, so tenants need to ask the landlord. Logan says green waste is free at its facilities within limits, and since 1 July 2026 the Beenleigh site takes only domestic green waste and recyclables. Ipswich's fees from 1 July 2026 are $24 for up to 500 kg of household waste at Riverview, or for the first 2 cubic metres at Rosewood ($19 for pensioners), and $14 for green waste ($11), according to the council. <a href=\"https://www.moretonbay.qld.gov.au/Services/Waste-Recycling/Waste-Facilities/Residents-Free-Waste-Disposal\">Moreton Bay</a> lets each household dispose of up to 3 tonnes, or make up to 26 visits, free each financial year across its 12 facilities, and green waste, sorted recyclables, household hazardous waste and reusable items never count; the allowance shrinks from 1 July 2027. <a href=\"https://www.redland.qld.gov.au/Bins-waste-and-recycling/Recycling-and-waste-centres/Residential-waste-disposal-allowances-and-fees\">Redland</a> moved its mainland centres at Birkdale and Redland Bay to 12 free visits per vehicle per financial year for landfill and green waste from 6 October 2026, while recyclables, e-waste, cardboard, scrap metal and paint stay free, and mattresses, tyres, timber and bricks are charged every visit; the island centres are unchanged.\n\nTake proof of address, such as a driver licence or a rates notice or lease, and sort your load at home: recyclables and reusable items are often free or cheaper to drop off when they are separate from the rubbish. Commercial waste and heavy vehicles pay different rates everywhere.",
+        "pt": "Os australianos chamam de tip; as prefeituras chamam de resource recovery centre, waste and recycling facility ou recycling and waste centre, nomes diferentes para o centro municipal de descarte e reciclagem. Brisbane tem quatro, em Chandler, Ferny Grove, Nudgee e Willawong, e a reciclagem é gratuita em todos. As residências de Brisbane, inclusive as alugadas, recebem dez <a href=\"https://www.brisbane.qld.gov.au/bins-waste-and-recycling/waste-and-recycling-facilities/resource-recovery-centres/waste-vouchers\">vouchers de descarte</a> por ano fiscal, cada um valendo até 100 kg de lixo comum ou de restos de jardim sem mistura; os inquilinos recebem os seus no próprio endereço, em geral até o fim de agosto. Sem voucher, a tabela da prefeitura mostra A$ 25,60 para até 100 kg de lixo comum e A$ 16 para até 100 kg de restos de jardim, levados de carro ou com reboque, e A$ 36,60 por colchão, em novembro de 2026.\n\nEm Logan, os proprietários com serviço residencial de coleta recebem quatro vouchers por ano, cada um valendo uma ida com até 2 metros cúbicos de lixo comum ou entulho; eles vão para o dono, então o inquilino precisa pedir ao proprietário. Logan diz que os restos de jardim são gratuitos nos seus centros, dentro de limites, e desde 1º de julho de 2026 o centro de Beenleigh só recebe restos de jardim e recicláveis domésticos. Em Ipswich, as taxas desde 1º de julho de 2026 são de A$ 24 para até 500 kg de lixo doméstico em Riverview, ou para os primeiros 2 metros cúbicos em Rosewood (A$ 19 para pensionistas), e de A$ 14 para restos de jardim (A$ 11), segundo a prefeitura. <a href=\"https://www.moretonbay.qld.gov.au/Services/Waste-Recycling/Waste-Facilities/Residents-Free-Waste-Disposal\">Moreton Bay</a> deixa cada residência descartar de graça até 3 toneladas, ou fazer até 26 visitas, por ano fiscal nos seus 12 centros, e restos de jardim, recicláveis separados, resíduos perigosos domésticos e objetos reaproveitáveis nunca entram na conta; a cota diminui a partir de 1º de julho de 2027. <a href=\"https://www.redland.qld.gov.au/Bins-waste-and-recycling/Recycling-and-waste-centres/Residential-waste-disposal-allowances-and-fees\">Redland</a> passou a dar, nos centros do continente, em Birkdale e Redland Bay, 12 visitas gratuitas por veículo por ano fiscal para lixo comum e restos de jardim a partir de 6 de outubro de 2026; recicláveis, eletrônicos, papelão, sucata e tinta continuam gratuitos, e colchões, pneus, madeira e tijolos são cobrados em toda visita; nos centros das ilhas nada mudou.\n\nLeve um comprovante de endereço, como a carteira de motorista, o carnê dos rates ou o contrato de aluguel, e separe a carga em casa: recicláveis e objetos reaproveitáveis costumam ser gratuitos ou mais baratos quando chegam separados do lixo. Resíduos comerciais e veículos pesados pagam tabelas diferentes em todo lugar."
+      }
+    },
+    {
+      "id": "containers",
+      "h": {
+        "en": "Containers for Change: 10 cents a bottle",
+        "pt": "Containers for Change: 10 centavos por embalagem"
+      },
+      "p": {
+        "en": "Queensland's container refund scheme, <a href=\"https://www.containersforchange.com.au/qld/\">Containers for Change</a>, pays 10 cents for each eligible drink container you return. Most drink containers between 150 mL and 3 litres qualify, and they usually carry a 10c refund mark; since 1 November 2023 glass wine and spirit bottles have been included too, according to the <a href=\"https://www.qld.gov.au/environment/circular-economy-waste-reduction/reduction/container-refund/container-refund-types\">Queensland Government</a>. Plain milk containers and cask wine are not eligible, and flavoured milk counts only below 1 litre.\n\nYou can take containers to a refund point or book a home collection, a free member number lets you be paid electronically, and you can keep the money or donate it to a charity or community group. Empty containers can still go in the yellow bin, but then the 10 cents goes to the recycler instead of you. Plenty of Brisbane households keep a separate bag in the laundry for cans and bottles, and some community groups and sports clubs fundraise this way, so a neighbour's bag of empties is rarely wasted.",
+        "pt": "O sistema de reembolso de embalagens de Queensland, o <a href=\"https://www.containersforchange.com.au/qld/\">Containers for Change</a>, paga 10 centavos por embalagem de bebida devolvida que esteja dentro das regras. A maioria das embalagens de bebida entre 150 mL e 3 litros vale, e elas costumam trazer a marca de reembolso de 10c; desde 1º de novembro de 2023, garrafas de vidro de vinho e destilados também entram, segundo o <a href=\"https://www.qld.gov.au/environment/circular-economy-waste-reduction/reduction/container-refund/container-refund-types\">governo de Queensland</a>. Embalagens de leite puro e vinho em caixa (cask wine) não valem, e leite com sabor só conta abaixo de 1 litro.\n\nVocê pode levar as embalagens a um ponto de reembolso (refund point) ou agendar a retirada em casa, um número de membro gratuito permite receber o valor por transferência, e você pode ficar com o dinheiro ou doá-lo a uma instituição de caridade ou associação. As embalagens vazias ainda podem ir na lixeira amarela, mas aí os 10 centavos ficam com a empresa de reciclagem, não com você. Muitas casas de Brisbane guardam um saco separado na lavanderia só para latas e garrafas, e associações e clubes esportivos arrecadam dinheiro assim, então o saco de vazios do vizinho dificilmente se perde."
+      }
+    },
+    {
+      "id": "plastics",
+      "h": {
+        "en": "Soft plastics after REDcycle",
+        "pt": "Plásticos moles depois do REDcycle"
+      },
+      "p": {
+        "en": "Soft plastics are the ones you can scrunch in your hand: bread bags, chip packets, cling wrap, frozen food bags, bubble wrap. They cannot go in the yellow bin, because they jam the sorting machines; Brisbane City Council says they belong in the red bin unless you have somewhere else to take them. For years the answer was the REDcycle bins at Coles and Woolworths, but that program collapsed in late 2022 and the supermarket drop-offs disappeared.\n\nAs of November 2026 the drop-offs are partly back. Woolworths announced in May 2026 that in-store soft plastics collection had returned to more than 700 of its stores across five states, through the industry group Soft Plastics Stewardship Australia, and in November 2026 it said the bins take clean, flexible household plastics, which are made into building materials. Not every store has one, so check the Woolworths store list before you fill the boot. In Brisbane, the council's resource recovery centres also accept plastic wrap for free with the other recyclables.",
+        "pt": "Plásticos moles (soft plastics) são os que dá para amassar na mão: saco de pão, pacote de salgadinho, filme plástico, saco de congelados, plástico-bolha. Eles não podem ir na lixeira amarela, porque emperram as máquinas de triagem; a prefeitura de Brisbane diz que o lugar deles é a lixeira vermelha, a não ser que você tenha onde levá-los. Durante anos, a solução eram os coletores do REDcycle nos supermercados Coles e Woolworths, mas o programa quebrou no fim de 2022 e os pontos de entrega sumiram.\n\nEm novembro de 2026, os coletores voltaram em parte. A Woolworths anunciou em maio de 2026 que a coleta de plásticos moles nas lojas tinha voltado em mais de 700 unidades, em cinco estados, por meio da entidade do setor Soft Plastics Stewardship Australia, e em novembro de 2026 informou que os coletores recebem plásticos domésticos flexíveis e limpos, transformados em materiais de construção. Nem toda loja tem coletor, então confira a lista da Woolworths antes de encher o porta-malas. Em Brisbane, os centros de descarte da prefeitura também aceitam filme plástico de graça, junto com os outros recicláveis."
+      }
+    },
+    {
+      "id": "hazardous",
+      "h": {
+        "en": "Batteries, e-waste, paint and chemicals",
+        "pt": "Pilhas, eletrônicos, tinta e produtos químicos"
+      },
+      "p": {
+        "en": "Batteries never go in any household bin, red, yellow or green: Brisbane City Council warns that hazardous waste in the wrong bin can start fires in bins and collection trucks, and lithium batteries in phones, vapes, power banks and toys are the usual culprits. The Queensland Government says many Coles, Woolworths, Aldi and Bunnings stores have B-cycle drop-off bins for household batteries, and its <a href=\"https://www.qld.gov.au/environment/circular-economy-waste-reduction/reduction/dont-bin-your-batteries\">Don't bin your batteries</a> page explains the options. Brisbane's resource recovery centres take household, rechargeable, button and car batteries, vapes and power banks free, but not large lithium batteries from cars or home solar systems. Tape the terminals of lithium batteries, and treat any swollen or damaged battery as a fire risk.\n\nE-waste, paint and oil are free at the tips in most of the region. <a href=\"https://www.brisbane.qld.gov.au/clean-and-green/rubbish-tips-and-bins/waste-and-recycling-facilities/resource-recovery-centres/what-you-can-take-to-resource-recovery-centres\">Brisbane</a> accepts up to 15 e-waste items, up to 100 litres of paint and of engine oil (in containers of 20 litres or less), cooking oil, fluorescent tubes, smoke alarms and gas bottles up to 9 kg, six per visit; Logan takes paint at all its facilities at any time; Redland lists e-waste, paint, oils and BBQ gas bottles among its free items; and Moreton Bay never counts household hazardous waste against the free allowance.\n\nHarder chemicals, such as pool chemicals, cleaning products, solvents and fuels, wait for free household chemical drop-off days. <a href=\"https://www.brisbane.qld.gov.au/bins-waste-and-recycling/reducing-waste-at-home/hazardous-waste-disposal\">Brisbane</a> holds them throughout the year, with a limit of 20 litres per visit for most products in their original containers; as of November 2026 the next one listed is Saturday 5 December 2026 at Nudgee. Logan's next listed day is Saturday 6 February 2027 at Carbrook and Logan Village. Asbestos is a specialist job: Brisbane says it is illegal to put it in the red bin or take it to its resource recovery centres.",
+        "pt": "Pilhas e baterias nunca vão em nenhuma lixeira de casa, nem vermelha, nem amarela, nem verde: a prefeitura de Brisbane avisa que resíduos perigosos na lixeira errada podem causar incêndio nas lixeiras e nos caminhões de coleta, e as baterias de lítio de celulares, cigarros eletrônicos, carregadores portáteis e brinquedos são as culpadas de sempre. O governo de Queensland diz que muitas lojas Coles, Woolworths, Aldi e Bunnings têm coletores do programa B-cycle para pilhas e baterias domésticas, e a página <a href=\"https://www.qld.gov.au/environment/circular-economy-waste-reduction/reduction/dont-bin-your-batteries\">Don't bin your batteries</a> explica as opções. Os centros de descarte de Brisbane recebem de graça pilhas comuns, recarregáveis e de botão, baterias de carro, cigarros eletrônicos e carregadores portáteis, mas não baterias grandes de lítio de carros ou de sistemas solares residenciais. Cubra com fita os polos das baterias de lítio e trate qualquer bateria inchada ou danificada como risco de incêndio.\n\nEletrônicos, tinta e óleo são gratuitos nos centros de descarte de quase toda a região. <a href=\"https://www.brisbane.qld.gov.au/clean-and-green/rubbish-tips-and-bins/waste-and-recycling-facilities/resource-recovery-centres/what-you-can-take-to-resource-recovery-centres\">Brisbane</a> aceita até 15 eletrônicos, até 100 litros de tinta e de óleo de motor (em recipientes de até 20 litros), óleo de cozinha, lâmpadas fluorescentes, detectores de fumaça e botijões de gás de até 9 kg, seis por visita; Logan recebe tinta em todos os seus centros a qualquer hora; Redland põe eletrônicos, tinta, óleos e botijões de churrasqueira na lista de itens gratuitos; e Moreton Bay nunca desconta resíduos perigosos domésticos da cota gratuita.\n\nProdutos químicos mais difíceis, como os de piscina, de limpeza, solventes e combustíveis, esperam os dias gratuitos de entrega de produtos químicos domésticos. <a href=\"https://www.brisbane.qld.gov.au/bins-waste-and-recycling/reducing-waste-at-home/hazardous-waste-disposal\">Brisbane</a> faz esses dias ao longo do ano, com limite de 20 litros por visita para a maioria dos produtos, nas embalagens originais; em novembro de 2026, o próximo da lista é no sábado, 5 de dezembro de 2026, em Nudgee. O próximo dia listado em Logan é o sábado, 6 de fevereiro de 2027, em Carbrook e em Logan Village. Amianto (asbestos) é trabalho para especialista: Brisbane diz que é ilegal jogá-lo na lixeira vermelha ou levá-lo aos seus centros de descarte."
+      }
+    },
+    {
+      "id": "reuse",
+      "h": {
+        "en": "Before you throw it out: op shops and tip shops",
+        "pt": "Antes de jogar fora: brechós e lojas dos centros de descarte"
+      },
+      "p": {
+        "en": "Greater Brisbane is full of <a href=\"https://brissyopshops.com/\" rel=\"noopener\" target=\"_blank\">op shops</a>, the charity second-hand stores run by groups such as the Salvation Army, Vinnies, Lifeline and the Red Cross, and they gladly take clean clothes, homewares, books and furniture in good condition. Call ahead for big pieces: many have rules about mattresses, electrical goods and upholstered furniture, and some offer free pick-up of furniture. Never leave bags outside a closed shop or next to a full charity bin: Brisbane City Council treats items left there as illegal dumping.\n\nThe councils run their own reuse shops too. Brisbane's Treasure Troves sell second-hand goods, and good-quality furniture and other items dropped at a Brisbane resource recovery centre are assessed for donation to them; Moreton Bay's Treasure Markets take reusable items free at its waste facilities; and Redland's RecycleWorld accepts donations at its recycling and waste centres. These tip shops are also a cheap place to furnish a first rental, alongside online marketplaces and local give-away groups, where a free couch rarely lasts more than an afternoon.",
+        "pt": "A Grande Brisbane está cheia de <a href=\"https://brissyopshops.com/\" rel=\"noopener\" target=\"_blank\">op shops</a>, os brechós beneficentes de entidades como o Exército da Salvação (Salvos), a Vinnies, a Lifeline e a Cruz Vermelha, que recebem de bom grado roupas limpas, utensílios de casa, livros e móveis em bom estado. Ligue antes para peças grandes: muitos têm regras para colchões, aparelhos elétricos e móveis estofados, e alguns buscam móveis de graça. Nunca deixe sacolas na porta de uma loja fechada ou ao lado de um contêiner de doação cheio: a prefeitura de Brisbane considera isso descarte irregular.\n\nAs prefeituras também têm as suas lojas de reaproveitamento. As Treasure Troves de Brisbane vendem objetos usados, e móveis e outros itens em bom estado deixados num centro de descarte da prefeitura são avaliados para doação a elas; os Treasure Markets de Moreton Bay recebem objetos reaproveitáveis de graça nos centros de descarte; e a RecycleWorld de Redland aceita doações nos seus centros de reciclagem. Essas lojas são também um jeito barato de mobiliar o primeiro aluguel, ao lado dos sites de compra e venda e dos grupos locais de doação, onde um sofá de graça raramente dura mais de uma tarde."
+      }
+    },
+    {
+      "id": "summary",
+      "h": {
+        "en": "The short version",
+        "pt": "A versão curta"
+      },
+      "p": {
+        "en": "Valid as of November 2026. Fees and allowances change every July, so check your council's page before a big tip run.",
+        "pt": "Válida em novembro de 2026. Taxas e cotas mudam todo mês de julho, então confira a página da sua prefeitura antes de uma ida grande ao centro de descarte."
+      },
+      "list": [
+        {
+          "en": "Find out which council you live in first: Brisbane, Logan, Ipswich, Moreton Bay and Redland all run different services.",
+          "pt": "Descubra primeiro em que município você mora: Brisbane, Logan, Ipswich, Moreton Bay e Redland têm serviços diferentes."
+        },
+        {
+          "en": "Red lid for rubbish, yellow for loose recycling, lime green for garden waste; food scraps go in the red bin or the compost, not the green bin.",
+          "pt": "Tampa vermelha para o lixo comum, amarela para recicláveis soltos, verde-limão para restos de jardim; restos de comida vão na vermelha ou na composteira, não na verde."
+        },
+        {
+          "en": "Download your council's bin app or bookmark its look-up, and learn your recycling week as well as your bin day.",
+          "pt": "Baixe o aplicativo da sua prefeitura ou salve a página de busca, e aprenda a sua semana de reciclagem além do dia da coleta."
+        },
+        {
+          "en": "Bins out the night before or by early morning, lids closed, a gap between them; bring them back in within a day.",
+          "pt": "Lixeiras na rua na noite anterior ou bem cedo, com a tampa fechada e um espaço entre elas; recolha em até um dia."
+        },
+        {
+          "en": "In Brisbane, look up your suburb's kerbside week, put items out no earlier than the weekend before, and keep the pile under 2 cubic metres.",
+          "pt": "Em Brisbane, veja a semana de coleta de volumosos do seu bairro, ponha os objetos na rua só a partir do fim de semana anterior e mantenha a pilha abaixo de 2 metros cúbicos."
+        },
+        {
+          "en": "Renting? Ask the landlord for the tip vouchers in Logan; in Brisbane they are posted to the address.",
+          "pt": "Mora de aluguel? Em Logan, peça os vouchers do centro de descarte ao proprietário; em Brisbane, eles chegam pelo correio no endereço."
+        },
+        {
+          "en": "Return drink containers for 10 cents each through Containers for Change.",
+          "pt": "Devolva as embalagens de bebida pelo Containers for Change e ganhe 10 centavos por unidade."
+        },
+        {
+          "en": "Never put batteries, gas bottles, chemicals or asbestos in any bin.",
+          "pt": "Nunca ponha pilhas e baterias, botijões de gás, produtos químicos ou amianto em nenhuma lixeira."
+        },
+        {
+          "en": "Donate first: op shops and the councils' tip shops give good furniture a second life.",
+          "pt": "Doe primeiro: os brechós beneficentes e as lojas dos centros de descarte dão uma segunda vida aos móveis em bom estado."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "t": "Bin collections — Brisbane City Council",
+      "u": "https://www.brisbane.qld.gov.au/bins-waste-and-recycling/waste-and-recycling-bins/bin-collections"
+    },
+    {
+      "t": "Green waste recycling service — Brisbane City Council",
+      "u": "https://www.brisbane.qld.gov.au/bins-waste-and-recycling/waste-and-recycling-bins/green-waste-recycling-service"
+    },
+    {
+      "t": "Kerbside collection calendar — Brisbane City Council",
+      "u": "https://www.brisbane.qld.gov.au/bins-waste-and-recycling/kerbside-collection/kerbside-collection-calendar"
+    },
+    {
+      "t": "Acceptable kerbside collection items — Brisbane City Council",
+      "u": "https://www.brisbane.qld.gov.au/bins-waste-and-recycling/kerbside-collection/acceptable-kerbside-collection-items"
+    },
+    {
+      "t": "Waste vouchers — Brisbane City Council",
+      "u": "https://www.brisbane.qld.gov.au/bins-waste-and-recycling/waste-and-recycling-facilities/resource-recovery-centres/waste-vouchers"
+    },
+    {
+      "t": "What you can take to resource recovery centres — Brisbane City Council",
+      "u": "https://www.brisbane.qld.gov.au/clean-and-green/rubbish-tips-and-bins/waste-and-recycling-facilities/resource-recovery-centres/what-you-can-take-to-resource-recovery-centres"
+    },
+    {
+      "t": "Hazardous waste disposal — Brisbane City Council",
+      "u": "https://www.brisbane.qld.gov.au/bins-waste-and-recycling/reducing-waste-at-home/hazardous-waste-disposal"
+    },
+    {
+      "t": "Kerbside clean-up — Logan City Council",
+      "u": "https://www.logan.qld.gov.au/kerbside-cleanup-2"
+    },
+    {
+      "t": "Logan kerbside clean-up: what you need to know — Our Logan (Logan City Council)",
+      "u": "https://ourlogan.com.au/council/logan-kerbside-clean-up-what-you-need-to-know/"
+    },
+    {
+      "t": "Order green waste bins — Logan City Council",
+      "u": "https://www.logan.qld.gov.au/greenwastebin"
+    },
+    {
+      "t": "Waste vouchers — Logan City Council",
+      "u": "https://www.logan.qld.gov.au/residents/waste-and-recycling/facilities/fees-and-charges/vouchers"
+    },
+    {
+      "t": "Large Item Kerbside Collection — Ipswich City Council",
+      "u": "https://ipswich.qld.gov.au/live/waste-and-recycling/large-item-kerbside-collection"
+    },
+    {
+      "t": "Garden Organics — Ipswich City Council",
+      "u": "https://www.ipswich.qld.gov.au/live/waste-and-recycling/organics"
+    },
+    {
+      "t": "New waste voucher delivers cost-of-living boost for Ipswich households — Ipswich City Council",
+      "u": "https://www.ipswich.qld.gov.au/News-Articles-Folder/2026/Game-changing-new-waste-voucher-delivers-cost-of-living-boost-for-Ipswich-households"
+    },
+    {
+      "t": "Bins — City of Moreton Bay",
+      "u": "https://www.moretonbay.qld.gov.au/bins"
+    },
+    {
+      "t": "Garden organics (GO) collection service — City of Moreton Bay",
+      "u": "https://www.moretonbay.qld.gov.au/GO"
+    },
+    {
+      "t": "Free domestic waste disposal for residents — City of Moreton Bay",
+      "u": "https://www.moretonbay.qld.gov.au/Services/Waste-Recycling/Waste-Facilities/Residents-Free-Waste-Disposal"
+    },
+    {
+      "t": "Waste, recycle and green bins — Redland City Council",
+      "u": "https://www.redland.qld.gov.au/Bins-waste-and-recycling/Bins-and-collections/Waste-recycle-and-green-bins"
+    },
+    {
+      "t": "Bulky household waste — Redland City Council",
+      "u": "https://www.redland.qld.gov.au/Waste-and-recycling/Guidance-on-different-types-of-waste/Bulky-household-waste"
+    },
+    {
+      "t": "Residential waste disposal allowances and fees — Redland City Council",
+      "u": "https://www.redland.qld.gov.au/Bins-waste-and-recycling/Recycling-and-waste-centres/Residential-waste-disposal-allowances-and-fees"
+    },
+    {
+      "t": "Containers for Change Queensland — Container Exchange",
+      "u": "https://www.containersforchange.com.au/qld/"
+    },
+    {
+      "t": "Eligible containers — Queensland Government",
+      "u": "https://www.qld.gov.au/environment/circular-economy-waste-reduction/reduction/container-refund/container-refund-types"
+    },
+    {
+      "t": "Don't bin your batteries — Queensland Government",
+      "u": "https://www.qld.gov.au/environment/circular-economy-waste-reduction/reduction/dont-bin-your-batteries"
+    },
+    {
+      "t": "National Recycling Week 2026 — Woolworths Group",
+      "u": "https://woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/national-recycling-week.html"
+    },
+    {
+      "t": "Woolworths brings back in-store soft plastics collection — Woolworths Group",
+      "u": "https://woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-brings-back-in-store-soft-plastics-collection.html"
+    }
+  ],
+  "checked": "2026-11-30"
+}

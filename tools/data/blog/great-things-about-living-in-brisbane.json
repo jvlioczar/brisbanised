@@ -1,0 +1,514 @@
+{
+ "slug": "great-things-about-living-in-brisbane",
+ "order": 25,
+ "date": "2026-11-30",
+ "title": {
+  "en": "Amazing things about living in Brisbane",
+  "pt": "Coisas incríveis de morar em Brisbane"
+ },
+ "dek": {
+  "en": "Fifty-cent ferries, a beach in the middle of the city, kookaburras for neighbours and winter afternoons that still reach 22 °C: sixteen reasons people fall for the river city, every one of them checked.",
+  "pt": "Barco por 50 centavos, praia no meio da cidade, cucaburras de vizinhos e tardes de inverno que ainda batem 22 °C: dezesseis motivos para se apaixonar pela cidade do rio, todos devidamente checados."
+ },
+ "image": "File:Story Bridge from Melany KittyCat ferry in Brisbane, 2021, 01.jpg",
+ "intro": {
+  "en": "Ask people why they moved to Brisbane and you get a dozen answers. Ask why they stayed and the list gets longer. The locals seem to agree: in Brisbane City Council's 2025 Better Brisbane Index, an online survey of 1,522 adults in Brisbane, Sydney and Melbourne, 92% of the Brisbane respondents rated their quality of life highly, against 82% in Melbourne and 77% in Sydney. It is the council's own survey, so take it as a mood reading rather than a verdict, but it is a happy mood.\n\nHere are sixteen good reasons, grouped into everyday life, the outdoors, people and the city, and work and the future. Enthusiasm is switched on, and so is the fact-checking: where the data are mixed, the text says so, and figures that change carry a date.",
+  "pt": "Pergunte a alguém por que se mudou para Brisbane e você ouve uma dúzia de respostas. Pergunte por que ficou e a lista só cresce. Quem mora aqui parece concordar: no Better Brisbane Index 2025 da prefeitura, uma pesquisa online com 1.522 adultos de Brisbane, Sydney e Melbourne, 92% dos entrevistados de Brisbane deram nota alta para a própria qualidade de vida, contra 82% em Melbourne e 77% em Sydney. A pesquisa é da própria prefeitura, então vale como termômetro do humor da cidade, não como veredito. Mas que o humor está bom, está.\n\nAqui vão dezesseis bons motivos, divididos entre o dia a dia, a vida ao ar livre, as pessoas e a cidade, e o trabalho e o futuro. O entusiasmo está ligado, e a checagem também: quando os dados são mistos, o texto avisa, e todo número que muda vem com data."
+ },
+ "items": [
+  {
+   "title": {
+    "en": "50 cents to (almost) anywhere",
+    "pt": "50 centavos para (quase) qualquer lugar"
+   },
+   "text": {
+    "en": "As of November 2026, any trip on the Translink network in South East Queensland costs a flat 50 cents: trains, buses, the Brisbane Metro, the CityCat ferries and the Gold Coast tram, two stops or two hours, it makes no difference. The fare began as a trial in August 2024 and was made permanent in early 2025, and paying is as simple as tapping a bank card or phone on the validator. The exceptions to know are the Airtrain to the airport and dedicated school buses. Budgeting for your commute has never been easier: check down the back of the sofa.",
+    "pt": "Em novembro de 2026, qualquer viagem na rede Translink do Sudeste de Queensland custa 50 centavos, preço único: trem, ônibus, Brisbane Metro, os barcos CityCat e o bonde da Gold Coast, sejam duas paradas ou duas horas de viagem. A tarifa começou como teste em agosto de 2024 e virou permanente no início de 2025, e para pagar basta encostar o cartão do banco ou o celular no validador. As exceções que valem saber são o Airtrain, o trem do aeroporto, e os ônibus exclusivamente escolares. Planejar o orçamento do transporte nunca foi tão fácil: dá para pagar com as moedas esquecidas no fundo do sofá."
+   },
+   "image": "File:Brisbane Metro bus June 2023 L1020197.jpg",
+   "sources": [
+    {
+     "t": "50 cent fares — Translink",
+     "u": "https://translink.com.au/tickets-and-fares/50-cent-fares"
+    },
+    {
+     "t": "Transport in Brisbane — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Transport_in_Brisbane"
+    },
+    {
+     "t": "Transport — Brisbanised",
+     "u": "https://brisbanised.com/transport.html"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "A river you can commute on",
+    "pt": "Um rio que serve de caminho para o trabalho"
+   },
+   "text": {
+    "en": "The Brisbane River winds right through the middle of the city, and the council runs a fleet of 24 CityCats and 5 KittyCats on it, with 22 terminals between the University of Queensland at St Lucia and Northshore Hamilton. The fare is the same 50 cents, the boats have open decks, and bikes and e-scooters travel free. Plenty of cities have a river; fewer let you use one as your morning commute, with the Story Bridge passing overhead on the way to work.",
+    "pt": "O rio Brisbane serpenteia bem pelo meio da cidade, e a prefeitura opera nele uma frota de 24 CityCats e 5 KittyCats, com 22 terminais entre a Universidade de Queensland, em St Lucia, e Northshore Hamilton. A passagem é a mesma de 50 centavos, os barcos têm convés aberto, e bicicleta e patinete elétrico viajam de graça. Muita cidade tem rio; poucas deixam você usar o rio para ir trabalhar, passando por baixo da Story Bridge antes do primeiro café."
+   },
+   "image": "File:CityCat Gootcha and CityCat Baneraba on South Brisbane Reach Brisbane River P1200884.jpg",
+   "sources": [
+    {
+     "t": "CityCats and ferries — Brisbane City Council",
+     "u": "https://www.brisbane.qld.gov.au/transport-and-parking/public-transport/citycats-and-ferries"
+    },
+    {
+     "t": "CityCat — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/CityCat"
+    },
+    {
+     "t": "50 cent fares — Translink",
+     "u": "https://translink.com.au/tickets-and-fares/50-cent-fares"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Coffee worth crossing town for",
+    "pt": "Um café que vale a travessia"
+   },
+   "text": {
+    "en": "Brisbane runs on independent cafés and local roasters, and the world has noticed. In the first edition of The World's 100 Best Coffee Shops, announced in February 2025, Coffee Anthology in the CBD placed 8th in the world, and Fonzie Abbott's Albion café made the list at 70th. In the 2026 edition, Coffee Anthology was back at 29th, the only Brisbane café among seven Australian entries. The local ritual is simple: order and pay at the counter, take a number to your table and let the flat white find you.",
+    "pt": "Brisbane funciona à base de cafeterias independentes e torrefações locais, e o mundo já percebeu. Na primeira edição do ranking The World's 100 Best Coffee Shops, divulgada em fevereiro de 2025, o Coffee Anthology, no centro, ficou em 8º lugar no mundo, e a cafeteria da Fonzie Abbott em Albion entrou na lista em 70º. Na edição de 2026, o Coffee Anthology voltou à lista em 29º, a única cafeteria de Brisbane entre sete australianas. O ritual daqui é simples: pede e paga no balcão, leva a plaquinha com o número para a mesa e espera o flat white chegar até você."
+   },
+   "image": "File:Coffee time, QueensPlaza, Brisbane, 2026.jpg",
+   "sources": [
+    {
+     "t": "Coffee Anthology has been named as one of the world's ten best coffee spots — The Weekend Edition",
+     "u": "https://www.indailyqld.com.au/theweekendedition-brisbane/food-drink/2025/02/20/coffee-anthology-worlds-ten-best-coffee-spots"
+    },
+    {
+     "t": "Seven Australian cafés made the World's 100 Best Coffee Shops list for 2026 — Time Out",
+     "u": "https://www.timeout.com/australia/news/seven-australian-cafes-made-the-worlds-100-best-coffee-shops-list-for-2026-021726"
+    },
+    {
+     "t": "7 Aussie coffee shops make it to World's 100 Best Coffee Shops 2026 list — International Business Times Australia",
+     "u": "https://www.ibtimes.com.au/7-aussie-coffee-shops-make-it-worlds-100-best-coffee-shops-2026-list-1861672"
+    },
+    {
+     "t": "Coffee Anthology — Broadsheet",
+     "u": "https://www.broadsheet.com.au/brisbane/cafes/coffee-anthology"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "A table for every taste, plant-based included",
+    "pt": "Mesa para todos os gostos, inclusive o vegano"
+   },
+   "text": {
+    "en": "Eating vegan in Brisbane no longer means hunting for the one sad salad on the menu. Fully plant-based kitchens run from The Green Edge in Windsor, which rolls a café, deli and grocery into one address, to El Planta's Mexican dining room just off Fish Lane in South Brisbane. Queensland Vegan Markets holds free-entry markets of vegan food and products, the next one a twilight market at the Mount Gravatt Showgrounds on Friday 4 December 2026. For an up-to-date map of the city and both coasts, the Brisbane Vegan Guide is the place to start; this blog's own list of vegan places is a tasty shortcut.",
+    "pt": "Comer vegano em Brisbane já não é caçar a única salada triste do cardápio. As cozinhas totalmente vegetais vão do The Green Edge, em Windsor, que junta café, delicatéssen e mercadinho num endereço só, ao salão mexicano do El Planta, colado à Fish Lane, em South Brisbane. A Queensland Vegan Markets organiza feiras de comida e produtos veganos com entrada gratuita, e a próxima é uma edição ao entardecer no Mount Gravatt Showgrounds, na sexta-feira, 4 de dezembro de 2026. Para um mapa atualizado da cidade e das duas costas, o ponto de partida é o Brisbane Vegan Guide; a lista de lugares veganos aqui do blog é um atalho dos mais saborosos."
+   },
+   "image": "File:Fish Lane, South Brisbane, 2020, 01.jpg",
+   "sources": [
+    {
+     "t": "Brisbane Vegan Guide",
+     "u": "https://brisbaneveganguide.com"
+    },
+    {
+     "t": "Brisbane's best vegan eateries — Vegkit",
+     "u": "https://vegkit.com/blog/brisbanes-best-vegan-eateries"
+    },
+    {
+     "t": "Brisbane Vegan Markets — QLD Vegan Markets",
+     "u": "https://www.qldveganmarkets.com.au/vegan-markets/brisbane-vegan-markets"
+    },
+    {
+     "t": "Vegan places of Brisbane — Brisbanised",
+     "u": "https://brisbanised.com/blog/vegan-places-of-brisbane.html"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Clocks that never change",
+    "pt": "Relógios que nunca mudam"
+   },
+   "text": {
+    "en": "Queensland keeps Australian Eastern Standard Time, UTC+10, all year round. Voters said no to daylight saving at a referendum on 22 February 1992, by 54.5% to 45.5%, although the yes vote was strongest in the south-east, Brisbane included. The result is a city that gets up early: in early December 2026 the sun rises at about 4:44 am. Nobody here loses an hour of sleep in October or spends a Sunday hunting for the oven clock's settings. The catch: for half the year, Sydney and Melbourne are an hour ahead, which makes scheduling calls an extra sport.",
+    "pt": "Queensland fica no horário padrão do leste australiano, UTC+10, o ano inteiro. Os eleitores disseram não ao horário de verão num plebiscito em 22 de fevereiro de 1992, por 54,5% a 45,5%, embora o sim tenha sido mais forte justamente no sudeste do estado, Brisbane incluída. O resultado é uma cidade que acorda cedo: no começo de dezembro de 2026, o sol nasce por volta das 4h44. Ninguém aqui perde uma hora de sono em outubro nem passa o domingo tentando acertar o relógio do micro-ondas. O porém: em metade do ano, Sydney e Melbourne ficam uma hora à frente, e marcar reunião vira um esporte à parte."
+   },
+   "image": "File:Brisbane City Hall Clock Tower IMGP2762.jpg",
+   "sources": [
+    {
+     "t": "1992 Queensland daylight saving referendum — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/1992_Queensland_daylight_saving_referendum"
+    },
+    {
+     "t": "Time in Australia — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Time_in_Australia"
+    },
+    {
+     "t": "Brisbane sunrise and sunset times, December 2026 — timeanddate.com",
+     "u": "https://www.timeanddate.com/sun/australia/brisbane?month=12&year=2026"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Warm afternoons, all year",
+    "pt": "Tarde quente o ano inteiro"
+   },
+   "text": {
+    "en": "At the Bureau of Meteorology's Brisbane city station, the average daytime maximum across the whole year is 26.7 °C (records from 1999 to 2026), from 30.4 °C in January down to 22.0 °C in July. The same station has never recorded a temperature below 2 °C, and frost is rare in the city itself. Heat lovers, welcome home. Cold lovers, our condolences: even the coolest month averages a 22-degree afternoon, so that good winter coat may spend years in the wardrobe. The trade-off is a humid, stormy summer, which gets its due in the climate guide.",
+    "pt": "Na estação central do Bureau of Meteorology em Brisbane, a média das máximas ao longo do ano inteiro é de 26,7 °C (registros de 1999 a 2026), de 30,4 °C em janeiro a 22,0 °C em julho. A mesma estação nunca registrou menos de 2 °C, e geada é raridade na cidade propriamente dita. Quem ama calor, seja bem-vindo ao lar. Quem ama frio, nossos pêsames: até o mês mais fresco tem tarde de 22 graus em média, e aquele casaco bom de inverno pode passar anos esquecido no armário. Em troca, o verão é úmido e cheio de temporais, assunto que o guia do clima trata com o devido respeito."
+   },
+   "image": "File:Brisbane Sign at South Bank Parklands 01.jpg",
+   "sources": [
+    {
+     "t": "Climate statistics for Brisbane (040913) — Bureau of Meteorology",
+     "u": "https://www.bom.gov.au/climate/averages/tables/cw_040913.shtml"
+    },
+    {
+     "t": "Climate of Brisbane — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Climate_of_Brisbane"
+    },
+    {
+     "t": "Climate and weather — Brisbanised",
+     "u": "https://brisbanised.com/climate.html"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "More than 2,000 parks",
+    "pt": "Mais de 2 mil parques"
+   },
+   "text": {
+    "en": "Brisbane City Council says it looks after more than 2,000 parks, from riverside lawns to wild bushland, and since 1990 its Bushland Acquisition program, paid for by a levy on rates, has bought more than 4,000 hectares of land to turn into conservation reserves. The classics are a short walk or ferry ride from the centre: the City Botanic Gardens, Roma Street Parkland, South Bank and New Farm Park, where the river views and free barbecues come with the picnic lawn. Weekend plan sorted: blanket, shade, repeat.",
+    "pt": "A prefeitura de Brisbane diz que cuida de mais de 2 mil parques, de gramados à beira-rio a mata nativa de verdade, e desde 1990 seu programa de compra de áreas verdes, bancado por uma taxa cobrada junto com o IPTU, já adquiriu mais de 4 mil hectares para transformar em reservas de conservação. Os clássicos ficam a uma caminhada ou a um barco do centro: o City Botanic Gardens, o Roma Street Parkland, South Bank e o New Farm Park, onde a vista do rio e as churrasqueiras gratuitas vêm de brinde com o gramado. Plano de fim de semana resolvido: toalha, sombra e repete."
+   },
+   "image": "File:An oasis in the city, New Farm Park, looking towards the Brisbane CBD, 2021.jpg",
+   "place_slug": "new-farm-park",
+   "sources": [
+    {
+     "t": "Find park facilities and locations — Brisbane City Council",
+     "u": "https://www.brisbane.qld.gov.au/parks-and-recreation/parks-and-greenspaces/find-park-facilities-and-locations"
+    },
+    {
+     "t": "Environmental protection — Brisbane City Council",
+     "u": "https://www.brisbane.qld.gov.au/environment-and-water/wildlife-and-conservation/environmental-protection"
+    },
+    {
+     "t": "Where to find the jacarandas in Brisbane — Visit Brisbane",
+     "u": "https://visit.brisbane.qld.au/inspiration/where-to-find-the-jacarandas-in-brisbane"
+    },
+    {
+     "t": "Parks of Brisbane — Brisbanised",
+     "u": "https://brisbanised.com/blog/parks-of-brisbane.html"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "A free beach in the middle of the city",
+    "pt": "Uma praia de graça no meio da cidade"
+   },
+   "text": {
+    "en": "No car, no traffic, no sand in the car: Streets Beach at South Bank Parklands is a man-made lagoon with white sand, looking across the river to the CBD. Entry is free and professional lifeguards patrol it seven days a week, though their hours change through the year; Visit Brisbane calls it Australia's only inner-city, man-made beach. For proper laps, the council's 21 pools charge just $2 for general entry from 1 December 2026 to 28 February 2027 under its Summer Dips scheme.",
+    "pt": "Sem carro, sem trânsito e sem areia no banco do carro: a Streets Beach, no South Bank Parklands, é uma lagoa artificial de areia branca com vista para o rio e para o centro. A entrada é gratuita e salva-vidas profissionais fazem a vigilância sete dias por semana, embora o horário mude ao longo do ano; o Visit Brisbane a chama de única praia artificial no centro de uma cidade australiana. Para nadar de verdade, as 21 piscinas da prefeitura cobram só 2 dólares de entrada geral de 1º de dezembro de 2026 a 28 de fevereiro de 2027, no programa Summer Dips."
+   },
+   "image": "File:Streets Beach at South Bank Parklands, Brisbane 03.jpg",
+   "place_slug": "streets-beach",
+   "sources": [
+    {
+     "t": "Streets Beach at South Bank Parklands — Visit South Bank",
+     "u": "https://www.visitsouthbank.com.au/places/streets-beach-at-south-bank-parklands"
+    },
+    {
+     "t": "Streets Beach — Visit Brisbane",
+     "u": "https://visit.brisbane.qld.au/things-to-do/inner-city/natural-attractions/streets-beach-3528"
+    },
+    {
+     "t": "Find pools and water parks — Brisbane City Council",
+     "u": "https://www.brisbane.qld.gov.au/parks-and-recreation/sports-and-leisure/find-pools-and-water-parks"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Surf coasts and sand islands next door",
+    "pt": "Litoral e ilhas de areia logo ali"
+   },
+   "text": {
+    "en": "The Gold Coast lies about 66 km south-south-east of the city centre, and the Sunshine Coast is usually about an hour's drive north on the motorways, traffic permitting. You don't even need a car: the 50-cent fare covers Queensland Rail's City trains, including the Gold Coast line, the Gold Coast tram and the Southern Moreton Bay Islands ferry. Closer still, Moreton Bay is scattered with islands. North Stradbroke Island (Minjerribah) is a ferry ride from Cleveland, at the end of a 50-cent train line (the ferry itself has its own fare), and Moreton Island (Mulgumpin) is reached by vehicle ferry from the Port of Brisbane. Surf on Saturday, office on Monday.",
+    "pt": "A Gold Coast fica a uns 66 km ao sul-sudeste do centro, e a Sunshine Coast costuma estar a mais ou menos uma hora de carro ao norte, pelas rodovias, se o trânsito colaborar. Nem precisa de carro: a tarifa de 50 centavos vale nos trens urbanos da Queensland Rail, inclusive a linha da Gold Coast, no bonde da Gold Coast e na balsa das ilhas do sul da Moreton Bay. Mais perto ainda, a baía é salpicada de ilhas. North Stradbroke Island (Minjerribah) fica a uma balsa de Cleveland, ponto final de uma linha de trem de 50 centavos (a balsa tem tarifa própria), e Moreton Island (Mulgumpin) se alcança de balsa de veículos a partir do Porto de Brisbane. Surfe no sábado, escritório na segunda."
+   },
+   "image": "File:View of Main Beach from Point Lookout (North Stradbroke Island).JPG",
+   "place_slug": "north-stradbroke-island",
+   "sources": [
+    {
+     "t": "Gold Coast, Queensland — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Gold_Coast,_Queensland"
+    },
+    {
+     "t": "Sunshine Coast — Wikivoyage",
+     "u": "https://en.wikivoyage.org/wiki/Sunshine_Coast"
+    },
+    {
+     "t": "50 cent fares — Translink",
+     "u": "https://translink.com.au/tickets-and-fares/50-cent-fares"
+    },
+    {
+     "t": "North Stradbroke Island — SeaLink",
+     "u": "https://www.sealink.com.au/north-stradbroke-island"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Wild neighbours",
+    "pt": "Vizinhos selvagens"
+   },
+   "text": {
+    "en": "Brisbane City Council describes Brisbane as Australia's most biodiverse capital city, and you don't have to leave the suburbs to see why. Kookaburras hold their dawn chorus from the TV antenna, brush-turkeys rake up garden beds, possums patrol the roof at night and flying foxes cross the evening sky. Koalas still live in natural areas around the city, though national and state laws list them as endangered. All native animals are protected by law, and the council's advice is clear: enjoy them, don't feed them.",
+    "pt": "A prefeitura de Brisbane descreve a cidade como a capital australiana de maior biodiversidade, e nem é preciso sair do bairro para entender o porquê. As cucaburras fazem o coral da madrugada em cima da antena de TV, os perus-do-mato reviram o canteiro do jardim, os gambás-australianos (os possums) patrulham o telhado à noite e as raposas-voadoras cruzam o céu no fim da tarde. Os coalas ainda vivem nas áreas naturais em volta da cidade, embora as leis federais e estaduais os classifiquem como espécie ameaçada. Todos os animais nativos são protegidos por lei, e o conselho da prefeitura é claro: aproveite a companhia, mas não dê comida."
+   },
+   "image": "File:Laughing kookaburra (Dacelo novaeguineae) in Sherwood, Queensland, 2023, 01.jpg",
+   "sources": [
+    {
+     "t": "Biosecurity Plan for Brisbane — Brisbane City Council",
+     "u": "https://brisbane.qld.gov.au/content/dam/brisbanecitycouncil/corpwebsite/environment-and-water/documents/biosecurity-plan-for-brisbane.pdf.coredownload.pdf"
+    },
+    {
+     "t": "Wildlife and conservation — Brisbane City Council",
+     "u": "https://www.brisbane.qld.gov.au/environment-and-water/wildlife-and-conservation"
+    },
+    {
+     "t": "Koala conservation — Brisbane City Council",
+     "u": "https://www.brisbane.qld.gov.au/environment-and-water/wildlife-and-conservation/koala-conservation"
+    },
+    {
+     "t": "Living with wildlife — Queensland Government",
+     "u": "https://www.qld.gov.au/environment/plants-animals/animals/living-with"
+    },
+    {
+     "t": "Wildlife — Brisbanised",
+     "u": "https://brisbanised.com/wildlife.html"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "A city of many origins",
+    "pt": "Uma cidade de muitas origens"
+   },
+   "text": {
+    "en": "The Turrbal and Yuggera peoples are the Traditional Custodians of the land the city stands on, which they call Meanjin, and Brisbane has since drawn people from all over the world. At the 2021 Census, the most recent with full results as of November 2026, the ABS counted 2,526,238 people in Greater Brisbane. Of them, 68.3% were born in Australia and one in three (33.9%) had both parents born overseas, while one household in five (20.3%) used a language other than English at home, with Mandarin, Vietnamese, Punjabi, Cantonese and Spanish the most common. New Zealand, England, India, China and the Philippines lead the overseas birthplaces, and every one of those communities has added something to the calendar and the menu.",
+    "pt": "Os povos Turrbal e Yuggera são os guardiões tradicionais da terra onde a cidade está, que eles chamam de Meanjin, e Brisbane desde então atraiu gente do mundo todo. No Censo de 2021, o mais recente com resultados completos em novembro de 2026, o ABS contou 2.526.238 pessoas na Grande Brisbane. Delas, 68,3% nasceram na Austrália e uma em cada três (33,9%) tinha pai e mãe nascidos no exterior, enquanto um em cada cinco domicílios (20,3%) usava em casa uma língua que não o inglês, com mandarim, vietnamita, punjabi, cantonês e espanhol à frente. Nova Zelândia, Inglaterra, Índia, China e Filipinas lideram os países de nascimento de fora, e cada uma dessas comunidades acrescentou alguma coisa ao calendário e ao cardápio da cidade."
+   },
+   "image": "File:Chinatown Mall Duncan St Fortitude Valley IMGP2614.jpg",
+   "sources": [
+    {
+     "t": "Greater Brisbane, 2021 Census All persons QuickStats — Australian Bureau of Statistics",
+     "u": "https://www.abs.gov.au/census/find-census-data/quickstats/2021/3GBRI"
+    },
+    {
+     "t": "Greater Brisbane, 2021 Census Community Profiles — Australian Bureau of Statistics",
+     "u": "https://www.abs.gov.au/census/find-census-data/community-profiles/2021/3GBRI"
+    },
+    {
+     "t": "Demographics of Brisbane — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Demographics_of_Brisbane"
+    },
+    {
+     "t": "Acknowledgement of Country — Office of the Queensland Parliamentary Counsel",
+     "u": "https://www.oqpc.qld.gov.au/acknowledgement-country"
+    },
+    {
+     "t": "Foreign communities of Brisbane — Brisbanised",
+     "u": "https://brisbanised.com/blog/foreign-communities-of-brisbane.html"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Fireworks over the river, on the house",
+    "pt": "Fogos sobre o rio, por conta da casa"
+   },
+   "text": {
+    "en": "Every September, Brisbane Festival spends about three weeks filling the city with theatre, music, circus and dance, many of the events free. It opens with Riverfire, a free, non-ticketed fireworks show over the river; in 2025 the fireworks were fired from barges, city rooftops, bridges and even drones, and the crowds spread along the riverbanks, parks and bridges to watch. The 2026 show was on 5 September. Locals seem to approve: in the council's 2025 Better Brisbane Index, 90% of Brisbane respondents agreed that the city has festivals and events that bring people together.",
+    "pt": "Todo mês de setembro, o Brisbane Festival passa umas três semanas enchendo a cidade de teatro, música, circo e dança, com muita coisa de graça. A abertura é o Riverfire, um show de fogos sobre o rio, gratuito e sem ingresso; em 2025 os fogos saíram de balsas, terraços de prédios, pontes e até drones, e a multidão se espalhou pelas margens, parques e pontes para assistir. A edição de 2026 foi em 5 de setembro. Quem mora aqui parece aprovar: no Better Brisbane Index 2025 da prefeitura, 90% dos entrevistados de Brisbane concordaram que a cidade tem festivais e eventos que aproximam as pessoas."
+   },
+   "image": "File:Brisbane Riverfire 2012 Festival fireworks on Story Bridge (IMG7325).jpg",
+   "sources": [
+    {
+     "t": "Riverfire by Australian Retirement Trust — Visit Brisbane",
+     "u": "https://visit.brisbane.qld.au/whats-on/inner-city/festivals-and-celebrations/riverfire-by-australian-retirement-trust-1bdb"
+    },
+    {
+     "t": "Brisbane Riverfire returns bigger than ever — The Curb",
+     "u": "https://www.thecurb.com.au/press-releases/brisbane-riverfire-returns-bigger-than-ever/"
+    },
+    {
+     "t": "Brisbane Festival — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Brisbane_Festival"
+    },
+    {
+     "t": "Better Brisbane Index — Brisbane City Council",
+     "u": "https://www.brisbane.qld.gov.au/about-council/news-and-community-updates/better-brisbane-index"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Safe by world standards, with honest footnotes",
+    "pt": "Segura para os padrões do mundo, com notas de rodapé sinceras"
+   },
+   "text": {
+    "en": "Australia ranks 20th of 163 countries in the Institute for Economics and Peace's 2026 Global Peace Index, which scores societal safety and security alongside conflict and militarisation. Closer to home, the Queensland Government Statistician's Office reports that in 2024–25 the four suburban Brisbane regions (north, south, east and west) all recorded fewer offences per 100,000 residents than the Queensland average of about 11,000, with Brisbane West lowest at about 4,500. Brisbane Inner City, which takes in the CBD, recorded more, about 14,600, and the office cautions that rates are calculated on residents only, so places with many visitors can look worse. The picture is mixed, though: offences against the person rose by more than 10% in Brisbane North, South and East that year, and nationally only 46% of women felt safe walking alone at night in their area in 2024, against 74% of men, according to the ABS. To check your own suburb, the Queensland Police Service publishes an online crime map.",
+    "pt": "A Austrália está em 20º lugar entre 163 países no Global Peace Index 2026, do Institute for Economics and Peace, que avalia segurança da sociedade junto com conflitos e militarização. Mais perto de casa, o escritório de estatística do governo de Queensland informa que em 2024–25 as quatro regiões suburbanas de Brisbane (norte, sul, leste e oeste) registraram todas menos ocorrências por 100 mil moradores que a média de Queensland, de cerca de 11 mil, com Brisbane West no ponto mais baixo, em torno de 4.500. A região central, Brisbane Inner City, que inclui o centro, registrou mais, cerca de 14.600, e o próprio escritório avisa que as taxas são calculadas só sobre os moradores, então lugares com muito visitante podem parecer piores do que são. O quadro, porém, é misto: os crimes contra a pessoa subiram mais de 10% em Brisbane North, South e East naquele ano, e no país inteiro só 46% das mulheres se sentiam seguras andando sozinhas à noite no próprio bairro em 2024, contra 74% dos homens, segundo o ABS. Para conferir o seu bairro, a polícia de Queensland publica um mapa online de ocorrências."
+   },
+   "sources": [
+    {
+     "t": "Global Peace Index 2026 — Institute for Economics and Peace",
+     "u": "https://www.visionofhumanity.org/wp-content/uploads/2026/06/Global-Peace-Index-2026-Report.pdf"
+    },
+    {
+     "t": "Australia has been named among the 20 most peaceful countries on Earth for 2026 — Time Out",
+     "u": "https://www.timeout.com/australia/news/australia-has-been-named-among-the-20-most-peaceful-countries-on-earth-for-2026-062926"
+    },
+    {
+     "t": "Crime report, Queensland, 2024–25 — Queensland Government Statistician's Office",
+     "u": "https://www.qgso.qld.gov.au/issues/7856/crime-report-qld-2024-25.pdf"
+    },
+    {
+     "t": "Feeling of safety — Australian Bureau of Statistics",
+     "u": "https://www.abs.gov.au/statistics/measuring-what-matters/measuring-what-matters-themes-and-indicators/secure/feeling-safety"
+    },
+    {
+     "t": "Maps and statistics — Queensland Police Service",
+     "u": "https://www.police.qld.gov.au/maps-and-statistics"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Beautiful in purple, and kept clean",
+    "pt": "Linda de roxo, e mantida limpa"
+   },
+   "text": {
+    "en": "Brisbane's beauty is easy to point at: a river looping through the centre, bushland ridges on the skyline and, from mid-October to early November, the jacarandas, when parks, streets and campuses turn lavender and New Farm Park gets a purple carpet. According to the Museum of Brisbane, the first jacaranda in Australia was most likely planted in the Brisbane Botanic Gardens in 1864. Clean is harder to put a number on: we found no current, independent ranking of Australian cities for cleanliness, so this one rests on effort rather than trophies. The council says its street cleaners sweep roads, footpaths and parks every day, it lends free litter clean-up kits, and its pages point to container refund points for bottles and cans.",
+    "pt": "A beleza de Brisbane é fácil de apontar: um rio dando voltas pelo centro, morros de mata nativa no horizonte e, de meados de outubro ao começo de novembro, os jacarandás, quando parques, ruas e campi ficam cor de lavanda e o New Farm Park ganha um tapete roxo. Segundo o Museum of Brisbane, o primeiro jacarandá da Austrália provavelmente foi plantado no jardim botânico de Brisbane em 1864. Já limpeza é mais difícil de medir: não encontramos nenhum ranking atual e independente de limpeza das cidades australianas, então aqui o mérito é de esforço, não de troféu. A prefeitura diz que suas equipes varrem ruas, calçadas e parques todos os dias, empresta de graça kits para mutirões de limpeza e indica nas suas páginas os pontos de devolução de garrafas e latas com reembolso."
+   },
+   "image": "File:Jacaranda mimosifolia in full bloom, Chelmer, Queensland, October 2020, 02.jpg",
+   "sources": [
+    {
+     "t": "Where to find the jacarandas in Brisbane — Visit Brisbane",
+     "u": "https://visit.brisbane.qld.au/inspiration/where-to-find-the-jacarandas-in-brisbane"
+    },
+    {
+     "t": "MoB Sunday Stories: Brisbane's first jacaranda — Museum of Brisbane",
+     "u": "https://museumofbrisbane.com.au/mob-sunday-stories-brisbanes-first-jacaranda"
+    },
+    {
+     "t": "Reducing litter in Brisbane — Brisbane City Council",
+     "u": "https://www.brisbane.qld.gov.au/bins-waste-and-recycling/waste-education-programs-and-resources/reducing-litter-in-brisbane"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Work–life balance, written into law",
+    "pt": "Equilíbrio entre trabalho e vida, escrito na lei"
+   },
+   "text": {
+    "en": "This one is national rather than a Brisbane perk, but you feel it here. Australia's National Employment Standards set a maximum of 38 ordinary hours a week plus reasonable additional hours, four weeks of paid annual leave for full-time and part-time employees, and ten days of paid personal and carer's leave a year for full-timers. Employees also have a right to disconnect, in force since 26 August 2024 at larger employers and since 26 August 2025 at small businesses: they can refuse to monitor or answer work contact out of hours, unless refusing is unreasonable. On OECD figures, Australians worked an average of 1,633 hours per worker in 2025, about 100 fewer than the OECD average of 1,736, an average that includes part-timers. These are minimums, not promises, and plenty of people work longer, but the after-work swim at least has the law on its side.",
+    "pt": "Esse aqui vale para o país todo, não é exclusividade de Brisbane, mas se sente bem por aqui. As normas nacionais de emprego da Austrália, as National Employment Standards, fixam no máximo 38 horas normais por semana, mais horas extras razoáveis, quatro semanas de férias pagas para quem trabalha em tempo integral ou parcial e dez dias por ano de licença paga por doença ou para cuidar de familiar para quem é de tempo integral. Os empregados também têm o direito de se desconectar, em vigor desde 26 de agosto de 2024 nas empresas maiores e desde 26 de agosto de 2025 nas pequenas: podem se recusar a acompanhar ou responder mensagens de trabalho fora do expediente, a menos que a recusa não seja razoável. Pelos números da OCDE, os australianos trabalharam em média 1.633 horas por trabalhador em 2025, umas 100 a menos que a média da OCDE, de 1.736, numa conta que inclui quem trabalha meio período. São mínimos, não promessas, e muita gente trabalha mais, mas o mergulho depois do expediente pelo menos tem a lei do lado dele."
+   },
+   "image": "File:Runners Kangaroo Point cliff stairs Kangaroo Point P1410404.jpg",
+   "sources": [
+    {
+     "t": "National Employment Standards — Fair Work Ombudsman",
+     "u": "https://www.fairwork.gov.au/employment-conditions/national-employment-standards"
+    },
+    {
+     "t": "Right to disconnect — Fair Work Ombudsman",
+     "u": "https://www.fairwork.gov.au/employment-conditions/right-to-disconnect"
+    },
+    {
+     "t": "List of countries by average annual labor hours — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/List_of_countries_by_average_annual_labor_hours"
+    },
+    {
+     "t": "Average annual hours actually worked per worker — Statistics of the World",
+     "u": "https://statisticsoftheworld.com/series/OECD.HOURS.ACTUAL.A"
+    },
+    {
+     "t": "Work — Brisbanised",
+     "u": "https://brisbanised.com/work.html"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "A city on the road to 2032",
+    "pt": "Uma cidade a caminho de 2032"
+   },
+   "text": {
+    "en": "The International Olympic Committee awarded the 2032 Games to Brisbane on 21 July 2021: the Olympics are set for 23 July to 8 August 2032 and the Paralympics for 24 August to 5 September. The building is already changing daily life. The Brisbane Metro's two electric lines opened in 2025, and Cross River Rail, a 10.2 km line with 5.9 km of twin tunnels under the river and the CBD, is expected to open in 2029. Until then, expect construction, weekend rail closures and plenty of debate: the venue plan has already been redrawn more than once, with a new stadium for Victoria Park announced in March 2025. Few cities get to watch themselves change this fast.",
+    "pt": "O Comitê Olímpico Internacional escolheu Brisbane para os Jogos de 2032 em 21 de julho de 2021: a Olimpíada está marcada de 23 de julho a 8 de agosto de 2032 e a Paralimpíada de 24 de agosto a 5 de setembro. As obras já estão mudando o dia a dia. As duas linhas elétricas do Brisbane Metro começaram a rodar em 2025, e o Cross River Rail, uma linha de 10,2 km com 5,9 km de túneis duplos sob o rio e o centro, deve abrir em 2029. Até lá, conte com canteiros de obra, trens parados em alguns fins de semana e muita discussão: o plano das arenas já foi redesenhado mais de uma vez, com um estádio novo no Victoria Park anunciado em março de 2025. Poucas cidades têm a chance de se ver mudando tão rápido."
+   },
+   "sources": [
+    {
+     "t": "IOC elects Brisbane 2032 as Olympic and Paralympic host — International Olympic Committee",
+     "u": "https://olympics.com/ioc/news/ioc-elects-brisbane-2032-as-olympic-and-paralympic-host"
+    },
+    {
+     "t": "2032 Summer Olympics — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/2032_Summer_Olympics"
+    },
+    {
+     "t": "Brisbane 2032 Olympic Games venue list — ABC News",
+     "u": "https://www.abc.net.au/news/2025-03-25/brisbane-2032-olympic-games-venue-list/105090254"
+    },
+    {
+     "t": "Cross River Rail — Cross River Rail Delivery Authority",
+     "u": "https://crossriverrail.qld.gov.au/"
+    },
+    {
+     "t": "Cross River Rail — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Cross_River_Rail"
+    },
+    {
+     "t": "Brisbane Metro — Brisbane City Council",
+     "u": "https://metro.brisbane.qld.gov.au/"
+    }
+   ]
+  }
+ ],
+ "outro": {
+  "en": "That's sixteen, and we could have kept going: the bin chickens alone could fill a post. No city is perfect, of course. Humid summers, storms, rents and traffic are all real, and the companion post, <a href=\"not-so-great-things-about-living-in-brisbane.html\">The not-so-great things about living in Brisbane</a>, looks at that side with the same honesty and, we hope, the same good humour. Already Brisbanised? Then you probably skipped straight to the coffee.",
+  "pt": "São dezesseis, e dava para continuar: só os íbis da lixeira renderiam um post inteiro. Claro que nenhuma cidade é perfeita. Verão abafado, temporais, aluguel e trânsito existem, e o post irmão, <a href=\"not-so-great-things-about-living-in-brisbane.html\">As partes não tão boas de morar em Brisbane</a>, olha para esse lado com a mesma sinceridade e, esperamos, o mesmo bom humor. Já está Brisbanised? Então você provavelmente pulou direto para a parte do café."
+ },
+ "cta": {
+  "route": "live",
+  "label": {
+   "en": "Explore Living in Brisbane",
+   "pt": "Veja o guia Morar em Brisbane"
+  }
+ },
+ "sources": [
+  {
+   "t": "Better Brisbane Index — Brisbane City Council",
+   "u": "https://www.brisbane.qld.gov.au/about-council/news-and-community-updates/better-brisbane-index"
+  },
+  {
+   "t": "50 cent fares — Translink",
+   "u": "https://translink.com.au/tickets-and-fares/50-cent-fares"
+  },
+  {
+   "t": "Climate statistics for Brisbane (040913) — Bureau of Meteorology",
+   "u": "https://www.bom.gov.au/climate/averages/tables/cw_040913.shtml"
+  },
+  {
+   "t": "Greater Brisbane, 2021 Census All persons QuickStats — Australian Bureau of Statistics",
+   "u": "https://www.abs.gov.au/census/find-census-data/quickstats/2021/3GBRI"
+  }
+ ]
+}

@@ -1,0 +1,166 @@
+{
+ "slug": "transport-of-brisbane",
+ "order": 16,
+ "date": "2026-11-30",
+ "title": {
+  "en": "Five ways to get around Brisbane",
+  "pt": "Cinco jeitos de circular por Brisbane"
+ },
+ "dek": {
+  "en": "River ferries, electric Metro buses, trains to the coasts, the Airtrain and riverside paths: most of it for a flat 50 cents. Yes, really.",
+  "pt": "Barcos no rio, ônibus elétricos do Metro, trens até o litoral, o Airtrain e caminhos à beira-rio: quase tudo por uma tarifa única de 50 centavos. Sim, é sério."
+ },
+ "image": "File:Bulimba Reach at night with CityCat Brisbane River IMGP9843.jpg",
+ "intro": {
+  "en": "Getting around Brisbane got simpler and cheaper in the last two years, which is the kind of news nobody complains about. As of November 2026, any single trip on a Translink train, bus, ferry or Metro in South East Queensland costs 50 cents, whatever the distance, and you can pay by tapping a bank card or phone on board.\n\nHere are the five ways of moving that newcomers and visitors use most, with the details that matter. The full transport guide covers tickets, tolls, taxis and the rest.",
+  "pt": "Circular por Brisbane ficou mais simples e mais barato nos últimos dois anos, e esse é o tipo de notícia de que ninguém reclama. Em novembro de 2026, qualquer viagem de trem, ônibus, barco ou Metro da Translink no sudeste de Queensland custa 50 centavos, seja qual for a distância, e dá para pagar encostando o cartão do banco ou o celular no validador.\n\nAqui estão os cinco meios de transporte que recém-chegados e visitantes mais usam, com os detalhes que importam. O guia completo de transporte cobre bilhetes, pedágios, táxis e o resto."
+ },
+ "items": [
+  {
+   "title": {
+    "en": "CityCat ferries",
+    "pt": "Barcos CityCat"
+   },
+   "text": {
+    "en": "The CityCat catamarans are transport and sightseeing at once: a commute with a view. The all-stops F1 route runs along the river between UQ St Lucia and Northshore Hamilton, calling at South Bank, the CBD, Howard Smith Wharves, New Farm Park and Bulimba, and the boats introduced from 2019 have an open upper deck. Bikes ride free, and smaller KittyCats handle the short cross-river hops for the same 50-cent fare.",
+    "pt": "Os catamarãs CityCat são transporte e passeio ao mesmo tempo: um deslocamento com vista. A linha F1, que para em todos os terminais, percorre o rio entre UQ St Lucia e Northshore Hamilton, passando por South Bank, o centro, Howard Smith Wharves, New Farm Park e Bulimba, e os barcos lançados a partir de 2019 têm um deque superior aberto. Bicicletas viajam de graça, e os KittyCats, menores, fazem as travessias curtas de uma margem à outra pela mesma tarifa de 50 centavos."
+   },
+   "image": "File:CityCat Spirit of Brisbane Town Reach Brisbane River Brisbane P1380600.jpg",
+   "sources": [
+    {
+     "t": "CityCat and ferry services — Brisbane City Council",
+     "u": "https://www.brisbane.qld.gov.au/traffic-and-transport/public-transport/citycat-and-ferry-services"
+    },
+    {
+     "t": "RiverCity Ferries — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/RiverCity_Ferries"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Brisbane Metro",
+    "pt": "Brisbane Metro"
+   },
+   "text": {
+    "en": "The newest layer is a fleet of fully electric, 24.5-metre bi-articulated buses running on the busways. Line M2 links the Royal Brisbane hospital with UQ Lakes through King George Square and the Cultural Centre, and M1 runs from Roma Street to Eight Mile Plains, both since 2025. Services come every 5 minutes on weekday daytimes and run around the clock from Friday evening to Sunday evening.",
+    "pt": "A camada mais nova é uma frota de ônibus biarticulados de 24,5 metros, totalmente elétricos, que rodam nos corredores exclusivos. A linha M2 liga o hospital Royal Brisbane a UQ Lakes passando pela King George Square e pelo Cultural Centre, e a M1 vai de Roma Street a Eight Mile Plains, ambas desde 2025. Nos dias úteis passa um a cada 5 minutos durante o dia, e de sexta à noite a domingo à noite o serviço funciona sem parar."
+   },
+   "image": "File:Brisbane Metro bus June 2023 L1020197.jpg",
+   "sources": [
+    {
+     "t": "Brisbane Metro — Brisbane City Council",
+     "u": "https://metro.brisbane.qld.gov.au/"
+    },
+    {
+     "t": "Brisbane Metro — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Brisbane_Metro"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Trains",
+    "pt": "Trens"
+   },
+   "text": {
+    "en": "Queensland Rail's city network has 12 lines and 154 stations, reaching the Gold Coast, the Sunshine Coast, Ipswich, Springfield, the Redcliffe Peninsula and the bayside. Every line stops at Roma Street, Central, Fortitude Valley and Bowen Hills, and since 10 August 2026 the lines carry numbers on maps and signs, such as T4 for Cleveland. Cross River Rail, a new tunnel under the river and the CBD, is expected to carry its first passengers in 2029.",
+    "pt": "A rede urbana da Queensland Rail tem 12 linhas e 154 estações e chega à Gold Coast, à Sunshine Coast, a Ipswich, a Springfield, à península de Redcliffe e ao litoral da baía. Todas as linhas param em Roma Street, Central, Fortitude Valley e Bowen Hills, e desde 10 de agosto de 2026 as linhas têm números nos mapas e placas, como T4 para Cleveland. O Cross River Rail, um novo túnel sob o rio e o centro, deve levar os primeiros passageiros em 2029."
+   },
+   "image": "File:Queensland Rail Electric Multiple Unit EMU-56 Shorncliffe train departs Platform 6 Central Rail Station Brisbane IMGP4747.jpg",
+   "sources": [
+    {
+     "t": "Railways in South East Queensland — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Railways_in_South_East_Queensland"
+    },
+    {
+     "t": "Cross River Rail — Cross River Rail Delivery Authority",
+     "u": "https://crossriverrail.qld.gov.au/"
+    },
+    {
+     "t": "50 cent fares — Translink",
+     "u": "https://translink.com.au/tickets-and-fares/50-cent-fares"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Airtrain",
+    "pt": "Airtrain"
+   },
+   "text": {
+    "en": "The fastest way from the airport takes about 20 to 22 minutes from the Domestic terminal to Central, with trains every 15 minutes in weekday peaks and every 30 minutes otherwise. It is the one fare that is not 50 cents: as of 27 April 2026 an adult one-way trip to the city stations costs $23.30, with a discount online. Children aged 14 and under ride free between the airport and the city with a paying adult on a paper or eTicket.",
+    "pt": "O caminho mais rápido a partir do aeroporto leva cerca de 20 a 22 minutos do terminal doméstico até Central, com trens a cada 15 minutos nos horários de pico dos dias úteis e a cada 30 minutos no resto do tempo. É a única tarifa que não custa 50 centavos: desde 27 de abril de 2026, a passagem só de ida de adulto até as estações do centro custa 23,30 dólares, com desconto na compra online. Crianças de até 14 anos viajam de graça entre o aeroporto e o centro acompanhadas de um adulto pagante com bilhete de papel ou eTicket."
+   },
+   "image": "File:Brisbane Airtrain 01.jpg",
+   "sources": [
+    {
+     "t": "Airport services — Translink",
+     "u": "https://translink.com.au/travel-with-us/airport-services"
+    },
+    {
+     "t": "Brisbane Airport line — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Brisbane_Airport_line"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Bikes, e-scooters and the Riverwalk",
+    "pt": "Bicicletas, patinetes e a Riverwalk"
+   },
+   "text": {
+    "en": "Along the river, Brisbane is flat and made for riding: the Bicentennial Bikeway runs 4.8 km off-road from Toowong to the CBD, and the New Farm Riverwalk, rebuilt after the 2011 flood, carries walkers and cyclists over the water towards Howard Smith Wharves. Shared e-bikes and e-scooters from licensed operators are everywhere. Helmets are compulsory, and from 31 August 2026 e-scooter riders must be at least 16 and hold at least a learner licence.",
+    "pt": "À beira do rio, Brisbane é plana e feita para pedalar: a Bicentennial Bikeway corre 4,8 km separada do trânsito, de Toowong até o centro, e a New Farm Riverwalk, refeita depois da enchente de 2011, leva pedestres e ciclistas por cima da água em direção a Howard Smith Wharves. Bicicletas e patinetes elétricos compartilhados, de operadoras licenciadas, estão por toda parte. O capacete é obrigatório, e desde 31 de agosto de 2026 quem pilota patinete precisa ter pelo menos 16 anos e no mínimo uma licença de aprendiz."
+   },
+   "image": "File:Bicentennial Bikeway viewing area Bicentennial Bikeway Brisbane P1350012.jpg",
+   "sources": [
+    {
+     "t": "Personal mobility devices — Queensland Government",
+     "u": "https://www.qld.gov.au/transport/safety/rules/wheeled-devices/personal-mobility-devices"
+    },
+    {
+     "t": "Transport in Brisbane — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Transport_in_Brisbane"
+    },
+    {
+     "t": "New Farm, Queensland — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/New_Farm,_Queensland"
+    }
+   ]
+  }
+ ],
+ "outro": {
+  "en": "One golden tip ties it all together: tap on and off with the same card or phone, and a journey with transfers still counts as a single 50-cent trip. For planning, the free Translink app has replaced the old MyTranslink app. Now off you go.",
+  "pt": "Uma dica de ouro vale para tudo: encoste o mesmo cartão ou celular ao entrar e ao sair, e uma viagem com baldeações continua contando como um único trajeto de 50 centavos. Para planejar, o aplicativo gratuito Translink substituiu o antigo MyTranslink. Agora é só sair explorando."
+ },
+ "cta": {
+  "route": "transport",
+  "label": {
+   "en": "Read the full transport guide",
+   "pt": "Leia o guia completo de transporte"
+  }
+ },
+ "sources": [
+  {
+   "t": "50 cent fares — Translink",
+   "u": "https://translink.com.au/tickets-and-fares/50-cent-fares"
+  },
+  {
+   "t": "Contactless payments — Translink",
+   "u": "https://translink.com.au/tickets-and-fares/contactless-payments"
+  },
+  {
+   "t": "Airport services — Translink",
+   "u": "https://translink.com.au/travel-with-us/airport-services"
+  },
+  {
+   "t": "Brisbane Metro — Brisbane City Council",
+   "u": "https://metro.brisbane.qld.gov.au/"
+  },
+  {
+   "t": "Transport in Brisbane — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Transport_in_Brisbane"
+  }
+ ]
+}

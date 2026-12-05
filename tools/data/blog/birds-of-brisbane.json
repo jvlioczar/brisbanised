@@ -1,0 +1,243 @@
+{
+ "slug": "birds-of-brisbane",
+ "order": 4,
+ "date": "2026-11-30",
+ "title": {
+  "en": "Birds of Brisbane",
+  "pt": "Aves de Brisbane"
+ },
+ "dek": {
+  "en": "Ten feathered neighbours you will see, hear and, come spring, maybe duck, from the laughing kookaburra to the bird the locals call the bin chicken.",
+  "pt": "Dez vizinhos de penas que você vai ver, ouvir e, na primavera, talvez precise driblar: do cucaburra-risonho à ave que os moradores chamam de galinha da lixeira."
+ },
+ "image": "File:Trichoglossus moluccanus, Brisbane, Queensland, Australia.jpg",
+ "intro": {
+  "en": "Who needs an alarm clock? Brisbane is a loud city before breakfast: magpies carol, lorikeets screech, kookaburras laugh, and after dark the curlews take the night shift. The best part is that you do not need binoculars or a trip to the bush: most of these birds live in parks, streets and backyards across the city.\n\nHere are ten you are almost certain to meet, with a little about what they are up to. All are native and protected, and the council's advice applies to every one of them: enjoy the show, but do not feed the performers.",
+  "pt": "Quem precisa de despertador? Brisbane é uma cidade barulhenta antes do café da manhã: as pegas cantam, os lóris gritam, os cucaburras gargalham e, depois que escurece, os alcaravões assumem o plantão. E o melhor: não precisa de binóculo nem de ir para a mata, porque a maioria dessas aves vive em parques, ruas e quintais por toda a cidade.\n\nAqui estão dez que você quase certamente vai encontrar, com um pouco do que cada uma anda aprontando. Todas são nativas e protegidas por lei, e a recomendação da prefeitura vale para todas: curta o espetáculo, mas não dê comida ao elenco."
+ },
+ "items": [
+  {
+   "title": {
+    "en": "Australian magpie: the singer with a spring temper",
+    "pt": "Pega-australiana: a cantora de pavio curto na primavera"
+   },
+   "text": {
+    "en": "For most of the year the magpie is Brisbane's favourite songbird, a black-and-white bird whose warbling carol often comes as a duet or a family chorus. Then spring arrives, chicks hatch in the tall trees, and some males start swooping anyone who walks or cycles too close. The state government's advice is simple: take another route if you can, wear a broad-brimmed hat and sunglasses, walk your bike through, and never fight back. It only lasts while the young are in the nest.",
+    "pt": "Durante boa parte do ano, a pega é a ave canora preferida de Brisbane, preta e branca, com um canto gorjeado que muitas vezes vem em dueto ou em coro familiar. Aí chega a primavera, os filhotes nascem no alto das árvores, e alguns machos começam a dar rasantes em quem passa a pé ou de bicicleta perto demais. A orientação do governo estadual é simples: mude de caminho se puder, use chapéu de aba larga e óculos escuros, desça da bicicleta e nunca revide. Tudo passa quando os filhotes deixam o ninho."
+   },
+   "image": "File:Magpie looking at me.jpg",
+   "sources": [
+    {
+     "t": "Australian Magpie — BirdLife Australia",
+     "u": "https://birdlife.org.au/bird-profiles/australian-magpie/"
+    },
+    {
+     "t": "Stay safe from swooping magpies — Queensland Government",
+     "u": "https://www.qld.gov.au/environment/plants-animals/animals/living-with/magpies/swooping"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Australian white ibis: the famous bin chicken",
+    "pt": "Íbis-branco: a famosa galinha da lixeira"
+   },
+   "text": {
+    "en": "Nobody in Brisbane needs this bird pointed out. The white ibis, with their bare black head and long curved bill, has swapped wetland mud for park bins and café scraps, earning the nickname \"bin chicken\". The council fits ibis-proof bins and asks people not to feed them, and BirdLife Australia points out the irony: city flocks are thriving while numbers in the birds' natural inland wetlands decline.",
+    "pt": "Ninguém em Brisbane precisa que alguém aponte essa ave. O íbis-branco, de cabeça preta e pelada e bico longo e curvo, trocou a lama das áreas alagadas pelas lixeiras dos parques e pelas sobras dos cafés, e ganhou o apelido de \"bin chicken\", a galinha da lixeira. A prefeitura instala lixeiras à prova de íbis e pede que ninguém os alimente, e a BirdLife Australia aponta a ironia: os bandos urbanos prosperam enquanto a população nas áreas alagadas do interior, seu habitat natural, diminui."
+   },
+   "image": "File:Australian white ibis Pig and Whistle bar King George Square Brisbane P1110449.jpg",
+   "sources": [
+    {
+     "t": "Australian White Ibis — BirdLife Australia",
+     "u": "https://birdlife.org.au/bird-profiles/australian-white-ibis/"
+    },
+    {
+     "t": "Living with wildlife — Brisbane City Council",
+     "u": "https://www.brisbane.qld.gov.au/environment-and-water/wildlife-and-conservation/living-with-wildlife"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Laughing kookaburra: the bush alarm clock",
+    "pt": "Cucaburra-risonho: o despertador da mata"
+   },
+   "text": {
+    "en": "That rolling, rising cackle is the sound of Australia for many visitors, and in Brisbane you can hear it from bushland and suburban streets alike. Kookaburras are big kingfishers, about 42 cm long, and the laugh is usually a family chorus marking territory. Watch one sitting still on a branch, looking innocent, and you may see them suddenly drop onto a lizard, an insect or even a small snake.",
+    "pt": "Aquela gargalhada ondulante e crescente é, para muitos visitantes, o som da Austrália, e em Brisbane dá para ouvi-la tanto na mata quanto nas ruas dos bairros. Os cucaburras são martins-pescadores grandes, com uns 42 cm, e a risada costuma ser um coro da família marcando território. Observe um deles parado num galho, com cara de santo, e talvez você o veja mergulhar de repente sobre um lagarto, um inseto ou até uma pequena cobra."
+   },
+   "image": "File:Dacelo novaeguineae. Laughing Kookaburra (15618805850).jpg",
+   "sources": [
+    {
+     "t": "Laughing Kookaburra — BirdLife Australia",
+     "u": "https://birdlife.org.au/bird-profiles/laughing-kookaburra/"
+    },
+    {
+     "t": "Feeding wildlife — Queensland Government",
+     "u": "https://www.qld.gov.au/environment/plants-animals/animals/living-with/feeding-wildlife"
+    },
+    {
+     "t": "Laughing kookaburra — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Laughing_kookaburra"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Rainbow lorikeet: a flying paintbox",
+    "pt": "Lóris-arco-íris: uma caixa de lápis de cor voadora"
+   },
+   "text": {
+    "en": "Blue head, green back, orange chest, red beak, all moving at high speed and high volume. Subtle they are not. Rainbow lorikeets live on nectar and pollen, so wherever a grevillea, callistemon or flowering gum is in bloom, a squabbling crowd soon follows. Stay out at dusk and you may see hundreds pouring into a single roost tree.",
+    "pt": "Cabeça azul, costas verdes, peito laranja e bico vermelho, tudo em alta velocidade e volume máximo. Discrição não é o forte deles. Os lóris-arco-íris vivem de néctar e pólen, então onde houver uma grevílea, um calistemo ou um eucalipto florido logo aparece uma turma briguenta. Fique na rua ao entardecer e talvez veja centenas deles chegando a uma mesma árvore-dormitório."
+   },
+   "image": "File:Trichoglossus moluccanus with open wings, Brisbane.jpg",
+   "sources": [
+    {
+     "t": "Rainbow Lorikeet — BirdLife Australia",
+     "u": "https://birdlife.org.au/bird-profiles/rainbow-lorikeet/"
+    },
+    {
+     "t": "Feeding wildlife — Queensland Government",
+     "u": "https://www.qld.gov.au/environment/plants-animals/animals/living-with/feeding-wildlife"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Australian brush-turkey: the garden engineer",
+    "pt": "Peru-do-mato: o engenheiro do jardim"
+   },
+   "text": {
+    "en": "If a pile of mulch the size of a small car appears in your backyard, congratulations: a male brush-turkey has moved in. He builds a mound 2 to 4 metres across and keeps it at about 33 °C, checking the temperature with heat sensors in his bill, and females lay up to 24 eggs inside. The chicks dig themselves out after about 50 days and are on their own from the first minute. Birds and mounds are protected, so the state's advice is to guard your plants, not chase the turkey.",
+    "pt": "Se aparecer no seu quintal um monte de folhas do tamanho de um carro pequeno, parabéns: um peru-do-mato macho acaba de se mudar para lá. Ele constrói um monte de 2 a 4 metros de largura e o mantém por volta de 33 °C, medindo a temperatura com sensores de calor no bico, e as fêmeas põem até 24 ovos lá dentro. Depois de uns 50 dias os filhotes cavam a saída sozinhos e se viram por conta própria desde o primeiro minuto. Aves e montes são protegidos, então a orientação do estado é proteger as plantas, não espantar o peru."
+   },
+   "image": "File:Alectura lathami -Brisbane, Queensland, Australia -nest-8.jpg",
+   "sources": [
+    {
+     "t": "Brush turkeys — Queensland Government",
+     "u": "https://www.qld.gov.au/environment/plants-animals/animals/living-with/brush-turkeys"
+    },
+    {
+     "t": "Living with wildlife — Brisbane City Council",
+     "u": "https://www.brisbane.qld.gov.au/environment-and-water/wildlife-and-conservation/living-with-wildlife"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Bush stone-curlew: the night wailer",
+    "pt": "Alcaravão-australiano: o lamento da noite"
+   },
+   "text": {
+    "en": "Many newcomers hear a bush stone-curlew long before they see one, and assume something terrible is happening outside. The eerie, wailing \"weer-lo\", often given by several birds together, is just their contact call. By day these tall, yellow-eyed ground birds stand frozen in the shade, trusting their streaky plumage to hide them.",
+    "pt": "Muita gente recém-chegada ouve um alcaravão bem antes de vê-lo e acha que algo terrível está acontecendo lá fora. O lamento arrepiante, \"uír-lô\", muitas vezes emitido por várias aves juntas, é só o chamado de contato delas. De dia, essas aves terrestres altas e de olhos amarelos ficam paradas na sombra, confiando na plumagem riscada para se esconder."
+   },
+   "image": "File:Bush stone curlew Brisbane City Botanic Gardens Gardens Point Brisbane P1180591.jpg",
+   "sources": [
+    {
+     "t": "Bush Stone-curlew — BirdLife Australia",
+     "u": "https://birdlife.org.au/bird-profiles/bush-stone-curlew/"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Pied butcherbird: the finest voice in town",
+    "pt": "Pássaro-açougueiro-malhado: a voz mais bonita da cidade"
+   },
+   "text": {
+    "en": "Their name sounds grim, but the pied butcherbird is one of Brisbane's great musicians. BirdLife Australia describes their slow, fluting song as among the finest in the world, sometimes heard well into a moonlit night and often mixed with imitations of other birds. Look for a black hood, a white collar and a hooked bill on a power line or fence post.",
+    "pt": "O nome assusta, mas o pássaro-açougueiro-malhado é um dos grandes músicos de Brisbane. A BirdLife Australia descreve seu canto lento e aflautado como um dos mais bonitos do mundo, às vezes ouvido noite adentro sob a lua e muitas vezes misturado a imitações de outras aves. Procure um capuz preto, um colar branco e um bico em gancho num fio de luz ou num mourão de cerca."
+   },
+   "image": "File:Pied Butcherbird Male.JPG",
+   "sources": [
+    {
+     "t": "Pied Butcherbird — BirdLife Australia",
+     "u": "https://birdlife.org.au/bird-profiles/pied-butcherbird/"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Sulphur-crested cockatoo: loud and proud",
+    "pt": "Cacatua-de-crista-amarela: barulhenta e orgulhosa"
+   },
+   "text": {
+    "en": "A big white parrot with a pale-yellow crest they flare when excited, and a screech that can be deafening at close range. Cockatoos move in flocks, often feeding on the ground while a few birds stand guard in the trees. They stay in the same area all year, so the flock in your local park is probably the same one every day: same faces, same racket.",
+    "pt": "Um papagaio grande e branco, com uma crista amarelo-clara que se abre quando ele fica agitado, e um grito que de perto chega a ser ensurdecedor. As cacatuas andam em bandos, muitas vezes comendo no chão enquanto algumas aves montam guarda nas árvores. Elas ficam na mesma região o ano inteiro, então o bando do parque do seu bairro provavelmente é sempre o mesmo: mesmas caras, mesma gritaria."
+   },
+   "image": "File:Sulphur-crested Cockatoo .Cacatua galerita. - Flickr - gailhampshire.jpg",
+   "sources": [
+    {
+     "t": "Sulphur-crested Cockatoo — BirdLife Australia",
+     "u": "https://birdlife.org.au/bird-profiles/sulphur-crested-cockatoo/"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Eastern koel: the summer night caller",
+    "pt": "Cuco-koel: o chamado das noites de verão"
+   },
+   "text": {
+    "en": "Each spring, usually around September, koels fly in from New Guinea and Indonesia, and BirdLife Australia says they are common in suburban Brisbane through the warm months. You will hear the male long before you spot him: a loud, rising \"koo-el\", repeated over and over, sometimes well into the night. Koels are cuckoos and leave the work of raising their chicks to other birds. Cheeky.",
+    "pt": "Toda primavera, geralmente por volta de setembro, os koels chegam voando da Nova Guiné e da Indonésia, e a BirdLife Australia diz que eles são comuns nos bairros de Brisbane durante os meses quentes. Você vai ouvir o macho muito antes de vê-lo: um \"cu-él\" alto e ascendente, repetido sem parar, às vezes noite adentro. O koel é um cuco e deixa o trabalho de criar os filhotes para outras aves. Esperto, não?"
+   },
+   "image": "File:Common koel female in Ficus benjamina Heinrich Gerns Park Wavell Heights P1390149a.jpg",
+   "sources": [
+    {
+     "t": "Eastern Koel — BirdLife Australia",
+     "u": "https://birdlife.org.au/bird-profiles/eastern-koel/"
+    },
+    {
+     "t": "Pacific koel — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Pacific_koel"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Australian pelican: the bay's big glider",
+    "pt": "Pelicano-australiano: o grande planador da baía"
+   },
+   "text": {
+    "en": "Along the Moreton Bay foreshore, look up for pelicans gliding in formation on wings up to 2.5 metres across. The bill is 40 to 50 cm long, and BirdLife Australia says its pouch can hold 13 litres of water, though it is really a fishing net. On the ground they rest on sandbanks and jetties, unhurried and enormous.",
+    "pt": "Na orla da Moreton Bay, olhe para cima: pelicanos planam em formação com asas de até 2,5 metros de envergadura. O bico mede de 40 a 50 cm, e a BirdLife Australia diz que a bolsa comporta 13 litros de água, embora na prática seja uma rede de pesca. Em terra, descansam em bancos de areia e trapiches, enormes e sem pressa."
+   },
+   "image": "File:Australian pelican Port of Brisbane Visitor Centre Lagoon Fisherman Island P1080756.jpg",
+   "sources": [
+    {
+     "t": "Australian Pelican — BirdLife Australia",
+     "u": "https://birdlife.org.au/bird-profiles/australian-pelican/"
+    }
+   ]
+  }
+ ],
+ "outro": {
+  "en": "Spring is the busiest season, with nests, chicks and the occasional swoop, so it is also the best time to watch from a respectful distance (and, near a magpie, from under a good hat). The wildlife page has more birds, plus the possums, dragons, dugongs and whales that share the city.",
+  "pt": "A primavera é a estação mais agitada, com ninhos, filhotes e um rasante de vez em quando, e por isso também é a melhor época para observar a uma distância respeitosa (e, perto de uma pega, de chapéu bem enterrado na cabeça). A página de vida selvagem traz mais aves, além dos gambás-australianos, dragões-d'água, dugongos e baleias que dividem a cidade com a gente."
+ },
+ "cta": {
+  "route": "wildlife",
+  "label": {
+   "en": "Meet all of Brisbane's wildlife",
+   "pt": "Conheça toda a vida selvagem de Brisbane"
+  }
+ },
+ "sources": [
+  {
+   "t": "Bird profiles — BirdLife Australia",
+   "u": "https://birdlife.org.au/bird-profiles/"
+  },
+  {
+   "t": "Living with wildlife — Brisbane City Council",
+   "u": "https://www.brisbane.qld.gov.au/environment-and-water/wildlife-and-conservation/living-with-wildlife"
+  },
+  {
+   "t": "Stay safe from swooping magpies — Queensland Government",
+   "u": "https://www.qld.gov.au/environment/plants-animals/animals/living-with/magpies/swooping"
+  }
+ ]
+}

@@ -1,0 +1,4375 @@
+{
+ "intro": {
+  "en": "Greater Brisbane, the way the Australian Bureau of Statistics draws it, is not one city but five: the City of Brisbane at the centre, Logan to the south, Ipswich to the south-west, Moreton Bay to the north and Redland to the south-east. Each has its own council and mayor. Together they held about 2.83 million people in June 2025.\n\nIn everyday speech, every one of these places is a <em>suburb</em>, from Fortitude Valley to Caboolture. Officially, though, a suburb belongs to one council, and that is what the table below shows. Use the filters to see only the City of Brisbane, only the islands or only the rural localities, or search for any name.",
+  "pt": "A Grande Brisbane, do jeito que o Australian Bureau of Statistics a desenha, não é uma cidade, são cinco: a City of Brisbane no centro, Logan ao sul, Ipswich a sudoeste, Moreton Bay ao norte e Redland a sudeste. Cada uma tem sua própria prefeitura e prefeito. Juntas, somavam cerca de 2,83 milhões de pessoas em junho de 2025.\n\nNo dia a dia, todos esses lugares são chamados de <em>suburbs</em>, de Fortitude Valley a Caboolture. Oficialmente, porém, cada bairro pertence a uma prefeitura, e é isso que a tabela abaixo mostra. Use os filtros para ver só a City of Brisbane, só as ilhas ou só as localidades rurais, ou busque qualquer nome."
+ },
+ "lgas": [
+  {
+   "key": "brisbane",
+   "name": {
+    "en": "City of Brisbane",
+    "pt": "City of Brisbane (cidade de Brisbane)"
+   },
+   "desc": {
+    "en": "The core of the metropolis and Australia's largest local government by population: one council, a Lord Mayor elected city-wide and 26 wards, created in 1925 when 20 local authorities merged.",
+    "pt": "O núcleo da metrópole e o maior governo local da Austrália em população: uma só prefeitura, um Lord Mayor eleito por toda a cidade e 26 distritos, criada em 1925 com a fusão de 20 autoridades locais."
+   },
+   "seat": "Brisbane City Hall",
+   "population_2021": 1242825,
+   "area_km2": 1342.7,
+   "website": "https://www.brisbane.qld.gov.au"
+  },
+  {
+   "key": "logan",
+   "name": {
+    "en": "City of Logan",
+    "pt": "City of Logan (cidade de Logan)"
+   },
+   "desc": {
+    "en": "South of Brisbane, between the city and the Gold Coast. A shire from 1978 and a city from 1981, it took in the Beenleigh area in 2008.",
+    "pt": "Ao sul de Brisbane, entre a capital e a Gold Coast. Condado desde 1978 e cidade desde 1981, incorporou a região de Beenleigh em 2008."
+   },
+   "seat": "Logan Central",
+   "population_2021": 345098,
+   "area_km2": 957,
+   "website": "https://www.logan.qld.gov.au"
+  },
+  {
+   "key": "ipswich",
+   "name": {
+    "en": "City of Ipswich",
+    "pt": "City of Ipswich (cidade de Ipswich)"
+   },
+   "desc": {
+    "en": "To the south-west, one of Queensland's oldest towns: a municipality from 1860 and a city from 1904, and in 2025 among the state's fastest-growing councils.",
+    "pt": "A sudoeste, uma das cidades mais antigas de Queensland: município desde 1860 e cidade desde 1904, e em 2025 entre as prefeituras que mais cresceram no estado."
+   },
+   "seat": "Ipswich",
+   "population_2021": 229208,
+   "area_km2": 1094,
+   "website": "https://www.ipswich.qld.gov.au"
+  },
+  {
+   "key": "moreton-bay",
+   "name": {
+    "en": "City of Moreton Bay",
+    "pt": "City of Moreton Bay (cidade de Moreton Bay)"
+   },
+   "desc": {
+    "en": "To the north, from the Redcliffe peninsula to the hinterland. Formed in 2008 from Caboolture, Pine Rivers and Redcliffe, it became the City of Moreton Bay in 2023.",
+    "pt": "Ao norte, da península de Redcliffe ao interior. Formada em 2008 com Caboolture, Pine Rivers e Redcliffe, passou a se chamar City of Moreton Bay em 2023."
+   },
+   "seat": "Strathpine, Caboolture, Redcliffe",
+   "population_2021": 476340,
+   "area_km2": 2042,
+   "website": "https://www.moretonbay.qld.gov.au"
+  },
+  {
+   "key": "redlands",
+   "name": {
+    "en": "Redland City",
+    "pt": "Redland City (cidade de Redland)"
+   },
+   "desc": {
+    "en": "To the south-east, on Moreton Bay, with Cleveland as its centre and the bay islands, including Minjerribah (North Stradbroke Island), inside its boundary.",
+    "pt": "A sudeste, na Moreton Bay, com Cleveland como centro e as ilhas da baía, incluindo Minjerribah (North Stradbroke Island), dentro dos seus limites."
+   },
+   "seat": "Cleveland",
+   "population_2021": 159222,
+   "area_km2": 537.2,
+   "website": "https://www.redland.qld.gov.au"
+  }
+ ],
+ "localities": [
+  {
+   "name": "Acacia Ridge",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4110",
+   "lat": -27.5858,
+   "lng": 153.0261,
+   "population_2021": 7486
+  },
+  {
+   "name": "Albany Creek",
+   "lga": "moreton-bay",
+   "kind": "suburb",
+   "postcode": "4035",
+   "lat": -27.3536,
+   "lng": 152.9683,
+   "population_2021": 16385
+  },
+  {
+   "name": "Albion",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4010",
+   "lat": -27.4336,
+   "lng": 153.0441,
+   "population_2021": 3446
+  },
+  {
+   "name": "Alderley",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4051",
+   "lat": -27.4266,
+   "lng": 152.9997,
+   "population_2021": 6748,
+   "photo": "Alderley Brickwork Tower (qld).jpg"
+  },
+  {
+   "name": "Alexandra Hills",
+   "lga": "redlands",
+   "kind": "rural",
+   "postcode": "4161",
+   "lat": -27.5333,
+   "lng": 153.2255,
+   "population_2021": 16472
+  },
+  {
+   "name": "Algester",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4115",
+   "lat": -27.6125,
+   "lng": 153.0336,
+   "population_2021": 9020
+  },
+  {
+   "name": "Amberley",
+   "lga": "ipswich",
+   "kind": "suburb",
+   "postcode": "4306",
+   "lat": -27.6302,
+   "lng": 152.6994,
+   "population_2021": 619
+  },
+  {
+   "name": "Amity",
+   "lga": "redlands",
+   "kind": "island",
+   "postcode": "4183",
+   "lat": -27.3952,
+   "lng": 153.4411,
+   "population_2021": 453,
+   "photo": "Amity Point at Sunset. North Stradbroke Island, Queensland, Australia.jpg"
+  },
+  {
+   "name": "Annerley",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4103",
+   "lat": -27.5122,
+   "lng": 153.033,
+   "population_2021": 11891
+  },
+  {
+   "name": "Anstead",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4070",
+   "lat": -27.5411,
+   "lng": 152.8622,
+   "population_2021": 1522
+  },
+  {
+   "name": "Arana Hills",
+   "lga": "moreton-bay",
+   "kind": "suburb",
+   "postcode": "4054",
+   "lat": -27.3933,
+   "lng": 152.9547,
+   "population_2021": 6971
+  },
+  {
+   "name": "Archerfield",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4108",
+   "lat": -27.5711,
+   "lng": 153.0077,
+   "population_2021": 533
+  },
+  {
+   "name": "Armstrong Creek",
+   "lga": "moreton-bay",
+   "kind": "rural",
+   "postcode": "4520",
+   "lat": -27.2177,
+   "lng": 152.793,
+   "population_2021": 328
+  },
+  {
+   "name": "Ascot",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4007",
+   "lat": -27.4297,
+   "lng": 153.0638,
+   "population_2021": 6531,
+   "photo": "Houses in Ascot, Queensland 11.JPG"
+  },
+  {
+   "name": "Ashgrove",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4060",
+   "lat": -27.4416,
+   "lng": 152.9833,
+   "population_2021": 13450
+  },
+  {
+   "name": "Ashwell",
+   "lga": "ipswich",
+   "kind": "rural",
+   "postcode": "4340",
+   "lat": -27.625,
+   "lng": 152.5558,
+   "population_2021": 97
+  },
+  {
+   "name": "Aspley",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4034",
+   "lat": -27.3636,
+   "lng": 153.0191,
+   "population_2021": 12871
+  },
+  {
+   "name": "Auchenflower",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4066",
+   "lat": -27.4733,
+   "lng": 152.9938,
+   "population_2021": 6053
+  },
+  {
+   "name": "Augustine Heights",
+   "lga": "ipswich",
+   "kind": "suburb",
+   "postcode": "4300",
+   "lat": -27.6605,
+   "lng": 152.883,
+   "population_2021": 6088
+  },
+  {
+   "name": "Bahrs Scrub",
+   "lga": "logan",
+   "kind": "rural",
+   "postcode": "4207",
+   "lat": -27.7377,
+   "lng": 153.1733,
+   "population_2021": 4508
+  },
+  {
+   "name": "Bald Hills",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4036",
+   "lat": -27.3083,
+   "lng": 153.0122,
+   "population_2021": 7000
+  },
+  {
+   "name": "Balmoral",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4171",
+   "lat": -27.4541,
+   "lng": 153.0663,
+   "population_2021": 4173
+  },
+  {
+   "name": "Banks Creek",
+   "lga": "brisbane",
+   "kind": "rural",
+   "postcode": "4306",
+   "lat": -27.4152,
+   "lng": 152.7177,
+   "population_2021": 11
+  },
+  {
+   "name": "Banksia Beach",
+   "lga": "moreton-bay",
+   "kind": "island",
+   "postcode": "4507",
+   "lat": -27.0416,
+   "lng": 153.1416,
+   "population_2021": 7180,
+   "no_photo": true
+  },
+  {
+   "name": "Bannockburn",
+   "lga": "logan",
+   "kind": "suburb",
+   "postcode": "4207",
+   "lat": -27.76,
+   "lng": 153.1922,
+   "population_2021": 960
+  },
+  {
+   "name": "Banyo",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4014",
+   "lat": -27.3788,
+   "lng": 153.0816,
+   "population_2021": 6105
+  },
+  {
+   "name": "Bardon",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4065",
+   "lat": -27.4583,
+   "lng": 152.9791,
+   "population_2021": 10153,
+   "inner": true
+  },
+  {
+   "name": "Barellan Point",
+   "lga": "ipswich",
+   "kind": "suburb",
+   "postcode": "4306",
+   "lat": -27.5713,
+   "lng": 152.8447,
+   "population_2021": 1173
+  },
+  {
+   "name": "Basin Pocket",
+   "lga": "ipswich",
+   "kind": "suburb",
+   "postcode": "4305",
+   "lat": -27.6013,
+   "lng": 152.7702,
+   "population_2021": 931
+  },
+  {
+   "name": "Beachmere",
+   "lga": "moreton-bay",
+   "kind": "rural",
+   "postcode": "4510",
+   "lat": -27.1294,
+   "lng": 153.0538,
+   "population_2021": 4782
+  },
+  {
+   "name": "Beenleigh",
+   "lga": "logan",
+   "kind": "town",
+   "postcode": "4207",
+   "lat": -27.7161,
+   "lng": 153.2022,
+   "population_2021": 8425
+  },
+  {
+   "name": "Belivah",
+   "lga": "logan",
+   "kind": "suburb",
+   "postcode": "4207",
+   "lat": -27.7586,
+   "lng": 153.175,
+   "population_2021": 515,
+   "photo": "View from Brosnahan Street in Belivah, Queensland.jpg"
+  },
+  {
+   "name": "Bellara",
+   "lga": "moreton-bay",
+   "kind": "island",
+   "postcode": "4507",
+   "lat": -27.0594,
+   "lng": 153.1483,
+   "population_2021": 3278,
+   "photo": "Dusk panorama from Bellara, Bribie Island, looking over Pumicestone Passage showing the Glasshouse Mountains in the distant right. Peter Neaum. - panoramio.jpg"
+  },
+  {
+   "name": "Bellbird Park",
+   "lga": "ipswich",
+   "kind": "suburb",
+   "postcode": "4300",
+   "lat": -27.6369,
+   "lng": 152.888,
+   "population_2021": 9191
+  },
+  {
+   "name": "Bellbowrie",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4070",
+   "lat": -27.5589,
+   "lng": 152.8824,
+   "population_2021": 5495
+  },
+  {
+   "name": "Bellmere",
+   "lga": "moreton-bay",
+   "kind": "rural",
+   "postcode": "4510",
+   "lat": -27.0767,
+   "lng": 152.8994,
+   "population_2021": 6588
+  },
+  {
+   "name": "Bellthorpe",
+   "lga": "moreton-bay",
+   "kind": "rural",
+   "postcode": "4514",
+   "lat": -26.8575,
+   "lng": 152.7233,
+   "population_2021": 108
+  },
+  {
+   "name": "Belmont",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4153",
+   "lat": -27.5058,
+   "lng": 153.1352,
+   "population_2021": 4498
+  },
+  {
+   "name": "Berrinba",
+   "lga": "logan",
+   "kind": "suburb",
+   "postcode": "4117",
+   "lat": -27.6588,
+   "lng": 153.0761,
+   "population_2021": 2615
+  },
+  {
+   "name": "Bethania",
+   "lga": "logan",
+   "kind": "suburb",
+   "postcode": "4205",
+   "lat": -27.6869,
+   "lng": 153.1575,
+   "population_2021": 6333
+  },
+  {
+   "name": "Birkdale",
+   "lga": "redlands",
+   "kind": "rural",
+   "postcode": "4159",
+   "lat": -27.5002,
+   "lng": 153.2111,
+   "population_2021": 14816
+  },
+  {
+   "name": "Blacksoil",
+   "lga": "ipswich",
+   "kind": "rural",
+   "postcode": "4306",
+   "lat": -27.5777,
+   "lng": 152.7063,
+   "population_2021": 106
+  },
+  {
+   "name": "Blackstone",
+   "lga": "ipswich",
+   "kind": "suburb",
+   "postcode": "4304",
+   "lat": -27.6297,
+   "lng": 152.803,
+   "population_2021": 1144
+  },
+  {
+   "name": "Bongaree",
+   "lga": "moreton-bay",
+   "kind": "island",
+   "postcode": "4507",
+   "lat": -27.0813,
+   "lng": 153.1636,
+   "population_2021": 8162
+  },
+  {
+   "name": "Boondall",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4034",
+   "lat": -27.3463,
+   "lng": 153.0705,
+   "population_2021": 9603
+  },
+  {
+   "name": "Booroobin",
+   "lga": "moreton-bay",
+   "kind": "rural",
+   "postcode": "4552",
+   "lat": -26.8219,
+   "lng": 152.7758,
+   "population_2021": 258
+  },
+  {
+   "name": "Booval",
+   "lga": "ipswich",
+   "kind": "suburb",
+   "postcode": "4304",
+   "lat": -27.6138,
+   "lng": 152.7922,
+   "population_2021": 2723
+  },
+  {
+   "name": "Boronia Heights",
+   "lga": "logan",
+   "kind": "suburb",
+   "postcode": "4124",
+   "lat": -27.6886,
+   "lng": 153.0191,
+   "population_2021": 8175
+  },
+  {
+   "name": "Bowen Hills",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4006",
+   "lat": -27.4433,
+   "lng": 153.0361,
+   "population_2021": 4898,
+   "inner": true,
+   "photo": "Bowen Hills railway station, Brisbane, July 2020, 02.jpg"
+  },
+  {
+   "name": "Bracalba",
+   "lga": "moreton-bay",
+   "kind": "rural",
+   "postcode": "4512",
+   "lat": -27.0063,
+   "lng": 152.8336,
+   "population_2021": 97
+  },
+  {
+   "name": "Bracken Ridge",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4017",
+   "lat": -27.3192,
+   "lng": 153.0344,
+   "population_2021": 17488
+  },
+  {
+   "name": "Brassall",
+   "lga": "ipswich",
+   "kind": "suburb",
+   "postcode": "4305",
+   "lat": -27.5916,
+   "lng": 152.7352,
+   "population_2021": 12115
+  },
+  {
+   "name": "Bray Park",
+   "lga": "moreton-bay",
+   "kind": "suburb",
+   "postcode": "4500",
+   "lat": -27.2938,
+   "lng": 152.968,
+   "population_2021": 10271
+  },
+  {
+   "name": "Brendale",
+   "lga": "moreton-bay",
+   "kind": "suburb",
+   "postcode": "4500",
+   "lat": -27.3238,
+   "lng": 152.9813,
+   "population_2021": 3100
+  },
+  {
+   "name": "Bridgeman Downs",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4035",
+   "lat": -27.3525,
+   "lng": 152.9927,
+   "population_2021": 10938
+  },
+  {
+   "name": "Brighton",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4017",
+   "lat": -27.2986,
+   "lng": 153.0572
+  },
+  {
+   "name": "Brisbane Airport",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4008",
+   "lat": -27.3933,
+   "lng": 153.1133,
+   "population_2021": 22,
+   "photo": "Brisbane Airport QLD 4008, Australia - panoramio (12).jpg"
+  },
+  {
+   "name": "Brisbane CBD",
+   "lga": "brisbane",
+   "kind": "cbd",
+   "postcode": "4000",
+   "lat": -27.4677,
+   "lng": 153.0261,
+   "population_2021": 12587,
+   "inner": true
+  },
+  {
+   "name": "Brookfield",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4069",
+   "lat": -27.4902,
+   "lng": 152.8958,
+   "population_2021": 3640
+  },
+  {
+   "name": "Brookwater",
+   "lga": "ipswich",
+   "kind": "suburb",
+   "postcode": "4300",
+   "lat": -27.6588,
+   "lng": 152.8972,
+   "population_2021": 2902,
+   "photo": "Scoparia Drive at Brookwater, Queensland.jpg"
+  },
+  {
+   "name": "Browns Plains",
+   "lga": "logan",
+   "kind": "town",
+   "postcode": "4118",
+   "lat": -27.6611,
+   "lng": 153.0513,
+   "population_2021": 6632
+  },
+  {
+   "name": "Buccan",
+   "lga": "logan",
+   "kind": "rural",
+   "postcode": "4207",
+   "lat": -27.7422,
+   "lng": 153.1352,
+   "population_2021": 2134
+  },
+  {
+   "name": "Bulimba",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4171",
+   "lat": -27.45,
+   "lng": 153.0583,
+   "population_2021": 7623
+  },
+  {
+   "name": "Bulwer",
+   "lga": "brisbane",
+   "kind": "island",
+   "postcode": "4025",
+   "lat": -27.0786,
+   "lng": 153.3697,
+   "population_2021": 59
+  },
+  {
+   "name": "Bundamba",
+   "lga": "ipswich",
+   "kind": "suburb",
+   "postcode": "4304",
+   "lat": -27.6044,
+   "lng": 152.8091,
+   "population_2021": 6542
+  },
+  {
+   "name": "Bunya",
+   "lga": "moreton-bay",
+   "kind": "suburb",
+   "postcode": "4055",
+   "lat": -27.3652,
+   "lng": 152.9452,
+   "population_2021": 1968
+  },
+  {
+   "name": "Burbank",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4156",
+   "lat": -27.5583,
+   "lng": 153.1588,
+   "population_2021": 1051,
+   "photo": "Shree Laxminarayan Mandir, Hindu temple, Burbank, 2021 03.jpg"
+  },
+  {
+   "name": "Burpengary",
+   "lga": "moreton-bay",
+   "kind": "town",
+   "postcode": "4505",
+   "lat": -27.1545,
+   "lng": 152.973,
+   "population_2021": 16488
+  },
+  {
+   "name": "Burpengary East",
+   "lga": "moreton-bay",
+   "kind": "suburb",
+   "postcode": "4505",
+   "lat": -27.1444,
+   "lng": 153.0002,
+   "population_2021": 9654
+  },
+  {
+   "name": "Caboolture",
+   "lga": "moreton-bay",
+   "kind": "town",
+   "postcode": "4510",
+   "lat": -27.085,
+   "lng": 152.9513,
+   "population_2021": 29534
+  },
+  {
+   "name": "Caboolture South",
+   "lga": "moreton-bay",
+   "kind": "suburb",
+   "postcode": "4510",
+   "lat": -27.0961,
+   "lng": 152.9491,
+   "population_2021": 7539
+  },
+  {
+   "name": "Calamvale",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4116",
+   "lat": -27.6233,
+   "lng": 153.048,
+   "population_2021": 17994
+  },
+  {
+   "name": "Calvert",
+   "lga": "ipswich",
+   "kind": "rural",
+   "postcode": "4340",
+   "lat": -27.665,
+   "lng": 152.5186,
+   "population_2021": 374
+  },
+  {
+   "name": "Camira",
+   "lga": "ipswich",
+   "kind": "suburb",
+   "postcode": "4300",
+   "lat": -27.635,
+   "lng": 152.9199,
+   "population_2021": 7415,
+   "photo": "Camira Queensland.jpg"
+  },
+  {
+   "name": "Camp Hill",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4152",
+   "lat": -27.5,
+   "lng": 153.0791,
+   "population_2021": 12254,
+   "photo": "Camp Hill Marketplace, Queensland, 2020, 02.jpg"
+  },
+  {
+   "name": "Camp Mountain",
+   "lga": "moreton-bay",
+   "kind": "rural",
+   "postcode": "4520",
+   "lat": -27.3977,
+   "lng": 152.8755,
+   "population_2021": 1447
+  },
+  {
+   "name": "Campbells Pocket",
+   "lga": "moreton-bay",
+   "kind": "rural",
+   "postcode": "4521",
+   "lat": -27.078,
+   "lng": 152.8047,
+   "population_2021": 77
+  },
+  {
+   "name": "Cannon Hill",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4170",
+   "lat": -27.4734,
+   "lng": 153.0968,
+   "population_2021": 6701
+  },
+  {
+   "name": "Capalaba",
+   "lga": "redlands",
+   "kind": "town",
+   "postcode": "4157",
+   "lat": -27.5447,
+   "lng": 153.1972,
+   "population_2021": 8002,
+   "photo": "Tingalpa Creek at Capalaba Regional Park.JPG"
+  },
+  {
+   "name": "Carbrook",
+   "lga": "logan",
+   "kind": "suburb",
+   "postcode": "4130",
+   "lat": -27.6725,
+   "lng": 153.2527,
+   "population_2021": 1330,
+   "photo": "Old Carbrook State School, 2014 01.JPG"
+  },
+  {
+   "name": "Carina",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4152",
+   "lat": -27.4858,
+   "lng": 153.1011,
+   "population_2021": 11678
+  },
+  {
+   "name": "Carina Heights",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4152",
+   "lat": -27.5063,
+   "lng": 153.0925,
+   "population_2021": 7103
+  },
+  {
+   "name": "Carindale",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4152",
+   "lat": -27.5102,
+   "lng": 153.1125,
+   "population_2021": 16535,
+   "photo": "Carindale Shopping Centre, November 2020, Brisbane, Queensland 08.jpg"
+  },
+  {
+   "name": "Carole Park",
+   "lga": "ipswich",
+   "kind": "suburb",
+   "postcode": "4300",
+   "lat": -27.6216,
+   "lng": 152.9283,
+   "population_2021": 8
+  },
+  {
+   "name": "Carseldine",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4034",
+   "lat": -27.3466,
+   "lng": 153.0177,
+   "population_2021": 10093
+  },
+  {
+   "name": "Cashmere",
+   "lga": "moreton-bay",
+   "kind": "suburb",
+   "postcode": "4500",
+   "lat": -27.2933,
+   "lng": 152.903,
+   "population_2021": 4970
+  },
+  {
+   "name": "Cedar Creek (Logan)",
+   "lga": "logan",
+   "kind": "rural",
+   "postcode": "4207",
+   "lat": -27.8494,
+   "lng": 153.1974,
+   "population_2021": 861,
+   "photo": "Albert River at Cedar Creek, Queensland.jpg"
+  },
+  {
+   "name": "Cedar Creek (Moreton Bay)",
+   "lga": "moreton-bay",
+   "kind": "rural",
+   "postcode": "4520",
+   "lat": -27.3341,
+   "lng": 152.815,
+   "population_2021": 831
+  },
+  {
+   "name": "Cedar Grove",
+   "lga": "logan",
+   "kind": "rural",
+   "postcode": "4285",
+   "lat": -27.86,
+   "lng": 152.9744,
+   "population_2021": 1992
+  },
+  {
+   "name": "Cedar Vale",
+   "lga": "logan",
+   "kind": "rural",
+   "postcode": "4285",
+   "lat": -27.8797,
+   "lng": 153.015,
+   "population_2021": 2856
+  },
+  {
+   "name": "Cedarton",
+   "lga": "moreton-bay",
+   "kind": "rural",
+   "postcode": "4514",
+   "lat": -26.8619,
+   "lng": 152.8099,
+   "population_2021": 129
+  },
+  {
+   "name": "Chambers Flat",
+   "lga": "logan",
+   "kind": "rural",
+   "postcode": "4133",
+   "lat": -27.7466,
+   "lng": 153.0794,
+   "population_2021": 2718
+  },
+  {
+   "name": "Chandler",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4155",
+   "lat": -27.5166,
+   "lng": 153.1855,
+   "population_2021": 1475
+  },
+  {
+   "name": "Chapel Hill",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4069",
+   "lat": -27.4997,
+   "lng": 152.9491,
+   "population_2021": 10511
+  },
+  {
+   "name": "Chelmer",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4068",
+   "lat": -27.5122,
+   "lng": 152.9761,
+   "population_2021": 3325,
+   "photo": "Gordon Thomson Park, Rosebery Terrace, Chelmer, QLD Australia 2.jpg"
+  },
+  {
+   "name": "Chermside",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4032",
+   "lat": -27.3831,
+   "lng": 153.0357,
+   "population_2021": 11426
+  },
+  {
+   "name": "Chermside West",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4032",
+   "lat": -27.3814,
+   "lng": 153.0121,
+   "population_2021": 6965
+  },
+  {
+   "name": "Churchill",
+   "lga": "ipswich",
+   "kind": "suburb",
+   "postcode": "4305",
+   "lat": -27.6355,
+   "lng": 152.7513,
+   "population_2021": 1842
+  },
+  {
+   "name": "Chuwar",
+   "lga": "ipswich",
+   "kind": "suburb",
+   "postcode": "4306",
+   "lat": -27.5683,
+   "lng": 152.7969,
+   "population_2021": 2178,
+   "photo": "Chuwar Baptist Church, 2022.jpg"
+  },
+  {
+   "name": "Clayfield",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4011",
+   "lat": -27.4183,
+   "lng": 153.0544,
+   "population_2021": 10897
+  },
+  {
+   "name": "Clear Mountain",
+   "lga": "moreton-bay",
+   "kind": "rural",
+   "postcode": "4500",
+   "lat": -27.3186,
+   "lng": 152.8908,
+   "population_2021": 807
+  },
+  {
+   "name": "Cleveland",
+   "lga": "redlands",
+   "kind": "town",
+   "postcode": "4163",
+   "lat": -27.5336,
+   "lng": 153.2644,
+   "population_2021": 15850
+  },
+  {
+   "name": "Clontarf",
+   "lga": "moreton-bay",
+   "kind": "suburb",
+   "postcode": "4019",
+   "lat": -27.2463,
+   "lng": 153.0827,
+   "population_2021": 8446
+  },
+  {
+   "name": "Closeburn",
+   "lga": "moreton-bay",
+   "kind": "rural",
+   "postcode": "4520",
+   "lat": -27.3277,
+   "lng": 152.8675,
+   "population_2021": 562
+  },
+  {
+   "name": "Coalfalls",
+   "lga": "ipswich",
+   "kind": "suburb",
+   "postcode": "4305",
+   "lat": -27.6063,
+   "lng": 152.743,
+   "population_2021": 898,
+   "photo": "William Street West at Coalfalls, Queensland.jpg"
+  },
+  {
+   "name": "Collingwood Park",
+   "lga": "ipswich",
+   "kind": "suburb",
+   "postcode": "4301",
+   "lat": -27.623,
+   "lng": 152.8561,
+   "population_2021": 9246
+  },
+  {
+   "name": "Commissioners Flat",
+   "lga": "moreton-bay",
+   "kind": "rural",
+   "postcode": "4514",
+   "lat": -26.8733,
+   "lng": 152.8416,
+   "population_2021": 23
+  },
+  {
+   "name": "Coochiemudlo Island",
+   "lga": "redlands",
+   "kind": "island",
+   "postcode": "4184",
+   "lat": -27.5725,
+   "lng": 153.3302,
+   "population_2021": 850
+  },
+  {
+   "name": "Coopers Plains",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4108",
+   "lat": -27.568,
+   "lng": 153.035,
+   "population_2021": 5675
+  },
+  {
+   "name": "Coorparoo",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4151",
+   "lat": -27.5008,
+   "lng": 153.0591,
+   "population_2021": 18132
+  },
+  {
+   "name": "Corinda",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4075",
+   "lat": -27.5425,
+   "lng": 152.9838,
+   "population_2021": 5555,
+   "photo": "Clara Street Corinda, Queensland in January.jpg"
+  },
+  {
+   "name": "Cornubia",
+   "lga": "logan",
+   "kind": "suburb",
+   "postcode": "4130",
+   "lat": -27.6599,
+   "lng": 153.2138,
+   "population_2021": 7810
+  },
+  {
+   "name": "Corymbia",
+   "lga": "moreton-bay",
+   "kind": "rural",
+   "postcode": "4513",
+   "lat": -27.0947,
+   "lng": 152.8667
+  },
+  {
+   "name": "Cowan Cowan",
+   "lga": "brisbane",
+   "kind": "island",
+   "postcode": "4025",
+   "lat": -27.1258,
+   "lng": 153.3661,
+   "population_2021": 27
+  },
+  {
+   "name": "Crestmead",
+   "lga": "logan",
+   "kind": "suburb",
+   "postcode": "4132",
+   "lat": -27.6847,
+   "lng": 153.0861,
+   "population_2021": 12271
+  },
+  {
+   "name": "D'Aguilar",
+   "lga": "moreton-bay",
+   "kind": "rural",
+   "postcode": "4514",
+   "lat": -26.9897,
+   "lng": 152.8,
+   "population_2021": 1474,
+   "photo": "D'Aguilar Highway at D'Aguilar Queensland.jpg"
+  },
+  {
+   "name": "Daisy Hill",
+   "lga": "logan",
+   "kind": "suburb",
+   "postcode": "4127",
+   "lat": -27.6286,
+   "lng": 153.1602,
+   "population_2021": 6925,
+   "photo": "Oak Tree (Historic, Thomas Usher), Daisy Hill, Queensland.jpg"
+  },
+  {
+   "name": "Dakabin",
+   "lga": "moreton-bay",
+   "kind": "rural",
+   "postcode": "4503",
+   "lat": -27.2233,
+   "lng": 152.9852,
+   "population_2021": 5275,
+   "photo": "Dakabin Railway Station, Queensland, June 2012.JPG"
+  },
+  {
+   "name": "Darra",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4076",
+   "lat": -27.5636,
+   "lng": 152.9552,
+   "population_2021": 4098
+  },
+  {
+   "name": "Dayboro",
+   "lga": "moreton-bay",
+   "kind": "town",
+   "postcode": "4521",
+   "lat": -27.1969,
+   "lng": 152.8227,
+   "population_2021": 2376
+  },
+  {
+   "name": "Deagon",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4017",
+   "lat": -27.3283,
+   "lng": 153.0599,
+   "population_2021": 3773
+  },
+  {
+   "name": "Deception Bay",
+   "lga": "moreton-bay",
+   "kind": "suburb",
+   "postcode": "4508",
+   "lat": -27.1819,
+   "lng": 153.013,
+   "population_2021": 19573
+  },
+  {
+   "name": "Deebing Heights",
+   "lga": "ipswich",
+   "kind": "suburb",
+   "postcode": "4306",
+   "lat": -27.6875,
+   "lng": 152.7613,
+   "population_2021": 3960
+  },
+  {
+   "name": "Delaneys Creek",
+   "lga": "moreton-bay",
+   "kind": "rural",
+   "postcode": "4514",
+   "lat": -27.0105,
+   "lng": 152.7761,
+   "population_2021": 1366
+  },
+  {
+   "name": "Dinmore",
+   "lga": "ipswich",
+   "kind": "suburb",
+   "postcode": "4303",
+   "lat": -27.5966,
+   "lng": 152.8341,
+   "population_2021": 1109,
+   "photo": "Dinmore Station August 2017.jpg"
+  },
+  {
+   "name": "Donnybrook",
+   "lga": "moreton-bay",
+   "kind": "rural",
+   "postcode": "4510",
+   "lat": -27.0047,
+   "lng": 153.0699,
+   "population_2021": 664,
+   "photo": "Streetscape, Donnybrook, 2024.jpg"
+  },
+  {
+   "name": "Doolandella",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4077",
+   "lat": -27.6127,
+   "lng": 152.9863,
+   "population_2021": 7123
+  },
+  {
+   "name": "Draper",
+   "lga": "moreton-bay",
+   "kind": "rural",
+   "postcode": "4520",
+   "lat": -27.358,
+   "lng": 152.9169,
+   "population_2021": 695
+  },
+  {
+   "name": "Drewvale",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4116",
+   "lat": -27.6486,
+   "lng": 153.0547,
+   "population_2021": 4779
+  },
+  {
+   "name": "Dunwich",
+   "lga": "redlands",
+   "kind": "island",
+   "postcode": "4183",
+   "lat": -27.4992,
+   "lng": 153.4024,
+   "population_2021": 737,
+   "photo": "Dunwich - panoramio.jpg"
+  },
+  {
+   "name": "Durack",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4077",
+   "lat": -27.5872,
+   "lng": 152.9872,
+   "population_2021": 7788
+  },
+  {
+   "name": "Dutton Park",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4102",
+   "lat": -27.4941,
+   "lng": 153.0258,
+   "population_2021": 2134
+  },
+  {
+   "name": "Eagle Farm",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4009",
+   "lat": -27.4313,
+   "lng": 153.088,
+   "population_2021": 11
+  },
+  {
+   "name": "Eagleby",
+   "lga": "logan",
+   "kind": "suburb",
+   "postcode": "4207",
+   "lat": -27.703,
+   "lng": 153.2197,
+   "population_2021": 13594
+  },
+  {
+   "name": "East Brisbane",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4169",
+   "lat": -27.483,
+   "lng": 153.0469,
+   "population_2021": 6186,
+   "inner": true
+  },
+  {
+   "name": "East Ipswich",
+   "lga": "ipswich",
+   "kind": "suburb",
+   "postcode": "4305",
+   "lat": -27.6066,
+   "lng": 152.7761,
+   "population_2021": 2321
+  },
+  {
+   "name": "Eastern Heights",
+   "lga": "ipswich",
+   "kind": "suburb",
+   "postcode": "4305",
+   "lat": -27.6261,
+   "lng": 152.7744,
+   "population_2021": 3631,
+   "photo": "Fairy Knoll, Eastern Heights, Queensland.jpg"
+  },
+  {
+   "name": "Eatons Hill",
+   "lga": "moreton-bay",
+   "kind": "suburb",
+   "postcode": "4037",
+   "lat": -27.3408,
+   "lng": 152.9361,
+   "population_2021": 7822
+  },
+  {
+   "name": "Ebbw Vale",
+   "lga": "ipswich",
+   "kind": "suburb",
+   "postcode": "4304",
+   "lat": -27.6077,
+   "lng": 152.8252,
+   "population_2021": 540
+  },
+  {
+   "name": "Ebenezer",
+   "lga": "ipswich",
+   "kind": "rural",
+   "postcode": "4340",
+   "lat": -27.678,
+   "lng": 152.6152,
+   "population_2021": 301
+  },
+  {
+   "name": "Edens Landing",
+   "lga": "logan",
+   "kind": "suburb",
+   "postcode": "4207",
+   "lat": -27.703,
+   "lng": 153.1688,
+   "population_2021": 5094,
+   "photo": "Eden's Landing Railway Station, Queensland, July 2012.JPG"
+  },
+  {
+   "name": "Eight Mile Plains",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4113",
+   "lat": -27.5816,
+   "lng": 153.0952,
+   "population_2021": 15326
+  },
+  {
+   "name": "Elimbah",
+   "lga": "moreton-bay",
+   "kind": "rural",
+   "postcode": "4516",
+   "lat": -27.0125,
+   "lng": 152.9436,
+   "population_2021": 4290,
+   "photo": "Elimbah Uniting Church (formerly Methodist Church), 2006 03.jpg"
+  },
+  {
+   "name": "Ellen Grove",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4078",
+   "lat": -27.6138,
+   "lng": 152.9422,
+   "population_2021": 3586
+  },
+  {
+   "name": "England Creek",
+   "lga": "brisbane",
+   "kind": "rural",
+   "postcode": "4306",
+   "population_2021": 39
+  },
+  {
+   "name": "Enoggera",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4051",
+   "lat": -27.4277,
+   "lng": 152.9783,
+   "population_2021": 5849
+  },
+  {
+   "name": "Enoggera Reservoir",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4520",
+   "lat": -27.4333,
+   "lng": 152.8708,
+   "population_2021": 33
+  },
+  {
+   "name": "Everton Hills",
+   "lga": "moreton-bay",
+   "kind": "suburb",
+   "postcode": "4053",
+   "lat": -27.3905,
+   "lng": 152.9725,
+   "population_2021": 6673
+  },
+  {
+   "name": "Everton Park",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4053",
+   "lat": -27.398,
+   "lng": 152.9883,
+   "population_2021": 10111,
+   "photo": "Brisbane welcome Everton Park Queens at Old Northern.jpg"
+  },
+  {
+   "name": "Fairfield",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4103",
+   "lat": -27.5066,
+   "lng": 153.0233,
+   "population_2021": 3106,
+   "photo": "Eleanor Schonell Bridge seen from Fairfield, Queensland 01.jpeg"
+  },
+  {
+   "name": "Ferny Grove",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4055",
+   "lat": -27.4028,
+   "lng": 152.9282,
+   "population_2021": 5871
+  },
+  {
+   "name": "Ferny Hills",
+   "lga": "moreton-bay",
+   "kind": "suburb",
+   "postcode": "4055",
+   "lat": -27.3916,
+   "lng": 152.9255,
+   "population_2021": 8726
+  },
+  {
+   "name": "Fig Tree Pocket",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4069",
+   "lat": -27.5275,
+   "lng": 152.9608,
+   "population_2021": 4345
+  },
+  {
+   "name": "Fitzgibbon",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4018",
+   "lat": -27.34,
+   "lng": 153.0344,
+   "population_2021": 6296
+  },
+  {
+   "name": "Flagstone",
+   "lga": "logan",
+   "kind": "rural",
+   "lat": -27.8111,
+   "lng": 152.9388,
+   "population_2021": 7087,
+   "postcode": "4280"
+  },
+  {
+   "name": "Flinders Lakes",
+   "lga": "logan",
+   "kind": "rural",
+   "postcode": "4285",
+   "lat": -27.8291,
+   "lng": 152.8888
+  },
+  {
+   "name": "Flinders View",
+   "lga": "ipswich",
+   "kind": "suburb",
+   "postcode": "4305",
+   "lat": -27.6516,
+   "lng": 152.7794,
+   "population_2021": 5816,
+   "photo": "Ripley Road at Flinders View, Queensland.jpg"
+  },
+  {
+   "name": "Forest Lake",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4078",
+   "lat": -27.6227,
+   "lng": 152.9625,
+   "population_2021": 22676,
+   "photo": "Forest Lake in Forest Lake, Queensland, 2026, 01.jpg"
+  },
+  {
+   "name": "Forestdale",
+   "lga": "logan",
+   "kind": "suburb",
+   "postcode": "4118",
+   "lat": -27.6638,
+   "lng": 153.0016,
+   "population_2021": 2560
+  },
+  {
+   "name": "Fortitude Valley",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4006",
+   "lat": -27.4566,
+   "lng": 153.0372,
+   "population_2021": 9708,
+   "inner": true
+  },
+  {
+   "name": "Gailes",
+   "lga": "ipswich",
+   "kind": "suburb",
+   "postcode": "4300",
+   "lat": -27.6138,
+   "lng": 152.9102,
+   "population_2021": 1831
+  },
+  {
+   "name": "Gaythorne",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4051",
+   "lat": -27.4177,
+   "lng": 152.9833,
+   "population_2021": 3158
+  },
+  {
+   "name": "Geebung",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4034",
+   "lat": -27.3705,
+   "lng": 153.0483,
+   "population_2021": 4850
+  },
+  {
+   "name": "Glenlogan",
+   "lga": "logan",
+   "kind": "rural",
+   "postcode": "4280",
+   "lat": -27.8341,
+   "lng": 153.0025,
+   "population_2021": 1122
+  },
+  {
+   "name": "Godwin Beach",
+   "lga": "moreton-bay",
+   "kind": "rural",
+   "postcode": "4511",
+   "lat": -27.0858,
+   "lng": 153.1013,
+   "population_2021": 487
+  },
+  {
+   "name": "Goodna",
+   "lga": "ipswich",
+   "kind": "town",
+   "postcode": "4300",
+   "lat": -27.6088,
+   "lng": 152.8955,
+   "population_2021": 10391,
+   "no_photo": true
+  },
+  {
+   "name": "Goolman",
+   "lga": "ipswich",
+   "kind": "rural",
+   "postcode": "4306",
+   "lat": -27.7338,
+   "lng": 152.7677,
+   "population_2021": 47
+  },
+  {
+   "name": "Gordon Park",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4031",
+   "lat": -27.4163,
+   "lng": 153.033,
+   "population_2021": 4390
+  },
+  {
+   "name": "Graceville",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4075",
+   "lat": -27.5211,
+   "lng": 152.9819,
+   "population_2021": 4764
+  },
+  {
+   "name": "Grandchester",
+   "lga": "ipswich",
+   "kind": "town",
+   "postcode": "4340",
+   "lat": -27.6594,
+   "lng": 152.4672,
+   "population_2021": 467
+  },
+  {
+   "name": "Grange",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4051",
+   "lat": -27.4233,
+   "lng": 153.0144,
+   "population_2021": 4615
+  },
+  {
+   "name": "Greenbank",
+   "lga": "logan",
+   "kind": "suburb",
+   "postcode": "4124",
+   "lat": -27.6913,
+   "lng": 152.9558,
+   "population_2021": 9587
+  },
+  {
+   "name": "Greenslopes",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4120",
+   "lat": -27.5108,
+   "lng": 153.0486,
+   "population_2021": 7941,
+   "photo": "Greenslopes Private Hospital, 2025, 03.jpg"
+  },
+  {
+   "name": "Greenstone",
+   "lga": "moreton-bay",
+   "kind": "rural",
+   "postcode": "4513",
+   "lat": -27.1106,
+   "lng": 152.8694
+  },
+  {
+   "name": "Griffin",
+   "lga": "moreton-bay",
+   "kind": "suburb",
+   "postcode": "4503",
+   "lat": -27.2736,
+   "lng": 153.0483,
+   "population_2021": 12295
+  },
+  {
+   "name": "Gumdale",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4154",
+   "lat": -27.4947,
+   "lng": 153.1558,
+   "population_2021": 2298
+  },
+  {
+   "name": "Haigslea",
+   "lga": "ipswich",
+   "kind": "rural",
+   "postcode": "4306",
+   "lat": -27.5667,
+   "lng": 152.6333,
+   "population_2021": 507
+  },
+  {
+   "name": "Hamilton",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4007",
+   "lat": -27.4383,
+   "lng": 153.0672,
+   "population_2021": 8922
+  },
+  {
+   "name": "Hawthorne",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4171",
+   "lat": -27.4666,
+   "lng": 153.0583,
+   "population_2021": 5090
+  },
+  {
+   "name": "Heathwood",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4110",
+   "lat": -27.6411,
+   "lng": 152.9905,
+   "population_2021": 4944
+  },
+  {
+   "name": "Hemmant",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4174",
+   "lat": -27.4483,
+   "lng": 153.1302,
+   "population_2021": 2886
+  },
+  {
+   "name": "Hendra",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4011",
+   "lat": -27.4175,
+   "lng": 153.0697,
+   "population_2021": 4914
+  },
+  {
+   "name": "Heritage Park",
+   "lga": "logan",
+   "kind": "suburb",
+   "postcode": "4118",
+   "lat": -27.6825,
+   "lng": 153.06,
+   "population_2021": 4930
+  },
+  {
+   "name": "Herston",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4006",
+   "lat": -27.4505,
+   "lng": 153.0211,
+   "population_2021": 2311,
+   "inner": true,
+   "no_photo": true
+  },
+  {
+   "name": "Highgate Hill",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4101",
+   "lat": -27.4872,
+   "lng": 153.0191,
+   "population_2021": 6229,
+   "inner": true
+  },
+  {
+   "name": "Highvale",
+   "lga": "moreton-bay",
+   "kind": "rural",
+   "postcode": "4520",
+   "lat": -27.3736,
+   "lng": 152.8119,
+   "population_2021": 1979
+  },
+  {
+   "name": "Hillcrest",
+   "lga": "logan",
+   "kind": "suburb",
+   "postcode": "4118",
+   "lat": -27.6688,
+   "lng": 153.0274,
+   "population_2021": 6268
+  },
+  {
+   "name": "Holland Park",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4121",
+   "lat": -27.5194,
+   "lng": 153.0727,
+   "population_2021": 8671
+  },
+  {
+   "name": "Holland Park West",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4121",
+   "lat": -27.5233,
+   "lng": 153.0594,
+   "population_2021": 6468
+  },
+  {
+   "name": "Holmview",
+   "lga": "logan",
+   "kind": "suburb",
+   "postcode": "4207",
+   "lat": -27.7144,
+   "lng": 153.1711,
+   "population_2021": 4455
+  },
+  {
+   "name": "Inala",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4077",
+   "lat": -27.59,
+   "lng": 152.9705,
+   "population_2021": 15273
+  },
+  {
+   "name": "Indooroopilly",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4068",
+   "lat": -27.5038,
+   "lng": 152.98,
+   "population_2021": 13622
+  },
+  {
+   "name": "Ipswich",
+   "lga": "ipswich",
+   "kind": "town",
+   "postcode": "4305",
+   "lat": -27.6144,
+   "lng": 152.7608,
+   "population_2021": 2468
+  },
+  {
+   "name": "Ironbark",
+   "lga": "ipswich",
+   "kind": "rural",
+   "postcode": "4306",
+   "lat": -27.5555,
+   "lng": 152.675,
+   "population_2021": 1173
+  },
+  {
+   "name": "Jamboree Heights",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4074",
+   "lat": -27.5547,
+   "lng": 152.9327,
+   "population_2021": 3141
+  },
+  {
+   "name": "Jeebropilly",
+   "lga": "ipswich",
+   "kind": "rural",
+   "postcode": "4340",
+   "lat": -27.6491,
+   "lng": 152.6527,
+   "population_2021": 0,
+   "no_photo": true
+  },
+  {
+   "name": "Jimboomba",
+   "lga": "logan",
+   "kind": "town",
+   "postcode": "4280",
+   "lat": -27.83,
+   "lng": 153.0313,
+   "population_2021": 7423
+  },
+  {
+   "name": "Jindalee",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4074",
+   "lat": -27.5345,
+   "lng": 152.9366,
+   "population_2021": 5320
+  },
+  {
+   "name": "Jollys Lookout",
+   "lga": "moreton-bay",
+   "kind": "rural",
+   "postcode": "4520",
+   "lat": -27.4102,
+   "lng": 152.8269,
+   "population_2021": 73
+  },
+  {
+   "name": "Joyner",
+   "lga": "moreton-bay",
+   "kind": "suburb",
+   "postcode": "4500",
+   "lat": -27.2741,
+   "lng": 152.9383,
+   "population_2021": 3600
+  },
+  {
+   "name": "Kagaru",
+   "lga": "logan",
+   "kind": "rural",
+   "postcode": "4285",
+   "lat": -27.8612,
+   "lng": 152.9109,
+   "population_2021": 19
+  },
+  {
+   "name": "Kalinga",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4030",
+   "lat": -27.4094,
+   "lng": 153.0483,
+   "population_2021": 2144
+  },
+  {
+   "name": "Kallangur",
+   "lga": "moreton-bay",
+   "kind": "suburb",
+   "postcode": "4503",
+   "lat": -27.2502,
+   "lng": 152.9963,
+   "population_2021": 21761
+  },
+  {
+   "name": "Kangaroo Point",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4169",
+   "lat": -27.4747,
+   "lng": 153.0386,
+   "population_2021": 9689,
+   "inner": true
+  },
+  {
+   "name": "Karalee",
+   "lga": "ipswich",
+   "kind": "suburb",
+   "postcode": "4306",
+   "lat": -27.5586,
+   "lng": 152.8208,
+   "population_2021": 5521
+  },
+  {
+   "name": "Karana Downs",
+   "lga": "brisbane",
+   "kind": "rural",
+   "postcode": "4306",
+   "lat": -27.5425,
+   "lng": 152.8224,
+   "population_2021": 3800
+  },
+  {
+   "name": "Karawatha",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4117",
+   "lat": -27.6322,
+   "lng": 153.083,
+   "population_2021": 337
+  },
+  {
+   "name": "Karrabin",
+   "lga": "ipswich",
+   "kind": "rural",
+   "postcode": "4306",
+   "lat": -27.5961,
+   "lng": 152.7055,
+   "population_2021": 416
+  },
+  {
+   "name": "Karragarra Island",
+   "lga": "redlands",
+   "kind": "island",
+   "postcode": "4184",
+   "lat": -27.6375,
+   "lng": 153.3727
+  },
+  {
+   "name": "Kedron",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4031",
+   "lat": -27.4041,
+   "lng": 153.0319,
+   "population_2021": 9907
+  },
+  {
+   "name": "Kelvin Grove",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4059",
+   "lat": -27.4516,
+   "lng": 153.0102,
+   "population_2021": 7909,
+   "inner": true
+  },
+  {
+   "name": "Kenmore",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4069",
+   "lat": -27.5149,
+   "lng": 152.9386,
+   "population_2021": 9675
+  },
+  {
+   "name": "Kenmore Hills",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4069",
+   "lat": -27.4936,
+   "lng": 152.9294,
+   "population_2021": 2448
+  },
+  {
+   "name": "Keperra",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4054",
+   "lat": -27.4119,
+   "lng": 152.955,
+   "population_2021": 7014
+  },
+  {
+   "name": "Kholo",
+   "lga": "brisbane",
+   "kind": "rural",
+   "postcode": "4306",
+   "lat": -27.5222,
+   "lng": 152.7721,
+   "population_2021": 374
+  },
+  {
+   "name": "King Scrub",
+   "lga": "moreton-bay",
+   "kind": "rural",
+   "postcode": "4521",
+   "lat": -27.168,
+   "lng": 152.8233,
+   "population_2021": 363
+  },
+  {
+   "name": "Kingston",
+   "lga": "logan",
+   "kind": "rural",
+   "postcode": "4114",
+   "lat": -27.6566,
+   "lng": 153.1177,
+   "population_2021": 10506
+  },
+  {
+   "name": "Kippa-Ring",
+   "lga": "moreton-bay",
+   "kind": "suburb",
+   "postcode": "4021",
+   "lat": -27.2255,
+   "lng": 153.0844,
+   "population_2021": 9745,
+   "photo": "Kippa-Ring railway station, Brisbane, Jan 2017.jpg"
+  },
+  {
+   "name": "Kobble Creek",
+   "lga": "moreton-bay",
+   "kind": "rural",
+   "postcode": "4520",
+   "lat": -27.2666,
+   "lng": 152.8008,
+   "population_2021": 654,
+   "no_photo": true
+  },
+  {
+   "name": "Kooringal",
+   "lga": "brisbane",
+   "kind": "island",
+   "postcode": "4025",
+   "lat": -27.35,
+   "lng": 153.4205,
+   "population_2021": 43
+  },
+  {
+   "name": "Kuraby",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4112",
+   "lat": -27.608,
+   "lng": 153.0913,
+   "population_2021": 8737
+  },
+  {
+   "name": "Kurwongbah",
+   "lga": "moreton-bay",
+   "kind": "rural",
+   "postcode": "4503",
+   "lat": -27.2255,
+   "lng": 152.9194,
+   "population_2021": 1552
+  },
+  {
+   "name": "Laceys Creek",
+   "lga": "moreton-bay",
+   "kind": "rural",
+   "postcode": "4521",
+   "lat": -27.2319,
+   "lng": 152.74,
+   "population_2021": 280
+  },
+  {
+   "name": "Lake Manchester",
+   "lga": "brisbane",
+   "kind": "rural",
+   "postcode": "4306",
+   "lat": -27.4733,
+   "lng": 152.7177,
+   "population_2021": 17
+  },
+  {
+   "name": "Lamb Island",
+   "lga": "redlands",
+   "kind": "island",
+   "postcode": "4184",
+   "lat": -27.6261,
+   "lng": 153.3796,
+   "population_2021": 504
+  },
+  {
+   "name": "Lanefield",
+   "lga": "ipswich",
+   "kind": "rural",
+   "postcode": "4340",
+   "lat": -27.6583,
+   "lng": 152.5513,
+   "population_2021": 97
+  },
+  {
+   "name": "Larapinta",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4110",
+   "lat": -27.6408,
+   "lng": 153.0063,
+   "population_2021": 0
+  },
+  {
+   "name": "Lawnton",
+   "lga": "moreton-bay",
+   "kind": "suburb",
+   "postcode": "4501",
+   "lat": -27.2819,
+   "lng": 152.9824,
+   "population_2021": 5905
+  },
+  {
+   "name": "Leichhardt",
+   "lga": "ipswich",
+   "kind": "suburb",
+   "postcode": "4305",
+   "lat": -27.623,
+   "lng": 152.7336,
+   "population_2021": 4471
+  },
+  {
+   "name": "Lilywood",
+   "lga": "moreton-bay",
+   "kind": "rural",
+   "postcode": "4513",
+   "lat": -27.1017,
+   "lng": 152.8981
+  },
+  {
+   "name": "Logan Central",
+   "lga": "logan",
+   "kind": "town",
+   "postcode": "4114",
+   "lat": -27.6436,
+   "lng": 153.1075,
+   "population_2021": 6210
+  },
+  {
+   "name": "Logan Reserve",
+   "lga": "logan",
+   "kind": "suburb",
+   "postcode": "4133",
+   "lat": -27.7169,
+   "lng": 153.1066,
+   "population_2021": 7016
+  },
+  {
+   "name": "Logan Village",
+   "lga": "logan",
+   "kind": "town",
+   "postcode": "4207",
+   "lat": -27.7659,
+   "lng": 153.1091,
+   "population_2021": 5316
+  },
+  {
+   "name": "Loganholme",
+   "lga": "logan",
+   "kind": "suburb",
+   "postcode": "4129",
+   "lat": -27.683,
+   "lng": 153.1894,
+   "population_2021": 6764
+  },
+  {
+   "name": "Loganlea",
+   "lga": "logan",
+   "kind": "suburb",
+   "postcode": "4131",
+   "lat": -27.6752,
+   "lng": 153.1338,
+   "population_2021": 8716,
+   "photo": "Sturdee Park Loganlea Queensland Australia.jpg"
+  },
+  {
+   "name": "Lota",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4179",
+   "lat": -27.4663,
+   "lng": 153.1858,
+   "population_2021": 3518
+  },
+  {
+   "name": "Lutwyche",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4030",
+   "lat": -27.4219,
+   "lng": 153.0336,
+   "population_2021": 4610
+  },
+  {
+   "name": "Lyons",
+   "lga": "logan",
+   "kind": "rural",
+   "postcode": "4124",
+   "lat": -27.7713,
+   "lng": 152.8636,
+   "population_2021": 39
+  },
+  {
+   "name": "Lytton",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4178",
+   "lat": -27.423,
+   "lng": 153.1511,
+   "population_2021": 0
+  },
+  {
+   "name": "MacGregor",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4109",
+   "lat": -27.565,
+   "lng": 153.0758,
+   "population_2021": 5980
+  },
+  {
+   "name": "Mackenzie",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4156",
+   "lat": -27.5358,
+   "lng": 153.1302,
+   "population_2021": 2336
+  },
+  {
+   "name": "Macleay Island",
+   "lga": "redlands",
+   "kind": "island",
+   "postcode": "4184",
+   "lat": -27.6105,
+   "lng": 153.3552,
+   "population_2021": 3193,
+   "photo": "Macleay Island seen from a Ferry trip to Russell Island, Moreton Bay, Queensland, 2012.jpg"
+  },
+  {
+   "name": "Mango Hill",
+   "lga": "moreton-bay",
+   "kind": "suburb",
+   "postcode": "4509",
+   "lat": -27.2411,
+   "lng": 153.0475,
+   "population_2021": 14921
+  },
+  {
+   "name": "Manly",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4179",
+   "lat": -27.4525,
+   "lng": 153.1872,
+   "population_2021": 4273
+  },
+  {
+   "name": "Manly West",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4179",
+   "lat": -27.4636,
+   "lng": 153.1691,
+   "population_2021": 12436
+  },
+  {
+   "name": "Mansfield",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4122",
+   "lat": -27.5336,
+   "lng": 153.1025,
+   "population_2021": 8851
+  },
+  {
+   "name": "Marburg",
+   "lga": "ipswich",
+   "kind": "town",
+   "postcode": "4346",
+   "lat": -27.5672,
+   "lng": 152.5947,
+   "population_2021": 1013
+  },
+  {
+   "name": "Margate",
+   "lga": "moreton-bay",
+   "kind": "suburb",
+   "postcode": "4019",
+   "lat": -27.243,
+   "lng": 153.1025,
+   "population_2021": 7575
+  },
+  {
+   "name": "Marsden",
+   "lga": "logan",
+   "kind": "suburb",
+   "postcode": "4132",
+   "lat": -27.6736,
+   "lng": 153.0988,
+   "population_2021": 14795
+  },
+  {
+   "name": "McDowall",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4053",
+   "lat": -27.3788,
+   "lng": 152.9938,
+   "population_2021": 7612
+  },
+  {
+   "name": "Meadowbrook",
+   "lga": "logan",
+   "kind": "suburb",
+   "postcode": "4131",
+   "lat": -27.6655,
+   "lng": 153.1436,
+   "population_2021": 3069
+  },
+  {
+   "name": "Meldale",
+   "lga": "moreton-bay",
+   "kind": "rural",
+   "postcode": "4510",
+   "lat": -27.0288,
+   "lng": 153.0655,
+   "population_2021": 230
+  },
+  {
+   "name": "Middle Park",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4074",
+   "lat": -27.5561,
+   "lng": 152.9213,
+   "population_2021": 3845
+  },
+  {
+   "name": "Milton",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4064",
+   "lat": -27.4677,
+   "lng": 153.0066,
+   "population_2021": 3144
+  },
+  {
+   "name": "Mitchelton",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4053",
+   "lat": -27.4094,
+   "lng": 152.973,
+   "population_2021": 9244
+  },
+  {
+   "name": "Moggill",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4070",
+   "lat": -27.5772,
+   "lng": 152.8774,
+   "population_2021": 5029
+  },
+  {
+   "name": "Monarch Glen",
+   "lga": "logan",
+   "kind": "rural",
+   "postcode": "4285",
+   "lat": -27.8144,
+   "lng": 152.9175,
+   "population_2021": 0,
+   "photo": "Monarch Glen track 2023.jpg"
+  },
+  {
+   "name": "Moodlu",
+   "lga": "moreton-bay",
+   "kind": "rural",
+   "postcode": "4510",
+   "lat": -27.0544,
+   "lng": 152.9113,
+   "population_2021": 285
+  },
+  {
+   "name": "Moores Pocket",
+   "lga": "ipswich",
+   "kind": "suburb",
+   "postcode": "4305",
+   "lat": -27.5988,
+   "lng": 152.7825,
+   "population_2021": 772
+  },
+  {
+   "name": "Moorina",
+   "lga": "moreton-bay",
+   "kind": "rural",
+   "postcode": "4506",
+   "lat": -27.1474,
+   "lng": 152.8747,
+   "population_2021": 403
+  },
+  {
+   "name": "Moorooka",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4105",
+   "lat": -27.5358,
+   "lng": 153.0244,
+   "population_2021": 10783
+  },
+  {
+   "name": "Morayfield",
+   "lga": "moreton-bay",
+   "kind": "town",
+   "postcode": "4506",
+   "lat": -27.1052,
+   "lng": 152.9477,
+   "population_2021": 24898
+  },
+  {
+   "name": "Moreton Bay",
+   "lga": "brisbane",
+   "kind": "island",
+   "postcode": "4178",
+   "lat": -27.29,
+   "lng": 153.2594,
+   "population_2021": 0
+  },
+  {
+   "name": "Moreton Island",
+   "lga": "brisbane",
+   "kind": "island",
+   "postcode": "4025",
+   "lat": -27.1686,
+   "lng": 153.4011,
+   "population_2021": 180,
+   "photo": "Moreton Island Queensland (24833488051).jpg"
+  },
+  {
+   "name": "Morningside",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4170",
+   "lat": -27.4625,
+   "lng": 153.0747,
+   "population_2021": 11755
+  },
+  {
+   "name": "Mount <span style=\"white-space:nowrap\">Coot-tha</span>",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4066",
+   "lat": -27.4733,
+   "lng": 152.9511,
+   "photo": "Mount Coot-tha Forest Picnic Area 02.jpg"
+  },
+  {
+   "name": "Mount Cotton",
+   "lga": "redlands",
+   "kind": "rural",
+   "postcode": "4165",
+   "lat": -27.6188,
+   "lng": 153.221,
+   "population_2021": 7302
+  },
+  {
+   "name": "Mount Crosby",
+   "lga": "brisbane",
+   "kind": "rural",
+   "postcode": "4306",
+   "lat": -27.523,
+   "lng": 152.8119,
+   "population_2021": 1860
+  },
+  {
+   "name": "Mount Delaney",
+   "lga": "moreton-bay",
+   "kind": "rural",
+   "postcode": "4514",
+   "lat": -27.0138,
+   "lng": 152.7163,
+   "population_2021": 80
+  },
+  {
+   "name": "Mount Forbes",
+   "lga": "ipswich",
+   "kind": "rural",
+   "postcode": "4340",
+   "lat": -27.7375,
+   "lng": 152.6117,
+   "population_2021": 262
+  },
+  {
+   "name": "Mount Glorious",
+   "lga": "moreton-bay",
+   "kind": "rural",
+   "postcode": "4520",
+   "lat": -27.3227,
+   "lng": 152.7825,
+   "population_2021": 343
+  },
+  {
+   "name": "Mount Gravatt",
+   "lga": "brisbane",
+   "kind": "rural",
+   "postcode": "4122",
+   "lat": -27.5402,
+   "lng": 153.0722,
+   "population_2021": 3733
+  },
+  {
+   "name": "Mount Gravatt East",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4122",
+   "lat": -27.5302,
+   "lng": 153.0855,
+   "population_2021": 12428
+  },
+  {
+   "name": "Mount Marrow",
+   "lga": "ipswich",
+   "kind": "rural",
+   "postcode": "4306",
+   "lat": -27.5977,
+   "lng": 152.6208,
+   "population_2021": 182
+  },
+  {
+   "name": "Mount Mee",
+   "lga": "moreton-bay",
+   "kind": "rural",
+   "postcode": "4521",
+   "lat": -27.0588,
+   "lng": 152.7666,
+   "population_2021": 519
+  },
+  {
+   "name": "Mount Nebo",
+   "lga": "moreton-bay",
+   "kind": "rural",
+   "postcode": "4520",
+   "lat": -27.3755,
+   "lng": 152.7811,
+   "population_2021": 430
+  },
+  {
+   "name": "Mount Ommaney",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4074",
+   "lat": -27.5453,
+   "lng": 152.9313,
+   "population_2021": 2503
+  },
+  {
+   "name": "Mount Pleasant",
+   "lga": "moreton-bay",
+   "kind": "rural",
+   "postcode": "4521",
+   "lat": -27.1477,
+   "lng": 152.7827,
+   "population_2021": 390,
+   "photo": "Mount Pleasant Public Hall, Mount Pleasant, 2020 04.jpg"
+  },
+  {
+   "name": "Mount Samson",
+   "lga": "moreton-bay",
+   "kind": "rural",
+   "postcode": "4520",
+   "lat": -27.3005,
+   "lng": 152.8405,
+   "population_2021": 625
+  },
+  {
+   "name": "Mount Warren Park",
+   "lga": "logan",
+   "kind": "suburb",
+   "postcode": "4207",
+   "lat": -27.7308,
+   "lng": 153.2058,
+   "population_2021": 5736
+  },
+  {
+   "name": "Muirlea",
+   "lga": "ipswich",
+   "kind": "rural",
+   "postcode": "4306",
+   "lat": -27.5686,
+   "lng": 152.733,
+   "population_2021": 174,
+   "photo": "Muirlea Queensland.jpg"
+  },
+  {
+   "name": "Mundoolun",
+   "lga": "logan",
+   "kind": "rural",
+   "postcode": "4285",
+   "lat": -27.8941,
+   "lng": 153.0711,
+   "population_2021": 1836
+  },
+  {
+   "name": "Munruben",
+   "lga": "logan",
+   "kind": "rural",
+   "postcode": "4125",
+   "lat": -27.7486,
+   "lng": 153.0344,
+   "population_2021": 2753
+  },
+  {
+   "name": "Murarrie",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4172",
+   "lat": -27.4525,
+   "lng": 153.1052,
+   "population_2021": 4946
+  },
+  {
+   "name": "Murrumba Downs",
+   "lga": "moreton-bay",
+   "kind": "suburb",
+   "postcode": "4503",
+   "lat": -27.27,
+   "lng": 153.0091,
+   "population_2021": 10795
+  },
+  {
+   "name": "Mutdapilly",
+   "lga": "ipswich",
+   "kind": "rural",
+   "postcode": "4307",
+   "lat": -27.7652,
+   "lng": 152.6422,
+   "population_2021": 308
+  },
+  {
+   "name": "Narangba",
+   "lga": "moreton-bay",
+   "kind": "town",
+   "postcode": "4504",
+   "lat": -27.2022,
+   "lng": 152.9591,
+   "population_2021": 20910,
+   "photo": "Narangba Railway Station, Queensland, June 16 2012.JPG"
+  },
+  {
+   "name": "Nathan",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4111",
+   "lat": -27.5508,
+   "lng": 153.0533,
+   "population_2021": 1085
+  },
+  {
+   "name": "Neurum",
+   "lga": "moreton-bay",
+   "kind": "rural",
+   "postcode": "4514",
+   "lat": -26.9611,
+   "lng": 152.6986,
+   "population_2021": 178
+  },
+  {
+   "name": "New Beith",
+   "lga": "logan",
+   "kind": "rural",
+   "postcode": "4124",
+   "lat": -27.7638,
+   "lng": 152.9388,
+   "population_2021": 5642
+  },
+  {
+   "name": "New Chum",
+   "lga": "ipswich",
+   "kind": "suburb",
+   "postcode": "4303",
+   "lat": -27.618,
+   "lng": 152.8305,
+   "population_2021": 0
+  },
+  {
+   "name": "New Farm",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4005",
+   "lat": -27.4677,
+   "lng": 153.0483,
+   "population_2021": 12197,
+   "inner": true
+  },
+  {
+   "name": "Newmarket",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4051",
+   "lat": -27.4366,
+   "lng": 153.0066,
+   "population_2021": 5083
+  },
+  {
+   "name": "Newport",
+   "lga": "moreton-bay",
+   "kind": "suburb",
+   "postcode": "4020",
+   "lat": -27.2111,
+   "lng": 153.0905,
+   "population_2021": 5964
+  },
+  {
+   "name": "Newstead",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4006",
+   "lat": -27.4536,
+   "lng": 153.0442,
+   "population_2021": 7496,
+   "inner": true
+  },
+  {
+   "name": "Newtown",
+   "lga": "ipswich",
+   "kind": "suburb",
+   "postcode": "4305",
+   "lat": -27.6163,
+   "lng": 152.7769,
+   "population_2021": 1498,
+   "photo": "House in Newtown, Ipswich, Queensland, 2023, 05.jpg"
+  },
+  {
+   "name": "Ningi",
+   "lga": "moreton-bay",
+   "kind": "rural",
+   "postcode": "4511",
+   "lat": -27.0672,
+   "lng": 153.1047,
+   "population_2021": 5349
+  },
+  {
+   "name": "Norman Park",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4170",
+   "lat": -27.4791,
+   "lng": 153.0625,
+   "population_2021": 6842
+  },
+  {
+   "name": "North Booval",
+   "lga": "ipswich",
+   "kind": "suburb",
+   "postcode": "4304",
+   "lat": -27.5975,
+   "lng": 152.7911,
+   "population_2021": 3041
+  },
+  {
+   "name": "North Ipswich",
+   "lga": "ipswich",
+   "kind": "suburb",
+   "postcode": "4305",
+   "lat": -27.5944,
+   "lng": 152.7608,
+   "population_2021": 4527,
+   "photo": "Hotel Cecil, North Ipswich (2009).jpg"
+  },
+  {
+   "name": "North Lakes",
+   "lga": "moreton-bay",
+   "kind": "town",
+   "postcode": "4509",
+   "lat": -27.2244,
+   "lng": 153.0138,
+   "population_2021": 23030
+  },
+  {
+   "name": "North Maclean",
+   "lga": "logan",
+   "kind": "rural",
+   "postcode": "4280",
+   "lat": -27.7663,
+   "lng": 152.9977,
+   "population_2021": 1581
+  },
+  {
+   "name": "North Stradbroke Island",
+   "lga": "redlands",
+   "kind": "island",
+   "postcode": "4183",
+   "lat": -27.57,
+   "lng": 153.4466,
+   "population_2021": 181
+  },
+  {
+   "name": "North Tivoli",
+   "lga": "ipswich",
+   "kind": "suburb",
+   "postcode": "4305",
+   "lat": -27.58,
+   "lng": 152.7888,
+   "population_2021": 84
+  },
+  {
+   "name": "Northgate",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4013",
+   "lat": -27.39,
+   "lng": 153.0733,
+   "population_2021": 4876
+  },
+  {
+   "name": "Nudgee",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4014",
+   "lat": -27.3705,
+   "lng": 153.09,
+   "population_2021": 4377,
+   "photo": "St Vincents Rd, Nudgee - September 2014.jpg"
+  },
+  {
+   "name": "Nudgee Beach",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4014",
+   "lat": -27.3539,
+   "lng": 153.0968,
+   "population_2021": 308
+  },
+  {
+   "name": "Nundah",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4012",
+   "lat": -27.4025,
+   "lng": 153.0636,
+   "population_2021": 13098
+  },
+  {
+   "name": "Ocean View",
+   "lga": "moreton-bay",
+   "kind": "rural",
+   "postcode": "4521",
+   "lat": -27.1283,
+   "lng": 152.7994,
+   "population_2021": 1022
+  },
+  {
+   "name": "One Mile",
+   "lga": "ipswich",
+   "kind": "suburb",
+   "postcode": "4305",
+   "lat": -27.6347,
+   "lng": 152.738,
+   "population_2021": 2038
+  },
+  {
+   "name": "Ormiston",
+   "lga": "redlands",
+   "kind": "rural",
+   "postcode": "4160",
+   "lat": -27.5122,
+   "lng": 153.2541,
+   "population_2021": 6379
+  },
+  {
+   "name": "Oxley",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4075",
+   "lat": -27.5616,
+   "lng": 152.9755,
+   "population_2021": 9100
+  },
+  {
+   "name": "Paddington",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4064",
+   "lat": -27.4594,
+   "lng": 153.0011,
+   "population_2021": 9063,
+   "inner": true
+  },
+  {
+   "name": "Pallara",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4110",
+   "lat": -27.6208,
+   "lng": 153.005,
+   "population_2021": 3861
+  },
+  {
+   "name": "Park Ridge",
+   "lga": "logan",
+   "kind": "suburb",
+   "postcode": "4125",
+   "lat": -27.7041,
+   "lng": 153.0633,
+   "population_2021": 8455
+  },
+  {
+   "name": "Park Ridge South",
+   "lga": "logan",
+   "kind": "rural",
+   "postcode": "4125",
+   "lat": -27.7272,
+   "lng": 153.035,
+   "population_2021": 1680
+  },
+  {
+   "name": "Parkinson",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4115",
+   "lat": -27.6436,
+   "lng": 153.0291,
+   "population_2021": 11148
+  },
+  {
+   "name": "Peak Crossing",
+   "lga": "ipswich",
+   "kind": "suburb",
+   "postcode": "4306",
+   "lat": -27.7836,
+   "lng": 152.7303,
+   "population_2021": 1016
+  },
+  {
+   "name": "Peel Island",
+   "lga": "redlands",
+   "kind": "island",
+   "postcode": "4184",
+   "lat": -27.498,
+   "lng": 153.3538,
+   "population_2021": 0
+  },
+  {
+   "name": "Petrie",
+   "lga": "moreton-bay",
+   "kind": "town",
+   "postcode": "4502",
+   "lat": -27.263,
+   "lng": 152.975,
+   "population_2021": 8722
+  },
+  {
+   "name": "Petrie Terrace",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4000",
+   "lat": -27.4632,
+   "lng": 153.0132,
+   "population_2021": 1168,
+   "inner": true
+  },
+  {
+   "name": "Pine Mountain",
+   "lga": "ipswich",
+   "kind": "rural",
+   "postcode": "4306",
+   "lat": -27.535,
+   "lng": 152.72,
+   "population_2021": 1695,
+   "photo": "St Michael's Catholic Church, Pine Mountain, 2006 01.jpg"
+  },
+  {
+   "name": "Pinjarra Hills",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4069",
+   "lat": -27.5381,
+   "lng": 152.906,
+   "population_2021": 771
+  },
+  {
+   "name": "Pinkenba",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4008",
+   "lat": -27.4058,
+   "lng": 153.1408,
+   "population_2021": 350,
+   "no_photo": true
+  },
+  {
+   "name": "Point Lookout",
+   "lga": "redlands",
+   "kind": "island",
+   "postcode": "4183",
+   "lat": -27.4297,
+   "lng": 153.54,
+   "population_2021": 785
+  },
+  {
+   "name": "Port of Brisbane",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4178",
+   "lat": -27.3802,
+   "lng": 153.1802,
+   "population_2021": 0
+  },
+  {
+   "name": "Priestdale",
+   "lga": "logan",
+   "kind": "suburb",
+   "postcode": "4127",
+   "lat": -27.6077,
+   "lng": 153.1663,
+   "population_2021": 160
+  },
+  {
+   "name": "Pullenvale",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4069",
+   "lat": -27.5116,
+   "lng": 152.8766,
+   "population_2021": 3276
+  },
+  {
+   "name": "Purga",
+   "lga": "ipswich",
+   "kind": "rural",
+   "postcode": "4306",
+   "lat": -27.6983,
+   "lng": 152.713,
+   "population_2021": 561
+  },
+  {
+   "name": "Raceview",
+   "lga": "ipswich",
+   "kind": "suburb",
+   "postcode": "4305",
+   "lat": -27.638,
+   "lng": 152.7772,
+   "population_2021": 9699
+  },
+  {
+   "name": "Ransome",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4154",
+   "lat": -27.4859,
+   "lng": 153.1802,
+   "population_2021": 429
+  },
+  {
+   "name": "Red Hill",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4059",
+   "lat": -27.4511,
+   "lng": 153.0038,
+   "population_2021": 5834,
+   "inner": true
+  },
+  {
+   "name": "Redbank",
+   "lga": "ipswich",
+   "kind": "suburb",
+   "postcode": "4301",
+   "lat": -27.603,
+   "lng": 152.8733,
+   "population_2021": 2931
+  },
+  {
+   "name": "Redbank Plains",
+   "lga": "ipswich",
+   "kind": "suburb",
+   "postcode": "4301",
+   "lat": -27.6519,
+   "lng": 152.848,
+   "population_2021": 24349,
+   "photo": "Cedar Road at Redbank Plains, Queensland.jpg"
+  },
+  {
+   "name": "Redcliffe",
+   "lga": "moreton-bay",
+   "kind": "town",
+   "postcode": "4020",
+   "lat": -27.2278,
+   "lng": 153.075,
+   "population_2021": 10460
+  },
+  {
+   "name": "Redland Bay",
+   "lga": "redlands",
+   "kind": "town",
+   "postcode": "4165",
+   "lat": -27.645,
+   "lng": 153.2855,
+   "population_2021": 17056
+  },
+  {
+   "name": "Regents Park",
+   "lga": "logan",
+   "kind": "suburb",
+   "postcode": "4118",
+   "lat": -27.6766,
+   "lng": 153.0419,
+   "population_2021": 11103
+  },
+  {
+   "name": "Richlands",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4077",
+   "lat": -27.5886,
+   "lng": 152.9538,
+   "population_2021": 5621
+  },
+  {
+   "name": "Ripley",
+   "lga": "ipswich",
+   "kind": "suburb",
+   "postcode": "4306",
+   "lat": -27.6727,
+   "lng": 152.7827,
+   "population_2021": 4288
+  },
+  {
+   "name": "Riverbend",
+   "lga": "logan",
+   "kind": "rural",
+   "postcode": "4280",
+   "lat": -27.8277,
+   "lng": 152.9722,
+   "population_2021": 661
+  },
+  {
+   "name": "Riverhills",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4074",
+   "lat": -27.5614,
+   "lng": 152.9093,
+   "population_2021": 4121
+  },
+  {
+   "name": "Riverview",
+   "lga": "ipswich",
+   "kind": "suburb",
+   "postcode": "4303",
+   "lat": -27.5927,
+   "lng": 152.8474,
+   "population_2021": 3067
+  },
+  {
+   "name": "Robertson",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4109",
+   "lat": -27.5666,
+   "lng": 153.0563,
+   "population_2021": 4749
+  },
+  {
+   "name": "Rochedale",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4123",
+   "lat": -27.5706,
+   "lng": 153.1242,
+   "population_2021": 7633
+  },
+  {
+   "name": "Rochedale South",
+   "lga": "logan",
+   "kind": "suburb",
+   "postcode": "4123",
+   "lat": -27.5991,
+   "lng": 153.1297,
+   "population_2021": 15228
+  },
+  {
+   "name": "Rocklea",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4106",
+   "lat": -27.5525,
+   "lng": 153.0027,
+   "population_2021": 1672,
+   "photo": "Oxley Creek Canoe Trail, Rocklea, Queensland 05.jpg"
+  },
+  {
+   "name": "Rocksberg",
+   "lga": "moreton-bay",
+   "kind": "rural",
+   "postcode": "4510",
+   "lat": -27.1125,
+   "lng": 152.8428,
+   "population_2021": 277
+  },
+  {
+   "name": "Rosewood",
+   "lga": "ipswich",
+   "kind": "town",
+   "postcode": "4340",
+   "lat": -27.638,
+   "lng": 152.5927,
+   "population_2021": 3263
+  },
+  {
+   "name": "Rothwell",
+   "lga": "moreton-bay",
+   "kind": "suburb",
+   "postcode": "4022",
+   "lat": -27.2144,
+   "lng": 153.0527,
+   "population_2021": 7538
+  },
+  {
+   "name": "Runcorn",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4113",
+   "lat": -27.598,
+   "lng": 153.0794,
+   "population_2021": 14199
+  },
+  {
+   "name": "Rush Creek",
+   "lga": "moreton-bay",
+   "kind": "rural",
+   "postcode": "4521",
+   "lat": -27.2049,
+   "lng": 152.8666,
+   "population_2021": 152
+  },
+  {
+   "name": "Russell Island",
+   "lga": "redlands",
+   "kind": "island",
+   "postcode": "4184",
+   "lat": -27.673,
+   "lng": 153.3847,
+   "population_2021": 3698
+  },
+  {
+   "name": "Sadliers Crossing",
+   "lga": "ipswich",
+   "kind": "suburb",
+   "postcode": "4305",
+   "lat": -27.6141,
+   "lng": 152.7455,
+   "population_2021": 1358
+  },
+  {
+   "name": "Salisbury",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4107",
+   "lat": -27.5519,
+   "lng": 153.0311,
+   "population_2021": 6790
+  },
+  {
+   "name": "Samford Valley",
+   "lga": "moreton-bay",
+   "kind": "rural",
+   "postcode": "4520",
+   "lat": -27.3705,
+   "lng": 152.8691,
+   "population_2021": 3208
+  },
+  {
+   "name": "Samford Village",
+   "lga": "moreton-bay",
+   "kind": "town",
+   "postcode": "4520",
+   "lat": -27.3736,
+   "lng": 152.8858,
+   "population_2021": 819
+  },
+  {
+   "name": "Samsonvale",
+   "lga": "moreton-bay",
+   "kind": "rural",
+   "postcode": "4520",
+   "lat": -27.2619,
+   "lng": 152.858,
+   "population_2021": 674
+  },
+  {
+   "name": "Sandgate",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4017",
+   "lat": -27.3167,
+   "lng": 153.0641,
+   "population_2021": 4926,
+   "photo": "View of Dowse Lagoon from shelter. Sandgate, near Brisbane, Australia - panoramio.jpg"
+  },
+  {
+   "name": "Sandstone Point",
+   "lga": "moreton-bay",
+   "kind": "rural",
+   "postcode": "4511",
+   "lat": -27.0736,
+   "lng": 153.1233,
+   "population_2021": 4094
+  },
+  {
+   "name": "Scarborough",
+   "lga": "moreton-bay",
+   "kind": "suburb",
+   "postcode": "4020",
+   "lat": -27.2049,
+   "lng": 153.1102,
+   "population_2021": 9178
+  },
+  {
+   "name": "Seven Hills",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4170",
+   "lat": -27.4791,
+   "lng": 153.075,
+   "population_2021": 2732
+  },
+  {
+   "name": "Seventeen Mile Rocks",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4073",
+   "lat": -27.5474,
+   "lng": 152.9547,
+   "population_2021": 2699
+  },
+  {
+   "name": "Shailer Park",
+   "lga": "logan",
+   "kind": "suburb",
+   "postcode": "4128",
+   "lat": -27.6505,
+   "lng": 153.1755,
+   "population_2021": 12182
+  },
+  {
+   "name": "Sheldon",
+   "lga": "redlands",
+   "kind": "rural",
+   "postcode": "4157",
+   "lat": -27.5858,
+   "lng": 153.1977,
+   "population_2021": 1762
+  },
+  {
+   "name": "Sherwood",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4075",
+   "lat": -27.5314,
+   "lng": 152.983,
+   "population_2021": 6082
+  },
+  {
+   "name": "Shorncliffe",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4017",
+   "lat": -27.3272,
+   "lng": 153.0794,
+   "population_2021": 1907
+  },
+  {
+   "name": "Silkstone",
+   "lga": "ipswich",
+   "kind": "suburb",
+   "postcode": "4304",
+   "lat": -27.623,
+   "lng": 152.79,
+   "population_2021": 3830
+  },
+  {
+   "name": "Silverbark Ridge",
+   "lga": "logan",
+   "kind": "rural",
+   "postcode": "4124",
+   "lat": -27.7897,
+   "lng": 152.9233,
+   "population_2021": 0
+  },
+  {
+   "name": "Sinnamon Park",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4073",
+   "lat": -27.5452,
+   "lng": 152.948,
+   "population_2021": 6590
+  },
+  {
+   "name": "Slacks Creek",
+   "lga": "logan",
+   "kind": "suburb",
+   "postcode": "4127",
+   "lat": -27.6444,
+   "lng": 153.1347,
+   "population_2021": 10408,
+   "photo": "St Mark's Anglican Church, Slacks Creek - old church, 2006.JPG"
+  },
+  {
+   "name": "South Brisbane",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4101",
+   "lat": -27.4802,
+   "lng": 153.0205,
+   "population_2021": 14292,
+   "inner": true
+  },
+  {
+   "name": "South Maclean",
+   "lga": "logan",
+   "kind": "rural",
+   "postcode": "4280",
+   "lat": -27.7972,
+   "lng": 152.9922,
+   "population_2021": 2232
+  },
+  {
+   "name": "South Ripley",
+   "lga": "ipswich",
+   "kind": "rural",
+   "postcode": "4306",
+   "lat": -27.7216,
+   "lng": 152.8238,
+   "population_2021": 4069
+  },
+  {
+   "name": "Spring Hill",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4000",
+   "lat": -27.4594,
+   "lng": 153.0261,
+   "population_2021": 6593,
+   "inner": true
+  },
+  {
+   "name": "Spring Mountain",
+   "lga": "ipswich",
+   "kind": "rural",
+   "postcode": "4300",
+   "lat": -27.7069,
+   "lng": 152.883,
+   "population_2021": 6085
+  },
+  {
+   "name": "Springfield",
+   "lga": "ipswich",
+   "kind": "suburb",
+   "postcode": "4300",
+   "lat": -27.6558,
+   "lng": 152.9091,
+   "population_2021": 7322
+  },
+  {
+   "name": "Springfield Central",
+   "lga": "ipswich",
+   "kind": "town",
+   "postcode": "4300",
+   "lat": -27.6855,
+   "lng": 152.9041,
+   "population_2021": 234
+  },
+  {
+   "name": "Springfield Lakes",
+   "lga": "ipswich",
+   "kind": "suburb",
+   "postcode": "4300",
+   "lat": -27.6827,
+   "lng": 152.9127,
+   "population_2021": 17211
+  },
+  {
+   "name": "Springwood",
+   "lga": "logan",
+   "kind": "town",
+   "postcode": "4127",
+   "lat": -27.6213,
+   "lng": 153.1372,
+   "population_2021": 9710
+  },
+  {
+   "name": "St Lucia",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4067",
+   "lat": -27.4983,
+   "lng": 153.0094,
+   "population_2021": 12220
+  },
+  {
+   "name": "Stafford",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4053",
+   "lat": -27.4122,
+   "lng": 153.0102,
+   "population_2021": 6978
+  },
+  {
+   "name": "Stafford Heights",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "lat": -27.3955,
+   "lng": 153.0105,
+   "population_2021": 6992,
+   "postcode": "4053",
+   "photo": "View of Brisbane city from Stafford Heights - panoramio.jpg"
+  },
+  {
+   "name": "Stanmore",
+   "lga": "moreton-bay",
+   "kind": "rural",
+   "postcode": "4514",
+   "lat": -26.8938,
+   "lng": 152.7913,
+   "population_2021": 454
+  },
+  {
+   "name": "Stockleigh",
+   "lga": "logan",
+   "kind": "rural",
+   "postcode": "4280",
+   "lat": -27.7719,
+   "lng": 153.0572,
+   "population_2021": 1152
+  },
+  {
+   "name": "Stones Corner",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4120",
+   "lat": -27.4988,
+   "lng": 153.0466,
+   "population_2021": 2336
+  },
+  {
+   "name": "Stony Creek",
+   "lga": "moreton-bay",
+   "kind": "rural",
+   "postcode": "4514",
+   "lat": -26.9191,
+   "lng": 152.7119,
+   "population_2021": 245,
+   "no_photo": true
+  },
+  {
+   "name": "Strathpine",
+   "lga": "moreton-bay",
+   "kind": "town",
+   "postcode": "4500",
+   "lat": -27.3019,
+   "lng": 152.9888,
+   "population_2021": 10647
+  },
+  {
+   "name": "Stretton",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4116",
+   "lat": -27.6236,
+   "lng": 153.068,
+   "population_2021": 4686
+  },
+  {
+   "name": "Sumner",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4074",
+   "lat": -27.5636,
+   "lng": 152.9344,
+   "population_2021": 603
+  },
+  {
+   "name": "Sunnybank",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4109",
+   "lat": -27.5819,
+   "lng": 153.0555,
+   "population_2021": 8892
+  },
+  {
+   "name": "Sunnybank Hills",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4109",
+   "lat": -27.5955,
+   "lng": 153.0516,
+   "population_2021": 18085
+  },
+  {
+   "name": "Swanbank",
+   "lga": "ipswich",
+   "kind": "rural",
+   "postcode": "4306",
+   "lat": -27.6597,
+   "lng": 152.8188,
+   "population_2021": 0
+  },
+  {
+   "name": "Taigum",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4018",
+   "lat": -27.3416,
+   "lng": 153.0461,
+   "population_2021": 7801
+  },
+  {
+   "name": "Tallegalla",
+   "lga": "ipswich",
+   "kind": "rural",
+   "postcode": "4340",
+   "lat": -27.59,
+   "lng": 152.5547,
+   "population_2021": 351,
+   "photo": "Tallegalla State School (former) (2009).jpg"
+  },
+  {
+   "name": "Tamborine",
+   "lga": "logan",
+   "kind": "rural",
+   "postcode": "4270",
+   "lat": -27.8808,
+   "lng": 153.1302,
+   "population_2021": 4388
+  },
+  {
+   "name": "Tanah Merah",
+   "lga": "logan",
+   "kind": "suburb",
+   "postcode": "4128",
+   "lat": -27.6705,
+   "lng": 153.1694,
+   "population_2021": 4754
+  },
+  {
+   "name": "Taringa",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4068",
+   "lat": -27.4927,
+   "lng": 152.9844,
+   "population_2021": 8732
+  },
+  {
+   "name": "Tarragindi",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4121",
+   "lat": -27.5275,
+   "lng": 153.0464,
+   "population_2021": 11035
+  },
+  {
+   "name": "Teneriffe",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4005",
+   "lat": -27.4572,
+   "lng": 153.045,
+   "population_2021": 5520,
+   "inner": true
+  },
+  {
+   "name": "Tennyson",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4105",
+   "lat": -27.5275,
+   "lng": 153.0022,
+   "population_2021": 1109,
+   "photo": "House in Tennyson, Queensland 116.jpg"
+  },
+  {
+   "name": "Thagoona",
+   "lga": "ipswich",
+   "kind": "rural",
+   "postcode": "4306",
+   "lat": -27.6269,
+   "lng": 152.6313,
+   "population_2021": 1077
+  },
+  {
+   "name": "The Bluff",
+   "lga": "ipswich",
+   "kind": "rural",
+   "postcode": "4340",
+   "lat": -27.615,
+   "lng": 152.5341,
+   "population_2021": 53,
+   "photo": "View from The Bluff, looking north - panoramio.jpg"
+  },
+  {
+   "name": "The Gap",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4061",
+   "lat": -27.4416,
+   "lng": 152.9444,
+   "population_2021": 17318
+  },
+  {
+   "name": "Thorneside",
+   "lga": "redlands",
+   "kind": "rural",
+   "postcode": "4158",
+   "lat": -27.4872,
+   "lng": 153.1994,
+   "population_2021": 3877
+  },
+  {
+   "name": "Thornlands",
+   "lga": "redlands",
+   "kind": "rural",
+   "postcode": "4164",
+   "lat": -27.5677,
+   "lng": 153.258,
+   "population_2021": 19263
+  },
+  {
+   "name": "Tingalpa",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4173",
+   "lat": -27.4733,
+   "lng": 153.1291,
+   "population_2021": 8461
+  },
+  {
+   "name": "Tivoli",
+   "lga": "ipswich",
+   "kind": "suburb",
+   "postcode": "4305",
+   "lat": -27.5863,
+   "lng": 152.7747,
+   "population_2021": 1460
+  },
+  {
+   "name": "Toorbul",
+   "lga": "moreton-bay",
+   "kind": "rural",
+   "postcode": "4510",
+   "lat": -27.0363,
+   "lng": 153.1002,
+   "population_2021": 958
+  },
+  {
+   "name": "Toowong",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4066",
+   "lat": -27.4816,
+   "lng": 152.99,
+   "population_2021": 12556
+  },
+  {
+   "name": "Underwood",
+   "lga": "logan",
+   "kind": "suburb",
+   "postcode": "4119",
+   "lat": -27.6069,
+   "lng": 153.1127,
+   "population_2021": 6809
+  },
+  {
+   "name": "Undullah",
+   "lga": "logan",
+   "kind": "rural",
+   "postcode": "4285",
+   "lat": -27.832,
+   "lng": 152.852,
+   "population_2021": 24
+  },
+  {
+   "name": "Upper Brookfield",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4069",
+   "lat": -27.4697,
+   "lng": 152.853,
+   "population_2021": 857
+  },
+  {
+   "name": "Upper Caboolture",
+   "lga": "moreton-bay",
+   "kind": "rural",
+   "postcode": "4510",
+   "lat": -27.1178,
+   "lng": 152.8994,
+   "population_2021": 5087
+  },
+  {
+   "name": "Upper Kedron",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4055",
+   "lat": -27.4188,
+   "lng": 152.9191,
+   "population_2021": 5800
+  },
+  {
+   "name": "Upper Mount Gravatt",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4122",
+   "lat": -27.5552,
+   "lng": 153.0797,
+   "population_2021": 10800
+  },
+  {
+   "name": "Veresdale",
+   "lga": "logan",
+   "kind": "rural",
+   "postcode": "4285",
+   "lat": -27.9089,
+   "lng": 152.978,
+   "population_2021": 414
+  },
+  {
+   "name": "Veresdale Scrub",
+   "lga": "logan",
+   "kind": "rural",
+   "postcode": "4285",
+   "lat": -27.9188,
+   "lng": 153.0147,
+   "population_2021": 548,
+   "photo": "Veresdale Scrub State School, 2020.jpg"
+  },
+  {
+   "name": "Victoria Point",
+   "lga": "redlands",
+   "kind": "town",
+   "postcode": "4165",
+   "lat": -27.5891,
+   "lng": 153.2888,
+   "population_2021": 15140,
+   "photo": "Victoria Point Jetty, Queensland, 2026, 01.jpg"
+  },
+  {
+   "name": "Virginia",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4014",
+   "lat": -27.3761,
+   "lng": 153.0635,
+   "population_2021": 2395
+  },
+  {
+   "name": "Wacol",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4076",
+   "lat": -27.583,
+   "lng": 152.9205,
+   "population_2021": 4253
+  },
+  {
+   "name": "Wagtail Grove",
+   "lga": "moreton-bay",
+   "kind": "rural",
+   "postcode": "4513",
+   "lat": -27.105,
+   "lng": 152.8808
+  },
+  {
+   "name": "Wakerley",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4154",
+   "lat": -27.4816,
+   "lng": 153.1591,
+   "population_2021": 8718
+  },
+  {
+   "name": "Walloon",
+   "lga": "ipswich",
+   "kind": "town",
+   "postcode": "4306",
+   "lat": -27.6055,
+   "lng": 152.6647,
+   "population_2021": 2305
+  },
+  {
+   "name": "Wamuran",
+   "lga": "moreton-bay",
+   "kind": "rural",
+   "postcode": "4512",
+   "lat": -27.0402,
+   "lng": 152.8613,
+   "population_2021": 3374,
+   "photo": "Kilcoy railway at Wamuran Queensland.jpg"
+  },
+  {
+   "name": "Wamuran Basin",
+   "lga": "moreton-bay",
+   "kind": "rural",
+   "postcode": "4512",
+   "lat": -27.0491,
+   "lng": 152.8227,
+   "population_2021": 199,
+   "no_photo": true
+  },
+  {
+   "name": "Waraba",
+   "lga": "moreton-bay",
+   "kind": "rural",
+   "postcode": "4513",
+   "lat": -27.0867,
+   "lng": 152.8783
+  },
+  {
+   "name": "Warner",
+   "lga": "moreton-bay",
+   "kind": "suburb",
+   "postcode": "4500",
+   "lat": -27.313,
+   "lng": 152.9497,
+   "population_2021": 12264
+  },
+  {
+   "name": "Waterford",
+   "lga": "logan",
+   "kind": "rural",
+   "postcode": "4133",
+   "lat": -27.715,
+   "lng": 153.1427,
+   "population_2021": 5796
+  },
+  {
+   "name": "Waterford West",
+   "lga": "logan",
+   "kind": "suburb",
+   "postcode": "4133",
+   "lat": -27.6913,
+   "lng": 153.128,
+   "population_2021": 6942
+  },
+  {
+   "name": "Wavell Heights",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4012",
+   "lat": -27.3927,
+   "lng": 153.0469,
+   "population_2021": 10336,
+   "photo": "City of Brisbane views from Wavell Heights, Queensland, 2026.jpg"
+  },
+  {
+   "name": "Wellington Point",
+   "lga": "redlands",
+   "kind": "suburb",
+   "postcode": "4160",
+   "lat": -27.498,
+   "lng": 153.2358,
+   "population_2021": 12661
+  },
+  {
+   "name": "Welsby",
+   "lga": "moreton-bay",
+   "kind": "island",
+   "postcode": "4507",
+   "lat": -26.9866,
+   "lng": 153.1236,
+   "population_2021": 0
+  },
+  {
+   "name": "West End",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4101",
+   "lat": -27.483,
+   "lng": 153.0066,
+   "population_2021": 14730,
+   "inner": true
+  },
+  {
+   "name": "West Ipswich",
+   "lga": "ipswich",
+   "kind": "suburb",
+   "postcode": "4305",
+   "lat": -27.6202,
+   "lng": 152.7483,
+   "population_2021": 512
+  },
+  {
+   "name": "Westlake",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4074",
+   "lat": -27.5489,
+   "lng": 152.9124,
+   "population_2021": 4547
+  },
+  {
+   "name": "White Patch",
+   "lga": "moreton-bay",
+   "kind": "island",
+   "postcode": "4507",
+   "lat": -27.03,
+   "lng": 153.1236,
+   "population_2021": 150
+  },
+  {
+   "name": "White Rock",
+   "lga": "ipswich",
+   "kind": "rural",
+   "postcode": "4306",
+   "lat": -27.695,
+   "lng": 152.8488,
+   "population_2021": 0,
+   "photo": "Nugum - White Rock QLD.jpg"
+  },
+  {
+   "name": "Whiteside",
+   "lga": "moreton-bay",
+   "kind": "suburb",
+   "postcode": "4503",
+   "lat": -27.2466,
+   "lng": 152.9211,
+   "population_2021": 810
+  },
+  {
+   "name": "Wights Mountain",
+   "lga": "moreton-bay",
+   "kind": "rural",
+   "postcode": "4520",
+   "lat": -27.3963,
+   "lng": 152.8475,
+   "population_2021": 767
+  },
+  {
+   "name": "Willawong",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4110",
+   "lat": -27.5941,
+   "lng": 153.0047,
+   "population_2021": 145
+  },
+  {
+   "name": "Willowbank",
+   "lga": "ipswich",
+   "kind": "rural",
+   "postcode": "4306",
+   "lat": -27.6819,
+   "lng": 152.6736,
+   "population_2021": 1351
+  },
+  {
+   "name": "Wilston",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4051",
+   "lat": -27.4361,
+   "lng": 153.0166,
+   "population_2021": 4110
+  },
+  {
+   "name": "Windaroo",
+   "lga": "logan",
+   "kind": "suburb",
+   "postcode": "4207",
+   "lat": -27.7455,
+   "lng": 153.1936,
+   "population_2021": 2771
+  },
+  {
+   "name": "Windsor",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4030",
+   "lat": -27.4352,
+   "lng": 153.0291,
+   "population_2021": 7811
+  },
+  {
+   "name": "Wishart",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4122",
+   "lat": -27.5561,
+   "lng": 153.1027,
+   "population_2021": 11333
+  },
+  {
+   "name": "Wolffdene",
+   "lga": "logan",
+   "kind": "rural",
+   "postcode": "4207",
+   "lat": -27.7805,
+   "lng": 153.1741,
+   "population_2021": 266
+  },
+  {
+   "name": "Woodend",
+   "lga": "ipswich",
+   "kind": "suburb",
+   "postcode": "4305",
+   "lat": -27.6047,
+   "lng": 152.753,
+   "population_2021": 1483
+  },
+  {
+   "name": "Woodford",
+   "lga": "moreton-bay",
+   "kind": "town",
+   "postcode": "4514",
+   "lat": -26.9408,
+   "lng": 152.7669,
+   "population_2021": 4022
+  },
+  {
+   "name": "Woodhill",
+   "lga": "logan",
+   "kind": "rural",
+   "postcode": "4285",
+   "lat": -27.8852,
+   "lng": 152.9733,
+   "population_2021": 1231
+  },
+  {
+   "name": "Woodridge",
+   "lga": "logan",
+   "kind": "rural",
+   "postcode": "4114",
+   "lat": -27.6316,
+   "lng": 153.1094,
+   "population_2021": 12982
+  },
+  {
+   "name": "Woody Point",
+   "lga": "moreton-bay",
+   "kind": "suburb",
+   "postcode": "4019",
+   "lat": -27.2544,
+   "lng": 153.1016,
+   "population_2021": 4548
+  },
+  {
+   "name": "Woolloongabba",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4102",
+   "lat": -27.4913,
+   "lng": 153.0383,
+   "population_2021": 8687,
+   "inner": true
+  },
+  {
+   "name": "Wooloowin",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4030",
+   "lat": -27.4197,
+   "lng": 153.0416,
+   "population_2021": 4029
+  },
+  {
+   "name": "Woolshed",
+   "lga": "ipswich",
+   "kind": "rural",
+   "postcode": "4340",
+   "lat": -27.598,
+   "lng": 152.5019,
+   "population_2021": 8
+  },
+  {
+   "name": "Woorim",
+   "lga": "moreton-bay",
+   "kind": "island",
+   "postcode": "4507",
+   "lat": -27.0699,
+   "lng": 153.2034,
+   "population_2021": 1843
+  },
+  {
+   "name": "Wulkuraka",
+   "lga": "ipswich",
+   "kind": "suburb",
+   "postcode": "4305",
+   "lat": -27.6144,
+   "lng": 152.7261,
+   "population_2021": 1325
+  },
+  {
+   "name": "Wynnum",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4178",
+   "lat": -27.4358,
+   "lng": 153.1691,
+   "population_2021": 14036
+  },
+  {
+   "name": "Wynnum West",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4178",
+   "lat": -27.4497,
+   "lng": 153.1538,
+   "population_2021": 12790
+  },
+  {
+   "name": "Yamanto",
+   "lga": "ipswich",
+   "kind": "suburb",
+   "postcode": "4305",
+   "lat": -27.6497,
+   "lng": 152.7402,
+   "population_2021": 4971
+  },
+  {
+   "name": "Yarrabilba",
+   "lga": "logan",
+   "kind": "town",
+   "postcode": "4207",
+   "lat": -27.8141,
+   "lng": 153.1211,
+   "population_2021": 10240
+  },
+  {
+   "name": "Yeerongpilly",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4105",
+   "lat": -27.53,
+   "lng": 153.0119,
+   "population_2021": 2033
+  },
+  {
+   "name": "Yeronga",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4104",
+   "lat": -27.5136,
+   "lng": 153.015,
+   "population_2021": 7062
+  },
+  {
+   "name": "Yugar",
+   "lga": "moreton-bay",
+   "kind": "rural",
+   "postcode": "4520",
+   "lat": -27.3447,
+   "lng": 152.8694,
+   "population_2021": 406
+  },
+  {
+   "name": "Zillmere",
+   "lga": "brisbane",
+   "kind": "suburb",
+   "postcode": "4034",
+   "lat": -27.3553,
+   "lng": 153.0399,
+   "population_2021": 9323
+  }
+ ],
+ "sources": [
+  {
+   "t": "List of Brisbane suburbs — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/List_of_Brisbane_suburbs"
+  },
+  {
+   "t": "City of Brisbane — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/City_of_Brisbane"
+  },
+  {
+   "t": "Logan City — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Logan_City"
+  },
+  {
+   "t": "City of Ipswich — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/City_of_Ipswich"
+  },
+  {
+   "t": "City of Moreton Bay — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/City_of_Moreton_Bay"
+  },
+  {
+   "t": "Redland City — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Redland_City"
+  },
+  {
+   "t": "2021 Census QuickStats: Greater Brisbane — Australian Bureau of Statistics",
+   "u": "https://www.abs.gov.au/census/find-census-data/quickstats/2021/3GBRI"
+  },
+  {
+   "t": "Regional population 2024-25 — Australian Bureau of Statistics",
+   "u": "https://www.abs.gov.au/statistics/people/population/regional-population/2024-25"
+  },
+  {
+   "t": "Councillors and wards — Brisbane City Council",
+   "u": "https://www.brisbane.qld.gov.au/about-council/councillors-and-wards"
+  }
+ ],
+ "checked": "2026-11-30"
+}

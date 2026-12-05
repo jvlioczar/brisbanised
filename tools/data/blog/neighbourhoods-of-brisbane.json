@@ -1,0 +1,117 @@
+{
+ "slug": "neighbourhoods-of-brisbane",
+ "order": 8,
+ "date": "2026-11-30",
+ "title": {
+  "en": "Five Brisbane neighbourhoods with character",
+  "pt": "Cinco bairros de Brisbane com personalidade"
+ },
+ "dek": {
+  "en": "Live music in the Valley, Greek history in West End, a riverside peninsula, a hill of Queenslanders and an old seaside resort on the bay. Go on, pick a favourite.",
+  "pt": "Música ao vivo no Valley, história grega em West End, uma península à beira-rio, um morro de casas Queenslander e um antigo balneário na baía. Vai, escolha o seu favorito."
+ },
+ "image": "File:AUS Brisbane, West End, Boundary Street 005.jpg",
+ "intro": {
+  "en": "Locals call almost every place in Greater Brisbane a suburb, from the inner city to the bay (yes, even the ones a stone's throw from the CBD). Some of them have a personality you notice within ten minutes of walking around: a main street, a history, a crowd.\n\nThese five are among the easiest to get to know, and among the hardest to leave. Four sit within a few kilometres of the CBD; the fifth is a train ride away on the shore of Bramble Bay, and worth every minute of the trip.",
+  "pt": "Na Grande Brisbane, quase todo lugar é chamado de suburb, do centro até a baía (sim, até os que ficam a dois passos do centro). Alguns têm uma personalidade que você percebe em dez minutos de caminhada: uma rua principal, uma história, um público.\n\nEstes cinco estão entre os mais fáceis de conhecer, e entre os mais difíceis de largar. Quatro ficam a poucos quilômetros do centro; o quinto está a uma viagem de trem, na beira da Bramble Bay, e vale cada minuto do trajeto."
+ },
+ "items": [
+  {
+   "title": {
+    "en": "Fortitude Valley",
+    "pt": "Fortitude Valley"
+   },
+   "text": {
+    "en": "The Valley takes its name from the Fortitude, the ship that brought Scottish immigrants in 1849, and in 2005 it became Australia's first Special Entertainment Precinct. Live music is its signature, on stages such as The Tivoli and The Triffid, with the Brunswick Street Mall, Chinatown and a web of laneways in between. By day, look up at the old department stores, McWhirters and the 1902 TC Beirne building.",
+    "pt": "O Valley leva o nome do Fortitude, o navio que trouxe imigrantes escoceses em 1849, e em 2005 se tornou o primeiro Special Entertainment Precinct da Austrália. Música ao vivo é a marca do bairro, em palcos como The Tivoli e The Triffid, com o Brunswick Street Mall, a Chinatown e uma rede de vielas no meio. De dia, repare nas antigas lojas de departamento, a McWhirters e o prédio da TC Beirne, de 1902."
+   },
+   "image": "File:McWhirters shopping centre, Fortiude Valley, Queensland, 2020, 02.jpg",
+   "place_slug": "fortitude-valley"
+  },
+  {
+   "title": {
+    "en": "West End",
+    "pt": "West End"
+   },
+   "text": {
+    "en": "Across the river from the CBD, West End (Kurilpa in the Aboriginal name) grew around Boundary Street, which once marked the edge of the town and was later used by police to keep Aboriginal people out at night and on Sundays. The suburb became one of Brisbane's great multicultural areas, home by 1980 to about three quarters of the city's Greek community. Today Boundary Street is lined with cafés, bars and small shops, and the Saturday market fills Davies Park by the river.",
+    "pt": "Do outro lado do rio, em frente ao centro, West End (Kurilpa, no nome aborígene) cresceu em volta da Boundary Street, que marcava o limite da cidade e depois foi usada pela polícia para manter os aborígenes fora à noite e aos domingos. O bairro virou um dos grandes polos multiculturais de Brisbane e, em 1980, abrigava cerca de três quartos da comunidade grega da cidade. Hoje a Boundary Street é tomada por cafés, bares e lojinhas, e a feira de sábado lota o Davies Park, à beira do rio."
+   },
+   "image": "File:AUS Brisbane, West End, Boundary Street 018.jpg",
+   "place_slug": "west-end"
+  },
+  {
+   "title": {
+    "en": "New Farm",
+    "pt": "New Farm"
+   },
+   "text": {
+    "en": "New Farm (Binkinba in the Turrbal language) fills a peninsula in a loop of the river; its English name recalls the farm set up here in 1827 to feed the penal colony. At its tip are the jacarandas of New Farm Park and the Brisbane Powerhouse arts centre in an old power station. The Riverwalk carries you on foot or by bike along the water to Howard Smith Wharves and the CBD.",
+    "pt": "New Farm (Binkinba, na língua turrbal) ocupa uma península numa volta do rio; o nome em inglês lembra a fazenda criada ali em 1827 para alimentar a colônia penal. Na ponta ficam os jacarandás do New Farm Park e o centro de artes Brisbane Powerhouse, numa antiga usina elétrica. A Riverwalk leva você a pé ou de bicicleta por cima da água até Howard Smith Wharves e o centro."
+   },
+   "image": "File:Powerhouse Theatre New Farm Park New Farm P1380616a.jpg",
+   "place_slug": "new-farm"
+  },
+  {
+   "title": {
+    "en": "Paddington",
+    "pt": "Paddington"
+   },
+   "text": {
+    "en": "Settled from the 1850s and named after its London namesake, Paddington runs along a ridge about 4.6 km from the CBD. Given Terrace and Latrobe Terrace are lined with boutiques, cafés and antique shops in and around old Queenslander houses. Empire Revival, a vintage market of more than 60 dealers, fills the former Plaza Theatre, and the 1927 water tower watches from the hilltop.",
+    "pt": "Ocupado a partir dos anos 1850 e batizado com o nome do bairro londrino, Paddington se estende por uma crista a cerca de 4,6 km do centro. A Given Terrace e a Latrobe Terrace têm butiques, cafés e antiquários dentro e em volta de antigas casas Queenslander. O Empire Revival, um mercado vintage com mais de 60 comerciantes, ocupa o antigo Plaza Theatre, e a caixa-d'água de 1927 vigia tudo do alto do morro."
+   },
+   "image": "File:House, Latrobe Terrace, Paddington, Queensland, 2020, 07.jpg",
+   "place_slug": "paddington-latrobe-terrace"
+  },
+  {
+   "title": {
+    "en": "Sandgate and Shorncliffe",
+    "pt": "Sandgate e Shorncliffe"
+   },
+   "text": {
+    "en": "About 20 km north-east of the CBD, Sandgate was Brisbane's seaside resort: named after a town in Kent, it became a borough in 1880, got its railway in 1882 and joined Brisbane in 1925. Next door at Shorncliffe, the rebuilt timber pier stretches 351.5 m into Bramble Bay, and the waterfront path called Lovers Walk links the two. Every Easter the Brisbane to Gladstone yacht race starts off this shore.",
+    "pt": "A cerca de 20 km a nordeste do centro, Sandgate foi o balneário de Brisbane: batizada em homenagem a uma cidade de Kent, virou município em 1880, ganhou a ferrovia em 1882 e foi incorporada a Brisbane em 1925. Ao lado, em Shorncliffe, o píer de madeira reconstruído avança 351,5 m sobre a Bramble Bay, e o caminho à beira-mar chamado Lovers Walk liga os dois bairros. Toda Páscoa, a regata Brisbane to Gladstone larga desta costa."
+   },
+   "image": "File:Shorncliffe Pier, Queensland, 2020, 19.jpg",
+   "place_slug": "sandgate-shorncliffe"
+  }
+ ],
+ "outro": {
+  "en": "These are five of hundreds, so there is plenty more exploring to do. The geography page lists every suburb and locality in the five councils of Greater Brisbane, with population figures from the 2021 census.",
+  "pt": "Estes são cinco entre centenas, então ainda tem muito chão pela frente. A página de geografia lista todos os bairros e localidades dos cinco municípios da Grande Brisbane, com a população do censo de 2021."
+ },
+ "cta": {
+  "route": "geography",
+  "label": {
+   "en": "See all 464 suburbs and localities",
+   "pt": "Veja os 464 bairros e localidades"
+  }
+ },
+ "sources": [
+  {
+   "t": "Fortitude Valley, Queensland — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Fortitude_Valley"
+  },
+  {
+   "t": "West End, Queensland — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/West_End,_Queensland"
+  },
+  {
+   "t": "New Farm, Queensland — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/New_Farm,_Queensland"
+  },
+  {
+   "t": "Paddington, Queensland — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Paddington,_Queensland"
+  },
+  {
+   "t": "Sandgate, Queensland — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Sandgate,_Queensland"
+  },
+  {
+   "t": "Brisbane — Wikivoyage",
+   "u": "https://en.wikivoyage.org/wiki/Brisbane"
+  }
+ ]
+}

@@ -1,0 +1,935 @@
+{
+ "checked": "2026-11-30",
+ "intro": {
+  "en": "Some events come round every year; others happen once and change the city for good. Brisbane has staged a handful of the second kind: a Commonwealth Games that left two stadiums behind, a world's fair that turned an industrial riverbank into South Bank Parklands, World Cup finals, a gathering of world leaders and, in 2032, the Olympic and Paralympic Games.\n\nEach page below tells the story of one of these moments: what happened, where it happened and what the city still has to show for it. Many of the venues are open to visit, so you can stand where history was made.",
+  "pt": "Alguns eventos voltam todo ano; outros acontecem uma vez só e mudam a cidade para sempre. Brisbane já recebeu alguns desse segundo tipo: Jogos da Commonwealth que deixaram dois estádios de herança, uma exposição mundial que transformou uma margem industrial do rio no South Bank Parklands, finais de Copa do Mundo, um encontro de líderes mundiais e, em 2032, os Jogos Olímpicos e Paralímpicos.\n\nCada página abaixo conta a história de um desses momentos: o que aconteceu, onde aconteceu e o que a cidade ainda guarda dele. Muitos dos locais estão abertos à visita, então dá para pisar onde a história foi feita."
+ },
+ "sources": [
+  {
+   "t": "When the world comes to town: Expo 88 — Queensland State Archives",
+   "u": "https://blogs.archives.qld.gov.au/2021/10/29/when-the-world-comes-to-town-expo-88/"
+  },
+  {
+   "t": "History Wall — Suncorp Stadium",
+   "u": "https://suncorpstadium.com.au/about/history-and-honours/history-wall"
+  },
+  {
+   "t": "Delivering 2032 and Beyond: Major legacy infrastructure delivered for Greater Brisbane in Games Plan — Queensland Government",
+   "u": "https://statements.qld.gov.au/statements/102240"
+  },
+  {
+   "t": "History of Brisbane — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/History_of_Brisbane"
+  }
+ ],
+ "events": [
+  {
+   "slug": "commonwealth-games-1982",
+   "name": {
+    "en": "1982 Commonwealth Games",
+    "pt": "Jogos da Commonwealth de 1982"
+   },
+   "year": 1982,
+   "dates": {
+    "en": "30 September – 9 October 1982",
+    "pt": "30 de setembro a 9 de outubro de 1982"
+   },
+   "kind": "sport",
+   "venues": [
+    {
+     "name": "QEII Stadium / QSAC, Nathan",
+     "slug": "qsac"
+    },
+    {
+     "name": "Sleeman Sports Complex, Chandler",
+     "slug": "sleeman-sports-complex"
+    },
+    {
+     "name": "Brisbane City Hall",
+     "slug": "brisbane-city-hall"
+    },
+    {
+     "name": "The Gabba",
+     "slug": "the-gabba"
+    }
+   ],
+   "summary": {
+    "en": "Brisbane's first big international sporting event brought a record 46 nations to Nathan and Chandler, and left the city two venues and a winking kangaroo called Matilda.",
+    "pt": "O primeiro grande evento esportivo internacional de Brisbane reuniu um recorde de 46 nações em Nathan e Chandler e deixou à cidade duas arenas e uma mascote inesquecível: Matilda, um canguru que piscava."
+   },
+   "desc": {
+    "en": "The XII Commonwealth Games filled ten days of spring 1982 and set records for the number of nations, sports and athletes. Brisbane was confirmed as host in 1976 with no rival left in the vote, after a campaign led by Lord Mayor Clem Jones. Prince Philip opened the Games at the new QEII Stadium in Nathan on a day so windy that the parachutists had to wait for the closing ceremony, which the Queen attended.\n\nAthletics and archery were held at QEII, while swimming, diving, track cycling and weightlifting went to the purpose-built complex at Chandler, and Griffith University's Nathan campus housed the athletes. Outside the stadiums, Aboriginal and Torres Strait Islander activists used the world's attention to march for land rights and against Queensland's restrictive laws; police made many arrests, and the protests are now remembered as a landmark of the movement.\n\nBoth main venues are still in use. QEII, whose uncovered stands were meant to be temporary but were kept after public pressure, is now the Queensland Sport and Athletics Centre, and Chandler is the Sleeman Sports Complex, due for an upgrade for 2032. In 2009 the Games were named one of Queensland's Q150 Icons as a 'defining moment'.",
+    "pt": "Os XII Jogos da Commonwealth ocuparam dez dias da primavera de 1982 e bateram recordes de nações, modalidades e atletas. Brisbane foi confirmada como sede em 1976, sem nenhuma rival restante na votação, depois de uma campanha liderada pelo prefeito Clem Jones. O príncipe Philip abriu os Jogos no novo QEII Stadium, em Nathan, num dia de tanto vento que os paraquedistas tiveram de esperar pela cerimônia de encerramento, que contou com a presença da rainha.\n\nO atletismo e o tiro com arco ficaram no QEII; natação, saltos ornamentais, ciclismo de pista e levantamento de peso foram para o complexo construído para a ocasião em Chandler, e o campus de Nathan da Griffith University hospedou os atletas. Fora dos estádios, ativistas aborígenes e das Ilhas do Estreito de Torres aproveitaram a atenção do mundo para marchar pelo direito à terra e contra as leis restritivas de Queensland; a polícia fez muitas prisões, e os protestos são lembrados hoje como um marco do movimento.\n\nAs duas arenas principais continuam em uso. O QEII, cujas arquibancadas descobertas deveriam ser provisórias mas ficaram por pressão popular, é hoje o Queensland Sport and Athletics Centre, e Chandler virou o Sleeman Sports Complex, que será reformado para 2032. Em 2009, os Jogos foram escolhidos um dos Ícones Q150 de Queensland como \"momento decisivo\"."
+   },
+   "facts": [
+    {
+     "en": "46 nations and territories and 1,583 athletes took part, both records for the Games at the time.",
+     "pt": "46 nações e territórios e 1.583 atletas participaram, ambos recordes dos Jogos na época."
+    },
+    {
+     "en": "QEII Stadium was built with room for about 58,000 spectators.",
+     "pt": "O QEII Stadium foi construído com lugar para cerca de 58 mil espectadores."
+    },
+    {
+     "en": "Australia topped the medal table; its shooters alone won 14 medals, seven of them gold.",
+     "pt": "A Austrália liderou o quadro de medalhas; só os atiradores somaram 14 medalhas, sete delas de ouro."
+    },
+    {
+     "en": "Robert de Castella won the marathon, run on roads beside the Brisbane River.",
+     "pt": "Robert de Castella venceu a maratona, disputada em ruas à beira do rio Brisbane."
+    },
+    {
+     "en": "Matilda, the mascot, was a 13-metre mechanical kangaroo that winked at the crowd.",
+     "pt": "A mascote Matilda era um canguru mecânico de 13 metros que piscava para o público."
+    }
+   ],
+   "legacy": [
+    {
+     "en": "QEII Stadium is now the Queensland Sport and Athletics Centre (QSAC), still used for athletics.",
+     "pt": "O QEII Stadium é hoje o Queensland Sport and Athletics Centre (QSAC), ainda usado para o atletismo."
+    },
+    {
+     "en": "The Chandler venues became the Sleeman Sports Complex, joined in 2016 by the Anna Meares Velodrome.",
+     "pt": "As instalações de Chandler viraram o Sleeman Sports Complex, ao qual se somou em 2016 o Anna Meares Velodrome."
+    }
+   ],
+   "image": "File:Commonwealth Games Opening Ceremony - Brisbane 1982.jpg",
+   "wiki": "https://en.wikipedia.org/wiki/1982_Commonwealth_Games",
+   "sources": [
+    {
+     "t": "1982 Commonwealth Games — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/1982_Commonwealth_Games"
+    },
+    {
+     "t": "Celebrating the 40-year anniversary of the Brisbane 1982 Commonwealth Games — Commonwealth Games Australia",
+     "u": "https://commonwealthgames.com.au/celebrating-the-40-year-anniversary-of-the-brisbane-1982-commonwealth-games/"
+    },
+    {
+     "t": "Choreographed group formations at the Brisbane Commonwealth Games Opening Ceremony, 1982 — State Library of Queensland",
+     "u": "https://www.slq.qld.gov.au/blog/choreographed-group-formations-brisbane-commonwealth-games-opening-ceremony-1982"
+    },
+    {
+     "t": "Queensland Sport and Athletics Centre — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Queensland_Sport_and_Athletics_Centre"
+    }
+   ]
+  },
+  {
+   "slug": "rugby-world-cup-1987",
+   "name": {
+    "en": "1987 Rugby World Cup in Brisbane",
+    "pt": "Copa do Mundo de Rúgbi de 1987 em Brisbane"
+   },
+   "year": 1987,
+   "dates": {
+    "en": "24 May – 14 June 1987 (Brisbane matches)",
+    "pt": "24 de maio a 14 de junho de 1987 (jogos em Brisbane)"
+   },
+   "kind": "sport",
+   "venues": [
+    {
+     "name": "Ballymore Stadium",
+     "slug": "ballymore-stadium"
+    }
+   ],
+   "summary": {
+    "en": "The very first Rugby World Cup put five matches at Ballymore, including a quarter-final and the semi-final in which New Zealand crushed Wales on the way to the title.",
+    "pt": "A primeiríssima Copa do Mundo de Rúgbi levou cinco jogos ao Ballymore, entre eles uma quarta de final e a semifinal em que a Nova Zelândia arrasou o País de Gales a caminho do título."
+   },
+   "desc": {
+    "en": "Rugby union's first World Cup was shared by New Zealand and Australia in May and June 1987. Sixteen teams were invited rather than qualifying, and South Africa was left out because of the sporting boycott over apartheid. Australia staged 11 of the 32 matches at just two grounds, one in Sydney and Ballymore in Brisbane, the home of Queensland rugby in the inner-north suburb of Herston.\n\nBallymore hosted five games. The pool stage brought Japan against the United States, Australia against the United States and Ireland against Tonga. Then Wales knocked England out with a 16–3 quarter-final win, and on 14 June a crowd of 22,576 watched New Zealand beat Wales 49–6 in the semi-final. Six days later the All Blacks lifted the first Webb Ellis Cup in Auckland.\n\nThe tournament showed that a rugby world championship could work, and it has since grown into one of the biggest events in world sport. Brisbane came back as a host city in 2003 and will again in 2027. Ballymore is still the headquarters of Queensland rugby union, and from 2021 it was rebuilt around the National Rugby Training Centre, home base of the Wallaroos.",
+    "pt": "A primeira Copa do Mundo de rúgbi union foi dividida entre Nova Zelândia e Austrália em maio e junho de 1987. As dezesseis seleções foram convidadas, sem eliminatórias, e a África do Sul ficou de fora por causa do boicote esportivo contra o apartheid. A Austrália recebeu 11 das 32 partidas em apenas dois estádios, um em Sydney e o Ballymore, em Brisbane, casa do rúgbi de Queensland no bairro de Herston, ao norte do centro.\n\nO Ballymore recebeu cinco jogos. Na fase de grupos, Japão x Estados Unidos, Austrália x Estados Unidos e Irlanda x Tonga. Depois, o País de Gales eliminou a Inglaterra com uma vitória por 16 a 3 nas quartas de final, e em 14 de junho um público de 22.576 pessoas viu a Nova Zelândia bater Gales por 49 a 6 na semifinal. Seis dias depois, os All Blacks ergueram a primeira Webb Ellis Cup em Auckland.\n\nO torneio provou que um mundial de rúgbi era viável e virou um dos maiores eventos do esporte mundial. Brisbane voltou a ser sede em 2003 e será de novo em 2027. O Ballymore continua sendo a sede do rúgbi union de Queensland e, a partir de 2021, foi reconstruído em torno do National Rugby Training Centre, base das Wallaroos, a seleção feminina."
+   },
+   "facts": [
+    {
+     "en": "Ballymore staged five of the tournament's 32 matches: three pool games, a quarter-final and a semi-final.",
+     "pt": "O Ballymore recebeu cinco das 32 partidas do torneio: três jogos de grupo, uma quarta de final e uma semifinal."
+    },
+    {
+     "en": "Wales beat England 16–3 in the quarter-final at Ballymore on 8 June 1987.",
+     "pt": "Gales venceu a Inglaterra por 16 a 3 nas quartas de final no Ballymore, em 8 de junho de 1987."
+    },
+    {
+     "en": "New Zealand beat Wales 49–6 in the semi-final on 14 June 1987, before 22,576 spectators.",
+     "pt": "A Nova Zelândia venceu Gales por 49 a 6 na semifinal de 14 de junho de 1987, diante de 22.576 espectadores."
+    },
+    {
+     "en": "Australia beat the United States 47–12 in their pool match at Ballymore on 31 May 1987.",
+     "pt": "A Austrália venceu os Estados Unidos por 47 a 12 no jogo de grupo no Ballymore, em 31 de maio de 1987."
+    },
+    {
+     "en": "New Zealand went on to beat France 29–9 in the final at Eden Park, Auckland.",
+     "pt": "A Nova Zelândia depois venceu a França por 29 a 9 na final, no Eden Park, em Auckland."
+    }
+   ],
+   "wiki": "https://en.wikipedia.org/wiki/1987_Rugby_World_Cup",
+   "sources": [
+    {
+     "t": "1987 Rugby World Cup — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/1987_Rugby_World_Cup"
+    },
+    {
+     "t": "Ballymore Stadium — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Ballymore_Stadium"
+    },
+    {
+     "t": "New Zealand v Wales, Men's Rugby World Cup 1987 — World Rugby",
+     "u": "https://www.world.rugby/match/626"
+    }
+   ]
+  },
+  {
+   "slug": "world-expo-88",
+   "name": {
+    "en": "World Expo 88",
+    "pt": "World Expo 88"
+   },
+   "year": 1988,
+   "dates": {
+    "en": "30 April – 30 October 1988",
+    "pt": "30 de abril a 30 de outubro de 1988"
+   },
+   "kind": "expo",
+   "venues": [
+    {
+     "name": "South Bank Parklands",
+     "slug": "south-bank-parklands"
+    },
+    {
+     "name": "Nepal Peace Pagoda",
+     "slug": "nepal-peace-pagoda"
+    }
+   ],
+   "summary": {
+    "en": "A six-month world's fair on a run-down riverbank drew more than 18 million visits, changed how Brisbane saw itself and left the city South Bank Parklands.",
+    "pt": "Uma exposição mundial de seis meses numa margem de rio degradada somou mais de 18 milhões de visitas, mudou a forma como Brisbane se via e deixou de herança o South Bank Parklands."
+   },
+   "desc": {
+    "en": "World Expo 88 was a specialised world exposition on the theme 'Leisure in the Age of Technology' and the biggest event of Australia's Bicentenary year. Queen Elizabeth II opened it on 30 April 1988, and for six months the gates stayed open from 10 am to 10 pm on a site of about 40 hectares in South Brisbane, largely old industrial land across the river from the city centre.\n\nGovernments, states and companies filled around a hundred pavilions. New Zealand's, with its Footrot Flats show, was among the favourites, and Nepal built a hand-carved wooden pagoda. A monorail looped the grounds, sculptures stood at every turn, and lasers and fireworks lit the river each night. Crowds far outran the forecasts, with about 100,000 people on an average day, many of them locals with season passes. The compulsory acquisition and clearing of the site was also criticised at the time.\n\nThe government first meant to sell the land for development, but a public campaign won it for the people, and South Bank Parklands opened on the site in June 1992. The Nepal Peace Pagoda stayed after a petition, the Riverstage moved to the City Botanic Gardens, the Japanese garden went to Mount Coot-tha and the 88-metre Skyneedle still stands in South Brisbane.",
+    "pt": "A World Expo 88 foi uma exposição mundial especializada com o tema \"O lazer na era da tecnologia\" e o maior evento do ano do Bicentenário da Austrália. A rainha Elizabeth II a inaugurou em 30 de abril de 1988, e por seis meses os portões ficaram abertos das 10h às 22h num terreno de cerca de 40 hectares em South Brisbane, em boa parte antiga área industrial do outro lado do rio, em frente ao centro.\n\nGovernos, estados e empresas ocuparam cerca de cem pavilhões. O da Nova Zelândia, com o show de Footrot Flats, estava entre os preferidos, e o Nepal construiu um pagode de madeira entalhado à mão. Um monotrilho circulava pelo parque, havia esculturas por toda parte, e lasers e fogos iluminavam o rio todas as noites. O público superou de longe as previsões, com cerca de 100 mil pessoas num dia comum, muitas delas moradores com passe de temporada. A desapropriação e a demolição da área também foram criticadas na época.\n\nO governo pretendia vender o terreno para incorporação, mas uma campanha popular o garantiu para o público, e o South Bank Parklands abriu no local em junho de 1992. O Pagode da Paz do Nepal ficou depois de um abaixo-assinado, o Riverstage foi para o City Botanic Gardens, o jardim japonês foi para o Mount Coot-tha e a Skyneedle, de 88 metros, continua de pé em South Brisbane."
+   },
+   "facts": [
+    {
+     "en": "Total attendance passed 18 million, more than double the 7.8 million first forecast.",
+     "pt": "O público total passou de 18 milhões, mais que o dobro dos 7,8 milhões previstos inicialmente."
+    },
+    {
+     "en": "The busiest day was 29 October 1988, the eve of the closing, with 184,000 visitors.",
+     "pt": "O dia mais movimentado foi 29 de outubro de 1988, véspera do encerramento, com 184 mil visitantes."
+    },
+    {
+     "en": "About 500,000 season passes were sold, mostly to Queenslanders, according to Queensland State Archives.",
+     "pt": "Cerca de 500 mil passes de temporada foram vendidos, a maioria para moradores de Queensland, segundo o Queensland State Archives."
+    },
+    {
+     "en": "The monorail ran on 2.3 km of track and could carry up to 44,000 passengers a day.",
+     "pt": "O monotrilho tinha 2,3 km de trilhos e podia levar até 44 mil passageiros por dia."
+    },
+    {
+     "en": "About 70,000 people signed the petition to keep the Nepal Peace Pagoda in Brisbane, according to Queensland State Archives.",
+     "pt": "Cerca de 70 mil pessoas assinaram o abaixo-assinado para manter o Pagode da Paz do Nepal em Brisbane, segundo o Queensland State Archives."
+    }
+   ],
+   "legacy": [
+    {
+     "en": "South Bank Parklands opened on the Expo site on 20 June 1992.",
+     "pt": "O South Bank Parklands abriu no terreno da Expo em 20 de junho de 1992."
+    },
+    {
+     "en": "The Japanese garden from the Japan pavilion was moved to the Brisbane Botanic Gardens at Mount Coot-tha.",
+     "pt": "O jardim japonês do pavilhão do Japão foi transferido para o Brisbane Botanic Gardens, no Mount Coot-tha."
+    },
+    {
+     "en": "Expo sculptures such as Morning Star II, now in the City Botanic Gardens, are still on show around the city.",
+     "pt": "Esculturas da Expo, como Morning Star II, hoje no City Botanic Gardens, continuam expostas pela cidade."
+    },
+    {
+     "en": "The Wheel of Brisbane went up at South Bank in 2008 to mark the Expo's 20th anniversary.",
+     "pt": "A Wheel of Brisbane foi instalada em South Bank em 2008 para marcar os 20 anos da Expo."
+    }
+   ],
+   "image": "File:Expo 88 Brisbane River entertainment, Brisbane, c 30 April 1988.jpg",
+   "wiki": "https://en.wikipedia.org/wiki/World_Expo_88",
+   "sources": [
+    {
+     "t": "World Expo 88 — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/World_Expo_88"
+    },
+    {
+     "t": "When the world comes to town: Expo 88 — Queensland State Archives",
+     "u": "https://blogs.archives.qld.gov.au/2021/10/29/when-the-world-comes-to-town-expo-88/"
+    },
+    {
+     "t": "World Expo 88: 25 years of memories — State Library of Queensland",
+     "u": "https://www.slq.qld.gov.au/blog/world-expo-88-25-years-memories"
+    },
+    {
+     "t": "South Bank Parklands — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/South_Bank_Parklands"
+    }
+   ]
+  },
+  {
+   "slug": "sydney-2000-olympic-football-gabba",
+   "name": {
+    "en": "Sydney 2000 Olympic football at the Gabba",
+    "pt": "Futebol olímpico de Sydney 2000 no Gabba"
+   },
+   "year": 2000,
+   "dates": {
+    "en": "13–23 September 2000 (Brisbane matches)",
+    "pt": "13 a 23 de setembro de 2000 (jogos em Brisbane)"
+   },
+   "kind": "sport",
+   "venues": [
+    {
+     "name": "The Gabba",
+     "slug": "the-gabba"
+    }
+   ],
+   "summary": {
+    "en": "Brisbane got its own slice of the Sydney Olympics when the Gabba hosted seven men's football matches, among them Cameroon's famous quarter-final win over Brazil.",
+    "pt": "Brisbane ganhou sua fatia da Olimpíada de Sydney quando o Gabba recebeu sete jogos do futebol masculino, entre eles a famosa vitória de Camarões sobre o Brasil nas quartas de final."
+   },
+   "desc": {
+    "en": "As at most Olympics, the football tournaments of Sydney 2000 were spread well beyond the host city, with matches in Canberra, Adelaide, Melbourne and Brisbane. Brisbane's venue was the Gabba, the Brisbane Cricket Ground in Woolloongabba, which was partway through a staged rebuild that turned it into an all-seater stadium between 1993 and 2005.\n\nThe Gabba staged six men's group matches, including all three of Brazil's. The Brazilians lost 3–1 to South Africa in front of more than 36,000 people before beating Japan to go through. On 23 September the ground hosted a quarter-final between Brazil and Cameroon: reduced to nine men, Cameroon won 2–1 with a golden goal in extra time, then went on to beat Spain on penalties for the gold medal in Sydney.\n\nFor a ground built for cricket and Australian football, it was a rare run of international football in front of big crowds, and an early taste of the Olympics for a city that would win the Games for itself 21 years later. The Gabba is due to host cricket at Brisbane 2032 before the site is redeveloped.",
+    "pt": "Como na maioria das Olimpíadas, os torneios de futebol de Sydney 2000 se espalharam para além da cidade-sede, com jogos em Canberra, Adelaide, Melbourne e Brisbane. O palco de Brisbane foi o Gabba, o Brisbane Cricket Ground, em Woolloongabba, que estava no meio de uma reforma em etapas que o transformou, entre 1993 e 2005, num estádio só com lugares sentados.\n\nO Gabba recebeu seis jogos da fase de grupos do torneio masculino, incluindo os três do Brasil. Os brasileiros perderam por 3 a 1 para a África do Sul diante de mais de 36 mil pessoas, antes de vencer o Japão e se classificar. Em 23 de setembro, o estádio sediou a quarta de final entre Brasil e Camarões: com nove jogadores em campo, Camarões venceu por 2 a 1 com um gol de ouro na prorrogação e depois bateu a Espanha nos pênaltis para ficar com o ouro em Sydney.\n\nPara um estádio feito para o críquete e o futebol australiano, foi uma sequência rara de futebol internacional com grandes públicos, e um aperitivo olímpico para uma cidade que conquistaria os Jogos para si 21 anos depois. O Gabba deve receber o críquete em Brisbane 2032 antes de o terreno ser reurbanizado."
+   },
+   "facts": [
+    {
+     "en": "The Gabba staged seven matches of the men's tournament: six group games and one quarter-final.",
+     "pt": "O Gabba recebeu sete jogos do torneio masculino: seis da fase de grupos e uma quarta de final."
+    },
+    {
+     "en": "South Africa beat Brazil 3–1 at the Gabba on 17 September 2000, before 36,326 spectators.",
+     "pt": "A África do Sul venceu o Brasil por 3 a 1 no Gabba em 17 de setembro de 2000, diante de 36.326 espectadores."
+    },
+    {
+     "en": "The biggest Brisbane crowd, 37,332, came for the Brazil v Cameroon quarter-final.",
+     "pt": "O maior público de Brisbane, 37.332 pessoas, foi o da quarta de final entre Brasil e Camarões."
+    },
+    {
+     "en": "Modeste M'Bami scored Cameroon's golden goal against Brazil in extra time.",
+     "pt": "Modeste M'Bami marcou o gol de ouro de Camarões contra o Brasil na prorrogação."
+    },
+    {
+     "en": "Cameroon went on to win the gold medal, beating Spain on penalties in the final.",
+     "pt": "Camarões acabou campeão olímpico, vencendo a Espanha nos pênaltis na final."
+    }
+   ],
+   "image": "File:The Gabba Panorama.jpg",
+   "wiki": "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_–_Men's_tournament",
+   "sources": [
+    {
+     "t": "Football at the 2000 Summer Olympics – Men's tournament — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_–_Men's_tournament"
+    },
+    {
+     "t": "The Gabba — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/The_Gabba"
+    },
+    {
+     "t": "When Cameroon's Indomitable Lions dominated the Olympics — Olympics.com",
+     "u": "https://olympics.com/en/news/when-cameroons-indomitable-lions-dominated-the-olympics"
+    },
+    {
+     "t": "Mboma: Nothing gave me more pleasure than winning gold — FIFA",
+     "u": "https://inside.fifa.com/en/news/mboma-nothing-gave-me-more-pleasure-than-winning-gold"
+    }
+   ]
+  },
+  {
+   "slug": "goodwill-games-2001",
+   "name": {
+    "en": "2001 Goodwill Games",
+    "pt": "Goodwill Games de 2001"
+   },
+   "year": 2001,
+   "dates": {
+    "en": "29 August – 9 September 2001",
+    "pt": "29 de agosto a 9 de setembro de 2001"
+   },
+   "kind": "sport",
+   "venues": [
+    {
+     "name": "Brisbane Entertainment Centre, Boondall",
+     "slug": "brisbane-entertainment-centre"
+    },
+    {
+     "name": "ANZ Stadium / QSAC, Nathan",
+     "slug": "qsac"
+    },
+    {
+     "name": "Sleeman Sports Complex, Chandler",
+     "slug": "sleeman-sports-complex"
+    },
+    {
+     "name": "Brisbane Convention & Exhibition Centre"
+    },
+    {
+     "name": "South Bank Piazza",
+     "slug": "south-bank-piazza"
+    }
+   ],
+   "summary": {
+    "en": "The last Goodwill Games, and the only ones held outside the United States and Russia, brought about 1,300 athletes from 58 nations and gave the Goodwill Bridge its name.",
+    "pt": "Os últimos Goodwill Games, e os únicos fora dos Estados Unidos e da Rússia, reuniram cerca de 1.300 atletas de 58 países e deram nome à Goodwill Bridge."
+   },
+   "desc": {
+    "en": "The Goodwill Games began in Moscow in 1986 as a Cold War sporting meeting point between the United States and the Soviet Union, staged every four years outside the Olympic cycle. Brisbane hosted the fifth edition in 2001: the first and only time the Games left the United States and Russia, and their only visit to the southern hemisphere.\n\nAbout 1,300 athletes from 58 nations competed in 14 sports over twelve days. Athletics was held at what is now QSAC in Nathan, swimming, diving and cycling at Chandler, gymnastics, basketball, boxing and weightlifting at the Convention and Exhibition Centre in South Brisbane, figure skating at Boondall and beach volleyball at the South Bank Piazza. The opening ceremony at the Brisbane Entertainment Centre featured The Corrs and Keith Urban, and Australia finished on top of the medal table.\n\nSoon after the closing, the organiser, Time Warner, announced there would be no more Goodwill Games, citing falling television ratings, so Brisbane's turned out to be the last. The city's lasting reminder is the Goodwill Bridge, the pedestrian and cycle bridge linking South Bank with Gardens Point, which opened on 21 October 2001 and is named after the Games.",
+    "pt": "Os Goodwill Games (\"Jogos da Boa Vontade\") começaram em Moscou em 1986 como ponto de encontro esportivo entre Estados Unidos e União Soviética na Guerra Fria, realizados a cada quatro anos fora do ciclo olímpico. Brisbane sediou a quinta edição, em 2001: a primeira e única vez que os Jogos saíram dos Estados Unidos e da Rússia, e sua única passagem pelo hemisfério sul.\n\nCerca de 1.300 atletas de 58 países disputaram 14 modalidades ao longo de doze dias. O atletismo foi no atual QSAC, em Nathan; natação, saltos e ciclismo em Chandler; ginástica, basquete, boxe e levantamento de peso no centro de convenções de South Brisbane; patinação artística em Boondall; e vôlei de praia na South Bank Piazza. A cerimônia de abertura, no Brisbane Entertainment Centre, teve The Corrs e Keith Urban, e a Austrália terminou em primeiro no quadro de medalhas.\n\nLogo após o encerramento, a organizadora, Time Warner, anunciou que não haveria mais Goodwill Games, alegando queda de audiência na TV, e a edição de Brisbane acabou sendo a última. A lembrança duradoura na cidade é a Goodwill Bridge, ponte para pedestres e ciclistas que liga South Bank a Gardens Point, inaugurada em 21 de outubro de 2001 e batizada em homenagem aos Jogos."
+   },
+   "facts": [
+    {
+     "en": "About 1,300 athletes from 58 nations took part.",
+     "pt": "Cerca de 1.300 atletas de 58 países participaram."
+    },
+    {
+     "en": "There were 155 events across 14 sports.",
+     "pt": "Foram 155 provas em 14 modalidades."
+    },
+    {
+     "en": "Australia topped the medal table with 29 gold medals and 74 in all, ahead of Russia and the United States.",
+     "pt": "A Austrália liderou o quadro de medalhas com 29 ouros e 74 medalhas no total, à frente de Rússia e Estados Unidos."
+    },
+    {
+     "en": "About 30,000 people saw Michael Johnson anchor the US 4 × 400 m relay to victory, a result later annulled because of a teammate's doping, according to World Athletics.",
+     "pt": "Cerca de 30 mil pessoas viram Michael Johnson fechar a vitória dos EUA no revezamento 4 × 400 m, resultado depois anulado pelo doping de um colega de equipe, segundo a World Athletics."
+    },
+    {
+     "en": "The Goodwill Bridge opened on 21 October 2001, six weeks after the Games ended.",
+     "pt": "A Goodwill Bridge foi inaugurada em 21 de outubro de 2001, seis semanas depois do fim dos Jogos."
+    }
+   ],
+   "legacy": [
+    {
+     "en": "The Goodwill Bridge across the Brisbane River, between South Bank and Gardens Point, carries the Games' name.",
+     "pt": "A Goodwill Bridge, sobre o rio Brisbane, entre South Bank e Gardens Point, leva o nome dos Jogos."
+    }
+   ],
+   "image": "File:The Goodwill Bridge, Brisbane, Queensland 01.jpg",
+   "wiki": "https://en.wikipedia.org/wiki/2001_Goodwill_Games",
+   "sources": [
+    {
+     "t": "2001 Goodwill Games — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/2001_Goodwill_Games"
+    },
+    {
+     "t": "Remembering the Goodwill Games, 20 years on — World Athletics",
+     "u": "https://worldathletics.org/heritage/news/remembering-goodwill-games"
+    },
+    {
+     "t": "Goodwill Bridge — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Goodwill_Bridge"
+    }
+   ]
+  },
+  {
+   "slug": "rugby-world-cup-2003",
+   "name": {
+    "en": "2003 Rugby World Cup in Brisbane",
+    "pt": "Copa do Mundo de Rúgbi de 2003 em Brisbane"
+   },
+   "year": 2003,
+   "dates": {
+    "en": "11 October – 9 November 2003 (Brisbane matches)",
+    "pt": "11 de outubro a 9 de novembro de 2003 (jogos em Brisbane)"
+   },
+   "kind": "sport",
+   "venues": [
+    {
+     "name": "Suncorp Stadium (Lang Park)",
+     "slug": "suncorp-stadium"
+    }
+   ],
+   "summary": {
+    "en": "The freshly rebuilt Suncorp Stadium hosted nine World Cup matches, including two quarter-finals, as England set off on the run that made them champions.",
+    "pt": "O recém-reconstruído Suncorp Stadium recebeu nove jogos da Copa do Mundo, incluindo duas quartas de final, enquanto a Inglaterra iniciava a campanha que a levaria ao título."
+   },
+   "desc": {
+    "en": "The 2003 Rugby World Cup was meant to be shared with New Zealand, but a dispute over stadium signage rights left Australia to stage all 48 matches. Brisbane had something new to show off: Lang Park, the old rugby league ground in Milton, had been rebuilt for about A$280 million as a 52,500-seat rectangular stadium and reopened as Suncorp Stadium in June 2003, only months before the tournament.\n\nSuncorp hosted seven pool matches, among them Australia's 90–8 win over Romania, New Zealand's 91–7 defeat of Tonga and England's 111–13 rout of Uruguay. The second weekend of November brought two quarter-finals: on 8 November Australia beat Scotland 33–16, and the next day England beat Wales 28–17. Both winners met again in the final in Sydney, which England won with Jonny Wilkinson's drop goal in extra time.\n\nThe World Cup was the rebuilt stadium's first big international test, and it confirmed Suncorp as Brisbane's home for large rectangular-field events. Since then it has staged Rugby League World Cup finals, the Asian Cup and the Women's World Cup, and it is set to host quarter-finals again at the 2027 Rugby World Cup.",
+    "pt": "A Copa do Mundo de Rúgbi de 2003 deveria ser dividida com a Nova Zelândia, mas uma disputa sobre os direitos de publicidade nos estádios deixou a Austrália com todas as 48 partidas. Brisbane tinha uma novidade para exibir: o Lang Park, velho campo de rugby league em Milton, foi reconstruído por cerca de 280 milhões de dólares australianos como estádio retangular de 52.500 lugares e reabriu como Suncorp Stadium em junho de 2003, poucos meses antes do torneio.\n\nO Suncorp recebeu sete jogos de grupo, entre eles os 90 a 8 da Austrália sobre a Romênia, os 91 a 7 da Nova Zelândia sobre Tonga e os 111 a 13 da Inglaterra sobre o Uruguai. O segundo fim de semana de novembro trouxe duas quartas de final: em 8 de novembro a Austrália venceu a Escócia por 33 a 16, e no dia seguinte a Inglaterra bateu o País de Gales por 28 a 17. As duas vencedoras voltaram a se encontrar na final em Sydney, vencida pela Inglaterra com o drop goal de Jonny Wilkinson na prorrogação.\n\nA Copa foi o primeiro grande teste internacional do estádio reconstruído e consolidou o Suncorp como a casa de Brisbane para grandes eventos em campo retangular. Desde então ele recebeu finais da Copa do Mundo de Rugby League, a Copa da Ásia e a Copa do Mundo Feminina, e voltará a sediar quartas de final na Copa do Mundo de Rúgbi de 2027."
+   },
+   "facts": [
+    {
+     "en": "Suncorp Stadium hosted nine matches: seven pool games and two quarter-finals.",
+     "pt": "O Suncorp Stadium recebeu nove jogos: sete de grupo e duas quartas de final."
+    },
+    {
+     "en": "The rebuilt stadium cost about A$280 million and seats 52,500.",
+     "pt": "O estádio reconstruído custou cerca de 280 milhões de dólares australianos e tem 52.500 lugares."
+    },
+    {
+     "en": "The biggest Brisbane crowd, 48,778, saw Australia beat Romania 90–8 on 18 October 2003.",
+     "pt": "O maior público de Brisbane, 48.778 pessoas, viu a Austrália vencer a Romênia por 90 a 8 em 18 de outubro de 2003."
+    },
+    {
+     "en": "England beat Uruguay 111–13 at Suncorp on 2 November 2003.",
+     "pt": "A Inglaterra venceu o Uruguai por 111 a 13 no Suncorp em 2 de novembro de 2003."
+    },
+    {
+     "en": "Australia beat Scotland 33–16 (8 November) and England beat Wales 28–17 (9 November) in the Brisbane quarter-finals.",
+     "pt": "A Austrália venceu a Escócia por 33 a 16 (8 de novembro) e a Inglaterra venceu Gales por 28 a 17 (9 de novembro) nas quartas de final de Brisbane."
+    }
+   ],
+   "image": "File:Suncorp Stadium, Brisbane seen from the top of 135 Coronation Drive, in March 2019.jpg",
+   "wiki": "https://en.wikipedia.org/wiki/2003_Rugby_World_Cup",
+   "sources": [
+    {
+     "t": "2003 Rugby World Cup — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/2003_Rugby_World_Cup"
+    },
+    {
+     "t": "Australia v Scotland, Men's Rugby World Cup 2003 — World Rugby",
+     "u": "https://www.world.rugby/match/8214"
+    },
+    {
+     "t": "History Wall — Suncorp Stadium",
+     "u": "https://suncorpstadium.com.au/about/history-and-honours/history-wall"
+    },
+    {
+     "t": "Lang Park — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Lang_Park"
+    }
+   ]
+  },
+  {
+   "slug": "rugby-league-world-cup-finals",
+   "name": {
+    "en": "Rugby League World Cup finals (2008, 2017 and 2026)",
+    "pt": "Finais da Copa do Mundo de Rugby League (2008, 2017 e 2026)"
+   },
+   "year": 2008,
+   "dates": {
+    "en": "22 November 2008, 2 December 2017 and 15 November 2026",
+    "pt": "22 de novembro de 2008, 2 de dezembro de 2017 e 15 de novembro de 2026"
+   },
+   "kind": "sport",
+   "venues": [
+    {
+     "name": "Suncorp Stadium (Lang Park)",
+     "slug": "suncorp-stadium"
+    }
+   ],
+   "summary": {
+    "en": "Every Rugby League World Cup final played in Australia since 2008 has been held in Brisbane, from New Zealand's famous upset to the 2026 double-header.",
+    "pt": "Toda final da Copa do Mundo de Rugby League disputada na Austrália desde 2008 foi em Brisbane, da famosa zebra da Nova Zelândia à rodada dupla de 2026."
+   },
+   "desc": {
+    "en": "Queensland is rugby league country, and Lang Park, now Suncorp Stadium, is its heartland: State of Origin has been played there since the very first game in 1980, and the ground hosted World Cup matches as far back as 1968. When Australia staged the World Cup in 2008, the final came to Brisbane, and it has come back each time the tournament has returned to Australia.\n\nIn 2008 New Zealand stunned the hosts 34–20 in front of 50,599 people, one of the biggest upsets the sport has seen. In 2017 Australia won a tense, low-scoring final 6–0 against England, on the same day the Jillaroos won the women's title at the ground. On 15 November 2026 Brisbane staged another double-header: the Jillaroos beat New Zealand 34–10 and the Kangaroos beat New Zealand 32–12 for Australia's fourth men's title in a row.\n\nThe stadium also hosted semi-finals in 2008 and 2017, and these nights sit alongside a long line of big rugby league occasions there, from State of Origin each winter to the NRL's Magic Round, which has filled the ground over a whole weekend since 2019.",
+    "pt": "Queensland é terra de rugby league, e o Lang Park, hoje Suncorp Stadium, é o coração desse esporte: o State of Origin é disputado ali desde o primeiríssimo jogo, em 1980, e o estádio recebeu partidas de Copa do Mundo já em 1968. Quando a Austrália sediou a Copa em 2008, a final veio para Brisbane, e voltou toda vez que o torneio retornou à Austrália.\n\nEm 2008, a Nova Zelândia surpreendeu os donos da casa por 34 a 20 diante de 50.599 pessoas, uma das maiores zebras da história do esporte. Em 2017, a Austrália venceu uma final tensa e de pouco placar por 6 a 0 contra a Inglaterra, no mesmo dia em que as Jillaroos conquistaram o título feminino no estádio. Em 15 de novembro de 2026, Brisbane recebeu outra rodada dupla: as Jillaroos venceram a Nova Zelândia por 34 a 10 e os Kangaroos bateram a Nova Zelândia por 32 a 12, o quarto título masculino seguido da Austrália.\n\nO estádio também sediou semifinais em 2008 e 2017, e essas noites se somam a uma longa lista de grandes ocasiões do rugby league ali, do State of Origin a cada inverno à Magic Round da NRL, que lota o estádio por um fim de semana inteiro desde 2019."
+   },
+   "facts": [
+    {
+     "en": "50,599 people watched New Zealand beat Australia 34–20 in the 2008 final.",
+     "pt": "50.599 pessoas viram a Nova Zelândia vencer a Austrália por 34 a 20 na final de 2008."
+    },
+    {
+     "en": "Australia beat England 6–0 in the 2017 final, before a crowd of 40,033.",
+     "pt": "A Austrália venceu a Inglaterra por 6 a 0 na final de 2017, diante de 40.033 pessoas."
+    },
+    {
+     "en": "In 2017 Australia won both the men's and the women's finals at the stadium on the same day.",
+     "pt": "Em 2017, a Austrália venceu as finais masculina e feminina no estádio no mesmo dia."
+    },
+    {
+     "en": "On 15 November 2026 Australia beat New Zealand in both finals: 32–12 in the men's and 34–10 in the women's.",
+     "pt": "Em 15 de novembro de 2026, a Austrália venceu a Nova Zelândia nas duas finais: 32 a 12 no masculino e 34 a 10 no feminino."
+    },
+    {
+     "en": "The ground also hosted the 2008 semi-final between New Zealand and England and the 2017 semi-final between Australia and Fiji.",
+     "pt": "O estádio também recebeu a semifinal de 2008 entre Nova Zelândia e Inglaterra e a de 2017 entre Austrália e Fiji."
+    }
+   ],
+   "image": "File:Suncorp Stadium Brisbane Australia 01.jpg",
+   "wiki": "https://en.wikipedia.org/wiki/Rugby_League_World_Cup",
+   "sources": [
+    {
+     "t": "2008 Rugby League World Cup — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/2008_Rugby_League_World_Cup"
+    },
+    {
+     "t": "2017 Rugby League World Cup — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/2017_Rugby_League_World_Cup"
+    },
+    {
+     "t": "2026 Rugby League World Cup — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/2026_Rugby_League_World_Cup"
+    },
+    {
+     "t": "History Wall — Suncorp Stadium",
+     "u": "https://suncorpstadium.com.au/about/history-and-honours/history-wall"
+    },
+    {
+     "t": "Rugby League World Cup 2026 finals: Australia and New Zealand face off in double-header — SBS News",
+     "u": "https://www.sbs.com.au/news/article/rugby-league-world-cup-finals-2026-australia-new-zealand/60rsocbr4"
+    }
+   ]
+  },
+  {
+   "slug": "g20-brisbane-summit-2014",
+   "name": {
+    "en": "2014 G20 Leaders' Summit",
+    "pt": "Cúpula de Líderes do G20 de 2014"
+   },
+   "year": 2014,
+   "dates": {
+    "en": "15–16 November 2014",
+    "pt": "15 e 16 de novembro de 2014"
+   },
+   "kind": "summit",
+   "venues": [
+    {
+     "name": "Brisbane Convention & Exhibition Centre"
+    }
+   ],
+   "summary": {
+    "en": "Leaders of the world's major economies met in South Brisbane for two days, under the largest peacetime security operation Australia had seen, while the city took a public holiday.",
+    "pt": "Líderes das maiores economias do mundo se reuniram em South Brisbane por dois dias, sob a maior operação de segurança em tempos de paz da história da Austrália, enquanto a cidade tirava um feriado."
+   },
+   "desc": {
+    "en": "The G20 brings together the leaders of the world's largest economies, and in 2014 Australia held the presidency. Brisbane was preferred to Sydney, partly because its airport was better placed to handle a surge of official flights, and the ninth leaders' summit met at the Brisbane Convention & Exhibition Centre in South Brisbane, on the site of World Expo Park, the amusement park that had stood beside Expo 88.\n\nFor a week the city ran on security. Queensland passed a special law giving police extra powers inside declared zones, about 6,000 police from across Australia and New Zealand were on duty, and Friday 14 November was made a public holiday in Brisbane so that the city centre would be quiet. Inside, the leaders agreed to aim for an extra 2 per cent of growth and to set up a Global Infrastructure Hub. Climate change had been kept off the formal agenda by the host government, yet it came up anyway, most visibly in a speech by US President Barack Obama at the University of Queensland.\n\nThe summit left no buildings behind, but for one weekend it put Brisbane in front of the world's press: the convention centre's media hub had room for more than 2,500 journalists, then the largest media operation Australia had hosted.",
+    "pt": "O G20 reúne os líderes das maiores economias do mundo, e em 2014 a presidência era da Austrália. Brisbane foi escolhida em vez de Sydney, em parte porque seu aeroporto estava mais preparado para receber a onda de voos oficiais, e a nona cúpula de líderes aconteceu no Brisbane Convention & Exhibition Centre, em South Brisbane, no terreno do World Expo Park, o parque de diversões que funcionou ao lado da Expo 88.\n\nPor uma semana a cidade funcionou em torno da segurança. Queensland aprovou uma lei especial que dava poderes extras à polícia dentro de zonas demarcadas, cerca de 6 mil policiais de toda a Austrália e da Nova Zelândia trabalharam no evento, e a sexta-feira 14 de novembro virou feriado em Brisbane para esvaziar o centro. Lá dentro, os líderes se comprometeram a buscar 2% a mais de crescimento e a criar um Global Infrastructure Hub. O governo anfitrião deixou a mudança climática fora da pauta oficial, mas o tema apareceu mesmo assim, sobretudo num discurso do presidente americano Barack Obama na University of Queensland.\n\nA cúpula não deixou construções, mas por um fim de semana colocou Brisbane diante da imprensa mundial: o centro de mídia do centro de convenções tinha espaço para mais de 2.500 jornalistas, a maior operação de mídia já montada na Austrália até então."
+   },
+   "facts": [
+    {
+     "en": "It was the ninth G20 leaders' summit.",
+     "pt": "Foi a nona cúpula de líderes do G20."
+    },
+    {
+     "en": "The Queensland Police Service called it the largest peacetime security operation in Australian history, with about 6,000 police involved.",
+     "pt": "A polícia de Queensland a classificou como a maior operação de segurança em tempos de paz da história australiana, com cerca de 6 mil policiais envolvidos."
+    },
+    {
+     "en": "Friday 14 November 2014 was a public holiday in the City of Brisbane, set by Queensland law.",
+     "pt": "A sexta-feira 14 de novembro de 2014 foi feriado na cidade de Brisbane, fixado por lei estadual."
+    },
+    {
+     "en": "The media centre had capacity for more than 2,500 journalists.",
+     "pt": "O centro de mídia comportava mais de 2.500 jornalistas."
+    },
+    {
+     "en": "Leaders set a goal of lifting the G20's combined economic output by an extra 2 per cent.",
+     "pt": "Os líderes fixaram a meta de elevar em 2% adicionais a produção econômica somada do G20."
+    }
+   ],
+   "image": "File:Participants of the G20 Summit in Brisbane, Australia - 2014.jpg",
+   "wiki": "https://en.wikipedia.org/wiki/2014_G20_Brisbane_summit",
+   "sources": [
+    {
+     "t": "2014 G20 Brisbane summit — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/2014_G20_Brisbane_summit"
+    },
+    {
+     "t": "Commissioner's Message 2014–15 — Queensland Police Service",
+     "u": "https://police.qld.gov.au/sites/default/files/2018-12/CommissionersMessage-2014-15.pdf"
+    },
+    {
+     "t": "G20 (Safety and Security) Bill 2013, explanatory notes — Queensland Legislation",
+     "u": "https://www.legislation.qld.gov.au/view/pdf/bill.first.exp/bill-2013-1727"
+    },
+    {
+     "t": "Brisbane Convention & Exhibition Centre — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Brisbane_Convention_%26_Exhibition_Centre"
+    }
+   ]
+  },
+  {
+   "slug": "afc-asian-cup-2015",
+   "name": {
+    "en": "2015 AFC Asian Cup in Brisbane",
+    "pt": "Copa da Ásia de 2015 em Brisbane"
+   },
+   "year": 2015,
+   "dates": {
+    "en": "10–22 January 2015 (Brisbane matches)",
+    "pt": "10 a 22 de janeiro de 2015 (jogos em Brisbane)"
+   },
+   "kind": "sport",
+   "venues": [
+    {
+     "name": "Suncorp Stadium (Lang Park)",
+     "slug": "suncorp-stadium"
+    }
+   ],
+   "summary": {
+    "en": "Asia's football championship left the continent for the first time, and Brisbane hosted seven matches, including the quarter-final where Tim Cahill's overhead kick sank China.",
+    "pt": "O campeonato asiático de futebol saiu do continente pela primeira vez, e Brisbane recebeu sete jogos, incluindo a quarta de final em que o voleio de bicicleta de Tim Cahill derrubou a China."
+   },
+   "desc": {
+    "en": "The AFC Asian Cup is the championship of the Asian Football Confederation, which Australia joined in 2006. In January 2015 Australia became the first country outside Asia to host it, as the only bidder, with 16 teams playing in Sydney, Melbourne, Brisbane, Canberra and Newcastle.\n\nBrisbane's matches were played at Suncorp Stadium, known as Brisbane Stadium for the tournament. It staged six group games, featuring China, Saudi Arabia, Uzbekistan, Jordan, Iraq, Japan, Iran and the United Arab Emirates, as well as the hosts, who lost 1–0 to South Korea before 48,513 people. On 22 January the Socceroos came back for the quarter-final against China, and Tim Cahill scored both goals in a 2–0 win, the first with a spectacular overhead kick early in the second half.\n\nNine days later Australia beat South Korea 2–1 after extra time in the Sydney final to win their first Asian title. For Brisbane, the tournament was part of a run of big international football at Suncorp that peaked eight years later with the Women's World Cup.",
+    "pt": "A Copa da Ásia é o campeonato da Confederação Asiática de Futebol, à qual a Austrália se filiou em 2006. Em janeiro de 2015, a Austrália, única candidata, se tornou o primeiro país fora da Ásia a sediá-la, com 16 seleções jogando em Sydney, Melbourne, Brisbane, Canberra e Newcastle.\n\nOs jogos de Brisbane foram no Suncorp Stadium, chamado de Brisbane Stadium durante o torneio. Ele recebeu seis partidas da fase de grupos, com China, Arábia Saudita, Uzbequistão, Jordânia, Iraque, Japão, Irã e Emirados Árabes Unidos, além dos donos da casa, que perderam por 1 a 0 para a Coreia do Sul diante de 48.513 pessoas. Em 22 de janeiro, os Socceroos voltaram para a quarta de final contra a China, e Tim Cahill marcou os dois gols da vitória por 2 a 0, o primeiro com uma bicicleta espetacular no começo do segundo tempo.\n\nNove dias depois, a Austrália venceu a Coreia do Sul por 2 a 1 na prorrogação, na final em Sydney, e conquistou seu primeiro título asiático. Para Brisbane, o torneio fez parte de uma sequência de grandes jogos internacionais de futebol no Suncorp, que chegou ao auge oito anos depois com a Copa do Mundo Feminina."
+   },
+   "facts": [
+    {
+     "en": "It was the first Asian Cup played outside Asia.",
+     "pt": "Foi a primeira Copa da Ásia disputada fora da Ásia."
+    },
+    {
+     "en": "Suncorp Stadium hosted seven matches: six group games and one quarter-final.",
+     "pt": "O Suncorp Stadium recebeu sete jogos: seis da fase de grupos e uma quarta de final."
+    },
+    {
+     "en": "The biggest Brisbane crowd, 48,513, saw South Korea beat Australia 1–0 on 17 January 2015.",
+     "pt": "O maior público de Brisbane, 48.513 pessoas, viu a Coreia do Sul vencer a Austrália por 1 a 0 em 17 de janeiro de 2015."
+    },
+    {
+     "en": "Tim Cahill scored both goals as Australia beat China 2–0 in the quarter-final on 22 January 2015, watched by 46,067.",
+     "pt": "Tim Cahill marcou os dois gols da vitória da Austrália por 2 a 0 sobre a China nas quartas de final, em 22 de janeiro de 2015, diante de 46.067 pessoas."
+    },
+    {
+     "en": "Australia went on to win the final 2–1 against South Korea after extra time in Sydney on 31 January 2015.",
+     "pt": "A Austrália depois venceu a Coreia do Sul por 2 a 1 na prorrogação, na final em Sydney, em 31 de janeiro de 2015."
+    }
+   ],
+   "image": "File:Suncorp Stadium, Milton Road facade, Brisbane 02.jpg",
+   "wiki": "https://en.wikipedia.org/wiki/2015_AFC_Asian_Cup",
+   "sources": [
+    {
+     "t": "2015 AFC Asian Cup — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/2015_AFC_Asian_Cup"
+    },
+    {
+     "t": "Postecoglou piles praise on two-goal hero Cahill — Asian Football Confederation",
+     "u": "https://www.the-afc.com/en/more/news/postecoglou_piles_praise_on_two-goal_hero_cahill.html"
+    },
+    {
+     "t": "Cahill's brace sends Australia into Asian Cup semis — Al Jazeera",
+     "u": "https://www.aljazeera.com/sports/2015/1/22/cahills-brace-sends-australia-into-asian-cup-semis"
+    },
+    {
+     "t": "History Wall — Suncorp Stadium",
+     "u": "https://suncorpstadium.com.au/about/history-and-honours/history-wall"
+    }
+   ]
+  },
+  {
+   "slug": "fifa-womens-world-cup-2023",
+   "name": {
+    "en": "2023 FIFA Women's World Cup in Brisbane",
+    "pt": "Copa do Mundo Feminina da FIFA de 2023 em Brisbane"
+   },
+   "year": 2023,
+   "dates": {
+    "en": "22 July – 19 August 2023 (Brisbane matches)",
+    "pt": "22 de julho a 19 de agosto de 2023 (jogos em Brisbane)"
+   },
+   "kind": "sport",
+   "venues": [
+    {
+     "name": "Suncorp Stadium (Lang Park)",
+     "slug": "suncorp-stadium"
+    }
+   ],
+   "summary": {
+    "en": "Brisbane hosted eight matches of the first Women's World Cup in the southern hemisphere, including the Matildas' unforgettable quarter-final shootout against France.",
+    "pt": "Brisbane recebeu oito jogos da primeira Copa do Mundo Feminina no hemisfério sul, incluindo a inesquecível disputa de pênaltis das Matildas contra a França nas quartas de final."
+   },
+   "desc": {
+    "en": "The ninth Women's World Cup, shared by Australia and New Zealand in July and August 2023, was the first held in the southern hemisphere, the first with two host nations and the first with 32 teams. Brisbane's venue was Suncorp Stadium, called Brisbane Stadium under FIFA's rules on sponsor names, with seating set at 49,461 for the tournament.\n\nThe city saw eight matches. The group stage brought England against Haiti, France against Brazil and the Matildas' 3–2 loss to Nigeria, among others, and England then beat Nigeria on penalties in the round of 16. The night that passed into legend was 12 August: Australia and France drew 0–0, and the quarter-final went to a ten-round penalty shootout, the longest in World Cup history, which the Matildas won 7–6 to reach their first semi-final. After losing that semi-final to England in Sydney, they came back to Brisbane for the third-place match and lost 2–0 to Sweden.\n\nThe Matildas' run set off a surge of interest in women's football around the country, and the shootout against France, settled by Cortnee Vine's penalty, is one of the best-remembered moments in Australian sport. The same stadium will host quarter-finals again at the 2027 men's Rugby World Cup.",
+    "pt": "A nona Copa do Mundo Feminina, dividida entre Austrália e Nova Zelândia em julho e agosto de 2023, foi a primeira no hemisfério sul, a primeira com dois países-sede e a primeira com 32 seleções. O palco de Brisbane foi o Suncorp Stadium, chamado de Brisbane Stadium pelas regras da FIFA sobre nomes de patrocinadores, com capacidade fixada em 49.461 lugares para o torneio.\n\nA cidade recebeu oito jogos. A fase de grupos trouxe Inglaterra x Haiti, França x Brasil e a derrota das Matildas por 3 a 2 para a Nigéria, entre outros, e depois a Inglaterra eliminou a Nigéria nos pênaltis nas oitavas de final. A noite que virou lenda foi 12 de agosto: Austrália e França empataram por 0 a 0, e a quarta de final foi para uma disputa de pênaltis de dez rodadas, a mais longa da história das Copas, vencida pelas Matildas por 7 a 6, rumo à primeira semifinal da seleção. Depois de perder essa semifinal para a Inglaterra em Sydney, elas voltaram a Brisbane para a disputa do terceiro lugar e perderam por 2 a 0 para a Suécia.\n\nA campanha das Matildas provocou uma onda de interesse pelo futebol feminino em todo o país, e a disputa de pênaltis contra a França, decidida pela cobrança de Cortnee Vine, é um dos momentos mais lembrados do esporte australiano. O mesmo estádio voltará a receber quartas de final na Copa do Mundo de Rúgbi masculina de 2027."
+   },
+   "facts": [
+    {
+     "en": "Brisbane hosted eight matches: five group games, a round-of-16 match, a quarter-final and the third-place play-off.",
+     "pt": "Brisbane recebeu oito jogos: cinco da fase de grupos, um das oitavas de final, uma quarta de final e a disputa do terceiro lugar."
+    },
+    {
+     "en": "Stadium capacity was set at 49,461 for the tournament.",
+     "pt": "A capacidade do estádio foi fixada em 49.461 lugares para o torneio."
+    },
+    {
+     "en": "Nigeria beat Australia 3–2 in Brisbane on 27 July 2023, before 49,156 people.",
+     "pt": "A Nigéria venceu a Austrália por 3 a 2 em Brisbane em 27 de julho de 2023, diante de 49.156 pessoas."
+    },
+    {
+     "en": "Australia beat France 7–6 on penalties after a 0–0 draw on 12 August 2023; the ten-round shootout was the longest in World Cup history.",
+     "pt": "A Austrália venceu a França por 7 a 6 nos pênaltis após empate por 0 a 0 em 12 de agosto de 2023; a disputa de dez rodadas foi a mais longa da história das Copas."
+    },
+    {
+     "en": "Sweden beat Australia 2–0 in the third-place match in Brisbane on 19 August 2023.",
+     "pt": "A Suécia venceu a Austrália por 2 a 0 na disputa do terceiro lugar em Brisbane, em 19 de agosto de 2023."
+    }
+   ],
+   "image": "File:Lang Park (Suncorp Stadium) 02.jpg",
+   "wiki": "https://en.wikipedia.org/wiki/2023_FIFA_Women's_World_Cup",
+   "sources": [
+    {
+     "t": "2023 FIFA Women's World Cup — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/2023_FIFA_Women's_World_Cup"
+    },
+    {
+     "t": "Lang Park — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Lang_Park"
+    },
+    {
+     "t": "FIFA Women's World Cup 2023: Australia through to semi-finals after dramatic penalty shootout win over France — Olympics.com",
+     "u": "https://olympics.com/en/news/fifa-womens-world-cup-2023-australia-into-semis-shootout-win-over-france"
+    },
+    {
+     "t": "Australia edges France on penalties to reach Women's World Cup semifinals for 1st time — CBC Sports",
+     "u": "https://www.cbc.ca/sports/soccer/worldcup/australia-france-womens-world-cup-quarterfinal-recap-1.6934875"
+    }
+   ]
+  },
+  {
+   "slug": "rugby-world-cup-2027",
+   "name": {
+    "en": "2027 Rugby World Cup in Brisbane",
+    "pt": "Copa do Mundo de Rúgbi de 2027 em Brisbane"
+   },
+   "year": 2027,
+   "dates": {
+    "en": "2–31 October 2027 (Brisbane matches)",
+    "pt": "2 a 31 de outubro de 2027 (jogos em Brisbane)"
+   },
+   "kind": "sport",
+   "upcoming": true,
+   "venues": [
+    {
+     "name": "Suncorp Stadium (Lang Park)",
+     "slug": "suncorp-stadium"
+    }
+   ],
+   "summary": {
+    "en": "Brisbane will stage ten matches of the first 24-team men's Rugby World Cup, from England v Tonga on 2 October to two quarter-finals at the end of the month.",
+    "pt": "Brisbane vai receber dez jogos da primeira Copa do Mundo de Rúgbi masculina com 24 seleções, de Inglaterra x Tonga em 2 de outubro a duas quartas de final no fim do mês."
+   },
+   "desc": {
+    "en": "Australia hosts the men's Rugby World Cup in 2027 for the first time since 2003, and the tournament grows to 24 teams, with a new round of 16 before the quarter-finals. It runs from 1 October to 13 November 2027 in seven Australian cities, opening in Perth and finishing with the final at Stadium Australia in Sydney.\n\nBrisbane is one of the main hosts, with ten matches at Suncorp Stadium: six pool games, two round-of-16 matches and two quarter-finals. The pool schedule opens on Saturday 2 October with England against Tonga, followed by Argentina v Canada, France v Japan, South Africa v Georgia, Australia v Chile and Scotland v Portugal. The knockout games fill the weekends of 23–24 and 30–31 October.\n\nIt will be the third men's Rugby World Cup with matches in Brisbane, after 1987 at Ballymore and 2003 at Suncorp. The Queensland Government expects the state's 14 matches, ten in Brisbane and four in Townsville, to bring about A$212 million in economic benefit, and the tournament will be the biggest event in the city's run-up to the 2032 Games.",
+    "pt": "A Austrália sedia a Copa do Mundo de Rúgbi masculina em 2027 pela primeira vez desde 2003, e o torneio cresce para 24 seleções, com uma nova fase de oitavas antes das quartas de final. A competição vai de 1º de outubro a 13 de novembro de 2027 em sete cidades australianas, começando em Perth e terminando com a final no Stadium Australia, em Sydney.\n\nBrisbane é uma das principais sedes, com dez jogos no Suncorp Stadium: seis de grupo, dois das oitavas e duas quartas de final. A agenda de grupos começa no sábado, 2 de outubro, com Inglaterra x Tonga, seguida de Argentina x Canadá, França x Japão, África do Sul x Geórgia, Austrália x Chile e Escócia x Portugal. Os jogos eliminatórios ocupam os fins de semana de 23 e 24 e de 30 e 31 de outubro.\n\nSerá a terceira Copa do Mundo de Rúgbi masculina com jogos em Brisbane, depois de 1987, no Ballymore, e 2003, no Suncorp. O governo de Queensland espera que os 14 jogos do estado, dez em Brisbane e quatro em Townsville, gerem cerca de 212 milhões de dólares australianos em benefício econômico, e o torneio será o maior evento da cidade na reta até os Jogos de 2032."
+   },
+   "facts": [
+    {
+     "en": "Suncorp Stadium will host ten matches: six pool games, two round-of-16 matches and two quarter-finals.",
+     "pt": "O Suncorp Stadium vai receber dez jogos: seis de grupo, dois das oitavas de final e duas quartas de final."
+    },
+    {
+     "en": "England v Tonga on Saturday 2 October 2027 opens Brisbane's schedule.",
+     "pt": "Inglaterra x Tonga, no sábado, 2 de outubro de 2027, abre a agenda de Brisbane."
+    },
+    {
+     "en": "Australia play Chile in Brisbane on Saturday 16 October 2027.",
+     "pt": "A Austrália enfrenta o Chile em Brisbane no sábado, 16 de outubro de 2027."
+    },
+    {
+     "en": "The tournament runs from 1 October to 13 November 2027 and is the first men's Rugby World Cup with 24 teams.",
+     "pt": "O torneio vai de 1º de outubro a 13 de novembro de 2027 e é a primeira Copa do Mundo de Rúgbi masculina com 24 seleções."
+    },
+    {
+     "en": "Queensland's 14 matches are expected to bring about A$212 million in economic benefit, according to the Queensland Government.",
+     "pt": "Os 14 jogos de Queensland devem gerar cerca de 212 milhões de dólares australianos em benefício econômico, segundo o governo de Queensland."
+    }
+   ],
+   "image": "File:Lang Park (Suncorp Stadium) 01.jpg",
+   "wiki": "https://en.wikipedia.org/wiki/2027_Rugby_World_Cup",
+   "sources": [
+    {
+     "t": "2027 Rugby World Cup — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/2027_Rugby_World_Cup"
+    },
+    {
+     "t": "Rugby World Cup 2027 matches locked in for Brisbane and Townsville — Queensland Government",
+     "u": "https://statements.qld.gov.au/statements/104424"
+    },
+    {
+     "t": "Men's Rugby World Cup 2027 schedule revealed with first tickets available from 18 February — World Rugby",
+     "u": "https://www.world.rugby/news/1020949/mens-rugby-world-cup-2027-schedule-revealed-with-first-tickets-available-from-18-february"
+    }
+   ]
+  },
+  {
+   "slug": "brisbane-2032-olympic-paralympic-games",
+   "name": {
+    "en": "Brisbane 2032 Olympic and Paralympic Games",
+    "pt": "Jogos Olímpicos e Paralímpicos de Brisbane 2032"
+   },
+   "year": 2032,
+   "dates": {
+    "en": "Olympics 23 July – 8 August 2032; Paralympics 24 August – 5 September 2032",
+    "pt": "Olímpicos de 23 de julho a 8 de agosto de 2032; Paralímpicos de 24 de agosto a 5 de setembro de 2032"
+   },
+   "kind": "sport",
+   "upcoming": true,
+   "venues": [
+    {
+     "name": "Victoria Park / Barrambin",
+     "slug": "victoria-park-barrambin"
+    },
+    {
+     "name": "National Aquatic Centre, Spring Hill"
+    },
+    {
+     "name": "The Gabba",
+     "slug": "the-gabba"
+    },
+    {
+     "name": "Queensland Tennis Centre",
+     "slug": "queensland-tennis-centre"
+    },
+    {
+     "name": "Sleeman Sports Complex, Chandler",
+     "slug": "sleeman-sports-complex"
+    },
+    {
+     "name": "Anna Meares Velodrome, Chandler",
+     "slug": "anna-meares-velodrome"
+    }
+   ],
+   "summary": {
+    "en": "Brisbane will host the Olympic Games in its mild winter of 2032 and the Paralympic Games straight after, with a new main stadium planned for Victoria Park.",
+    "pt": "Brisbane vai receber os Jogos Olímpicos no seu inverno ameno de 2032 e os Jogos Paralímpicos logo em seguida, com um novo estádio principal planejado para o Victoria Park."
+   },
+   "desc": {
+    "en": "On 21 July 2021, at its session in Tokyo, the International Olympic Committee chose Brisbane to host the 2032 Games, the first city picked under its new, invitation-style process and the earliest any host has been named. The Paralympics come with the Olympics under the agreement between the IOC and the International Paralympic Committee. Brisbane will be Australia's third Summer Olympic host, after Melbourne in 1956 and Sydney in 2000, and events will be spread across South East Queensland and regional cities, with some football in Sydney and Melbourne.\n\nThe venue plan has changed more than once. A rebuilt Gabba was the first choice for the main stadium; a 2024 review moved the ceremonies to Lang Park and athletics to QSAC; and in March 2025 the Queensland Government settled on a new stadium of about 63,000 seats at Victoria Park / Barrambin, long a gathering place for Aboriginal people, which would replace the Gabba after the Games. Building in heritage-listed parkland has drawn strong opposition and legal challenges.\n\nThe 2025 plan also includes a National Aquatic Centre at the Centenary Pool site in Spring Hill, a new show court at the Queensland Tennis Centre, an upgraded Chandler precinct with a dedicated para-sport facility and an athletes' village planned to become housing. With years to go, details may still change.",
+    "pt": "Em 21 de julho de 2021, na sessão realizada em Tóquio, o Comitê Olímpico Internacional escolheu Brisbane como sede dos Jogos de 2032, a primeira cidade eleita pelo novo processo baseado em convite e a sede anunciada com mais antecedência até hoje. Os Paralímpicos acompanham os Olímpicos pelo acordo entre o COI e o Comitê Paralímpico Internacional. Brisbane será a terceira sede olímpica de verão da Austrália, depois de Melbourne em 1956 e Sydney em 2000, e as provas vão se espalhar pelo sudeste de Queensland e por cidades do interior, com parte do futebol em Sydney e Melbourne.\n\nO plano de instalações mudou mais de uma vez. Um Gabba reconstruído foi a primeira escolha para o estádio principal; uma revisão de 2024 levou as cerimônias para o Lang Park e o atletismo para o QSAC; e em março de 2025 o governo de Queensland decidiu por um novo estádio de cerca de 63 mil lugares no Victoria Park / Barrambin, antigo ponto de encontro de povos aborígenes, que substituirá o Gabba depois dos Jogos. Construir num parque tombado como patrimônio gerou forte oposição e ações na Justiça.\n\nO plano de 2025 inclui ainda um National Aquatic Centre no terreno da Centenary Pool, em Spring Hill, uma nova quadra central no Queensland Tennis Centre, a modernização do complexo de Chandler com uma instalação dedicada ao paradesporto e uma vila dos atletas que depois virará moradia. Como ainda faltam anos, os detalhes podem mudar."
+   },
+   "facts": [
+    {
+     "en": "The IOC elected Brisbane on 21 July 2021 in Tokyo, with 72 votes in favour and 5 against.",
+     "pt": "O COI elegeu Brisbane em 21 de julho de 2021, em Tóquio, com 72 votos a favor e 5 contra."
+    },
+    {
+     "en": "Brisbane will be the third Australian city to host the Summer Olympics, after Melbourne (1956) and Sydney (2000).",
+     "pt": "Brisbane será a terceira cidade australiana a sediar os Jogos Olímpicos de verão, depois de Melbourne (1956) e Sydney (2000)."
+    },
+    {
+     "en": "The Olympics are scheduled for 23 July – 8 August 2032 and the Paralympics for 24 August – 5 September 2032.",
+     "pt": "Os Olímpicos estão marcados para 23 de julho a 8 de agosto de 2032, e os Paralímpicos para 24 de agosto a 5 de setembro de 2032."
+    },
+    {
+     "en": "The planned Victoria Park stadium would seat about 63,000 and host the ceremonies and athletics.",
+     "pt": "O estádio planejado no Victoria Park teria cerca de 63 mil lugares e receberia as cerimônias e o atletismo."
+    },
+    {
+     "en": "A National Aquatic Centre is planned for the Centenary Pool site in Spring Hill.",
+     "pt": "Um National Aquatic Centre está planejado para o terreno da Centenary Pool, em Spring Hill."
+    }
+   ],
+   "image": "File:Brisbane Stadium wide angle side view.png",
+   "wiki": "https://en.wikipedia.org/wiki/2032_Summer_Olympics",
+   "sources": [
+    {
+     "t": "2032 Summer Olympics — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/2032_Summer_Olympics"
+    },
+    {
+     "t": "2032 Summer Paralympics — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/2032_Summer_Paralympics"
+    },
+    {
+     "t": "IOC elects Brisbane 2032 as Olympic and Paralympic host — International Olympic Committee",
+     "u": "https://olympics.com/ioc/news/ioc-elects-brisbane-2032-as-olympic-and-paralympic-host"
+    },
+    {
+     "t": "Delivering 2032 and Beyond: Major legacy infrastructure delivered for Greater Brisbane in Games Plan — Queensland Government",
+     "u": "https://statements.qld.gov.au/statements/102240"
+    },
+    {
+     "t": "Brisbane Stadium — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Brisbane_Stadium"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,314 @@
+{
+ "slug": "queenslanders-of-brisbane",
+ "order": 9,
+ "date": "2026-11-30",
+ "title": {
+  "en": "The Queenslander house",
+  "pt": "A casa Queenslander"
+ },
+ "dek": {
+  "en": "Stumps, verandahs, tin and timber: how Brisbane's signature house works, where it came from, how the city protects it and where to see it. Prepare to fall for a house on stumps.",
+  "pt": "Pilotis, varandas, zinco e madeira: como funciona a casa-símbolo de Brisbane, de onde ela veio, como a cidade a protege e onde vê-la. Prepare-se para se apaixonar por uma casa sobre pilotis."
+ },
+ "image": "File:Queenslander style house in Sherwood, Queensland, 2024.jpg",
+ "intro": {
+  "en": "Drive through almost any inner suburb of Brisbane and you will pass rows of them: timber houses perched on stumps, wrapped in verandahs and capped with corrugated iron, looking as if they were built for a lazy afternoon. The Queenslander is less a single style than a way of building, adapted over more than a century to a hot, wet, subtropical climate and to cheap local timber. Clever, practical and very easy to love.\n\nThis guide looks at what makes a Queenslander, why it was built that way, how its look changed from colonial cottages to interwar bungalows, the planning rules that now protect the oldest ones, and the streets and houses where you can see them.",
+  "pt": "Passe por quase qualquer bairro central de Brisbane e você vai cruzar com fileiras delas: casas de madeira erguidas sobre pilotis, cercadas de varandas e cobertas de zinco ondulado, com cara de quem foi feita para uma tarde preguiçosa. A Queenslander é menos um estilo único do que um jeito de construir, adaptado ao longo de mais de um século a um clima subtropical quente e chuvoso e à madeira local, que era barata. Esperta, prática e muito fácil de amar.\n\nEste guia mostra o que faz de uma casa uma Queenslander, por que ela foi construída assim, como o seu visual mudou dos chalés coloniais aos bangalôs do entreguerras, as regras urbanísticas que hoje protegem as mais antigas e as ruas e casas onde dá para vê-las."
+ },
+ "items": [
+  {
+   "title": {
+    "en": "Up on stumps",
+    "pt": "No alto dos pilotis"
+   },
+   "text": {
+    "en": "The defining feature is height: the house sits on stumps, lifted well off the ground. That lets cooling air flow under the floor, keeps the timber away from termites, raises the rooms above floodwater and lets the house sit on a sloping block without much digging. Metal ant caps on top of the stumps add another barrier against termites.",
+    "pt": "A característica principal é a altura: a casa fica sobre pilotis, bem afastada do chão. Isso deixa o ar fresco circular por baixo do piso, mantém a madeira longe dos cupins, coloca os cômodos acima das enchentes e permite assentar a casa num terreno inclinado sem muita escavação. Chapinhas de metal no topo dos pilotis, as ant caps, são mais uma barreira contra os cupins."
+   },
+   "image": "File:Old Queenslander house in Sherwood, Queensland, Australia, 2023.jpg",
+   "sources": [
+    {
+     "t": "Sublime design: the Queenslander — The Conversation",
+     "u": "https://theconversation.com/sublime-design-the-queenslander-27225"
+    },
+    {
+     "t": "Queenslander (architecture) — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Queenslander_(architecture)"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Verandahs on every side",
+    "pt": "Varandas por todos os lados"
+   },
+   "text": {
+    "en": "Deep verandahs on two to four sides shade the walls from the sun, catch the breeze and steer it through the rooms. They also work as extra rooms: places to sit, sleep on hot nights or hang the washing out of the rain. Over the years many were closed in with louvres or windows to become sleep-outs and bedrooms.",
+    "pt": "Varandas fundas em dois a quatro lados fazem sombra nas paredes, pegam a brisa e a conduzem para dentro dos cômodos. Elas também funcionam como cômodos extras: lugar para sentar, dormir nas noites quentes ou estender a roupa longe da chuva. Com o tempo, muitas foram fechadas com venezianas ou janelas e viraram sleep-outs, quartos de dormir improvisados."
+   },
+   "sources": [
+    {
+     "t": "Sublime design: the Queenslander — The Conversation",
+     "u": "https://theconversation.com/sublime-design-the-queenslander-27225"
+    },
+    {
+     "t": "Queenslander (architecture) — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Queenslander_(architecture)"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "The tin roof",
+    "pt": "O telhado de zinco"
+   },
+   "text": {
+    "en": "A steep roof of corrugated iron tops the house. The metal is light, durable and fire-resistant, and the pitch sheds heavy rain quickly; underneath, high ceilings and vents in the gables and eaves let hot air escape. It also means you hear every summer storm from inside, in full surround sound.",
+    "pt": "Um telhado íngreme de zinco ondulado cobre a casa. O metal é leve, durável e resistente ao fogo, e a inclinação escoa a chuva forte depressa; embaixo, pés-direitos altos e aberturas nos oitões e beirais deixam o ar quente sair. Isso também faz com que se ouça de dentro de casa cada tempestade de verão, em som surround."
+   },
+   "sources": [
+    {
+     "t": "Sublime design: the Queenslander — The Conversation",
+     "u": "https://theconversation.com/sublime-design-the-queenslander-27225"
+    },
+    {
+     "t": "Architectural features — State Library of Queensland",
+     "u": "https://www.slq.qld.gov.au/blog/architectural-features"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "VJ boards and single-skin walls",
+    "pt": "Tábuas VJ e paredes de pele única"
+   },
+   "text": {
+    "en": "Inside, the classic Queenslander wall is lined with VJ boards: narrow tongue-and-groove timber boards set vertically, with a visible groove at each joint. Many older houses are single-skin, with one layer of boards and the timber frame left exposed on the other side. The look is so familiar that modern panelling still imitates it.",
+    "pt": "Por dentro, a parede clássica da Queenslander é forrada com tábuas VJ (vertical joint): tábuas estreitas de madeira, de encaixe macho e fêmea, colocadas na vertical, com um sulco visível em cada junta. Muitas casas antigas têm parede de pele única, com uma só camada de tábuas e a estrutura de madeira aparente do outro lado. O visual é tão familiar que os painéis modernos ainda o imitam."
+   },
+   "sources": [
+    {
+     "t": "Why we love timber VJ panelling — Home Beautiful",
+     "u": "https://www.homebeautiful.com.au/home-ideas/why-we-love-timber-vj-panelling/"
+    },
+    {
+     "t": "Inspecting the Queenslander home — RICS",
+     "u": "https://ww3.rics.org/uk/en/journals/built-environment-journal/inspecting-the-queenslander-home.html"
+    },
+    {
+     "t": "Easycraft wall and ceiling panelling — Architecture & Design",
+     "u": "https://www.architectureanddesign.com.au/suppliers/easycraft/easycraft-wall-and-ceiling-panelling-delivers-what"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Born of timber and climate",
+    "pt": "Filha da madeira e do clima"
+   },
+   "text": {
+    "en": "Timber-and-iron houses of this kind appeared in Queensland in the mid-19th century, as settlers adapted British and colonial building habits to long, hot summers and heavy downpours. Local hardwood was plentiful, and in the early 20th century timber merchants sold ready-to-erect house kits, which the State Library of Queensland says were cheaper than hiring a builder or architect. The type fell out of favour after the Second World War, when cheaper materials and machinery for levelling blocks made low-set houses easier to build.",
+    "pt": "Casas de madeira e zinco desse tipo surgiram em Queensland em meados do século 19, quando os colonos adaptaram hábitos de construção britânicos e coloniais a verões longos e quentes e a chuvaradas fortes. A madeira de lei local era farta, e no começo do século 20 as madeireiras vendiam kits de casas prontas para montar, que segundo a State Library of Queensland saíam mais baratos do que contratar construtor ou arquiteto. O tipo caiu de moda depois da Segunda Guerra, quando materiais mais baratos e máquinas para nivelar terrenos facilitaram as casas térreas."
+   },
+   "sources": [
+    {
+     "t": "Plans for living: house plans for a new century — State Library of Queensland",
+     "u": "https://www.slq.qld.gov.au/blog/plans-living-house-plans-new-century"
+    },
+    {
+     "t": "Sublime design: the Queenslander — The Conversation",
+     "u": "https://theconversation.com/sublime-design-the-queenslander-27225"
+    },
+    {
+     "t": "Queenslander (architecture) — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Queenslander_(architecture)"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "One type, many styles",
+    "pt": "Um tipo, muitos estilos"
+   },
+   "text": {
+    "en": "The basic recipe stayed the same while the fashions changed. Early colonial cottages were small and low; later houses added decorative brackets, balustrades and fretwork in timber or cast iron; Federation houses, from the 1890s to the 1910s, brought simpler lines and roofs that sweep down over the verandah. Between the wars came bungalows, porch-and-gable houses and the Ashgrovian, a local variant built from the late 1920s with a grand front gable, named after the suburb where so many went up.",
+    "pt": "A receita básica continuou a mesma enquanto a moda mudava. Os primeiros chalés coloniais eram pequenos e baixos; as casas seguintes ganharam mãos-francesas, guarda-corpos e rendilhados de madeira ou ferro fundido; as da época da Federação, dos anos 1890 aos 1910, trouxeram linhas mais simples e telhados que descem por cima da varanda. Entre as guerras vieram os bangalôs, as casas porch-and-gable e o Ashgrovian, uma variante local construída a partir do fim dos anos 1920, com um grande oitão na frente, batizada com o nome do bairro onde muitas foram erguidas."
+   },
+   "sources": [
+    {
+     "t": "Architectural features — State Library of Queensland",
+     "u": "https://www.slq.qld.gov.au/blog/architectural-features"
+    },
+    {
+     "t": "Under a transverse gable: Queenslander house styles in the mid 1930s and 1940s — State Library of Queensland",
+     "u": "https://www.slq.qld.gov.au/blog/under-transverse-gable-queenslander-house-styles-mid-1930s-and-1940s"
+    },
+    {
+     "t": "Brisbane's traditional fencing styles — Brisbane City Council",
+     "u": "https://www.brisbane.qld.gov.au/content/dam/brisbanecitycouncil/corpwebsite/building-and-planning/documents/brisbanes-traditional-fencing-styles.pdf.coredownload.pdf"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Raising, moving and building in under",
+    "pt": "Erguer, mudar de lugar e fechar o andar de baixo"
+   },
+   "text": {
+    "en": "Because a Queenslander rests on stumps rather than a slab, it can be jacked up, lowered, turned around or even trucked to a new block. Yes, the whole house. Many owners have raised theirs and built in underneath, turning the open space below the floor into a garage, storage or extra living rooms.",
+    "pt": "Como a Queenslander se apoia em pilotis e não numa laje, dá para erguê-la com macacos, baixá-la, girá-la ou até levá-la de caminhão para outro terreno. Sim, a casa inteira. Muitos donos levantaram a sua e fecharam o andar de baixo, transformando o vão sob o piso em garagem, depósito ou mais cômodos."
+   },
+   "sources": [
+    {
+     "t": "Queenslander (architecture) — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Queenslander_(architecture)"
+    },
+    {
+     "t": "Sublime design: the Queenslander — The Conversation",
+     "u": "https://theconversation.com/sublime-design-the-queenslander-27225"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "How Brisbane protects them",
+    "pt": "Como Brisbane as protege"
+   },
+   "text": {
+    "en": "Brisbane City Council's planning scheme gives older houses two layers of protection. Under the Pre-1911 building overlay, houses substantially built before 1911 are to be kept, and extensions should not alter their original parts. The broader Traditional building character overlay protects houses built in 1946 or earlier that give older suburbs their character, and the council suggests its 1946 aerial photographs as one way to check a house's age. Owners planning demolition or major changes should check the current City Plan maps first.",
+    "pt": "O plano diretor da prefeitura de Brisbane dá duas camadas de proteção às casas antigas. Pela regra Pre-1911 building overlay, as casas construídas em sua maior parte antes de 1911 devem ser mantidas, e as ampliações não podem alterar as partes originais. A regra mais ampla, Traditional building character overlay, protege as casas construídas até 1946 que dão personalidade aos bairros antigos, e a prefeitura sugere suas fotos aéreas de 1946 como uma das formas de conferir a idade de uma casa. Quem pretende demolir ou fazer grandes mudanças deve consultar antes os mapas atuais do City Plan."
+   },
+   "sources": [
+    {
+     "t": "Heritage and character buildings — Brisbane City Council",
+     "u": "https://www.brisbane.qld.gov.au/planning-and-building/planning-guidelines-and-tools/brisbane-city-plan-2014/fact-sheets/heritage-and-character-buildings"
+    },
+    {
+     "t": "Practice note: determining the construction date of a building — Brisbane City Council",
+     "u": "https://www.brisbane.qld.gov.au/content/dam/brisbanecitycouncil/corpwebsite/building-and-planning/documents/practice-note-determining-the-construction-date-of-a-building.pdf"
+    },
+    {
+     "t": "Traditional building character (demolition) overlay code — Brisbane City Plan 2014",
+     "u": "https://docs.brisbane.qld.gov.au/City%20Plan/v02_00_20160219/TEXT/Part%208%20-%20Overlays/TradBuildCharDemolishOC.docx"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Streets of them: Paddington and Red Hill",
+    "pt": "Ruas inteiras: Paddington e Red Hill"
+   },
+   "text": {
+    "en": "Paddington is the classic place to walk among Queenslanders: a hilly suburb of steep streets where many houses date from the late 1800s and early 1900s, some now turned into shops and cafés along Given and Latrobe terraces. Across the gully, the ridges of neighbouring Red Hill carry on in the same tin-and-timber vein.",
+    "pt": "Paddington é o lugar clássico para caminhar entre Queenslanders: um bairro de morros e ruas íngremes onde muitas casas são do fim do século 19 e do começo do 20, algumas transformadas em lojas e cafés ao longo das ruas Given Terrace e Latrobe Terrace. Do outro lado do vale, os morros do vizinho Red Hill seguem na mesma linha de zinco e madeira."
+   },
+   "image": "File:House in Red Hill, Queensland 01.jpg",
+   "place_slug": "paddington-latrobe-terrace",
+   "sources": [
+    {
+     "t": "Paddington, Queensland — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Paddington,_Queensland"
+    },
+    {
+     "t": "Red Hill, Queensland — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Red_Hill,_Queensland"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "New Farm and Ashgrove",
+    "pt": "New Farm e Ashgrove"
+   },
+   "text": {
+    "en": "In New Farm, on its river peninsula, Victorian high-set houses stand among later Queenslanders and apartment blocks, and New Farm Park's jacarandas make an October walk worthwhile. On the other side of the city, Ashgrove gave its name to the Ashgrovian, and its streets of interwar gabled houses show the type in its last great phase before the Second World War.",
+    "pt": "Em New Farm, na península do rio, casas vitorianas erguidas sobre pilotis convivem com Queenslanders mais recentes e prédios de apartamentos, e os jacarandás do New Farm Park fazem um passeio em outubro valer a pena. Do outro lado da cidade, Ashgrove deu nome ao Ashgrovian, e suas ruas de casas com oitões do entreguerras mostram o tipo na sua última grande fase antes da Segunda Guerra."
+   },
+   "place_slug": "new-farm",
+   "sources": [
+    {
+     "t": "Sublime design: the Queenslander — The Conversation",
+     "u": "https://theconversation.com/sublime-design-the-queenslander-27225"
+    },
+    {
+     "t": "Queenslander (architecture) — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Queenslander_(architecture)"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Miegunyah, a house museum",
+    "pt": "Miegunyah, uma casa-museu"
+   },
+   "text": {
+    "en": "To see inside a 19th-century Brisbane house, visit Miegunyah on Jordan Terrace in Bowen Hills, built around 1885 to 1886 and on the Queensland Heritage Register. The Queensland Women's Historical Association bought it in 1967 and runs it as a period house museum furnished as a home of the late 1800s. Visits are by guided tour (as of November 2026, check the association's opening days before going).",
+    "pt": "Para ver por dentro uma casa de Brisbane do século 19, visite Miegunyah, na Jordan Terrace, em Bowen Hills, construída por volta de 1885 a 1886 e inscrita no Registro de Patrimônio de Queensland. A Queensland Women's Historical Association comprou a casa em 1967 e a mantém como casa-museu, mobiliada como um lar do fim do século 19. As visitas são guiadas (em novembro de 2026; confira os dias de abertura da associação antes de ir)."
+   },
+   "image": "File:Miegunyah House, Bowen Hills, Queensland.jpg",
+   "place_slug": "miegunyah",
+   "sources": [
+    {
+     "t": "Miegunyah — Queensland Heritage Register",
+     "u": "https://web.archive.org/web/20251124035629/https://apps.des.qld.gov.au/heritage-register/detail/?id=600055"
+    },
+    {
+     "t": "Miegunyah House Museum — Visit Brisbane",
+     "u": "https://visit.brisbane.qld.au/things-to-do/inner-city/arts-and-culture/miegunyah-house-museum-8545"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Before the Queenslander: Newstead House",
+    "pt": "Antes da Queenslander: Newstead House"
+   },
+   "text": {
+    "en": "For the generation before, go to Newstead House, built in 1846 above the meeting of Breakfast Creek and the river and the city's oldest surviving residence. It is not a Queenslander, but its rooms, restored and reopened in July 2024, show how Brisbane's early colonists lived before the tin-and-timber house took over the suburbs.",
+    "pt": "Para conhecer a geração anterior, vá à Newstead House, construída em 1846 no alto do encontro do Breakfast Creek com o rio, a residência mais antiga ainda de pé na cidade. Ela não é uma Queenslander, mas seus cômodos, restaurados e reabertos em julho de 2024, mostram como viviam os primeiros colonos de Brisbane antes de a casa de zinco e madeira tomar conta dos bairros."
+   },
+   "place_slug": "newstead-house"
+  },
+  {
+   "title": {
+    "en": "Wolston Farmhouse",
+    "pt": "Wolston Farmhouse"
+   },
+   "text": {
+    "en": "Out in Wacol, on a bend of the river, Wolston Farmhouse dates from 1852 and was the first property taken into care by the National Trust of Queensland, in 1965. It opens on set Sundays (as of November 2026) and gives a sense of rural life on the edge of early Brisbane, long before the suburbs reached it.",
+    "pt": "Lá em Wacol, numa curva do rio, a Wolston Farmhouse é de 1852 e foi o primeiro imóvel assumido pelo National Trust of Queensland, em 1965. Ela abre em domingos determinados (em novembro de 2026) e dá uma ideia da vida rural nos arredores da Brisbane dos primeiros tempos, muito antes de os bairros chegarem até lá."
+   },
+   "place_slug": "wolston-farmhouse"
+  }
+ ],
+ "outro": {
+  "en": "Queenslanders are still lived in, renovated, raised, painted and argued over. The best way to understand them is simply to walk a street of them on a summer afternoon, and notice how much of the house is built to deal with heat and rain. Bonus points if a storm rolls in and you hear it drumming on the tin.",
+  "pt": "As Queenslanders continuam sendo habitadas, reformadas, erguidas, pintadas e discutidas. O melhor jeito de entendê-las é simplesmente caminhar por uma rua cheia delas numa tarde de verão e reparar em quanto da casa foi feito para lidar com o calor e a chuva. Ponto extra se cair um temporal e você ouvir a batucada no zinco."
+ },
+ "cta": {
+  "route": "museums",
+  "hash": "heritage",
+  "label": {
+   "en": "See the heritage houses open to visit",
+   "pt": "Veja as casas históricas abertas à visitação"
+  }
+ },
+ "sources": [
+  {
+   "t": "Sublime design: the Queenslander — The Conversation",
+   "u": "https://theconversation.com/sublime-design-the-queenslander-27225"
+  },
+  {
+   "t": "Queenslander (architecture) — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Queenslander_(architecture)"
+  },
+  {
+   "t": "Heritage and character buildings — Brisbane City Council",
+   "u": "https://www.brisbane.qld.gov.au/planning-and-building/planning-guidelines-and-tools/brisbane-city-plan-2014/fact-sheets/heritage-and-character-buildings"
+  },
+  {
+   "t": "Architectural features — State Library of Queensland",
+   "u": "https://www.slq.qld.gov.au/blog/architectural-features"
+  }
+ ]
+}

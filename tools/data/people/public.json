@@ -1,0 +1,1505 @@
+{
+ "group": "public",
+ "checked": "2026-11-30",
+ "people": [
+  {
+   "name": "Kevin Rudd",
+   "slug": "kevin-rudd",
+   "cat": "politics",
+   "born": 1957,
+   "role": {
+    "en": "Prime Minister of Australia (Labor), 2007–2010 and 2013",
+    "pt": "Primeiro-ministro da Austrália (trabalhista), 2007–2010 e 2013"
+   },
+   "desc": {
+    "en": "Australia's 26th Prime Minister, in office from 2007 to 2010 and again for eleven weeks in 2013. He became federal Labor leader in 2006 and led the party into government the following year. He later served as Australia's Ambassador to the United States, from 2023 to 2026.",
+    "pt": "26º primeiro-ministro da Austrália, no cargo de 2007 a 2010 e de novo por onze semanas em 2013. Assumiu a liderança do Partido Trabalhista federal em 2006 e levou o partido ao governo no ano seguinte. Depois foi embaixador da Austrália nos Estados Unidos, de 2023 a 2026."
+   },
+   "tie": {
+    "en": "Federal Member for the Brisbane seat of Griffith, 1998–2013",
+    "pt": "Deputado federal pelo distrito de Griffith, em Brisbane, de 1998 a 2013"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Kevin_Rudd"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Kevin Rudd — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Kevin_Rudd"
+    },
+    {
+     "t": "Kevin Rudd — National Archives of Australia",
+     "u": "https://www.naa.gov.au/explore-collection/australias-prime-ministers/kevin-rudd"
+    }
+   ]
+  },
+  {
+   "name": "Anna Bligh",
+   "slug": "anna-bligh",
+   "cat": "politics",
+   "role": {
+    "en": "Premier of Queensland (Labor), 2007–2012",
+    "pt": "Premiê de Queensland (Trabalhista), 2007–2012"
+   },
+   "desc": {
+    "en": "The first woman to serve as Premier of Queensland. She entered state parliament in 1995, became a minister in 1998 and Deputy Premier in 2005, and was sworn in as Premier in September 2007.",
+    "pt": "Primeira mulher a governar Queensland como premiê. Entrou no parlamento estadual em 1995, virou ministra em 1998 e vice-premiê em 2005, e tomou posse como premiê em setembro de 2007."
+   },
+   "tie": {
+    "en": "Member for South Brisbane, 1995–2012; studied at the University of Queensland",
+    "pt": "Deputada estadual por South Brisbane de 1995 a 2012; estudou na University of Queensland"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Anna_Bligh"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Anna Bligh — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Anna_Bligh"
+    },
+    {
+     "t": "The Honourable Anna Bligh AC — UQ Alumni",
+     "u": "https://alumni.uq.edu.au/story/1264/honourable-anna-bligh-ac"
+    }
+   ]
+  },
+  {
+   "name": "Annastacia Palaszczuk",
+   "slug": "annastacia-palaszczuk",
+   "cat": "politics",
+   "born": 1969,
+   "role": {
+    "en": "Premier of Queensland (Labor), 2015–2023",
+    "pt": "Premiê de Queensland (Trabalhista), 2015–2023"
+   },
+   "desc": {
+    "en": "The first woman in Australia to lead a party from opposition into government, at the 2015 Queensland election. As Premier until December 2023 she presided over the country's first majority-female cabinet.",
+    "pt": "Primeira mulher na Austrália a levar um partido da oposição ao governo, na eleição de Queensland de 2015. Como premiê, até dezembro de 2023, comandou o primeiro gabinete com maioria feminina do país."
+   },
+   "tie": {
+    "en": "Born in Brisbane; Member for Inala, 2006–2023",
+    "pt": "Nasceu em Brisbane; deputada estadual por Inala de 2006 a 2023"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Annastacia_Palaszczuk"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Annastacia Palaszczuk — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Annastacia_Palaszczuk"
+    },
+    {
+     "t": "Annastacia Palaszczuk — Australian Women's Register",
+     "u": "https://www.womenaustralia.info/entries/palaszczuk-annastacia/"
+    },
+    {
+     "t": "The rise and rise of Annastacia Palaszczuk — SBS News",
+     "u": "https://www.sbs.com.au/news/article/the-rise-and-rise-of-annastacia-palaszczuk/hudkbdgca"
+    }
+   ]
+  },
+  {
+   "name": "Campbell Newman",
+   "slug": "campbell-newman",
+   "cat": "politics",
+   "role": {
+    "en": "Lord Mayor of Brisbane, then Premier (LNP)",
+    "pt": "Prefeito de Brisbane e depois premiê (LNP)"
+   },
+   "desc": {
+    "en": "Elected Lord Mayor of Brisbane for the Liberals in 2004 and re-elected in 2008. He left City Hall in 2011 to enter state politics and was Liberal National Premier of Queensland from 2012 to 2015.",
+    "pt": "Eleito prefeito (Lord Mayor) de Brisbane pelos Liberais em 2004 e reeleito em 2008. Deixou a prefeitura em 2011 para entrar na política estadual e foi premiê de Queensland pelo Partido Liberal Nacional de 2012 a 2015."
+   },
+   "tie": {
+    "en": "Lord Mayor of Brisbane 2004–2011; Member for Ashgrove 2012–2015",
+    "pt": "Prefeito de Brisbane de 2004 a 2011; deputado estadual por Ashgrove de 2012 a 2015"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Campbell_Newman"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Campbell Newman — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Campbell_Newman"
+    },
+    {
+     "t": "Brisbane's Lord Mayors — Brisbane City Council",
+     "u": "https://www.brisbane.qld.gov.au/about-council/council-information-and-rates/council-history/brisbanes-lord-mayors"
+    },
+    {
+     "t": "Past Lord Mayors — ABC News",
+     "u": "https://www.abc.net.au/news/elections/bcc/2016/guide/past-lord-mayors"
+    },
+    {
+     "t": "Premier announces new Ministry — Queensland Government media statement",
+     "u": "https://statements.qld.gov.au/statements/69101"
+    }
+   ]
+  },
+  {
+   "name": "Steven Miles",
+   "slug": "steven-miles",
+   "cat": "politics",
+   "role": {
+    "en": "Premier of Queensland (Labor), 2023–2024",
+    "pt": "Premiê de Queensland (Trabalhista), 2023–2024"
+   },
+   "desc": {
+    "en": "Labor politician sworn in as Queensland's 40th Premier in December 2023. He served until the Liberal National Party won the October 2024 state election, and then became Leader of the Opposition.",
+    "pt": "Político trabalhista que tomou posse como 40º premiê de Queensland em dezembro de 2023. Ficou no cargo até a vitória do Partido Liberal Nacional na eleição estadual de outubro de 2024 e depois passou a líder da oposição."
+   },
+   "tie": {
+    "en": "Member for Mount Coot-tha (2015–2017) and for Murrumba, in Moreton Bay, since 2017",
+    "pt": "Deputado estadual por Mount Coot-tha (2015–2017) e, desde 2017, por Murrumba, em Moreton Bay"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Steven_Miles"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Steven Miles — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Steven_Miles"
+    },
+    {
+     "t": "Steven Miles sworn in as new Queensland premier — The New Daily",
+     "u": "https://www.thenewdaily.com.au/news/2023/12/15/steven-miles-sworn-in-premier"
+    },
+    {
+     "t": "Queensland election: David Crisafulli claims victory for LNP — SBS News",
+     "u": "https://www.sbs.com.au/news/article/queensland-election-david-crisafulli-victory-lnp/fvbbkir37"
+    }
+   ]
+  },
+  {
+   "name": "Peter Dutton",
+   "slug": "peter-dutton",
+   "cat": "politics",
+   "role": {
+    "en": "Liberal leader and Opposition Leader, 2022–2025",
+    "pt": "Líder liberal e líder da oposição, 2022–2025"
+   },
+   "desc": {
+    "en": "Held several portfolios in Coalition governments, including home affairs, health and defence, then led the Liberal Party and the federal Opposition from 2022 until the 2025 election.",
+    "pt": "Ocupou várias pastas em governos da Coalizão, entre elas assuntos internos, saúde e defesa, e depois liderou o Partido Liberal e a oposição federal de 2022 até a eleição de 2025."
+   },
+   "tie": {
+    "en": "Represented the northern Brisbane seat of Dickson, 2001–2025",
+    "pt": "Representou o distrito de Dickson, no norte de Brisbane, de 2001 a 2025"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Peter_Dutton"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Peter Dutton — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Peter_Dutton"
+    },
+    {
+     "t": "Peter Dutton has made history, but not in the way he hoped — SBS News",
+     "u": "https://www.sbs.com.au/news/article/from-policeman-to-politician-peter-dutton-leader-of-the-opposition/a4u7xnj7a"
+    },
+    {
+     "t": "Labor has won the federal election and Peter Dutton has lost his seat — SBS News",
+     "u": "https://www.sbs.com.au/news/article/labor-has-won-the-election-and-dutton-has-lost-the-seat-of-dickson/gp9wrvuut"
+    }
+   ]
+  },
+  {
+   "name": "Jim Soorley",
+   "slug": "jim-soorley",
+   "cat": "politics",
+   "role": {
+    "en": "Lord Mayor of Brisbane (Labor), 1991–2003",
+    "pt": "Prefeito de Brisbane (Trabalhista), 1991–2003"
+   },
+   "desc": {
+    "en": "Labor Lord Mayor for twelve years: elected by popular vote in 1991, he won three more city-wide elections and retired during his fourth term.",
+    "pt": "Prefeito trabalhista por doze anos: eleito pelo voto popular em 1991, venceu mais três eleições municipais e se aposentou durante o quarto mandato."
+   },
+   "tie": {
+    "en": "Lord Mayor of Brisbane, 1991–2003",
+    "pt": "Prefeito de Brisbane de 1991 a 2003"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Jim_Soorley"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Jim Soorley — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Jim_Soorley"
+    },
+    {
+     "t": "Brisbane's Lord Mayors — Brisbane City Council",
+     "u": "https://www.brisbane.qld.gov.au/about-council/council-information-and-rates/council-history/brisbanes-lord-mayors"
+    },
+    {
+     "t": "Past Lord Mayors — ABC News",
+     "u": "https://www.abc.net.au/news/elections/bcc/2016/guide/past-lord-mayors"
+    }
+   ]
+  },
+  {
+   "name": "Sallyanne Atkinson",
+   "slug": "sallyanne-atkinson",
+   "cat": "politics",
+   "role": {
+    "en": "Lord Mayor of Brisbane (Liberal), 1985–1991",
+    "pt": "Prefeita de Brisbane (Liberal), 1985–1991"
+   },
+   "desc": {
+    "en": "Elected by popular vote in 1985 for the Liberal Party, she is so far the only woman to have held the office of Lord Mayor of Brisbane.",
+    "pt": "Eleita pelo voto popular em 1985 pelo Partido Liberal, é até hoje a única mulher a ocupar o cargo de Lord Mayor de Brisbane."
+   },
+   "tie": {
+    "en": "Lord Mayor of Brisbane, 1985–1991",
+    "pt": "Prefeita de Brisbane de 1985 a 1991"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Sallyanne_Atkinson"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Sallyanne Atkinson — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Sallyanne_Atkinson"
+    },
+    {
+     "t": "Brisbane's Lord Mayors — Brisbane City Council",
+     "u": "https://www.brisbane.qld.gov.au/about-council/council-information-and-rates/council-history/brisbanes-lord-mayors"
+    },
+    {
+     "t": "Past Lord Mayors — ABC News",
+     "u": "https://www.abc.net.au/news/elections/bcc/2016/guide/past-lord-mayors"
+    }
+   ]
+  },
+  {
+   "name": "Graham Quirk",
+   "slug": "graham-quirk",
+   "cat": "politics",
+   "role": {
+    "en": "Lord Mayor of Brisbane (LNP), 2011–2019",
+    "pt": "Prefeito de Brisbane (LNP), 2011–2019"
+   },
+   "desc": {
+    "en": "A city councillor chosen by the council to succeed Campbell Newman in 2011, he then won the city-wide elections of 2012 and 2016 for the Liberal National Party.",
+    "pt": "Vereador escolhido pela câmara para suceder Campbell Newman em 2011, depois venceu as eleições municipais de 2012 e 2016 pelo Partido Liberal Nacional."
+   },
+   "tie": {
+    "en": "Lord Mayor of Brisbane, 2011–2019",
+    "pt": "Prefeito de Brisbane de 2011 a 2019"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Graham_Quirk"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Graham Quirk — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Graham_Quirk"
+    },
+    {
+     "t": "Brisbane's Lord Mayors — Brisbane City Council",
+     "u": "https://www.brisbane.qld.gov.au/about-council/council-information-and-rates/council-history/brisbanes-lord-mayors"
+    },
+    {
+     "t": "Past Lord Mayors — ABC News",
+     "u": "https://www.abc.net.au/news/elections/bcc/2016/guide/past-lord-mayors"
+    }
+   ]
+  },
+  {
+   "name": "Adrian Schrinner",
+   "slug": "adrian-schrinner",
+   "cat": "politics",
+   "role": {
+    "en": "Lord Mayor of Brisbane (LNP) since 2019",
+    "pt": "Prefeito de Brisbane (LNP) desde 2019"
+   },
+   "desc": {
+    "en": "Councillor for Chandler ward from 2005 and Deputy Mayor from 2011, he became the city's 17th Lord Mayor in 2019, filling the vacancy left by Graham Quirk.",
+    "pt": "Vereador pela região de Chandler desde 2005 e vice-prefeito a partir de 2011, tornou-se o 17º Lord Mayor da cidade em 2019, na vaga deixada por Graham Quirk."
+   },
+   "tie": {
+    "en": "Lord Mayor of Brisbane since 2019",
+    "pt": "Prefeito de Brisbane desde 2019"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Adrian_Schrinner"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Adrian Schrinner — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Adrian_Schrinner"
+    },
+    {
+     "t": "Brisbane's Lord Mayors — Brisbane City Council",
+     "u": "https://www.brisbane.qld.gov.au/about-council/council-information-and-rates/council-history/brisbanes-lord-mayors"
+    },
+    {
+     "t": "Past Lord Mayors — ABC News",
+     "u": "https://www.abc.net.au/news/elections/bcc/2016/guide/past-lord-mayors"
+    }
+   ]
+  },
+  {
+   "name": "Clem Jones",
+   "slug": "clem-jones",
+   "cat": "politics",
+   "born": 1918,
+   "died": 2007,
+   "role": {
+    "en": "Lord Mayor of Brisbane (Labor), 1961–1975",
+    "pt": "Prefeito de Brisbane (Trabalhista), 1961–1975"
+   },
+   "desc": {
+    "en": "A surveyor and town planner, he is Brisbane's longest-serving Lord Mayor and built much of the city's sewerage, water and road network. Brisbane's CLEM7 tunnel is named after him.",
+    "pt": "Agrimensor e urbanista, é o prefeito que mais tempo governou Brisbane e implantou boa parte da rede de esgoto, água e ruas da cidade. O túnel CLEM7 leva o seu nome."
+   },
+   "tie": {
+    "en": "Born in Ipswich; Lord Mayor of Brisbane 1961–1975",
+    "pt": "Nasceu em Ipswich; prefeito de Brisbane de 1961 a 1975"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Clem_Jones"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Clem Jones — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Clem_Jones"
+    },
+    {
+     "t": "Former Brisbane mayor Clem Jones dies — ABC News",
+     "u": "https://www.abc.net.au/news/2007-12-15/former-brisbane-mayor-clem-jones-dies/989382"
+    },
+    {
+     "t": "Brisbane's Lord Mayors — Brisbane City Council",
+     "u": "https://www.brisbane.qld.gov.au/about-council/council-information-and-rates/council-history/brisbanes-lord-mayors"
+    },
+    {
+     "t": "Dr Clem Jones AO — UQ Alumni",
+     "u": "https://alumni.uq.edu.au/story/1272/dr-clem-jones-ao"
+    }
+   ]
+  },
+  {
+   "name": "Irene Longman",
+   "slug": "irene-longman",
+   "cat": "politics",
+   "born": 1877,
+   "died": 1964,
+   "role": {
+    "en": "First woman elected to Queensland Parliament",
+    "pt": "Primeira mulher eleita para o parlamento de Queensland"
+   },
+   "desc": {
+    "en": "Won the seat of Bulimba in 1929 for the Country and Progressive National Party, becoming the first woman in the Queensland Parliament. She pressed for the appointment of the state's first women police.",
+    "pt": "Venceu em Bulimba em 1929 pelo Country and Progressive National Party e se tornou a primeira mulher no parlamento de Queensland. Defendeu a nomeação das primeiras policiais mulheres do estado."
+   },
+   "tie": {
+    "en": "Member for the Brisbane seat of Bulimba, 1929–1932",
+    "pt": "Deputada estadual por Bulimba, em Brisbane, de 1929 a 1932"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Irene_Longman"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Irene Longman — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Irene_Longman"
+    },
+    {
+     "t": "Irene Maud Longman (1877–1964) — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/longman-irene-maud-7228"
+    },
+    {
+     "t": "Factsheet 7.4: First Women — Queensland Parliament",
+     "u": "https://documents.parliament.qld.gov.au/explore/education/factsheets/Factsheet_7.4_FirstWomen.pdf"
+    }
+   ]
+  },
+  {
+   "name": "Annabelle Rankin",
+   "slug": "annabelle-rankin",
+   "cat": "politics",
+   "born": 1908,
+   "died": 1986,
+   "role": {
+    "en": "Senator for Queensland (Liberal), 1947–1971",
+    "pt": "Senadora por Queensland (Liberal), 1947–1971"
+   },
+   "desc": {
+    "en": "The first Queensland woman elected to federal parliament and the first woman to administer a federal department, as Minister for Housing (1966–1971). She then became High Commissioner to New Zealand.",
+    "pt": "Primeira mulher de Queensland eleita para o parlamento federal e primeira a comandar um ministério federal, como ministra da Habitação (1966–1971). Depois foi alta-comissária da Austrália na Nova Zelândia."
+   },
+   "tie": {
+    "en": "Born in South Brisbane; died in Brisbane",
+    "pt": "Nasceu em South Brisbane; morreu em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Annabelle_Rankin"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Annabelle Rankin — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Annabelle_Rankin"
+    },
+    {
+     "t": "Annabelle Jane Mary Rankin — Australian Women's Register",
+     "u": "https://www.womenaustralia.info/entries/rankin-annabelle-jane-mary/"
+    }
+   ]
+  },
+  {
+   "name": "Quentin Bryce",
+   "slug": "quentin-bryce",
+   "cat": "politics",
+   "born": 1942,
+   "role": {
+    "en": "Governor-General of Australia, 2008–2014",
+    "pt": "Governadora-geral da Austrália, 2008–2014"
+   },
+   "desc": {
+    "en": "Lawyer and former federal Sex Discrimination Commissioner who served as Governor of Queensland from 2003 to 2008 and then as the first woman Governor-General of Australia.",
+    "pt": "Advogada e ex-comissária federal contra a discriminação sexual, foi governadora de Queensland de 2003 a 2008 e depois a primeira mulher governadora-geral da Austrália."
+   },
+   "tie": {
+    "en": "Born in Brisbane; studied arts and law at the University of Queensland",
+    "pt": "Nasceu em Brisbane; estudou letras e direito na University of Queensland"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Quentin_Bryce"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Quentin Bryce — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Quentin_Bryce"
+    },
+    {
+     "t": "Biography of Dame Quentin Bryce — Governor-General of the Commonwealth of Australia",
+     "u": "https://www.gg.gov.au/biography-honourable-dame-quentin-bryce-ad-cvo"
+    },
+    {
+     "t": "Quentin Bryce — Australian Women's Register",
+     "u": "https://www.womenaustralia.info/entries/bryce-quentin/"
+    }
+   ]
+  },
+  {
+   "name": "Neville Bonner",
+   "slug": "neville-bonner",
+   "cat": "politics",
+   "born": 1922,
+   "died": 1999,
+   "role": {
+    "en": "First Aboriginal member of federal parliament",
+    "pt": "Primeiro aborígine no parlamento federal"
+   },
+   "desc": {
+    "en": "A Jagera man, he was chosen in 1971 to fill a Queensland Senate vacancy for the Liberal Party, becoming the first Aboriginal Australian in federal parliament. He served as a senator until 1983.",
+    "pt": "Homem do povo Jagera, foi escolhido em 1971 para uma vaga de Queensland no Senado pelo Partido Liberal e se tornou o primeiro aborígine no parlamento federal. Foi senador até 1983."
+   },
+   "tie": {
+    "en": "Lived and began his political work in Ipswich; died there in 1999",
+    "pt": "Viveu e começou a atuação política em Ipswich, onde morreu em 1999"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Neville_Bonner"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Neville Bonner — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Neville_Bonner"
+    },
+    {
+     "t": "BONNER, Neville Thomas (1922–1999) — Biographical Dictionary of the Australian Senate",
+     "u": "https://biography.senate.gov.au/bonner-neville-thomas/"
+    },
+    {
+     "t": "Neville Bonner — National Archives of Australia",
+     "u": "https://www.naa.gov.au/explore-collection/first-australians/other-resources-about-first-australians/neville-bonner"
+    }
+   ]
+  },
+  {
+   "name": "Pauline Hanson",
+   "slug": "pauline-hanson",
+   "cat": "politics",
+   "born": 1954,
+   "role": {
+    "en": "Founder of One Nation; Senator for Queensland",
+    "pt": "Fundadora do One Nation; senadora por Queensland"
+   },
+   "desc": {
+    "en": "Elected Member for Oxley in 1996 as an independent, she founded the One Nation party in 1997. She has been a Senator for Queensland since 2016.",
+    "pt": "Eleita deputada federal por Oxley em 1996 como independente, fundou o partido One Nation em 1997. É senadora por Queensland desde 2016."
+   },
+   "tie": {
+    "en": "Born in Brisbane; former Ipswich City councillor",
+    "pt": "Nasceu em Brisbane; foi vereadora em Ipswich"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Pauline_Hanson"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Pauline Hanson — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Pauline_Hanson"
+    },
+    {
+     "t": "Pauline Lee Hanson — Australian Women's Register",
+     "u": "https://www.womenaustralia.info/entries/hanson-pauline-lee/"
+    },
+    {
+     "t": "Hanson wins two Qld senate seats — SBS News",
+     "u": "https://www.sbs.com.au/news/article/hanson-wins-two-qld-senate-seats/ps46ct8xf"
+    }
+   ]
+  },
+  {
+   "name": "Larissa Waters",
+   "slug": "larissa-waters",
+   "cat": "politics",
+   "role": {
+    "en": "Greens senator; party leader 2025–2026",
+    "pt": "Senadora dos Verdes; líder do partido 2025–2026"
+   },
+   "desc": {
+    "en": "A Greens senator for Queensland, she was elected unopposed as leader of the Australian Greens in May 2025, the second woman to lead the party, and stepped down in September 2026.",
+    "pt": "Senadora dos Verdes por Queensland, foi eleita sem oposição líder dos Verdes australianos em maio de 2025, a segunda mulher no posto, e deixou a liderança em setembro de 2026."
+   },
+   "tie": {
+    "en": "Grew up in Brisbane, where she still lives",
+    "pt": "Cresceu em Brisbane, onde ainda mora"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Larissa_Waters"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Larissa Waters — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Larissa_Waters"
+    },
+    {
+     "t": "Waters emerges as Greens leader — SBS News",
+     "u": "https://www.sbs.com.au/news/article/larissa-waters-new-greens-leader/mhcrm00a0"
+    },
+    {
+     "t": "Larissa Waters — Australian Greens (official profile)",
+     "u": "https://greens.org.au/mps/larissa-waters"
+    },
+    {
+     "t": "Greens leader Larissa Waters to step down — SBS News",
+     "u": "https://www.sbs.com.au/news/article/greens-leader-larissa-waters-to-step-down-due-to-illness/x2xwk0c1r"
+    }
+   ]
+  },
+  {
+   "name": "Dundalli",
+   "slug": "dundalli",
+   "cat": "community",
+   "died": 1855,
+   "role": {
+    "en": "Dalla leader of Aboriginal resistance",
+    "pt": "Líder dalla da resistência aborígine"
+   },
+   "desc": {
+    "en": "A Dalla lawman from the Blackall Range who led resistance to British settlement around Moreton Bay in the 1840s and 1850s. He was publicly hanged in Brisbane in 1855 and is now remembered as a resistance leader.",
+    "pt": "Homem da lei do povo Dalla, da Blackall Range, que liderou a resistência à colonização britânica em torno da baía de Moreton nas décadas de 1840 e 1850. Foi enforcado em público em Brisbane em 1855 e hoje é lembrado como líder da resistência."
+   },
+   "tie": {
+    "en": "Active around Moreton Bay; executed in Brisbane in 1855",
+    "pt": "Atuou em torno da baía de Moreton; executado em Brisbane em 1855"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Dundalli"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Dundalli — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Dundalli"
+    },
+    {
+     "t": "Dundalli (1820–1855) — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/dundalli-12895"
+    }
+   ]
+  },
+  {
+   "name": "Denis Walker",
+   "slug": "denis-walker",
+   "cat": "community",
+   "died": 2017,
+   "role": {
+    "en": "Noonuccal activist, Black Panther co-founder",
+    "pt": "Ativista noonuccal, cofundador dos Panteras Negras"
+   },
+   "desc": {
+    "en": "Son of Oodgeroo Noonuccal, he co-founded the Brisbane chapter of the Australian Black Panther Party with Sam Watson in 1972 to set up legal, health and housing services, and later campaigned for sovereignty and a treaty.",
+    "pt": "Filho de Oodgeroo Noonuccal, fundou com Sam Watson, em 1972, a seção de Brisbane do Partido dos Panteras Negras australiano para criar serviços jurídicos, de saúde e moradia; mais tarde lutou por soberania e por um tratado."
+   },
+   "tie": {
+    "en": "Co-founded the Black Panther Party in Brisbane in 1972",
+    "pt": "Cofundou o Partido dos Panteras Negras em Brisbane em 1972"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Denis_Walker_(activist)"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Denis Walker — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Denis_Walker_(activist)"
+    },
+    {
+     "t": "Denis Walker: Australia's Black Panther, a warrior until the end — SBS NITV",
+     "u": "https://www.sbs.com.au/nitv/article/denis-walker-australias-black-panther-a-warrior-until-the-end/66o62wtte"
+    }
+   ]
+  },
+  {
+   "name": "Sam Watson",
+   "slug": "sam-watson",
+   "cat": "community",
+   "born": 1952,
+   "died": 2019,
+   "role": {
+    "en": "Activist, novelist and filmmaker",
+    "pt": "Ativista, romancista e cineasta"
+   },
+   "desc": {
+    "en": "A Wangerriburra and Birri Gubba man, he was a founding member of the Brisbane Black Panthers, wrote the 1990 novel The Kadaitcha Sung and for years led Brisbane's annual Invasion Day rally.",
+    "pt": "Homem dos povos Wangerriburra e Birri Gubba, foi membro fundador dos Panteras Negras de Brisbane, escreveu o romance The Kadaitcha Sung (1990) e por anos liderou o ato anual do Invasion Day em Brisbane."
+   },
+   "tie": {
+    "en": "Went to school at Mount Gravatt; a leading voice in Brisbane's First Nations movement",
+    "pt": "Estudou em Mount Gravatt; uma das principais vozes do movimento indígena de Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Sam_Watson_(political_activist)"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Sam Watson — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Sam_Watson_(political_activist)"
+    },
+    {
+     "t": "Wangerriburra and Birri Gubba leader Sam Watson has passed away — SBS NITV",
+     "u": "https://www.sbs.com.au/nitv/article/wangerriburra-and-birri-gubba-leader-sam-watson-has-passed-away/yx8rgtp5n"
+    }
+   ]
+  },
+  {
+   "name": "Lilla Watson",
+   "slug": "lilla-watson",
+   "cat": "community",
+   "role": {
+    "en": "Murri artist, academic and activist",
+    "pt": "Artista, acadêmica e ativista murri"
+   },
+   "desc": {
+    "en": "A Gangulu woman, she became the University of Queensland's first Aboriginal tutor in 1979, lectured in Aboriginal welfare studies and co-founded Link-Up Queensland, which reunites Stolen Generations families.",
+    "pt": "Mulher gangulu, tornou-se em 1979 a primeira tutora aborígine da University of Queensland, deu aulas de estudos de bem-estar aborígine e cofundou a Link-Up Queensland, que reúne famílias das Gerações Roubadas."
+   },
+   "tie": {
+    "en": "Based in Brisbane since the 1960s",
+    "pt": "Vive em Brisbane desde os anos 1960"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Lilla_Watson"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Lilla Watson — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Lilla_Watson"
+    },
+    {
+     "t": "A place to reflect: Aunt Lilla Watson celebrated at UQ — University of Queensland",
+     "u": "https://stories.uq.edu.au/a-place-to-reflect-aunt-lilla-watson-celebrated-at-uq/index.html"
+    },
+    {
+     "t": "Aunty Lilla Watson — UQ Alumni",
+     "u": "https://alumni.uq.edu.au/story/13950/aunty-lilla-watson"
+    }
+   ]
+  },
+  {
+   "name": "Emma Miller",
+   "slug": "emma-miller",
+   "cat": "community",
+   "born": 1839,
+   "died": 1917,
+   "role": {
+    "en": "Trade unionist and suffragist",
+    "pt": "Sindicalista e sufragista"
+   },
+   "desc": {
+    "en": "Helped form Brisbane's first union for women workers in 1890 and was foundation president of the Women's Equal Franchise Association from 1894 until Queensland women won the state vote in 1905.",
+    "pt": "Ajudou a criar em 1890 o primeiro sindicato de trabalhadoras de Brisbane e presidiu a Women's Equal Franchise Association desde a fundação, em 1894, até as mulheres de Queensland conquistarem o voto estadual, em 1905."
+   },
+   "tie": {
+    "en": "Settled in Brisbane in 1879",
+    "pt": "Fixou-se em Brisbane em 1879"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Emma_Miller_(suffragist)"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Emma Miller — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Emma_Miller_(suffragist)"
+    },
+    {
+     "t": "Emma Miller (1839–1917) — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/miller-emma-7583"
+    },
+    {
+     "t": "Emma Miller — Australian Women's Register",
+     "u": "https://www.womenaustralia.info/biogs/AWE0654b.htm"
+    }
+   ]
+  },
+  {
+   "name": "Mary McConnel",
+   "slug": "mary-mcconnel",
+   "cat": "community",
+   "born": 1824,
+   "died": 1910,
+   "role": {
+    "en": "Founder of Brisbane's first children's hospital",
+    "pt": "Fundadora do primeiro hospital infantil de Brisbane"
+   },
+   "desc": {
+    "en": "Scottish-born settler who spent years raising funds to open the Hospital for Sick Children in Spring Hill in 1878, the institution that became the Royal Children's Hospital.",
+    "pt": "Colona nascida na Escócia que passou anos arrecadando fundos para abrir, em 1878, o Hospital for Sick Children em Spring Hill, instituição que se tornou o Royal Children's Hospital."
+   },
+   "tie": {
+    "en": "Arrived in Brisbane in 1849; opened the hospital in Spring Hill",
+    "pt": "Chegou a Brisbane em 1849; abriu o hospital em Spring Hill"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Mary_McConnel_(pioneer)"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Mary McConnel — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Mary_McConnel_(pioneer)"
+    },
+    {
+     "t": "Mary McConnel — Australian Women's Register",
+     "u": "https://www.womenaustralia.info/entries/mcconnel-mary/"
+    }
+   ]
+  },
+  {
+   "name": "Thomas Petrie",
+   "slug": "thomas-petrie",
+   "cat": "community",
+   "born": 1831,
+   "died": 1910,
+   "role": {
+    "en": "Pioneer and Turrbal language speaker",
+    "pt": "Pioneiro e falante da língua turrbal"
+   },
+   "desc": {
+    "en": "Raised in the Moreton Bay settlement from 1837, he learned the Turrbal language as a child. His recollections, recorded by his daughter and published in 1904, are a key record of Aboriginal life in early Brisbane.",
+    "pt": "Criado no povoado de Moreton Bay a partir de 1837, aprendeu a língua turrbal ainda criança. Suas memórias, registradas pela filha e publicadas em 1904, são um registro essencial da vida aborígine na Brisbane dos primeiros tempos."
+   },
+   "tie": {
+    "en": "Grew up in Brisbane; settled at Murrumba, now the suburb of Petrie",
+    "pt": "Cresceu em Brisbane; fixou-se em Murrumba, hoje o bairro de Petrie"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Thomas_Petrie"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Thomas Petrie — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Thomas_Petrie"
+    },
+    {
+     "t": "Thomas Petrie (1831–1910) — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/petrie-thomas-4395"
+    },
+    {
+     "t": "Petrie family — State Library of Queensland",
+     "u": "https://www.slq.qld.gov.au/blog/petrie-family"
+    }
+   ]
+  },
+  {
+   "name": "Yassmin Abdel-Magied",
+   "slug": "yassmin-abdel-magied",
+   "cat": "community",
+   "role": {
+    "en": "Engineer, writer and youth advocate",
+    "pt": "Engenheira, escritora e ativista jovem"
+   },
+   "desc": {
+    "en": "Founded the youth organisation Youth Without Borders in 2007 while still at school, trained as a mechanical engineer and was named 2015 Queensland Young Australian of the Year.",
+    "pt": "Fundou a organização juvenil Youth Without Borders em 2007, ainda na escola, formou-se em engenharia mecânica e foi eleita Jovem Australiana do Ano de Queensland em 2015."
+   },
+   "tie": {
+    "en": "Moved to Brisbane from Sudan as a toddler; studied at the University of Queensland",
+    "pt": "Chegou a Brisbane do Sudão ainda bebê; estudou na University of Queensland"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Yassmin_Abdel-Magied"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Yassmin Abdel-Magied — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Yassmin_Abdel-Magied"
+    },
+    {
+     "t": "Yassmin Abdel-Magied — Australian of the Year Awards",
+     "u": "https://www.australianoftheyear.org.au/recipients/yassmin-abdel-magied"
+    },
+    {
+     "t": "UQ student crosses borders — UQ News",
+     "u": "https://news.uq.edu.au/2008-07-08-uq-student-crosses-borders"
+    }
+   ]
+  },
+  {
+   "name": "Nic Marchesi",
+   "slug": "nic-marchesi",
+   "cat": "community",
+   "role": {
+    "en": "Co-founder of Orange Sky Laundry",
+    "pt": "Cofundador da Orange Sky Laundry"
+   },
+   "desc": {
+    "en": "With his school friend Lucas Patchett he turned an old van into a free mobile laundry for people experiencing homelessness in 2014. The pair were named 2016 Young Australians of the Year.",
+    "pt": "Com o amigo de escola Lucas Patchett, transformou em 2014 uma van velha numa lavanderia móvel gratuita para pessoas em situação de rua. A dupla foi eleita Jovens Australianos do Ano em 2016."
+   },
+   "tie": {
+    "en": "Started Orange Sky on the streets of Brisbane in 2014",
+    "pt": "Começou a Orange Sky nas ruas de Brisbane em 2014"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Orange_Sky_Laundry"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Orange Sky Laundry — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Orange_Sky_Laundry"
+    },
+    {
+     "t": "Nic Marchesi OAM and Lucas Patchett OAM — Australian of the Year Awards",
+     "u": "https://australianoftheyear.org.au/recipients/nic-marchesi-oam-and-lucas-patchett-oam"
+    },
+    {
+     "t": "Young Queenslanders wash their way to success — UQ News",
+     "u": "https://news.uq.edu.au/2015-11-02-young-queenslanders-wash-their-way-success"
+    },
+    {
+     "t": "Best mates named Young Australians of Year — SBS News",
+     "u": "https://www.sbs.com.au/news/article/best-mates-named-young-australians-of-year/fu44kl2jf"
+    }
+   ]
+  },
+  {
+   "name": "Lucas Patchett",
+   "slug": "lucas-patchett",
+   "cat": "community",
+   "role": {
+    "en": "Co-founder of Orange Sky Laundry",
+    "pt": "Cofundador da Orange Sky Laundry"
+   },
+   "desc": {
+    "en": "Co-founded Orange Sky with Nic Marchesi in 2014, offering free laundry, and later showers, to people experiencing homelessness. The pair were named 2016 Young Australians of the Year.",
+    "pt": "Cofundou a Orange Sky com Nic Marchesi em 2014, oferecendo lavanderia gratuita, e depois banhos, a pessoas em situação de rua. A dupla foi eleita Jovens Australianos do Ano em 2016."
+   },
+   "tie": {
+    "en": "Launched Orange Sky in Brisbane while a University of Queensland student",
+    "pt": "Lançou a Orange Sky em Brisbane quando estudava na University of Queensland"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Orange_Sky_Laundry"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Orange Sky Laundry — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Orange_Sky_Laundry"
+    },
+    {
+     "t": "Nic Marchesi OAM and Lucas Patchett OAM — Australian of the Year Awards",
+     "u": "https://australianoftheyear.org.au/recipients/nic-marchesi-oam-and-lucas-patchett-oam"
+    },
+    {
+     "t": "Young Queenslanders wash their way to success — UQ News",
+     "u": "https://news.uq.edu.au/2015-11-02-young-queenslanders-wash-their-way-success"
+    }
+   ]
+  },
+  {
+   "name": "Terry O'Gorman",
+   "slug": "terry-ogorman",
+   "cat": "community",
+   "role": {
+    "en": "Criminal lawyer and civil liberties advocate",
+    "pt": "Advogado criminalista e defensor das liberdades civis"
+   },
+   "desc": {
+    "en": "Criminal defence lawyer for nearly five decades until 2024 and long-time president of the Queensland and Australian Councils for Civil Liberties. He was made a Member of the Order of Australia in 1991.",
+    "pt": "Advogado de defesa criminal por quase cinco décadas, até 2024, e por muitos anos presidente dos conselhos de liberdades civis de Queensland e da Austrália. Recebeu a Ordem da Austrália (AM) em 1991."
+   },
+   "tie": {
+    "en": "Raised in Brisbane, where he practised criminal law",
+    "pt": "Criado em Brisbane, onde exerceu a advocacia criminal"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Terry_O%27Gorman"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Terry O'Gorman — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Terry_O%27Gorman"
+    },
+    {
+     "t": "Terry O'Gorman AM wins Law Council of Australia President's Award — Law Council of Australia",
+     "u": "https://lawcouncil.au/media/media-releases/criminal-law-specialist-terry-o-gorman-am-wins-law-council-of-australia-presidents-award"
+    },
+    {
+     "t": "Terry O'Gorman retiring — Proctor (Queensland Law Society)",
+     "u": "https://www.qlsproctor.com.au/2024/11/terry-ogorman-retiring/"
+    }
+   ]
+  },
+  {
+   "name": "Peter Doherty",
+   "slug": "peter-doherty",
+   "cat": "science",
+   "born": 1940,
+   "role": {
+    "en": "Immunologist and Nobel laureate",
+    "pt": "Imunologista e Prêmio Nobel"
+   },
+   "desc": {
+    "en": "Shared the 1996 Nobel Prize in Physiology or Medicine with Rolf Zinkernagel for showing how the immune system's T cells recognise virus-infected cells. He was named Australian of the Year in 1997. He was elected a Fellow of the Royal Society in 1987.",
+    "pt": "Dividiu o Nobel de Fisiologia ou Medicina de 1996 com Rolf Zinkernagel por mostrar como as células T do sistema imunológico reconhecem células infectadas por vírus. Foi eleito Australiano do Ano em 1997. Foi eleito membro da Royal Society em 1987."
+   },
+   "tie": {
+    "en": "Born in Brisbane; studied veterinary science at the University of Queensland",
+    "pt": "Nasceu em Brisbane; estudou veterinária na University of Queensland"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Peter_Doherty_(immunologist)"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Peter Doherty — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Peter_Doherty_(immunologist)"
+    },
+    {
+     "t": "Peter C. Doherty — Facts — NobelPrize.org",
+     "u": "https://www.nobelprize.org/prizes/medicine/1996/doherty/facts/"
+    },
+    {
+     "t": "Professor Peter Doherty AC — Australian of the Year Awards",
+     "u": "https://australianoftheyear.org.au/recipients/professor-peter-doherty-ac"
+    }
+   ]
+  },
+  {
+   "name": "Ian Frazer",
+   "slug": "ian-frazer",
+   "cat": "science",
+   "role": {
+    "en": "Immunologist, co-inventor of the HPV vaccine",
+    "pt": "Imunologista, coinventor da vacina contra o HPV"
+   },
+   "desc": {
+    "en": "With Jian Zhou at the University of Queensland he developed the virus-like particle technology behind the vaccines against HPV, the cause of most cervical cancers. He was named 2006 Australian of the Year. He also received the Prime Minister's Prize for Science in 2008 and was elected a Fellow of the Royal Society in 2011.",
+    "pt": "Com Jian Zhou, na University of Queensland, desenvolveu a tecnologia de partículas semelhantes a vírus usada nas vacinas contra o HPV, causa da maioria dos cânceres de colo do útero. Foi eleito Australiano do Ano em 2006. Também recebeu o Prime Minister's Prize for Science em 2008 e foi eleito membro da Royal Society em 2011."
+   },
+   "tie": {
+    "en": "At the University of Queensland since 1985",
+    "pt": "Na University of Queensland desde 1985"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Ian_Frazer"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Ian Frazer — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Ian_Frazer"
+    },
+    {
+     "t": "Professor Ian Frazer AC — Australian of the Year Awards",
+     "u": "https://www.australianoftheyear.org.au/recipients/professor-ian-frazer"
+    },
+    {
+     "t": "Gardasil HPV vaccine impact case study — NHMRC",
+     "u": "https://www.nhmrc.gov.au/about-us/resources/impact-case-studies/gardasilr-hpv-vaccine"
+    }
+   ]
+  },
+  {
+   "name": "Jian Zhou",
+   "slug": "jian-zhou",
+   "cat": "science",
+   "born": 1957,
+   "died": 1999,
+   "role": {
+    "en": "Virologist, co-inventor of the HPV vaccine",
+    "pt": "Virologista, coinventor da vacina contra o HPV"
+   },
+   "desc": {
+    "en": "Chinese-born scientist who joined Ian Frazer at UQ and cloned the HPV proteins that assemble into virus-like particles, the basis of the Gardasil and Cervarix vaccines. He died in 1999, aged 42. In 2015 he and Ian Frazer received the European Inventor Award, his posthumously.",
+    "pt": "Cientista nascido na China que se juntou a Ian Frazer na UQ e clonou as proteínas do HPV que formam partículas semelhantes a vírus, base das vacinas Gardasil e Cervarix. Morreu em 1999, aos 42 anos. Em 2015 ele e Ian Frazer receberam o European Inventor Award, no caso dele postumamente."
+   },
+   "tie": {
+    "en": "Moved to Brisbane to research at the University of Queensland",
+    "pt": "Mudou-se para Brisbane para pesquisar na University of Queensland"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Jian_Zhou"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Jian Zhou — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Jian_Zhou"
+    },
+    {
+     "t": "Ian Frazer and Jian Zhou — European Inventor Award, European Patent Office",
+     "u": "https://www.epo.org/en/news-events/european-inventor-award/meet-the-finalists/ian-frazer-jian-zhou"
+    },
+    {
+     "t": "Gardasil HPV vaccine impact case study — NHMRC",
+     "u": "https://www.nhmrc.gov.au/about-us/resources/impact-case-studies/gardasilr-hpv-vaccine"
+    }
+   ]
+  },
+  {
+   "name": "Dorothy Hill",
+   "slug": "dorothy-hill",
+   "cat": "science",
+   "born": 1907,
+   "died": 1997,
+   "role": {
+    "en": "Geologist and palaeontologist",
+    "pt": "Geóloga e paleontóloga"
+   },
+   "desc": {
+    "en": "Expert on fossil corals who became Research Professor of Geology at UQ in 1959, the first woman to hold a professorial chair at an Australian university, and in 1970 the first female president of the Australian Academy of Science. In 1965 she became the first Australian woman elected a Fellow of the Royal Society.",
+    "pt": "Especialista em corais fósseis, tornou-se professora catedrática de geologia na UQ em 1959, a primeira mulher a ocupar uma cátedra numa universidade australiana, e em 1970 a primeira presidente da Academia Australiana de Ciências. Em 1965 tornou-se a primeira australiana eleita membro da Royal Society."
+   },
+   "tie": {
+    "en": "Born in Brisbane; studied and taught at the University of Queensland",
+    "pt": "Nasceu em Brisbane; estudou e lecionou na University of Queensland"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Dorothy_Hill"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Dorothy Hill — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Dorothy_Hill"
+    },
+    {
+     "t": "Dorothy Hill — Australian Women's Register",
+     "u": "https://www.womenaustralia.info/entries/hill-dorothy/"
+    },
+    {
+     "t": "Emeritus Professor Dorothy Hill, geologist — Australian Academy of Science",
+     "u": "https://science.org.au/learning/general-audience/history/interviews-australian-scientists/emeritus-professor-dorothy-hill"
+    }
+   ]
+  },
+  {
+   "name": "Joseph Bancroft",
+   "slug": "joseph-bancroft",
+   "cat": "science",
+   "born": 1836,
+   "died": 1894,
+   "role": {
+    "en": "Physician and medical researcher",
+    "pt": "Médico e pesquisador"
+   },
+   "desc": {
+    "en": "His study of patients in Brisbane led in 1876 to the discovery of the adult worm that causes filariasis, named in his honour. He was also Brisbane's health officer and president of the Medical Board of Queensland.",
+    "pt": "Seus estudos de pacientes em Brisbane levaram, em 1876, à descoberta do verme adulto que causa a filariose, batizado em sua homenagem. Também foi o responsável pela saúde pública de Brisbane e presidente do Conselho Médico de Queensland."
+   },
+   "tie": {
+    "en": "Emigrated to Queensland in 1864 and practised in Brisbane",
+    "pt": "Emigrou para Queensland em 1864 e clinicou em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Joseph_Bancroft"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Joseph Bancroft — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Joseph_Bancroft"
+    },
+    {
+     "t": "Joseph Bancroft (1836–1894) — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/bancroft-joseph-2927"
+    }
+   ]
+  },
+  {
+   "name": "Lilian Cooper",
+   "slug": "lilian-cooper",
+   "cat": "science",
+   "born": 1861,
+   "died": 1947,
+   "role": {
+    "en": "First woman registered as a doctor in Queensland",
+    "pt": "Primeira médica registrada em Queensland"
+   },
+   "desc": {
+    "en": "English-trained doctor who arrived in 1891 and became the first woman registered to practise medicine in Queensland. She later worked at the Mater hospital and was a foundation fellow of the Royal Australasian College of Surgeons.",
+    "pt": "Médica formada na Inglaterra que chegou em 1891 e se tornou a primeira mulher registrada para exercer a medicina em Queensland. Depois trabalhou no hospital Mater e foi membro fundadora do Royal Australasian College of Surgeons."
+   },
+   "tie": {
+    "en": "Practised in Brisbane from 1891; died at Kangaroo Point",
+    "pt": "Clinicou em Brisbane a partir de 1891; morreu em Kangaroo Point"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Lilian_Violet_Cooper"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Lilian Cooper — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Lilian_Violet_Cooper"
+    },
+    {
+     "t": "Lilian Violet Cooper (1861–1947) — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/cooper-lilian-violet-5770"
+    },
+    {
+     "t": "Lilian Violet Cooper — Australian Women's Register",
+     "u": "https://www.womenaustralia.info/entries/cooper-lilian-violet/"
+    }
+   ]
+  },
+  {
+   "name": "John Bradfield",
+   "slug": "john-bradfield",
+   "cat": "science",
+   "born": 1867,
+   "died": 1943,
+   "role": {
+    "en": "Civil engineer, designer of the Story Bridge",
+    "pt": "Engenheiro civil, projetista da Story Bridge"
+   },
+   "desc": {
+    "en": "Engineer best known for overseeing the design and construction of the Sydney Harbour Bridge. He was also consulting engineer for Brisbane's Story Bridge, opened in 1940.",
+    "pt": "Engenheiro conhecido por comandar o projeto e a construção da Sydney Harbour Bridge. Também foi o engenheiro consultor da Story Bridge, em Brisbane, inaugurada em 1940."
+   },
+   "tie": {
+    "en": "Born at Sandgate, Brisbane",
+    "pt": "Nasceu em Sandgate, Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/John_Bradfield_(engineer)"
+    }
+   ],
+   "sources": [
+    {
+     "t": "John Bradfield — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/John_Bradfield_(engineer)"
+    },
+    {
+     "t": "John Job Crew Bradfield (1867–1943) — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/bradfield-john-job-crew-5331"
+    },
+    {
+     "t": "80 years strong: a Story Bridge anniversary — Queensland Museum",
+     "u": "https://blog.qm.qld.gov.au/2020/07/06/80-years-strong-a-story-bridge-anniversary/"
+    }
+   ]
+  },
+  {
+   "name": "Charles Kingsford Smith",
+   "slug": "charles-kingsford-smith",
+   "cat": "science",
+   "born": 1897,
+   "died": 1935,
+   "role": {
+    "en": "Pioneer aviator",
+    "pt": "Aviador pioneiro"
+   },
+   "desc": {
+    "en": "Aviator who, with Charles Ulm and two American crew members, made the first flight across the Pacific in 1928, landing the Southern Cross at Brisbane's Eagle Farm aerodrome before a huge crowd.",
+    "pt": "Aviador que, com Charles Ulm e dois tripulantes americanos, fez em 1928 o primeiro voo através do Pacífico, pousando o Southern Cross no aeródromo de Eagle Farm, em Brisbane, diante de uma multidão."
+   },
+   "tie": {
+    "en": "Born in Brisbane",
+    "pt": "Nasceu em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Charles_Kingsford_Smith"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Charles Kingsford Smith — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Charles_Kingsford_Smith"
+    },
+    {
+     "t": "Sir Charles Edward Kingsford Smith (1897–1935) — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/kingsford-smith-sir-charles-edward-6964"
+    },
+    {
+     "t": "Kingsford Smith and the first trans-Pacific flight, 1928 — State Library of Queensland",
+     "u": "https://www.slq.qld.gov.au/blog/kingsford-smith-and-first-trans-pacific-flight-1928"
+    }
+   ]
+  },
+  {
+   "name": "Alan Mackay-Sim",
+   "slug": "alan-mackay-sim",
+   "cat": "science",
+   "born": 1951,
+   "died": 2023,
+   "role": {
+    "en": "Biomedical scientist, stem cell researcher",
+    "pt": "Cientista biomédico, pesquisador de células-tronco"
+   },
+   "desc": {
+    "en": "Expert on the sense of smell who led the world's first clinical trial using cells from the nose to treat spinal cord injury and directed the National Centre for Adult Stem Cell Research. Named 2017 Australian of the Year.",
+    "pt": "Especialista no olfato, liderou o primeiro ensaio clínico do mundo com células do nariz para tratar lesão na medula espinhal e dirigiu o centro nacional de pesquisa em células-tronco adultas. Australiano do Ano em 2017."
+   },
+   "tie": {
+    "en": "Worked at Griffith University in Brisbane from 1987",
+    "pt": "Trabalhou na Griffith University, em Brisbane, a partir de 1987"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Alan_Mackay-Sim"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Alan Mackay-Sim — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Alan_Mackay-Sim"
+    },
+    {
+     "t": "Emeritus Professor Alan Mackay-Sim AM — Australian of the Year Awards",
+     "u": "https://www.australianoftheyear.org.au/recipients/emeritus-professor-alan-mackay-sim"
+    },
+    {
+     "t": "Outstanding Queenslander named Australian of the Year — Queensland Government media statement",
+     "u": "https://statements.qld.gov.au/statements/79936"
+    }
+   ]
+  },
+  {
+   "name": "Ove Hoegh-Guldberg",
+   "slug": "ove-hoegh-guldberg",
+   "cat": "science",
+   "role": {
+    "en": "Marine biologist and coral reef scientist",
+    "pt": "Biólogo marinho e cientista de recifes de coral"
+   },
+   "desc": {
+    "en": "One of the first scientists to identify climate change as a serious threat to coral reefs. He was founding director of UQ's Global Change Institute and a lead author of IPCC reports, and was elected to the Australian Academy of Science in 2013.",
+    "pt": "Um dos primeiros cientistas a apontar a mudança climática como ameaça grave aos recifes de coral. Foi diretor fundador do Global Change Institute da UQ e autor principal de relatórios do IPCC; entrou na Academia Australiana de Ciências em 2013."
+   },
+   "tie": {
+    "en": "Professor at the University of Queensland in Brisbane",
+    "pt": "Professor da University of Queensland, em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Ove_Hoegh-Guldberg_(biologist)"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Ove Hoegh-Guldberg — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Ove_Hoegh-Guldberg_(biologist)"
+    },
+    {
+     "t": "Emeritus Professor Ove Hoegh-Guldberg — UQ Experts",
+     "u": "https://about.uq.edu.au/experts/839"
+    }
+   ]
+  },
+  {
+   "name": "Kerrie Wilson",
+   "slug": "kerrie-wilson",
+   "cat": "science",
+   "role": {
+    "en": "Conservation scientist, Queensland Chief Scientist",
+    "pt": "Cientista da conservação, cientista-chefe de Queensland"
+   },
+   "desc": {
+    "en": "Environmental scientist who researches conservation strategy and policy. After roles at UQ and as a pro vice-chancellor at QUT, she was appointed Queensland Chief Scientist in 2023. In 2016 she won the Prime Minister's Frank Fenner Prize for Life Scientist of the Year.",
+    "pt": "Cientista ambiental que pesquisa estratégia e política de conservação. Depois de passar pela UQ e ser pró-reitora na QUT, foi nomeada cientista-chefe de Queensland em 2023. Em 2016 ganhou o Prime Minister's Frank Fenner Prize, de cientista da vida do ano."
+   },
+   "tie": {
+    "en": "Studied at UQ; worked at UQ and QUT in Brisbane",
+    "pt": "Estudou na UQ; trabalhou na UQ e na QUT, em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Kerrie_Wilson"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Kerrie Wilson — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Kerrie_Wilson"
+    },
+    {
+     "t": "New Chief Scientist for Queensland — Queensland Government media statement",
+     "u": "https://statements.qld.gov.au/statements/98396"
+    },
+    {
+     "t": "Prime Minister's honour conservation scientist — UQ News",
+     "u": "https://news.uq.edu.au/2016-10-19-prime-ministers-honour-conservation-scientist"
+    }
+   ]
+  },
+  {
+   "name": "Phyllis Cilento",
+   "slug": "phyllis-cilento",
+   "cat": "science",
+   "born": 1894,
+   "died": 1987,
+   "role": {
+    "en": "Doctor and medical journalist",
+    "pt": "Médica e jornalista de saúde"
+   },
+   "desc": {
+    "en": "Worked at Brisbane's Hospital for Sick Children and then in general practice focused on mothers and children. She wrote 24 books and newspaper columns as 'Mother M.D.' and advocated natural childbirth and family planning.",
+    "pt": "Trabalhou no Hospital for Sick Children de Brisbane e depois em clínica geral voltada a mães e crianças. Escreveu 24 livros e colunas de jornal como 'Mother M.D.' e defendeu o parto natural e o planejamento familiar."
+   },
+   "tie": {
+    "en": "Settled in Brisbane in 1928",
+    "pt": "Fixou-se em Brisbane em 1928"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Phyllis_Cilento"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Phyllis Cilento — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Phyllis_Cilento"
+    },
+    {
+     "t": "Phyllis Dorothy Cilento (1894–1987) — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/cilento-phyllis-dorothy-12318"
+    },
+    {
+     "t": "Lady Cilento — State Library of Queensland",
+     "u": "https://www.slq.qld.gov.au/blog/lady-cilento"
+    }
+   ]
+  }
+ ]
+}

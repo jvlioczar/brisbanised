@@ -1,0 +1,259 @@
+{
+ "slug": "ten-surprising-facts-about-brisbane",
+ "order": 37,
+ "date": "2026-12-04",
+ "title": {
+  "en": "10 surprising facts about Brisbane",
+  "pt": "10 fatos surpreendentes sobre Brisbane"
+ },
+ "dek": {
+  "en": "TV from a convict windmill, footy over a graveyard, sharks commuting up the river and the dad who builds his own incubator. Ten Brisbane facts that sound made up, but are not.",
+  "pt": "TV transmitida de um moinho de presidiários, futebol em cima de um cemitério, tubarões subindo o rio e o pai que constrói a própria chocadeira. Dez fatos de Brisbane que parecem inventados, mas não são."
+ },
+ "intro": {
+  "en": "Brisbane likes to play it cool, but scratch the surface and the city turns out to be full of plot twists. We picked ten favourites from our facts and curiosities page, from the convict era to the age of Bluey. Every one was checked in at least two sources, so you can repeat them at the next barbecue with total confidence.",
+  "pt": "Brisbane gosta de parecer tranquila, mas basta raspar a superfície para a cidade se revelar cheia de reviravoltas. Escolhemos dez favoritos da nossa página de fatos e curiosidades, da época dos presidiários à era de Bluey. Todos foram checados em pelo menos duas fontes, então dá para repetir no próximo churrasco com total confiança."
+ },
+ "items": [
+  {
+   "title": {
+    "en": "Queensland’s first TV broadcast came from a windmill",
+    "pt": "A primeira transmissão de TV de Queensland saiu de um moinho"
+   },
+   "text": {
+    "en": "The Old Windmill had a remarkably busy retirement: signal station for ships, fire lookout, first home of the Queensland Museum in the 1860s and a radio lab. In 1934 a television signal was sent from the tower to a handful of Brisbane viewers — billed as Queensland’s first television broadcast, and possibly Australia’s first.",
+    "pt": "O velho moinho teve uma aposentadoria agitada: estação de sinais para navios, posto de vigia de incêndios, primeira sede do Queensland Museum nos anos 1860 e laboratório de rádio. Em 1934, um sinal de televisão saiu da torre para um punhado de espectadores em Brisbane — anunciado como a primeira transmissão de TV de Queensland, e talvez da Austrália."
+   },
+   "sources": [
+    {
+     "t": "Tower Mill: an archaeological investigation of Queensland’s oldest surviving building — Queensland Museum",
+     "u": "https://blog.qm.qld.gov.au/2021/05/18/tower-mill-an-archaeological-investigation-of-queenslands-oldest-surviving-building/"
+    },
+    {
+     "t": "MoB Sunday Stories: The Old Windmill — Museum of Brisbane",
+     "u": "https://www.museumofbrisbane.com.au/mob-sunday-stories-the-old-windmill"
+    },
+    {
+     "t": "The Old Windmill, Brisbane — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/The_Old_Windmill,_Brisbane"
+    }
+   ],
+   "place_slug": "old-windmill"
+  },
+  {
+   "title": {
+    "en": "The stadium on top of a cemetery",
+    "pt": "O estádio construído sobre um cemitério"
+   },
+   "text": {
+    "en": "Suncorp Stadium, Brisbane’s big rugby league and football venue, stands on the site of the old Paddington cemetery, used from 1844 until Toowong Cemetery replaced it in 1875. When the land was turned into a park in the 1910s, the remains of only 186 people were moved at families’ request; most graves were left where they were. Archaeologists excavated 394 graves when the stadium was rebuilt in the early 2000s.",
+    "pt": "O Suncorp Stadium, principal palco de rúgbi e futebol de Brisbane, fica onde era o antigo cemitério de Paddington, usado de 1844 até ser substituído pelo de Toowong, em 1875. Quando o terreno virou parque, na década de 1910, só os restos de 186 pessoas foram transferidos a pedido das famílias; a maioria dos túmulos ficou onde estava. Arqueólogos escavaram 394 sepulturas quando o estádio foi reconstruído, no início dos anos 2000."
+   },
+   "sources": [
+    {
+     "t": "Graveyard Games – Lang Park Cemetery — Queensland State Archives",
+     "u": "https://blogs.archives.qld.gov.au/2021/11/24/graveyard-games-lang-park-cemetery"
+    },
+    {
+     "t": "Paddington Cemetery — Brisbane City Council",
+     "u": "https://www.brisbane.qld.gov.au/community-and-safety/community-support/cemeteries/historic-cemeteries/paddington-cemetery"
+    }
+   ],
+   "place_slug": "suncorp-stadium"
+  },
+  {
+   "title": {
+    "en": "Queens one way, kings the other",
+    "pt": "Rainhas para um lado, reis para o outro"
+   },
+   "text": {
+    "en": "The CBD grid follows a royal rule. Streets running in one direction carry the names of British queens and princesses — Adelaide, Alice, Ann, Charlotte, Elizabeth, Margaret and Mary — and run parallel to Queen Street, while the streets crossing them are named after kings and princes: William, George, Albert and Edward. Once you know the pattern, it’s a handy way to keep your bearings.",
+    "pt": "O traçado do centro segue uma regra real. As ruas que correm numa direção levam nomes de rainhas e princesas britânicas — Adelaide, Alice, Ann, Charlotte, Elizabeth, Margaret e Mary — e são paralelas à Queen Street; as que as cruzam homenageiam reis e príncipes: William, George, Albert e Edward. Sabendo o padrão, fica fácil se orientar."
+   },
+   "sources": [
+    {
+     "t": "Brisbane’s city streets — State Library of Queensland",
+     "u": "https://www.slq.qld.gov.au/blog/brisbanes-city-streets"
+    },
+    {
+     "t": "Brisbane central business district — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Brisbane_central_business_district"
+    }
+   ],
+   "image": "File:Tactile street sign Alice St and Albert St Brisbane P1370351.jpg"
+  },
+  {
+   "title": {
+    "en": "The world’s first Labour government lasted one week",
+    "pt": "O primeiro governo trabalhista do mundo durou uma semana"
+   },
+   "text": {
+    "en": "In December 1899 Anderson Dawson formed a Labour ministry in Queensland’s parliament in Brisbane, widely described as the first Labour government anywhere in the world. It was a minority government and was voted out after just seven days, from 1 to 7 December. Short as it was, it earned the city a footnote in world political history.",
+    "pt": "Em dezembro de 1899, Anderson Dawson formou no parlamento de Queensland, em Brisbane, um ministério trabalhista, amplamente descrito como o primeiro governo trabalhista do mundo. Era um governo de minoria e caiu depois de apenas sete dias, de 1º a 7 de dezembro. Curto como foi, rendeu à cidade uma nota de rodapé na história política mundial."
+   },
+   "sources": [
+    {
+     "t": "Andrew (Anderson) Dawson — Museum of Australian Democracy",
+     "u": "https://explore.moadoph.gov.au/people/andrew-anderson-dawson.html"
+    },
+    {
+     "t": "Anderson Dawson — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Anderson_Dawson"
+    }
+   ],
+   "image": "File:StateLibQld 1 161619 Honourable Anderson (Andrew) Dawson.jpg"
+  },
+  {
+   "title": {
+    "en": "Sharks that like fresh water",
+    "pt": "Tubarões que gostam de água doce"
+   },
+   "text": {
+    "en": "Bull sharks are among the very few sharks that can live in fresh water, and the Brisbane River is one of their nurseries. Females travel upriver to give birth, and young sharks can spend several years in rivers and estuaries before heading out to sea. Researchers have tagged and studied them in the Brisbane River for decades, and are still working out how far upstream they go and how long they stay.",
+    "pt": "O tubarão-cabeça-chata (bull shark) é um dos raríssimos tubarões capazes de viver em água doce, e o rio Brisbane é um dos seus berçários. As fêmeas sobem o rio para dar à luz, e os filhotes podem passar anos em rios e estuários antes de seguir para o mar. Pesquisadores marcam e estudam esses tubarões no rio Brisbane há décadas e ainda tentam descobrir até onde eles sobem e por quanto tempo ficam."
+   },
+   "sources": [
+    {
+     "t": "Brisbane River sharks net international interest — University of Queensland",
+     "u": "https://news.uq.edu.au/2002-02-20-brisbane-river-sharks-net-international-interest"
+    },
+    {
+     "t": "South East Queensland bull shark program — University of the Sunshine Coast",
+     "u": "https://www.unisc.edu.au/about/structure/schools/school-of-science-technology-and-engineering/south-east-queensland-bull-shark-program"
+    },
+    {
+     "t": "Brisbane River — Important Shark and Ray Areas factsheet",
+     "u": "https://sharkrayareas.org/wp-content/uploads/isra-factsheets/8Australia-Southeast-Indian-Ocean/Brisbane-River-8Australia-Southeast-Indian-Ocean.pdf"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "The backyard bird who builds his own incubator",
+    "pt": "A ave de quintal que constrói a própria chocadeira"
+   },
+   "text": {
+    "en": "The Australian brush-turkey is a familiar sight in Brisbane gardens, and from late winter into early summer the male gets busy raking leaves and soil into a mound up to about 4 m across and 1 m high. The rotting compost keeps the eggs warm; he tests the temperature with heat-sensitive spots in his bill and adds or removes material to hold it around 33°C. The chicks dig themselves out and are independent from day one. Both birds and mounds are protected.",
+    "pt": "O peru-do-mato australiano (brush-turkey) é figura conhecida nos quintais de Brisbane, e do fim do inverno ao início do verão o macho trabalha sem parar, juntando folhas e terra num monte de até uns 4 m de largura e 1 m de altura. O composto em decomposição aquece os ovos; ele mede a temperatura com sensores de calor no bico e tira ou põe material para mantê-la perto de 33 °C. Os filhotes cavam para sair e já nascem independentes. As aves e os montes são protegidos por lei."
+   },
+   "sources": [
+    {
+     "t": "Brush turkeys — Queensland Government",
+     "u": "https://qld.gov.au/environment/plants-animals/animals/living-with/brush-turkeys"
+    },
+    {
+     "t": "Australian brushturkey — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Australian_brushturkey"
+    },
+    {
+     "t": "Brush turkey — Brisbane City Council",
+     "u": "https://brisbane.qld.gov.au/environment-waste/natural-environment/protecting-wildlife-brisbane/living-wildlife/brush-turkey"
+    }
+   ],
+   "image": "File:BrushTurkey1 MtCootThaBrisbane 2012 08 19.jpg"
+  },
+  {
+   "title": {
+    "en": "A bridge named after an indie band",
+    "pt": "Uma ponte com nome de banda indie"
+   },
+   "text": {
+    "en": "In 2009 Brisbane City Council let the public vote on a name for its new river crossing, and the winner honoured The Go-Betweens, the much-loved indie band formed in Brisbane by Robert Forster and Grant McLennan. The Go Between Bridge opened to traffic on 5 July 2010, after a concert to celebrate.",
+    "pt": "Em 2009, a prefeitura de Brisbane abriu uma votação popular para batizar a nova travessia do rio, e o nome vencedor homenageou The Go-Betweens, a querida banda indie criada em Brisbane por Robert Forster e Grant McLennan. A Go Between Bridge foi aberta ao trânsito em 5 de julho de 2010, depois de um show de comemoração."
+   },
+   "sources": [
+    {
+     "t": "Go Between Bridge — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Go_Between_Bridge"
+    },
+    {
+     "t": "Rockers old and new open Go Between Bridge — ABC News",
+     "u": "https://www.abc.net.au/news/2010-06-25/rockers-old-and-new-open-go-between-bridge/882352"
+    },
+    {
+     "t": "First cars cross Brisbane’s new Go Between bridge — ABC News",
+     "u": "https://www.abc.net.au/news/2010-07-05/first-cars-cross-brisbanes-new-go-between-bridge/892132"
+    }
+   ],
+   "place_slug": "go-between-bridge"
+  },
+  {
+   "title": {
+    "en": "Bluey is a Brisbane kid",
+    "pt": "A Bluey é de Brisbane"
+   },
+   "text": {
+    "en": "Bluey, the cartoon about a Blue Heeler puppy and her family, is made in Brisbane by Ludo Studio and set in a lightly fictionalised version of the city. Real places such as South Bank and New Farm Park turn up in episodes, and the family’s Queenslander-style house is widely thought to be inspired by inner-west suburbs such as Paddington. The show has become a global hit.",
+    "pt": "Bluey, o desenho sobre uma cachorrinha da raça Blue Heeler e sua família, é produzido em Brisbane pelo Ludo Studio e se passa numa versão levemente ficcional da cidade. Lugares reais como South Bank e New Farm Park aparecem nos episódios, e a casa da família, no estilo Queenslander, provavelmente se inspira em bairros como Paddington. O desenho virou sucesso mundial."
+   },
+   "sources": [
+    {
+     "t": "Bluey (2018 TV series) — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Bluey_(2018_TV_series)"
+    },
+    {
+     "t": "Your eyes aren’t playing tricks: the Bluey house is really for sale — Domain",
+     "u": "https://www.domain.com.au/news/your-eyes-arent-playing-tricks-the-bluey-house-from-the-hit-aussie-cartoon-is-really-for-sale/"
+    },
+    {
+     "t": "How to explore Bluey’s hometown of Brisbane and beyond — Tourism and Events Queensland",
+     "u": "https://queensland.com/nz/en/blueys-world/bluey-brisbane-locations-itinerary"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "When Brisbane cut its water use by more than half",
+    "pt": "Quando Brisbane cortou o consumo de água pela metade"
+   },
+   "text": {
+    "en": "During the Millennium Drought, the worst the region had seen in a century, South East Queensland residents were asked to stay under 140 litres of water per person per day — the ‘Target 140’ campaign. They did better than that: from about 300 litres a day before the drought, average use fell to as low as 120 litres, and in one week of 2008 hit a record low of 112. The scare also led to a desalination plant on the Gold Coast.",
+    "pt": "Na chamada Seca do Milênio, a pior da região em cem anos, os moradores do sudeste de Queensland foram convidados a gastar no máximo 140 litros de água por pessoa por dia — a campanha Target 140. Fizeram melhor: de cerca de 300 litros diários antes da seca, o consumo médio caiu para até 120 litros, e numa semana de 2008 bateu o recorde de 112. O susto também levou à construção de uma usina de dessalinização na Gold Coast."
+   },
+   "sources": [
+    {
+     "t": "Lessons from the Millennium Drought — Seqwater",
+     "u": "https://www.seqwater.com.au/news/lessons-millennium-drought"
+    },
+    {
+     "t": "Target 140 media statement, 16 July 2008 — Queensland Government",
+     "u": "https://statements.qld.gov.au/statements/52724"
+    }
+   ],
+   "place_slug": "lake-wivenhoe"
+  },
+  {
+   "title": {
+    "en": "Purple trees, exam nerves",
+    "pt": "Árvores roxas, nervos à flor da pele"
+   },
+   "text": {
+    "en": "Jacarandas, native to South America, turn Brisbane purple every spring, and the University of Queensland’s St Lucia campus is famous for them: its gardener Ernest Bick planted more than 130 from 1940. Students have long warned each other that if you haven’t started studying when the jacarandas bloom, you’ll fail your exams. It’s campus folklore rather than science, though the October flowering used to land about a month before end-of-year exams.",
+    "pt": "O jacarandá-mimoso, nativo da América do Sul, deixa Brisbane roxa toda primavera, e o campus de St Lucia da University of Queensland é famoso por eles: o jardineiro Ernest Bick plantou mais de 130 a partir de 1940. Os estudantes repetem há gerações que, se você não começou a estudar quando os jacarandás florescem, vai ser reprovado. É folclore de campus, não ciência, mas a florada de outubro costumava chegar cerca de um mês antes das provas de fim de ano."
+   },
+   "sources": [
+    {
+     "t": "UQ’s purple heart: the man who planted 130 jacarandas at UQ — University of Queensland (Contact magazine)",
+     "u": "https://stories.uq.edu.au/contact-magazine/2023/ernest-walter-bick-the-man-who-planted-130-jacarandas-at-uq/index.html"
+    },
+    {
+     "t": "Sandstone traditions and Nobel minds: the UQ story — University of Queensland",
+     "u": "https://study.uq.edu.au/stories/sandstone-traditions-nobel-minds-uq-story"
+    }
+   ],
+   "image": "File:Jacaranda mimosifolia flowering in Brisbane, 2021, 01.jpg"
+  }
+ ],
+ "outro": {
+  "en": "That is only the start. The full page has more than fifty facts and curiosities, from the city's older name to the reason Queensland kids carry a \"port\" to school.",
+  "pt": "Isso é só o começo. A página completa tem mais de cinquenta fatos e curiosidades, do nome mais antigo da cidade ao motivo de as crianças de Queensland levarem um \"port\" para a escola."
+ },
+ "cta": {
+  "route": "facts",
+  "label": {
+   "en": "See all the facts and curiosities",
+   "pt": "Ver todos os fatos e curiosidades"
+  }
+ },
+ "sources": []
+}

@@ -1,0 +1,100 @@
+{
+ "slug": "hidden-bars-of-brisbane",
+ "order": 31,
+ "date": "2026-11-30",
+ "title": {
+  "en": "Hidden bars of Brisbane",
+  "pt": "Os bares escondidos de Brisbane"
+ },
+ "dek": {
+  "en": "An orange door with no sign, a bank vault turned whisky saloon, lion-head knockers on the city's oldest lane: five Brisbane bars that would rather you looked twice. Bring curiosity, and maybe a torch.",
+  "pt": "Uma porta laranja sem placa, um banco que virou saloon de uísque, aldravas de leão na viela mais antiga da cidade: cinco bares de Brisbane que preferem que você olhe duas vezes. Leve curiosidade, e talvez uma lanterna."
+ },
+ "intro": {
+  "en": "Brisbane's bar scene loves a good secret. Over the past fifteen-odd years, the CBD's forgotten laneways and the Valley's quieter shopfronts have filled with bars that skip the neon and the street sign, and reward the people who know where to look.\n\nThese five are the classics of the genre: three in the city, one in Fortitude Valley and one just off West End's main strip. Four of them, as it happens, share the same co-owner, who clearly enjoys hiding things. Every bar was checked as trading in November 2026, but hours change, so check before you go. One house rule applies to all of them: once you find it, do not tell everyone.",
+  "pt": "A cena de bares de Brisbane adora um segredo. Nos últimos quinze e poucos anos, as vielas esquecidas do centro e as fachadas mais discretas do Valley se encheram de bares que dispensam o neon e a placa na rua e recompensam quem sabe onde procurar.\n\nEstes cinco são os clássicos do gênero: três no centro, um em Fortitude Valley e um a um passo da rua principal de West End. Quatro deles, aliás, têm o mesmo sócio, que claramente gosta de esconder coisas. Todos foram checados como abertos em novembro de 2026, mas os horários mudam, então confira antes de ir. Uma regra vale para todos: depois de achar, não conte para todo mundo."
+ },
+ "items": [
+  {
+   "title": {
+    "en": "Savile Row, Fortitude Valley",
+    "pt": "Savile Row, em Fortitude Valley"
+   },
+   "text": {
+    "en": "On a busy stretch of Ann Street, the only clue is a bright orange door with no sign. Behind it, in a 1950s butcher's shop reborn in 2017, is a two-level spirits bar dressed like a gentlemen's club with a sense of humour: patterned wallpaper, booths, a big chandelier and, downstairs, portraits of animals in suits. The back bar opened with about 750 bottles. Tip: if you walk past it the first time, you are in good company; turn around and look for the orange.",
+    "pt": "Num trecho movimentado da Ann Street, a única pista é uma porta laranja viva, sem placa. Atrás dela, num açougue dos anos 1950 que renasceu em 2017, há um bar de destilados em dois níveis vestido como um clube de cavalheiros com senso de humor: papel de parede estampado, cabines, um grande lustre e, no andar de baixo, retratos de bichos de terno. O balcão abriu com cerca de 750 garrafas. Dica: se passar direto na primeira vez, você está em boa companhia; dê meia-volta e procure o laranja."
+   },
+   "place_slug": "savile-row-bar"
+  },
+  {
+   "title": {
+    "en": "The Gresham, Brisbane City",
+    "pt": "The Gresham, no centro"
+   },
+   "text": {
+    "en": "Tucked into a corner of a heritage-listed 1885 bank building at the top of Queen Street, with its door on narrow Gresham Lane, The Gresham feels like a Victorian saloon: limestone walls, polished timber and old photographs of the building. More than 200 whiskies line the shelves, with American bourbon and rye the speciality. Tip: there is no dress code, only what the bar calls an attitude policy, so leave the bad mood at the door.",
+    "pt": "Encaixado num canto de um prédio de banco tombado de 1885, no alto da Queen Street, com a porta na estreita Gresham Lane, o The Gresham tem clima de saloon vitoriano: paredes de calcário, madeira polida e fotos antigas do prédio. Mais de 200 uísques ocupam as prateleiras, com bourbon e rye americanos como especialidade. Dica: não há código de vestimenta, só o que a casa chama de política de atitude, então deixe o mau humor na porta."
+   },
+   "place_slug": "the-gresham-bar"
+  },
+  {
+   "title": {
+    "en": "Death & Taxes, Brisbane City",
+    "pt": "Death & Taxes, no centro"
+   },
+   "text": {
+    "en": "Burnett Lane is often called Brisbane's oldest laneway, and halfway along it a pair of heavy timber doors with brass lion-head knockers lead into a cavernous old warehouse. Inside: round leather booths, worn floorboards, cabinets of antique books and around a thousand bottles, with whisky the award-winning speciality. Tip: the name lists life's two certainties; the bar would like to add a third, which is that you will order another.",
+    "pt": "A Burnett Lane costuma ser chamada de a viela mais antiga de Brisbane, e no meio dela um par de portas pesadas de madeira com aldravas de leão em latão leva a um antigo armazém cavernoso. Lá dentro: cabines redondas de couro, piso de tábuas gastas, cristaleiras com livros antigos e cerca de mil garrafas, com o uísque como especialidade premiada. Dica: o nome lista as duas certezas da vida; o bar gostaria de acrescentar uma terceira, a de que você vai pedir mais uma."
+   },
+   "place_slug": "death-and-taxes-bar"
+  },
+  {
+   "title": {
+    "en": "Antico, Brisbane City",
+    "pt": "Antico, no centro"
+   },
+   "text": {
+    "en": "A few doors along the same lane, and from the same team, Antico packs an Italian-style cocktail bar into about 69 square metres over split levels: a sunken nook of black leather booths, a Brazilian marble bar under a half-moon mirror, and a mezzanine looking down on the lane. It opened in 2023 in the former home of Super Whatnot, a much-loved bar that closed earlier that year. Tip: pair it with Death & Taxes, a few doors away, for one of the shortest bar crawls in Brisbane.",
+    "pt": "A poucas portas dali, na mesma viela e da mesma equipe, o Antico encaixa um bar de coquetéis em estilo italiano em cerca de 69 metros quadrados, em meios-níveis: um cantinho rebaixado de cabines de couro preto, um balcão de mármore brasileiro sob um espelho em meia-lua e um mezanino que dá para a viela. Abriu em 2023 no antigo endereço do Super Whatnot, um bar muito querido que tinha fechado no começo daquele ano. Dica: junte com o Death & Taxes, a poucas portas dali, para um dos roteiros de bares mais curtos de Brisbane."
+   },
+   "place_slug": "antico-bar"
+  },
+  {
+   "title": {
+    "en": "Cobbler, West End",
+    "pt": "Cobbler, em West End"
+   },
+   "text": {
+    "en": "Just off Boundary Street, on Browning Street, Cobbler hides behind dark curtains and no sign at all, which is exactly how the owner likes it. Inside, rum-coloured furniture and low light surround a towering back bar of more than 400 whiskies, tall enough to need its own sliding ladder. The cocktails lean on old forms such as fizzes, flips and flaming blazers. Tip: watch for a blazer being poured; it is the closest thing to a fire show you will see in a bar.",
+    "pt": "A um passo da Boundary Street, na Browning Street, o Cobbler se esconde atrás de cortinas escuras e sem placa nenhuma, exatamente como o dono gosta. Lá dentro, móveis cor de rum e luz baixa cercam um balcão altíssimo com mais de 400 uísques, alto o bastante para precisar de uma escada deslizante própria. Os coquetéis apostam em formas antigas, como fizzes, flips e blazers flambados. Dica: fique de olho quando prepararem um blazer; é o mais perto de um show de fogo que você vai ver num bar."
+   },
+   "place_slug": "cobbler-bar"
+  }
+ ],
+ "outro": {
+  "en": "Still hunting? The full list adds Brew, one of the first bars of the laneway revival, at the end of Lower Burnett Lane, along with Miss Demeanour in a sandstone basement and Brooklyn Standard below Eagle Lane. And for the opposite of hidden, there are the grand old pubs: the Plough Inn at South Bank, the Pineapple at Kangaroo Point and the Grand View at Cleveland, trading since the 1850s.",
+  "pt": "Ainda caçando? A lista completa acrescenta o Brew, um dos primeiros bares da revitalização das vielas, no fim da Lower Burnett Lane, além do Miss Demeanour, num porão de arenito, e do Brooklyn Standard, embaixo da Eagle Lane. E, para o oposto de escondido, há os grandes pubs antigos: o Plough Inn, em South Bank, o Pineapple, em Kangaroo Point, e o Grand View, em Cleveland, aberto desde os anos 1850."
+ },
+ "cta": {
+  "route": "entertainment",
+  "hash": "bar",
+  "label": {
+   "en": "See every bar and pub",
+   "pt": "Veja todos os bares e pubs"
+  }
+ },
+ "sources": [
+  {
+   "t": "Brisbane City's hidden laneway gems — Visit Brisbane",
+   "u": "https://visit.brisbane.qld.au/inspiration/brisbane-city-laneway-gems"
+  },
+  {
+   "t": "Savile Row opens in Fortitude Valley — Broadsheet",
+   "u": "https://www.broadsheet.com.au/brisbane/food-and-drink/article/savile-row-opens-fortitude-valley"
+  },
+  {
+   "t": "The Death & Taxes team unveils Antico, an Italian-style Burnett Lane cocktail bar serving classics with a twist — The Weekend Edition",
+   "u": "https://www.indailyqld.com.au/theweekendedition-brisbane/food-drink/2023/08/01/antico-brisbane-city"
+  }
+ ]
+}

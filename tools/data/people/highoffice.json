@@ -1,0 +1,1259 @@
+{
+ "group": "highoffice",
+ "checked": "2026-11-30",
+ "people": [
+  {
+   "name": "Bill Hayden",
+   "slug": "bill-hayden",
+   "cat": "politics",
+   "born": 1933,
+   "died": 2023,
+   "role": {
+    "en": "Governor-General of Australia, 1989–1996",
+    "pt": "Governador-geral da Austrália, 1989–1996"
+   },
+   "desc": {
+    "en": "A former Queensland police officer, he was Labor member for Oxley from 1961, Treasurer in 1975, Leader of the Opposition from 1977 to 1983 and Foreign Minister from 1983 to 1988, then Governor-General from 1989 to 1996.",
+    "pt": "Ex-policial em Queensland, foi deputado trabalhista por Oxley a partir de 1961, tesoureiro federal em 1975, líder da oposição de 1977 a 1983 e ministro das Relações Exteriores de 1983 a 1988; depois, governador-geral de 1989 a 1996."
+   },
+   "tie": {
+    "en": "Born in Spring Hill, Brisbane; went to Brisbane State High School",
+    "pt": "Nasceu em Spring Hill, Brisbane; estudou na Brisbane State High School"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Bill_Hayden"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Bill Hayden — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Bill_Hayden"
+    },
+    {
+     "t": "Former Governors-General — Governor-General of the Commonwealth of Australia",
+     "u": "https://www.gg.gov.au/about-governor-general/former-governors-general"
+    }
+   ]
+  },
+  {
+   "name": "Zelman Cowen",
+   "slug": "zelman-cowen",
+   "cat": "politics",
+   "born": 1919,
+   "died": 2011,
+   "role": {
+    "en": "Governor-General of Australia, 1977–1982",
+    "pt": "Governador-geral da Austrália, 1977–1982"
+   },
+   "desc": {
+    "en": "A legal scholar who led the University of Queensland as Vice-Chancellor from 1970 to 1977, leaving Brisbane to become Australia's 19th Governor-General, in office from 1977 to 1982.",
+    "pt": "Jurista e professor de direito, dirigiu a Universidade de Queensland como vice-reitor de 1970 a 1977 e saiu de Brisbane para ser o 19º governador-geral da Austrália, de 1977 a 1982."
+   },
+   "tie": {
+    "en": "Vice-Chancellor of the University of Queensland, Brisbane, 1970–1977",
+    "pt": "Vice-reitor da Universidade de Queensland, em Brisbane, de 1970 a 1977"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Zelman_Cowen"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Zelman Cowen — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Zelman_Cowen"
+    },
+    {
+     "t": "Former Governors-General — Governor-General of the Commonwealth of Australia",
+     "u": "https://www.gg.gov.au/about-governor-general/former-governors-general"
+    },
+    {
+     "t": "Professor Emeritus The Right Honourable Sir Zelman Cowen — UQ Alumni and Community",
+     "u": "https://alumni.uq.edu.au/node/1443"
+    }
+   ]
+  },
+  {
+   "name": "Arthur Fadden",
+   "slug": "arthur-fadden",
+   "cat": "politics",
+   "born": 1894,
+   "died": 1973,
+   "role": {
+    "en": "Prime Minister of Australia (Country Party), 1941",
+    "pt": "Primeiro-ministro da Austrália (Partido Country), 1941"
+   },
+   "desc": {
+    "en": "Australia's 13th Prime Minister, from August to October 1941. A Country Party member of the House of Representatives from 1936 to 1958, he was federal Treasurer in 1940–1941 and again from 1949 to 1958.",
+    "pt": "13º primeiro-ministro da Austrália, de agosto a outubro de 1941. Deputado federal pelo Partido Country de 1936 a 1958, foi tesoureiro federal em 1940–1941 e de novo de 1949 a 1958."
+   },
+   "tie": {
+    "en": "Moved to Brisbane in the 1930s, ran his accountancy firm there and died in the city",
+    "pt": "Mudou-se para Brisbane nos anos 1930, onde manteve seu escritório de contabilidade e morreu"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Arthur_Fadden"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Arthur Fadden — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Arthur_Fadden"
+    },
+    {
+     "t": "Arthur Fadden — National Archives of Australia",
+     "u": "https://www.naa.gov.au/explore-collection/australias-prime-ministers/arthur-fadden"
+    },
+    {
+     "t": "Fadden, Sir Arthur William — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/fadden-sir-arthur-william-10141"
+    }
+   ]
+  },
+  {
+   "name": "Alan Mansfield",
+   "slug": "alan-mansfield",
+   "cat": "politics",
+   "born": 1902,
+   "died": 1980,
+   "role": {
+    "en": "Chief Justice, then Governor of Queensland",
+    "pt": "Presidente do Supremo, depois governador de Queensland"
+   },
+   "desc": {
+    "en": "A Brisbane barrister who joined the Supreme Court of Queensland, he was Chief Justice of Queensland from 1956 to 1966 and then Governor of Queensland from 1966 to 1972.",
+    "pt": "Advogado em Brisbane que chegou à Suprema Corte de Queensland, foi presidente do tribunal (Chief Justice) de 1956 a 1966 e governador de Queensland de 1966 a 1972."
+   },
+   "tie": {
+    "en": "Born in Brisbane; schooled at the Anglican Church Grammar School",
+    "pt": "Nasceu em Brisbane; estudou na Anglican Church Grammar School"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Alan_Mansfield"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Alan Mansfield — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Alan_Mansfield"
+    },
+    {
+     "t": "Mansfield, Sir Alan James — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/mansfield-sir-alan-james-11053"
+    },
+    {
+     "t": "Former Governors of Queensland — Government House Queensland",
+     "u": "https://www.govhouse.qld.gov.au/the-governor-of-queensland/former-governors-of-queensland/"
+    }
+   ]
+  },
+  {
+   "name": "Walter Campbell",
+   "slug": "walter-campbell",
+   "cat": "politics",
+   "born": 1921,
+   "died": 2004,
+   "role": {
+    "en": "Chief Justice, then Governor of Queensland",
+    "pt": "Presidente do Supremo, depois governador de Queensland"
+   },
+   "desc": {
+    "en": "Admitted to the Bar in 1948, he became a Supreme Court judge in 1967 and Chief Justice of Queensland from 1982 to 1985, then served as Governor of Queensland from 1985 to 1992. He was also Chancellor of the University of Queensland.",
+    "pt": "Admitido como advogado em 1948, tornou-se juiz da Suprema Corte em 1967 e presidente do tribunal de 1982 a 1985; depois foi governador de Queensland de 1985 a 1992. Também foi chanceler da Universidade de Queensland."
+   },
+   "tie": {
+    "en": "Studied at the University of Queensland from 1940 and practised law in Brisbane",
+    "pt": "Estudou na Universidade de Queensland a partir de 1940 e advogou em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Walter_Campbell_(judge)"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Walter Campbell — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Walter_Campbell_(judge)"
+    },
+    {
+     "t": "UQ farewells former Chancellor — The University of Queensland",
+     "u": "https://www.uq.edu.au/news/article/2004/09/uq-farewells-former-chancellor"
+    },
+    {
+     "t": "Former Governors of Queensland — Government House Queensland",
+     "u": "https://www.govhouse.qld.gov.au/the-governor-of-queensland/former-governors-of-queensland/"
+    }
+   ]
+  },
+  {
+   "name": "Leneen Forde",
+   "slug": "leneen-forde",
+   "cat": "politics",
+   "role": {
+    "en": "Governor of Queensland, 1992–1997",
+    "pt": "Governadora de Queensland, 1992–1997"
+   },
+   "desc": {
+    "en": "A Brisbane solicitor who became the first woman to serve as Governor of Queensland, from 1992 to 1997. She later chaired a state commission of inquiry and was Chancellor of Griffith University.",
+    "pt": "Advogada em Brisbane, foi a primeira mulher a governar Queensland, de 1992 a 1997. Mais tarde presidiu uma comissão de inquérito estadual e foi chanceler da Griffith University."
+   },
+   "tie": {
+    "en": "Canadian-born; worked at the Royal Brisbane Hospital from 1954 and as a Brisbane solicitor from 1971",
+    "pt": "Nascida no Canadá; trabalhou no Royal Brisbane Hospital a partir de 1954 e como advogada em Brisbane a partir de 1971"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Leneen_Forde"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Leneen Forde — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Leneen_Forde"
+    },
+    {
+     "t": "Leneen Forde — Women in the Law in Queensland, Supreme Court Library Queensland (archived)",
+     "u": "https://web.archive.org/web/20130114063102/http://www.sclqld.org.au/schp/exhibitions/witl/biographies/forde.htm"
+    },
+    {
+     "t": "Former Governors of Queensland — Government House Queensland",
+     "u": "https://www.govhouse.qld.gov.au/the-governor-of-queensland/former-governors-of-queensland/"
+    }
+   ]
+  },
+  {
+   "name": "Paul de Jersey",
+   "slug": "paul-de-jersey",
+   "cat": "politics",
+   "role": {
+    "en": "Chief Justice, then Governor of Queensland",
+    "pt": "Presidente do Supremo, depois governador de Queensland"
+   },
+   "desc": {
+    "en": "Chief Justice of Queensland from 1998 to 2014, he was then Governor of Queensland from 2014 to 2021.",
+    "pt": "Presidente da Suprema Corte de Queensland (Chief Justice) de 1998 a 2014, foi depois governador de Queensland de 2014 a 2021."
+   },
+   "tie": {
+    "en": "Educated at the Anglican Church Grammar School and the University of Queensland, Brisbane",
+    "pt": "Estudou na Anglican Church Grammar School e na Universidade de Queensland, em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Paul_de_Jersey"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Paul de Jersey — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Paul_de_Jersey"
+    },
+    {
+     "t": "His Excellency the Honourable Paul de Jersey AC — UQ Alumni and Community",
+     "u": "https://alumni.uq.edu.au/story/1161/his-excellency-honourable-paul-de-jersey-ac-qc"
+    },
+    {
+     "t": "Former Governors of Queensland — Government House Queensland",
+     "u": "https://www.govhouse.qld.gov.au/the-governor-of-queensland/former-governors-of-queensland/"
+    }
+   ]
+  },
+  {
+   "name": "Jeannette Young",
+   "slug": "jeannette-young",
+   "cat": "politics",
+   "role": {
+    "en": "Governor of Queensland, 2021–2026",
+    "pt": "Governadora de Queensland, 2021–2026"
+   },
+   "desc": {
+    "en": "A medical doctor who was Queensland's Chief Health Officer from 2005 to 2021, she then served as the 27th Governor of Queensland from November 2021 to November 2026.",
+    "pt": "Médica, foi diretora de saúde pública de Queensland (Chief Health Officer) de 2005 a 2021 e depois a 27ª governadora de Queensland, de novembro de 2021 a novembro de 2026."
+   },
+   "tie": {
+    "en": "Based in Brisbane since 1999, first at the Princess Alexandra Hospital",
+    "pt": "Radicada em Brisbane desde 1999, primeiro no Princess Alexandra Hospital"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Jeannette_Young"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Jeannette Young — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Jeannette_Young"
+    },
+    {
+     "t": "Former Governors of Queensland — Government House Queensland",
+     "u": "https://www.govhouse.qld.gov.au/the-governor-of-queensland/former-governors-of-queensland/"
+    },
+    {
+     "t": "28th Governor of Queensland — Queensland Government",
+     "u": "https://www.qld.gov.au/government/news-and-publications/newsroom/28th-governor-of-queensland"
+    }
+   ]
+  },
+  {
+   "name": "Thomas Bradley",
+   "slug": "thomas-bradley",
+   "cat": "politics",
+   "role": {
+    "en": "Governor of Queensland since 2026",
+    "pt": "Governador de Queensland desde 2026"
+   },
+   "desc": {
+    "en": "A Brisbane commercial barrister, he was appointed to the Supreme Court of Queensland in 2018 and to the Court of Appeal in 2025, and was sworn in as the 28th Governor of Queensland on 1 November 2026.",
+    "pt": "Advogado da área comercial em Brisbane, foi nomeado para a Suprema Corte de Queensland em 2018 e para o Tribunal de Apelação em 2025; tomou posse como 28º governador de Queensland em 1º de novembro de 2026."
+   },
+   "tie": {
+    "en": "Schooled at Clairvaux College in Brisbane; studied law at the University of Queensland",
+    "pt": "Estudou no Clairvaux College, em Brisbane, e cursou direito na Universidade de Queensland"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Thomas_Bradley_(judge)"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Thomas Bradley — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Thomas_Bradley_(judge)"
+    },
+    {
+     "t": "28th Governor of Queensland — Queensland Government",
+     "u": "https://www.qld.gov.au/government/news-and-publications/newsroom/28th-governor-of-queensland"
+    },
+    {
+     "t": "Justice Thomas Bradley — Supreme Court Library Queensland",
+     "u": "https://www.sclqld.org.au/collections/explore-the-law/judicial-profiles/bradley-196815"
+    }
+   ]
+  },
+  {
+   "name": "Arthur Macalister",
+   "slug": "arthur-macalister",
+   "cat": "politics",
+   "born": 1818,
+   "died": 1883,
+   "role": {
+    "en": "Premier of Queensland three times, 1866–1876",
+    "pt": "Premier de Queensland três vezes, 1866–1876"
+   },
+   "desc": {
+    "en": "A Scottish-born solicitor elected for Ipswich to Queensland's first parliament, he formed governments in 1866, from 1866 to 1867 and from 1874 to 1876.",
+    "pt": "Advogado nascido na Escócia, eleito por Ipswich para o primeiro parlamento de Queensland, chefiou governos em 1866, de 1866 a 1867 e de 1874 a 1876."
+   },
+   "tie": {
+    "en": "Practised law in Ipswich and represented the town in parliament",
+    "pt": "Advogou em Ipswich e representou a cidade no parlamento"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Arthur_Macalister"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Arthur Macalister — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Arthur_Macalister"
+    },
+    {
+     "t": "Macalister, Arthur — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/macalister-arthur-4055"
+    }
+   ]
+  },
+  {
+   "name": "Charles Lilley",
+   "slug": "charles-lilley",
+   "cat": "politics",
+   "born": 1827,
+   "died": 1897,
+   "role": {
+    "en": "Premier, then Chief Justice of Queensland",
+    "pt": "Premier, depois presidente do Supremo de Queensland"
+   },
+   "desc": {
+    "en": "Premier of Queensland from 1868 to 1870, he had a lasting influence on the colony's state school system, and was Chief Justice of Queensland from 1879 to 1893.",
+    "pt": "Premier de Queensland de 1868 a 1870, teve influência duradoura no ensino público da colônia e foi presidente da Suprema Corte de Queensland de 1879 a 1893."
+   },
+   "tie": {
+    "en": "Brisbane lawyer; member for Fortitude Valley from 1860",
+    "pt": "Advogado em Brisbane; deputado por Fortitude Valley a partir de 1860"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Charles_Lilley"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Charles Lilley — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Charles_Lilley"
+    },
+    {
+     "t": "Lilley, Sir Charles — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/lilley-sir-charles-4020"
+    }
+   ]
+  },
+  {
+   "name": "George Thorn",
+   "slug": "george-thorn",
+   "cat": "politics",
+   "died": 1905,
+   "role": {
+    "en": "Premier of Queensland, 1876–1877",
+    "pt": "Premier de Queensland, 1876–1877"
+   },
+   "desc": {
+    "en": "Son of one of Ipswich's founding settlers, he was Premier of Queensland from June 1876 to March 1877, sitting as member for Ipswich.",
+    "pt": "Filho de um dos fundadores de Ipswich, foi premier de Queensland de junho de 1876 a março de 1877, como deputado por Ipswich."
+   },
+   "tie": {
+    "en": "From a founding Ipswich family; member for Ipswich; died at Booval",
+    "pt": "De uma família fundadora de Ipswich; deputado por Ipswich; morreu em Booval"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/George_Thorn"
+    }
+   ],
+   "sources": [
+    {
+     "t": "George Thorn — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/George_Thorn"
+    },
+    {
+     "t": "Thorn, George Henry — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/thorn-george-henry-4942"
+    }
+   ]
+  },
+  {
+   "name": "Thomas McIlwraith",
+   "slug": "thomas-mcilwraith",
+   "cat": "politics",
+   "born": 1835,
+   "died": 1900,
+   "role": {
+    "en": "Premier of Queensland, 1879–1883, 1888 and 1893",
+    "pt": "Premier de Queensland, 1879–1883, 1888 e 1893"
+   },
+   "desc": {
+    "en": "A Scottish-born businessman and pastoralist who led three Queensland governments: from 1879 to 1883, in 1888 and in 1893.",
+    "pt": "Empresário e pecuarista nascido na Escócia, chefiou três governos de Queensland: de 1879 a 1883, em 1888 e em 1893."
+   },
+   "tie": {
+    "en": "Lived in Brisbane from 1874; member for North Brisbane from 1888",
+    "pt": "Morou em Brisbane a partir de 1874; deputado por North Brisbane a partir de 1888"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Thomas_McIlwraith"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Thomas McIlwraith — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Thomas_McIlwraith"
+    },
+    {
+     "t": "McIlwraith, Sir Thomas — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/mcilwraith-sir-thomas-4099"
+    }
+   ]
+  },
+  {
+   "name": "Samuel Griffith",
+   "slug": "samuel-griffith",
+   "cat": "politics",
+   "born": 1845,
+   "died": 1920,
+   "role": {
+    "en": "Premier, then first Chief Justice of Australia",
+    "pt": "Premier, depois primeiro presidente da Suprema Corte australiana"
+   },
+   "desc": {
+    "en": "Premier of Queensland from 1883 to 1888 and 1890 to 1893, Chief Justice of Queensland from 1893 to 1903, and the first Chief Justice of the High Court of Australia, from 1903 to 1919. He played a key role in drafting the Constitution.",
+    "pt": "Premier de Queensland de 1883 a 1888 e de 1890 a 1893, presidente da Suprema Corte de Queensland de 1893 a 1903 e primeiro presidente da High Court da Austrália, de 1903 a 1919. Teve papel central na redação da Constituição."
+   },
+   "tie": {
+    "en": "Went to school in Ipswich; Brisbane barrister and member for North Brisbane",
+    "pt": "Estudou em Ipswich; advogado em Brisbane e deputado por North Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Samuel_Griffith"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Samuel Griffith — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Samuel_Griffith"
+    },
+    {
+     "t": "Griffith, Sir Samuel Walker — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/griffith-sir-samuel-walker-445"
+    },
+    {
+     "t": "Sir Samuel Griffith — High Court of Australia",
+     "u": "https://www.hcourt.gov.au/artworks/portraits-of-chief-justices/sir-samuel-griffith"
+    }
+   ]
+  },
+  {
+   "name": "Thomas Joseph Byrnes",
+   "slug": "thomas-joseph-byrnes",
+   "cat": "politics",
+   "born": 1860,
+   "died": 1898,
+   "role": {
+    "en": "Premier of Queensland, 1898",
+    "pt": "Premier de Queensland, 1898"
+   },
+   "desc": {
+    "en": "A barrister and former Attorney-General, he became Premier of Queensland in April 1898 and died in office that September.",
+    "pt": "Advogado e ex-procurador-geral, tornou-se premier de Queensland em abril de 1898 e morreu no cargo em setembro."
+   },
+   "tie": {
+    "en": "Born in Brisbane; studied at Brisbane Grammar School and built his law practice in the city",
+    "pt": "Nasceu em Brisbane; estudou na Brisbane Grammar School e montou sua banca de advocacia na cidade"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Thomas_Joseph_Byrnes"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Thomas Joseph Byrnes — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Thomas_Joseph_Byrnes"
+    },
+    {
+     "t": "Byrnes, Thomas Joseph — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/byrnes-thomas-joseph-5458"
+    }
+   ]
+  },
+  {
+   "name": "James Dickson",
+   "slug": "james-dickson",
+   "cat": "politics",
+   "born": 1832,
+   "died": 1901,
+   "role": {
+    "en": "Premier of Queensland, 1898–1899",
+    "pt": "Premier de Queensland, 1898–1899"
+   },
+   "desc": {
+    "en": "Premier of Queensland from October 1898 to December 1899, he campaigned for Queensland to join the federation and became Minister for Defence in the first federal government in January 1901, dying a week later.",
+    "pt": "Premier de Queensland de outubro de 1898 a dezembro de 1899, fez campanha pela entrada de Queensland na federação e tornou-se ministro da Defesa no primeiro governo federal, em janeiro de 1901, morrendo uma semana depois."
+   },
+   "tie": {
+    "en": "Brisbane auctioneer and estate agent; member for Enoggera, later Bulimba",
+    "pt": "Leiloeiro e corretor de imóveis em Brisbane; deputado por Enoggera e depois por Bulimba"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/James_Dickson_(Queensland_politician)"
+    }
+   ],
+   "sources": [
+    {
+     "t": "James Dickson — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/James_Dickson_(Queensland_politician)"
+    },
+    {
+     "t": "Dickson, Sir James Robert — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/dickson-sir-james-robert-5979"
+    }
+   ]
+  },
+  {
+   "name": "Digby Denham",
+   "slug": "digby-denham",
+   "cat": "politics",
+   "born": 1859,
+   "died": 1944,
+   "role": {
+    "en": "Premier of Queensland, 1911–1915",
+    "pt": "Premier de Queensland, 1911–1915"
+   },
+   "desc": {
+    "en": "An English-born produce merchant who succeeded William Kidston as Premier of Queensland in February 1911 and held office until 1915.",
+    "pt": "Comerciante de produtos agrícolas nascido na Inglaterra, sucedeu William Kidston como premier de Queensland em fevereiro de 1911 e ficou no cargo até 1915."
+   },
+   "tie": {
+    "en": "Brisbane merchant from 1886; member for Oxley from 1902",
+    "pt": "Comerciante em Brisbane a partir de 1886; deputado por Oxley a partir de 1902"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Digby_Denham"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Digby Denham — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Digby_Denham"
+    },
+    {
+     "t": "Denham, Digby Frank — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/denham-digby-frank-5953"
+    }
+   ]
+  },
+  {
+   "name": "Frank Cooper",
+   "slug": "frank-cooper",
+   "cat": "politics",
+   "born": 1872,
+   "died": 1949,
+   "role": {
+    "en": "Premier of Queensland (Labor), 1942–1946",
+    "pt": "Premier de Queensland (trabalhista), 1942–1946"
+   },
+   "desc": {
+    "en": "A clerk and Labor organiser who won the seat of Bremer in 1915 and was Premier of Queensland from September 1942 to March 1946.",
+    "pt": "Funcionário de escritório e organizador trabalhista, conquistou a cadeira de Bremer em 1915 e foi premier de Queensland de setembro de 1942 a março de 1946."
+   },
+   "tie": {
+    "en": "Settled in Ipswich in 1909; member for Bremer and deputy mayor of Ipswich",
+    "pt": "Fixou-se em Ipswich em 1909; deputado por Bremer e vice-prefeito de Ipswich"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Frank_Arthur_Cooper"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Frank Cooper — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Frank_Arthur_Cooper"
+    },
+    {
+     "t": "Cooper, Frank Arthur — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/cooper-frank-arthur-9820"
+    }
+   ]
+  },
+  {
+   "name": "Ned Hanlon",
+   "slug": "ned-hanlon",
+   "cat": "politics",
+   "born": 1887,
+   "died": 1952,
+   "role": {
+    "en": "Premier of Queensland (Labor), 1946–1952",
+    "pt": "Premier de Queensland (trabalhista), 1946–1952"
+   },
+   "desc": {
+    "en": "Labor member for Ithaca from 1926, he was Premier of Queensland from 1946 until his death in 1952; his government introduced annual, sick and long-service leave.",
+    "pt": "Deputado trabalhista por Ithaca a partir de 1926, foi premier de Queensland de 1946 até morrer, em 1952; seu governo instituiu férias anuais, licença médica e licença por tempo de serviço."
+   },
+   "tie": {
+    "en": "Born in Paddington, Brisbane; went to Petrie Terrace State School",
+    "pt": "Nasceu em Paddington, Brisbane; estudou na Petrie Terrace State School"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Ned_Hanlon_(politician)"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Ned Hanlon — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Ned_Hanlon_(politician)"
+    },
+    {
+     "t": "Hanlon, Edward Michael (Ned) — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/hanlon-edward-michael-ned-10411"
+    }
+   ]
+  },
+  {
+   "name": "Vince Gair",
+   "slug": "vince-gair",
+   "cat": "politics",
+   "born": 1901,
+   "died": 1980,
+   "role": {
+    "en": "Premier of Queensland, 1952–1957",
+    "pt": "Premier de Queensland, 1952–1957"
+   },
+   "desc": {
+    "en": "Premier of Queensland from 1952 to 1957, he later sat in the Senate for Queensland, led the Democratic Labor Party from 1965 to 1973 and was Australia's Ambassador to Ireland from 1974.",
+    "pt": "Premier de Queensland de 1952 a 1957, depois foi senador por Queensland, liderou o Democratic Labor Party de 1965 a 1973 e foi embaixador da Austrália na Irlanda a partir de 1974."
+   },
+   "tie": {
+    "en": "Member for South Brisbane, 1932–1960",
+    "pt": "Deputado por South Brisbane de 1932 a 1960"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Vince_Gair"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Vince Gair — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Vince_Gair"
+    },
+    {
+     "t": "Gair, Vincent Clare (Vince) — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/gair-vincent-clare-vince-10267"
+    }
+   ]
+  },
+  {
+   "name": "Gordon Chalk",
+   "slug": "gordon-chalk",
+   "cat": "politics",
+   "born": 1913,
+   "died": 1991,
+   "role": {
+    "en": "Premier of Queensland (Liberal), 1968",
+    "pt": "Premier de Queensland (liberal), 1968"
+   },
+   "desc": {
+    "en": "Queensland Liberal leader, Deputy Premier and Treasurer, he was Premier for one week in August 1968.",
+    "pt": "Líder liberal em Queensland, vice-premier e tesoureiro estadual, foi premier por uma semana em agosto de 1968."
+   },
+   "tie": {
+    "en": "Born in Rosewood, now part of the City of Ipswich; studied at Ipswich Technical College",
+    "pt": "Nasceu em Rosewood, hoje parte da cidade de Ipswich; estudou na Ipswich Technical College"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Gordon_Chalk"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Gordon Chalk — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Gordon_Chalk"
+    },
+    {
+     "t": "Chalk, Sir Gordon William (Chalkie) — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/chalk-sir-gordon-william-chalkie-15168"
+    }
+   ]
+  },
+  {
+   "name": "Peter Beattie",
+   "slug": "peter-beattie",
+   "cat": "politics",
+   "role": {
+    "en": "Premier of Queensland (Labor), 1998–2007",
+    "pt": "Premier de Queensland (trabalhista), 1998–2007"
+   },
+   "desc": {
+    "en": "A lawyer and former state Labor secretary, he was elected in 1989 and was Premier of Queensland from 1998 to 2007, serving four terms.",
+    "pt": "Advogado e ex-secretário estadual do Partido Trabalhista, eleito deputado em 1989, foi premier de Queensland de 1998 a 2007 ao longo de quatro mandatos."
+   },
+   "tie": {
+    "en": "Studied law at the University of Queensland; member for Brisbane Central, 1989–2007",
+    "pt": "Estudou direito na Universidade de Queensland; deputado por Brisbane Central de 1989 a 2007"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Peter_Beattie"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Peter Beattie — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Peter_Beattie"
+    },
+    {
+     "t": "Peter Beattie: the inside story — State Library of Queensland",
+     "u": "https://www.slq.qld.gov.au/blog/peter-beattie-inside-story"
+    }
+   ]
+  },
+  {
+   "name": "Harry Gibbs",
+   "slug": "harry-gibbs",
+   "cat": "politics",
+   "born": 1917,
+   "died": 2005,
+   "role": {
+    "en": "Chief Justice of Australia, 1981–1987",
+    "pt": "Presidente da High Court da Austrália, 1981–1987"
+   },
+   "desc": {
+    "en": "A Brisbane barrister and Queensland judge, he joined the High Court of Australia in 1970 and was Chief Justice of Australia from 1981 to 1987.",
+    "pt": "Advogado em Brisbane e juiz em Queensland, entrou para a High Court da Austrália em 1970 e foi seu presidente (Chief Justice) de 1981 a 1987."
+   },
+   "tie": {
+    "en": "Grew up in Ipswich, attending Ipswich Grammar School; studied at the University of Queensland",
+    "pt": "Cresceu em Ipswich, onde estudou na Ipswich Grammar School; formou-se na Universidade de Queensland"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Harry_Gibbs"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Harry Gibbs — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Harry_Gibbs"
+    },
+    {
+     "t": "Sir Harry Talbot Gibbs — High Court of Australia",
+     "u": "https://www.hcourt.gov.au/justices/former-chief-justices/sir-harry-talbot-gibbs-pc-ac-gcmg-kbe-qc"
+    }
+   ]
+  },
+  {
+   "name": "Susan Kiefel",
+   "slug": "susan-kiefel",
+   "cat": "politics",
+   "role": {
+    "en": "Chief Justice of Australia, 2017–2023",
+    "pt": "Presidente da High Court da Austrália, 2017–2023"
+   },
+   "desc": {
+    "en": "The first woman to serve as Chief Justice of Australia, from 2017 to 2023. Admitted to the Bar in 1975, she sat on the Supreme Court of Queensland and the Federal Court before joining the High Court in 2007.",
+    "pt": "Primeira mulher a presidir a High Court da Austrália, de 2017 a 2023. Admitida como advogada em 1975, foi juíza da Suprema Corte de Queensland e da Corte Federal antes de chegar à High Court, em 2007."
+   },
+   "tie": {
+    "en": "Went to Sandgate District State High School; practised at the Brisbane bar",
+    "pt": "Estudou na Sandgate District State High School; advogou em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Susan_Kiefel"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Susan Kiefel — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Susan_Kiefel"
+    },
+    {
+     "t": "Justice Susan Kiefel — Women in the Law in Queensland, Supreme Court Library Queensland (archived)",
+     "u": "https://web.archive.org/web/20060919091620/http://www.courts.qld.gov.au/library/exhibition/women/biographies/kiefel.htm"
+    }
+   ]
+  },
+  {
+   "name": "James Blair",
+   "slug": "james-blair",
+   "cat": "politics",
+   "born": 1870,
+   "died": 1944,
+   "role": {
+    "en": "Chief Justice of Queensland, 1925–1940",
+    "pt": "Presidente da Suprema Corte de Queensland, 1925–1940"
+   },
+   "desc": {
+    "en": "Member for Ipswich and Attorney-General of Queensland before joining the bench, he was Chief Justice of Queensland from 1925 to 1940 and was appointed lieutenant-governor in 1933.",
+    "pt": "Deputado por Ipswich e procurador-geral de Queensland antes de virar juiz, foi presidente da Suprema Corte de Queensland de 1925 a 1940 e nomeado vice-governador em 1933."
+   },
+   "tie": {
+    "en": "Born at Coalfalls, Ipswich; went to Ipswich Grammar School",
+    "pt": "Nasceu em Coalfalls, Ipswich; estudou na Ipswich Grammar School"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/James_Blair_(Australian_judge)"
+    }
+   ],
+   "sources": [
+    {
+     "t": "James Blair — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/James_Blair_(Australian_judge)"
+    },
+    {
+     "t": "Blair, Sir James William — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/blair-sir-james-william-5266"
+    }
+   ]
+  },
+  {
+   "name": "Hugh Macrossan",
+   "slug": "hugh-macrossan",
+   "cat": "politics",
+   "born": 1881,
+   "died": 1940,
+   "role": {
+    "en": "Chief Justice of Queensland, 1940",
+    "pt": "Presidente da Suprema Corte de Queensland, 1940"
+   },
+   "desc": {
+    "en": "Member for Windsor in the Queensland parliament and a Supreme Court judge from 1926, he was appointed Chief Justice of Queensland in May 1940 and died a month later.",
+    "pt": "Deputado por Windsor no parlamento de Queensland e juiz da Suprema Corte a partir de 1926, foi nomeado presidente do tribunal em maio de 1940 e morreu um mês depois."
+   },
+   "tie": {
+    "en": "Born at Lutwyche, Brisbane; went to Nudgee College",
+    "pt": "Nasceu em Lutwyche, Brisbane; estudou no Nudgee College"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Hugh_Denis_Macrossan"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Hugh Macrossan — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Hugh_Denis_Macrossan"
+    },
+    {
+     "t": "Macrossan, Hugh Denis — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/macrossan-hugh-denis-7445"
+    }
+   ]
+  },
+  {
+   "name": "William Webb",
+   "slug": "william-webb",
+   "cat": "politics",
+   "born": 1887,
+   "died": 1972,
+   "role": {
+    "en": "Chief Justice of Queensland and High Court judge",
+    "pt": "Presidente do Supremo de Queensland, juiz da High Court"
+   },
+   "desc": {
+    "en": "Chief Justice of Queensland from 1940 to 1946 and a High Court of Australia judge from 1946 to 1958, he presided over the International Military Tribunal for the Far East in Tokyo from 1946 to 1948.",
+    "pt": "Presidente da Suprema Corte de Queensland de 1940 a 1946 e juiz da High Court da Austrália de 1946 a 1958, presidiu o Tribunal Militar Internacional para o Extremo Oriente, em Tóquio, de 1946 a 1948."
+   },
+   "tie": {
+    "en": "Born in South Brisbane; died there in 1972",
+    "pt": "Nasceu em South Brisbane e morreu lá, em 1972"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/William_Webb_(judge)"
+    }
+   ],
+   "sources": [
+    {
+     "t": "William Webb — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/William_Webb_(judge)"
+    },
+    {
+     "t": "Webb, Sir William Flood — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/webb-sir-william-flood-11991"
+    }
+   ]
+  },
+  {
+   "name": "Neal Macrossan",
+   "slug": "neal-macrossan",
+   "cat": "politics",
+   "born": 1889,
+   "died": 1955,
+   "role": {
+    "en": "Chief Justice of Queensland, 1946–1955",
+    "pt": "Presidente da Suprema Corte de Queensland, 1946–1955"
+   },
+   "desc": {
+    "en": "Brother of Hugh Macrossan, he succeeded William Webb as Chief Justice of Queensland in 1946 and held the office until his death in 1955.",
+    "pt": "Irmão de Hugh Macrossan, sucedeu William Webb como presidente da Suprema Corte de Queensland em 1946 e ficou no cargo até morrer, em 1955."
+   },
+   "tie": {
+    "en": "Born at Lutwyche, Brisbane; went to the Normal School and Nudgee College",
+    "pt": "Nasceu em Lutwyche, Brisbane; estudou na Normal School e no Nudgee College"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Neal_Macrossan"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Neal Macrossan — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Neal_Macrossan"
+    },
+    {
+     "t": "Macrossan, Neal William — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/macrossan-neal-william-11028"
+    }
+   ]
+  },
+  {
+   "name": "Charles Wanstall",
+   "slug": "charles-wanstall",
+   "cat": "politics",
+   "born": 1912,
+   "died": 1999,
+   "role": {
+    "en": "Chief Justice of Queensland, 1977–1982",
+    "pt": "Presidente da Suprema Corte de Queensland, 1977–1982"
+   },
+   "desc": {
+    "en": "Member for Toowong in the Queensland parliament from 1944 to 1950, he became a Supreme Court judge in 1958 and was Chief Justice of Queensland from 1977 to 1982.",
+    "pt": "Deputado por Toowong no parlamento de Queensland de 1944 a 1950, tornou-se juiz da Suprema Corte em 1958 e foi presidente do tribunal de 1977 a 1982."
+   },
+   "tie": {
+    "en": "Born in Brisbane; represented Toowong in parliament",
+    "pt": "Nasceu em Brisbane; representou Toowong no parlamento"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Charles_Wanstall"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Charles Wanstall — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Charles_Wanstall"
+    },
+    {
+     "t": "Wanstall, Sir Charles Gray — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/wanstall-sir-charles-gray-32658"
+    }
+   ]
+  },
+  {
+   "name": "Dormer Andrews",
+   "slug": "dormer-andrews",
+   "cat": "politics",
+   "born": 1919,
+   "died": 2004,
+   "role": {
+    "en": "Chief Justice of Queensland, 1985–1989",
+    "pt": "Presidente da Suprema Corte de Queensland, 1985–1989"
+   },
+   "desc": {
+    "en": "A Second World War fighter pilot, he was admitted to the Bar in 1947, chaired the Law Reform Commission of Queensland and was Chief Justice of Queensland from 1985 to 1989.",
+    "pt": "Piloto de caça na Segunda Guerra Mundial, foi admitido como advogado em 1947, presidiu a Comissão de Reforma Legislativa de Queensland e foi presidente da Suprema Corte de Queensland de 1985 a 1989."
+   },
+   "tie": {
+    "en": "Born in Brisbane; went to Taringa State School and Nudgee College",
+    "pt": "Nasceu em Brisbane; estudou na Taringa State School e no Nudgee College"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Dormer_Andrews"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Dormer Andrews — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Dormer_Andrews"
+    },
+    {
+     "t": "Dormer George Andrews — Supreme Court Library Queensland (archived)",
+     "u": "https://web.archive.org/web/20150624061706/http://www.sclqld.org.au/judicial-papers/judicial-profiles/profiles/dgandrews"
+    }
+   ]
+  },
+  {
+   "name": "John Macrossan",
+   "slug": "john-macrossan",
+   "cat": "politics",
+   "born": 1930,
+   "died": 2008,
+   "role": {
+    "en": "Chief Justice of Queensland, 1989–1998",
+    "pt": "Presidente da Suprema Corte de Queensland, 1989–1998"
+   },
+   "desc": {
+    "en": "Nephew of Hugh and Neal Macrossan, he became a Supreme Court judge in 1980 and was Chief Justice of Queensland from 1989 to 1998, the third member of his family in the post.",
+    "pt": "Sobrinho de Hugh e Neal Macrossan, tornou-se juiz da Suprema Corte em 1980 e foi presidente do tribunal de 1989 a 1998, o terceiro da família no cargo."
+   },
+   "tie": {
+    "en": "Went to St Columban's College in Brisbane and the University of Queensland",
+    "pt": "Estudou no St Columban's College, em Brisbane, e na Universidade de Queensland"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/John_Murtagh_Macrossan_(judge)"
+    }
+   ],
+   "sources": [
+    {
+     "t": "John Macrossan — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/John_Murtagh_Macrossan_(judge)"
+    },
+    {
+     "t": "The Macrossan family: a third Chief Justice — Supreme Court Library Queensland (archived)",
+     "u": "https://web.archive.org/web/20080721165526/http://www.sclqld.org.au/schp/exhibitions/shapingqld/Macrossan/Mac_16.htm"
+    }
+   ]
+  },
+  {
+   "name": "Catherine Holmes",
+   "slug": "catherine-holmes",
+   "cat": "politics",
+   "role": {
+    "en": "Chief Justice of Queensland, 2015–2022",
+    "pt": "Presidente da Suprema Corte de Queensland, 2015–2022"
+   },
+   "desc": {
+    "en": "Appointed to the Supreme Court of Queensland in 2000 and the Court of Appeal in 2006, she was Chief Justice of Queensland from 2015 to 2022.",
+    "pt": "Nomeada para a Suprema Corte de Queensland em 2000 e para o Tribunal de Apelação em 2006, foi presidente da Suprema Corte de Queensland de 2015 a 2022."
+   },
+   "tie": {
+    "en": "University of Queensland graduate; her legal career was based in Brisbane",
+    "pt": "Formada pela Universidade de Queensland; fez a carreira jurídica em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Catherine_Holmes"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Catherine Holmes — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Catherine_Holmes"
+    },
+    {
+     "t": "The Honourable Chief Justice Catherine Holmes — UQ Alumni and Community",
+     "u": "https://alumni.uq.edu.au/story/1254/honourable-chief-justice-catherine-holmes"
+    }
+   ]
+  },
+  {
+   "name": "Helen Bowskill",
+   "slug": "helen-bowskill",
+   "cat": "politics",
+   "role": {
+    "en": "Chief Justice of Queensland since 2022",
+    "pt": "Presidente da Suprema Corte de Queensland desde 2022"
+   },
+   "desc": {
+    "en": "A District Court judge from 2014 and a Supreme Court judge from 2017, she was appointed Chief Justice of Queensland in March 2022.",
+    "pt": "Juíza da District Court a partir de 2014 e da Suprema Corte a partir de 2017, foi nomeada presidente da Suprema Corte de Queensland em março de 2022."
+   },
+   "tie": {
+    "en": "Studied law at the Queensland University of Technology in Brisbane",
+    "pt": "Estudou direito na Queensland University of Technology, em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Helen_Bowskill"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Helen Bowskill — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Helen_Bowskill"
+    },
+    {
+     "t": "Chief Justice Helen Bowskill — Supreme Court Library Queensland",
+     "u": "https://www.sclqld.org.au/judicial-papers/judicial-profiles/profiles/hpbowskill"
+    }
+   ]
+  },
+  {
+   "name": "Peter Varghese",
+   "slug": "peter-varghese",
+   "cat": "politics",
+   "born": 1956,
+   "role": {
+    "en": "Diplomat and head of the foreign affairs department",
+    "pt": "Diplomata e chefe do Ministério das Relações Exteriores"
+   },
+   "desc": {
+    "en": "High Commissioner to Malaysia from 2000 to 2002 and to India from 2009 to 2012, he was Secretary of the Department of Foreign Affairs and Trade from 2012 to 2016 and then Chancellor of the University of Queensland until 2026.",
+    "pt": "Alto comissário na Malásia de 2000 a 2002 e na Índia de 2009 a 2012, foi secretário-geral do Departamento de Relações Exteriores e Comércio de 2012 a 2016 e depois chanceler da Universidade de Queensland até 2026."
+   },
+   "tie": {
+    "en": "Kenyan-born; his family moved to Brisbane in the mid-1960s and he studied at the University of Queensland",
+    "pt": "Nascido no Quênia; a família mudou-se para Brisbane em meados dos anos 1960 e ele estudou na Universidade de Queensland"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Peter_Varghese"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Peter Varghese — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Peter_Varghese"
+    },
+    {
+     "t": "Biography of Mr Peter Varghese AO — Department of Foreign Affairs and Trade (archived)",
+     "u": "https://web.archive.org/web/20131029202736/http://www.dfat.gov.au/dept/exec/varghesepeter_bio.html"
+    },
+    {
+     "t": "Son of Indian immigrants becomes the Chancellor of University of Queensland — SBS",
+     "u": "https://www.sbs.com.au/language/punjabi/en/article/son-of-indian-immigrants-becomes-the-chancellor-of-university-of-queensland/bxe3nw1lk"
+    },
+    {
+     "t": "UQ honours outgoing Chancellor on eve of leadership change — The University of Queensland",
+     "u": "https://news.uq.edu.au/2026-07-uq-honours-outgoing-chancellor-eve-leadership-change"
+    }
+   ]
+  },
+  {
+   "name": "George Brandis",
+   "slug": "george-brandis",
+   "cat": "politics",
+   "role": {
+    "en": "High Commissioner to the United Kingdom, 2018–2022",
+    "pt": "Alto comissário no Reino Unido, 2018–2022"
+   },
+   "desc": {
+    "en": "A barrister and Liberal Senator for Queensland from 2000 to 2018, he was federal Attorney-General from 2013 to 2017 and then Australia's High Commissioner to the United Kingdom from 2018 to 2022.",
+    "pt": "Advogado e senador liberal por Queensland de 2000 a 2018, foi procurador-geral federal de 2013 a 2017 e depois alto comissário da Austrália no Reino Unido, de 2018 a 2022."
+   },
+   "tie": {
+    "en": "Studied law at the University of Queensland in Brisbane; Senator for Queensland, 2000–2018",
+    "pt": "Estudou direito na Universidade de Queensland, em Brisbane; senador por Queensland de 2000 a 2018"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/George_Brandis"
+    }
+   ],
+   "sources": [
+    {
+     "t": "George Brandis — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/George_Brandis"
+    },
+    {
+     "t": "Former Senator the Hon George Brandis — Parliament of Australia",
+     "u": "https://www.aph.gov.au/Senators_and_Members/Parliamentarian?MPID=008W7"
+    },
+    {
+     "t": "High Commissioner to the United Kingdom — Minister for Foreign Affairs",
+     "u": "https://www.foreignminister.gov.au/minister/julie-bishop/media-release/high-commissioner-united-kingdom"
+    }
+   ]
+  }
+ ]
+}

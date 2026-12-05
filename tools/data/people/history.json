@@ -1,0 +1,522 @@
+{
+ "group": "history",
+ "checked": "2026-12-04",
+ "people": [
+  {
+   "name": "Matthew Flinders",
+   "slug": "matthew-flinders",
+   "cat": "history",
+   "born": 1774,
+   "died": 1814,
+   "role": {
+    "en": "Navigator who charted Moreton Bay, 1799",
+    "pt": "Navegador que mapeou a baía de Moreton, 1799"
+   },
+   "desc": {
+    "en": "English navigator and hydrographer who surveyed Moreton Bay in the sloop Norfolk in July 1799. He named Red Cliff Point, the origin of the name Redcliffe, but missed the mouth of the Brisbane River.",
+    "pt": "Navegador e hidrógrafo inglês que, em julho de 1799, percorreu a baía de Moreton a bordo do Norfolk. Batizou Red Cliff Point, origem do nome Redcliffe, mas não encontrou a foz do rio Brisbane."
+   },
+   "tie": {
+    "en": "Charted Moreton Bay in 1799 and named Red Cliff Point, which gave Redcliffe its name",
+    "pt": "Mapeou a baía de Moreton em 1799 e batizou Red Cliff Point, que deu nome a Redcliffe"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Matthew_Flinders"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Matthew Flinders — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Matthew_Flinders"
+    },
+    {
+     "t": "Matthew Flinders (1774–1814) — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/flinders-matthew-2050"
+    },
+    {
+     "t": "Redcliffe and Redcliffe City — Queensland Places",
+     "u": "https://queenslandplaces.com.au/node/713"
+    }
+   ]
+  },
+  {
+   "name": "John Oxley",
+   "slug": "john-oxley",
+   "cat": "history",
+   "died": 1828,
+   "role": {
+    "en": "Surveyor-General who named the Brisbane River",
+    "pt": "Agrimensor-geral que batizou o rio Brisbane"
+   },
+   "desc": {
+    "en": "As Surveyor-General of New South Wales he was sent north in 1823 to find a site for a new penal settlement. Guided by the castaway John Finnegan, he entered the river on 2 December 1823, named it after Governor Thomas Brisbane and recommended Moreton Bay for the settlement.",
+    "pt": "Como agrimensor-geral de Nova Gales do Sul, foi enviado ao norte em 1823 para achar o local de um novo presídio. Guiado pelo náufrago John Finnegan, entrou no rio em 2 de dezembro de 1823, deu a ele o nome do governador Thomas Brisbane e recomendou a baía de Moreton para o assentamento."
+   },
+   "tie": {
+    "en": "Explored and named the Brisbane River in 1823, and returned in 1824 with the first settlement party",
+    "pt": "Explorou e batizou o rio Brisbane em 1823 e voltou em 1824 com o grupo do primeiro assentamento"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/John_Oxley"
+    }
+   ],
+   "sources": [
+    {
+     "t": "John Oxley — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/John_Oxley"
+    },
+    {
+     "t": "John Joseph Oxley (1784–1828) — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/oxley-john-joseph-william-molesworth-2530"
+    },
+    {
+     "t": "John Oxley and Brisbane River Maiwar — State Library of Queensland",
+     "u": "https://www.slq.qld.gov.au/blog/john-oxley-and-brisbane-river-maiwar"
+    },
+    {
+     "t": "200th anniversary of John Oxley's exploration of Brisbane River Maiwar: day 1 — State Library of Queensland",
+     "u": "https://www.slq.qld.gov.au/blog/200th-anniversary-john-oxleys-exploration-brisbane-river-maiwar-day-1"
+    },
+    {
+     "t": "Redcliffe and Redcliffe City — Queensland Places",
+     "u": "https://queenslandplaces.com.au/node/713"
+    }
+   ]
+  },
+  {
+   "name": "Sir Thomas Brisbane",
+   "slug": "thomas-brisbane",
+   "cat": "history",
+   "born": 1773,
+   "died": 1860,
+   "role": {
+    "en": "Governor of New South Wales, 1821–1825",
+    "pt": "Governador de Nova Gales do Sul, 1821–1825"
+   },
+   "desc": {
+    "en": "Scottish soldier and astronomer who governed New South Wales from 1821 to 1825. He sent Oxley north to find a site for a new place of secondary punishment, which became the Moreton Bay settlement, and in 1824 declared martial law in the Bathurst district during war with the Wiradjuri people.",
+    "pt": "Militar e astrônomo escocês que governou Nova Gales do Sul de 1821 a 1825. Mandou Oxley ao norte em busca de um local para um novo presídio, que virou o assentamento de Moreton Bay, e em 1824 decretou lei marcial na região de Bathurst durante a guerra com o povo Wiradjuri."
+   },
+   "tie": {
+    "en": "The Brisbane River, and through it the city, was named after him by John Oxley in 1823",
+    "pt": "John Oxley deu o nome dele ao rio Brisbane em 1823, e do rio o nome passou à cidade"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Thomas_Brisbane"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Thomas Brisbane — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Thomas_Brisbane"
+    },
+    {
+     "t": "Sir Thomas Makdougall Brisbane (1773–1860) — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/brisbane-sir-thomas-makdougall-1827"
+    },
+    {
+     "t": "200th anniversary of John Oxley's exploration of Brisbane River Maiwar: day 1 — State Library of Queensland",
+     "u": "https://www.slq.qld.gov.au/blog/200th-anniversary-john-oxleys-exploration-brisbane-river-maiwar-day-1"
+    }
+   ]
+  },
+  {
+   "name": "Thomas Pamphlett",
+   "slug": "thomas-pamphlett",
+   "cat": "history",
+   "died": 1838,
+   "role": {
+    "en": "Castaway, among the first Europeans on the river",
+    "pt": "Náufrago, entre os primeiros europeus no rio"
+   },
+   "desc": {
+    "en": "A former convict blown north from Sydney in 1823 with John Finnegan and Richard Parsons. Helped by Aboriginal people around Moreton Bay, they became the first Europeans known to see the Brisbane River. Oxley's party found him on Bribie Island in late 1823.",
+    "pt": "Ex-condenado que uma tempestade levou para o norte de Sydney em 1823, com John Finnegan e Richard Parsons. Ajudados por aborígines da baía de Moreton, foram os primeiros europeus de que se tem registro a ver o rio Brisbane. O grupo de Oxley o encontrou na ilha Bribie no fim de 1823."
+   },
+   "tie": {
+    "en": "Lived with Aboriginal people around Moreton Bay in 1823; later served a sentence at the Moreton Bay penal settlement",
+    "pt": "Viveu com aborígines em volta da baía de Moreton em 1823; mais tarde cumpriu pena no presídio de Moreton Bay"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Thomas_Pamphlett"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Thomas Pamphlett — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Thomas_Pamphlett"
+    },
+    {
+     "t": "Thomas Pamphlett (1789–1838) — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/pamphlett-thomas-2536"
+    },
+    {
+     "t": "John Oxley and Brisbane River Maiwar — State Library of Queensland",
+     "u": "https://www.slq.qld.gov.au/blog/john-oxley-and-brisbane-river-maiwar"
+    }
+   ]
+  },
+  {
+   "name": "John Finnegan",
+   "slug": "john-finnegan",
+   "cat": "history",
+   "role": {
+    "en": "Castaway who guided Oxley to the river",
+    "pt": "Náufrago que guiou Oxley até o rio"
+   },
+   "desc": {
+    "en": "One of three men wrecked on Moreton Island in 1823 who survived with help from Aboriginal people. Found by Oxley's party at Bribie Island, he guided Oxley's whaleboat, first up the Pine River by mistake and then into the Brisbane River on 2 December 1823.",
+    "pt": "Um dos três homens que naufragaram na ilha Moreton em 1823 e sobreviveram com a ajuda de aborígines. Encontrado pelo grupo de Oxley na ilha Bribie, guiou o bote de Oxley, primeiro por engano pelo rio Pine e depois rio Brisbane adentro, em 2 de dezembro de 1823."
+   },
+   "tie": {
+    "en": "Castaway around Moreton Bay in 1823; guided John Oxley into the Brisbane River",
+    "pt": "Náufrago na baía de Moreton em 1823; guiou John Oxley rio Brisbane adentro"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/John_Finnegan_(convict)"
+    }
+   ],
+   "sources": [
+    {
+     "t": "John Finnegan — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/John_Finnegan_(convict)"
+    },
+    {
+     "t": "Thomas Pamphlett (1789–1838) — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/pamphlett-thomas-2536"
+    },
+    {
+     "t": "John Oxley and Brisbane River Maiwar — State Library of Queensland",
+     "u": "https://www.slq.qld.gov.au/blog/john-oxley-and-brisbane-river-maiwar"
+    },
+    {
+     "t": "200th anniversary of John Oxley's exploration of Brisbane River Maiwar: day 1 — State Library of Queensland",
+     "u": "https://www.slq.qld.gov.au/blog/200th-anniversary-john-oxleys-exploration-brisbane-river-maiwar-day-1"
+    }
+   ]
+  },
+  {
+   "name": "Richard Parsons",
+   "slug": "richard-parsons",
+   "cat": "history",
+   "role": {
+    "en": "Castaway in Moreton Bay, 1823–1824",
+    "pt": "Náufrago na baía de Moreton, 1823–1824"
+   },
+   "desc": {
+    "en": "Wrecked on Moreton Island in 1823 with Thomas Pamphlett and John Finnegan, he was among the first Europeans known to see the Brisbane River. After a quarrel with Finnegan he went on north, and Oxley's party did not find him until September 1824.",
+    "pt": "Naufragou na ilha Moreton em 1823 com Thomas Pamphlett e John Finnegan e esteve entre os primeiros europeus de que se tem registro a ver o rio Brisbane. Depois de brigar com Finnegan, seguiu para o norte, e o grupo de Oxley só o encontrou em setembro de 1824."
+   },
+   "tie": {
+    "en": "Castaway in the Moreton Bay region from 1823 to 1824",
+    "pt": "Náufrago na região da baía de Moreton de 1823 a 1824"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Richard_Parsons_(convict)"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Richard Parsons — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Richard_Parsons_(convict)"
+    },
+    {
+     "t": "Thomas Pamphlett (1789–1838) — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/pamphlett-thomas-2536"
+    },
+    {
+     "t": "Castaways: Pamphlett, Parsons & Finnegan — Bribie Island Historical Society",
+     "u": "https://bribiehistoricalsociety.org.au/records/castaways:-pamphlett,-parsons-&-finnegan"
+    }
+   ]
+  },
+  {
+   "name": "Henry Miller",
+   "slug": "henry-miller",
+   "cat": "history",
+   "died": 1866,
+   "role": {
+    "en": "First commandant of Moreton Bay, 1824–1825",
+    "pt": "Primeiro comandante de Moreton Bay, 1824–1825"
+   },
+   "desc": {
+    "en": "A lieutenant of the 40th Regiment who had served under Wellington, he led the soldiers and convicts who founded the first European settlement in what is now Queensland, at Redcliffe in September 1824. In May 1825 he moved it to the Brisbane River, on the site of today's CBD.",
+    "pt": "Tenente do 40º Regimento que havia servido sob Wellington, comandou os soldados e condenados que fundaram o primeiro assentamento europeu no atual Queensland, em Redcliffe, em setembro de 1824. Em maio de 1825, transferiu-o para a margem do rio Brisbane, onde hoje fica o centro."
+   },
+   "tie": {
+    "en": "Founded the settlement at Redcliffe in 1824 and moved it to the site of Brisbane's CBD in 1825",
+    "pt": "Fundou o assentamento de Redcliffe em 1824 e o levou para o local do atual centro de Brisbane em 1825"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Henry_Miller_(British_Army_officer)"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Henry Miller (British Army officer) — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Henry_Miller_(British_Army_officer)"
+    },
+    {
+     "t": "Moreton Bay convict settlement: the origins of Queensland — State Library of Queensland",
+     "u": "https://www.slq.qld.gov.au/blog/moreton-bay-convict-settlement-origins-queensland"
+    },
+    {
+     "t": "Commandant Henry Miller's descendant comes to Redcliffe — State Library of Queensland",
+     "u": "https://www.slq.qld.gov.au/blog/commandant-henry-millers-descendent-comes-redcliffe"
+    },
+    {
+     "t": "Moreton Bay Penal Settlement — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Moreton_Bay_Penal_Settlement"
+    },
+    {
+     "t": "Moreton Bay Penal Settlement 1824 to 1842 — Queensland State Archives",
+     "u": "https://blogs.archives.qld.gov.au/2014/06/06/moreton-bay-penal-settlement-1824-to-1842/"
+    }
+   ]
+  },
+  {
+   "name": "Patrick Logan",
+   "slug": "patrick-logan",
+   "cat": "history",
+   "born": 1791,
+   "died": 1830,
+   "role": {
+    "en": "Commandant of Moreton Bay, 1826–1830",
+    "pt": "Comandante de Moreton Bay, 1826–1830"
+   },
+   "desc": {
+    "en": "Scottish army captain whose rule of the convict settlement was known for its harshness, including heavy floggings, in years when many convicts died. He built the Old Windmill and the Commissariat Store, named the Logan River, and was killed on an expedition in 1830, a death blamed at the time on Aboriginal people.",
+    "pt": "Capitão do exército escocês cujo comando do presídio ficou conhecido pela dureza, com açoitamentos pesados, em anos em que muitos condenados morreram. Construiu o Old Windmill e o Commissariat Store, batizou o rio Logan e morreu numa expedição em 1830, morte atribuída na época a aborígines."
+   },
+   "tie": {
+    "en": "Commandant of the Brisbane convict settlement from 1826 to 1830; the Logan River and the City of Logan are named after him",
+    "pt": "Comandou o presídio de Brisbane de 1826 a 1830; o rio Logan e a cidade de Logan levam o seu nome"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Patrick_Logan"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Patrick Logan — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Patrick_Logan"
+    },
+    {
+     "t": "Patrick Logan (1791–1830) — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/logan-patrick-2367"
+    },
+    {
+     "t": "Moreton Bay convict settlement: the origins of Queensland — State Library of Queensland",
+     "u": "https://www.slq.qld.gov.au/blog/moreton-bay-convict-settlement-origins-queensland"
+    }
+   ]
+  },
+  {
+   "name": "John Petrie",
+   "slug": "john-petrie",
+   "cat": "history",
+   "born": 1822,
+   "died": 1892,
+   "role": {
+    "en": "First mayor of Brisbane, 1859",
+    "pt": "Primeiro prefeito de Brisbane, 1859"
+   },
+   "desc": {
+    "en": "Builder and stonemason who topped the poll at Brisbane's first municipal election in 1859 and was mayor three times by 1862. He ran the building firm founded by his father, Andrew Petrie, and later chaired the board behind the city's early water supply schemes.",
+    "pt": "Construtor e canteiro que liderou a votação na primeira eleição municipal de Brisbane, em 1859, e foi prefeito três vezes até 1862. Dirigiu a construtora fundada pelo pai, Andrew Petrie, e mais tarde presidiu o conselho responsável pelos primeiros sistemas de abastecimento de água da cidade."
+   },
+   "tie": {
+    "en": "Came to Moreton Bay with his family in 1837 and lived in Brisbane until his death",
+    "pt": "Chegou a Moreton Bay com a família em 1837 e viveu em Brisbane até morrer"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/John_Petrie"
+    }
+   ],
+   "sources": [
+    {
+     "t": "John Petrie — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/John_Petrie"
+    },
+    {
+     "t": "John Petrie (1822–1892) — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/petrie-john-4394"
+    },
+    {
+     "t": "Council history — Brisbane City Council",
+     "u": "https://www.brisbane.qld.gov.au/about-council/council-information-and-rates/council-history"
+    }
+   ]
+  },
+  {
+   "name": "James Duhig",
+   "slug": "james-duhig",
+   "cat": "history",
+   "born": 1871,
+   "died": 1965,
+   "role": {
+    "en": "Catholic Archbishop of Brisbane, 1917–1965",
+    "pt": "Arcebispo católico de Brisbane, 1917–1965"
+   },
+   "desc": {
+    "en": "Irish-born archbishop who led the Brisbane archdiocese for 48 years. Known as 'Duhig the Builder', he added more than 400 churches, schools, hospitals and other buildings; his planned Holy Name Cathedral in Fortitude Valley was abandoned after the Depression.",
+    "pt": "Arcebispo nascido na Irlanda que conduziu a arquidiocese de Brisbane por 48 anos. Apelidado de \"Duhig, o Construtor\", acrescentou mais de 400 igrejas, escolas, hospitais e outros prédios; a catedral do Santo Nome que planejava em Fortitude Valley foi abandonada depois da Grande Depressão."
+   },
+   "tie": {
+    "en": "Arrived in Brisbane as a boy in 1885; archbishop of Brisbane until his death in 1965",
+    "pt": "Chegou a Brisbane ainda menino, em 1885; foi arcebispo de Brisbane até morrer, em 1965"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/James_Duhig"
+    }
+   ],
+   "sources": [
+    {
+     "t": "James Duhig — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/James_Duhig"
+    },
+    {
+     "t": "Sir James Duhig (1871–1965) — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/duhig-sir-james-6034"
+    }
+   ]
+  },
+  {
+   "name": "William Jolly",
+   "slug": "william-jolly",
+   "cat": "history",
+   "born": 1881,
+   "died": 1955,
+   "role": {
+    "en": "First Lord Mayor of Brisbane, 1925–1931",
+    "pt": "Primeiro lord mayor de Brisbane, 1925–1931"
+   },
+   "desc": {
+    "en": "An accountant and former mayor of Windsor, he led the new Greater Brisbane council from its first day, 1 October 1925, and was given the title Lord Mayor in 1930. He later sat in federal parliament for Lilley, and the Grey Street Bridge was renamed the William Jolly Bridge.",
+    "pt": "Contador e ex-prefeito de Windsor, comandou a nova prefeitura da Grande Brisbane desde o primeiro dia, 1º de outubro de 1925, e recebeu o título de lord mayor em 1930. Depois foi deputado federal por Lilley, e a Grey Street Bridge passou a se chamar William Jolly Bridge."
+   },
+   "tie": {
+    "en": "Born at Spring Hill; Lord Mayor of Brisbane 1925–1931",
+    "pt": "Nasceu em Spring Hill; lord mayor de Brisbane de 1925 a 1931"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/William_Jolly"
+    }
+   ],
+   "sources": [
+    {
+     "t": "William Jolly — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/William_Jolly"
+    },
+    {
+     "t": "William Alfred Jolly (1881–1955) — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/jolly-william-alfred-6866"
+    },
+    {
+     "t": "Council history — Brisbane City Council",
+     "u": "https://www.brisbane.qld.gov.au/about-council/council-information-and-rates/council-history"
+    },
+    {
+     "t": "Brisbane's Lord Mayors — Brisbane City Council",
+     "u": "https://www.brisbane.qld.gov.au/about-council/council-information-and-rates/council-history/brisbanes-lord-mayors"
+    }
+   ]
+  },
+  {
+   "name": "Charles Ulm",
+   "slug": "charles-ulm",
+   "cat": "science",
+   "born": 1898,
+   "died": 1934,
+   "role": {
+    "en": "Aviator, co-commander of the Southern Cross",
+    "pt": "Aviador, cocomandante do Southern Cross"
+   },
+   "desc": {
+    "en": "Co-commander and co-pilot, with Charles Kingsford Smith, of the first flight across the Pacific, from Oakland, California, to Brisbane in 1928. The pair then made the first trans-Tasman flight and founded Australian National Airways. He disappeared over the Pacific in 1934.",
+    "pt": "Cocomandante e copiloto, ao lado de Charles Kingsford Smith, do primeiro voo através do Pacífico, de Oakland, na Califórnia, até Brisbane, em 1928. Os dois fizeram depois o primeiro voo sobre o mar da Tasmânia e fundaram a Australian National Airways. Desapareceu sobre o Pacífico em 1934."
+   },
+   "tie": {
+    "en": "Landed the Southern Cross at Brisbane's Eagle Farm aerodrome on 9 June 1928",
+    "pt": "Pousou o Southern Cross no aeródromo de Eagle Farm, em Brisbane, em 9 de junho de 1928"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Charles_Ulm"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Charles Ulm — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Charles_Ulm"
+    },
+    {
+     "t": "Charles Thomas Philippe Ulm (1898–1934) — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/ulm-charles-thomas-philippe-8896"
+    },
+    {
+     "t": "Kingsford Smith and the first trans-Pacific flight, 1928 — State Library of Queensland",
+     "u": "https://www.slq.qld.gov.au/blog/kingsford-smith-and-first-trans-pacific-flight-1928"
+    }
+   ]
+  },
+  {
+   "name": "Judith Wright",
+   "slug": "judith-wright",
+   "cat": "letters",
+   "born": 1915,
+   "died": 2000,
+   "role": {
+    "en": "Poet and conservationist",
+    "pt": "Poeta e ambientalista"
+   },
+   "desc": {
+    "en": "Poet, critic and activist whose first collection, The Moving Image, appeared in 1946 while she was working at the University of Queensland. She was a founder of the Wildlife Preservation Society of Queensland. Brisbane's Judith Wright Arts Centre in Fortitude Valley is named after her.",
+    "pt": "Poeta, crítica e ativista cujo primeiro livro, The Moving Image, saiu em 1946, quando ela trabalhava na University of Queensland. Foi uma das fundadoras da Wildlife Preservation Society of Queensland. O Judith Wright Arts Centre, em Fortitude Valley, leva o seu nome."
+   },
+   "tie": {
+    "en": "Lived in Brisbane from 1943 to the late 1940s, working at the University of Queensland and with Meanjin Papers, before settling at Tamborine Mountain",
+    "pt": "Morou em Brisbane de 1943 ao fim da década de 1940, trabalhando na University of Queensland e na revista Meanjin Papers, antes de se fixar em Tamborine Mountain"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Judith_Wright"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Judith Wright — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Judith_Wright"
+    },
+    {
+     "t": "Judith Arundell Wright (1915–2000) — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/wright-judith-arundell-34325"
+    }
+   ]
+  }
+ ]
+}

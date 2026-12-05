@@ -1,0 +1,49 @@
+{
+ "slug": "new-farm",
+ "name": "New Farm",
+ "checked": "2026-11-30",
+ "intro": {
+  "en": "New Farm is a leafy peninsula in a deep bend of the Brisbane River, just east of Fortitude Valley, with tree-lined streets, art deco flats, Queenslander houses and a café and restaurant strip along Brunswick Street. A big riverside park and a former power station turned arts centre make it a favourite weekend outing for people from across Brisbane.\n\nAboriginal people knew the area as Binkinba, the place of the land tortoise, and its lagoons and bushland were rich in food; Brisbane City Council adopted Binkinba as the dual name of New Farm Park in 2004. Under the penal settlement the peninsula was farmed to feed the convicts, and after the settlement closed the land was surveyed into allotments in the early 1840s. Later came wharves, the Colonial Sugar Refinery on the river in 1893, a railway goods line and a power station for the trams, and with them workers' housing. After the Second World War many Italian migrants settled here.\n\nThe power station has since been reborn as the Brisbane Powerhouse, and the sugar refinery has been converted into apartments; flats and apartments now make up most homes. New Farm Park, which the council created in 1914, is loved for its rose gardens and mature jacarandas, and Merthyr Village nearby is the shopping hub at the park's end of the suburb.",
+  "pt": "New Farm é uma península arborizada numa curva fechada do rio Brisbane, logo a leste de Fortitude Valley, com ruas cheias de árvores, prédios art déco, Queenslanders e uma faixa de cafés e restaurantes na Brunswick Street. Um grande parque à beira do rio e uma antiga usina elétrica transformada em centro de artes fazem dele um passeio de fim de semana querido por gente de toda Brisbane.\n\nOs povos aborígenes chamavam a área de Binkinba, o lugar da tartaruga terrestre, e suas lagoas e matas eram fartas em alimento; em 2004 a prefeitura de Brisbane adotou Binkinba como segundo nome oficial do New Farm Park. Na época do assentamento penal, a península foi cultivada para alimentar os condenados e, depois que o assentamento fechou, a terra foi dividida em lotes no início dos anos 1840. Depois vieram trapiches, a refinaria de açúcar da Colonial Sugar Refinery à beira do rio em 1893, um ramal ferroviário de cargas e uma usina para os bondes, e com eles casas de operários. Após a Segunda Guerra Mundial, muitos imigrantes italianos se fixaram aqui.\n\nA usina renasceu como Brisbane Powerhouse e a refinaria foi convertida em apartamentos; hoje prédios e apartamentos são a maior parte das moradias. O New Farm Park, criado pela prefeitura em 1914, é adorado pelos canteiros de rosas e pelos jacarandás antigos, e a Merthyr Village, ali perto, é o centrinho comercial do lado do parque."
+ },
+ "known_for": [
+  {
+   "en": "New Farm Park (Binkinba), with rose gardens and jacarandas",
+   "pt": "New Farm Park (Binkinba), com roseirais e jacarandás"
+  },
+  {
+   "en": "Brisbane Powerhouse, an old tram power station turned arts centre",
+   "pt": "Brisbane Powerhouse, antiga usina dos bondes virada centro de artes"
+  },
+  {
+   "en": "Brunswick Street, the suburb's main street of cafés and restaurants",
+   "pt": "Brunswick Street, a rua principal, de cafés e restaurantes"
+  },
+  {
+   "en": "Merthyr Village, the shopping hub near the park",
+   "pt": "Merthyr Village, o centrinho comercial perto do parque"
+  }
+ ],
+ "name_origin": {
+  "en": "From the farm laid out on the peninsula to feed the Moreton Bay convict settlement, which replaced earlier farmland in South Brisbane; sources date it differently, from 1827 to about 1839.",
+  "pt": "Vem da fazenda aberta na península para alimentar o assentamento penal de Moreton Bay, que substituiu uma área de cultivo anterior em South Brisbane; as fontes dão datas diferentes, de 1827 a cerca de 1839."
+ },
+ "sources": [
+  {
+   "t": "New Farm — Queensland Places",
+   "u": "https://queenslandplaces.com.au/new-farm"
+  },
+  {
+   "t": "New Farm, Queensland — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/New_Farm,_Queensland"
+  },
+  {
+   "t": "New Farm Park vision — Brisbane City Council",
+   "u": "https://brisbane.qld.gov.au/content/dam/brisbanecitycouncil/corpwebsite/parks-and-recreation/documents/new-farm-park.pdf.coredownload.pdf"
+  },
+  {
+   "t": "Aboriginal Places of Inner Brisbane — Aboriginal Environments Research Centre, University of Queensland",
+   "u": "https://adp.uq.edu.au/files/13189/Aboriginal-Places-of-Inner-Brisbane-2022.pdf"
+  }
+ ]
+}

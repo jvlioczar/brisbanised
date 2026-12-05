@@ -1,0 +1,610 @@
+{
+ "slug": "brisbane-through-the-decades",
+ "order": 33,
+ "date": "2026-12-04",
+ "title": {
+  "en": "Brisbane through the decades",
+  "pt": "Brisbane ao longo das décadas"
+ },
+ "dek": {
+  "en": "From a riverside town of a few thousand people to a city getting ready for the Olympics: Brisbane in one photograph per decade, floods, bridges, trams and all. Bonus points for spotting the City Hall clock tower.",
+  "pt": "De uma cidadezinha de poucos milhares de habitantes à beira do rio a uma cidade que se prepara para as Olimpíadas: Brisbane em uma foto por década, com enchentes, pontes, bondes e tudo mais. Ponto extra para quem achar a torre do relógio da City Hall."
+ },
+ "image": "openverse:f5e7d651-76bf-427f-8727-4bad88aeed43",
+ "intro": {
+  "en": "Brisbane has packed a lot into a century and a half. The small river town that became a colonial capital in 1859 is now home to more than two and a half million people, and cameras have been there for almost every step: the first bridges, the big floods, the trams, the war years, Expo 88 and the towers that keep going up.\n\nSo here is the city one decade at a time, from the 1860s to today, mostly through photographs kept by the State Library of Queensland and the Queensland State Archives. Each picture comes with a few lines on what Brisbane was like and what changed. Squint a little and you will recognise more corners than you expect.",
+  "pt": "Brisbane fez muita coisa em um século e meio. A cidadezinha à beira do rio que virou capital colonial em 1859 hoje abriga mais de dois milhões e meio de pessoas, e as câmeras acompanharam quase cada passo: as primeiras pontes, as grandes enchentes, os bondes, os anos de guerra, a Expo 88 e as torres que não param de subir.\n\nEntão aqui está a cidade, uma década de cada vez, dos anos 1860 até hoje, quase sempre em fotos guardadas pela State Library of Queensland e pelos Queensland State Archives. Cada imagem vem com algumas linhas sobre como era Brisbane e o que mudou. Apertando um pouco os olhos, dá para reconhecer mais esquinas do que se imagina."
+ },
+ "items": [
+  {
+   "title": {
+    "en": "1860s: a young capital by the river",
+    "pt": "Anos 1860: uma capital recém-nascida à beira do rio"
+   },
+   "text": {
+    "en": "Taken in 1862, three years after Brisbane became capital of the new colony of Queensland, this view looks down over Queen, Adelaide and Edward Streets, with St Stephen's Church and the half-built Normal School beside the old women's prison. About 6,000 people lived here in 1861, and the only way across the river was by boat. After the Great Fire of December 1864 Queen Street was rebuilt in stone and brick, a first timber bridge opened in 1865, and Parliament moved into its sandstone home in 1868.",
+    "pt": "Feita em 1862, três anos depois de Brisbane virar capital da nova colônia de Queensland, esta vista mostra do alto as ruas Queen, Adelaide e Edward, com a St Stephen's Church e a Normal School ainda em obras ao lado da antiga prisão feminina. Cerca de 6 mil pessoas moravam aqui em 1861, e a única forma de atravessar o rio era de barco. Depois do Grande Incêndio de dezembro de 1864, a Queen Street foi reconstruída em pedra e tijolo, a primeira ponte, de madeira, abriu em 1865, e o Parlamento se mudou para sua sede de arenito em 1868."
+   },
+   "image": "File:StateLibQld 1 161298 Brisbane in 1862.jpg",
+   "sources": [
+    {
+     "t": "Brisbane in 1862 — Wikimedia Commons",
+     "u": "https://commons.wikimedia.org/wiki/File:StateLibQld_1_161298_Brisbane_in_1862.jpg"
+    },
+    {
+     "t": "Demographics of Brisbane — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Demographics_of_Brisbane"
+    },
+    {
+     "t": "Great Fire of Brisbane — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Great_Fire_of_Brisbane"
+    },
+    {
+     "t": "Victoria Bridge, Brisbane — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Victoria_Bridge,_Brisbane"
+    },
+    {
+     "t": "History of Parliament House — Queensland Parliament",
+     "u": "https://www.parliament.qld.gov.au/Visit-and-learn/History/History-of-Parliament-House"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "1870s: a bridge that stayed up",
+    "pt": "Anos 1870: enfim, uma ponte que ficou de pé"
+   },
+   "text": {
+    "en": "This 1879 photograph shows the iron Victoria Bridge, the first permanent crossing between South Brisbane and Queen Street, opened on 15 June 1874 after the timber bridge before it collapsed in 1867. The railway arrived as well: Roma Street station opened in 1875, and from mid-1876 trains crossed the river to Ipswich and the line west. Over the decade the population roughly doubled, from about 19,000 in 1871 to about 37,000 in 1881.",
+    "pt": "Esta foto de 1879 mostra a Victoria Bridge de ferro, a primeira travessia permanente entre South Brisbane e a Queen Street, inaugurada em 15 de junho de 1874 depois que a ponte de madeira anterior desabou, em 1867. O trem também chegou: a estação de Roma Street abriu em 1875 e, a partir de meados de 1876, os trens passaram a cruzar o rio rumo a Ipswich e à linha para o oeste. Ao longo da década, a população praticamente dobrou, de cerca de 19 mil em 1871 para uns 37 mil em 1881."
+   },
+   "image": "File:StateLibQld 1 167287 First permanent bridge crossing the Brisbane River from South Brisbane to Queen Street, 1879.jpg",
+   "sources": [
+    {
+     "t": "First permanent bridge crossing the Brisbane River from South Brisbane to Queen Street, 1879 — Wikimedia Commons",
+     "u": "https://commons.wikimedia.org/wiki/File:StateLibQld_1_167287_First_permanent_bridge_crossing_the_Brisbane_River_from_South_Brisbane_to_Queen_Street,_1879.jpg"
+    },
+    {
+     "t": "Victoria Bridge, Brisbane — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Victoria_Bridge,_Brisbane"
+    },
+    {
+     "t": "History of Brisbane's Victoria Bridge — State Library of Queensland",
+     "u": "https://www.slq.qld.gov.au/blog/history-brisbanes-victoria-bridge"
+    },
+    {
+     "t": "Roma Street railway station — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Roma_Street_railway_station"
+    },
+    {
+     "t": "Demographics of Brisbane — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Demographics_of_Brisbane"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "1880s: boom time at Petrie Bight",
+    "pt": "Anos 1880: tempos de bonança em Petrie Bight"
+   },
+   "text": {
+    "en": "Around 1888 Petrie Bight, at the northern end of Queen Street, was the commercial heart of Brisbane: sailing ships at the wharves, bigger warehouses going up along Eagle Street, the old gasworks coming down and the Customs House under construction (it opened in 1889). Brisbane more than doubled in the 1880s, to about 88,000 people by 1891. From 1888 you could even take the train to Sydney, as long as you did not mind changing at the border, where the two colonies' different rail gauges met.",
+    "pt": "Por volta de 1888, Petrie Bight, no extremo norte da Queen Street, era o coração comercial de Brisbane: veleiros nos cais, armazéns maiores subindo ao longo da Eagle Street, a velha usina de gás sendo demolida e a Customs House em obras (ela abriu em 1889). Brisbane mais que dobrou de tamanho nos anos 1880 e chegou a cerca de 88 mil habitantes em 1891. A partir de 1888 dava até para ir de trem a Sydney, desde que ninguém se importasse em trocar de trem na fronteira, onde se encontravam as bitolas diferentes das duas colônias."
+   },
+   "image": "File:StateLibQld 1 104104 View of Petrie Bight, Brisbane, ca. 1888.jpg",
+   "sources": [
+    {
+     "t": "View of Petrie Bight, Brisbane, ca. 1888 — Wikimedia Commons",
+     "u": "https://commons.wikimedia.org/wiki/File:StateLibQld_1_104104_View_of_Petrie_Bight,_Brisbane,_ca._1888.jpg"
+    },
+    {
+     "t": "Customs House, Brisbane — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Customs_House,_Brisbane"
+    },
+    {
+     "t": "Demographics of Brisbane — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Demographics_of_Brisbane"
+    },
+    {
+     "t": "Sydney–Brisbane rail corridor — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Sydney%E2%80%93Brisbane_rail_corridor"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "1890s: Black February",
+    "pt": "Anos 1890: o Fevereiro Negro"
+   },
+   "text": {
+    "en": "On the morning of 6 February 1893 the northern half of the Victoria Bridge gave way under floodwater and debris, and this photograph shows the crowd on the city side looking at what was left. That month the river burst its banks three times in two weeks, peaking at 8.35 m at the Port Office gauge. A replacement bridge was in service by 1897, the year the first electric trams ran in South Brisbane, and by 1901 Greater Brisbane had passed 100,000 people.",
+    "pt": "Na manhã de 6 de fevereiro de 1893, a metade norte da Victoria Bridge cedeu sob a força da enchente e dos destroços, e esta foto mostra a multidão do lado da cidade olhando o que sobrou. Naquele mês o rio transbordou três vezes em duas semanas e chegou a 8,35 m na régua do Port Office. Uma ponte nova já estava em uso em 1897, o ano em que os primeiros bondes elétricos circularam em South Brisbane, e em 1901 a Grande Brisbane já tinha passado dos 100 mil habitantes."
+   },
+   "image": "File:StateLibQld 1 45719 All that is left of the Victoria Bridge after floods washed a section away, Brisbane, 1893.jpg",
+   "sources": [
+    {
+     "t": "All that is left of the Victoria Bridge after floods washed a section away, Brisbane, 1893 — Wikimedia Commons",
+     "u": "https://commons.wikimedia.org/wiki/File:StateLibQld_1_45719_All_that_is_left_of_the_Victoria_Bridge_after_floods_washed_a_section_away,_Brisbane,_1893.jpg"
+    },
+    {
+     "t": "1893 Brisbane flood — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/1893_Brisbane_flood"
+    },
+    {
+     "t": "Brisbane River catchment historical factsheet — Queensland Reconstruction Authority",
+     "u": "https://www.qra.qld.gov.au/sites/default/files/2018-11/brisbane_river_catchment_historical_factsheet.pdf"
+    },
+    {
+     "t": "Victoria Bridge, Brisbane — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Victoria_Bridge,_Brisbane"
+    },
+    {
+     "t": "Trams in Brisbane — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Trams_in_Brisbane"
+    },
+    {
+     "t": "Demographics of Brisbane — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Demographics_of_Brisbane"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "1900s: a city at last, on electric rails",
+    "pt": "Anos 1900: enfim cidade, sobre trilhos elétricos"
+   },
+   "text": {
+    "en": "Looking north up Queen Street around 1908, the camera catches electric trams under a web of overhead wires, the Treasury Building just in view on the right and the Bank of New South Wales on the George Street corner. The Local Authorities Act of 1902 made Brisbane officially a city, and in 1909 an Act of Parliament created the University of Queensland, whose first students arrived in 1911 at the old Government House. Greater Brisbane counted about 120,000 people at the start of the decade.",
+    "pt": "Olhando para o norte da Queen Street por volta de 1908, a câmera flagra bondes elétricos sob uma teia de fios, o Treasury Building aparecendo à direita e o Bank of New South Wales na esquina com a George Street. A Local Authorities Act de 1902 fez de Brisbane oficialmente uma cidade, e em 1909 uma lei do Parlamento criou a University of Queensland, cujos primeiros alunos chegaram em 1911 ao antigo Government House. A Grande Brisbane tinha cerca de 120 mil habitantes no começo da década."
+   },
+   "image": "File:StateLibQld 1 137951 Queen Street, Brisbane, ca. 1908.jpg",
+   "sources": [
+    {
+     "t": "Queen Street, Brisbane, ca. 1908 — Wikimedia Commons",
+     "u": "https://commons.wikimedia.org/wiki/File:StateLibQld_1_137951_Queen_Street,_Brisbane,_ca._1908.jpg"
+    },
+    {
+     "t": "History of Brisbane — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/History_of_Brisbane"
+    },
+    {
+     "t": "University of Queensland — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/University_of_Queensland"
+    },
+    {
+     "t": "Trams in Brisbane — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Trams_in_Brisbane"
+    },
+    {
+     "t": "Demographics of Brisbane — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Demographics_of_Brisbane"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "1910s: a postcard for the world",
+    "pt": "Anos 1910: um cartão-postal para o mundo"
+   },
+   "text": {
+    "en": "The state's Intelligence and Tourist Bureau commissioned this view down Queen Street around 1915 for a promotional book taken to the Panama-Pacific International Exposition in San Francisco, and the caption proudly gives the population as 151,272. Trams were still the main way to get around until the end of the First World War. Behind the postcard calm it was a restless decade: in 1912 unions across the city walked out in what is called Australia's first general strike.",
+    "pt": "O Intelligence and Tourist Bureau do governo de Queensland encomendou esta vista da Queen Street por volta de 1915 para um livro promocional levado à Exposição Internacional Panamá-Pacífico, em San Francisco, e a legenda anuncia com orgulho uma população de 151.272 pessoas. Os bondes continuaram sendo o principal meio de transporte até o fim da Primeira Guerra Mundial. Por trás da calma de cartão-postal, a década foi agitada: em 1912, os sindicatos da cidade cruzaram os braços no que é considerada a primeira greve geral da Austrália."
+   },
+   "image": "File:StateLibQld 1 258747 Queen Street Brisbane, ca. 1915.jpg",
+   "sources": [
+    {
+     "t": "Queen Street Brisbane, ca. 1915 — Wikimedia Commons",
+     "u": "https://commons.wikimedia.org/wiki/File:StateLibQld_1_258747_Queen_Street_Brisbane,_ca._1915.jpg"
+    },
+    {
+     "t": "Trams in Brisbane — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Trams_in_Brisbane"
+    },
+    {
+     "t": "1912 Brisbane general strike — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/1912_Brisbane_general_strike"
+    },
+    {
+     "t": "Black Friday: Australia's first ever general strike — Queensland State Archives",
+     "u": "https://blogs.archives.qld.gov.au/2022/01/31/black-friday-australias-first-ever-general-strike/"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "1920s: Greater Brisbane and a clock tower in scaffolding",
+    "pt": "Anos 1920: a Grande Brisbane e uma torre de relógio de andaimes"
+   },
+   "text": {
+    "en": "Around 1928 the clock tower of City Hall was still wrapped in scaffolding above the rooftops; staff moved in from January 1928, but the building was only officially opened in April 1930. The decade's biggest change happened on paper: on 1 October 1925, 20 local authorities and boards merged into a single City of Brisbane, often called the largest municipal merger in Australian history. In 1928 the Southern Cross landed at Eagle Farm after the first flight across the Pacific.",
+    "pt": "Por volta de 1928, a torre do relógio da City Hall ainda estava coberta de andaimes acima dos telhados; o prédio começou a ser ocupado em janeiro de 1928, mas só foi inaugurado oficialmente em abril de 1930. A maior mudança da década aconteceu no papel: em 1º de outubro de 1925, 20 governos locais e conselhos se fundiram numa única City of Brisbane, muitas vezes chamada de maior fusão municipal da história da Austrália. Em 1928, o Southern Cross pousou em Eagle Farm depois do primeiro voo através do Pacífico."
+   },
+   "image": "File:StateLibQld 1 125215 City Hall under construction, Brisbane, Queensland, ca. 1928.jpg",
+   "sources": [
+    {
+     "t": "City Hall under construction, Brisbane, Queensland, ca. 1928 — Wikimedia Commons",
+     "u": "https://commons.wikimedia.org/wiki/File:StateLibQld_1_125215_City_Hall_under_construction,_Brisbane,_Queensland,_ca._1928.jpg"
+    },
+    {
+     "t": "Brisbane City Hall — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Brisbane_City_Hall"
+    },
+    {
+     "t": "Council history — Brisbane City Council",
+     "u": "https://www.brisbane.qld.gov.au/about-council/council-information-and-rates/council-history"
+    },
+    {
+     "t": "City of Brisbane — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/City_of_Brisbane"
+    },
+    {
+     "t": "Eagle Farm Airport — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Eagle_Farm_Airport"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "1930s: mind the gap on the Story Bridge",
+    "pt": "Anos 1930: falta só um pedaço da Story Bridge"
+   },
+   "text": {
+    "en": "In 1939 the two arms of the Story Bridge reached out from Kangaroo Point and Fortitude Valley with a gap still between them, and this photograph shows the centre panel being set in place; the gap closed on 28 October 1939. Work had begun in May 1935, and the bridge opened on 6 July 1940. The decade had started with two landmarks in 1930: City Hall in April and Anzac Square, with its Eternal Flame, in November.",
+    "pt": "Em 1939, os dois braços da Story Bridge avançavam a partir de Kangaroo Point e de Fortitude Valley com um vão ainda entre eles, e esta foto mostra a peça central sendo encaixada; o vão foi fechado em 28 de outubro de 1939. A obra tinha começado em maio de 1935, e a ponte foi inaugurada em 6 de julho de 1940. A década já tinha começado com dois marcos em 1930: a City Hall, em abril, e a Anzac Square, com sua Chama Eterna, em novembro."
+   },
+   "image": "File:StateLibQld 2 198547 Construction of the Story Bridge, Brisbane, 1939.jpg",
+   "sources": [
+    {
+     "t": "Construction of the Story Bridge, Brisbane, 1939 — Wikimedia Commons",
+     "u": "https://commons.wikimedia.org/wiki/File:StateLibQld_2_198547_Construction_of_the_Story_Bridge,_Brisbane,_1939.jpg"
+    },
+    {
+     "t": "Story Bridge — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Story_Bridge"
+    },
+    {
+     "t": "Brisbane City Hall — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Brisbane_City_Hall"
+    },
+    {
+     "t": "ANZAC Square, Brisbane — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/ANZAC_Square,_Brisbane"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "1940s: a city at war",
+    "pt": "Anos 1940: uma cidade em guerra"
+   },
+   "text": {
+    "en": "Queen Street stands almost empty at 12.35 pm on 26 August 1942, during an air raid test alarm, with a soldier in the middle of the road and the Courier-Mail sign on the right. That July General Douglas MacArthur had moved the Allied headquarters for the South West Pacific to the AMP Building at Queen and Edward Streets, and tens of thousands of American troops passed through a city of about 330,000. Tensions boiled over that November in the Battle of Brisbane, two nights of rioting kept out of the papers by wartime censorship.",
+    "pt": "A Queen Street aparece quase vazia às 12h35 de 26 de agosto de 1942, durante um teste de alarme antiaéreo, com um soldado no meio da rua e o letreiro do Courier-Mail à direita. Em julho daquele ano, o general Douglas MacArthur tinha levado o quartel-general aliado do Sudoeste do Pacífico para o AMP Building, na esquina das ruas Queen e Edward, e dezenas de milhares de soldados americanos passaram por uma cidade de cerca de 330 mil habitantes. A tensão explodiu em novembro na chamada Batalha de Brisbane, duas noites de tumulto que a censura de guerra manteve longe dos jornais."
+   },
+   "image": "File:StateLibQld 1 131543 Queen Street, Brisbane, 1942.jpg",
+   "sources": [
+    {
+     "t": "Queen Street, Brisbane, 1942 — Wikimedia Commons",
+     "u": "https://commons.wikimedia.org/wiki/File:StateLibQld_1_131543_Queen_Street,_Brisbane,_1942.jpg"
+    },
+    {
+     "t": "Battle of Brisbane — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Battle_of_Brisbane"
+    },
+    {
+     "t": "Battle of Brisbane riot — Anzac Portal",
+     "u": "https://anzacportal.dva.gov.au/wars-and-missions/ww2/homefront/battle-of-brisbane-riot"
+    },
+    {
+     "t": "History of Brisbane — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/History_of_Brisbane"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "1950s: a low skyline and new suburbs",
+    "pt": "Anos 1950: horizonte baixo e bairros novos"
+   },
+   "text": {
+    "en": "In this 1954 view across the Town Reach, the City Hall clock tower still stands out on a low skyline of wharves, warehouses and offices. After the war, immigration and car ownership pushed the city outwards into new state housing estates such as Inala, Zillmere and Stafford Heights, even though much of Brisbane still had no sewers. Somewhere in the 1950s Greater Brisbane passed half a million people.",
+    "pt": "Nesta vista de 1954 do outro lado do Town Reach, a torre do relógio da City Hall ainda se destaca num horizonte baixo de cais, armazéns e escritórios. Depois da guerra, a imigração e a popularização do carro empurraram a cidade para fora, rumo a novos conjuntos habitacionais do governo como Inala, Zillmere e Stafford Heights, embora boa parte de Brisbane ainda não tivesse rede de esgoto. Em algum momento dos anos 1950, a Grande Brisbane passou do meio milhão de habitantes."
+   },
+   "image": "File:StateLibQld 1 125251 Along the Brisbane River at Town Reach, 1954.jpg",
+   "sources": [
+    {
+     "t": "Along the Brisbane River at Town Reach, 1954 — Wikimedia Commons",
+     "u": "https://commons.wikimedia.org/wiki/File:StateLibQld_1_125251_Along_the_Brisbane_River_at_Town_Reach,_1954.jpg"
+    },
+    {
+     "t": "History of Brisbane — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/History_of_Brisbane"
+    },
+    {
+     "t": "Demographics of Brisbane — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Demographics_of_Brisbane"
+    },
+    {
+     "t": "Brisbane City Hall — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Brisbane_City_Hall"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "1960s: the trams' last ride",
+    "pt": "Anos 1960: a última viagem dos bondes"
+   },
+   "text": {
+    "en": "Queen Street around 1967, seen from above, with the City Mutual Building on the corner and tram tracks still running down the middle of the road. Clem Jones, Lord Mayor from 1961, spent the decade connecting most of the city to sewers and sealing its roads. A fire at the Paddington tram depot in 1962 destroyed much of the fleet, and the last tram ran in April 1969, the same month the current Victoria Bridge opened.",
+    "pt": "A Queen Street por volta de 1967, vista do alto, com o City Mutual Building na esquina e os trilhos do bonde ainda correndo pelo meio da rua. Clem Jones, prefeito a partir de 1961, passou a década ligando a maior parte da cidade à rede de esgoto e asfaltando as ruas. Um incêndio na garagem de bondes de Paddington, em 1962, destruiu boa parte da frota, e o último bonde rodou em abril de 1969, no mesmo mês em que foi inaugurada a atual Victoria Bridge."
+   },
+   "image": "File:Queen St, Brisbane (1967).jpg",
+   "sources": [
+    {
+     "t": "Queen St, Brisbane (1967) — Wikimedia Commons",
+     "u": "https://commons.wikimedia.org/wiki/File:Queen_St,_Brisbane_(1967).jpg"
+    },
+    {
+     "t": "Clem Jones — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Clem_Jones"
+    },
+    {
+     "t": "Trams in Brisbane — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Trams_in_Brisbane"
+    },
+    {
+     "t": "Victoria Bridge, Brisbane — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Victoria_Bridge,_Brisbane"
+    },
+    {
+     "t": "Council history — Brisbane City Council",
+     "u": "https://www.brisbane.qld.gov.au/about-council/council-information-and-rates/council-history"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "1970s: the Australia Day flood",
+    "pt": "Anos 1970: a enchente do Australia Day"
+   },
+   "text": {
+    "en": "This aerial photograph from January 1974 looks north-east along a flooded Mary and Margaret Streets towards the river, Kangaroo Point and the Story Bridge. Over the Australia Day long weekend the river reached 5.45 m at the City Gauge, the biggest Brisbane flood of the twentieth century, and the disaster led directly to Wivenhoe Dam, completed in 1984. The city kept growing all the same: Greater Brisbane passed one million people during the decade.",
+    "pt": "Esta foto aérea de janeiro de 1974 olha para o nordeste, ao longo das ruas Mary e Margaret alagadas, em direção ao rio, a Kangaroo Point e à Story Bridge. No feriadão do Australia Day, o rio chegou a 5,45 m na régua da cidade, a maior enchente de Brisbane no século XX, e o desastre levou diretamente à construção da barragem de Wivenhoe, concluída em 1984. Mesmo assim, a cidade não parou de crescer: a Grande Brisbane passou de um milhão de habitantes durante a década."
+   },
+   "image": "File:Aerial view of Brisbane City during the 1974 flood, January 1974.jpg",
+   "sources": [
+    {
+     "t": "Aerial view of Brisbane City during the 1974 flood, January 1974 — Wikimedia Commons",
+     "u": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Brisbane_City_during_the_1974_flood,_January_1974.jpg"
+    },
+    {
+     "t": "1974 Brisbane flood — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/1974_Brisbane_flood"
+    },
+    {
+     "t": "Brisbane River flood history — Bureau of Meteorology",
+     "u": "https://www.bom.gov.au/qld/flood/brochures/brisbane_lower/brisbane_lower.shtml"
+    },
+    {
+     "t": "Brisbane River catchment historical factsheet — Queensland Reconstruction Authority",
+     "u": "https://www.qra.qld.gov.au/sites/default/files/2018-11/brisbane_river_catchment_historical_factsheet.pdf"
+    },
+    {
+     "t": "Demographics of Brisbane — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Demographics_of_Brisbane"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "1980s: Expo 88 and a city coming of age",
+    "pt": "Anos 1980: a Expo 88 e uma cidade que amadureceu"
+   },
+   "text": {
+    "en": "From the air, the World Expo 88 site runs along the river at South Brisbane: about 40 hectares of old industrial riverfront turned into pavilions and white sails from 30 April to 30 October 1988. The decade had already brought the 1982 Commonwealth Games and the Gateway Bridge in 1986, while the Fitzgerald Inquiry, set up after 1987 reports on police corruption, shook Queensland politics. Expo drew more than 18 million visits by some counts and is credited with changing how Brisbane saw itself.",
+    "pt": "Vista do alto, a área da World Expo 88 se estende ao longo do rio em South Brisbane: cerca de 40 hectares de antiga orla industrial transformados em pavilhões e velas brancas de 30 de abril a 30 de outubro de 1988. A década já tinha trazido os Jogos da Commonwealth de 1982 e a Gateway Bridge, em 1986, enquanto a Comissão Fitzgerald, criada depois de reportagens de 1987 sobre corrupção policial, sacudia a política de Queensland. A Expo recebeu mais de 18 milhões de visitas, segundo algumas contas, e é lembrada como o momento em que Brisbane mudou a forma de se enxergar."
+   },
+   "image": "File:Aerial photograph of the Expo 88 site.jpg",
+   "sources": [
+    {
+     "t": "Aerial photograph of the Expo 88 site — Wikimedia Commons",
+     "u": "https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_the_Expo_88_site.jpg"
+    },
+    {
+     "t": "World Expo 88 — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/World_Expo_88"
+    },
+    {
+     "t": "When the world comes to town: Expo 88 — Queensland State Archives",
+     "u": "https://blogs.archives.qld.gov.au/2021/10/29/when-the-world-comes-to-town-expo-88/"
+    },
+    {
+     "t": "1982 Commonwealth Games — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/1982_Commonwealth_Games"
+    },
+    {
+     "t": "Fitzgerald Inquiry — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Fitzgerald_Inquiry"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "1990s: South Bank becomes the front yard",
+    "pt": "Anos 1990: South Bank vira o quintal da cidade"
+   },
+   "text": {
+    "en": "Photographed from the air in August 1992, the towers of the CBD look across the river at the brand-new South Bank, which had reopened on the old Expo site on 20 June 1992 as parklands, man-made beach included. In November 1996 the first CityCat catamarans took to the water, and the river went back to being a way to get around rather than just something to cross. Greater Brisbane counted about 1.4 million people in 1991.",
+    "pt": "Fotografadas do alto em agosto de 1992, as torres do centro olham, do outro lado do rio, para a novíssima South Bank, reaberta na antiga área da Expo em 20 de junho de 1992 como parque, com direito a praia artificial. Em novembro de 1996, os primeiros catamarãs CityCat entraram na água, e o rio voltou a ser um jeito de circular pela cidade, e não só algo a atravessar. A Grande Brisbane tinha cerca de 1,4 milhão de habitantes em 1991."
+   },
+   "image": "File:Brisbane and the new Southbank, August 1992.jpg",
+   "sources": [
+    {
+     "t": "Brisbane and the new Southbank, August 1992 — Wikimedia Commons",
+     "u": "https://commons.wikimedia.org/wiki/File:Brisbane_and_the_new_Southbank,_August_1992.jpg"
+    },
+    {
+     "t": "South Bank Parklands — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/South_Bank_Parklands"
+    },
+    {
+     "t": "Council history — Brisbane City Council",
+     "u": "https://www.brisbane.qld.gov.au/about-council/council-information-and-rates/council-history"
+    },
+    {
+     "t": "Brisbane River — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Brisbane_River"
+    },
+    {
+     "t": "Demographics of Brisbane — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Demographics_of_Brisbane"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "2000s: busways and cranes",
+    "pt": "Anos 2000: corredores de ônibus e guindastes"
+   },
+   "text": {
+    "en": "Buses queue on the South East Busway in December 2004 while cranes work on new towers behind them. The busway's first stretch opened in September 2000 and the full run to Eight Mile Plains in April 2001, and busways became the spine of the city's bus network. The Gallery of Modern Art opened at South Bank in 2006, and during the decade Greater Brisbane passed two million people.",
+    "pt": "Ônibus fazem fila no South East Busway em dezembro de 2004, enquanto guindastes trabalham em novas torres ao fundo. O primeiro trecho do corredor abriu em setembro de 2000 e o percurso completo até Eight Mile Plains, em abril de 2001, e os busways viraram a espinha dorsal da rede de ônibus da cidade. A Gallery of Modern Art abriu em South Bank em 2006, e ao longo da década a Grande Brisbane passou dos 2 milhões de habitantes."
+   },
+   "image": "File:South-East Busway, Brisbane.jpg",
+   "sources": [
+    {
+     "t": "South-East Busway, Brisbane — Wikimedia Commons",
+     "u": "https://commons.wikimedia.org/wiki/File:South-East_Busway,_Brisbane.jpg"
+    },
+    {
+     "t": "South East Busway — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/South_East_Busway"
+    },
+    {
+     "t": "Busways in Brisbane — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Busways_in_Brisbane"
+    },
+    {
+     "t": "Gallery of Modern Art, Brisbane — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Gallery_of_Modern_Art,_Brisbane"
+    },
+    {
+     "t": "Demographics of Brisbane — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Demographics_of_Brisbane"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "2010s: the Mud Army and the river by night",
+    "pt": "Anos 2010: o Exército da Lama e o rio à noite"
+   },
+   "text": {
+    "en": "A CityCat slides past the lit-up CBD in December 2011, less than a year after the river had spilled into the city. On 13 January 2011 it peaked at 4.46 m at the City Gauge, about 20,000 Brisbane houses were inundated and tens of thousands of volunteers, remembered as the Mud Army, turned out for the clean-up. The rest of the decade went under and over the river, with new tunnels and the Go Between Bridge from 2010, the G20 summit in 2014 and work starting on Cross River Rail in late 2019.",
+    "pt": "Um CityCat desliza diante do centro iluminado em dezembro de 2011, menos de um ano depois de o rio ter invadido a cidade. Em 13 de janeiro de 2011 ele chegou a 4,46 m na régua da cidade, cerca de 20 mil casas de Brisbane foram inundadas e dezenas de milhares de voluntários, lembrados como o Mud Army (o Exército da Lama), apareceram para a limpeza. O resto da década se passou por baixo e por cima do rio, com túneis novos e a Go Between Bridge a partir de 2010, a cúpula do G20 em 2014 e o início das obras do Cross River Rail no fim de 2019."
+   },
+   "image": "File:Brisbane CBD and a CityCat (6570822059).jpg",
+   "sources": [
+    {
+     "t": "Brisbane CBD and a CityCat — Wikimedia Commons",
+     "u": "https://commons.wikimedia.org/wiki/File:Brisbane_CBD_and_a_CityCat_(6570822059).jpg"
+    },
+    {
+     "t": "2010–2011 Queensland floods — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/2010%E2%80%932011_Queensland_floods"
+    },
+    {
+     "t": "Brisbane River catchment historical factsheet — Queensland Reconstruction Authority",
+     "u": "https://www.qra.qld.gov.au/sites/default/files/2018-11/brisbane_river_catchment_historical_factsheet.pdf"
+    },
+    {
+     "t": "TransApex — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/TransApex"
+    },
+    {
+     "t": "History of Brisbane — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/History_of_Brisbane"
+    },
+    {
+     "t": "Cross River Rail — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Cross_River_Rail"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "2020s: an Olympic city in the making",
+    "pt": "Anos 2020: uma cidade olímpica em construção"
+   },
+   "text": {
+    "en": "Seen from Kangaroo Point in December 2024, the skyline now runs a long way along the river, with the new Kangaroo Point Bridge, opened to walkers and cyclists on 15 December 2024, in the frame. On 21 July 2021 the International Olympic Committee chose Brisbane to host the 2032 Olympic and Paralympic Games, and Brisbane Metro began running on the busways in 2025. The decade has had its floods too, in February 2022, and Greater Brisbane counted about 2.5 million people at the 2021 Census.",
+    "pt": "Vista de Kangaroo Point em dezembro de 2024, a silhueta da cidade agora se estende por um bom trecho do rio, com a nova Kangaroo Point Bridge, aberta a pedestres e ciclistas em 15 de dezembro de 2024, no enquadramento. Em 21 de julho de 2021, o Comitê Olímpico Internacional escolheu Brisbane para sediar os Jogos Olímpicos e Paralímpicos de 2032, e o Brisbane Metro começou a rodar nos busways em 2025. A década também teve sua enchente, em fevereiro de 2022, e a Grande Brisbane somava cerca de 2,5 milhões de habitantes no Censo de 2021."
+   },
+   "image": "File:Brisbane CBD seen from Kangaroo Point, 2024, 01.jpg",
+   "sources": [
+    {
+     "t": "Brisbane CBD seen from Kangaroo Point, 2024 — Wikimedia Commons",
+     "u": "https://commons.wikimedia.org/wiki/File:Brisbane_CBD_seen_from_Kangaroo_Point,_2024,_01.jpg"
+    },
+    {
+     "t": "Kangaroo Point Bridge — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Kangaroo_Point_Bridge"
+    },
+    {
+     "t": "2032 Summer Olympics — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/2032_Summer_Olympics"
+    },
+    {
+     "t": "Brisbane River flood history — Bureau of Meteorology",
+     "u": "https://www.bom.gov.au/qld/flood/brochures/brisbane_lower/brisbane_lower.shtml"
+    },
+    {
+     "t": "2032 host election — International Olympic Committee",
+     "u": "https://olympics.com/ioc/becoming-an-olympic-games-host/2032-host-election"
+    },
+    {
+     "t": "Council history — Brisbane City Council",
+     "u": "https://www.brisbane.qld.gov.au/about-council/council-information-and-rates/council-history"
+    },
+    {
+     "t": "Demographics of Brisbane — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Demographics_of_Brisbane"
+    }
+   ]
+  }
+ ],
+ "outro": {
+  "en": "Fancy making your own before-and-after? Plenty of these views still work: stand on Queen Street near George Street, look up at the City Hall clock tower from King George Square, or walk across the Story Bridge, and compare. The older photos here come from the collections of the State Library of Queensland and the Queensland State Archives, both well worth a browse for anyone who likes a good rabbit hole.",
+  "pt": "Que tal montar o seu próprio antes e depois? Muitas dessas vistas ainda funcionam: pare na Queen Street perto da George Street, olhe para a torre do relógio da City Hall a partir da King George Square ou atravesse a Story Bridge a pé, e compare. As fotos antigas deste post vêm dos acervos da State Library of Queensland e dos Queensland State Archives, que valem uma boa garimpada para quem gosta de se perder numa pesquisa."
+ },
+ "cta": {
+  "route": "history",
+  "label": {
+   "en": "Read the full history of Brisbane",
+   "pt": "Leia a história completa de Brisbane"
+  }
+ },
+ "sources": [
+  {
+   "t": "History of Brisbane — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/History_of_Brisbane"
+  },
+  {
+   "t": "Demographics of Brisbane — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Demographics_of_Brisbane"
+  },
+  {
+   "t": "Council history — Brisbane City Council",
+   "u": "https://www.brisbane.qld.gov.au/about-council/council-information-and-rates/council-history"
+  },
+  {
+   "t": "Discover — State Library of Queensland",
+   "u": "https://www.slq.qld.gov.au/discover"
+  },
+  {
+   "t": "Queensland State Archives",
+   "u": "https://www.archives.qld.gov.au/"
+  }
+ ]
+}

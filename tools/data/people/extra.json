@@ -1,0 +1,832 @@
+{
+ "group": "extra",
+ "checked": "2026-11-30",
+ "people": [
+  {
+   "name": "Wayne Goss",
+   "slug": "wayne-goss",
+   "cat": "politics",
+   "born": 1951,
+   "died": 2014,
+   "role": {
+    "en": "Premier of Queensland, 1989–1996",
+    "pt": "Premier de Queensland, 1989–1996"
+   },
+   "desc": {
+    "en": "A Labor member for Salisbury from 1983 and for Logan from 1986, he led Labor to government in December 1989, its first state win in 32 years, and was Premier until February 1996. His government rewrote the electoral laws and introduced freedom of information.",
+    "pt": "Deputado trabalhista por Salisbury a partir de 1983 e por Logan a partir de 1986, levou o Partido Trabalhista ao governo em dezembro de 1989, sua primeira vitória estadual em 32 anos, e foi premier até fevereiro de 1996. Seu governo reescreveu as leis eleitorais e criou a lei de acesso à informação."
+   },
+   "tie": {
+    "en": "Grew up in Inala, where he went to Inala State High School; later represented Logan",
+    "pt": "Cresceu em Inala, onde estudou na Inala State High School; depois representou Logan no parlamento"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Wayne_Goss"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Wayne Goss — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Wayne_Goss"
+    },
+    {
+     "t": "Motion of Condolence: Goss, Mr WK — Queensland Parliament",
+     "u": "https://documents.parliament.qld.gov.au/speeches/spk2014/Annastacia_Palaszczuk-Inala-20141125-251706803748.pdf"
+    },
+    {
+     "t": "Wayne Goss, a modernising leader who left Queensland a better place — The Conversation",
+     "u": "https://theconversation.com/wayne-goss-a-modernising-leader-who-left-queensland-a-better-place-34018"
+    },
+    {
+     "t": "Former Queensland premier Wayne Goss dead aged 63 — SBS News",
+     "u": "https://www.sbs.com.au/news/article/former-queensland-premier-wayne-goss-dead-aged-63/k1avp19po"
+    }
+   ]
+  },
+  {
+   "name": "Hugh Possingham",
+   "slug": "hugh-possingham",
+   "cat": "science",
+   "role": {
+    "en": "Conservation scientist, Queensland Chief Scientist 2020–2022",
+    "pt": "Cientista da conservação, cientista-chefe de Queensland 2020–2022"
+   },
+   "desc": {
+    "en": "He applies mathematics and decision science to conservation and led the development of Marxan, software used to plan protected areas, including the expansion of the Great Barrier Reef Marine Park. He was Queensland Chief Scientist from 2020 to 2022 and became a Fellow of the Royal Society in 2025.",
+    "pt": "Aplica matemática e ciência da decisão à conservação e liderou o desenvolvimento do Marxan, software usado para planejar áreas protegidas, inclusive a ampliação do Parque Marinho da Grande Barreira de Coral. Foi cientista-chefe de Queensland de 2020 a 2022 e entrou para a Royal Society em 2025."
+   },
+   "tie": {
+    "en": "Long based at the University of Queensland in Brisbane, where he is a research professor",
+    "pt": "Trabalha há muitos anos na University of Queensland, em Brisbane, onde é professor pesquisador"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Hugh_Possingham"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Hugh Possingham — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Hugh_Possingham"
+    },
+    {
+     "t": "Professor Hugh Possingham FRS — The Royal Society",
+     "u": "https://royalsociety.org/people/hugh-possingham-37454"
+    },
+    {
+     "t": "Chief Scientist leaves a lasting impression — Queensland Government Ministerial Media Statements",
+     "u": "https://statements.qld.gov.au/statements/96061"
+    }
+   ]
+  },
+  {
+   "name": "Leontine Cooper",
+   "slug": "leontine-cooper",
+   "cat": "community",
+   "born": 1837,
+   "died": 1903,
+   "role": {
+    "en": "Suffragist, writer and teacher",
+    "pt": "Sufragista, escritora e professora"
+   },
+   "desc": {
+    "en": "A leading voice for women's votes in 1890s Queensland, she headed a suffrage league that wanted the campaign kept apart from party politics and edited The Star, the colony's only women's suffrage newspaper. She died in 1903, before Queensland women won the state vote.",
+    "pt": "Uma das principais vozes pelo voto feminino em Queensland nos anos 1890, presidiu uma liga sufragista que queria a campanha longe da política partidária e editou The Star, o único jornal sufragista feminino da colônia. Morreu em 1903, antes de as mulheres de Queensland conquistarem o voto estadual."
+   },
+   "tie": {
+    "en": "Arrived in Brisbane in 1871, taught French at Brisbane Girls Grammar School and is buried at Toowong Cemetery",
+    "pt": "Chegou a Brisbane em 1871, ensinou francês na Brisbane Girls Grammar School e está sepultada no Toowong Cemetery"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Leontine_Cooper"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Leontine Cooper — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Leontine_Cooper"
+    },
+    {
+     "t": "Cooper, Leontine Mary Jane — The Australian Women's Register",
+     "u": "https://www.womenaustralia.info/biogs/PR00290b.htm"
+    },
+    {
+     "t": "Leontine Mary Jane Cooper — Friends of Toowong Cemetery",
+     "u": "https://fotc.au/research/leontine-cooper"
+    }
+   ]
+  },
+  {
+   "name": "Megan Washington",
+   "slug": "megan-washington",
+   "cat": "music",
+   "born": 1986,
+   "role": {
+    "en": "Singer-songwriter",
+    "pt": "Cantora e compositora"
+   },
+   "desc": {
+    "en": "Her debut album I Believe You Liar (2010) won her the ARIA Awards for Best Female Artist and Breakthrough Artist. She followed it with There There (2014) and Batflowers (2020).",
+    "pt": "Seu álbum de estreia, I Believe You Liar (2010), lhe rendeu os prêmios ARIA de melhor artista feminina e de artista revelação. Depois vieram There There (2014) e Batflowers (2020)."
+   },
+   "tie": {
+    "en": "Born in Port Moresby; moved to Brisbane with her family as a child in 1996 and grew up there",
+    "pt": "Nasceu em Port Moresby; mudou-se com a família para Brisbane em 1996, ainda criança, e cresceu lá"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Megan_Washington"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Megan Washington — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Megan_Washington"
+    },
+    {
+     "t": "Angus and Julia Stone win big at ARIAs — SBS News",
+     "u": "https://www.sbs.com.au/news/article/angus-and-julia-stone-win-big-at-arias/wjshbokd6"
+    },
+    {
+     "t": "Meg Washington — Apple Music",
+     "u": "https://music.apple.com/au/artist/11540"
+    }
+   ]
+  },
+  {
+   "name": "Ed Kuepper",
+   "slug": "ed-kuepper",
+   "cat": "music",
+   "role": {
+    "en": "Guitarist and songwriter, co-founder of The Saints",
+    "pt": "Guitarrista e compositor, cofundador dos Saints"
+   },
+   "desc": {
+    "en": "He co-founded The Saints in Brisbane in 1973 and played on their early records, then left in 1978 and formed Laughing Clowns before a long solo career. In 2012 he received the Grant McLennan Lifetime Achievement Award at the Queensland Music Awards.",
+    "pt": "Cofundou os Saints em Brisbane em 1973 e tocou nos primeiros discos da banda; saiu em 1978, formou os Laughing Clowns e seguiu numa longa carreira solo. Em 2012 recebeu o prêmio Grant McLennan pelo conjunto da obra no Queensland Music Awards."
+   },
+   "tie": {
+    "en": "Born in Germany; his family settled in Brisbane in the 1960s, and he started The Saints there",
+    "pt": "Nasceu na Alemanha; a família se fixou em Brisbane nos anos 1960, e foi lá que ele criou os Saints"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Ed_Kuepper"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Ed Kuepper — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Ed_Kuepper"
+    },
+    {
+     "t": "Deep Reads: The Saints – Pioneers of Punk — Museum of Brisbane",
+     "u": "https://www.museumofbrisbane.com.au/?p=42441"
+    },
+    {
+     "t": "Queensland Music Awards 2012: The Winners — Scenestr",
+     "u": "https://scenestr.com.au/music/queensland-music-awards-the-winners"
+    }
+   ]
+  },
+  {
+   "name": "Jessica Origliasso",
+   "slug": "jessica-origliasso",
+   "cat": "music",
+   "born": 1984,
+   "role": {
+    "en": "Singer-songwriter, one half of The Veronicas",
+    "pt": "Cantora e compositora, metade do The Veronicas"
+   },
+   "desc": {
+    "en": "With her sister Lisa she formed the pop duo The Veronicas in 2004. The duo has had three ARIA No. 1 singles: \"Hook Me Up\" (2007), \"You Ruin Me\" (2014), which spent three weeks at the top, and \"In My Blood\" (2016).",
+    "pt": "Com a irmã Lisa formou a dupla pop The Veronicas em 2004. A dupla teve três singles em primeiro lugar na parada ARIA: \"Hook Me Up\" (2007), \"You Ruin Me\" (2014), que ficou três semanas no topo, e \"In My Blood\" (2016)."
+   },
+   "tie": {
+    "en": "Grew up in Albany Creek, in the City of Moreton Bay",
+    "pt": "Cresceu em Albany Creek, na City of Moreton Bay"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Jessica_Origliasso"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Jessica Origliasso — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Jessica_Origliasso"
+    },
+    {
+     "t": "Who's Who in 2022, Music & Arts: The Veronicas — Moreton Daily",
+     "u": "https://moretondaily.com.au/news/whos-who-in-2022-music-and-art-the-veronicas/amp"
+    },
+    {
+     "t": "The Veronicas stay at #1 for second week — ARIA",
+     "u": "https://aria.com.au/charts/news/the-veronicas-stay-at-1-for-second-week"
+    },
+    {
+     "t": "The Veronicas Become Second Brisbane Act of '14 To Have a No 1 Hit — Noise11",
+     "u": "https://www.noise11.com/news/the-veronicas-become-second-brisbane-act-of-14-top-aria-singles-20140927"
+    }
+   ]
+  },
+  {
+   "name": "Lisa Origliasso",
+   "slug": "lisa-origliasso",
+   "cat": "music",
+   "born": 1984,
+   "role": {
+    "en": "Singer-songwriter, one half of The Veronicas",
+    "pt": "Cantora e compositora, metade do The Veronicas"
+   },
+   "desc": {
+    "en": "With her sister Jessica she formed the pop duo The Veronicas in 2004. \"Hook Me Up\" (2007) was the duo's first Australian No. 1, and \"You Ruin Me\" (2014) went straight in at No. 1 on the ARIA singles chart.",
+    "pt": "Com a irmã Jessica formou a dupla pop The Veronicas em 2004. \"Hook Me Up\" (2007) foi o primeiro número um da dupla na Austrália, e \"You Ruin Me\" (2014) estreou direto no primeiro lugar da parada de singles ARIA."
+   },
+   "tie": {
+    "en": "Grew up in Albany Creek, in the City of Moreton Bay, and went to school at Ferny Grove and Wavell Heights",
+    "pt": "Cresceu em Albany Creek, na City of Moreton Bay, e estudou em Ferny Grove e Wavell Heights"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Lisa_Origliasso"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Lisa Origliasso — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Lisa_Origliasso"
+    },
+    {
+     "t": "Who's Who in 2022, Music & Arts: The Veronicas — Moreton Daily",
+     "u": "https://moretondaily.com.au/news/whos-who-in-2022-music-and-art-the-veronicas/amp"
+    },
+    {
+     "t": "The Veronicas stay at #1 for second week — ARIA",
+     "u": "https://aria.com.au/charts/news/the-veronicas-stay-at-1-for-second-week"
+    },
+    {
+     "t": "The Veronicas Become Second Brisbane Act of '14 To Have a No 1 Hit — Noise11",
+     "u": "https://www.noise11.com/news/the-veronicas-become-second-brisbane-act-of-14-top-aria-singles-20140927"
+    }
+   ]
+  },
+  {
+   "name": "David McCormack",
+   "slug": "david-mccormack",
+   "cat": "screen",
+   "role": {
+    "en": "Musician and voice of Bandit in Bluey",
+    "pt": "Músico e voz de Bandit em Bluey"
+   },
+   "desc": {
+    "en": "He fronts the Brisbane rock band Custard, formed in 1989, and since 2018 has voiced Bandit Heeler, Bluey's dad, in the ABC Kids animated series Bluey.",
+    "pt": "É o vocalista da banda de rock Custard, de Brisbane, formada em 1989, e desde 2018 dá voz a Bandit Heeler, o pai de Bluey, na série animada Bluey, do ABC Kids."
+   },
+   "tie": {
+    "en": "Born in Brisbane and grew up in Kenmore, in the city's west",
+    "pt": "Nasceu em Brisbane e cresceu em Kenmore, na zona oeste da cidade"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/David_McCormack"
+    }
+   ],
+   "sources": [
+    {
+     "t": "David McCormack — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/David_McCormack"
+    },
+    {
+     "t": "Custard: Still Full of Surprises — Rolling Stone Australia",
+     "u": "https://au.rollingstone.com/?p=11553"
+    },
+    {
+     "t": "Bandit Heeler — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Bandit_Heeler"
+    }
+   ]
+  },
+  {
+   "name": "Lucy Fry",
+   "slug": "lucy-fry",
+   "cat": "screen",
+   "born": 1992,
+   "role": {
+    "en": "Actor",
+    "pt": "Atriz"
+   },
+   "desc": {
+    "en": "After starting on the Australian series Lightning Point, she played Lissa Dragomir in the film Vampire Academy (2014) and Marina Oswald in the miniseries 11.22.63 (2016).",
+    "pt": "Depois de estrear na série australiana Lightning Point, interpretou Lissa Dragomir no filme Vampire Academy (2014) e Marina Oswald na minissérie 11.22.63 (2016)."
+   },
+   "tie": {
+    "en": "Born in Brisbane; went to Brisbane Girls Grammar School",
+    "pt": "Nasceu em Brisbane; estudou na Brisbane Girls Grammar School"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Lucy_Fry"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Lucy Fry — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Lucy_Fry"
+    },
+    {
+     "t": "Aussie Vampire Academy star talks fame — SBS News",
+     "u": "https://www.sbs.com.au/news/article/aussie-vampire-academy-star-talks-fame/l3rt5h5au"
+    },
+    {
+     "t": "Hulu's 11/22/63 casts Lee Harvey Oswald and six other roles — TVLine",
+     "u": "https://www.tvline.com/casting-news/hulu-112263-cast-lee-harvey-oswald-602956/"
+    }
+   ]
+  },
+  {
+   "name": "Alyssa Sutherland",
+   "slug": "alyssa-sutherland",
+   "cat": "screen",
+   "born": 1982,
+   "role": {
+    "en": "Actor and former model",
+    "pt": "Atriz e ex-modelo"
+   },
+   "desc": {
+    "en": "She began modelling at 15 after winning a teen magazine's model search, working for fashion houses in New York before turning to acting. She played Queen Aslaug in Vikings (2013–2016) and Ellie in the horror film Evil Dead Rise (2023).",
+    "pt": "Começou a carreira de modelo aos 15 anos, depois de vencer um concurso de uma revista adolescente, e trabalhou para grifes em Nova York antes de virar atriz. Interpretou a rainha Aslaug em Vikings (2013–2016) e Ellie no filme de terror Evil Dead Rise (2023)."
+   },
+   "tie": {
+    "en": "Born and raised in Brisbane",
+    "pt": "Nasceu e cresceu em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Alyssa_Sutherland"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Alyssa Sutherland — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Alyssa_Sutherland"
+    },
+    {
+     "t": "Queen Aslaug, Vikings cast — HISTORY",
+     "u": "https://www.history.com/shows/vikings/cast/queen-aslaug"
+    },
+    {
+     "t": "Meet Alyssa Sutherland, the 'Evil Dead Rise' actress — USA Today (via Yahoo News)",
+     "u": "https://ca.news.yahoo.com/meet-alyssa-sutherland-evil-dead-134508942.html"
+    }
+   ]
+  },
+  {
+   "name": "David Page",
+   "slug": "david-page",
+   "cat": "screen",
+   "died": 2016,
+   "role": {
+    "en": "Composer and performer, Bangarra Dance Theatre",
+    "pt": "Compositor e intérprete do Bangarra Dance Theatre"
+   },
+   "desc": {
+    "en": "A Nunukul and Munaldjali (Yugambeh) man, he joined Bangarra Dance Theatre as resident composer in 1991, later became its music director and scored 27 of its works. He won Helpmann Awards for the scores of Mathinna and Belong and contributed music to the Sydney 2000 Olympics opening ceremony.",
+    "pt": "Homem Nunukul e Munaldjali (Yugambeh), entrou no Bangarra Dance Theatre como compositor residente em 1991, depois virou diretor musical e compôs trilhas para 27 obras da companhia. Ganhou prêmios Helpmann pelas trilhas de Mathinna e Belong e contribuiu com música para a abertura da Olimpíada de Sydney 2000."
+   },
+   "tie": {
+    "en": "Grew up in Mount Gravatt, Brisbane, his home town",
+    "pt": "Cresceu em Mount Gravatt, em Brisbane, sua cidade natal"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/David_Page_(musician)"
+    }
+   ],
+   "sources": [
+    {
+     "t": "David Page (musician) — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/David_Page_(musician)"
+    },
+    {
+     "t": "Celebrating the life of Roy David Page — Australian Stage",
+     "u": "https://www.australianstage.com.au/201605037777/news/industry-news/celebrating-the-life-of-roy-david-page.html"
+    },
+    {
+     "t": "Composer David Page dies at 55 — Australian Music Centre",
+     "u": "https://www.australianmusiccentre.com.au/article/composer-david-page-dies-at-55"
+    },
+    {
+     "t": "David Page — Bangarra Knowledge Ground",
+     "u": "https://bangarra-knowledgeground.com.au/people/david-page"
+    }
+   ]
+  },
+  {
+   "name": "Richard Bell",
+   "slug": "richard-bell",
+   "cat": "letters",
+   "born": 1953,
+   "role": {
+    "en": "Kamilaroi artist and activist",
+    "pt": "Artista e ativista kamilaroi"
+   },
+   "desc": {
+    "en": "His paintings, text works and installations deal with race and Aboriginal politics. His Embassy, a working replica of the 1972 Aboriginal Tent Embassy, has toured the world and was shown at Tate Modern in London in 2023.",
+    "pt": "Suas pinturas, obras com texto e instalações tratam de raça e política aborígene. Sua Embassy, uma réplica em funcionamento da Tenda-Embaixada Aborígene de 1972, rodou o mundo e foi exibida na Tate Modern, em Londres, em 2023."
+   },
+   "tie": {
+    "en": "Based in Brisbane; a founding member of the Brisbane Aboriginal artist collective proppaNOW, set up in 2003",
+    "pt": "Vive em Brisbane; é membro fundador do proppaNOW, coletivo de artistas aborígenes de Brisbane criado em 2003"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Richard_Bell_(artist)"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Richard Bell (artist) — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Richard_Bell_(artist)"
+    },
+    {
+     "t": "Richard Bell — Biennale of Sydney",
+     "u": "https://www.biennaleofsydney.art/participants/richard-bell-2/"
+    },
+    {
+     "t": "Richard Bell's Embassy comes to Tate Modern — Tate",
+     "u": "https://www.tate.org.uk/press/press-releases/richard-bells-embassy-comes-to-tate-modern"
+    },
+    {
+     "t": "OCCURRENT AFFAIR: proppaNOW — UQ Art Museum",
+     "u": "https://art-museum.uq.edu.au/node/1390"
+    }
+   ]
+  },
+  {
+   "name": "Vernon Ah Kee",
+   "slug": "vernon-ah-kee",
+   "cat": "letters",
+   "born": 1967,
+   "role": {
+    "en": "Artist",
+    "pt": "Artista"
+   },
+   "desc": {
+    "en": "Of Kuku Yalanji, Waanyi, Yidinji and Gugu Yimithirr descent, he works in drawing, text and video on race and Aboriginal identity. He represented Australia at the 2009 Venice Biennale and is a founding member of the collective proppaNOW.",
+    "pt": "De ascendência Kuku Yalanji, Waanyi, Yidinji e Gugu Yimithirr, trabalha com desenho, texto e vídeo sobre raça e identidade aborígene. Representou a Austrália na Bienal de Veneza de 2009 e é membro fundador do coletivo proppaNOW."
+   },
+   "tie": {
+    "en": "Born in Innisfail; lives and works in Brisbane",
+    "pt": "Nasceu em Innisfail; vive e trabalha em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Vernon_Ah_Kee"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Vernon Ah Kee — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Vernon_Ah_Kee"
+    },
+    {
+     "t": "Vernon Ah Kee — Aboriginal Art Directory",
+     "u": "https://aboriginalartdirectory.com/vernon-ah-kee"
+    },
+    {
+     "t": "OCCURRENT AFFAIR: proppaNOW — UQ Art Museum",
+     "u": "https://art-museum.uq.edu.au/node/1390"
+    }
+   ]
+  },
+  {
+   "name": "Peter Porter",
+   "slug": "peter-porter",
+   "cat": "letters",
+   "born": 1929,
+   "died": 2010,
+   "role": {
+    "en": "Poet",
+    "pt": "Poeta"
+   },
+   "desc": {
+    "en": "He settled in London in 1951 and published poetry for six decades, from Once Bitten, Twice Bitten (1961) to Better Than God (2009). His honours include the Whitbread Poetry Award (1988) and the Queen's Gold Medal for Poetry (2002).",
+    "pt": "Fixou-se em Londres em 1951 e publicou poesia por seis décadas, de Once Bitten, Twice Bitten (1961) a Better Than God (2009). Entre suas honrarias estão o Whitbread Poetry Award (1988) e a Medalha de Ouro da Rainha para a Poesia (2002)."
+   },
+   "tie": {
+    "en": "Born in Brisbane; went to the Church of England Grammar School and worked as a journalist there before leaving",
+    "pt": "Nasceu em Brisbane; estudou na Church of England Grammar School e trabalhou como jornalista na cidade antes de partir"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Peter_Porter_(poet)"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Peter Porter (poet) — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Peter_Porter_(poet)"
+    },
+    {
+     "t": "Peter Porter obituary — The Guardian",
+     "u": "https://www.theguardian.com/books/2010/apr/23/peter-porter-obituary"
+    },
+    {
+     "t": "Peter Porter — Britannica",
+     "u": "https://www.britannica.com/biography/Peter-Porter"
+    }
+   ]
+  },
+  {
+   "name": "Samuel Wagan Watson",
+   "slug": "samuel-wagan-watson",
+   "cat": "letters",
+   "born": 1972,
+   "role": {
+    "en": "Poet",
+    "pt": "Poeta"
+   },
+   "desc": {
+    "en": "Of Munanjali and Birri Gubba descent, he won the 2005 NSW Premier's Book of the Year and the Kenneth Slessor Prize for Smoke Encrypted Whispers, and received the Patrick White Literary Award in 2018.",
+    "pt": "De ascendência Munanjali e Birri Gubba, ganhou o Book of the Year dos NSW Premier's Literary Awards de 2005 e o Kenneth Slessor Prize por Smoke Encrypted Whispers, e recebeu o Patrick White Literary Award em 2018."
+   },
+   "tie": {
+    "en": "Born in Brisbane; writes from the city's south side",
+    "pt": "Nasceu em Brisbane; escreve a partir da zona sul da cidade"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Samuel_Wagan_Watson"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Samuel Wagan Watson — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Samuel_Wagan_Watson"
+    },
+    {
+     "t": "Samuel Wagan Watson — University of Queensland Press",
+     "u": "https://www.uqp.com.au/authors/samuel-wagan-watson"
+    },
+    {
+     "t": "Samuel Wagan Watson — Reading Australia",
+     "u": "https://readingaustralia.com.au/authors/samuel-wagan-watson/"
+    }
+   ]
+  },
+  {
+   "name": "Vida Lahey",
+   "slug": "vida-lahey",
+   "cat": "letters",
+   "born": 1882,
+   "died": 1968,
+   "role": {
+    "en": "Painter and arts advocate",
+    "pt": "Pintora e defensora das artes"
+   },
+   "desc": {
+    "en": "Her painting Monday Morning (1912), now at the Queensland Art Gallery, launched her career. In 1929 she and Daphne Mayo founded the Queensland Art Fund, which bought works for the gallery, and she later set up the Queensland Art Library and the gallery's art classes for children.",
+    "pt": "Sua pintura Monday Morning (1912), hoje na Queensland Art Gallery, lançou sua carreira. Em 1929 ela e Daphne Mayo criaram o Queensland Art Fund, que comprava obras para a galeria, e depois ela montou a Queensland Art Library e as aulas de arte para crianças da galeria."
+   },
+   "tie": {
+    "en": "Lived in Brisbane for most of her life; painted Monday Morning at the family home in Indooroopilly and died in St Lucia",
+    "pt": "Viveu em Brisbane quase a vida toda; pintou Monday Morning na casa da família em Indooroopilly e morreu em St Lucia"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Vida_Lahey"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Vida Lahey — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Vida_Lahey"
+    },
+    {
+     "t": "Vida Lahey — Queensland's art advocate — QAGOMA",
+     "u": "https://www.qagoma.qld.gov.au/stories/vida-lahey-queensland-art-advocate"
+    },
+    {
+     "t": "Essay: Lahey, Vida; Monday morning — QAGOMA Collection",
+     "u": "https://collection.qagoma.qld.gov.au/stories/476"
+    }
+   ]
+  },
+  {
+   "name": "Michaela Stark",
+   "slug": "michaela-stark",
+   "cat": "fashion",
+   "born": 1994,
+   "role": {
+    "en": "Lingerie designer and artist",
+    "pt": "Designer de lingerie e artista"
+   },
+   "desc": {
+    "en": "She makes couture lingerie and corsetry, created looks for Beyoncé's \"Apeshit\" video (2018) and the visual album Black Is King (2020), and in 2025 Brisbane's Institute of Modern Art showed her work in the exhibition Confronting Femininity.",
+    "pt": "Faz lingerie e corsetaria de alta-costura, criou figurinos para o clipe \"Apeshit\" (2018) e o álbum visual Black Is King (2020), de Beyoncé, e em 2025 o Institute of Modern Art de Brisbane mostrou seu trabalho na exposição Confronting Femininity."
+   },
+   "tie": {
+    "en": "Born in Brisbane, where she studied fashion before moving to London",
+    "pt": "Nasceu em Brisbane, onde estudou moda antes de se mudar para Londres"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Michaela_Stark"
+    },
+    {
+     "t": "Instagram",
+     "u": "https://www.instagram.com/michaelastark"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Michaela Stark — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Michaela_Stark"
+    },
+    {
+     "t": "Confronting Femininity — Institute of Modern Art",
+     "u": "https://www.ima.org.au/exhibitions/confronting-femininity/"
+    },
+    {
+     "t": "Michaela Stark's lingerie accentuates body parts we're conditioned to hide — Dazed",
+     "u": "https://www.dazeddigital.com/fashion/article/49972/1/michaela-stark-lingerie-designer-plus-size-body-image-beyonce-collaborator"
+    }
+   ]
+  },
+  {
+   "name": "Cameron Smith",
+   "slug": "cameron-smith-golfer",
+   "cat": "sport",
+   "born": 1993,
+   "role": {
+    "en": "Golfer, 2022 Open champion",
+    "pt": "Golfista, campeão do Open de 2022"
+   },
+   "desc": {
+    "en": "In 2022 he won the Players Championship and then the 150th Open at St Andrews, his first major, finishing 20 under par and one shot clear of the field.",
+    "pt": "Em 2022 venceu o Players Championship e depois o 150º Open, em St Andrews, seu primeiro major, terminando com 20 abaixo do par e uma tacada à frente do segundo colocado."
+   },
+   "tie": {
+    "en": "Born in Brisbane; grew up in Bray Park and learned the game at Wantima Country Club in Brendale",
+    "pt": "Nasceu em Brisbane; cresceu em Bray Park e aprendeu a jogar no Wantima Country Club, em Brendale"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Cameron_Smith_(golfer)"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Cameron Smith (golfer) — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Cameron_Smith_(golfer)"
+    },
+    {
+     "t": "Cameron Smith — PGA Tour",
+     "u": "https://www.pgatour.com/player/35891/cameron-smith/bio"
+    },
+    {
+     "t": "Cameron Smith wins The 150th Open — The Open",
+     "u": "https://www.theopen.com/latest/cameron-smith-wins-150th-open"
+    },
+    {
+     "t": "How world reacted to Cam Smith's stunning victory — Moreton Daily",
+     "u": "https://www.moretondaily.com.au/news/how-world-reacted-to-cam-smiths-stunning-victory"
+    }
+   ]
+  },
+  {
+   "name": "Claire Holt",
+   "slug": "claire-holt",
+   "cat": "screen",
+   "born": 1988,
+   "role": {
+    "en": "Actor",
+    "pt": "Atriz"
+   },
+   "desc": {
+    "en": "She made her screen debut as Emma Gilbert in the Australian series H2O: Just Add Water (2006) and went on to play Rebekah Mikaelson in The Vampire Diaries and its spin-off The Originals.",
+    "pt": "Estreou na TV como Emma Gilbert na série australiana H2O: Just Add Water (2006) e depois interpretou Rebekah Mikaelson em The Vampire Diaries e no derivado The Originals."
+   },
+   "tie": {
+    "en": "Born in Brisbane, where she went to Stuartholme School in Toowong",
+    "pt": "Nasceu em Brisbane, onde estudou na Stuartholme School, em Toowong"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Claire_Holt"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Claire Holt — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Claire_Holt"
+    },
+    {
+     "t": "Claire Holt biography — TV Guide",
+     "u": "https://www.tvguide.com/celebrities/claire-holt/bio/3000109014"
+    },
+    {
+     "t": "Claire Holt — Rotten Tomatoes",
+     "u": "https://www.rottentomatoes.com/celebrity/claire_holt"
+    }
+   ]
+  },
+  {
+   "name": "Miranda Kerr",
+   "slug": "miranda-kerr",
+   "cat": "fashion",
+   "born": 1983,
+   "role": {
+    "en": "Model and skincare entrepreneur",
+    "pt": "Modelo e empresária de cosméticos"
+   },
+   "desc": {
+    "en": "She won the Dolly/Impulse model competition in 1997, became the first Australian Victoria's Secret Angel in 2007 and launched the organic skincare brand KORA Organics in 2009.",
+    "pt": "Venceu o concurso de modelos Dolly/Impulse em 1997, tornou-se a primeira australiana \"Angel\" da Victoria's Secret em 2007 e lançou a marca de cosméticos orgânicos KORA Organics em 2009."
+   },
+   "tie": {
+    "en": "Raised in Gunnedah, NSW; moved to Brisbane with her family as a teenager and finished school at All Hallows' in 2000",
+    "pt": "Cresceu em Gunnedah, NSW; mudou-se com a família para Brisbane na adolescência e concluiu a escola no All Hallows' em 2000"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Miranda_Kerr"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Miranda Kerr — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Miranda_Kerr"
+    },
+    {
+     "t": "Miranda Kerr biography — HELLO! Magazine",
+     "u": "https://www.hellomagazine.com/profiles/miranda-kerr/"
+    },
+    {
+     "t": "All Hallows' School — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/All_Hallows%27_School"
+    }
+   ]
+  },
+  {
+   "name": "Alex Hirschi",
+   "slug": "alex-hirschi",
+   "cat": "media",
+   "role": {
+    "en": "Car content creator (Supercar Blondie)",
+    "pt": "Criadora de conteúdo sobre carros (Supercar Blondie)"
+   },
+   "desc": {
+    "en": "A former presenter on Dubai Eye radio, she began posting car videos as Supercar Blondie and turned the name into a social media channel about supercars and car technology followed by millions.",
+    "pt": "Ex-apresentadora da rádio Dubai Eye, começou a publicar vídeos de carros como Supercar Blondie e transformou o nome num canal de redes sociais sobre supercarros e tecnologia automotiva, seguido por milhões."
+   },
+   "tie": {
+    "en": "Born in Brisbane; lived there before moving to Dubai",
+    "pt": "Nasceu em Brisbane; morava lá antes de se mudar para Dubai"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Alex_Hirschi"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Alex Hirschi — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Alex_Hirschi"
+    },
+    {
+     "t": "UAE Famous: In talks with Supercar Blondie, Alex Hirschi — What's On Dubai",
+     "u": "https://whatson.ae/2022/09/uae-famous-in-talks-with-supercar-blondie-alex-hirschi/"
+    },
+    {
+     "t": "Supercar Blondie: the social media mega star leaving online trolls in the rear-view mirror — The National",
+     "u": "https://www.thenationalnews.com/uae/transport/supercar-blondie-the-social-media-mega-star-leaving-online-trolls-in-the-rear-view-mirror-1.965008"
+    }
+   ]
+  }
+ ]
+}

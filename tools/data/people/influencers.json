@@ -1,0 +1,277 @@
+{
+ "group": "influencers",
+ "checked": "2026-11-30",
+ "people": [
+  {
+   "name": "Macfarlane Bros (Lachlan and Austin Macfarlane)",
+   "slug": "macfarlane-bros",
+   "cat": "media",
+   "role": {
+    "en": "VFX filmmakers and online creators",
+    "pt": "Cineastas de efeitos visuais e criadores digitais"
+   },
+   "desc": {
+    "en": "The brothers make seconds-long, effects-heavy comedy and sci-fi videos they call mini blockbusters; they won the 2023 Cannes Young Lions film category for Australia and a 2026 Webby Award for Best Editing.",
+    "pt": "Os irmãos fazem vídeos de poucos segundos, de humor e ficção científica, cheios de efeitos visuais, que chamam de mini blockbusters; venceram pela Austrália a categoria de filme do Cannes Young Lions em 2023 e levaram um Webby de melhor edição em 2026."
+   },
+   "tie": {
+    "en": "Based in Brisbane, where they make their videos",
+    "pt": "Moram em Brisbane, onde produzem seus vídeos"
+   },
+   "links": [
+    {
+     "t": "Official site",
+     "u": "https://www.macfarlanemedia.com/"
+    },
+    {
+     "t": "Instagram",
+     "u": "https://www.instagram.com/macfarlanebros"
+    }
+   ],
+   "sources": [
+    {
+     "t": "The Future of Aussie YouTubers — ABC Behind the News",
+     "u": "https://www.abc.net.au/btn/high/the-future-of-aussie-youtubers/105614328"
+    },
+    {
+     "t": "Spotlight: Brisbane online creatives the Macfarlane Bros — Screen Queensland",
+     "u": "https://screenqueensland.com.au/sq-news/spotlight-the-macfarlane-bros/"
+    },
+    {
+     "t": "Macfarlane Bros, Best Editing, 2026 — The Webby Awards",
+     "u": "https://winners.webbyawards.com/2026/creators/creator-excellence/best-editing/363525/macfarlane-bros"
+    },
+    {
+     "t": "TikTok Stars The Macfarlane Brothers On Authenticity, Community & Creativity — B&T",
+     "u": "https://www.bandt.com.au/youve-got-to-remember-that-youre-working-with-humans-tiktok-stars-macfarlane-brothers-on-authenticity-community-creativity/"
+    },
+    {
+     "t": "Macfarlane Brothers — Haven't You Done Well Productions",
+     "u": "https://haventyoudonewell.com/directors/macfarlane-brothers"
+    }
+   ]
+  },
+  {
+   "name": "Tom Thum",
+   "slug": "tom-thum",
+   "cat": "music",
+   "born": 1985,
+   "role": {
+    "en": "Beatboxer",
+    "pt": "Beatboxer"
+   },
+   "desc": {
+    "en": "He won the team battle at the 2005 World Beatbox Championships with Joel Turner, gave one of the most-watched TEDx talks (Sydney, 2013), and has premiered new works as soloist with the Queensland Symphony Orchestra.",
+    "pt": "Venceu a disputa por equipes do Campeonato Mundial de Beatbox de 2005 com Joel Turner, fez uma das palestras TEDx mais vistas (Sydney, 2013) e estreou obras novas como solista com a Queensland Symphony Orchestra."
+   },
+   "tie": {
+    "en": "Born in Brisbane; now lives in Ipswich",
+    "pt": "Nasceu em Brisbane; hoje mora em Ipswich"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Tom_Thum"
+    },
+    {
+     "t": "Instagram",
+     "u": "https://www.instagram.com/tomthummer"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Tom Thum — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Tom_Thum"
+    },
+    {
+     "t": "Beatboxer Tom Thum joins with Queensland Symphony Orchestra for world premiere — ABC News",
+     "u": "https://www.abc.net.au/news/2016-04-29/beatboxer-tom-thum-and-queensland-orchestra-create-fresh-sound/7370046"
+    },
+    {
+     "t": "Tom Thum — triple j Unearthed",
+     "u": "https://www.abc.net.au/triplejunearthed/artist/tom-thum"
+    },
+    {
+     "t": "Three Years Ago Tom Thum Headed West For A Change Of Pace; He Now Proudly Calls Ipswich Home — Scenestr",
+     "u": "https://scenestr.com.au/music/three-years-ago-tom-thum-headed-west-for-a-change-of-pace-he-now-proudly-calls-ipswich-queensland-home-20210624"
+    }
+   ]
+  },
+  {
+   "name": "Madeline Stuart",
+   "slug": "madeline-stuart",
+   "cat": "fashion",
+   "role": {
+    "en": "Model and disability-inclusion advocate",
+    "pt": "Modelo e defensora da inclusão de pessoas com deficiência"
+   },
+   "desc": {
+    "en": "She has walked six seasons of New York Fashion Week and runways in London and Dubai, appeared in Vogue, launched her own fashion label and runs Inside Outside Dance for young people with disabilities.",
+    "pt": "Desfilou em seis temporadas da New York Fashion Week e em passarelas de Londres e Dubai, saiu na Vogue, lançou sua própria marca de moda e comanda a Inside Outside Dance, para jovens com deficiência."
+   },
+   "tie": {
+    "en": "Born in Brisbane; decided to model after seeing a runway at the Ekka in 2014",
+    "pt": "Nasceu em Brisbane; decidiu ser modelo depois de ver um desfile na Ekka em 2014"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Madeline_Stuart"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Madeline Stuart — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Madeline_Stuart"
+    },
+    {
+     "t": "Brisbane model Madeline Stuart returns to where her international career began — ABC News",
+     "u": "https://www.abc.net.au/news/2019-07-25/brisbane-model-madeline-stuart-returns-home/11340100"
+    }
+   ]
+  },
+  {
+   "name": "Nessa Misiuda",
+   "slug": "nessa-misiuda",
+   "cat": "media",
+   "role": {
+    "en": "Cleaning and home-organisation content creator",
+    "pt": "Criadora de conteúdo sobre limpeza e organização da casa"
+   },
+   "desc": {
+    "en": "Known online as Clean With Nessa, she makes calm, ASMR-style cleaning and home-organisation videos, followed by more than 3.7 million people on TikTok and over 760,000 on Instagram.",
+    "pt": "Conhecida na internet como Clean With Nessa, faz vídeos tranquilos de limpeza e organização da casa, em estilo ASMR, acompanhados por mais de 3,7 milhões de pessoas no TikTok e mais de 760 mil no Instagram."
+   },
+   "tie": {
+    "en": "Based in Brisbane",
+    "pt": "Mora em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Instagram",
+     "u": "https://www.instagram.com/cleanwithnessa"
+    },
+    {
+     "t": "TikTok",
+     "u": "https://www.tiktok.com/@cleanwithnessa"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Nessa Misiuda — Vive Management",
+     "u": "https://www.vivemanagement.com.au/talent/nessa-misiuda"
+    },
+    {
+     "t": "Top TikTok influencers in Brisbane — Heepsy",
+     "u": "https://www.heepsy.com/en/find-influencers/tiktok/brisbane"
+    },
+    {
+     "t": "Nessa Misiuda (@cleanwithnessa) — Instagram",
+     "u": "https://www.instagram.com/cleanwithnessa/"
+    },
+    {
+     "t": "Vol.8 Nessa Misiuda — Clean HQ",
+     "u": "https://www.cleanhq.com.au/blogs/mess-makers/vol-8-nessa-misiuda"
+    }
+   ]
+  },
+  {
+   "name": "Gabriella Simonian",
+   "slug": "gabriella-simonian",
+   "cat": "media",
+   "role": {
+    "en": "Recipe developer and pasta cook",
+    "pt": "Desenvolvedora de receitas e cozinheira de massas"
+   },
+   "desc": {
+    "en": "Known online as no regretti spaghetti, she shares fresh pasta and Mediterranean-inspired recipes with more than 300,000 Instagram followers, teaches pasta making, and was a 2026 BHG Creator Awards finalist for recipe developer.",
+    "pt": "Conhecida na internet como no regretti spaghetti, compartilha receitas de massa fresca e de inspiração mediterrânea com mais de 300 mil seguidores no Instagram, ensina a fazer massa e foi finalista do BHG Creator Awards 2026 na categoria desenvolvedora de receitas."
+   },
+   "tie": {
+    "en": "Based in Brisbane",
+    "pt": "Mora em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Instagram",
+     "u": "https://www.instagram.com/_noregrettispaghetti"
+    },
+    {
+     "t": "Official site",
+     "u": "https://noregrettispaghetti.co/"
+    }
+   ],
+   "sources": [
+    {
+     "t": "About Gabriella Simonian and no regretti spaghetti — no regretti spaghetti",
+     "u": "https://noregrettispaghetti.co/about/"
+    },
+    {
+     "t": "Gabriella Simonian — Made by Muse",
+     "u": "https://madebymuse.com.au/talent/gabriellasimonian"
+    },
+    {
+     "t": "2026 finalists for the BHG Creator Awards — Better Homes & Gardens Australia",
+     "u": "https://www.bhg.com.au/lifestyle/craft/bhg-creator-awards-2026-finalists-announced/"
+    },
+    {
+     "t": "Best supermarket olive oil in Australia — Better Homes & Gardens Australia",
+     "u": "https://www.bhg.com.au/food/best-supermarket-olive-oil-in-australia/"
+    },
+    {
+     "t": "Gabriella Simonian (@_noregrettispaghetti) — Instagram",
+     "u": "https://www.instagram.com/_noregrettispaghetti/"
+    }
+   ]
+  },
+  {
+   "name": "Chontel Duncan",
+   "slug": "chontel-duncan",
+   "cat": "media",
+   "role": {
+    "en": "Fitness coach and app founder",
+    "pt": "Treinadora de fitness e fundadora de aplicativo"
+   },
+   "desc": {
+    "en": "A personal trainer with more than a million Instagram followers, she has five workout programs on the Sweat app, starting with FIERCE in 2019, and is co-founder and head coach of the Neuform training and nutrition app.",
+    "pt": "Personal trainer com mais de um milhão de seguidores no Instagram, tem cinco programas de treino no aplicativo Sweat, começando pelo FIERCE em 2019, e é cofundadora e treinadora principal do Neuform, aplicativo de treino e nutrição."
+   },
+   "tie": {
+    "en": "Based in Brisbane, where she has her own gym, HIIT Capalaba",
+    "pt": "Mora em Brisbane, onde tem a própria academia, a HIIT Capalaba"
+   },
+   "links": [
+    {
+     "t": "Instagram",
+     "u": "https://www.instagram.com/chontelduncan"
+    },
+    {
+     "t": "Neuform",
+     "u": "https://neuform.au"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Chontel Duncan — Sweat",
+     "u": "https://sweat.com/trainers/chontel-duncan"
+    },
+    {
+     "t": "Meet the Sweat trainers — App Store",
+     "u": "https://apps.apple.com/au/story/id1305498651"
+    },
+    {
+     "t": "Chontel Duncan — Women's Fitness",
+     "u": "https://womensfitnessmag.com.au/2189-2/"
+    },
+    {
+     "t": "Neuform: training and nutrition app by Chontel Duncan — Neuform",
+     "u": "https://neuform.au"
+    },
+    {
+     "t": "Chontel Duncan (@chontelduncan) — Instagram",
+     "u": "https://www.instagram.com/chontelduncan"
+    }
+   ]
+  }
+ ]
+}

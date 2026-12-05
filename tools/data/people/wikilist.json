@@ -1,0 +1,1341 @@
+{
+ "group": "wikilist",
+ "checked": "2026-11-30",
+ "people": [
+  {
+   "name": "Samantha Stosur",
+   "slug": "samantha-stosur",
+   "cat": "sport",
+   "born": 1984,
+   "role": {
+    "en": "Tennis player, 2011 US Open champion",
+    "pt": "Tenista, campeã do US Open de 2011"
+   },
+   "desc": {
+    "en": "She won the 2011 US Open singles title, beating Serena Williams in the final, and was world No. 1 in doubles from 2006. She reached No. 4 in singles and played at five Olympic Games.",
+    "pt": "Venceu o US Open de 2011 em simples, derrotando Serena Williams na final, e foi número 1 do mundo em duplas a partir de 2006. Chegou ao 4º lugar no ranking de simples e disputou cinco Olimpíadas."
+   },
+   "tie": {
+    "en": "Born in Brisbane",
+    "pt": "Nasceu em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Samantha_Stosur"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Samantha Stosur — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Samantha_Stosur"
+    },
+    {
+     "t": "Samantha Stosur — Australian Olympic Committee",
+     "u": "https://www.olympics.com.au/olympians/samantha-stosur/"
+    },
+    {
+     "t": "US Open 2011: Samantha Stosur shocks Serena Williams to take first major — The Guardian",
+     "u": "https://www.theguardian.com/sport/2011/sep/12/samantha-stosur-wins-us-open"
+    }
+   ]
+  },
+  {
+   "name": "Scott Dixon",
+   "slug": "scott-dixon",
+   "cat": "sport",
+   "born": 1980,
+   "role": {
+    "en": "IndyCar driver, six-time series champion",
+    "pt": "Piloto da IndyCar, seis vezes campeão"
+   },
+   "desc": {
+    "en": "A New Zealand driver, he won the IndyCar Series title six times between 2003 and 2020 and the 2008 Indianapolis 500. He also won the 24 Hours of Daytona three times and was knighted in New Zealand.",
+    "pt": "Piloto neozelandês, conquistou o título da IndyCar seis vezes entre 2003 e 2020 e venceu as 500 Milhas de Indianápolis de 2008. Também ganhou as 24 Horas de Daytona três vezes e recebeu o título de cavaleiro na Nova Zelândia."
+   },
+   "tie": {
+    "en": "Born in Brisbane to New Zealand parents",
+    "pt": "Nasceu em Brisbane, filho de pais neozelandeses"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Scott_Dixon"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Scott Dixon — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Scott_Dixon"
+    },
+    {
+     "t": "Scott Dixon, racing driver — Speedsport Magazine",
+     "u": "https://www.speedsport-magazine.com/race-driver-database/biography/scott-dixon_-_213.html"
+    }
+   ]
+  },
+  {
+   "name": "Miranda Otto",
+   "slug": "miranda-otto",
+   "cat": "screen",
+   "born": 1967,
+   "role": {
+    "en": "Actor",
+    "pt": "Atriz"
+   },
+   "desc": {
+    "en": "She played Éowyn in The Lord of the Rings films and has worked in Homeland, Chilling Adventures of Sabrina and many Australian films since the late 1980s.",
+    "pt": "Interpretou Éowyn nos filmes de O Senhor dos Anéis e atuou em Homeland, O Mundo Sombrio de Sabrina e em muitos filmes australianos desde o fim dos anos 1980."
+   },
+   "tie": {
+    "en": "Born in Brisbane and partly raised there",
+    "pt": "Nasceu em Brisbane e passou parte da infância lá"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Miranda_Otto"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Miranda Otto — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Miranda_Otto"
+    },
+    {
+     "t": "Miranda Otto's family tree surprise — State Library of Queensland",
+     "u": "https://www.slq.qld.gov.au/blog/miranda-ottos-family-tree-surprise-and-how-trace-your-own-history"
+    }
+   ]
+  },
+  {
+   "name": "Barry Otto",
+   "slug": "barry-otto",
+   "cat": "screen",
+   "born": 1941,
+   "role": {
+    "en": "Stage and screen actor",
+    "pt": "Ator de teatro e cinema"
+   },
+   "desc": {
+    "en": "He won Australian Film Institute and film critics awards for best supporting actor in Strictly Ballroom (1992), after a critics award for Bliss (1985), and several Green Room Awards on stage.",
+    "pt": "Ganhou os prêmios do Australian Film Institute e da crítica de melhor ator coadjuvante por Vem Dançar Comigo (Strictly Ballroom, 1992), depois de um prêmio da crítica por Bliss (1985), e vários Green Room Awards no teatro."
+   },
+   "tie": {
+    "en": "Born in Brisbane; started acting in the city's amateur theatre",
+    "pt": "Nasceu em Brisbane e começou no teatro amador da cidade"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Barry_Otto"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Barry Otto — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Barry_Otto"
+    },
+    {
+     "t": "Barry Otto's busting to talk — The Sydney Morning Herald",
+     "u": "https://www.smh.com.au/entertainment/art-and-design/barry-ottos-busting-to-talk-20070126-gdpbhd.html"
+    },
+    {
+     "t": "Dichotomia, Barry Otto — National Portrait Gallery",
+     "u": "http://www.portrait.gov.au/portraits/2010.71/dichotomia-barry-otto/"
+    }
+   ]
+  },
+  {
+   "name": "Diane Cilento",
+   "slug": "diane-cilento",
+   "cat": "screen",
+   "born": 1932,
+   "died": 2011,
+   "role": {
+    "en": "Film and stage actor",
+    "pt": "Atriz de cinema e teatro"
+   },
+   "desc": {
+    "en": "She was nominated for an Academy Award for Tom Jones (1963) and for a Tony Award for Tiger at the Gates, and starred in Hombre and The Wicker Man. She later built the Karnak outdoor theatre in far north Queensland.",
+    "pt": "Foi indicada ao Oscar por Tom Jones (1963) e ao Tony por Tiger at the Gates, e estrelou Hombre e O Homem de Palha. Mais tarde construiu o teatro ao ar livre Karnak, no extremo norte de Queensland."
+   },
+   "tie": {
+    "en": "Born in Brisbane",
+    "pt": "Nasceu em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Diane_Cilento"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Diane Cilento — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Diane_Cilento"
+    },
+    {
+     "t": "Diane Cilento obituary — The Guardian",
+     "u": "https://www.theguardian.com/film/2011/oct/07/diane-cilento-obituary"
+    }
+   ]
+  },
+  {
+   "name": "Janet Fielding",
+   "slug": "janet-fielding",
+   "cat": "screen",
+   "born": 1953,
+   "role": {
+    "en": "Actor, Doctor Who companion Tegan",
+    "pt": "Atriz, a companheira Tegan de Doctor Who"
+   },
+   "desc": {
+    "en": "She played Tegan Jovanka, companion of the Fifth Doctor, in the BBC series Doctor Who from 1981 to 1984, returning in 2022. She later worked as a talent agent in Britain.",
+    "pt": "Interpretou Tegan Jovanka, companheira do Quinto Doutor, na série Doctor Who, da BBC, de 1981 a 1984, e voltou ao papel em 2022. Depois trabalhou como agente de atores no Reino Unido."
+   },
+   "tie": {
+    "en": "Born in Brisbane; studied at the University of Queensland",
+    "pt": "Nasceu em Brisbane e estudou na University of Queensland"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Janet_Fielding"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Janet Fielding — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Janet_Fielding"
+    },
+    {
+     "t": "Janet Fielding talks Doctor Who (& what came next) — Best of British",
+     "u": "https://www.bestofbritishmag.co.uk/janet-fielding-talks-doctor-who-what-came-next/"
+    }
+   ]
+  },
+  {
+   "name": "Dami Im",
+   "slug": "dami-im",
+   "cat": "music",
+   "born": 1988,
+   "role": {
+    "en": "Singer and songwriter",
+    "pt": "Cantora e compositora"
+   },
+   "desc": {
+    "en": "She won The X Factor Australia in 2013 and placed second at the 2016 Eurovision Song Contest with \"Sound of Silence\", the highest score Australia has reached there.",
+    "pt": "Venceu o The X Factor Austrália em 2013 e ficou em segundo lugar no Eurovision de 2016 com \"Sound of Silence\", a maior pontuação já obtida pela Austrália no concurso."
+   },
+   "tie": {
+    "en": "Arrived in Logan from South Korea aged nine; went to John Paul College and the University of Queensland",
+    "pt": "Chegou da Coreia do Sul a Logan aos nove anos; estudou no John Paul College e na University of Queensland"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Dami_Im"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Dami Im — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Dami_Im"
+    },
+    {
+     "t": "South Korean-born Dami Im's first day in Australia — SBS News",
+     "u": "https://www.sbs.com.au/news/go-back-to-your-country-china-south-korean-born-dami-im-s-first-day-in-australia"
+    }
+   ]
+  },
+  {
+   "name": "TwoSet Violin (Brett Yang and Eddy Chen)",
+   "slug": "twoset-violin",
+   "cat": "media",
+   "role": {
+    "en": "Violinists and comedy YouTube duo",
+    "pt": "Violinistas e dupla de humor no YouTube"
+   },
+   "desc": {
+    "en": "Brett Yang and Eddy Chen built one of the largest classical music channels online, mixing comedy with performance, and left their orchestra posts in 2016 to tour their own concerts worldwide.",
+    "pt": "Brett Yang e Eddy Chen criaram um dos maiores canais de música clássica da internet, misturando humor e performance, e deixaram suas orquestras em 2016 para fazer turnês com shows próprios pelo mundo."
+   },
+   "tie": {
+    "en": "Both moved to Brisbane from Taiwan as children and met there; studied at the Queensland Conservatorium",
+    "pt": "Os dois se mudaram de Taiwan para Brisbane quando crianças e se conheceram lá; estudaram no Queensland Conservatorium"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/TwoSet_Violin"
+    },
+    {
+     "t": "Official site",
+     "u": "https://www.twosetviolin.com/"
+    }
+   ],
+   "sources": [
+    {
+     "t": "TwoSet Violin — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/TwoSet_Violin"
+    },
+    {
+     "t": "TwoSet Violin: Where classical music and social media collide — BBC News",
+     "u": "https://www.bbc.com/news/world-australia-66381403"
+    }
+   ]
+  },
+  {
+   "name": "Bowen Yang",
+   "slug": "bowen-yang",
+   "cat": "screen",
+   "born": 1990,
+   "role": {
+    "en": "Comedian and actor",
+    "pt": "Humorista e ator"
+   },
+   "desc": {
+    "en": "He was a Saturday Night Live cast member from 2019 to 2025 and in 2021 became the first featured player on the show nominated for a Primetime Emmy. He also appeared in Fire Island and Wicked.",
+    "pt": "Fez parte do elenco do Saturday Night Live de 2019 a 2025 e, em 2021, foi o primeiro integrante iniciante do programa indicado ao Emmy. Também atuou em Fire Island e Wicked."
+   },
+   "tie": {
+    "en": "Born in Brisbane, where his parents had moved from China",
+    "pt": "Nasceu em Brisbane, para onde seus pais tinham se mudado da China"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Bowen_Yang"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Bowen Yang — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Bowen_Yang"
+    },
+    {
+     "t": "Bowen Yang Is Sorry He's Not Your Clown Today — The New Yorker",
+     "u": "https://www.newyorker.com/magazine/2024/09/23/bowen-yang-profile-comedy"
+    }
+   ]
+  },
+  {
+   "name": "Courtney Act",
+   "slug": "courtney-act",
+   "cat": "screen",
+   "born": 1982,
+   "role": {
+    "en": "Drag performer, singer and TV personality",
+    "pt": "Drag queen, cantora e personalidade da TV"
+   },
+   "desc": {
+    "en": "Courtney Act (Shane Jenek) came to notice on the first Australian Idol in 2003, was a runner-up on RuPaul's Drag Race in 2014 and won Celebrity Big Brother in Britain in 2018.",
+    "pt": "Courtney Act (Shane Jenek) ficou conhecida no primeiro Australian Idol, em 2003, foi finalista do RuPaul's Drag Race em 2014 e venceu o Celebrity Big Brother britânico em 2018."
+   },
+   "tie": {
+    "en": "Born in Brisbane; grew up on the northside and went to Sandgate District State High School",
+    "pt": "Nasceu em Brisbane, cresceu na zona norte e estudou na Sandgate District State High School"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Courtney_Act"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Courtney Act — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Courtney_Act"
+    },
+    {
+     "t": "How Shane Jenek went from Mr Tiny Tot to Courtney Act — The Sydney Morning Herald",
+     "u": "https://www.smh.com.au/entertainment/how-shane-jenek-went-from-mr-tiny-tot-to-courtney-act-20170510-gw154v.html"
+    }
+   ]
+  },
+  {
+   "name": "Gina G",
+   "slug": "gina-g",
+   "cat": "music",
+   "born": 1970,
+   "role": {
+    "en": "Pop singer",
+    "pt": "Cantora pop"
+   },
+   "desc": {
+    "en": "She represented the United Kingdom at Eurovision 1996 with \"Ooh Aah... Just a Little Bit\", which reached No. 1 in the UK and earned a Grammy nomination for Best Dance Recording.",
+    "pt": "Representou o Reino Unido no Eurovision de 1996 com \"Ooh Aah... Just a Little Bit\", que chegou ao 1º lugar no Reino Unido e foi indicada ao Grammy de melhor gravação dance."
+   },
+   "tie": {
+    "en": "Born in Brisbane",
+    "pt": "Nasceu em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Gina_G"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Gina G — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Gina_G"
+    },
+    {
+     "t": "Gina G: Where is she now? — Nine",
+     "u": "https://www.nine.com.au/entertainment/celebrity/gina-g-where-is-she-now-what-happened-ooh-aah-just-a-little-bit-singer-20240626-p5pmjz.html"
+    }
+   ]
+  },
+  {
+   "name": "Conrad Sewell",
+   "slug": "conrad-sewell",
+   "cat": "music",
+   "born": 1988,
+   "role": {
+    "en": "Singer and songwriter",
+    "pt": "Cantor e compositor"
+   },
+   "desc": {
+    "en": "He sang on Kygo's hit \"Firestone\", and his single \"Start Again\" reached No. 1 in Australia and won the 2015 ARIA Award for Song of the Year.",
+    "pt": "Cantou no sucesso \"Firestone\", de Kygo, e seu single \"Start Again\" chegou ao 1º lugar na Austrália e venceu o ARIA de canção do ano em 2015."
+   },
+   "tie": {
+    "en": "Born and raised in Brisbane",
+    "pt": "Nasceu e cresceu em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Conrad_Sewell"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Conrad Sewell — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Conrad_Sewell"
+    },
+    {
+     "t": "Meet Conrad: Pop's Hair-Flipping, Rock-Loving Rising Star — Rolling Stone",
+     "u": "https://www.rollingstone.com/music/features/conrad-pops-hairflipping-rockloving-rising-star-20150114"
+    }
+   ]
+  },
+  {
+   "name": "Lord Atkin",
+   "slug": "lord-atkin",
+   "cat": "politics",
+   "born": 1867,
+   "died": 1944,
+   "role": {
+    "en": "Judge, Law Lord in Britain",
+    "pt": "Juiz, Law Lord no Reino Unido"
+   },
+   "desc": {
+    "en": "James Richard Atkin sat as a Law Lord in the House of Lords from 1928 to 1944. His judgment in Donoghue v Stevenson (1932) set out the \"neighbour principle\", a basis of the modern law of negligence across the common-law world.",
+    "pt": "James Richard Atkin foi Law Lord na Câmara dos Lordes de 1928 a 1944. Seu voto em Donoghue v Stevenson (1932) formulou o \"princípio do próximo\", base do direito moderno de responsabilidade por negligência nos países de common law."
+   },
+   "tie": {
+    "en": "Born in Tank Street, Brisbane, in 1867; a plaque marks his birthplace",
+    "pt": "Nasceu na Tank Street, em Brisbane, em 1867; uma placa marca o local"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Richard_Atkin,_Baron_Atkin"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Richard Atkin, Baron Atkin — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Richard_Atkin,_Baron_Atkin"
+    },
+    {
+     "t": "Lord Atkin of Aberdovey — Monument Australia",
+     "u": "https://www.monumentaustralia.org/themes/people/legal/display/102630-lord-atkin-of-aberdovey"
+    }
+   ]
+  },
+  {
+   "name": "Raphael Cilento",
+   "slug": "raphael-cilento",
+   "cat": "science",
+   "born": 1893,
+   "died": 1985,
+   "role": {
+    "en": "Public health physician and administrator",
+    "pt": "Médico sanitarista e gestor de saúde pública"
+   },
+   "desc": {
+    "en": "He directed the Commonwealth's tropical hygiene division in Brisbane from 1928 and in 1934 became Queensland's first director-general of health and medical services, a post he held until 1945. He was knighted in 1935.",
+    "pt": "Dirigiu a divisão federal de higiene tropical em Brisbane a partir de 1928 e, em 1934, tornou-se o primeiro diretor-geral de saúde e serviços médicos de Queensland, cargo que ocupou até 1945. Recebeu o título de cavaleiro em 1935."
+   },
+   "tie": {
+    "en": "Based in Brisbane from 1928; died at Oxley in 1985",
+    "pt": "Viveu em Brisbane a partir de 1928; morreu em Oxley, em 1985"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Raphael_Cilento"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Raphael Cilento — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Raphael_Cilento"
+    },
+    {
+     "t": "Cilento, Sir Raphael West (Ray) (1893–1985) — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/cilento-sir-raphael-west-ray-12319"
+    }
+   ]
+  },
+  {
+   "name": "Jon Molvig",
+   "slug": "jon-molvig",
+   "cat": "letters",
+   "born": 1923,
+   "died": 1970,
+   "role": {
+    "en": "Expressionist painter",
+    "pt": "Pintor expressionista"
+   },
+   "desc": {
+    "en": "A leading figure of Australian expressionism, he won the 1966 Archibald Prize with a portrait of Charles Blackman. His informal life-drawing classes were central to the Brisbane art scene, and the Queensland Art Gallery held a retrospective of his work in 2019–20.",
+    "pt": "Nome de destaque do expressionismo australiano, venceu o Prêmio Archibald de 1966 com um retrato de Charles Blackman. Suas aulas informais de modelo vivo foram centrais na cena artística de Brisbane, e a Queensland Art Gallery fez uma retrospectiva de sua obra em 2019–20."
+   },
+   "tie": {
+    "en": "Settled in Brisbane in 1955 and lived there until his death in 1970",
+    "pt": "Fixou-se em Brisbane em 1955 e viveu lá até morrer, em 1970"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Jon_Molvig"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Jon Molvig — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Jon_Molvig"
+    },
+    {
+     "t": "Molvig, Helge John (Jon) (1923–1970) — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/molvig-helge-john-jon-11145"
+    }
+   ]
+  },
+  {
+   "name": "Olive Ashworth",
+   "slug": "olive-ashworth",
+   "cat": "letters",
+   "born": 1915,
+   "died": 2000,
+   "role": {
+    "en": "Textile designer, artist and photographer",
+    "pt": "Designer têxtil, artista e fotógrafa"
+   },
+   "desc": {
+    "en": "She ran the art department of Burns Philp in Brisbane and then her own publicity firm for more than 20 years. Her fabric designs drew on the Great Barrier Reef and rainforests, and are held by the National Gallery of Australia and the Queensland Museum.",
+    "pt": "Dirigiu o departamento de arte da Burns Philp em Brisbane e depois sua própria agência de publicidade por mais de 20 anos. Seus tecidos se inspiravam na Grande Barreira de Corais e nas florestas tropicais e estão no acervo da National Gallery of Australia e do Queensland Museum."
+   },
+   "tie": {
+    "en": "Born in Brisbane and worked there",
+    "pt": "Nasceu e trabalhou em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Olive_Ashworth"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Olive Ashworth — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Olive_Ashworth"
+    },
+    {
+     "t": "Olive Ashworth Archive — North Queensland Heritage, James Cook University",
+     "u": "https://nqheritage.jcu.edu.au/426/"
+    }
+   ]
+  },
+  {
+   "name": "Leonard and Kathleen Shillam",
+   "slug": "leonard-and-kathleen-shillam",
+   "cat": "letters",
+   "role": {
+    "en": "Sculptors",
+    "pt": "Escultores"
+   },
+   "desc": {
+    "en": "The couple made many public works in Queensland, among them the pelican sculptures at the Queensland Art Gallery. Leonard was a founding member of the Queensland Society of Sculptors and was made a Member of the Order of Australia.",
+    "pt": "O casal fez muitas obras públicas em Queensland, entre elas os pelicanos de bronze da Queensland Art Gallery. Leonard foi membro fundador da Queensland Society of Sculptors e recebeu a Ordem da Austrália (AM)."
+   },
+   "tie": {
+    "en": "Leonard was born in Brisbane; Kathleen arrived from England in 1927 and grew up at Sandgate",
+    "pt": "Leonard nasceu em Brisbane; Kathleen chegou da Inglaterra em 1927 e cresceu em Sandgate"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Leonard_and_Kathleen_Shillam"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Leonard and Kathleen Shillam — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Leonard_and_Kathleen_Shillam"
+    },
+    {
+     "t": "Sandgate and Redcliffe acknowledge the work of Kathleen and Leonard Shillam — State Library of Queensland",
+     "u": "https://www.slq.qld.gov.au/blog/sandgate-and-redcliffe-acknowledge-work-kathleen-and-leonard-shillam"
+    },
+    {
+     "t": "Kathleen Shillam — Design and Art Australia Online",
+     "u": "https://www.daao.org.au/bio/kathleen-shillam/"
+    }
+   ]
+  },
+  {
+   "name": "Billo Smith",
+   "slug": "billo-smith",
+   "cat": "music",
+   "born": 1897,
+   "died": 1973,
+   "role": {
+    "en": "Dance-band leader at Cloudland",
+    "pt": "Líder de orquestra de baile no Cloudland"
+   },
+   "desc": {
+    "en": "William \"Billo\" Smith led dance bands at the Trocadero and, through the 1950s, at the Cloudland Ballroom. His band played for royal visitors from 1927, and in 1953 Brisbane City Council invited him to lead the band at the royal ball.",
+    "pt": "William \"Billo\" Smith liderou orquestras de baile no Trocadero e, nos anos 1950, no salão Cloudland. Sua banda tocou para visitantes da realeza desde 1927, e em 1953 a prefeitura de Brisbane o convidou para comandar a música do baile real."
+   },
+   "tie": {
+    "en": "Lived most of his life in Brisbane",
+    "pt": "Viveu a maior parte da vida em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Billo_Smith"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Billo Smith — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Billo_Smith"
+    },
+    {
+     "t": "\"For 1150 dancers\", The Courier-Mail, 24 November 1953 — Trove",
+     "u": "http://nla.gov.au/nla.news-article51077649"
+    }
+   ]
+  },
+  {
+   "name": "Elise Barney",
+   "slug": "elise-barney",
+   "cat": "community",
+   "born": 1810,
+   "died": 1883,
+   "role": {
+    "en": "Queensland's first postmistress",
+    "pt": "Primeira agente postal de Queensland"
+   },
+   "desc": {
+    "en": "Born in Lisbon, she ran Brisbane's post office as postmistress from 1855 to 1864, the first woman in the role in what became Queensland, as the postal network grew to serve 25 offices.",
+    "pt": "Nascida em Lisboa, comandou o correio de Brisbane como agente postal de 1855 a 1864, a primeira mulher no cargo no que viria a ser Queensland, enquanto a rede postal crescia para 25 agências."
+   },
+   "tie": {
+    "en": "Postmistress in Brisbane; died in Fortitude Valley in 1883",
+    "pt": "Agente postal em Brisbane; morreu em Fortitude Valley, em 1883"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Elise_Barney"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Elise Barney — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Elise_Barney"
+    },
+    {
+     "t": "Barney, Elise (1810–1883) — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/barney-elise-12785"
+    }
+   ]
+  },
+  {
+   "name": "Garth Welch",
+   "slug": "garth-welch",
+   "cat": "screen",
+   "born": 1936,
+   "died": 2025,
+   "role": {
+    "en": "Ballet dancer and choreographer",
+    "pt": "Bailarino e coreógrafo"
+   },
+   "desc": {
+    "en": "He was a principal dancer with the Borovansky Ballet and then with The Australian Ballet from 1962 to 1973, and created works for companies in Australia, New Zealand and the Philippines.",
+    "pt": "Foi primeiro bailarino do Borovansky Ballet e depois do Australian Ballet, de 1962 a 1973, e criou coreografias para companhias da Austrália, da Nova Zelândia e das Filipinas."
+   },
+   "tie": {
+    "en": "Born in Sherwood, Brisbane; trained with Phyllis Danaher",
+    "pt": "Nasceu em Sherwood, Brisbane, e estudou com Phyllis Danaher"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Garth_Welch"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Garth Welch — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Garth_Welch"
+    },
+    {
+     "t": "Vale Garth Welch AM — Dance Australia",
+     "u": "https://www.danceaustralia.com.au/news/vale-garth-welch-am"
+    }
+   ]
+  },
+  {
+   "name": "Patrick Thomas",
+   "slug": "patrick-thomas-conductor",
+   "cat": "music",
+   "born": 1932,
+   "died": 2017,
+   "role": {
+    "en": "Orchestral conductor",
+    "pt": "Maestro de orquestra"
+   },
+   "desc": {
+    "en": "In 1973 he became the Queensland Symphony Orchestra's first home-grown chief conductor. Over some 35 years he conducted the ABC orchestras across Australia and guest-conducted in 12 countries.",
+    "pt": "Em 1973 tornou-se o primeiro regente titular da Queensland Symphony Orchestra nascido no estado. Em cerca de 35 anos regeu as orquestras da ABC por toda a Austrália e foi maestro convidado em 12 países."
+   },
+   "tie": {
+    "en": "Born in Brisbane; played flute at the first Queensland Symphony Orchestra concert in 1947",
+    "pt": "Nasceu em Brisbane; tocou flauta no primeiro concerto da Queensland Symphony Orchestra, em 1947"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Patrick_Thomas_(conductor)"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Patrick Thomas (conductor) — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Patrick_Thomas_(conductor)"
+    },
+    {
+     "t": "Patrick Thomas has died — Limelight",
+     "u": "http://www.limelightmagazine.com.au/news/patrick-thomas-has-died"
+    }
+   ]
+  },
+  {
+   "name": "Donald Shanks",
+   "slug": "donald-shanks",
+   "cat": "music",
+   "born": 1940,
+   "died": 2011,
+   "role": {
+    "en": "Opera bass-baritone",
+    "pt": "Baixo-barítono de ópera"
+   },
+   "desc": {
+    "en": "He sang more than 65 principal roles with Opera Australia and other companies from 1964, and appeared at Covent Garden and the Paris Opera. He was made an Officer of the Order of Australia.",
+    "pt": "Cantou mais de 65 papéis principais na Opera Australia e em outras companhias a partir de 1964, e se apresentou em Covent Garden e na Ópera de Paris. Recebeu a Ordem da Austrália (AO)."
+   },
+   "tie": {
+    "en": "Born in Brisbane; went to Brisbane State High School",
+    "pt": "Nasceu em Brisbane e estudou na Brisbane State High School"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Donald_Shanks_(bass-baritone)"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Donald Shanks — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Donald_Shanks_(bass-baritone)"
+    },
+    {
+     "t": "Versatile bass never lost his sense of wonder — The Sydney Morning Herald",
+     "u": "https://www.smh.com.au/entertainment/music/versatile-bass-never-lost-his-sense-of-wonder-20110411-1day7.html"
+    }
+   ]
+  },
+  {
+   "name": "Diana Doherty",
+   "slug": "diana-doherty",
+   "cat": "music",
+   "role": {
+    "en": "Oboist",
+    "pt": "Oboísta"
+   },
+   "desc": {
+    "en": "She was principal oboe of the Sydney Symphony Orchestra and has performed as a soloist at festivals in Europe and the United States, recording concertos by Ross Edwards and others.",
+    "pt": "Foi primeira oboísta da Sydney Symphony Orchestra e se apresenta como solista em festivais na Europa e nos Estados Unidos, com gravações de concertos de Ross Edwards e outros."
+   },
+   "tie": {
+    "en": "Born and raised in Brisbane; studied at the Queensland Conservatorium",
+    "pt": "Nasceu e cresceu em Brisbane; estudou no Queensland Conservatorium"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Diana_Doherty"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Diana Doherty — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Diana_Doherty"
+    },
+    {
+     "t": "Farewell Diana Doherty — Sydney Symphony Orchestra",
+     "u": "https://www.sydneysymphony.com/posts/farewell-diana-doherty"
+    }
+   ]
+  },
+  {
+   "name": "Hatchie",
+   "slug": "hatchie",
+   "cat": "music",
+   "born": 1993,
+   "role": {
+    "en": "Dream-pop singer-songwriter",
+    "pt": "Cantora e compositora de dream pop"
+   },
+   "desc": {
+    "en": "Harriette Pilbeam records as Hatchie and has released the albums Keepsake (2019), Giving the World Away (2022) and Liquorice (2025) on international labels.",
+    "pt": "Harriette Pilbeam grava como Hatchie e lançou os álbuns Keepsake (2019), Giving the World Away (2022) e Liquorice (2025) por gravadoras internacionais."
+   },
+   "tie": {
+    "en": "Born in Brisbane; studied at QUT and started in the local music scene",
+    "pt": "Nasceu em Brisbane; estudou na QUT e começou na cena musical local"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Hatchie"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Hatchie — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Hatchie"
+    },
+    {
+     "t": "The double life of Hatchie — The Guardian",
+     "u": "https://www.theguardian.com/music/2022/apr/19/the-double-life-of-hatchie-i-toured-with-kylie-then-came-home-and-worked-in-a-cafe"
+    }
+   ]
+  },
+  {
+   "name": "Mallrat",
+   "slug": "mallrat",
+   "cat": "music",
+   "born": 1998,
+   "role": {
+    "en": "Singer, rapper and songwriter",
+    "pt": "Cantora, rapper e compositora"
+   },
+   "desc": {
+    "en": "Grace Shaw records as Mallrat. Her songs \"Groceries\" and \"Charlie\" placed in the top 10 of the triple j Hottest 100, and she released the albums Butterfly Blue (2022) and Light hit my face like a straight right (2025).",
+    "pt": "Grace Shaw grava como Mallrat. Suas músicas \"Groceries\" e \"Charlie\" ficaram entre as dez primeiras do Hottest 100 da triple j, e ela lançou os álbuns Butterfly Blue (2022) e Light hit my face like a straight right (2025)."
+   },
+   "tie": {
+    "en": "Born in Brisbane and began her career there",
+    "pt": "Nasceu em Brisbane e começou a carreira lá"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Mallrat"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Mallrat — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Mallrat"
+    },
+    {
+     "t": "First Play: Mallrat kicks off new era with 'Your Love' — triple j",
+     "u": "https://www.abc.net.au/triplej/news/musicnews/mallrat-kicks-off-new-era-2022-single-your-love/13739710"
+    }
+   ]
+  },
+  {
+   "name": "Leonard Teale",
+   "slug": "leonard-teale",
+   "cat": "screen",
+   "born": 1922,
+   "died": 1994,
+   "role": {
+    "en": "Actor and broadcaster",
+    "pt": "Ator e locutor"
+   },
+   "desc": {
+    "en": "He played Detective David Mackay in the police drama Homicide from 1965 to 1972, winning a Logie as best Australian actor in 1974, and was known for his narration on radio and records. He was made an Officer of the Order of Australia.",
+    "pt": "Interpretou o detetive David Mackay na série policial Homicide de 1965 a 1972, ganhou o Logie de melhor ator australiano em 1974 e ficou conhecido como narrador no rádio e em discos. Recebeu a Ordem da Austrália (AO)."
+   },
+   "tie": {
+    "en": "Born at Milton, Brisbane; went to Brisbane Grammar School and started on ABC radio in Brisbane",
+    "pt": "Nasceu em Milton, Brisbane; estudou na Brisbane Grammar School e começou na rádio ABC em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Leonard_Teale"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Leonard Teale — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Leonard_Teale"
+    },
+    {
+     "t": "Teale, Leonard George (1922–1994) — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/teale-leonard-george-27244"
+    }
+   ]
+  },
+  {
+   "name": "Carol Burns",
+   "slug": "carol-burns",
+   "cat": "screen",
+   "born": 1947,
+   "died": 2015,
+   "role": {
+    "en": "Actor and theatre director",
+    "pt": "Atriz e diretora de teatro"
+   },
+   "desc": {
+    "en": "A founding member of the Queensland Theatre Company, she played Franky Doyle in the first season of Prisoner (1979) and worked on stage and screen in Australia and Britain for 50 years.",
+    "pt": "Membro fundadora da Queensland Theatre Company, interpretou Franky Doyle na primeira temporada de Prisoner (1979) e trabalhou no teatro e na TV da Austrália e do Reino Unido por 50 anos."
+   },
+   "tie": {
+    "en": "Born and raised in Brisbane; died there in 2015",
+    "pt": "Nasceu e cresceu em Brisbane, onde morreu em 2015"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Carol_Burns"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Carol Burns — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Carol_Burns"
+    },
+    {
+     "t": "Carol Burns obituary — The Guardian",
+     "u": "https://www.theguardian.com/tv-and-radio/2015/dec/27/carol-burns"
+    },
+    {
+     "t": "Prisoner actor Carol Burns dies in Brisbane aged 68 — ABC News",
+     "u": "https://www.abc.net.au/news/2015-12-22/australian-actor-carol-burns-dies-in-brisbane/7048946"
+    }
+   ]
+  },
+  {
+   "name": "Judith McGrath",
+   "slug": "judith-mcgrath",
+   "cat": "screen",
+   "born": 1947,
+   "died": 2017,
+   "role": {
+    "en": "Television actor",
+    "pt": "Atriz de televisão"
+   },
+   "desc": {
+    "en": "She appeared in 253 episodes of Prisoner between 1979 and 1984 and played Von Ryan in All Saints for its full run, to 2009. She was also Matron Gribble in Round the Twist.",
+    "pt": "Atuou em 253 episódios de Prisoner entre 1979 e 1984 e interpretou Von Ryan em All Saints durante toda a série, até 2009. Também foi a enfermeira-chefe Gribble em Round the Twist."
+   },
+   "tie": {
+    "en": "Born in Brisbane; trained at the city's Twelfth Night Theatre and died there in 2017",
+    "pt": "Nasceu em Brisbane; formou-se no Twelfth Night Theatre da cidade e morreu lá em 2017"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Judith_McGrath"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Judith McGrath — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Judith_McGrath"
+    },
+    {
+     "t": "Judith McGrath, Prisoner and All Saints star, dies aged 70 — ABC News",
+     "u": "https://www.abc.net.au/news/2017-10-23/all-saints-prisoner-actor-judith-mcgrath-dies-aged-70/9075304"
+    }
+   ]
+  },
+  {
+   "name": "Sigrid Thornton",
+   "slug": "sigrid-thornton",
+   "cat": "screen",
+   "born": 1959,
+   "role": {
+    "en": "Film and television actor",
+    "pt": "Atriz de cinema e televisão"
+   },
+   "desc": {
+    "en": "She starred in The Man from Snowy River (1982), All the Rivers Run and SeaChange, and won an AACTA Award in 2016 for Peter Allen: Not the Boy Next Door. She is an Officer of the Order of Australia.",
+    "pt": "Estrelou O Homem do Rio Nevado (1982), All the Rivers Run e SeaChange, e ganhou um AACTA em 2016 por Peter Allen: Not the Boy Next Door. Recebeu a Ordem da Austrália (AO)."
+   },
+   "tie": {
+    "en": "Raised in Brisbane; went to St Peters Lutheran College",
+    "pt": "Cresceu em Brisbane e estudou no St Peters Lutheran College"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Sigrid_Thornton"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Sigrid Thornton — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Sigrid_Thornton"
+    },
+    {
+     "t": "Sigrid Thornton AO — National Portrait Gallery",
+     "u": "https://www.portrait.gov.au/people/sigrid-thornton-1959"
+    }
+   ]
+  },
+  {
+   "name": "Bille Brown",
+   "slug": "bille-brown",
+   "cat": "screen",
+   "born": 1952,
+   "died": 2013,
+   "role": {
+    "en": "Actor and playwright",
+    "pt": "Ator e dramaturgo"
+   },
+   "desc": {
+    "en": "He joined the Royal Shakespeare Company, was the first Australian commissioned to write a play for it, and was nominated for an Olivier Award in 1988. Queensland Theatre named its Bille Brown Studio after him in 2002.",
+    "pt": "Entrou para a Royal Shakespeare Company, foi o primeiro australiano convidado a escrever uma peça para ela e foi indicado ao prêmio Olivier em 1988. A Queensland Theatre deu o nome dele à sala Bille Brown Studio em 2002."
+   },
+   "tie": {
+    "en": "Studied at the University of Queensland, began his career with the Queensland Theatre Company in 1971 and died in Brisbane",
+    "pt": "Estudou na University of Queensland, estreou na Queensland Theatre Company em 1971 e morreu em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Bille_Brown"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Bille Brown — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Bille_Brown"
+    },
+    {
+     "t": "UQ remembers Bille Brown — The University of Queensland",
+     "u": "https://www.uq.edu.au/news/article/2013/01/uq-remembers-bille-brown"
+    }
+   ]
+  },
+  {
+   "name": "Barry Creyton",
+   "slug": "barry-creyton",
+   "cat": "screen",
+   "born": 1939,
+   "role": {
+    "en": "Actor, playwright and director",
+    "pt": "Ator, dramaturgo e diretor"
+   },
+   "desc": {
+    "en": "He became known in Australian radio, revue and television comedy and has written plays and worked on stage in Australia, Britain and the United States.",
+    "pt": "Ficou conhecido no rádio, no teatro de revista e no humor da TV australiana, e escreveu peças e atuou nos palcos da Austrália, do Reino Unido e dos Estados Unidos."
+   },
+   "tie": {
+    "en": "Born in Brisbane; started in the city's little theatres and ABC radio plays",
+    "pt": "Nasceu em Brisbane e começou nos pequenos teatros da cidade e nas radionovelas da ABC"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Barry_Creyton"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Barry Creyton — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Barry_Creyton"
+    },
+    {
+     "t": "Barry Creyton — AustLit",
+     "u": "https://www.austlit.edu.au/austlit/page/10493053"
+    },
+    {
+     "t": "Barry Creyton Live! — FilmInk",
+     "u": "https://www.filmink.com.au/barry-creyton-live/"
+    }
+   ]
+  },
+  {
+   "name": "Hugh Lunn",
+   "slug": "hugh-lunn",
+   "cat": "letters",
+   "born": 1941,
+   "role": {
+    "en": "Journalist and memoirist",
+    "pt": "Jornalista e memorialista"
+   },
+   "desc": {
+    "en": "He covered the Vietnam War for Reuters and later wrote memoirs of a Brisbane childhood. Over the Top with Jim (1989) was the best-selling Australian non-fiction book of 1991, and he was named a Queensland Icon in 2009.",
+    "pt": "Cobriu a Guerra do Vietnã para a Reuters e depois escreveu memórias da infância em Brisbane. Over the Top with Jim (1989) foi o livro de não ficção mais vendido da Austrália em 1991, e ele foi escolhido como Queensland Icon em 2009."
+   },
+   "tie": {
+    "en": "Born and raised in Brisbane; trained as a cadet at The Courier-Mail",
+    "pt": "Nasceu e cresceu em Brisbane; foi trainee no The Courier-Mail"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Hugh_Lunn"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Hugh Lunn — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Hugh_Lunn"
+    },
+    {
+     "t": "Hugh Lunn Papers — State Library of Queensland",
+     "u": "https://collections.slq.qld.gov.au/finding-aid/33897"
+    }
+   ]
+  },
+  {
+   "name": "Ben Lawson",
+   "slug": "ben-lawson",
+   "cat": "screen",
+   "born": 1980,
+   "role": {
+    "en": "Actor",
+    "pt": "Ator"
+   },
+   "desc": {
+    "en": "He played Frazer Yeats in Neighbours from 2006 to 2008, earning a Logie nomination, and has since worked in American television, including Designated Survivor and Firefly Lane.",
+    "pt": "Interpretou Frazer Yeats em Neighbours de 2006 a 2008, com indicação ao Logie, e depois trabalhou na TV americana, em séries como Designated Survivor e Firefly Lane."
+   },
+   "tie": {
+    "en": "Born and raised in Brisbane",
+    "pt": "Nasceu e cresceu em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Ben_Lawson"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Ben Lawson — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Ben_Lawson"
+    },
+    {
+     "t": "Surviving fame: Ben Lawson on failure, success and Hollywood — The Sydney Morning Herald",
+     "u": "https://www.smh.com.au/entertainment/tv-and-radio/surviving-fame-ben-lawson-on-failure-success-and-hollywoods-pound-of-flesh-20180108-h0ew8q.html"
+    }
+   ]
+  },
+  {
+   "name": "Josh Lawson",
+   "slug": "josh-lawson",
+   "cat": "screen",
+   "born": 1981,
+   "role": {
+    "en": "Actor, writer and director",
+    "pt": "Ator, roteirista e diretor"
+   },
+   "desc": {
+    "en": "He has played Doug Guggenheim in House of Lies, Tate in Superstore and Kano in the Mortal Kombat films, and wrote, directed and starred in the feature The Little Death (2014).",
+    "pt": "Interpretou Doug Guggenheim em House of Lies, Tate em Superstore e Kano nos filmes de Mortal Kombat, e escreveu, dirigiu e estrelou o longa The Little Death (2014)."
+   },
+   "tie": {
+    "en": "Grew up in Brisbane; went to St Joseph's College, Gregory Terrace",
+    "pt": "Cresceu em Brisbane e estudou no St Joseph's College, Gregory Terrace"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Josh_Lawson"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Josh Lawson — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Josh_Lawson"
+    },
+    {
+     "t": "Surviving fame: Ben Lawson on failure, success and Hollywood — The Sydney Morning Herald",
+     "u": "https://www.smh.com.au/entertainment/tv-and-radio/surviving-fame-ben-lawson-on-failure-success-and-hollywoods-pound-of-flesh-20180108-h0ew8q.html"
+    },
+    {
+     "t": "Josh Lawson — Rotten Tomatoes",
+     "u": "https://www.rottentomatoes.com/celebrity/josh_lawson"
+    }
+   ]
+  },
+  {
+   "name": "Levi Miller",
+   "slug": "levi-miller",
+   "cat": "screen",
+   "born": 2002,
+   "role": {
+    "en": "Actor",
+    "pt": "Ator"
+   },
+   "desc": {
+    "en": "He played Peter Pan in Pan (2015) and Calvin in A Wrinkle in Time (2018), and led the Australian film Jasper Jones (2017).",
+    "pt": "Interpretou Peter Pan em Peter Pan (Pan, 2015) e Calvin em Uma Dobra no Tempo (2018), e protagonizou o filme australiano Jasper Jones (2017)."
+   },
+   "tie": {
+    "en": "Born in Brisbane and lived there until he was 11",
+    "pt": "Nasceu em Brisbane e viveu lá até os 11 anos"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Levi_Miller"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Levi Miller — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Levi_Miller"
+    },
+    {
+     "t": "Boy Wonder: meet Levi Miller, the Pan star — Evening Standard",
+     "u": "https://www.standard.co.uk/lifestyle/esmagazine/boy-wonder-meet-levi-miller-the-12-year-old-star-of-pan-who-counts-cara-delevingne-and-garrett-a2922246.html"
+    }
+   ]
+  },
+  {
+   "name": "Katrina Gorry",
+   "slug": "katrina-gorry",
+   "cat": "sport",
+   "born": 1992,
+   "role": {
+    "en": "Football midfielder, Matildas",
+    "pt": "Meio-campista de futebol, Matildas"
+   },
+   "desc": {
+    "en": "She was the Asian Football Confederation's women's player of the year in 2014 and played for Australia at the 2015 and 2023 Women's World Cups, making more tackles than any other player at the 2023 tournament.",
+    "pt": "Foi eleita a melhor jogadora da Ásia pela Confederação Asiática de Futebol em 2014 e defendeu a Austrália nas Copas do Mundo de 2015 e 2023; nesta última, foi a jogadora com mais desarmes do torneio."
+   },
+   "tie": {
+    "en": "Born in Brisbane; played youth football at Mount Gravatt and nine seasons for Brisbane Roar",
+    "pt": "Nasceu em Brisbane; jogou na base do Mount Gravatt e nove temporadas pelo Brisbane Roar"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Katrina_Gorry"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Katrina Gorry — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Katrina_Gorry"
+    },
+    {
+     "t": "Katrina Gorry returns for ninth season at Brisbane Roar — Brisbane Roar",
+     "u": "https://www.brisbaneroar.com.au/news/katrina-gorry-returns-ninth-season-brisbane-roar"
+    }
+   ]
+  },
+  {
+   "name": "Kyra Cooney-Cross",
+   "slug": "kyra-cooney-cross",
+   "cat": "sport",
+   "born": 2002,
+   "role": {
+    "en": "Football midfielder, Arsenal and Matildas",
+    "pt": "Meio-campista de futebol, Arsenal e Matildas"
+   },
+   "desc": {
+    "en": "She plays in midfield for Arsenal in England's Women's Super League and for the Matildas, with whom she played at the 2023 Women's World Cup and the Olympic Games.",
+    "pt": "Joga no meio-campo do Arsenal, na Women's Super League inglesa, e da seleção australiana, com a qual disputou a Copa do Mundo de 2023 e os Jogos Olímpicos."
+   },
+   "tie": {
+    "en": "Born in Herston, Brisbane",
+    "pt": "Nasceu em Herston, Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Kyra_Cooney-Cross"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Kyra Cooney-Cross — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Kyra_Cooney-Cross"
+    },
+    {
+     "t": "Nomadic childhood prepared Matildas' Kyra Cooney-Cross for life at the top — The Sydney Morning Herald",
+     "u": "https://www.smh.com.au/sport/soccer/nomadic-childhood-prepared-matildas-cooney-cross-for-life-at-the-top-of-football-20240226-p5f7rq.html"
+    }
+   ]
+  },
+  {
+   "name": "Christopher Trotter",
+   "slug": "christopher-trotter",
+   "cat": "letters",
+   "born": 1967,
+   "role": {
+    "en": "Sculptor working with scrap materials",
+    "pt": "Escultor que trabalha com sucata"
+   },
+   "desc": {
+    "en": "He builds sculptures from discarded metal and has made public works for councils and universities since 1994, including the City Roos kangaroos in George Street.",
+    "pt": "Faz esculturas com metal descartado e cria obras públicas para prefeituras e universidades desde 1994, entre elas os cangurus City Roos, na George Street."
+   },
+   "tie": {
+    "en": "Born in Brisbane; studied at QUT",
+    "pt": "Nasceu em Brisbane e estudou na QUT"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Christopher_Trotter"
+    },
+    {
+     "t": "Official site",
+     "u": "https://www.trotter.com.au/"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Christopher Trotter — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Christopher_Trotter"
+    },
+    {
+     "t": "Christopher Trotter CV — Trotter Sculpture",
+     "u": "https://www.trotter.com.au/trotter/CV.html"
+    }
+   ]
+  }
+ ]
+}

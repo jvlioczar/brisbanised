@@ -1,0 +1,38 @@
+# -*- coding: utf-8 -*-
+"""Scan the generated site: broken internal links, leftover placeholders, empty titles, wrong lang.
+Usage: python tools/check_site.py   (run from the brisbane folder, after build.py)"""
+import glob, os, re, sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+os.chdir(ROOT)
+pages = [p.replace(os.sep, '/') for p in glob.glob('**/*.html', recursive=True) if not p.startswith('tools')]
+bad_links, flags = set(), []
+for p in pages:
+    s = open(p, encoding='utf-8').read()
+    base = os.path.dirname(p)
+    for h in re.findall(r'href="([^"#?]*)(?:[#?][^"]*)?"', s):
+        if not h or h.startswith(('http', 'mailto:', 'data:')):
+            continue
+        t = h.lstrip('/') if h.startswith('/') else os.path.normpath(os.path.join(base, h)).replace(os.sep, '/')
+        if t in ('', '.') or h.endswith('/'):
+            t = (t.rstrip('/') + '/index.html').lstrip('/') if t not in ('', '.') else 'index.html'
+        if not os.path.exists(t):
+            bad_links.add((p, h))
+    body = re.sub(r'<script.*?</script>', '', s.split('</head>', 1)[-1], flags=re.S)
+    body = re.sub(r'<style.*?</style>', '', body, flags=re.S)
+    for pat in ('PLACEHOLDER', 'undefined', '>None<', '="None"', 'TODO', '{{', '}}'):
+        if pat in body:
+            flags.append((p, pat))
+    t = re.search(r'<title>(.*?)</title>', s)
+    if not t or not t.group(1).strip():
+        flags.append((p, 'empty title'))
+    if p.startswith('pt/') and 'lang="pt-BR"' not in s:
+        flags.append((p, 'lang'))
+print('pages', len(pages), '(en', len([p for p in pages if not p.startswith('pt/')]), '/ pt', len([p for p in pages if p.startswith('pt/')]), ')')
+print('broken internal links', len(bad_links))
+for x in sorted(bad_links)[:30]:
+    print('  ', x)
+print('flags', len(flags))
+for x in flags[:30]:
+    print('  ', x)
+sys.exit(1 if bad_links or flags else 0)

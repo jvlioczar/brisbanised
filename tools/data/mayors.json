@@ -1,0 +1,624 @@
+{
+ "checked": "2026-11-30",
+ "intro": {
+  "en": "Brisbane has had a mayor since the Municipality of Brisbane elected its first council in 1859, and the town became the City of Brisbane in 1903. Since the 1925 amalgamation that created Greater Brisbane, the office has been Lord Mayor of the City of Brisbane, today elected directly by voters across the whole city.",
+  "pt": "Brisbane tem prefeito desde que o Município de Brisbane elegeu sua primeira câmara, em 1859; a cidade recebeu o título de City of Brisbane em 1903. Desde a fusão de 1925, que criou a Grande Brisbane, o cargo é o de Lord Mayor da City of Brisbane, hoje eleito diretamente pelos eleitores de toda a cidade."
+ },
+ "mayors": [
+  {
+   "name": "John Petrie",
+   "title": "mayor",
+   "from": 1859,
+   "to": 1862,
+   "wiki": "https://en.wikipedia.org/wiki/John_Petrie",
+   "note": {
+    "en": "First mayor of Brisbane",
+    "pt": "Primeiro prefeito de Brisbane"
+   },
+   "slug": "john-petrie"
+  },
+  {
+   "name": "Thomas Blacket Stephens",
+   "title": "mayor",
+   "from": 1862,
+   "to": 1862,
+   "wiki": "https://en.wikipedia.org/wiki/Thomas_Blacket_Stephens"
+  },
+  {
+   "name": "George Edmondstone",
+   "title": "mayor",
+   "from": 1863,
+   "to": 1863,
+   "wiki": "https://en.wikipedia.org/wiki/George_Edmondstone"
+  },
+  {
+   "name": "Joshua Jeays",
+   "title": "mayor",
+   "from": 1864,
+   "to": 1864,
+   "wiki": "https://en.wikipedia.org/wiki/Joshua_Jeays"
+  },
+  {
+   "name": "Albert John Hockings",
+   "title": "mayor",
+   "from": 1865,
+   "to": 1865,
+   "wiki": "https://en.wikipedia.org/wiki/Albert_John_Hockings"
+  },
+  {
+   "name": "Richard Warry",
+   "title": "mayor",
+   "from": 1866,
+   "to": 1866,
+   "wiki": "https://en.wikipedia.org/wiki/Richard_Warry"
+  },
+  {
+   "name": "Albert John Hockings",
+   "title": "mayor",
+   "from": 1867,
+   "to": 1867,
+   "wiki": "https://en.wikipedia.org/wiki/Albert_John_Hockings",
+   "note": {
+    "en": "Second term",
+    "pt": "Segundo mandato"
+   }
+  },
+  {
+   "name": "John Hardgrave",
+   "title": "mayor",
+   "from": 1868,
+   "to": 1869,
+   "wiki": "https://en.wikipedia.org/wiki/John_Hardgrave"
+  },
+  {
+   "name": "William Pettigrew",
+   "title": "mayor",
+   "from": 1870,
+   "to": 1870,
+   "wiki": "https://en.wikipedia.org/wiki/William_Pettigrew_(politician)"
+  },
+  {
+   "name": "Francis Murray",
+   "title": "mayor",
+   "from": 1871,
+   "to": 1871,
+   "wiki": "https://en.wikipedia.org/wiki/Francis_Murray_(mayor)"
+  },
+  {
+   "name": "Edward Joseph Baines",
+   "title": "mayor",
+   "from": 1872,
+   "to": 1872,
+   "wiki": "https://en.wikipedia.org/wiki/Edward_Joseph_Baines"
+  },
+  {
+   "name": "James Swan",
+   "title": "mayor",
+   "from": 1873,
+   "to": 1875,
+   "wiki": "https://en.wikipedia.org/wiki/James_Swan_(mayor_of_Brisbane)"
+  },
+  {
+   "name": "Richard Ash Kingsford",
+   "title": "mayor",
+   "from": 1876,
+   "to": 1876,
+   "wiki": "https://en.wikipedia.org/wiki/Richard_Ash_Kingsford"
+  },
+  {
+   "name": "Alfred Hubbard",
+   "title": "mayor",
+   "from": 1877,
+   "to": 1878,
+   "wiki": "https://en.wikipedia.org/wiki/Alfred_Hubbard_(mayor)"
+  },
+  {
+   "name": "John Daniel Heal",
+   "title": "mayor",
+   "from": 1879,
+   "to": 1879,
+   "wiki": "https://en.wikipedia.org/wiki/John_Daniel_Heal"
+  },
+  {
+   "name": "John Sinclair",
+   "title": "mayor",
+   "from": 1880,
+   "to": 1881,
+   "wiki": "https://en.wikipedia.org/wiki/John_Sinclair_(mayor)"
+  },
+  {
+   "name": "Robert Porter",
+   "title": "mayor",
+   "from": 1882,
+   "to": 1882,
+   "wiki": "https://en.wikipedia.org/wiki/Robert_Porter_(Brisbane_politician)"
+  },
+  {
+   "name": "Abram Robertson Byram",
+   "title": "mayor",
+   "from": 1883,
+   "to": 1883,
+   "wiki": "https://en.wikipedia.org/wiki/Abram_Robertson_Byram"
+  },
+  {
+   "name": "John McMaster",
+   "title": "mayor",
+   "from": 1884,
+   "to": 1884,
+   "wiki": "https://en.wikipedia.org/wiki/John_McMaster_(mayor)",
+   "note": {
+    "en": "First of five terms",
+    "pt": "Primeiro de cinco mandatos"
+   }
+  },
+  {
+   "name": "Benjamin Harris Babbidge",
+   "title": "mayor",
+   "from": 1885,
+   "to": 1885,
+   "wiki": "https://en.wikipedia.org/wiki/Benjamin_Harris_Babbidge"
+  },
+  {
+   "name": "James Hipwood",
+   "title": "mayor",
+   "from": 1886,
+   "to": 1887,
+   "wiki": "https://en.wikipedia.org/wiki/James_Hipwood"
+  },
+  {
+   "name": "Richard Southall",
+   "title": "mayor",
+   "from": 1888,
+   "to": 1888,
+   "wiki": "https://en.wikipedia.org/wiki/Richard_Southall"
+  },
+  {
+   "name": "William McNaughton Galloway",
+   "title": "mayor",
+   "from": 1889,
+   "to": 1889,
+   "wiki": "https://en.wikipedia.org/wiki/William_McNaughton_Galloway"
+  },
+  {
+   "name": "John McMaster",
+   "title": "mayor",
+   "from": 1890,
+   "to": 1890,
+   "wiki": "https://en.wikipedia.org/wiki/John_McMaster_(mayor)",
+   "note": {
+    "en": "Second term",
+    "pt": "Segundo mandato"
+   }
+  },
+  {
+   "name": "John Allworth Clark",
+   "title": "mayor",
+   "from": 1891,
+   "to": 1891,
+   "wiki": "https://en.wikipedia.org/wiki/John_Allworth_Clark"
+  },
+  {
+   "name": "George Watson",
+   "title": "mayor",
+   "from": 1892,
+   "to": 1892,
+   "wiki": "https://en.wikipedia.org/wiki/George_Watson_(mayor)"
+  },
+  {
+   "name": "John McMaster",
+   "title": "mayor",
+   "from": 1893,
+   "to": 1893,
+   "wiki": "https://en.wikipedia.org/wiki/John_McMaster_(mayor)",
+   "note": {
+    "en": "Third term",
+    "pt": "Terceiro mandato"
+   }
+  },
+  {
+   "name": "Robert Fraser",
+   "title": "mayor",
+   "from": 1894,
+   "to": 1895,
+   "wiki": "https://en.wikipedia.org/wiki/Robert_Fraser_(politician)"
+  },
+  {
+   "name": "Robert Woods Thurlow",
+   "title": "mayor",
+   "from": 1896,
+   "to": 1896,
+   "wiki": "https://en.wikipedia.org/wiki/Robert_Woods_Thurlow"
+  },
+  {
+   "name": "John McMaster",
+   "title": "mayor",
+   "from": 1897,
+   "to": 1897,
+   "wiki": "https://en.wikipedia.org/wiki/John_McMaster_(mayor)",
+   "note": {
+    "en": "Fourth term",
+    "pt": "Quarto mandato"
+   }
+  },
+  {
+   "name": "William Thorne",
+   "title": "mayor",
+   "from": 1898,
+   "to": 1898,
+   "wiki": "https://en.wikipedia.org/wiki/William_Thorne_(mayor_of_Brisbane)"
+  },
+  {
+   "name": "William Andrew Seal",
+   "title": "mayor",
+   "from": 1899,
+   "to": 1899,
+   "wiki": "https://en.wikipedia.org/wiki/William_Andrew_Seal"
+  },
+  {
+   "name": "James Nicol Robinson",
+   "title": "mayor",
+   "from": 1900,
+   "to": 1900,
+   "wiki": "https://en.wikipedia.org/wiki/James_Nicol_Robinson"
+  },
+  {
+   "name": "Thomas Proe",
+   "title": "mayor",
+   "from": 1901,
+   "to": 1901,
+   "wiki": "https://en.wikipedia.org/wiki/Thomas_Proe"
+  },
+  {
+   "name": "Leslie Corrie",
+   "title": "mayor",
+   "from": 1902,
+   "to": 1903,
+   "wiki": "https://en.wikipedia.org/wiki/Leslie_Corrie",
+   "note": {
+    "en": "Mayor when Brisbane became a city",
+    "pt": "Prefeito quando Brisbane virou cidade"
+   }
+  },
+  {
+   "name": "Thomas Rees",
+   "title": "mayor",
+   "from": 1904,
+   "to": 1904,
+   "wiki": "https://en.wikipedia.org/wiki/Thomas_Rees_(mayor)"
+  },
+  {
+   "name": "Thomas Proe",
+   "title": "mayor",
+   "from": 1905,
+   "to": 1905,
+   "wiki": "https://en.wikipedia.org/wiki/Thomas_Proe",
+   "note": {
+    "en": "Second term",
+    "pt": "Segundo mandato"
+   }
+  },
+  {
+   "name": "John Crase",
+   "title": "mayor",
+   "from": 1906,
+   "to": 1906,
+   "wiki": "https://en.wikipedia.org/wiki/John_Crase"
+  },
+  {
+   "name": "William Murray Thompson",
+   "title": "mayor",
+   "from": 1907,
+   "to": 1907,
+   "wiki": "https://en.wikipedia.org/wiki/William_Murray_Thompson"
+  },
+  {
+   "name": "Charles Packenham Buchanan",
+   "title": "mayor",
+   "from": 1908,
+   "to": 1908,
+   "wiki": "https://en.wikipedia.org/wiki/Charles_Pakenham_Buchanan"
+  },
+  {
+   "name": "Thomas Wilson",
+   "title": "mayor",
+   "from": 1909,
+   "to": 1909,
+   "wiki": "https://en.wikipedia.org/wiki/Thomas_Wilson_(Queensland_politician)"
+  },
+  {
+   "name": "John Hetherington",
+   "title": "mayor",
+   "from": 1910,
+   "to": 1910,
+   "wiki": "https://en.wikipedia.org/wiki/John_Hetherington_(mayor)"
+  },
+  {
+   "name": "Harry Diddams",
+   "title": "mayor",
+   "from": 1911,
+   "to": 1911,
+   "wiki": "https://en.wikipedia.org/wiki/Harry_Diddams"
+  },
+  {
+   "name": "Alfred John Raymond",
+   "title": "mayor",
+   "from": 1912,
+   "to": 1912,
+   "wiki": "https://en.wikipedia.org/wiki/Alfred_John_Raymond"
+  },
+  {
+   "name": "Harry Doggett",
+   "title": "mayor",
+   "from": 1913,
+   "to": 1913,
+   "wiki": "https://en.wikipedia.org/wiki/Harry_Doggett"
+  },
+  {
+   "name": "Charles Moffatt Jenkinson",
+   "title": "mayor",
+   "from": 1914,
+   "to": 1914,
+   "wiki": "https://en.wikipedia.org/wiki/Charles_Moffatt_Jenkinson"
+  },
+  {
+   "name": "George Down",
+   "title": "mayor",
+   "from": 1915,
+   "to": 1915,
+   "wiki": "https://en.wikipedia.org/wiki/George_Down"
+  },
+  {
+   "name": "John Hetherington",
+   "title": "mayor",
+   "from": 1916,
+   "to": 1917,
+   "wiki": "https://en.wikipedia.org/wiki/John_Hetherington_(mayor)",
+   "note": {
+    "en": "Second term",
+    "pt": "Segundo mandato"
+   }
+  },
+  {
+   "name": "John McMaster",
+   "title": "mayor",
+   "from": 1918,
+   "to": 1919,
+   "wiki": "https://en.wikipedia.org/wiki/John_McMaster_(mayor)",
+   "note": {
+    "en": "Fifth term",
+    "pt": "Quinto mandato"
+   }
+  },
+  {
+   "name": "Charles Packenham Buchanan",
+   "title": "mayor",
+   "from": 1919,
+   "to": 1919,
+   "wiki": "https://en.wikipedia.org/wiki/Charles_Pakenham_Buchanan",
+   "note": {
+    "en": "Second term",
+    "pt": "Segundo mandato"
+   }
+  },
+  {
+   "name": "James Francis Maxwell",
+   "title": "mayor",
+   "from": 1920,
+   "to": 1921,
+   "wiki": "https://en.wikipedia.org/wiki/James_Francis_Maxwell"
+  },
+  {
+   "name": "Harry Diddams",
+   "title": "mayor",
+   "from": 1921,
+   "to": 1924,
+   "wiki": "https://en.wikipedia.org/wiki/Harry_Diddams",
+   "note": {
+    "en": "Second term",
+    "pt": "Segundo mandato"
+   }
+  },
+  {
+   "name": "Maurice Barry",
+   "title": "mayor",
+   "from": 1924,
+   "to": 1925,
+   "wiki": "https://en.wikipedia.org/wiki/Maurice_Barry"
+  },
+  {
+   "name": "Thomas Wilson",
+   "title": "mayor",
+   "from": 1925,
+   "to": 1925,
+   "wiki": "https://en.wikipedia.org/wiki/Thomas_Wilson_(Queensland_politician)",
+   "note": {
+    "en": "Second term",
+    "pt": "Segundo mandato"
+   }
+  },
+  {
+   "name": "William Jolly",
+   "title": "lord_mayor",
+   "from": 1925,
+   "to": 1931,
+   "party": "United",
+   "wiki": "https://en.wikipedia.org/wiki/William_Jolly",
+   "note": {
+    "en": "First Lord Mayor of Brisbane",
+    "pt": "Primeiro lord mayor de Brisbane"
+   },
+   "slug": "william-jolly"
+  },
+  {
+   "name": "Archibald Watson",
+   "title": "lord_mayor",
+   "from": 1931,
+   "to": 1931,
+   "wiki": "https://en.wikipedia.org/wiki/Archibald_Watson_(mayor)"
+  },
+  {
+   "name": "John William Greene",
+   "title": "lord_mayor",
+   "from": 1931,
+   "to": 1934,
+   "party": "Progressive",
+   "wiki": "https://en.wikipedia.org/wiki/John_William_Greene"
+  },
+  {
+   "name": "Alfred James Jones",
+   "title": "lord_mayor",
+   "from": 1934,
+   "to": 1940,
+   "party": "Labor",
+   "wiki": "https://en.wikipedia.org/wiki/Alfred_James_Jones"
+  },
+  {
+   "name": "John Beals Chandler",
+   "title": "lord_mayor",
+   "from": 1940,
+   "to": 1952,
+   "party": "Citizens' Municipal Organisation",
+   "wiki": "https://en.wikipedia.org/wiki/John_Beals_Chandler",
+   "slug": "john-beals-chandler"
+  },
+  {
+   "name": "Frank Roberts",
+   "title": "lord_mayor",
+   "from": 1952,
+   "to": 1955,
+   "party": "Labor",
+   "wiki": "https://en.wikipedia.org/wiki/Frank_Roberts_(Australian_politician)"
+  },
+  {
+   "name": "Reg Groom",
+   "title": "lord_mayor",
+   "from": 1955,
+   "to": 1961,
+   "party": "Citizens' Municipal Organisation",
+   "wiki": "https://en.wikipedia.org/wiki/Reg_Groom"
+  },
+  {
+   "name": "Clem Jones",
+   "title": "lord_mayor",
+   "from": 1961,
+   "to": 1975,
+   "party": "Labor",
+   "wiki": "https://en.wikipedia.org/wiki/Clem_Jones",
+   "slug": "clem-jones",
+   "note": {
+    "en": "Longest-serving Lord Mayor",
+    "pt": "Lord mayor com o mandato mais longo"
+   }
+  },
+  {
+   "name": "Bryan Walsh",
+   "title": "lord_mayor",
+   "from": 1975,
+   "to": 1976,
+   "party": "Labor",
+   "wiki": "https://en.wikipedia.org/wiki/Bryan_Walsh"
+  },
+  {
+   "name": "Frank Sleeman",
+   "title": "lord_mayor",
+   "from": 1976,
+   "to": 1982,
+   "party": "Labor",
+   "wiki": "https://en.wikipedia.org/wiki/Frank_Sleeman"
+  },
+  {
+   "name": "Roy Harvey",
+   "title": "lord_mayor",
+   "from": 1982,
+   "to": 1985,
+   "party": "Labor",
+   "wiki": "https://en.wikipedia.org/wiki/Roy_Harvey_(politician)"
+  },
+  {
+   "name": "Sallyanne Atkinson",
+   "title": "lord_mayor",
+   "from": 1985,
+   "to": 1991,
+   "party": "Liberal",
+   "wiki": "https://en.wikipedia.org/wiki/Sallyanne_Atkinson",
+   "slug": "sallyanne-atkinson",
+   "note": {
+    "en": "First woman Lord Mayor of Brisbane",
+    "pt": "Primeira mulher lord mayor de Brisbane"
+   }
+  },
+  {
+   "name": "Jim Soorley",
+   "title": "lord_mayor",
+   "from": 1991,
+   "to": 2003,
+   "party": "Labor",
+   "wiki": "https://en.wikipedia.org/wiki/Jim_Soorley",
+   "slug": "jim-soorley"
+  },
+  {
+   "name": "Tim Quinn",
+   "title": "lord_mayor",
+   "from": 2003,
+   "to": 2004,
+   "party": "Labor",
+   "wiki": "https://en.wikipedia.org/wiki/Tim_Quinn"
+  },
+  {
+   "name": "Campbell Newman",
+   "title": "lord_mayor",
+   "from": 2004,
+   "to": 2011,
+   "party": "Liberal; LNP from 2008",
+   "wiki": "https://en.wikipedia.org/wiki/Campbell_Newman",
+   "slug": "campbell-newman",
+   "note": {
+    "en": "Later Premier of Queensland, 2012–2015",
+    "pt": "Depois premier de Queensland, 2012–2015"
+   }
+  },
+  {
+   "name": "Graham Quirk",
+   "title": "lord_mayor",
+   "from": 2011,
+   "to": 2019,
+   "party": "LNP",
+   "wiki": "https://en.wikipedia.org/wiki/Graham_Quirk",
+   "slug": "graham-quirk"
+  },
+  {
+   "name": "Adrian Schrinner",
+   "title": "lord_mayor",
+   "from": 2019,
+   "party": "LNP",
+   "wiki": "https://en.wikipedia.org/wiki/Adrian_Schrinner",
+   "slug": "adrian-schrinner",
+   "note": {
+    "en": "In office",
+    "pt": "No cargo"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "t": "Council history: Brisbane's Lord Mayors — Brisbane City Council",
+   "u": "https://www.brisbane.qld.gov.au/about-council/news-and-community-updates/council-history"
+  },
+  {
+   "t": "Lord Mayor of Brisbane — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Lord_Mayor_of_Brisbane"
+  },
+  {
+   "t": "Town of Brisbane — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Town_of_Brisbane"
+  },
+  {
+   "t": "The Mayors of Brisbane (The Queenslander, 6 February 1892) — Trove, National Library of Australia",
+   "u": "https://trove.nla.gov.au/newspaper/article/19821047"
+  },
+  {
+   "t": "Brisbane Mayors buried in Toowong Cemetery — Friends of Toowong Cemetery",
+   "u": "https://fotc.au/stories/brisbane-mayors"
+  }
+ ]
+}

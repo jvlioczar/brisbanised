@@ -1,0 +1,53 @@
+{
+ "slug": "kangaroo-point",
+ "name": "Kangaroo Point",
+ "checked": "2026-11-30",
+ "intro": {
+  "en": "Kangaroo Point is a narrow peninsula wrapped on three sides by the Brisbane River, facing the CBD and the City Botanic Gardens across the water. Its western edge is a wall of sheer cliffs, the riverside paths below are busy with walkers, cyclists and climbers, and the tip of the point is now a cluster of apartment towers, while streets further south keep Queenslander houses and low-rise flats.\n\nThe peninsula's shape mattered long before the city: Aboriginal hunters used narrow pockets of land like this one to drive game toward nets, according to a University of Queensland study. From about 1826 convicts quarried the cliffs' volcanic Brisbane tuff for the penal settlement's buildings, including the Commissariat Store; quarrying passed to private builders and then to the authorities, and only ended in 1976, leaving the cliffs as they stand today. Land sales began in 1843, and wharves, a sawmill, brickworks and engineering shops followed; Evans Deakin built ships here until 1976.\n\nThe Story Bridge, designed by John Bradfield and opened in 1940, lands at Kangaroo Point and remains the suburb's signature view, joined in December 2024 by the Kangaroo Point Bridge, a walking and cycling link to the city. Heritage homes such as Shafston House survive among the high-rises, and the cliff-top parks are a favourite spot for city views.",
+  "pt": "Kangaroo Point é uma península estreita cercada pelo rio Brisbane por três lados, de frente para o centro e o City Botanic Gardens do outro lado da água. A margem oeste é uma muralha de penhascos a pique, os caminhos à beira do rio vivem cheios de pedestres, ciclistas e escaladores, e a ponta da península hoje é um aglomerado de torres de apartamentos, enquanto as ruas mais ao sul guardam Queenslanders e prédios baixos.\n\nO formato da península importava muito antes da cidade: caçadores aborígenes usavam faixas estreitas de terra como esta para encurralar a caça em direção às redes, segundo um estudo da University of Queensland. A partir de cerca de 1826, condenados extraíram dos penhascos o tufo vulcânico de Brisbane para os prédios do assentamento penal, entre eles o Commissariat Store; a pedreira passou depois a construtores particulares e às autoridades, e só parou em 1976, deixando os penhascos como são hoje. A venda de terrenos começou em 1843, e vieram trapiches, serraria, olaria e oficinas mecânicas; o estaleiro Evans Deakin construiu navios aqui até 1976.\n\nA Story Bridge, projetada por John Bradfield e inaugurada em 1940, desce em Kangaroo Point e continua sendo a imagem-símbolo do bairro, agora acompanhada pela Kangaroo Point Bridge, ligação para pedestres e ciclistas até o centro aberta em dezembro de 2024. Casas históricas como a Shafston House resistem entre as torres, e os parques no alto dos penhascos são um dos lugares favoritos para ver a cidade."
+ },
+ "known_for": [
+  {
+   "en": "Kangaroo Point Cliffs, an old convict quarry now loved by climbers",
+   "pt": "Kangaroo Point Cliffs, antiga pedreira de condenados, hoje adorada por escaladores"
+  },
+  {
+   "en": "The Story Bridge, opened in 1940",
+   "pt": "A Story Bridge, inaugurada em 1940"
+  },
+  {
+   "en": "Kangaroo Point Bridge, a walking and cycling link to the CBD",
+   "pt": "Kangaroo Point Bridge, ligação a pé e de bicicleta com o centro"
+  },
+  {
+   "en": "Shafston House, a heritage-listed riverside residence from the 1850s",
+   "pt": "Shafston House, residência tombada dos anos 1850 à beira do rio"
+  }
+ ],
+ "sources": [
+  {
+   "t": "Kangaroo Point — Queensland Places",
+   "u": "https://queenslandplaces.com.au/kangaroo-point"
+  },
+  {
+   "t": "Kangaroo Point, Queensland — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Kangaroo_Point,_Queensland"
+  },
+  {
+   "t": "Kangaroo Point Cliffs — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Kangaroo_Point_Cliffs"
+  },
+  {
+   "t": "Uncovering the foundation stones of Brisbane's urban landscape — Queen's Wharf Brisbane",
+   "u": "https://queenswharfbrisbane.com.au/news/uncovering-foundation-stones-brisbanes-urban-landscape/"
+  },
+  {
+   "t": "Kangaroo Point Bridge — Brisbane City Council",
+   "u": "https://www.brisbane.qld.gov.au/transport-and-parking/transport-projects/bridges-for-brisbane/kangaroo-point-bridge"
+  },
+  {
+   "t": "Aboriginal Places of Inner Brisbane — Aboriginal Environments Research Centre, University of Queensland",
+   "u": "https://adp.uq.edu.au/files/13189/Aboriginal-Places-of-Inner-Brisbane-2022.pdf"
+  }
+ ]
+}

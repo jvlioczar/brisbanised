@@ -1,0 +1,290 @@
+{
+ "slug": "music-of-brisbane",
+ "order": 20,
+ "date": "2026-11-30",
+ "title": {
+  "en": "Brisbane's most famous music artists",
+  "pt": "Os artistas musicais mais famosos de Brisbane"
+ },
+ "dek": {
+  "en": "From three brothers singing at a speedway in Redcliffe to a Gamilaraay songwriter's love letter to Meanjin: eleven acts that grew up in, or started out in, Greater Brisbane. Turn it up.",
+  "pt": "De três irmãos cantando num autódromo em Redcliffe à carta de amor de uma compositora Gamilaraay para Meanjin: onze nomes que cresceram ou começaram na Grande Brisbane. Aumenta o som."
+ },
+ "image": "File:Bee Gees Way Redcliffe-1 (21078752434).jpg",
+ "intro": {
+  "en": "Brisbane has a habit of sending music out into the world, and the world keeps listening. Some of these artists were born here, some arrived as children, and some only came together here, but each one has a documented Brisbane chapter, and several have been honoured by the city in return: a walkway in Redcliffe, a mural on Roma Street, a bridge over the river.\n\nThe list runs roughly in order of when each act took off, from the late 1950s to the 2020s, so think of it as a playlist with a history lesson built in.",
+  "pt": "Brisbane tem o hábito de mandar música para o mundo, e o mundo não para de ouvir. Alguns destes artistas nasceram aqui, outros chegaram ainda crianças e outros só se juntaram aqui, mas todos têm um capítulo brisbanense documentado, e vários foram homenageados pela cidade em troca: um calçadão em Redcliffe, um mural na Roma Street, uma ponte sobre o rio.\n\nA lista segue mais ou menos a ordem em que cada nome despontou, do fim dos anos 1950 aos anos 2020, então pense nela como uma playlist com aula de história embutida."
+ },
+ "items": [
+  {
+   "title": {
+    "en": "Bee Gees",
+    "pt": "Bee Gees"
+   },
+   "text": {
+    "en": "The Gibb family emigrated from England in 1958 and settled in Redcliffe, on the bay north of the city. Barry, Robin and Maurice sang between races at the Redcliffe Speedway from 1960, keeping the coins the crowd tossed onto the track, and a Brisbane radio presenter gave them the initials that became their name. In 2013 the council opened Bee Gees Way, a 70-metre laneway of photos, album covers and a statue on the Redcliffe foreshore, planned with Barry Gibb.",
+    "pt": "A família Gibb emigrou da Inglaterra em 1958 e se instalou em Redcliffe, na baía ao norte da cidade. Barry, Robin e Maurice cantavam nos intervalos das corridas do Redcliffe Speedway a partir de 1960, ficando com as moedas que o público jogava na pista, e um radialista de Brisbane lhes deu as iniciais que viraram o nome do grupo. Em 2013 a prefeitura inaugurou a Bee Gees Way, uma viela de 70 metros com fotos, capas de discos e uma estátua na orla de Redcliffe, planejada junto com Barry Gibb."
+   },
+   "image": "File:Bee Gees Way Redcliffe-1 (21078752434).jpg",
+   "place_slug": "redcliffe",
+   "sources": [
+    {
+     "t": "Bee Gees — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Bee_Gees"
+    },
+    {
+     "t": "Bee Gees Way — City of Moreton Bay",
+     "u": "https://www.moretonbay.qld.gov.au/Services/Arts-Culture-Heritage/Creative-Festivals-And-Experiences/Bee-Gees-Way"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "The Saints",
+    "pt": "The Saints"
+   },
+   "text": {
+    "en": "Chris Bailey, Ed Kuepper and Ivor Hay formed the band in Brisbane in 1973 and rehearsed in a rented house on Petrie Terrace, which they also ran as a makeshift venue. Their single \"(I'm) Stranded\", recorded in Brisbane and released in September 1976, came out months before the debuts of the Sex Pistols and The Clash, and is counted as the first punk record released outside the United States. The State Library of Queensland lists its copy among the treasures of the John Oxley Library.",
+    "pt": "Chris Bailey, Ed Kuepper e Ivor Hay formaram a banda em Brisbane em 1973 e ensaiavam numa casa alugada na Petrie Terrace, que também funcionava como casa de shows improvisada. O single \"(I'm) Stranded\", gravado em Brisbane e lançado em setembro de 1976, saiu meses antes das estreias dos Sex Pistols e do The Clash e é considerado o primeiro disco punk lançado fora dos Estados Unidos. A State Library of Queensland inclui seu exemplar entre os tesouros da John Oxley Library."
+   },
+   "image": "File:The Saints (Australian band).jpg",
+   "sources": [
+    {
+     "t": "The Saints (Australian band) — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/The_Saints_(Australian_band)"
+    },
+    {
+     "t": "(I'm) Stranded / No Time, The Saints 1976: treasure collection of the John Oxley Library — State Library of Queensland",
+     "u": "https://www.slq.qld.gov.au/blog/im-stranded-no-time-saints-1976-treasure-collection-john-oxley-library"
+    },
+    {
+     "t": "(I'm) Stranded, The Saints — National Film and Sound Archive",
+     "u": "https://www.nfsa.gov.au/collection/curated/im-stranded-saints"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "The Go-Betweens",
+    "pt": "The Go-Betweens"
+   },
+   "text": {
+    "en": "Robert Forster and Grant McLennan met studying at the University of Queensland and started the band in Brisbane in December 1977. Their literate, melodic records, from <em>Send Me a Lullaby</em> (1981) to <em>16 Lovers Lane</em> (1988) with \"Streets of Your Town\", made them one of Australia's most admired indie bands; McLennan died in 2006. In 2010 the city named a new river crossing the Go Between Bridge after a public vote.",
+    "pt": "Robert Forster e Grant McLennan se conheceram estudando na University of Queensland e criaram a banda em Brisbane em dezembro de 1977. Os discos melódicos e literários, de <em>Send Me a Lullaby</em> (1981) a <em>16 Lovers Lane</em> (1988), com \"Streets of Your Town\", fizeram deles uma das bandas independentes mais admiradas da Austrália; McLennan morreu em 2006. Em 2010 a cidade batizou uma nova travessia do rio de Go Between Bridge, depois de uma votação pública."
+   },
+   "place_slug": "go-between-bridge",
+   "sources": [
+    {
+     "t": "The Go-Betweens — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/The_Go-Betweens"
+    },
+    {
+     "t": "The Go-Betweens receive hometown bridge name honour — Uncut",
+     "u": "https://uncut.co.uk/news/the-go-betweens-receive-hometown-bridge-name-honour-51644"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Savage Garden",
+    "pt": "Savage Garden"
+   },
+   "text": {
+    "en": "Darren Hayes and Daniel Jones met in a Brisbane covers band and broke away as a duo in 1994. Their 1997 debut album produced \"I Want You\", \"To the Moon and Back\" and \"Truly Madly Deeply\", which went to number one in the United States, and at the ARIA Awards that year they won ten trophies, a record for a single night. The duo split in 2001 after two albums.",
+    "pt": "Darren Hayes e Daniel Jones se conheceram numa banda de covers de Brisbane e saíram dela como dupla em 1994. O álbum de estreia, de 1997, trouxe \"I Want You\", \"To the Moon and Back\" e \"Truly Madly Deeply\", que chegou ao primeiro lugar nos Estados Unidos, e no ARIA Awards daquele ano a dupla levou dez troféus, recorde para uma única noite. Os dois se separaram em 2001, depois de dois álbuns."
+   },
+   "image": "File:DarrenHayes2012.jpg",
+   "sources": [
+    {
+     "t": "Savage Garden — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Savage_Garden"
+    },
+    {
+     "t": "ARIA Music Awards of 1997 — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/ARIA_Music_Awards_of_1997"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Powderfinger",
+    "pt": "Powderfinger"
+   },
+   "text": {
+    "en": "Formed in Brisbane in 1989, Powderfinger put five studio albums in a row at number one in Australia, from <em>Internationalist</em> (1998) to <em>Golden Rule</em> (2009), won 18 ARIA Awards and saw \"These Days\" reach the top of triple j's Hottest 100 for 1999. They said goodbye at Brisbane's Riverstage on 13 November 2010. In October 2026 the band announced a national reunion tour from September 2027.",
+    "pt": "Formado em Brisbane em 1989, o Powderfinger emplacou cinco álbuns de estúdio seguidos em primeiro lugar na Austrália, de <em>Internationalist</em> (1998) a <em>Golden Rule</em> (2009), ganhou 18 prêmios ARIA e viu \"These Days\" chegar ao topo do Hottest 100 da triple j de 1999. A despedida foi no Riverstage de Brisbane, em 13 de novembro de 2010. Em outubro de 2026 a banda anunciou uma turnê de reencontro pelo país a partir de setembro de 2027."
+   },
+   "image": "File:Powderfinger September 2007.jpg",
+   "sources": [
+    {
+     "t": "Powderfinger — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Powderfinger"
+    },
+    {
+     "t": "Brisbane rock legends reunite for national tour — InDaily",
+     "u": "https://www.indailysa.com.au/news/just-in/2026/10/09/brisbane-rock-legends-reunite-for-national-tour"
+    },
+    {
+     "t": "Powderfinger at the ARIAs — ARIA",
+     "u": "https://www.aria.com.au/awards/news/powderfinger-at-the-arias"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Keith Urban",
+    "pt": "Keith Urban"
+   },
+   "text": {
+    "en": "Born in Whangārei, New Zealand, in 1967, Keith Urban moved with his parents to Caboolture, on Brisbane's northern edge, when he was two. He went to Caboolture State High School, played the Northern Suburbs Country Music Club at Bald Hills as a boy and won a Golden Guitar at Tamworth with Brisbane singer Jenny Wilson before leaving for Nashville in 1992. He has since won four Grammy Awards.",
+    "pt": "Nascido em Whangārei, na Nova Zelândia, em 1967, Keith Urban se mudou com os pais para Caboolture, no limite norte de Brisbane, aos dois anos. Estudou na Caboolture State High School, tocava ainda menino no Northern Suburbs Country Music Club, em Bald Hills, e ganhou um Golden Guitar em Tamworth com a cantora brisbanense Jenny Wilson antes de partir para Nashville em 1992. Desde então ganhou quatro prêmios Grammy."
+   },
+   "image": "File:Keith Urban 2020.jpg",
+   "sources": [
+    {
+     "t": "Keith Urban — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Keith_Urban"
+    },
+    {
+     "t": "Past students: Keith Urban — Caboolture State High School",
+     "u": "https://cabooltureshs.eq.edu.au/our-community/past-students/keith-urban"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "The Veronicas",
+    "pt": "The Veronicas"
+   },
+   "text": {
+    "en": "Identical twins Jessica and Lisa Origliasso were born in Brisbane in 1984, grew up in its north-western suburbs and launched The Veronicas in 2004. Their first two albums each reached number two in Australia, \"Hook Me Up\" gave them their first local number one, and \"Untouched\" (2007) climbed to 17 on the US Billboard Hot 100 and into the UK top ten.",
+    "pt": "As gêmeas idênticas Jessica e Lisa Origliasso nasceram em Brisbane em 1984, cresceram nos subúrbios do noroeste da cidade e lançaram The Veronicas em 2004. Os dois primeiros álbuns chegaram ao segundo lugar na Austrália, \"Hook Me Up\" deu a elas o primeiro número um no país, e \"Untouched\" (2007) alcançou o 17º lugar na Billboard Hot 100 dos Estados Unidos e entrou no top 10 britânico."
+   },
+   "image": "File:The Veronicas 2012.jpg",
+   "sources": [
+    {
+     "t": "The Veronicas — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/The_Veronicas"
+    },
+    {
+     "t": "Veronicas — Encyclopedia.com",
+     "u": "https://www.encyclopedia.com/education/news-wires-white-papers-and-books/veronicas"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Sheppard",
+    "pt": "Sheppard"
+   },
+   "text": {
+    "en": "Siblings George and Amy Sheppard grew up in Port Moresby, Papua New Guinea, before their family moved to Brisbane, where they started the band in 2009; their sister Emma joined later. In April 2014 \"Geronimo\" knocked Pharrell Williams' \"Happy\" off the top of the ARIA singles chart and stayed at number one for three weeks, and it is widely reported as the first number-one single recorded in Brisbane.",
+    "pt": "Os irmãos George e Amy Sheppard cresceram em Port Moresby, na Papua-Nova Guiné, antes de a família se mudar para Brisbane, onde criaram a banda em 2009; a irmã Emma entrou depois. Em abril de 2014, \"Geronimo\" tirou \"Happy\", de Pharrell Williams, do topo da parada de singles da ARIA e ficou três semanas em primeiro lugar, e costuma ser citada como o primeiro single gravado em Brisbane a chegar ao número um."
+   },
+   "image": "File:Sheppard (15696216409).jpg",
+   "sources": [
+    {
+     "t": "Sheppard (band) — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Sheppard_(band)"
+    },
+    {
+     "t": "Sheppard land at No 1 on ARIA singles chart — Noise11",
+     "u": "https://www.noise11.com/news/sheppard-debut-at-no-1-on-aria-singles-chart-20140412"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Ball Park Music",
+    "pt": "Ball Park Music"
+   },
+   "text": {
+    "en": "The five members came together in Brisbane in 2008 for a university assignment at the Queensland University of Technology, and kept going. Best homework ever. Songs like \"Cherub\", number four in triple j's Hottest 100 for 2020, built a big local following, and in April 2025 <em>Like Love</em> became their first number-one album on the ARIA chart.",
+    "pt": "Os cinco integrantes se juntaram em Brisbane em 2008 para um trabalho de faculdade na Queensland University of Technology e não pararam mais. Melhor trabalho de faculdade da história. Músicas como \"Cherub\", quarta colocada no Hottest 100 da triple j de 2020, criaram uma grande base de fãs, e em abril de 2025 <em>Like Love</em> virou o primeiro álbum da banda em primeiro lugar na parada da ARIA."
+   },
+   "image": "File:Ball Park Music 2014.jpg",
+   "sources": [
+    {
+     "t": "Ball Park Music — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Ball_Park_Music"
+    },
+    {
+     "t": "With 'Like Love', Ball Park Music smacks first ARIA No. 1 — Rolling Stone Australia",
+     "u": "https://au.rollingstone.com/?p=75220"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Violent Soho",
+    "pt": "Violent Soho"
+   },
+   "text": {
+    "en": "Four friends from Mansfield, in Brisbane's south-east, started the band in 2004. \"Covered in Chrome\" (2013) was later voted fourth in triple j's Hottest 100 of the 2010s, and <em>Waco</em> (2016) debuted at number one on the ARIA albums chart and won them the ARIA for Best Group. After a hiatus announced in 2022, they returned in September 2026 with an east-coast tour that ended with a hometown show at Fortitude Music Hall.",
+    "pt": "Quatro amigos de Mansfield, no sudeste de Brisbane, começaram a banda em 2004. \"Covered in Chrome\" (2013) foi depois eleita a quarta melhor música da década de 2010 no Hottest 100 da triple j, e <em>Waco</em> (2016) estreou em primeiro lugar na parada de álbuns da ARIA e rendeu o prêmio ARIA de Melhor Grupo. Depois de uma pausa anunciada em 2022, voltaram em setembro de 2026 com uma turnê pela costa leste que terminou num show em casa, no Fortitude Music Hall."
+   },
+   "image": "File:Violent Soho 2009.jpg",
+   "sources": [
+    {
+     "t": "Violent Soho — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Violent_Soho"
+    },
+    {
+     "t": "Violent Soho announce return with east coast headline tour — Noise11",
+     "u": "https://www.noise11.com/news/violent-soho-reunion-tour-2026-waco-anniversary-20260421"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Thelma Plum",
+    "pt": "Thelma Plum"
+   },
+   "text": {
+    "en": "A Gamilaraay woman born in Brisbane in 1994, Thelma Plum grew up in the city and won triple j's first National Indigenous Unearthed competition in 2012. Her song \"Better in Blak\" reached number nine in the Hottest 100 for 2019, then the best result for an Indigenous artist in the poll. Her 2022 EP <em>Meanjin</em>, titled with an Aboriginal name for Brisbane, is a love letter to the city and its river, and won Album of the Year at the 2023 National Indigenous Music Awards.",
+    "pt": "Mulher Gamilaraay nascida em Brisbane em 1994, Thelma Plum cresceu na cidade e venceu em 2012 a primeira edição do National Indigenous Unearthed, da rádio triple j. A música \"Better in Blak\" ficou em nono no Hottest 100 de 2019, então a melhor colocação de uma artista indígena na votação. O EP <em>Meanjin</em>, de 2022, que leva um nome aborígene de Brisbane, é uma carta de amor à cidade e ao rio, e ganhou o prêmio de Álbum do Ano no National Indigenous Music Awards de 2023."
+   },
+   "image": "File:Thelma Plum April 2023.jpg",
+   "sources": [
+    {
+     "t": "Thelma Plum — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Thelma_Plum"
+    },
+    {
+     "t": "Thelma Plum on her new EP 'Meanjin' — NME",
+     "u": "https://www.nme.com/en_au/features/music-features/thelma-plum-meanjin-ep-interview-3282061"
+    },
+    {
+     "t": "Thelma Plum paints loving tribute of her river city — The Canberra Times",
+     "u": "https://www.canberratimes.com.au/story/7863464/thelma-plum-paints-loving-tribute-of-her-river-city/"
+    }
+   ]
+  }
+ ],
+ "outro": {
+  "en": "Want to hear the next names on this list before everyone else does? Head to Fortitude Valley, Australia's first designated entertainment precinct, where stages such as The Tivoli, The Triffid and Fortitude Music Hall keep the live music going. Dancing encouraged.",
+  "pt": "Quer ouvir os próximos nomes desta lista antes de todo mundo? Vá a Fortitude Valley, o primeiro distrito oficial de entretenimento da Austrália, onde palcos como The Tivoli, The Triffid e Fortitude Music Hall mantêm a música ao vivo em alta. Dançar é recomendado."
+ },
+ "cta": {
+  "route": "places",
+  "hash": "precinct",
+  "label": {
+   "en": "See Brisbane's precincts, including the Valley",
+   "pt": "Veja os distritos de Brisbane, incluindo o Valley"
+  }
+ },
+ "sources": [
+  {
+   "t": "Brisbane punk rock — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Brisbane_punk_rock"
+  },
+  {
+   "t": "Fortitude Valley — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Fortitude_Valley"
+  },
+  {
+   "t": "Club 76: Heritage and music digital trail — Queensland Government",
+   "u": "https://www.qld.gov.au/recreation/arts/heritage/experience/music-trail/club76"
+  }
+ ]
+}

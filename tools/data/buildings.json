@@ -1,0 +1,887 @@
+{
+ "checked": "2026-11-30",
+ "intro": {
+  "en": "For four decades after it opened in 1930, nothing in Brisbane outgrew the clock tower of City Hall, about 91 m tall. Height limits around it were relaxed in the late 1960s, the first towers past 100 m arrived in the early 1970s, and in 1988 Central Plaza One became the first to clear 150 m. The real growth spurt came after 2005, when Riparian Plaza, Aurora, Soleil, Infinity and 1 William Street took the record in turn, until Brisbane Skytower on Margaret Street claimed it in 2019. The Council on Tall Buildings and Urban Habitat (CTBUH) puts the Skytower at 269.6 m; other sources quote 274.3 m, and this list follows CTBUH wherever the two disagree.\n\nThe ceiling here is set by the sky, not the council. Buildings in the CBD are capped at about 274 m so they stay out of the way of the instruments and flight paths serving Brisbane Airport, a limit The Age attributes to Airservices Australia. Lord Mayor Graham Quirk asked Canberra to review it in 2013, but it still stands, so developers now build right up to it: Meriton's Oscar Tower A on Alice Street is planned to finish just 50 cm short. With that tower, Queen's Wharf Tower 5 and the Waterfront Brisbane towers on Eagle Street under way, the top of this list will need a reshuffle soon.",
+  "pt": "Por quatro décadas depois de inaugurada, em 1930, nada em Brisbane passou da torre do relógio da City Hall, a prefeitura, com cerca de 91 m. Os limites de altura ao redor foram flexibilizados no fim dos anos 1960, as primeiras torres acima de 100 m surgiram no começo dos anos 1970 e, em 1988, o Central Plaza One foi o primeiro a passar dos 150 m. O grande estirão veio depois de 2005, quando Riparian Plaza, Aurora, Soleil, Infinity e 1 William Street se revezaram no recorde, até o Brisbane Skytower, na Margaret Street, tomar o posto em 2019. O Council on Tall Buildings and Urban Habitat (CTBUH) mede o Skytower em 269,6 m; outras fontes falam em 274,3 m, e esta lista segue o CTBUH sempre que as duas divergem.\n\nAqui quem define o teto é o céu, não a prefeitura. Os prédios do centro têm limite de cerca de 274 m para não atrapalhar os instrumentos e as rotas de voo do aeroporto de Brisbane, um limite que o jornal The Age atribui à Airservices Australia, o órgão de controle do espaço aéreo. O prefeito Graham Quirk pediu ao governo federal que o revisse em 2013, mas ele continua valendo, e as construtoras agora encostam nele: a Oscar Tower A, da Meriton, na Alice Street, foi planejada para parar apenas 50 cm abaixo. Com essa torre, a Queen's Wharf Tower 5 e as torres do Waterfront Brisbane, na Eagle Street, em obras, o topo desta lista deve mudar em breve."
+ },
+ "sources": [
+  {
+   "t": "List of tallest buildings in Brisbane — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Brisbane"
+  },
+  {
+   "t": "Brisbane — The Skyscraper Center (CTBUH)",
+   "u": "https://www.skyscrapercenter.com/city/brisbane"
+  },
+  {
+   "t": "Brisbane Skytower — The Skyscraper Center (CTBUH)",
+   "u": "https://www.skyscrapercenter.com/building/brisbane-skytower/17360"
+  },
+  {
+   "t": "The One — The Skyscraper Center (CTBUH)",
+   "u": "https://www.skyscrapercenter.com/building/the-one/15955"
+  },
+  {
+   "t": "Brisbane building list — SkyscraperPage",
+   "u": "https://skyscraperpage.com/cities/?cityID=170"
+  },
+  {
+   "t": "Brisbane City Hall — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Brisbane_City_Hall"
+  },
+  {
+   "t": "Brisbane Lord Mayor Graham Quirk wants a review of the 274m height cap on skyscrapers in the city — The Courier-Mail (2013, archived)",
+   "u": "https://web.archive.org/web/20130325224215/http://www.couriermail.com.au/news/queensland/brisbane-lord-mayor-graham-quirk-wants-a-review-of-the-274m-height-cap-on-skyscrapers-in-the-city/story-e6freoof-1226605787505"
+  },
+  {
+   "t": "Meriton billionaire bided his time. Now he plans to hit Brisbane's height ceiling — The Age (2024)",
+   "u": "https://www.theage.com.au/national/queensland/meriton-billionaire-bided-his-time-now-he-plans-to-hit-brisbane-s-height-ceiling-20240109-p5ew3t.html"
+  },
+  {
+   "t": "Queen's Wharf, Brisbane — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Queen%27s_Wharf,_Brisbane"
+  },
+  {
+   "t": "205 North Quay — Hutchinson Builders",
+   "u": "https://www.hutchinsonbuilders.com.au/projects/office/205-north-quay"
+  },
+  {
+   "t": "Template: Brisbane skyscrapers — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Template:Brisbane_skyscrapers"
+  }
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "name": "Brisbane Skytower",
+   "slug": "brisbane-skytower",
+   "height_m": 269.6,
+   "floors": 90,
+   "year": 2019,
+   "suburb": "Brisbane CBD",
+   "address": "222 Margaret Street",
+   "use": "residential",
+   "lat": -27.4717,
+   "lng": 153.0287,
+   "note": {
+    "en": "Rises from an equilateral-triangle footprint, an Australian first; CTBUH measures it at 269.6 m, Wikipedia at 274.3 m.",
+    "pt": "Ergue-se sobre uma base em triângulo equilátero, algo inédito na Austrália; o CTBUH mede 269,6 m, a Wikipédia 274,3 m."
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Brisbane_Skytower"
+  },
+  {
+   "rank": 2,
+   "name": "The One",
+   "slug": "the-one",
+   "height_m": 261.7,
+   "floors": 81,
+   "year": 2021,
+   "suburb": "Brisbane CBD",
+   "address": "300 George Street",
+   "use": "residential",
+   "lat": -27.4705,
+   "lng": 153.022,
+   "note": {
+    "en": "The tallest of the three Brisbane Quarter towers, by ZENX Architects; CTBUH gives 261.7 m and 81 floors, Wikipedia 274 m and 82.",
+    "pt": "A mais alta das três torres do Brisbane Quarter, projeto do ZENX Architects; o CTBUH indica 261,7 m e 81 andares, a Wikipédia 274 m e 82."
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Brisbane_Quarter"
+  },
+  {
+   "rank": 3,
+   "name": "1 William Street",
+   "slug": "1-william-street",
+   "height_m": 259.8,
+   "floors": 46,
+   "year": 2016,
+   "suburb": "Brisbane CBD",
+   "address": "1 William Street",
+   "use": "office",
+   "lat": -27.4751,
+   "lng": 153.0258,
+   "note": {
+    "en": "Home of the Queensland Government's executive, nicknamed the 'Tower of Power'; CTBUH measures 259.8 m, Wikipedia 267 m.",
+    "pt": "Sede do Executivo de Queensland, apelidada de 'Tower of Power' (torre do poder); o CTBUH mede 259,8 m, a Wikipédia 267 m."
+   },
+   "wiki": "https://en.wikipedia.org/wiki/1_William_Street,_Brisbane"
+  },
+  {
+   "rank": 4,
+   "name": "Infinity",
+   "slug": "infinity",
+   "height_m": 249.0,
+   "floors": 81,
+   "year": 2014,
+   "suburb": "Brisbane CBD",
+   "address": "43 Herschel Street",
+   "use": "residential",
+   "lat": -27.4678,
+   "lng": 153.0195,
+   "note": {
+    "en": "Meriton tower designed by DBI and Brisbane's tallest from 2014 to 2016; CTBUH measures 249 m, Wikipedia 262 m.",
+    "pt": "Torre da Meriton projetada pelo DBI, a mais alta de Brisbane de 2014 a 2016; o CTBUH mede 249 m, a Wikipédia 262 m."
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Infinity_Tower_(Brisbane)"
+  },
+  {
+   "rank": 5,
+   "name": "Soleil",
+   "slug": "soleil",
+   "height_m": 243.0,
+   "floors": 79,
+   "year": 2012,
+   "suburb": "Brisbane CBD",
+   "address": "501 Adelaide Street",
+   "use": "residential",
+   "lat": -27.4624,
+   "lng": 153.0325,
+   "note": {
+    "en": "Meriton tower and Brisbane's tallest from 2012 to 2014; CTBUH gives 243 m and 79 floors, Wikipedia 251 m and 74.",
+    "pt": "Torre da Meriton, a mais alta de Brisbane de 2012 a 2014; o CTBUH indica 243 m e 79 andares, a Wikipédia 251 m e 74."
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Soleil_(Brisbane)"
+  },
+  {
+   "rank": 6,
+   "name": "Queen's Wharf Residences",
+   "slug": "queens-wharf-residences",
+   "height_m": 228.3,
+   "floors": 66,
+   "year": 2024,
+   "suburb": "Brisbane CBD",
+   "address": "8 Margaret Street",
+   "use": "residential",
+   "lat": -27.474,
+   "lng": 153.0259,
+   "note": {
+    "en": "Also called Queen's Wharf Tower 4, the tallest tower of the casino-resort precinct; CTBUH gives 228.3 m and 66 floors, Wikipedia 242 m and 63.",
+    "pt": "Também chamada de Queen's Wharf Tower 4, a torre mais alta do complexo do cassino; o CTBUH indica 228,3 m e 66 andares, a Wikipédia 242 m e 63."
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Queen%27s_Wharf,_Brisbane"
+  },
+  {
+   "rank": 7,
+   "name": "Aurora",
+   "slug": "aurora",
+   "height_m": 207.0,
+   "floors": 69,
+   "year": 2006,
+   "suburb": "Brisbane CBD",
+   "address": "420 Queen Street",
+   "use": "residential",
+   "lat": -27.4651,
+   "lng": 153.0304,
+   "note": {
+    "en": "Designed by Cottee Parker Architects, Brisbane's tallest from 2006 to 2012.",
+    "pt": "Projeto do Cottee Parker Architects, a mais alta de Brisbane de 2006 a 2012."
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Aurora_Tower"
+  },
+  {
+   "rank": 8,
+   "name": "Riparian Plaza",
+   "slug": "riparian-plaza",
+   "height_m": 200.0,
+   "floors": 53,
+   "year": 2005,
+   "suburb": "Brisbane CBD",
+   "address": "71 Eagle Street",
+   "use": "mixed",
+   "lat": -27.4681,
+   "lng": 153.0301,
+   "note": {
+    "en": "One of Harry Seidler's last works; its mast reaches about 250 m but does not count towards the official height.",
+    "pt": "Uma das últimas obras de Harry Seidler; o mastro chega a cerca de 250 m, mas não entra na altura oficial."
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Riparian_Plaza"
+  },
+  {
+   "rank": 9,
+   "name": "One One One Eagle Street",
+   "slug": "one-one-one-eagle-street",
+   "height_m": 194.7,
+   "floors": 48,
+   "year": 2012,
+   "suburb": "Brisbane CBD",
+   "address": "111 Eagle Street",
+   "use": "office",
+   "lat": -27.4676,
+   "lng": 153.0301,
+   "note": {
+    "en": "By Cox Architecture, with lit columns that echo the roots of a Moreton Bay fig; CTBUH counts 48 floors, Wikipedia 53 to 54.",
+    "pt": "Do Cox Architecture, com colunas iluminadas que lembram as raízes de uma figueira-de-moreton-bay; o CTBUH conta 48 andares, a Wikipédia de 53 a 54."
+   },
+   "wiki": "https://en.wikipedia.org/wiki/One_One_One_Eagle_Street"
+  },
+  {
+   "rank": 10,
+   "name": "443 Queen Street",
+   "slug": "443-queen-street",
+   "height_m": 184.0,
+   "floors": 52,
+   "year": 2023,
+   "suburb": "Brisbane CBD",
+   "address": "443 Queen Street",
+   "use": "residential",
+   "lat": -27.465,
+   "lng": 153.0315,
+   "note": {
+    "en": "Singapore studio WOHA's leafy subtropical tower, a 2024 CTBUH award winner for Oceania; CTBUH gives 184 m and 52 floors, Wikipedia 183.7 m and 47.",
+    "pt": "A torre subtropical e cheia de verde do escritório singapurense WOHA, premiada pelo CTBUH em 2024 na Oceania; o CTBUH indica 184 m e 52 andares, a Wikipédia 183,7 m e 47."
+   },
+   "wiki": "https://en.wikipedia.org/wiki/443_Queen_Street,_Brisbane"
+  },
+  {
+   "rank": 11,
+   "name": "300 George Street",
+   "slug": "300-george-street",
+   "height_m": 182.2,
+   "floors": 41,
+   "year": 2019,
+   "suburb": "Brisbane CBD",
+   "address": "300 George Street",
+   "use": "office",
+   "lat": -27.4699,
+   "lng": 153.0221,
+   "note": {
+    "en": "The office tower of the Brisbane Quarter, by ZENX Architects, next to The One and the W Brisbane hotel.",
+    "pt": "A torre de escritórios do Brisbane Quarter, do ZENX Architects, ao lado da The One e do hotel W Brisbane."
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Brisbane_Quarter"
+  },
+  {
+   "rank": 12,
+   "name": "Central Plaza One",
+   "slug": "central-plaza-one",
+   "height_m": 174.0,
+   "floors": 44,
+   "year": 1988,
+   "suburb": "Brisbane CBD",
+   "address": "345 Queen Street",
+   "use": "office",
+   "lat": -27.4671,
+   "lng": 153.0291,
+   "note": {
+    "en": "Brisbane's first building over 150 m, by Kisho Kurokawa with Peddle Thorp, and the tallest from 1988 to 2005.",
+    "pt": "O primeiro prédio de Brisbane acima de 150 m, de Kisho Kurokawa com o Peddle Thorp, e o mais alto de 1988 a 2005."
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Central_Plaza_1"
+  },
+  {
+   "rank": 13,
+   "name": "205 North Quay",
+   "slug": "205-north-quay",
+   "height_m": 172.1,
+   "floors": 40,
+   "year": 2025,
+   "suburb": "Brisbane CBD",
+   "address": "205 North Quay",
+   "use": "office",
+   "lat": -27.4678,
+   "lng": 153.0184,
+   "note": {
+    "en": "Height from Wikipedia and builder Hutchinson; Wikipedia lists 40 floors in its city table and 37 in the building's own article.",
+    "pt": "Altura segundo a Wikipédia e a construtora Hutchinson; a Wikipédia lista 40 andares na tabela da cidade e 37 no artigo do próprio prédio."
+   },
+   "wiki": "https://en.wikipedia.org/wiki/205_North_Quay"
+  },
+  {
+   "rank": 14,
+   "name": "275 George Street",
+   "slug": "275-george-street",
+   "height_m": 171.0,
+   "floors": 32,
+   "year": 2009,
+   "suburb": "Brisbane CBD",
+   "address": "275 George Street",
+   "use": "office",
+   "lat": -27.4698,
+   "lng": 153.0228,
+   "note": {
+    "en": "Its spire lifts it from a roof of about 142 m to 171 m.",
+    "pt": "A agulha leva o prédio de um telhado de cerca de 142 m até 171 m."
+   },
+   "wiki": "https://en.wikipedia.org/wiki/275_George_Street"
+  },
+  {
+   "rank": 15,
+   "name": "Queen's Wharf Tower 1",
+   "slug": "queens-wharf-tower-1",
+   "height_m": 166.0,
+   "floors": 40,
+   "year": 2024,
+   "suburb": "Brisbane CBD",
+   "address": "33 William Street",
+   "use": "hotel",
+   "lat": -27.4733,
+   "lng": 153.0251,
+   "note": {
+    "en": "Hotel tower of the Queen's Wharf resort by Cottee Parker Architects; CTBUH gives 166 m and 40 floors, Wikipedia 171 m and 43.",
+    "pt": "Torre de hotel do resort Queen's Wharf, do Cottee Parker Architects; o CTBUH indica 166 m e 40 andares, a Wikipédia 171 m e 43."
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Queen%27s_Wharf,_Brisbane"
+  },
+  {
+   "rank": 16,
+   "name": "Waterfront Place",
+   "slug": "waterfront-place",
+   "height_m": 162.0,
+   "floors": 40,
+   "year": 1990,
+   "suburb": "Brisbane CBD",
+   "address": "1 Eagle Street",
+   "use": "office",
+   "lat": -27.4703,
+   "lng": 153.0303,
+   "note": {
+    "en": "Curved blue-glass tower by Cameron Chisholm Nicol that hosts the Commonwealth Parliament Offices; CTBUH dates it 1990, Wikipedia 1989.",
+    "pt": "Torre curva de vidro azul do Cameron Chisholm Nicol que abriga escritórios do Parlamento federal; o CTBUH data de 1990, a Wikipédia de 1989."
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Waterfront_Place,_Brisbane"
+  },
+  {
+   "rank": 17,
+   "name": "360 Queen Street",
+   "slug": "360-queen-street",
+   "height_m": 157.0,
+   "floors": 37,
+   "year": 2026,
+   "suburb": "Brisbane CBD",
+   "address": "360 Queen Street",
+   "use": "office",
+   "lat": -27.4662,
+   "lng": 153.0291,
+   "note": {
+    "en": "Office tower by Blight Rayner Architecture; CTBUH dates completion to 2026, Wikipedia to 2025.",
+    "pt": "Torre de escritórios do Blight Rayner Architecture; o CTBUH data a conclusão de 2026, a Wikipédia de 2025."
+   }
+  },
+  {
+   "rank": 18,
+   "name": "480 Queen Street",
+   "slug": "480-queen-street",
+   "height_m": 153.0,
+   "floors": 33,
+   "year": 2016,
+   "suburb": "Brisbane CBD",
+   "address": "480 Queen Street",
+   "use": "office",
+   "lat": -27.4644,
+   "lng": 153.0307,
+   "note": {
+    "en": "Designed by BVN; CTBUH counts 33 floors, Wikipedia 34.",
+    "pt": "Projeto do BVN; o CTBUH conta 33 andares, a Wikipédia 34."
+   },
+   "wiki": "https://en.wikipedia.org/wiki/480_Queen_Street"
+  },
+  {
+   "rank": 19,
+   "name": "180 Brisbane",
+   "slug": "180-brisbane",
+   "height_m": 152.0,
+   "floors": 34,
+   "year": 2015,
+   "suburb": "Brisbane CBD",
+   "address": "180 Ann Street",
+   "use": "office",
+   "lat": -27.4668,
+   "lng": 153.0252,
+   "note": {
+    "en": "By Crone Partners, with a giant image of the Brisbane River's course across its facade.",
+    "pt": "Do Crone Partners, com uma enorme imagem do traçado do rio Brisbane na fachada."
+   },
+   "wiki": "https://en.wikipedia.org/wiki/180_Brisbane"
+  },
+  {
+   "rank": 20,
+   "name": "Brisbane Square",
+   "slug": "brisbane-square",
+   "height_m": 151.0,
+   "floors": 38,
+   "year": 2006,
+   "suburb": "Brisbane CBD",
+   "address": "266 George Street",
+   "use": "office",
+   "lat": -27.4707,
+   "lng": 153.0225,
+   "note": {
+    "en": "Denton Corker Marshall's tower, home to Brisbane City Council and the Brisbane Square Library.",
+    "pt": "Torre do Denton Corker Marshall, sede da prefeitura de Brisbane e da biblioteca Brisbane Square."
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Brisbane_Square"
+  },
+  {
+   "rank": 21,
+   "name": "Skyline Apartments",
+   "slug": "skyline-apartments",
+   "height_m": 150.0,
+   "floors": 47,
+   "year": 2007,
+   "suburb": "Brisbane CBD",
+   "address": "30 Macrossan Street",
+   "use": "residential",
+   "lat": -27.4629,
+   "lng": 153.0327,
+   "note": {
+    "en": "By Nettleton Tribe, in the Petrie Bight cluster of apartment towers; CTBUH counts 47 floors, Wikipedia's city table 48.",
+    "pt": "Do Nettleton Tribe, no grupo de torres residenciais de Petrie Bight; o CTBUH conta 47 andares, a tabela da Wikipédia 48."
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Skyline_Apartments"
+  },
+  {
+   "rank": 22,
+   "name": "400 George Street",
+   "slug": "400-george-street",
+   "height_m": 149.9,
+   "floors": 37,
+   "year": 2009,
+   "suburb": "Brisbane CBD",
+   "address": "400 George Street",
+   "use": "office",
+   "lat": -27.4686,
+   "lng": 153.0207,
+   "note": {
+    "en": "Cox Architecture office tower that almost touches its twin-height neighbour, Santos Place; CTBUH gives 149.9 m, Wikipedia 150 m.",
+    "pt": "Torre de escritórios do Cox Architecture quase colada à vizinha de altura parecida, a Santos Place; o CTBUH indica 149,9 m, a Wikipédia 150 m."
+   },
+   "wiki": "https://en.wikipedia.org/wiki/400_George_Street"
+  },
+  {
+   "rank": 23,
+   "name": "Abian",
+   "slug": "abian",
+   "height_m": 148.1,
+   "floors": 44,
+   "year": 2017,
+   "suburb": "Brisbane CBD",
+   "address": "140 Alice Street",
+   "use": "residential",
+   "lat": -27.4735,
+   "lng": 153.0284,
+   "note": {
+    "en": "Listed by SkyscraperPage as Abian Botanic Gardens; height as listed by SkyscraperPage, which marks it unconfirmed.",
+    "pt": "Registrada no SkyscraperPage como Abian Botanic Gardens; altura segundo o SkyscraperPage, que a marca como não confirmada."
+   }
+  },
+  {
+   "rank": 24,
+   "name": "Santos Place",
+   "slug": "santos-place",
+   "height_m": 146.0,
+   "floors": 38,
+   "year": 2009,
+   "suburb": "Brisbane CBD",
+   "address": "32 Turbot Street",
+   "use": "office",
+   "lat": -27.4689,
+   "lng": 153.0206,
+   "note": {
+    "en": "Office tower by Donovan Hill; CTBUH gives 146 m, Wikipedia 150 m.",
+    "pt": "Torre de escritórios do Donovan Hill; o CTBUH indica 146 m, a Wikipédia 150 m."
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Santos_Place"
+  },
+  {
+   "rank": 25,
+   "name": "M on Mary",
+   "slug": "m-on-mary",
+   "height_m": 145.0,
+   "floors": 46,
+   "year": 2007,
+   "suburb": "Brisbane CBD",
+   "address": "70 Mary Street",
+   "use": "residential",
+   "lat": -27.472,
+   "lng": 153.0268,
+   "note": {
+    "en": "Apartment tower on Mary Street with 367 units, per SkyscraperPage.",
+    "pt": "Torre residencial na Mary Street com 367 unidades, segundo o SkyscraperPage."
+   }
+  },
+  {
+   "rank": 26,
+   "name": "111 George Street",
+   "slug": "111-george-street",
+   "height_m": 145.0,
+   "floors": 30,
+   "year": 1993,
+   "suburb": "Brisbane CBD",
+   "address": "111 George Street",
+   "use": "office",
+   "lat": -27.4725,
+   "lng": 153.0255,
+   "note": {
+    "en": "Government office tower by Robin Gibson; its 145 m (CTBUH) includes the spire, while Wikipedia gives a 110 m roof.",
+    "pt": "Torre de escritórios do governo, de Robin Gibson; os 145 m (CTBUH) incluem a agulha, enquanto a Wikipédia indica 110 m até o telhado."
+   },
+   "wiki": "https://en.wikipedia.org/wiki/111_George_Street"
+  },
+  {
+   "rank": 27,
+   "name": "80 Ann Street",
+   "slug": "80-ann-street",
+   "height_m": 143.0,
+   "floors": 32,
+   "year": 2022,
+   "suburb": "Brisbane CBD",
+   "address": "62–80 Ann Street",
+   "use": "office",
+   "lat": -27.4687,
+   "lng": 153.0225,
+   "note": {
+    "en": "Office tower completed in 2022; height as given by SkyscraperPage, citing CTBUH.",
+    "pt": "Torre de escritórios concluída em 2022; altura segundo o SkyscraperPage, que cita o CTBUH."
+   }
+  },
+  {
+   "rank": 28,
+   "name": "Riverside Centre",
+   "slug": "riverside-centre",
+   "height_m": 142.0,
+   "floors": 40,
+   "year": 1986,
+   "suburb": "Brisbane CBD",
+   "address": "123 Eagle Street",
+   "use": "office",
+   "lat": -27.4672,
+   "lng": 153.0302,
+   "note": {
+    "en": "Harry Seidler's riverfront office tower, Brisbane's tallest from 1986 to 1988.",
+    "pt": "Torre de escritórios de Harry Seidler à beira do rio, a mais alta de Brisbane de 1986 a 1988."
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Riverside_Centre,_Brisbane"
+  },
+  {
+   "rank": 29,
+   "name": "Charlotte Towers",
+   "slug": "charlotte-towers",
+   "height_m": 138.1,
+   "floors": 44,
+   "year": 2007,
+   "suburb": "Brisbane CBD",
+   "address": "128 Charlotte Street",
+   "use": "residential",
+   "lat": -27.4704,
+   "lng": 153.0273,
+   "note": {
+    "en": "Apartment tower with 416 units; height as listed by SkyscraperPage.",
+    "pt": "Torre residencial com 416 unidades; altura segundo o SkyscraperPage."
+   }
+  },
+  {
+   "rank": 30,
+   "name": "Festival Towers",
+   "slug": "festival-towers",
+   "height_m": 135.0,
+   "floors": 42,
+   "year": 2006,
+   "suburb": "Brisbane CBD",
+   "address": "65 Charlotte Street",
+   "use": "residential",
+   "lat": -27.4715,
+   "lng": 153.0266,
+   "note": {
+    "en": "Apartment tower with about 460 units, per SkyscraperPage; CTBUH counts 42 floors, Wikipedia 41.",
+    "pt": "Torre residencial com cerca de 460 unidades, segundo o SkyscraperPage; o CTBUH conta 42 andares, a Wikipédia 41."
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Festival_Towers"
+  },
+  {
+   "rank": 31,
+   "name": "AMP Place",
+   "slug": "amp-place",
+   "height_m": 135.0,
+   "floors": 35,
+   "year": 1978,
+   "suburb": "Brisbane CBD",
+   "address": "10 Eagle Street",
+   "use": "office",
+   "lat": -27.4693,
+   "lng": 153.0299,
+   "note": {
+    "en": "Nicknamed the Gold Tower, designed by Peddle Thorp & Walker and Brisbane's tallest from 1978 to 1986.",
+    "pt": "Apelidada de Gold Tower (torre dourada), projeto do Peddle Thorp & Walker e a mais alta de Brisbane de 1978 a 1986."
+   },
+   "wiki": "https://en.wikipedia.org/wiki/AMP_Place,_Brisbane"
+  },
+  {
+   "rank": 32,
+   "name": "Comalco Place",
+   "slug": "comalco-place",
+   "height_m": 134.0,
+   "floors": 35,
+   "year": 1983,
+   "suburb": "Brisbane CBD",
+   "address": "12 Creek Street",
+   "use": "office",
+   "lat": -27.4685,
+   "lng": 153.0296,
+   "note": {
+    "en": "Nicknamed the Blue Tower, it stands beside AMP Place, the Gold Tower.",
+    "pt": "Apelidada de Blue Tower (torre azul), fica ao lado da AMP Place, a Gold Tower."
+   }
+  },
+  {
+   "rank": 33,
+   "name": "Spire",
+   "slug": "spire",
+   "height_m": 132.0,
+   "floors": 40,
+   "year": 2017,
+   "suburb": "Brisbane CBD",
+   "address": "550 Queen Street",
+   "use": "residential",
+   "lat": -27.463,
+   "lng": 153.0309,
+   "note": {
+    "en": "Apartment tower at the north-eastern end of Queen Street; height as listed by SkyscraperPage, which marks it unconfirmed.",
+    "pt": "Torre residencial no extremo nordeste da Queen Street; altura segundo o SkyscraperPage, que a marca como não confirmada."
+   }
+  },
+  {
+   "rank": 34,
+   "name": "Felix Tower",
+   "slug": "felix-tower",
+   "height_m": 131.1,
+   "floors": 40,
+   "year": 2004,
+   "suburb": "Brisbane CBD",
+   "address": "20 Felix Street",
+   "use": "residential",
+   "lat": -27.4705,
+   "lng": 153.0298,
+   "note": {
+    "en": "Its spire tops out near 131 m above a roof of about 125 m, per SkyscraperPage (unconfirmed).",
+    "pt": "A agulha chega a cerca de 131 m, acima de um telhado de uns 125 m, segundo o SkyscraperPage (não confirmado)."
+   }
+  },
+  {
+   "rank": 35,
+   "name": "Mary Lane",
+   "slug": "mary-lane",
+   "height_m": 130.5,
+   "floors": 38,
+   "year": 2018,
+   "suburb": "Brisbane CBD",
+   "address": "111 Mary Street",
+   "use": "mixed",
+   "lat": -27.4716,
+   "lng": 153.0285,
+   "note": {
+    "en": "Hotel and apartment tower; height from the building elevation cited by SkyscraperPage.",
+    "pt": "Torre de hotel e apartamentos; altura conforme a elevação do projeto citada pelo SkyscraperPage."
+   }
+  },
+  {
+   "rank": 36,
+   "name": "King George Central",
+   "slug": "king-george-central",
+   "height_m": 129.0,
+   "floors": 27,
+   "year": 2012,
+   "suburb": "Brisbane CBD",
+   "address": "145 Ann Street",
+   "use": "office",
+   "lat": -27.4679,
+   "lng": 153.0248,
+   "note": {
+    "en": "Office tower by ML Design, also known as 145 Ann Street.",
+    "pt": "Torre de escritórios do ML Design, também conhecida como 145 Ann Street."
+   },
+   "wiki": "https://en.wikipedia.org/wiki/King_George_Central"
+  },
+  {
+   "rank": 37,
+   "name": "State Law Building",
+   "slug": "state-law-building",
+   "height_m": 128.0,
+   "floors": 30,
+   "year": 1977,
+   "suburb": "Brisbane CBD",
+   "address": "50 Ann Street",
+   "use": "office",
+   "lat": -27.469,
+   "lng": 153.0221,
+   "note": {
+    "en": "Government tower by Conrad Gargett, completed in 1977 and reclad in 1995.",
+    "pt": "Torre do governo, do Conrad Gargett, concluída em 1977 e com fachada refeita em 1995."
+   },
+   "wiki": "https://en.wikipedia.org/wiki/State_Law_Building"
+  },
+  {
+   "rank": 38,
+   "name": "123 Albert Street",
+   "slug": "123-albert-street",
+   "height_m": 127.0,
+   "floors": 29,
+   "year": 2011,
+   "suburb": "Brisbane CBD",
+   "address": "123 Albert Street",
+   "use": "office",
+   "lat": -27.4708,
+   "lng": 153.0267,
+   "note": {
+    "en": "Hassell-designed office tower also known as Rio Tinto House; CTBUH counts 29 floors, Wikipedia 31.",
+    "pt": "Torre de escritórios do Hassell, também chamada de Rio Tinto House; o CTBUH conta 29 andares, a Wikipédia 31."
+   },
+   "wiki": "https://en.wikipedia.org/wiki/123_Albert_Street"
+  },
+  {
+   "rank": 39,
+   "name": "W Brisbane",
+   "slug": "w-brisbane",
+   "height_m": 126.3,
+   "floors": 34,
+   "year": 2018,
+   "suburb": "Brisbane CBD",
+   "address": "81 North Quay",
+   "use": "hotel",
+   "lat": -27.4701,
+   "lng": 153.0217,
+   "note": {
+    "en": "The hotel tower of the Brisbane Quarter, designed by DBI.",
+    "pt": "A torre de hotel do Brisbane Quarter, projeto do DBI."
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Brisbane_Quarter"
+  },
+  {
+   "rank": 40,
+   "name": "Student One Wharf Street",
+   "slug": "student-one-wharf-street",
+   "height_m": 126.2,
+   "floors": 40,
+   "year": 2018,
+   "suburb": "Brisbane CBD",
+   "address": "38 Wharf Street",
+   "use": "residential",
+   "lat": -27.4653,
+   "lng": 153.0295,
+   "note": {
+    "en": "Student housing with 250 rooms; height as given by SkyscraperPage, citing CTBUH.",
+    "pt": "Moradia estudantil com 250 quartos; altura segundo o SkyscraperPage, que cita o CTBUH."
+   }
+  }
+ ],
+ "construction": [
+  {
+   "name": "The Oscar Tower A",
+   "slug": "the-oscar-tower-a",
+   "height_m": 268.6,
+   "floors": 80,
+   "year": 2027,
+   "planned": true,
+   "suburb": "Brisbane CBD",
+   "address": "204 Alice Street",
+   "use": "residential",
+   "lat": -27.4748,
+   "lng": 153.0275,
+   "note": {
+    "en": "Meriton tower meant to stop just short of the 274 m ceiling; CTBUH gives 268.6 m and 80 floors, Wikipedia 273.5 m and 79.",
+    "pt": "Torre da Meriton pensada para parar logo abaixo do teto de 274 m; o CTBUH indica 268,6 m e 80 andares, a Wikipédia 273,5 m e 79."
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Oscar_Towers"
+  },
+  {
+   "name": "Queen's Wharf Tower 5",
+   "slug": "queens-wharf-tower-5",
+   "height_m": 253.0,
+   "floors": 71,
+   "year": 2027,
+   "planned": true,
+   "suburb": "Brisbane CBD",
+   "address": "Margaret Street",
+   "use": "residential",
+   "lat": -27.4745,
+   "lng": 153.0256,
+   "note": {
+    "en": "Architecturally topped out according to CTBUH, which counts 71 floors; Wikipedia lists 75.",
+    "pt": "Já atingiu a altura final segundo o CTBUH, que conta 71 andares; a Wikipédia lista 75."
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Queen%27s_Wharf,_Brisbane"
+  },
+  {
+   "name": "The Oscar Tower M",
+   "slug": "the-oscar-tower-m",
+   "height_m": 239.4,
+   "floors": 71,
+   "year": 2027,
+   "planned": true,
+   "suburb": "Brisbane CBD",
+   "address": "204 Alice Street",
+   "use": "residential",
+   "lat": -27.475,
+   "lng": 153.0272,
+   "note": {
+    "en": "Second Oscar tower; Wikipedia lists it as under construction at 244.2 m and 70 floors, while CTBUH still shows 239.4 m and 71 floors.",
+    "pt": "A segunda torre Oscar; a Wikipédia a lista em construção com 244,2 m e 70 andares, enquanto o CTBUH ainda mostra 239,4 m e 71 andares."
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Oscar_Towers"
+  },
+  {
+   "name": "Waterfront Brisbane North Tower",
+   "slug": "waterfront-brisbane-north-tower",
+   "height_m": 238.0,
+   "floors": 49,
+   "year": 2028,
+   "planned": true,
+   "suburb": "Brisbane CBD",
+   "address": "45 Eagle Street",
+   "use": "office",
+   "lat": -27.4692,
+   "lng": 153.0311,
+   "note": {
+    "en": "Dexus office tower at 45 Eagle Street; height and 2028 date from Wikipedia.",
+    "pt": "Torre de escritórios da Dexus na Eagle Street, 45; altura e data de 2028 segundo a Wikipédia."
+   }
+  },
+  {
+   "name": "Waterfront Brisbane South Tower",
+   "slug": "waterfront-brisbane-south-tower",
+   "height_m": 212.0,
+   "floors": 43,
+   "suburb": "Brisbane CBD",
+   "address": "45 Eagle Street",
+   "use": "office",
+   "lat": -27.4697,
+   "lng": 153.0309,
+   "note": {
+    "en": "The lower of the two Dexus towers at Waterfront Brisbane; height from Wikipedia.",
+    "pt": "A mais baixa das duas torres da Dexus no Waterfront Brisbane; altura segundo a Wikipédia."
+   }
+  },
+  {
+   "name": "164 Melbourne Street",
+   "slug": "164-melbourne-street",
+   "height_m": 207.0,
+   "floors": 50,
+   "year": 2027,
+   "planned": true,
+   "suburb": "South Brisbane",
+   "address": "164 Melbourne Street",
+   "use": "mixed",
+   "lat": -27.4741,
+   "lng": 153.0149,
+   "note": {
+    "en": "Set to be Brisbane's first 50-storey tower outside the CBD; height from Wikipedia.",
+    "pt": "Deve ser a primeira torre de 50 andares de Brisbane fora do centro; altura segundo a Wikipédia."
+   }
+  },
+  {
+   "name": "101 Albert Street",
+   "slug": "101-albert-street",
+   "height_m": 180.0,
+   "floors": 40,
+   "year": 2029,
+   "planned": true,
+   "suburb": "Brisbane CBD",
+   "address": "101 Albert Street",
+   "use": "office",
+   "lat": -27.4713,
+   "lng": 153.0272,
+   "note": {
+    "en": "QIC office tower built over Cross River Rail's Albert Street station; height from Wikipedia.",
+    "pt": "Torre de escritórios da QIC construída sobre a estação Albert Street do Cross River Rail; altura segundo a Wikipédia."
+   }
+  }
+ ]
+}

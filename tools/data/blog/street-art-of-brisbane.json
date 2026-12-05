@@ -1,0 +1,264 @@
+{
+ "slug": "street-art-of-brisbane",
+ "order": 14,
+ "date": "2026-11-30",
+ "title": {
+  "en": "Street art of Brisbane",
+  "pt": "A arte de rua de Brisbane"
+ },
+ "dek": {
+  "en": "Where to find the murals, painted pillars and signal boxes that turn Brisbane's walls into an open-air gallery. Comfortable shoes and a charged phone are all you need.",
+  "pt": "Onde encontrar os murais, pilares pintados e caixas de semáforo que transformam os muros de Brisbane numa galeria a céu aberto. Tênis confortável e bateria no celular são tudo de que você precisa."
+ },
+ "image": "File:Fish Lane South Brisbane P1410005.jpg",
+ "intro": {
+  "en": "Brisbane's street art grew up fast. In the space of a decade, a festival, a rail authority, a council program and a few property developers covered laneways, warehouse walls and bridge pillars with large-scale work by local and international artists. The result is a city where turning down the wrong lane can be exactly the right move.\n\nThe festival that drove much of it is on hold in 2026, but the walls are still there. This guide walks through the main precincts and programs, north and south of the river. Murals change often, so treat it as a starting point and expect (happy) surprises.",
+  "pt": "A arte de rua de Brisbane cresceu depressa. Em uma década, um festival, a empresa ferroviária estadual, um programa da prefeitura e algumas incorporadoras cobriram vielas, paredões de galpões e pilares de pontes com obras em grande escala de artistas locais e estrangeiros. O resultado é uma cidade onde entrar na viela errada pode ser exatamente a escolha certa.\n\nO festival que impulsionou boa parte disso está parado em 2026, mas os muros continuam lá. Este guia percorre os principais bairros e programas, dos dois lados do rio. Os murais mudam com frequência, então use o texto como ponto de partida e conte com (boas) surpresas."
+ },
+ "items": [
+  {
+   "title": {
+    "en": "The Brisbane Street Art Festival's legacy",
+    "pt": "O legado do Brisbane Street Art Festival"
+   },
+   "text": {
+    "en": "From 2016 to 2025 the Brisbane Street Art Festival ran ten editions, and by its own count they left 320 documented murals across 34 suburbs of Brisbane and Ipswich, painted by more than 730 artists. As of November 2026 the festival's website says it is on hold, with no date for a next edition. Its online map of every documented mural, filterable by year, suburb and artist, is still the best way to plan a walk.",
+    "pt": "De 2016 a 2025 o Brisbane Street Art Festival teve dez edições e, pelas contas do próprio festival, deixou 320 murais documentados em 34 bairros de Brisbane e Ipswich, pintados por mais de 730 artistas. Em novembro de 2026, o site do festival informa que ele está parado, sem data para a próxima edição. O mapa on-line com todos os murais documentados, que dá para filtrar por ano, bairro e artista, continua sendo o melhor jeito de planejar um passeio."
+   },
+   "image": "File:Life (mural) by Gus Eagleton during the Brisbane Street Art Festival 2020, 01.jpg",
+   "sources": [
+    {
+     "t": "Brisbane Street Art Festival — BSAF",
+     "u": "https://bsafest.com.au/"
+    },
+    {
+     "t": "Brisbane street art guide — Brisbane Street Art Festival",
+     "u": "https://bsafest.com.au/brisbane-street-art"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Fortitude Valley's laneways",
+    "pt": "As vielas de Fortitude Valley"
+   },
+   "text": {
+    "en": "The festival counts 73 murals in the Valley, more than in any other suburb, and here the walls change more often than anywhere else in the city. Start in laneways such as Winn Lane and California Lane, where small shops and bars sit among painted walls, then follow the bigger building-scale pieces around the edges of the nightlife precinct.",
+    "pt": "O festival contabiliza 73 murais no Valley, mais do que em qualquer outro bairro, e é aqui que as paredes mudam com mais frequência. Comece por vielas como a Winn Lane e a California Lane, onde lojinhas e bares dividem espaço com paredes pintadas, e depois siga as obras maiores, do tamanho de prédios, nas bordas da área de vida noturna."
+   },
+   "image": "File:22 Constance Street, Brisbane.JPG",
+   "place_slug": "fortitude-valley",
+   "sources": [
+    {
+     "t": "Brisbane street art guide — Brisbane Street Art Festival",
+     "u": "https://bsafest.com.au/brisbane-street-art"
+    },
+    {
+     "t": "Brisbane street art guide — Must Do Brisbane",
+     "u": "https://www.mustdobrisbane.com/node/38806"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "The Constance, an art hotel",
+    "pt": "The Constance, um hotel de arte"
+   },
+   "text": {
+    "en": "On Constance Street in the Valley, the five-storey brick facade of The Constance hotel carries a large work by the street artist Rone. When the building was developed in 2014 as TRYP Fortitude Valley, four street artists, Rone, Fintan Magee, Numskull and Beastman, were each given a floor of the hotel to decorate. The site had already been a well-known spot for street art before the hotel went up.",
+    "pt": "Na Constance Street, no Valley, a fachada de tijolos de cinco andares do hotel The Constance traz uma grande obra do artista de rua Rone. Quando o prédio foi construído, em 2014, como TRYP Fortitude Valley, quatro artistas de rua, Rone, Fintan Magee, Numskull e Beastman, receberam cada um um andar do hotel para decorar. O terreno já era um ponto conhecido de arte de rua antes de o hotel ser erguido."
+   },
+   "sources": [
+    {
+     "t": "The Constance — Must Do Brisbane",
+     "u": "https://www.mustdobrisbane.com/weekends-away-staycation-staycation-accommodation-hotels/constance-fortitude-valley"
+    },
+    {
+     "t": "TRYP Fortitude Valley — The Weekend Edition",
+     "u": "https://theweekendedition.com.au/the-street-photographer/tryp/"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "CBD laneways",
+    "pt": "As vielas do centro"
+   },
+   "text": {
+    "en": "The city centre holds 69 festival murals, many of them hidden in service lanes such as Burnett Lane and Eagle Lane, a short detour from the office towers. University walls count too: the festival delivered a mural program on the QUT campus. Walking the lanes on a weekday lunchtime is a quick way to see a lot of work in a small area.",
+    "pt": "O centro tem 69 murais do festival, muitos escondidos em vielas de serviço como a Burnett Lane e a Eagle Lane, a um pequeno desvio das torres de escritórios. Os muros da universidade também entram na conta: o festival fez um programa de murais no campus da QUT. Percorrer as vielas na hora do almoço de um dia útil é um jeito rápido de ver muita coisa numa área pequena."
+   },
+   "image": "File:Burnett Lane, Brisbane 12.jpg",
+   "sources": [
+    {
+     "t": "Brisbane street art guide — Brisbane Street Art Festival",
+     "u": "https://bsafest.com.au/brisbane-street-art"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Fish Lane, South Brisbane",
+    "pt": "Fish Lane, South Brisbane"
+   },
+   "text": {
+    "en": "Fish Lane runs from Grey Street, near the Gallery of Modern Art, back towards West End. It was Soda Water Lane in the 1800s and took its current name in 1906 from George Fish, an alderman who ran a steam laundry here. Since a developer set up the Fish Lane Arts Precinct in 2019, it has filled with murals, sculptures and restaurants; Fintan Magee's Head in the Clouds 2 (2017) is its largest mural.",
+    "pt": "A Fish Lane sai da Grey Street, perto da Gallery of Modern Art, e segue em direção a West End. No século 19 ela se chamava Soda Water Lane e ganhou o nome atual em 1906, em homenagem a George Fish, vereador que tinha uma lavanderia a vapor ali. Desde que uma incorporadora criou o Fish Lane Arts Precinct, em 2019, a viela se encheu de murais, esculturas e restaurantes; Head in the Clouds 2 (2017), de Fintan Magee, é o maior mural dela."
+   },
+   "image": "File:Fish Lane South Brisbane P1410008.jpg",
+   "sources": [
+    {
+     "t": "A self-guided tour of Fish Lane — Brisbane Open House",
+     "u": "https://brisbaneopenhouse.com.au/a-self-guided-tour-of-fish-lane/"
+    },
+    {
+     "t": "Fish Lane — Visit Brisbane",
+     "u": "https://visit.brisbane.qld.au/things-to-do/inner-city/history-and-heritage/fish-lane-fb9e"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "The Pillars Project",
+    "pt": "O Pillars Project"
+   },
+   "text": {
+    "en": "Under the Merivale Bridge, the rail bridge that crosses into South Brisbane, the concrete pillars have become a gallery of 10-metre-tall portraits and scenes. The state government and Queensland Rail started the project in 2014, with six pillars painted by early 2015, and Queensland Rail now lists eleven works by artists including Fintan Magee, Adnate, Claire Foxton and Guido van Helten. The path from Riverside Drive towards Hope Street passes all of them.",
+    "pt": "Embaixo da Merivale Bridge, a ponte ferroviária que entra em South Brisbane, os pilares de concreto viraram uma galeria de retratos e cenas de 10 metros de altura. O governo estadual e a Queensland Rail começaram o projeto em 2014, com seis pilares pintados até o início de 2015, e hoje a Queensland Rail lista onze obras de artistas como Fintan Magee, Adnate, Claire Foxton e Guido van Helten. O caminho que vai da Riverside Drive em direção à Hope Street passa por todas."
+   },
+   "sources": [
+    {
+     "t": "The Pillars Project — Queensland Rail",
+     "u": "https://www.queenslandrail.com.au/inthecommunity/positive-partnerships/the-pillars-project"
+    },
+    {
+     "t": "Queensland Rail's Pillars Project: art and community engagement — Railway News",
+     "u": "https://railwaynews.net/queensland-rails-pillars-project-art-community-engagement.html"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "West End's backstreets",
+    "pt": "As ruas de trás de West End"
+   },
+   "text": {
+    "en": "West End has fewer festival walls, seven by the festival's count, but they are scattered through backstreets on the same walking loop as South Bank and Fish Lane. Boundary Street's cafés and bars add plenty of painted shopfronts of their own, so this is a neighbourhood to wander rather than tick off.",
+    "pt": "West End tem menos muros do festival, sete pelas contas dele, mas eles ficam espalhados pelas ruas de trás, no mesmo circuito a pé de South Bank e da Fish Lane. Os cafés e bares da Boundary Street somam muitas fachadas pintadas por conta própria, então é um bairro para perambular, e não para riscar itens de uma lista."
+   },
+   "place_slug": "west-end",
+   "sources": [
+    {
+     "t": "Brisbane street art guide — Brisbane Street Art Festival",
+     "u": "https://bsafest.com.au/brisbane-street-art"
+    },
+    {
+     "t": "Guide to Brisbane street art — Style Magazines",
+     "u": "https://stylemagazines.com.au/guide-brisbane-street-art"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Woolloongabba's big walls",
+    "pt": "Os paredões de Woolloongabba"
+   },
+   "text": {
+    "en": "South of the river, the warehouses and rail corridors of Woolloongabba offer some of the largest canvases in the city, including walls painted around the Cross River Rail works. The festival documents 16 murals here, and street art guides have long pointed to Logan Road for smaller pieces popping up between the bigger ones.",
+    "pt": "Ao sul do rio, os galpões e corredores ferroviários de Woolloongabba oferecem algumas das maiores telas da cidade, inclusive muros pintados em volta das obras do Cross River Rail. O festival documenta 16 murais aqui, e os guias de arte de rua há tempos apontam a Logan Road para peças menores que surgem entre as grandes."
+   },
+   "sources": [
+    {
+     "t": "Brisbane street art guide — Brisbane Street Art Festival",
+     "u": "https://bsafest.com.au/brisbane-street-art"
+    },
+    {
+     "t": "Guide to Brisbane street art — Style Magazines",
+     "u": "https://stylemagazines.com.au/guide-brisbane-street-art"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Northshore Hamilton and Bowen Hills",
+    "pt": "Northshore Hamilton e Bowen Hills"
+   },
+   "text": {
+    "en": "From 2022 the festival was based at Northshore Hamilton, on the river downstream from the city, and left 23 murals there, among them some of its largest walls, with work by Simon Degroot, Fintan Magee and Sofles. Closer to the city, Bowen Hills holds 34 more, with a long run of murals painted along the walls of the Brisbane Showgrounds between 2021 and 2024.",
+    "pt": "A partir de 2022, o festival teve sua base em Northshore Hamilton, à beira do rio, rio abaixo do centro, e deixou ali 23 murais, entre eles alguns dos maiores paredões, com obras de Simon Degroot, Fintan Magee e Sofles. Mais perto do centro, Bowen Hills tem mais 34, com uma longa sequência de murais pintados nos muros do Brisbane Showgrounds entre 2021 e 2024."
+   },
+   "sources": [
+    {
+     "t": "Brisbane street art guide — Brisbane Street Art Festival",
+     "u": "https://bsafest.com.au/brisbane-street-art"
+    },
+    {
+     "t": "Brisbane Street Art Festival — Visit Brisbane",
+     "u": "https://visit.brisbane.qld.au/whats-on/northern-suburbs/festivals-and-celebrations/brisbane-street-art-festival-2026-c7cb"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Artforce: the painted signal boxes",
+    "pt": "Artforce: as caixas de semáforo pintadas"
+   },
+   "text": {
+    "en": "The grey metal boxes that control traffic lights are the city's most widespread canvas. Since 1999 the council's Artforce Brisbane program has had more than 5,000 volunteers paint over 1,200 of them, and about 80 new painting opportunities open each year. Applicants must live in the Brisbane City Council area; besides adding local character, the program aims to help curb graffiti.",
+    "pt": "As caixas de metal cinza que controlam os semáforos são a tela mais espalhada da cidade. Desde 1999, o programa Artforce Brisbane, da prefeitura, já reuniu mais de 5 mil voluntários que pintaram mais de 1.200 delas, e cerca de 80 novas oportunidades de pintura abrem a cada ano. Os candidatos precisam morar na área da prefeitura de Brisbane; além de dar personalidade às ruas, o programa busca ajudar a reduzir as pichações."
+   },
+   "sources": [
+    {
+     "t": "About — Artforce Brisbane",
+     "u": "https://artforcebrisbane.com.au/about/"
+    },
+    {
+     "t": "Street art and murals — Brisbane City Council",
+     "u": "https://www.brisbane.qld.gov.au/events-arts-and-culture/art-and-culture/street-art-and-murals"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Legal walls and council murals",
+    "pt": "Muros liberados e murais da prefeitura"
+   },
+   "text": {
+    "en": "The council also commissions murals on walls, pillars and bridges through its Brisbane Canvas program, and keeps four legal street art walls where artists can practise: drainage culverts at Ekibin Park in Greenslopes and Annerley, under the Gateway Motorway at Stanton Road Park in Tingalpa, and inside the Paddington skate park on Caroline Street. The council asks painters to clear away cans and respect other people's work.",
+    "pt": "A prefeitura também encomenda murais em muros, pilares e pontes pelo programa Brisbane Canvas e mantém quatro muros liberados onde os artistas podem treinar: galerias de drenagem no Ekibin Park, em Greenslopes e Annerley, embaixo da Gateway Motorway no Stanton Road Park, em Tingalpa, e dentro da pista de skate de Paddington, na Caroline Street. A prefeitura pede que os artistas recolham as latas e respeitem o trabalho dos outros."
+   },
+   "sources": [
+    {
+     "t": "Street art — Brisbane City Council",
+     "u": "https://www.brisbane.qld.gov.au/things-to-see-and-do/experiences-and-culture/public-art/street-art"
+    }
+   ]
+  }
+ ],
+ "outro": {
+  "en": "Street art is temporary by nature: walls are repainted, buildings come down and new work appears overnight. If a mural on this list has gone, there is a good chance something new is on the wall next to it. Think of it as a gallery that rehangs itself.",
+  "pt": "A arte de rua é passageira por natureza: muros são repintados, prédios vêm abaixo e obras novas aparecem da noite para o dia. Se algum mural desta lista tiver sumido, há boas chances de existir algo novo no muro ao lado. É uma galeria que troca a exposição sozinha."
+ },
+ "cta": {
+  "route": "places",
+  "hash": "precinct",
+  "label": {
+   "en": "Explore Brisbane's precincts",
+   "pt": "Conheça os bairros e polos de Brisbane"
+  }
+ },
+ "sources": [
+  {
+   "t": "Brisbane Street Art Festival — BSAF",
+   "u": "https://bsafest.com.au/"
+  },
+  {
+   "t": "Street art — Brisbane City Council",
+   "u": "https://www.brisbane.qld.gov.au/things-to-see-and-do/experiences-and-culture/public-art/street-art"
+  },
+  {
+   "t": "The Pillars Project — Queensland Rail",
+   "u": "https://www.queenslandrail.com.au/inthecommunity/positive-partnerships/the-pillars-project"
+  }
+ ]
+}

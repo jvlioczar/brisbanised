@@ -1,0 +1,353 @@
+{
+ "slug": "driving-in-brisbane",
+ "order": 38,
+ "date": "2026-12-05",
+ "title": {
+  "en": "Driving in Brisbane: 10 things to know before you turn the key",
+  "pt": "Dirigir em Brisbane: 10 coisas para saber antes de girar a chave"
+ },
+ "dek": {
+  "en": "Left-hand traffic, pedestrians who really do go first, a red arrow that vanishes and parking signs written in code: the essentials for newcomers about to drive in Brisbane, checked against the official rules.",
+  "pt": "Mão inglesa, pedestres que passam primeiro de verdade, uma seta vermelha que some e placas de estacionamento escritas em código: o essencial para quem acabou de chegar e vai dirigir em Brisbane, conferido nas regras oficiais."
+ },
+ "image": "File:Traffic congestion at Riverside Expressway, Brisbane, Queensland, 2021, 02.jpg",
+ "intro": {
+  "en": "Sooner or later, most people who move to Brisbane end up behind a steering wheel: for the beach on a Sunday, for the furniture run, for the road trip up the coast. The good news is that the rules are written down, the signs say what they mean and all of it can be learned. The fun news is that the steering wheel is on the other side of the car, the wipers are where the indicator used to be, and a few local rules are probably not the ones you grew up with.\n\nThis list picks the ten things that matter most in the first weeks, with the facts as they stood in December 2026, taken from the bodies that make and explain the rules, mainly the Queensland Government and Brisbane City Council. It is general information, not legal advice. Every item gets a fuller treatment in our complete guide to driving in Brisbane, linked at the end.",
+  "pt": "Mais cedo ou mais tarde, quase todo mundo que se muda para Brisbane acaba atrás de um volante: para a praia no domingo, para buscar um móvel, para a viagem de carro pelo litoral. A boa notícia é que as regras estão escritas, as placas dizem o que querem dizer e tudo isso se aprende. A notícia divertida é que o volante fica do outro lado do carro, o limpador de para-brisa está onde ficava a seta, e algumas regras locais provavelmente não são as que você conheceu a vida inteira.\n\nEsta lista escolhe as dez coisas que mais importam nas primeiras semanas, com os fatos de dezembro de 2026, tirados dos órgãos que fazem e explicam as regras, principalmente o governo de Queensland e a prefeitura de Brisbane. São informações gerais, não aconselhamento jurídico. Cada item é tratado com mais detalhe no nosso guia completo para dirigir em Brisbane, indicado no final."
+ },
+ "items": [
+  {
+   "title": {
+    "en": "Left is the new right",
+    "pt": "A esquerda é a nova direita"
+   },
+   "text": {
+    "en": "Australia drives on the left, with the steering wheel on the right side of the car, so everything you learned is now a mirror image. The best trick comes from Tourism Australia: the driver should always be the person closest to the centre of the road. The pedals stay where they were, a manual gearbox is worked with the left hand, and the indicator and wiper stalks may have swapped places. Wiping a perfectly dry windscreen before a turn is the unofficial welcome ceremony.\n\nThe moments to watch are the automatic ones: leaving a driveway, turning into an empty street, setting off after a stop. Queensland's road-safety advice is to remind yourself to keep left every time you start, and to ask your passengers to remind you too. Roundabouts turn clockwise, and you give way to every vehicle already on them.",
+    "pt": "Na Austrália se dirige pela esquerda, com o volante do lado direito do carro, então tudo o que você aprendeu agora está espelhado. O melhor truque vem do Tourism Australia: o motorista deve ser sempre a pessoa mais próxima do centro da pista. Os pedais continuam onde estavam, o câmbio manual é trocado com a mão esquerda, e as alavancas da seta e do limpador de para-brisa podem ter trocado de lugar. Limpar um para-brisa sequinho antes de uma curva é a cerimônia extraoficial de boas-vindas.\n\nOs momentos que pedem atenção são os automáticos: sair de uma garagem, entrar numa rua vazia, arrancar depois de uma parada. A orientação de segurança de Queensland é lembrar de manter a esquerda toda vez que começar a dirigir, e pedir aos passageiros que lembrem você também. As rotatórias giram no sentido horário, e a preferência é de todo veículo que já estiver nelas."
+   },
+   "sources": [
+    {
+     "t": "Driving in Queensland — StreetSmarts, Queensland Government",
+     "u": "https://streetsmarts.initiatives.qld.gov.au/initiatives/driving-in-queensland/"
+    },
+    {
+     "t": "Driving in Australia: a first timers' guide — Tourism Australia",
+     "u": "https://www.australia.com/en/facts-and-planning/getting-around/driving-in-australia.html"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Your licence probably works here, with conditions",
+    "pt": "A sua carteira provavelmente vale aqui, com condições"
+   },
+   "text": {
+    "en": "On a temporary visa (student, working holiday, temporary work) you can drive on a valid licence from home for as long as it stays valid; Queensland sets no time limit. It counts as a car licence for vehicles of up to 4.5 tonnes and 12 people. Carry it every time you drive and, if it is not in English, carry a recognised English translation with it.\n\nThe countdown is for Australian citizens and for holders of a permanent or special category visa: three months living in Queensland and the overseas licence stops being valid here. Brazil is not on Queensland's list of recognised countries, so changing a Brazilian licence means passing the road rules test and a practical driving test. Good motivation to read the rest of this list.",
+    "pt": "Com visto temporário (estudante, working holiday, trabalho temporário) dá para dirigir com a carteira de habilitação do seu país enquanto ela estiver válida; Queensland não fixa prazo. Ela vale como carteira de carro para veículos de até 4,5 toneladas e 12 pessoas. Leve a carteira toda vez que dirigir e, se ela não estiver em inglês, leve junto uma tradução reconhecida para o inglês.\n\nA contagem regressiva é para cidadãos australianos e para quem tem visto permanente ou de categoria especial: três meses morando em Queensland e a carteira estrangeira deixa de valer aqui. O Brasil não está na lista de países reconhecidos por Queensland, então trocar a carteira brasileira significa passar na prova de regras de trânsito e na prova prática de direção. Um bom motivo para ler o resto desta lista."
+   },
+   "sources": [
+    {
+     "t": "Driving in Queensland on an interstate or overseas licence — Queensland Government",
+     "u": "https://www.qld.gov.au/transport/licensing/driver-licensing/overseas/driving"
+    },
+    {
+     "t": "Testing requirements to transfer your overseas licence — Queensland Government",
+     "u": "https://www.qld.gov.au/transport/licensing/driver-licensing/overseas/transfer/exempt-countries"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "A green light is not a clear road",
+    "pt": "Sinal verde não é caminho livre"
+   },
+   "text": {
+    "en": "This is the big one. When you turn at traffic lights on a round green, the people crossing the street you are turning into often have their green figure at the same moment, and they go first. Left or right, you must give way to every pedestrian, bicycle rider and e-scooter rider crossing the road you are entering. As of December 2026, not doing so costs $518 and three demerit points.\n\nThen there is the red arrow that disappears. At many intersections, when someone has pressed the pedestrian button, a red arrow holds the turning cars for the first seconds of the green, at least four according to the state's traffic manual, so people are already on the crossing before any car moves. A red arrow means no turning, even beside a green light. When it goes out, that is not a green arrow: you are back to the round green and may turn only after giving way to everyone still crossing. Queensland's pages for drivers do not spell that moment out; this reading combines the manual with the give-way rule.",
+    "pt": "Esta é a principal. Quando você vira num semáforo com o verde redondo, as pessoas que atravessam a rua em que você vai entrar muitas vezes estão com o boneco verde no mesmo instante, e elas passam primeiro. Para a esquerda ou para a direita, é obrigatório dar a preferência a todo pedestre, ciclista e pessoa de patinete elétrico que esteja atravessando a via em que você vai entrar. Em dezembro de 2026, não fazer isso custa 518 dólares e três pontos na carteira.\n\nE existe a seta vermelha que desaparece. Em muitos cruzamentos, quando alguém apertou o botão de pedestres, uma seta vermelha segura os carros que vão virar durante os primeiros segundos do verde, pelo menos quatro segundo o manual de tráfego do estado, para que as pessoas já estejam na faixa antes de qualquer carro se mexer. Seta vermelha significa não vire, mesmo ao lado de um sinal verde. Quando ela se apaga, isso não é seta verde: você volta ao verde redondo e só pode virar depois de dar a preferência a todos que ainda estão atravessando. As páginas de Queensland para motoristas não descrevem esse momento com todas as letras; esta leitura combina o manual com a regra de preferência."
+   },
+   "sources": [
+    {
+     "t": "Traffic lights, U-turns and overhead lane controls — Queensland Government",
+     "u": "https://www.qld.gov.au/transport/safety/rules/road/traffic-lights"
+    },
+    {
+     "t": "Traffic and Road Use Management manual, Volume 1 Part 9 — Department of Transport and Main Roads",
+     "u": "https://www.tmr.qld.gov.au/-/media/busind/techstdpubs/Traffic-management/Traffic-and-Road-Use-Management-manual-TRUM/Volume-1/Volume1Part9.pdf?la=en"
+    },
+    {
+     "t": "Demerit points schedule — Queensland Government",
+     "u": "https://www.qld.gov.au/transport/safety/fines/demerit/points"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Yellow means stop, red means stay",
+    "pt": "Amarelo é pare, vermelho é fique"
+   },
+   "text": {
+    "en": "In Queensland a yellow light is the beginning of the red, not the last stretch of the green: you must stop, unless stopping would be unsafe. Red means stop and stay stopped. Turning on red is not allowed in Brisbane, to either side, and a U-turn at traffic lights is legal only where a 'U-turn permitted' sign says so.\n\nRed light cameras help enforce it, and as of December 2026 not stopping for a red or yellow light costs $690 and three demerit points. Think of the red light as a short, compulsory pause to enjoy the song that is already playing.",
+    "pt": "Em Queensland o amarelo é o começo do vermelho, não o finalzinho do verde: é obrigatório parar, a não ser que parar seja inseguro. Vermelho significa pare e continue parado. Virar no vermelho não é permitido em Brisbane, para nenhum dos lados, e fazer retorno num semáforo só é legal onde houver a placa 'U-turn permitted' (retorno permitido).\n\nCâmeras de avanço de sinal ajudam a fiscalizar, e em dezembro de 2026 não parar no vermelho ou no amarelo custa 690 dólares e três pontos na carteira. Pense no sinal vermelho como uma pausa curta e obrigatória para curtir a música que já está tocando."
+   },
+   "sources": [
+    {
+     "t": "Traffic lights, U-turns and overhead lane controls — Queensland Government",
+     "u": "https://www.qld.gov.au/transport/safety/rules/road/traffic-lights"
+    },
+    {
+     "t": "Road and transport safety programs — Brisbane City Council",
+     "u": "https://www.brisbane.qld.gov.au/transport-and-parking/traffic-management-and-safety/road-and-transport-safety-programs"
+    },
+    {
+     "t": "Demerit points schedule — Queensland Government",
+     "u": "https://www.qld.gov.au/transport/safety/fines/demerit/points"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Fifty unless a sign says otherwise",
+    "pt": "Cinquenta, a não ser que a placa diga outra coisa"
+   },
+   "text": {
+    "en": "With no sign in sight, the limit is 50 km/h in built-up areas and 100 km/h outside them. The CBD is 40 km/h, except Turbot Street and part of Ann Street, and school zones drop to 40 km/h at the times on the sign, generally 7–9am and 2–4pm on school days.\n\nEnforcement is thorough: fixed and mobile speed cameras, red light cameras and point-to-point cameras that work out your average speed between two places. As of December 2026 the smallest speeding fine, for less than 11 km/h over the limit, is $345 and one demerit point, and double demerit points apply all year to repeat offences such as speeding by more than 20 km/h. The speedometer deserves a glance now and then.",
+    "pt": "Sem placa à vista, o limite é de 50 km/h em áreas urbanas e de 100 km/h fora delas. No CBD (o centro) o limite é de 40 km/h, com exceção da Turbot Street e de um trecho da Ann Street, e as zonas escolares caem para 40 km/h nos horários da placa, em geral das 7h às 9h e das 14h às 16h em dias letivos.\n\nA fiscalização é caprichada: radares fixos e móveis, câmeras de avanço de sinal e câmeras de trecho que calculam a velocidade média entre dois pontos. Em dezembro de 2026 a menor multa por excesso de velocidade, para menos de 11 km/h acima do limite, é de 345 dólares e um ponto na carteira, e os pontos em dobro valem o ano inteiro para infrações repetidas, como o excesso acima de 20 km/h. O velocímetro merece uma olhada de vez em quando."
+   },
+   "sources": [
+    {
+     "t": "Speed limits — Queensland Government",
+     "u": "https://www.qld.gov.au/transport/safety/rules/speed-limits"
+    },
+    {
+     "t": "School zone speed limits and signs — Queensland Government",
+     "u": "https://www.qld.gov.au/transport/safety/rules/schools/school-zone-speed-limits-and-signs"
+    },
+    {
+     "t": "Road and transport safety programs — Brisbane City Council",
+     "u": "https://www.brisbane.qld.gov.au/transport-and-parking/traffic-management-and-safety/road-and-transport-safety-programs"
+    },
+    {
+     "t": "Types of speed cameras and red light cameras — Queensland Government",
+     "u": "https://www.qld.gov.au/transport/safety/fines/speed/cameras"
+    },
+    {
+     "t": "Demerit points schedule — Queensland Government",
+     "u": "https://www.qld.gov.au/transport/safety/fines/demerit/points"
+    },
+    {
+     "t": "Double demerit points — Queensland Government",
+     "u": "https://www.qld.gov.au/transport/safety/fines/demerit/double"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "The $1,295 phone call",
+    "pt": "A ligação de 1.295 dólares"
+   },
+   "text": {
+    "en": "The phone stays out of your hand and off your lap for the whole trip, including while you are stopped at a red light. Open licence holders may use a phone fixed in a cradle for hands-free calls and navigation, so a cradle is a wise first purchase for the car.\n\nQueensland has cameras that spot a phone in the driver's hand or a missing seatbelt, and as of December 2026 each of those offences costs $1,295 and four demerit points. Everyone in the car wears a seatbelt, the driver is responsible for making sure of it, and children up to seven years old travel in a child restraint that meets the Australian standard.",
+    "pt": "O celular fica fora da mão e fora do colo durante o trajeto inteiro, inclusive com o carro parado no semáforo vermelho. Quem tem open licence (a carteira definitiva) pode usar o aparelho preso num suporte para ligações em viva-voz e navegação, então um suporte é uma ótima primeira compra para o carro.\n\nQueensland tem câmeras que flagram o celular na mão do motorista ou a falta do cinto, e em dezembro de 2026 cada uma dessas infrações custa 1.295 dólares e quatro pontos na carteira. Todo mundo no carro usa cinto de segurança, o motorista é responsável por garantir isso, e crianças de até sete anos viajam em cadeirinha que atenda ao padrão australiano."
+   },
+   "sources": [
+    {
+     "t": "Driving and mobile phones — Queensland Government",
+     "u": "https://www.qld.gov.au/transport/safety/road-safety/mobile-phones"
+    },
+    {
+     "t": "Mobile phone and seatbelt cameras — Queensland Government",
+     "u": "https://www.qld.gov.au/transport/safety/fines/cameras"
+    },
+    {
+     "t": "Demerit points schedule — Queensland Government",
+     "u": "https://www.qld.gov.au/transport/safety/fines/demerit/points"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Parking signs are a code, and you can crack it",
+    "pt": "Placa de estacionamento é um código, e dá para decifrar"
+   },
+   "text": {
+    "en": "A 'P' on its own means no time limit. A number in front of it is the limit in hours, so '2P' is two hours during the days and times printed below. 'Meter' means you pay. 'No Stopping' means not even for a moment, 'No Parking' allows up to two minutes to pick up or drop off if you stay with the car, and a 'Clearway' bans stopping at the hours on the sign, with towing for cars left behind. A continuous yellow line along the edge of the road means no stopping at any time.\n\nTwo more things catch newcomers. Always park on the left, facing the direction of travel. And in the Brisbane Central Traffic Area, which covers the CBD and neighbours such as Fortitude Valley and South Brisbane, every on-street space has a two-hour limit unless a sign says otherwise, from 7am to 6pm on weekdays and 7am to noon on Saturdays, even on streets with no sign of their own.",
+    "pt": "Um 'P' sozinho significa sem limite de tempo. Um número na frente é o limite em horas, então '2P' são duas horas nos dias e horários impressos logo abaixo. 'Meter' quer dizer que é pago. 'No Stopping' significa nem por um instante, 'No Parking' permite até dois minutos para embarque ou desembarque se você ficar junto do carro, e um clearway (trecho onde é proibido parar nos horários da placa) dá guincho para o carro esquecido ali. Uma linha amarela contínua na beira da rua significa proibido parar a qualquer hora.\n\nMais duas coisas pegam quem acabou de chegar. Estacione sempre do lado esquerdo, de frente para o sentido do trânsito. E na Brisbane Central Traffic Area, que cobre o CBD e vizinhos como Fortitude Valley e South Brisbane, toda vaga na rua tem limite de duas horas, a não ser que uma placa diga outra coisa, das 7h às 18h de segunda a sexta e das 7h ao meio-dia aos sábados, mesmo em ruas sem placa própria."
+   },
+   "sources": [
+    {
+     "t": "Street parking rules and signs — Brisbane City Council",
+     "u": "https://www.brisbane.qld.gov.au/transport-and-parking/parking/street-parking-rules-and-signs"
+    },
+    {
+     "t": "Parking in Brisbane — Brisbane City Council",
+     "u": "https://www.brisbane.qld.gov.au/transport-and-parking/parking/parking-in-brisbane"
+    },
+    {
+     "t": "Parking rules and fines — Queensland Government",
+     "u": "https://www.qld.gov.au/transport/safety/fines/parking"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Count heads before taking the T2 lane",
+    "pt": "Conte as cabeças antes de entrar na faixa T2"
+   },
+   "text": {
+    "en": "A transit lane is reserved for vehicles carrying people: T2 needs two or more people in the car and T3 three or more, at the hours on the sign (a sign with no hours means all the time). A bus lane is for buses, taxis, limousines, bicycles and emergency vehicles, so an ordinary car stays out however tempting the empty lane looks.\n\nThe exception that keeps everything moving: any driver may use one of these lanes for up to 100 m (50 m in a bike lane) to enter or leave the road, which is how you turn left into a side street across a kerbside bus lane. Give way to bicycle riders before moving into a bike lane.",
+    "pt": "A transit lane (faixa para veículos com dois ou mais ocupantes) é reservada para carros que levam gente: a T2 exige duas ou mais pessoas no carro, e a T3, três ou mais, nos horários da placa (placa sem horário significa o tempo todo). A faixa de ônibus é para ônibus, táxis, limusines, bicicletas e veículos de emergência, então o carro comum fica de fora, por mais tentadora que a faixa vazia pareça.\n\nA exceção que mantém tudo andando: qualquer motorista pode usar uma dessas faixas por até 100 m (50 m numa ciclofaixa) para entrar na via ou sair dela, e é assim que se vira à esquerda numa rua lateral passando por uma faixa de ônibus junto ao meio-fio. Dê a preferência aos ciclistas antes de entrar numa ciclofaixa."
+   },
+   "sources": [
+    {
+     "t": "Special purpose lanes — Queensland Government",
+     "u": "https://www.qld.gov.au/transport/safety/rules/road/special"
+    },
+    {
+     "t": "Your Keys to Driving in Queensland: Road rules — Queensland Government",
+     "u": "https://www.publications.qld.gov.au/dataset/b7212180-9469-4092-88e1-0d33c6973df3/resource/0868828f-93a2-4455-a7ac-da11cacdbefc/download/your-keys-to-driving-in-queensland-road-rules.pdf"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "The traffic lights are paying attention",
+    "pt": "Os semáforos estão prestando atenção"
+   },
+   "text": {
+    "en": "Brisbane's lights are not on simple timers. Each intersection is run by a local computer that engineers can reach remotely from a traffic management centre staffed around the clock, and the council says the busiest approach usually gets priority, with waits of up to two minutes at a red. Reports from September 2026 that quote the council describe a city of about 1,000 signalised intersections and a pilot, from early 2027, of a camera-based system that analyses traffic and adjusts the signals at 37 of them, on Logan Road and Kelvin Grove Road.\n\nTwo habits follow. In the car, pull right up to the stop line: the state's technical manual places the vehicle sensors just before it, and a car waiting well back may not be detected. On foot, press the button: on-demand crossings, where the green figure only appears if someone asks for it, are the most common kind in Queensland.",
+    "pt": "Os semáforos de Brisbane não funcionam com temporizador simples. Cada cruzamento é comandado por um computador local que os engenheiros conseguem acessar a distância de um centro de gestão de tráfego com gente 24 horas por dia, e a prefeitura diz que a via mais movimentada costuma ter prioridade, com esperas de até dois minutos no vermelho. Reportagens de setembro de 2026 que citam a prefeitura descrevem uma cidade com cerca de 1.000 cruzamentos com semáforo e um piloto, a partir do início de 2027, de um sistema com câmeras que analisa o trânsito e ajusta os semáforos em 37 deles, na Logan Road e na Kelvin Grove Road.\n\nDaí saem dois hábitos. No carro, pare bem junto da linha de retenção: o manual técnico do estado posiciona os sensores de veículos logo antes dela, e um carro esperando bem atrás pode não ser detectado. A pé, aperte o botão: as travessias sob demanda, em que o boneco verde só aparece se alguém pedir, são o tipo mais comum em Queensland."
+   },
+   "sources": [
+    {
+     "t": "Road and transport safety programs — Brisbane City Council",
+     "u": "https://www.brisbane.qld.gov.au/transport-and-parking/traffic-management-and-safety/road-and-transport-safety-programs"
+    },
+    {
+     "t": "Traffic and Road Use Management manual, Volume 4 Part 5 — Department of Transport and Main Roads",
+     "u": "https://www.tmr.qld.gov.au/-/media/busind/techstdpubs/Traffic-management/Traffic-and-Road-Use-Management-manual-TRUM/Volume-4/Volume4Part5.pdf?la=en"
+    },
+    {
+     "t": "Automation of pedestrian crossing signals at intersections — Queensland Government",
+     "u": "https://www.qld.gov.au/transport/safety/signs/automation-of-pedestrian-crossing-signals-at-intersections"
+    },
+    {
+     "t": "Australian-first AI traffic lights signal new era for Brisbane drivers — Inside Local Government",
+     "u": "https://insidelocalgovernment.com.au/australian-first-ai-traffic-lights-signal-new-era-for-brisbane-drivers/"
+    },
+    {
+     "t": "AI to take control of city's traffic lights in $15m trial — WhichCar",
+     "u": "https://www.whichcar.com.au/news/ai-take-control-traffic-lights-15m-trial-brisbane"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Respect the peak (and check before you leave)",
+    "pt": "Respeite o horário de pico (e confira antes de sair)"
+   },
+   "text": {
+    "en": "RACQ, Queensland's motoring club, measures the weekday peaks as 6–10am and 3–7pm. TomTom's Traffic Index for 2025 found that a 10 km trip in Brisbane took 19 minutes 40 seconds on average, about 24 minutes in the morning rush and about 25 in the evening one. The clock changes the rules as well: clearways and transit lanes switch on at the hours on their signs, usually the peaks.\n\nThe friendly tool here is QLDTraffic, the state's live map of crashes, roadworks, flooding and closures, which also exists as an app. A look before leaving can save a long time spent studying the bumper in front.",
+    "pt": "O RACQ, o automóvel clube de Queensland, mede os picos dos dias úteis como das 6h às 10h e das 15h às 19h. O TomTom Traffic Index de 2025 apurou que um trajeto de 10 km em Brisbane levou em média 19 minutos e 40 segundos, cerca de 24 minutos no pico da manhã e cerca de 25 no da tarde. O relógio também muda as regras: clearways e transit lanes passam a valer nos horários das placas, em geral os de pico.\n\nA ferramenta amiga aqui é o QLDTraffic, o mapa ao vivo do estado com acidentes, obras, alagamentos e bloqueios, que também existe como aplicativo. Uma olhada antes de sair pode poupar um bom tempo estudando o para-choque da frente."
+   },
+   "sources": [
+    {
+     "t": "SEQ commute times worsen as clock ticks on transport plan — RACQ",
+     "u": "https://www.racq.com.au/news/advocacy/seq-commute-times-worsen-as-clock-ticks-on-transport-plan"
+    },
+    {
+     "t": "Brisbane traffic report — TomTom Traffic Index",
+     "u": "https://www.tomtom.com/traffic-index/city/brisbane/"
+    },
+    {
+     "t": "QLDTraffic — Queensland Government",
+     "u": "https://qldtraffic.qld.gov.au/"
+    },
+    {
+     "t": "Road conditions and updates — Queensland Government",
+     "u": "https://www.qld.gov.au/transport/conditions"
+    }
+   ]
+  }
+ ],
+ "outro": {
+  "en": "That is the starter kit. Our <a href=\"../driving.html\">complete guide to driving in Brisbane</a> goes deeper into every one of these topics, from changing your licence to reading the pedestrian signals, with links to the official pages. Take the first drives slowly, keep left, and celebrate the day the wipers stop coming on at every corner.",
+  "pt": "Esse é o kit básico. O nosso <a href=\"../dirigir.html\">guia completo para dirigir em Brisbane</a> se aprofunda em cada um desses assuntos, da troca da carteira à leitura do semáforo de pedestres, com links para as páginas oficiais. Faça os primeiros trajetos com calma, mantenha a esquerda e comemore o dia em que o limpador de para-brisa parar de ligar em toda esquina."
+ },
+ "cta": {
+  "route": "driving",
+  "label": {
+   "en": "Read the full guide to driving in Brisbane",
+   "pt": "Leia o guia completo para dirigir em Brisbane"
+  }
+ },
+ "sources": [
+  {
+   "t": "Driving in Queensland on an interstate or overseas licence — Queensland Government",
+   "u": "https://www.qld.gov.au/transport/licensing/driver-licensing/overseas/driving"
+  },
+  {
+   "t": "Testing requirements to transfer your overseas licence — Queensland Government",
+   "u": "https://www.qld.gov.au/transport/licensing/driver-licensing/overseas/transfer/exempt-countries"
+  },
+  {
+   "t": "Driving in Queensland — StreetSmarts, Queensland Government",
+   "u": "https://streetsmarts.initiatives.qld.gov.au/initiatives/driving-in-queensland/"
+  },
+  {
+   "t": "Driving in Australia: a first timers' guide — Tourism Australia",
+   "u": "https://www.australia.com/en/facts-and-planning/getting-around/driving-in-australia.html"
+  },
+  {
+   "t": "Traffic lights, U-turns and overhead lane controls — Queensland Government",
+   "u": "https://www.qld.gov.au/transport/safety/rules/road/traffic-lights"
+  },
+  {
+   "t": "Traffic and Road Use Management manual, Volume 1 Part 9 — Department of Transport and Main Roads",
+   "u": "https://www.tmr.qld.gov.au/-/media/busind/techstdpubs/Traffic-management/Traffic-and-Road-Use-Management-manual-TRUM/Volume-1/Volume1Part9.pdf?la=en"
+  },
+  {
+   "t": "Demerit points schedule — Queensland Government",
+   "u": "https://www.qld.gov.au/transport/safety/fines/demerit/points"
+  },
+  {
+   "t": "Road and transport safety programs — Brisbane City Council",
+   "u": "https://www.brisbane.qld.gov.au/transport-and-parking/traffic-management-and-safety/road-and-transport-safety-programs"
+  },
+  {
+   "t": "Speed limits — Queensland Government",
+   "u": "https://www.qld.gov.au/transport/safety/rules/speed-limits"
+  },
+  {
+   "t": "Driving and mobile phones — Queensland Government",
+   "u": "https://www.qld.gov.au/transport/safety/road-safety/mobile-phones"
+  },
+  {
+   "t": "Street parking rules and signs — Brisbane City Council",
+   "u": "https://www.brisbane.qld.gov.au/transport-and-parking/parking/street-parking-rules-and-signs"
+  },
+  {
+   "t": "Parking in Brisbane — Brisbane City Council",
+   "u": "https://www.brisbane.qld.gov.au/transport-and-parking/parking/parking-in-brisbane"
+  },
+  {
+   "t": "Special purpose lanes — Queensland Government",
+   "u": "https://www.qld.gov.au/transport/safety/rules/road/special"
+  },
+  {
+   "t": "Automation of pedestrian crossing signals at intersections — Queensland Government",
+   "u": "https://www.qld.gov.au/transport/safety/signs/automation-of-pedestrian-crossing-signals-at-intersections"
+  },
+  {
+   "t": "SEQ commute times worsen as clock ticks on transport plan — RACQ",
+   "u": "https://www.racq.com.au/news/advocacy/seq-commute-times-worsen-as-clock-ticks-on-transport-plan"
+  },
+  {
+   "t": "Brisbane traffic report — TomTom Traffic Index",
+   "u": "https://www.tomtom.com/traffic-index/city/brisbane/"
+  },
+  {
+   "t": "QLDTraffic — Queensland Government",
+   "u": "https://qldtraffic.qld.gov.au/"
+  }
+ ]
+}

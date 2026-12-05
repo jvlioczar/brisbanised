@@ -1,0 +1,1495 @@
+[
+  {
+    "id": "reference",
+    "name": {
+      "en": "About Brisbane: references",
+      "pt": "Sobre Brisbane: referências"
+    },
+    "desc": {
+      "en": "Where to start when you want the facts: encyclopedias, archives and official statistics.",
+      "pt": "Por onde começar quando você quer os fatos: enciclopédias, arquivos e estatísticas oficiais."
+    },
+    "sites": [
+      {
+        "name": {
+          "en": "Brisbane on Wikipedia",
+          "pt": "Brisbane na Wikipédia"
+        },
+        "url": {
+          "en": "https://en.wikipedia.org/wiki/Brisbane",
+          "pt": "https://pt.wikipedia.org/wiki/Brisbane"
+        },
+        "desc": {
+          "en": "The long-form overview of the city, with history, geography, demographics and a deep list of references to follow.",
+          "pt": "A visão geral mais longa da cidade, com história, geografia, demografia e uma lista profunda de referências para seguir."
+        }
+      },
+      {
+        "name": {
+          "en": "Brisbane on Wikivoyage",
+          "pt": "Brisbane no Wikivoyage"
+        },
+        "url": "https://en.wikivoyage.org/wiki/Brisbane",
+        "desc": {
+          "en": "The free travel guide written by travellers: districts, how to get in and around, what to see and where to sleep.",
+          "pt": "O guia de viagem livre escrito por viajantes: distritos, como chegar e circular, o que ver e onde dormir."
+        }
+      },
+      {
+        "name": {
+          "en": "Brisbane on Britannica",
+          "pt": "Brisbane na Britannica"
+        },
+        "url": "https://www.britannica.com/place/Brisbane",
+        "desc": {
+          "en": "A concise, edited encyclopedia entry on the city's history, economy and layout.",
+          "pt": "Um verbete enciclopédico conciso e editado sobre a história, a economia e a configuração da cidade."
+        }
+      },
+      {
+        "name": {
+          "en": "The founding of Brisbane (National Museum of Australia)",
+          "pt": "A fundação de Brisbane (National Museum of Australia)"
+        },
+        "url": "https://www.nma.gov.au/defining-moments/resources/founding-of-brisbane",
+        "desc": {
+          "en": "One of the museum's Defining Moments: how a penal settlement in 1824 became a city.",
+          "pt": "Um dos Defining Moments do museu: como um assentamento penal de 1824 virou uma cidade."
+        }
+      },
+      {
+        "name": {
+          "en": "2021 Census QuickStats: Greater Brisbane",
+          "pt": "Censo 2021, QuickStats: Grande Brisbane"
+        },
+        "url": "https://www.abs.gov.au/census/find-census-data/quickstats/2021/3GBRI",
+        "desc": {
+          "en": "The Australian Bureau of Statistics' snapshot of who lives here: population, ages, origins, languages and incomes.",
+          "pt": "O retrato do Australian Bureau of Statistics sobre quem vive aqui: população, idades, origens, línguas e renda."
+        }
+      },
+      {
+        "name": {
+          "en": "Museum of Brisbane",
+          "pt": "Museum of Brisbane"
+        },
+        "url": "https://www.museumofbrisbane.com.au/",
+        "desc": {
+          "en": "The city's own museum, inside City Hall, with exhibitions on Brisbane's people and stories and tours of the Clock Tower.",
+          "pt": "O museu da própria cidade, dentro da City Hall, com exposições sobre a gente e as histórias de Brisbane e visitas à torre do relógio."
+        }
+      },
+      {
+        "name": {
+          "en": "Study Australia: Brisbane",
+          "pt": "Study Australia: Brisbane"
+        },
+        "url": "https://www.studyaustralia.gov.au/en/life-in-australia/locations-in-australia/queensland-brisbane",
+        "desc": {
+          "en": "The Australian Government's profile of the city for international students: lifestyle, cost of living and study options.",
+          "pt": "O perfil da cidade feito pelo governo australiano para estudantes internacionais: estilo de vida, custo de vida e opções de estudo."
+        }
+      }
+    ]
+  },
+  {
+    "id": "guides",
+    "name": {
+      "en": "Guides and things to do",
+      "pt": "Guias e o que fazer"
+    },
+    "desc": {
+      "en": "Official tourism bodies first, then the independent guides and the travel giants.",
+      "pt": "Primeiro os órgãos oficiais de turismo, depois os guias independentes e os gigantes de viagem."
+    },
+    "sites": [
+      {
+        "name": {
+          "en": "Visit Brisbane",
+          "pt": "Visit Brisbane"
+        },
+        "url": "https://visit.brisbane.qld.au",
+        "desc": {
+          "en": "Brisbane Economic Development Agency's official visitor site: what's on, itineraries, neighbourhoods and deals.",
+          "pt": "O site oficial de turismo da Brisbane Economic Development Agency: agenda, roteiros, bairros e ofertas."
+        }
+      },
+      {
+        "name": {
+          "en": "Queensland.com: Brisbane",
+          "pt": "Queensland.com: Brisbane"
+        },
+        "url": "https://www.queensland.com/au/en/places-to-see/destinations/brisbane",
+        "desc": {
+          "en": "Tourism and Events Queensland's destination page, with the city placed in its wider state context.",
+          "pt": "A página de destino da Tourism and Events Queensland, com a cidade no contexto do estado."
+        }
+      },
+      {
+        "name": {
+          "en": "Australia.com: guide to Brisbane",
+          "pt": "Australia.com: guia de Brisbane"
+        },
+        "url": "https://www.australia.com/en/places/brisbane-and-surrounds/guide-to-brisbane.html",
+        "desc": {
+          "en": "Tourism Australia's national-level guide to the city and its surrounds.",
+          "pt": "O guia nacional da Tourism Australia sobre a cidade e os arredores."
+        }
+      },
+      {
+        "name": {
+          "en": "Visit South Bank",
+          "pt": "Visit South Bank"
+        },
+        "url": "https://www.visitsouthbank.com.au",
+        "desc": {
+          "en": "The official site of South Bank Parklands: Streets Beach, events, markets and the restaurants along the river.",
+          "pt": "O site oficial do South Bank Parklands: Streets Beach, eventos, mercados e os restaurantes à beira do rio."
+        }
+      },
+      {
+        "name": {
+          "en": "Must Do Brisbane",
+          "pt": "Must Do Brisbane"
+        },
+        "url": "https://www.mustdobrisbane.com",
+        "desc": {
+          "en": "A local, independent guide that has been covering the city's attractions, eats and weekends for years.",
+          "pt": "Um guia local e independente que cobre há anos as atrações, a comida e os fins de semana da cidade."
+        }
+      },
+      {
+        "name": {
+          "en": "Best of Brisbane",
+          "pt": "Best of Brisbane"
+        },
+        "url": "https://bestofbrisbane.com.au",
+        "desc": {
+          "en": "A local guide to the city's restaurants, bars, things to do and events, with suburb-by-suburb picks.",
+          "pt": "Um guia local de restaurantes, bares, programas e eventos da cidade, com dicas bairro a bairro."
+        }
+      },
+      {
+        "name": {
+          "en": "Brisbanista",
+          "pt": "Brisbanista"
+        },
+        "url": "https://brisbanista.com.au",
+        "desc": {
+          "en": "A local site about food, films and things to do around Brisbane.",
+          "pt": "Um site local sobre comida, cinema e programas pela cidade."
+        }
+      },
+      {
+        "name": {
+          "en": "Via Brisbane",
+          "pt": "Via Brisbane"
+        },
+        "url": "https://www.viabrisbane.com",
+        "desc": {
+          "en": "An independent guide to what's on: local events, attractions and lesser-known spots, updated through the year.",
+          "pt": "Um guia independente da agenda da cidade: eventos locais, atrações e lugares menos conhecidos, atualizado ao longo do ano."
+        }
+      },
+      {
+        "name": {
+          "en": "Time Out Brisbane",
+          "pt": "Time Out Brisbane"
+        },
+        "url": "https://www.timeout.com/brisbane",
+        "desc": {
+          "en": "City-magazine style picks: new openings, bars, shows and the best-of lists.",
+          "pt": "Dicas no estilo revista de cidade: novidades, bares, shows e as listas de melhores."
+        }
+      },
+      {
+        "name": {
+          "en": "Secret Brisbane",
+          "pt": "Secret Brisbane"
+        },
+        "url": "https://secretbrisbane.co",
+        "desc": {
+          "en": "Lesser-known spots, pop-ups and experiences around the city.",
+          "pt": "Lugares menos conhecidos, pop-ups e experiências pela cidade."
+        }
+      },
+      {
+        "name": {
+          "en": "Lonely Planet: Brisbane and around",
+          "pt": "Lonely Planet: Brisbane e arredores"
+        },
+        "url": "https://www.lonelyplanet.com/destinations/australia/queensland/brisbane-around",
+        "desc": {
+          "en": "The classic guidebook publisher's take on the city, with highlights and planning advice.",
+          "pt": "A visão da clássica editora de guias sobre a cidade, com destaques e dicas de planejamento."
+        }
+      },
+      {
+        "name": {
+          "en": "Little Grey Box: Queensland",
+          "pt": "Little Grey Box: Queensland"
+        },
+        "url": "https://littlegreybox.net/travel-destinations/oceania/australia/queensland/",
+        "desc": {
+          "en": "A Brisbane-based travel blogger's guides to Queensland, Brisbane included: what to see, where to go and day trips.",
+          "pt": "Os guias de Queensland de uma blogueira de viagem baseada em Brisbane, Brisbane incluída: o que ver, aonde ir e bate-voltas."
+        }
+      },
+      {
+        "name": {
+          "en": "Brisbane Kids",
+          "pt": "Brisbane Kids"
+        },
+        "url": "https://brisbanekids.com.au",
+        "desc": {
+          "en": "The reference for families: playgrounds, free activities, school-holiday ideas and kid-friendly venues.",
+          "pt": "A referência para famílias: parquinhos, atividades grátis, ideias para férias escolares e lugares bons para crianças."
+        }
+      },
+      {
+        "name": {
+          "en": "Cultural Attractions of Australia: Brisbane",
+          "pt": "Cultural Attractions of Australia: Brisbane"
+        },
+        "url": "https://culturalattractionsofaustralia.com/destinations/brisbane",
+        "desc": {
+          "en": "Curated cultural experiences, from galleries and theatres to behind-the-scenes tours.",
+          "pt": "Experiências culturais com curadoria, de galerias e teatros a visitas de bastidores."
+        }
+      },
+      {
+        "name": {
+          "en": "World Travel Guide: things to see in Brisbane",
+          "pt": "World Travel Guide: o que ver em Brisbane"
+        },
+        "url": "https://www.worldtravelguide.net/guides/oceania/australia/queensland/brisbane/things-to-see",
+        "desc": {
+          "en": "A compact sightseeing rundown from a long-running international travel reference.",
+          "pt": "Um resumo compacto do que ver, de uma referência internacional de viagem de longa data."
+        }
+      },
+      {
+        "name": {
+          "en": "Travel Unpacked: Brisbane essential info",
+          "pt": "Travel Unpacked: informações essenciais de Brisbane"
+        },
+        "url": "https://www.travelunpacked.com.au/brisbane-essential-info",
+        "desc": {
+          "en": "Practical basics for a first visit: getting around, weather, costs and etiquette.",
+          "pt": "O básico prático para uma primeira visita: locomoção, clima, custos e etiqueta."
+        }
+      },
+      {
+        "name": {
+          "en": "QLD Travel: Brisbane",
+          "pt": "QLD Travel: Brisbane"
+        },
+        "url": "https://qldtravel.com.au/brisbane",
+        "desc": {
+          "en": "A Queensland-focused travel directory with Brisbane attractions and day trips.",
+          "pt": "Um diretório de viagem focado em Queensland, com atrações e passeios de um dia a partir de Brisbane."
+        }
+      },
+      {
+        "name": {
+          "en": "Adrenaline: Brisbane",
+          "pt": "Adrenaline: Brisbane"
+        },
+        "url": "https://www.adrenaline.com.au/en/brisbane",
+        "desc": {
+          "en": "Booking site for experiences such as the Story Bridge climb, abseiling at Kangaroo Point and river kayaking.",
+          "pt": "Site de reservas de experiências como a escalada da Story Bridge, rapel em Kangaroo Point e caiaque no rio."
+        }
+      },
+      {
+        "name": {
+          "en": "Tripadvisor: Brisbane",
+          "pt": "Tripadvisor: Brisbane"
+        },
+        "url": "https://www.tripadvisor.com.au/Tourism-g255068-Brisbane_Brisbane_Region_Queensland-Vacations.html",
+        "desc": {
+          "en": "Crowd-sourced reviews and rankings of attractions, tours and hotels.",
+          "pt": "Avaliações e rankings feitos pelo público sobre atrações, passeios e hotéis."
+        }
+      },
+      {
+        "name": {
+          "en": "Expedia: Brisbane",
+          "pt": "Expedia: Brisbane"
+        },
+        "url": "https://www.expedia.com.au/Brisbane.dx179993",
+        "desc": {
+          "en": "Hotels, flights and packages, plus a short destination overview.",
+          "pt": "Hotéis, voos e pacotes, mais uma visão geral curta do destino."
+        }
+      }
+    ]
+  },
+  {
+    "id": "news",
+    "name": {
+      "en": "News and social accounts",
+      "pt": "Notícias e contas oficiais"
+    },
+    "desc": {
+      "en": "Where the city talks about itself every day.",
+      "pt": "Onde a cidade fala de si mesma todo dia."
+    },
+    "sites": [
+      {
+        "name": {
+          "en": "ABC Brisbane",
+          "pt": "ABC Brisbane"
+        },
+        "url": "https://www.abc.net.au/brisbane",
+        "desc": {
+          "en": "The public broadcaster's local newsroom and radio station (612 ABC Brisbane). Also @abcbrisbane on social media.",
+          "pt": "A redação local e a rádio da emissora pública (612 ABC Brisbane). Também @abcbrisbane nas redes."
+        }
+      },
+      {
+        "name": {
+          "en": "Brisbane Times",
+          "pt": "Brisbane Times"
+        },
+        "url": "https://www.brisbanetimes.com.au",
+        "desc": {
+          "en": "Nine's digital-only Brisbane newspaper, with city politics, courts and culture.",
+          "pt": "O jornal digital de Brisbane do grupo Nine, com política local, tribunais e cultura."
+        }
+      },
+      {
+        "name": {
+          "en": "The Courier-Mail",
+          "pt": "The Courier-Mail"
+        },
+        "url": "https://www.couriermail.com.au",
+        "desc": {
+          "en": "Brisbane's daily newspaper since 1933, from News Corp. Paywalled.",
+          "pt": "O jornal diário de Brisbane desde 1933, do grupo News Corp. Conteúdo pago."
+        }
+      },
+      {
+        "name": {
+          "en": "7NEWS Brisbane",
+          "pt": "7NEWS Brisbane"
+        },
+        "url": "https://7news.com.au/news/brisbane",
+        "desc": {
+          "en": "Seven's local news site, from the newsroom behind the 6pm bulletin.",
+          "pt": "O site de notícias locais da Seven, da redação do telejornal das 18h."
+        }
+      },
+      {
+        "name": {
+          "en": "9News Queensland",
+          "pt": "9News Queensland"
+        },
+        "url": "https://www.nine.com.au/australia-news/qld",
+        "desc": {
+          "en": "Nine's Queensland news, with Brisbane and Gold Coast headlines.",
+          "pt": "As notícias de Queensland da Nine, com as manchetes de Brisbane e da Gold Coast."
+        }
+      },
+      {
+        "name": {
+          "en": "Brisbane Now",
+          "pt": "Brisbane Now"
+        },
+        "url": "https://brisbanenow.online",
+        "desc": {
+          "en": "A community news site with local stories, events and people from around Brisbane.",
+          "pt": "Um site de notícias comunitárias, com histórias locais, eventos e gente de toda Brisbane."
+        }
+      },
+      {
+        "name": {
+          "en": "Brisbane City on Instagram",
+          "pt": "Brisbane City no Instagram"
+        },
+        "url": "https://www.instagram.com/brisbanecity/",
+        "desc": {
+          "en": "The city's own feed of photos and happenings: @brisbanecity.",
+          "pt": "O feed da cidade com fotos e acontecimentos: @brisbanecity."
+        }
+      },
+      {
+        "name": {
+          "en": "Brisbane City Council on Instagram",
+          "pt": "Brisbane City Council no Instagram"
+        },
+        "url": "https://www.instagram.com/brisbanecitycouncil/",
+        "desc": {
+          "en": "Council news, services and events: @brisbanecitycouncil.",
+          "pt": "Notícias, serviços e eventos da prefeitura: @brisbanecitycouncil."
+        }
+      },
+      {
+        "name": {
+          "en": "Visit Brisbane on Instagram",
+          "pt": "Visit Brisbane no Instagram"
+        },
+        "url": "https://www.instagram.com/visitbrisbane/",
+        "desc": {
+          "en": "The official tourism account: @visitbrisbane.",
+          "pt": "A conta oficial de turismo: @visitbrisbane."
+        }
+      }
+    ]
+  },
+  {
+    "id": "government",
+    "name": {
+      "en": "Government and services",
+      "pt": "Governo e serviços"
+    },
+    "desc": {
+      "en": "The five councils run local services (bins, parks, libraries, rates); the state runs schools, hospitals, police and most transport.",
+      "pt": "As cinco prefeituras cuidam dos serviços locais (lixo, parques, bibliotecas, impostos municipais); o estado cuida de escolas, hospitais, polícia e da maior parte do transporte."
+    },
+    "sites": [
+      {
+        "name": {
+          "en": "Brisbane City Council",
+          "pt": "Brisbane City Council"
+        },
+        "url": "https://www.brisbane.qld.gov.au",
+        "desc": {
+          "en": "Rates, rubbish and kerbside collection, parks, libraries, pools, planning and the Lord Mayor's office. Australia's largest local government by population.",
+          "pt": "Impostos municipais, lixo e coleta de calçada, parques, bibliotecas, piscinas, planejamento e o gabinete do Lord Mayor. O maior governo local da Austrália em população."
+        }
+      },
+      {
+        "name": {
+          "en": "Logan City Council",
+          "pt": "Logan City Council"
+        },
+        "url": "https://www.logan.qld.gov.au",
+        "desc": {
+          "en": "South of Brisbane: bins and bulky item collection, parks, libraries, rates and community services.",
+          "pt": "Ao sul de Brisbane: lixo e coleta de volumosos, parques, bibliotecas, impostos municipais e serviços comunitários."
+        }
+      },
+      {
+        "name": {
+          "en": "Ipswich City Council",
+          "pt": "Ipswich City Council"
+        },
+        "url": "https://www.ipswich.qld.gov.au",
+        "desc": {
+          "en": "To the west: bins and tip vouchers, parks, libraries, rates and the city’s heritage.",
+          "pt": "A oeste: lixo e vales para o tip, parques, bibliotecas, impostos municipais e o patrimônio da cidade."
+        }
+      },
+      {
+        "name": {
+          "en": "City of Moreton Bay",
+          "pt": "City of Moreton Bay"
+        },
+        "url": "https://www.moretonbay.qld.gov.au",
+        "desc": {
+          "en": "To the north, from Redcliffe to Bribie Island: bins and waste facilities, parks, libraries and rates.",
+          "pt": "Ao norte, de Redcliffe a Bribie Island: lixo e centros de descarte, parques, bibliotecas e impostos municipais."
+        }
+      },
+      {
+        "name": {
+          "en": "Redland City Council",
+          "pt": "Redland City Council"
+        },
+        "url": "https://www.redland.qld.gov.au",
+        "desc": {
+          "en": "To the east, by the bay and the islands: bins, ferries and island services, parks, libraries and rates.",
+          "pt": "A leste, à beira da baía e das ilhas: lixo, balsas e serviços das ilhas, parques, bibliotecas e impostos municipais."
+        }
+      },
+      {
+        "name": {
+          "en": "Queensland Government",
+          "pt": "Governo de Queensland"
+        },
+        "url": "https://www.qld.gov.au",
+        "desc": {
+          "en": "State services: driver licences, health, education, housing, emergencies and legal matters.",
+          "pt": "Serviços estaduais: carteira de motorista, saúde, educação, moradia, emergências e questões legais."
+        }
+      },
+      {
+        "name": {
+          "en": "Queensland Parliament",
+          "pt": "Parlamento de Queensland"
+        },
+        "url": "https://www.parliament.qld.gov.au",
+        "desc": {
+          "en": "The state legislature, housed in the 1868 Parliament House next to the City Botanic Gardens. Free tours.",
+          "pt": "A assembleia legislativa do estado, na Parliament House de 1868, ao lado do City Botanic Gardens. Visitas gratuitas."
+        }
+      },
+      {
+        "name": {
+          "en": "Brisbane City Council libraries",
+          "pt": "Bibliotecas da Brisbane City Council"
+        },
+        "url": "https://www.brisbane.qld.gov.au/things-to-see-and-do/council-venues-and-precincts/libraries",
+        "desc": {
+          "en": "Dozens of free public libraries across the city, with e-books, events and free Wi-Fi.",
+          "pt": "Dezenas de bibliotecas públicas gratuitas pela cidade, com e-books, eventos e Wi-Fi grátis."
+        }
+      }
+    ]
+  },
+  {
+    "id": "settling",
+    "name": {
+      "en": "Settling in: visas, tax and rights",
+      "pt": "Chegando: vistos, impostos e direitos"
+    },
+    "desc": {
+      "en": "The official services almost every newcomer ends up using, most of them federal and free.",
+      "pt": "Os serviços oficiais que quase todo recém-chegado acaba usando, a maioria federal e gratuita."
+    },
+    "sites": [
+      {
+        "name": {
+          "en": "myGov",
+          "pt": "myGov"
+        },
+        "url": "https://my.gov.au/",
+        "desc": {
+          "en": "One sign-in that links Medicare, your tax records, Centrelink and other federal services, with an app for your phone.",
+          "pt": "Um login só que reúne Medicare, seus dados de imposto, Centrelink e outros serviços federais, com app para o celular."
+        }
+      },
+      {
+        "name": {
+          "en": "myID",
+          "pt": "myID"
+        },
+        "url": "https://www.myid.gov.au/",
+        "desc": {
+          "en": "The Australian Government's digital ID app, used to prove who you are when you sign in to myGov and the ATO.",
+          "pt": "O app de identidade digital do governo australiano, usado para provar quem você é ao entrar no myGov e na ATO."
+        }
+      },
+      {
+        "name": {
+          "en": "Services Australia",
+          "pt": "Services Australia"
+        },
+        "url": "https://www.servicesaustralia.gov.au/",
+        "desc": {
+          "en": "The agency behind Medicare and Centrelink, with service centres around Brisbane and most tasks also done online.",
+          "pt": "A agência por trás do Medicare e do Centrelink, com centros de atendimento pela cidade e a maioria dos serviços também online."
+        }
+      },
+      {
+        "name": {
+          "en": "ATO: Tax File Number",
+          "pt": "ATO: Tax File Number"
+        },
+        "url": "https://www.ato.gov.au/individuals-and-families/tax-file-number",
+        "desc": {
+          "en": "The Australian Taxation Office's guide to getting your free Tax File Number, the first thing to sort out before you start work.",
+          "pt": "O guia da Receita australiana (ATO) para tirar o Tax File Number, gratuito e a primeira coisa a resolver antes de começar a trabalhar."
+        }
+      },
+      {
+        "name": {
+          "en": "Home Affairs: immigration and visas",
+          "pt": "Home Affairs: imigração e vistos"
+        },
+        "url": "https://immi.homeaffairs.gov.au/",
+        "desc": {
+          "en": "The federal immigration site: visa types, fees, processing times and the ImmiAccount used to apply.",
+          "pt": "O site federal de imigração: tipos de visto, taxas, prazos de análise e o ImmiAccount usado para fazer o pedido."
+        }
+      },
+      {
+        "name": {
+          "en": "VEVO: check your visa",
+          "pt": "VEVO: consulte seu visto"
+        },
+        "url": "https://immi.homeaffairs.gov.au/visas/already-have-a-visa/check-visa-details-and-conditions",
+        "desc": {
+          "en": "A free online check of your visa's conditions and work rights, which employers may ask to see.",
+          "pt": "Consulta online e gratuita das condições do seu visto e do direito de trabalhar, que o empregador pode pedir para ver."
+        }
+      },
+      {
+        "name": {
+          "en": "Fair Work Ombudsman",
+          "pt": "Fair Work Ombudsman"
+        },
+        "url": "https://www.fairwork.gov.au/",
+        "desc": {
+          "en": "Minimum wages, award rates, payslip rules and a free complaints service open to every worker, whatever the visa.",
+          "pt": "Salário mínimo, pisos por categoria (awards), regras do holerite e um serviço gratuito de reclamação aberto a qualquer trabalhador, com qualquer visto."
+        }
+      },
+      {
+        "name": {
+          "en": "TIS National: free interpreters",
+          "pt": "TIS National: intérpretes grátis"
+        },
+        "url": "https://www.tisnational.gov.au/",
+        "desc": {
+          "en": "The government's interpreting service: call 131 450 for a phone interpreter, free to you when dealing with government agencies, doctors and many other services.",
+          "pt": "O serviço de intérpretes do governo: ligue 131 450 para ter um intérprete por telefone, sem custo para você ao tratar com órgãos públicos, médicos e muitos outros serviços."
+        }
+      },
+      {
+        "name": {
+          "en": "Scamwatch",
+          "pt": "Scamwatch"
+        },
+        "url": "https://www.scamwatch.gov.au/",
+        "desc": {
+          "en": "The consumer watchdog's alerts on scams doing the rounds, from fake rental listings to calls pretending to be the tax office, and where to report one.",
+          "pt": "Os alertas do órgão de defesa do consumidor sobre golpes em circulação, de anúncio falso de aluguel a ligação fingindo ser a Receita, e onde denunciar."
+        }
+      },
+      {
+        "name": {
+          "en": "PPSR: check a used car",
+          "pt": "PPSR: consulte um carro usado"
+        },
+        "url": "https://www.ppsr.gov.au/",
+        "desc": {
+          "en": "A cheap search by VIN that shows whether a second-hand car is stolen, written off or still has money owing on it.",
+          "pt": "Uma consulta barata pelo número do chassi (VIN) que mostra se um carro usado é roubado, teve perda total ou ainda tem dívida."
+        }
+      },
+      {
+        "name": {
+          "en": "Study Queensland",
+          "pt": "Study Queensland"
+        },
+        "url": "https://qldstudenthub.qld.gov.au/",
+        "desc": {
+          "en": "The state government's hub for international students: visas, health cover, housing, work, safety and the 1800QSTUDY support line.",
+          "pt": "O portal do governo estadual para estudantes internacionais: vistos, seguro saúde, moradia, trabalho, segurança e a linha de apoio 1800QSTUDY."
+        }
+      },
+      {
+        "name": {
+          "en": "CRICOS register",
+          "pt": "Cadastro CRICOS"
+        },
+        "url": "https://cricos.education.gov.au/",
+        "desc": {
+          "en": "The official list of schools and courses allowed to enrol international students: check yours here before paying anything.",
+          "pt": "A lista oficial de escolas e cursos autorizados a receber estudantes internacionais: confira a sua aqui antes de pagar qualquer coisa."
+        }
+      },
+      {
+        "name": {
+          "en": "Cost of Living Calculator (Study Australia)",
+          "pt": "Calculadora de custo de vida (Study Australia)"
+        },
+        "url": "https://costofliving.studyaustralia.gov.au/",
+        "desc": {
+          "en": "The Australian Government's calculator for estimating a student budget city by city, Brisbane included.",
+          "pt": "A calculadora do governo australiano para estimar o orçamento de estudante cidade por cidade, Brisbane incluída."
+        }
+      },
+      {
+        "name": {
+          "en": "My School",
+          "pt": "My School"
+        },
+        "url": "https://www.myschool.edu.au/",
+        "desc": {
+          "en": "Official profiles of every school in Australia, with enrolments, results and funding, for families choosing where to send their children.",
+          "pt": "Perfis oficiais de todas as escolas da Austrália, com matrículas, resultados e financiamento, para famílias que estão escolhendo a escola dos filhos."
+        }
+      }
+    ]
+  },
+  {
+    "id": "housing",
+    "name": {
+      "en": "Housing",
+      "pt": "Moradia"
+    },
+    "desc": {
+      "en": "From a room in a share house to a whole flat, plus the authority that looks after your bond.",
+      "pt": "De um quarto em casa compartilhada a um apartamento inteiro, mais o órgão que cuida da sua caução (bond)."
+    },
+    "sites": [
+      {
+        "name": {
+          "en": "Residential Tenancies Authority (RTA)",
+          "pt": "Residential Tenancies Authority (RTA)"
+        },
+        "url": "https://www.rta.qld.gov.au/",
+        "desc": {
+          "en": "Queensland's rental authority: it holds bonds, publishes the official forms and helps tenants and landlords settle disputes.",
+          "pt": "O órgão de locação de Queensland: guarda o bond, publica os formulários oficiais e ajuda inquilino e proprietário a resolver conflitos."
+        }
+      },
+      {
+        "name": {
+          "en": "realestate.com.au",
+          "pt": "realestate.com.au"
+        },
+        "url": "https://www.realestate.com.au/",
+        "desc": {
+          "en": "One of the two big property portals, with rentals and sales in every Brisbane suburb and the times of open inspections.",
+          "pt": "Um dos dois grandes portais imobiliários, com aluguel e venda em todos os bairros de Brisbane e os horários de visita."
+        }
+      },
+      {
+        "name": {
+          "en": "Domain",
+          "pt": "Domain"
+        },
+        "url": "https://www.domain.com.au/",
+        "desc": {
+          "en": "The other big property portal, with rentals, sales and suburb profiles showing median prices.",
+          "pt": "O outro grande portal imobiliário, com aluguel, venda e perfis de bairro com os preços medianos."
+        }
+      },
+      {
+        "name": {
+          "en": "Rent.com.au",
+          "pt": "Rent.com.au"
+        },
+        "url": "https://www.rent.com.au/",
+        "desc": {
+          "en": "A portal devoted to rentals, with a renter profile you can reuse across applications.",
+          "pt": "Um portal só de aluguel, com um perfil de inquilino que você reaproveita em várias propostas."
+        }
+      },
+      {
+        "name": {
+          "en": "Flatmates.com.au",
+          "pt": "Flatmates.com.au"
+        },
+        "url": "https://flatmates.com.au/",
+        "desc": {
+          "en": "The go-to site for rooms in share houses and for finding someone to share with.",
+          "pt": "O site mais usado para achar quarto em casa compartilhada ou alguém para dividir."
+        }
+      },
+      {
+        "name": {
+          "en": "Flatmate Finders",
+          "pt": "Flatmate Finders"
+        },
+        "url": "https://www.flatmatefinders.com.au/",
+        "desc": {
+          "en": "A flatmate-matching service that has been pairing people up since 1987.",
+          "pt": "Um serviço que junta colegas de casa desde 1987."
+        }
+      },
+      {
+        "name": {
+          "en": "Gumtree",
+          "pt": "Gumtree"
+        },
+        "url": "https://www.gumtree.com.au/",
+        "desc": {
+          "en": "Classifieds for rooms, second-hand furniture and cars; meet in person and never pay before you have seen the thing.",
+          "pt": "Classificados de quartos, móveis usados e carros; combine pessoalmente e nunca pague antes de ver."
+        }
+      },
+      {
+        "name": {
+          "en": "Scape: Brisbane",
+          "pt": "Scape: Brisbane"
+        },
+        "url": "https://www.scape.com.au/brisbane",
+        "desc": {
+          "en": "Purpose-built student housing in South Brisbane, Toowong, St Lucia and other spots near the universities.",
+          "pt": "Moradia estudantil construída para isso em South Brisbane, Toowong, St Lucia e outros pontos perto das universidades."
+        }
+      },
+      {
+        "name": {
+          "en": "UniLodge: Brisbane",
+          "pt": "UniLodge: Brisbane"
+        },
+        "url": "https://www.unilodge.com.au/student-accommodation-brisbane",
+        "desc": {
+          "en": "Student apartments in several Brisbane buildings, from South Bank and the city to Toowong and Herston.",
+          "pt": "Apartamentos para estudantes em vários prédios de Brisbane, de South Bank e do centro a Toowong e Herston."
+        }
+      }
+    ]
+  },
+  {
+    "id": "jobs",
+    "name": {
+      "en": "Jobs and volunteering",
+      "pt": "Emprego e voluntariado"
+    },
+    "desc": {
+      "en": "The big job boards, the government ones and a way into local work through volunteering.",
+      "pt": "Os grandes sites de vagas, os do governo e uma porta de entrada pelo voluntariado."
+    },
+    "sites": [
+      {
+        "name": {
+          "en": "Seek",
+          "pt": "Seek"
+        },
+        "url": "https://www.seek.com.au/",
+        "desc": {
+          "en": "The best-known Australian job board, with salary insights and company reviews alongside the listings.",
+          "pt": "O site de vagas mais conhecido da Austrália, com dados de salário e avaliações de empresas junto dos anúncios."
+        }
+      },
+      {
+        "name": {
+          "en": "Indeed Australia",
+          "pt": "Indeed Austrália"
+        },
+        "url": "https://au.indeed.com/",
+        "desc": {
+          "en": "The global job search engine, gathering listings from employers and other boards.",
+          "pt": "O buscador global de vagas, que reúne anúncios de empregadores e de outros sites."
+        }
+      },
+      {
+        "name": {
+          "en": "Jora",
+          "pt": "Jora"
+        },
+        "url": "https://au.jora.com/",
+        "desc": {
+          "en": "A job aggregator owned by Seek that pulls listings from across the web into one search.",
+          "pt": "Um agregador de vagas, do grupo Seek, que junta anúncios de toda a internet numa busca só."
+        }
+      },
+      {
+        "name": {
+          "en": "LinkedIn Jobs",
+          "pt": "Vagas no LinkedIn"
+        },
+        "url": "https://www.linkedin.com/jobs/",
+        "desc": {
+          "en": "The professional network's job board, strongest for office, tech and corporate roles.",
+          "pt": "As vagas da rede profissional, mais fortes em escritório, tecnologia e cargos corporativos."
+        }
+      },
+      {
+        "name": {
+          "en": "Workforce Australia",
+          "pt": "Workforce Australia"
+        },
+        "url": "https://www.workforceaustralia.gov.au/individuals/jobs/",
+        "desc": {
+          "en": "The federal government's free job board and employment services.",
+          "pt": "O site gratuito de vagas e serviços de emprego do governo federal."
+        }
+      },
+      {
+        "name": {
+          "en": "Smart Jobs",
+          "pt": "Smart Jobs"
+        },
+        "url": "https://smartjobs.qld.gov.au/",
+        "desc": {
+          "en": "Every Queensland Government vacancy, from hospitals and schools to transport.",
+          "pt": "Todas as vagas do governo de Queensland, de hospitais e escolas a transporte."
+        }
+      },
+      {
+        "name": {
+          "en": "APS Jobs",
+          "pt": "APS Jobs"
+        },
+        "url": "https://www.apsjobs.gov.au/",
+        "desc": {
+          "en": "Federal public service jobs, including roles based in Brisbane; most require Australian citizenship.",
+          "pt": "Vagas no serviço público federal, inclusive em Brisbane; a maioria exige cidadania australiana."
+        }
+      },
+      {
+        "name": {
+          "en": "EthicalJobs",
+          "pt": "EthicalJobs"
+        },
+        "url": "https://www.ethicaljobs.com.au/",
+        "desc": {
+          "en": "Paid and volunteer roles with charities, community groups and other not-for-profits.",
+          "pt": "Vagas pagas e voluntárias em ONGs, grupos comunitários e outras organizações sem fins lucrativos."
+        }
+      },
+      {
+        "name": {
+          "en": "Prosple",
+          "pt": "Prosple"
+        },
+        "url": "https://au.prosple.com/",
+        "desc": {
+          "en": "Graduate programs and internships for students and recent graduates.",
+          "pt": "Programas de trainee e estágios para estudantes e recém-formados."
+        }
+      },
+      {
+        "name": {
+          "en": "Airtasker",
+          "pt": "Airtasker"
+        },
+        "url": "https://www.airtasker.com/au/",
+        "desc": {
+          "en": "A marketplace for one-off jobs, from moving furniture to assembling flat-packs, where you work as an independent contractor.",
+          "pt": "Uma plataforma de serviços avulsos, de carregar móveis a montar móveis de caixa, em que você trabalha como autônomo."
+        }
+      },
+      {
+        "name": {
+          "en": "Volunteering Queensland",
+          "pt": "Volunteering Queensland"
+        },
+        "url": "https://volunteeringqld.org.au/",
+        "desc": {
+          "en": "The state's peak volunteering body, matching people with roles in community organisations across Queensland.",
+          "pt": "A principal entidade de voluntariado do estado, que liga pessoas a vagas em organizações comunitárias de Queensland."
+        }
+      }
+    ]
+  },
+  {
+    "id": "health",
+    "name": {
+      "en": "Health",
+      "pt": "Saúde"
+    },
+    "desc": {
+      "en": "The advice lines and the apps for finding and booking a doctor. In an emergency, always 000.",
+      "pt": "As linhas de orientação e os apps para achar e marcar médico. Em emergência, sempre 000."
+    },
+    "sites": [
+      {
+        "name": {
+          "en": "13 HEALTH",
+          "pt": "13 HEALTH"
+        },
+        "url": "https://www.qld.gov.au/health/contacts/advice/13health",
+        "desc": {
+          "en": "Queensland's nurse advice line, 13 43 25 84, open 24 hours for the cost of a local call.",
+          "pt": "A linha de orientação com enfermeiros de Queensland, 13 43 25 84, aberta 24 horas pelo custo de uma ligação local."
+        }
+      },
+      {
+        "name": {
+          "en": "Healthdirect",
+          "pt": "Healthdirect"
+        },
+        "url": "https://www.healthdirect.gov.au/",
+        "desc": {
+          "en": "The national health information site, with a symptom checker and a finder for GPs, pharmacies and after-hours care.",
+          "pt": "O site nacional de informação em saúde, com verificador de sintomas e busca de clínicas, farmácias e atendimento fora de hora."
+        }
+      },
+      {
+        "name": {
+          "en": "HotDoc",
+          "pt": "HotDoc"
+        },
+        "url": "https://www.hotdoc.com.au/",
+        "desc": {
+          "en": "Book GP, dental and other appointments online at clinics across Brisbane.",
+          "pt": "Marque consulta com clínico geral, dentista e outros profissionais online, em clínicas por toda Brisbane."
+        }
+      },
+      {
+        "name": {
+          "en": "HealthEngine",
+          "pt": "HealthEngine"
+        },
+        "url": "https://healthengine.com.au/",
+        "desc": {
+          "en": "Another app for finding and booking GPs, dentists and other practitioners.",
+          "pt": "Outro app para encontrar e marcar clínico geral, dentista e outros profissionais."
+        }
+      }
+    ]
+  },
+  {
+    "id": "transport",
+    "name": {
+      "en": "Transport",
+      "pt": "Transporte"
+    },
+    "desc": {
+      "en": "Plan a trip, catch a taxi, pay a toll or park, and follow the big rail projects.",
+      "pt": "Planeje um trajeto, pegue um táxi, pague pedágio ou estacione, e acompanhe as grandes obras ferroviárias."
+    },
+    "sites": [
+      {
+        "name": {
+          "en": "Translink",
+          "pt": "Translink"
+        },
+        "url": "https://translink.com.au",
+        "desc": {
+          "en": "Journey planner, timetables, fares and service alerts for buses, trains, ferries and the Metro. The MyTranslink app is the mobile version.",
+          "pt": "Planejador de viagem, horários, tarifas e alertas de ônibus, trens, barcos e do Metro. O app MyTranslink é a versão móvel."
+        }
+      },
+      {
+        "name": {
+          "en": "Brisbane Airport",
+          "pt": "Aeroporto de Brisbane"
+        },
+        "url": "https://www.bne.com.au",
+        "desc": {
+          "en": "Arrivals, departures, terminals, parking and transport to the city.",
+          "pt": "Chegadas, partidas, terminais, estacionamento e transporte para a cidade."
+        }
+      },
+      {
+        "name": {
+          "en": "Queensland Rail",
+          "pt": "Queensland Rail"
+        },
+        "url": "https://www.queenslandrail.com.au",
+        "desc": {
+          "en": "The operator of the suburban train network and the long-distance services north and west.",
+          "pt": "A operadora da rede de trens suburbanos e dos serviços de longa distância para o norte e o oeste."
+        }
+      },
+      {
+        "name": {
+          "en": "Cross River Rail",
+          "pt": "Cross River Rail"
+        },
+        "url": "https://crossriverrail.qld.gov.au",
+        "desc": {
+          "en": "The rail tunnel under the river and the CBD, with new underground stations, being built for the end of the decade.",
+          "pt": "O túnel ferroviário sob o rio e o centro, com novas estações subterrâneas, em construção para o fim da década."
+        }
+      },
+      {
+        "name": {
+          "en": "Airtrain",
+          "pt": "Airtrain"
+        },
+        "url": "https://airtrain.com.au",
+        "desc": {
+          "en": "The train between the airport terminals and the city, onward to the Gold Coast.",
+          "pt": "O trem entre os terminais do aeroporto e a cidade, seguindo até a Gold Coast."
+        }
+      },
+      {
+        "name": {
+          "en": "Linkt",
+          "pt": "Linkt"
+        },
+        "url": "https://www.linkt.com.au/",
+        "desc": {
+          "en": "Transurban's toll account for Brisbane's cashless motorways and tunnels; without one, pay online within a few days of driving through.",
+          "pt": "A conta de pedágio da Transurban para as rodovias e túneis sem cabine de Brisbane; sem conta, pague online poucos dias depois de passar."
+        }
+      },
+      {
+        "name": {
+          "en": "Brisbane City Council: parking meters and fees",
+          "pt": "Brisbane City Council: parquímetros e tarifas"
+        },
+        "url": "https://www.brisbane.qld.gov.au/transport-and-parking/parking/parking-meters-and-fees",
+        "desc": {
+          "en": "Street parking zones and fees; the meters are cashless, and you can also pay with the CellOPark or PayStay apps.",
+          "pt": "Zonas e tarifas de estacionamento na rua; os parquímetros não aceitam dinheiro, e também dá para pagar pelos apps CellOPark ou PayStay."
+        }
+      },
+      {
+        "name": {
+          "en": "13cabs: Brisbane",
+          "pt": "13cabs: Brisbane"
+        },
+        "url": "https://www.13cabs.com.au/locations/brisbane/taxi/",
+        "desc": {
+          "en": "One of the city's two big taxi networks: book by app, online or on 13 22 27.",
+          "pt": "Uma das duas grandes redes de táxi da cidade: peça pelo app, pelo site ou no 13 22 27."
+        }
+      },
+      {
+        "name": {
+          "en": "Black & White Cabs",
+          "pt": "Black & White Cabs"
+        },
+        "url": "https://www.blackandwhitecabs.com.au/",
+        "desc": {
+          "en": "The other big taxi network, with its head office at Brisbane Airport: book by app, online or on 133 222.",
+          "pt": "A outra grande rede de táxi, com sede no Aeroporto de Brisbane: peça pelo app, pelo site ou no 133 222."
+        }
+      },
+      {
+        "name": {
+          "en": "Uber",
+          "pt": "Uber"
+        },
+        "url": "https://www.uber.com/au/en/",
+        "desc": {
+          "en": "The ride-hailing app, with options from shared rides to larger cars.",
+          "pt": "O app de corridas, com opções que vão de carona compartilhada a carros maiores."
+        }
+      },
+      {
+        "name": {
+          "en": "DiDi",
+          "pt": "DiDi"
+        },
+        "url": "https://web.didiglobal.com/au/",
+        "desc": {
+          "en": "Another ride-hailing app that operates in Brisbane and other Australian cities.",
+          "pt": "Outro app de corridas que funciona em Brisbane e em outras cidades australianas."
+        }
+      },
+      {
+        "name": {
+          "en": "PetrolSpy",
+          "pt": "PetrolSpy"
+        },
+        "url": "https://petrolspy.com.au/",
+        "desc": {
+          "en": "A map and app of fuel prices station by station, handy because Brisbane prices rise and fall in cycles.",
+          "pt": "Mapa e app com o preço do combustível posto a posto, útil porque em Brisbane o preço sobe e desce em ciclos."
+        }
+      }
+    ]
+  },
+  {
+    "id": "weather",
+    "name": {
+      "en": "Weather and emergencies",
+      "pt": "Clima e emergências"
+    },
+    "desc": {
+      "en": "Forecasts, the radar for storm season and the flood maps.",
+      "pt": "Previsões, o radar para a temporada de tempestades e os mapas de enchente."
+    },
+    "sites": [
+      {
+        "name": {
+          "en": "Bureau of Meteorology: Brisbane forecast",
+          "pt": "Bureau of Meteorology: previsão para Brisbane"
+        },
+        "url": "https://www.bom.gov.au/location/australia/queensland/southeast-coast/bqld_pt001-brisbane",
+        "desc": {
+          "en": "The national weather service's official forecast, warnings and observations for the city.",
+          "pt": "A previsão oficial, os alertas e as observações do serviço nacional de meteorologia para a cidade."
+        }
+      },
+      {
+        "name": {
+          "en": "Brisbane City Council: Flood Awareness Map",
+          "pt": "Brisbane City Council: Flood Awareness Map"
+        },
+        "url": "https://fam.brisbane.qld.gov.au",
+        "desc": {
+          "en": "Type any address to see its flood history and likelihood. Essential before renting or buying.",
+          "pt": "Digite qualquer endereço para ver o histórico e a probabilidade de enchente. Essencial antes de alugar ou comprar."
+        }
+      },
+      {
+        "name": {
+          "en": "Queensland Disaster Management",
+          "pt": "Queensland Disaster Management"
+        },
+        "url": "https://www.disaster.qld.gov.au",
+        "desc": {
+          "en": "Current warnings, road closures and what to do before, during and after storms, floods and cyclones.",
+          "pt": "Alertas atuais, estradas fechadas e o que fazer antes, durante e depois de tempestades, enchentes e ciclones."
+        }
+      },
+      {
+        "name": {
+          "en": "Weatherzone",
+          "pt": "Weatherzone"
+        },
+        "url": "https://www.weatherzone.com.au/",
+        "desc": {
+          "en": "A private forecaster with detailed local forecasts, rain radar and lightning tracking, handy in storm season.",
+          "pt": "Uma empresa privada de previsão com dados locais detalhados, radar de chuva e rastreamento de raios, útil na temporada de tempestades."
+        }
+      }
+    ]
+  },
+  {
+    "id": "events",
+    "name": {
+      "en": "Events",
+      "pt": "Eventos"
+    },
+    "desc": {
+      "en": "The big dates and the official calendars.",
+      "pt": "As grandes datas e os calendários oficiais."
+    },
+    "sites": [
+      {
+        "name": {
+          "en": "Brisbane 2032 (olympics.com)",
+          "pt": "Brisbane 2032 (olympics.com)"
+        },
+        "url": "https://www.olympics.com/en/brisbane-2032",
+        "desc": {
+          "en": "The IOC's page for the Brisbane 2032 Olympic and Paralympic Games.",
+          "pt": "A página do COI para os Jogos Olímpicos e Paralímpicos de Brisbane 2032."
+        }
+      },
+      {
+        "name": {
+          "en": "Visit Brisbane: What's On",
+          "pt": "Visit Brisbane: What's On"
+        },
+        "url": "https://visit.brisbane.qld.au/whats-on",
+        "desc": {
+          "en": "The official city calendar of festivals, shows, markets and sport.",
+          "pt": "O calendário oficial da cidade com festivais, shows, mercados e esporte."
+        }
+      },
+      {
+        "name": {
+          "en": "Brisbane Festival",
+          "pt": "Brisbane Festival"
+        },
+        "url": "https://www.brisbanefestival.com.au",
+        "desc": {
+          "en": "The city's biggest arts festival, every September, which ends with Riverfire.",
+          "pt": "O maior festival de artes da cidade, todo setembro, que termina com o Riverfire."
+        }
+      },
+      {
+        "name": {
+          "en": "Brisbane Open House",
+          "pt": "Brisbane Open House"
+        },
+        "url": "https://brisbaneopenhouse.com.au/",
+        "desc": {
+          "en": "One weekend a year when dozens of buildings, from heritage halls to new towers, open their doors for free.",
+          "pt": "Um fim de semana por ano em que dezenas de prédios, de salões históricos a torres novas, abrem as portas de graça."
+        }
+      }
+    ]
+  },
+  {
+    "id": "apps",
+    "name": {
+      "en": "Handy apps",
+      "pt": "Apps úteis"
+    },
+    "desc": {
+      "en": "Everyday apps for money, shopping, food and road trips.",
+      "pt": "Apps do dia a dia para dinheiro, compras, comida e viagens de carro."
+    },
+    "sites": [
+      {
+        "name": {
+          "en": "Wise",
+          "pt": "Wise"
+        },
+        "url": "https://wise.com/",
+        "desc": {
+          "en": "Send and receive money across currencies, reais to dollars included, with the fee and exchange rate shown before you pay.",
+          "pt": "Envie e receba dinheiro entre moedas, de real para dólar inclusive, com a taxa e o câmbio mostrados antes de pagar."
+        }
+      },
+      {
+        "name": {
+          "en": "Flybuys",
+          "pt": "Flybuys"
+        },
+        "url": "https://www.flybuys.com.au/",
+        "desc": {
+          "en": "The loyalty program of Coles and partner stores: points plus personalised discounts.",
+          "pt": "O programa de fidelidade do Coles e de lojas parceiras: pontos e descontos personalizados."
+        }
+      },
+      {
+        "name": {
+          "en": "Everyday Rewards",
+          "pt": "Everyday Rewards"
+        },
+        "url": "https://www.everyday.com.au/",
+        "desc": {
+          "en": "Woolworths' loyalty program, with points and member offers at its supermarkets, BIG W and partners.",
+          "pt": "O programa de fidelidade da Woolworths, com pontos e ofertas para membros nos supermercados, na BIG W e em parceiros."
+        }
+      },
+      {
+        "name": {
+          "en": "EatClub",
+          "pt": "EatClub"
+        },
+        "url": "https://eatclub.com.au/",
+        "desc": {
+          "en": "Time-limited discounts at restaurants and cafés, for dining in or takeaway.",
+          "pt": "Descontos por tempo limitado em restaurantes e cafés, para comer no local ou levar."
+        }
+      },
+      {
+        "name": {
+          "en": "Uber Eats",
+          "pt": "Uber Eats"
+        },
+        "url": "https://www.ubereats.com/au",
+        "desc": {
+          "en": "Delivery from restaurants, supermarkets and convenience stores.",
+          "pt": "Entrega de restaurantes, supermercados e lojas de conveniência."
+        }
+      },
+      {
+        "name": {
+          "en": "DoorDash",
+          "pt": "DoorDash"
+        },
+        "url": "https://www.doordash.com/en-AU",
+        "desc": {
+          "en": "The other big delivery app for restaurants and groceries.",
+          "pt": "O outro grande app de entrega de restaurantes e mercado."
+        }
+      },
+      {
+        "name": {
+          "en": "CamperMate",
+          "pt": "CamperMate"
+        },
+        "url": "https://campermate.com/",
+        "desc": {
+          "en": "A free road-trip app showing campsites, public toilets, dump points, fuel and alerts along the way.",
+          "pt": "Um app gratuito de viagem de carro, com campings, banheiros públicos, pontos de descarte, postos e alertas pelo caminho."
+        }
+      },
+      {
+        "name": {
+          "en": "WikiCamps",
+          "pt": "WikiCamps"
+        },
+        "url": "https://wikicamps.com.au/",
+        "desc": {
+          "en": "A paid, crowd-sourced guide to campgrounds, caravan parks and rest areas, with maps that work offline.",
+          "pt": "Um guia pago e colaborativo de campings, parques de trailers e áreas de descanso, com mapas que funcionam offline."
+        }
+      }
+    ]
+  },
+  {
+    "id": "brazilian",
+    "name": {
+      "en": "Brazilian community",
+      "pt": "Comunidade brasileira"
+    },
+    "desc": {
+      "en": "For Brazilians in Brisbane: the consulate that serves Queensland, news in Portuguese and community guides.",
+      "pt": "Para brasileiros em Brisbane: o consulado que atende Queensland, notícias em português e guias da comunidade."
+    },
+    "sites": [
+      {
+        "name": {
+          "en": "Brazilians in Australia",
+          "pt": "Brasileiros na Austrália"
+        },
+        "url": "https://brasileirosnaaustralia.biblioverse.org/",
+        "desc": {
+          "en": "A BiblioVerse project for the Brazilian community: creators, groups and practical life in Australia.",
+          "pt": "Um projeto da BiblioVerse para a comunidade brasileira: criadores, grupos e a vida prática na Austrália."
+        }
+      },
+      {
+        "name": {
+          "en": "Consulate-General of Brazil in Sydney",
+          "pt": "Consulado-Geral do Brasil em Sydney"
+        },
+        "url": "https://www.gov.br/mre/pt-br/consulado-sydney",
+        "desc": {
+          "en": "The consulate that serves Queensland: passports, CPF, powers of attorney, civil registration and emergency help.",
+          "pt": "O consulado que atende Queensland: passaporte, CPF, procurações, registro civil e assistência em emergências."
+        }
+      },
+      {
+        "name": {
+          "en": "e-consular Sydney",
+          "pt": "e-consular Sydney"
+        },
+        "url": "https://ec-sydney.itamaraty.gov.br/",
+        "desc": {
+          "en": "The consulate's online system for booking appointments and requesting services.",
+          "pt": "O sistema online do consulado para agendar atendimento e pedir serviços."
+        }
+      },
+      {
+        "name": {
+          "en": "Honorary consulate of Brazil in Brisbane",
+          "pt": "Consulado honorário do Brasil em Brisbane"
+        },
+        "url": "https://www.gov.br/mre/pt-br/consulado-sydney/quem_somos/consules-honorarias-1/consules-honorarias",
+        "desc": {
+          "en": "Brazil keeps an honorary consul in Brisbane who can assist Brazilians locally, but cannot issue passports or notarise documents.",
+          "pt": "O Brasil mantém uma cônsul honorária em Brisbane que ajuda brasileiros na cidade, mas não emite passaporte nem faz atos notariais."
+        }
+      },
+      {
+        "name": {
+          "en": "SBS Portuguese",
+          "pt": "SBS em Português"
+        },
+        "url": "https://www.sbs.com.au/language/portuguese/pt",
+        "desc": {
+          "en": "The public broadcaster's Portuguese-language service: news, radio, podcasts and guides to life in Australia.",
+          "pt": "O serviço em português da emissora pública SBS: notícias, rádio, podcasts e guias sobre a vida na Austrália."
+        }
+      },
+      {
+        "name": {
+          "en": "Australian Embassy in Brazil",
+          "pt": "Embaixada da Austrália no Brasil"
+        },
+        "url": "https://brazil.embassy.gov.au/brasportuguese/home.html",
+        "desc": {
+          "en": "Australia's embassy in Brasília, with visa and study information in Portuguese for anyone still planning the move.",
+          "pt": "A embaixada da Austrália em Brasília, com informações sobre visto e estudo em português para quem ainda está planejando a mudança."
+        }
+      },
+      {
+        "name": {
+          "en": "Brazil Week",
+          "pt": "Brazil Week"
+        },
+        "url": "https://brazilweek.au/",
+        "desc": {
+          "en": "Yearly business and cultural events run by the Australia Brazil Chamber of Commerce in several cities, Brisbane included, between September and October.",
+          "pt": "Eventos anuais de negócios e cultura organizados pela Câmara de Comércio Austrália-Brasil em várias cidades, Brisbane incluída, entre setembro e outubro."
+        }
+      },
+      {
+        "name": {
+          "en": "Bentevi",
+          "pt": "Bentevi"
+        },
+        "url": "https://bentevi.com.au/",
+        "desc": {
+          "en": "A directory of Brazilian businesses and professionals in Australia, with a map, reviews and more than 100 listings in Brisbane.",
+          "pt": "Um catálogo de negócios e profissionais brasileiros na Austrália, com mapa, avaliações e mais de cem cadastros em Brisbane."
+        }
+      },
+      {
+        "name": {
+          "en": "Canguaru",
+          "pt": "Canguaru"
+        },
+        "url": "https://canguaru.com.au/",
+        "desc": {
+          "en": "A guide to Brazilian food, events, classes and services around Australia, with more than 100 places in Queensland.",
+          "pt": "Um guia de comida, eventos, aulas e serviços brasileiros pela Austrália, com mais de cem lugares em Queensland."
+        }
+      },
+      {
+        "name": {
+          "en": "Austrália Para Todos",
+          "pt": "Austrália Para Todos"
+        },
+        "url": "https://australiaparatodos.wordpress.com/",
+        "desc": {
+          "en": "A Portuguese-language blog with practical posts on visas, apps, slang and daily life in Australia.",
+          "pt": "Um blog em português com posts práticos sobre vistos, apps, gírias e o dia a dia na Austrália."
+        }
+      }
+    ],
+    "only": "pt"
+  }
+]

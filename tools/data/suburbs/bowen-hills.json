@@ -1,0 +1,57 @@
+{
+ "slug": "bowen-hills",
+ "name": "Bowen Hills",
+ "checked": "2026-11-30",
+ "intro": {
+  "en": "Bowen Hills is a suburb of hilltop mansions and railway flats on Brisbane's inner north, where colonial houses on Montpellier Hill look down on rail lines, motorway tunnels and a fast-growing cluster of apartment towers. Aboriginal people knew its higher ground as Barrambin, a name now shared by neighbouring Victoria Park, and hunted across the area.\n\nNamed after Sir George Bowen, Queensland's first governor, the district drew well-off families from the 1860s, who built houses such as Cintra and Miegunyah. Bowen Park became a public garden in the early 1860s, and the showgrounds arrived in the 1870s; their grand exhibition building of 1891 became the home of the Queensland Museum in 1899 and is now known as the Old Museum. On the low ground, the Mayne railway yards turned the suburb into a rail hub, surrounded by timber yards, soap factories and oil depots.\n\nAs industry faded, the Queensland Government declared a Priority Development Area here in 2008, and from 2011 the showgrounds' owner and Lendlease began regenerating part of the site with homes, offices, shops and the King Street dining strip, opened in 2016. The Clem Jones and Airport Link tunnels both surface here, and the population nearly tripled between the 2011 and 2021 censuses.",
+  "pt": "Bowen Hills é um bairro de casarões no alto dos morros e de pátios ferroviários na parte baixa, na zona norte central de Brisbane: as casas coloniais da Montpellier Hill olham para trilhos, túneis rodoviários e um conjunto crescente de torres de apartamentos. Os povos aborígenes chamavam as partes altas de Barrambin, nome que hoje o vizinho Victoria Park também leva, e caçavam pela região.\n\nBatizado em homenagem a Sir George Bowen, o primeiro governador de Queensland, o bairro atraiu famílias abastadas a partir dos anos 1860, que ergueram casas como Cintra e Miegunyah. O Bowen Park virou jardim público no início dos anos 1860 e o parque de exposições chegou nos anos 1870; seu imponente pavilhão de 1891 passou a abrigar o Queensland Museum em 1899 e hoje é conhecido como Old Museum. Na parte baixa, as oficinas ferroviárias de Mayne transformaram o bairro num polo de trens, cercado de madeireiras, fábricas de sabão e depósitos de combustível.\n\nCom o declínio da indústria, o governo de Queensland declarou ali uma Priority Development Area em 2008 e, a partir de 2011, o dono do parque de exposições e a Lendlease começaram a renovar parte do terreno com moradias, escritórios, lojas e a King Street, rua de restaurantes inaugurada em 2016. Os túneis Clem Jones e Airport Link saem aqui, e a população quase triplicou entre os Censos de 2011 e 2021."
+ },
+ "known_for": [
+  {
+   "en": "King Street, a dining strip on former showground land",
+   "pt": "King Street, rua de restaurantes em antigo terreno do parque de exposições"
+  },
+  {
+   "en": "The Old Museum, the 1891 exhibition building",
+   "pt": "Old Museum, o pavilhão de exposições de 1891"
+  },
+  {
+   "en": "Miegunyah, an 1880s house museum on Jordan Terrace",
+   "pt": "Miegunyah, casa-museu dos anos 1880 na Jordan Terrace"
+  },
+  {
+   "en": "Bowen Park, a public garden dating from the 1860s",
+   "pt": "Bowen Park, jardim público que vem dos anos 1860"
+  }
+ ],
+ "name_origin": {
+  "en": "Named after Sir George Ferguson Bowen, the first Governor of Queensland (1859–68).",
+  "pt": "Homenageia Sir George Ferguson Bowen, primeiro governador de Queensland (1859–68)."
+ },
+ "sources": [
+  {
+   "t": "Bowen Hills and Mayne — Queensland Places",
+   "u": "https://www.queenslandplaces.com.au/node/113"
+  },
+  {
+   "t": "Bowen Hills, Queensland — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Bowen_Hills,_Queensland"
+  },
+  {
+   "t": "Herston — State Library of Queensland",
+   "u": "https://www.slq.qld.gov.au/blog/herston"
+  },
+  {
+   "t": "Bowen Hills — Economic Development Queensland",
+   "u": "https://www.edq.qld.gov.au/projects/bowen-hills/"
+  },
+  {
+   "t": "Regeneration Project — Brisbane Showgrounds (RNA)",
+   "u": "https://www.rna.org.au/regeneration-project/"
+  },
+  {
+   "t": "Aboriginal Places of Inner Brisbane — Aboriginal Environments Research Centre, University of Queensland",
+   "u": "https://adp.uq.edu.au/files/13189/Aboriginal-Places-of-Inner-Brisbane-2022.pdf"
+  }
+ ]
+}

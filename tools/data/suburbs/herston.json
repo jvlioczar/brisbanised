@@ -1,0 +1,57 @@
+{
+ "slug": "herston",
+ "name": "Herston",
+ "checked": "2026-11-30",
+ "intro": {
+  "en": "Herston is Brisbane's hospital suburb. Its eastern side is taken up by the Herston Health Precinct, built around the Royal Brisbane and Women's Hospital, which Metro North Health describes as Queensland's largest hospital, with close to 1,000 beds. Beyond the precinct lies a quiet pocket of older houses and flats on the slopes above Breakfast Creek, with Victoria Park / Barrambin to the south and the Ballymore rugby ground on the western edge.\n\nBefore colonisation, the gully of York's Hollow, now absorbed into Victoria Park and the showgrounds, was an Aboriginal camping ground and a site for ceremonial contests, according to early accounts gathered in a University of Queensland study. In 1859 Robert Herbert, soon to be Queensland's first premier, and the lawyer John Bramston bought land west of today's Bowen Bridge Road, built a stone house and started a farm.\n\nThe colony's hospital moved here from North Brisbane in 1867 and has operated on the same ground ever since; the University of Queensland's medical school opened beside it in 1939. Merchant estates were carved into suburban blocks from the 1910s, giving Herston a working-class, almost country-town character for decades. More recently a five-hectare site next to the hospital has been redeveloped as Herston Quarter, home to the STARS surgical and rehabilitation service.",
+  "pt": "Herston é o bairro dos hospitais de Brisbane. O lado leste é ocupado pelo Herston Health Precinct, construído em volta do Royal Brisbane and Women's Hospital, que a Metro North Health descreve como o maior hospital de Queensland, com quase mil leitos. Fora do complexo há um canto tranquilo de casas antigas e prédios baixos nas encostas acima do Breakfast Creek, com o Victoria Park / Barrambin ao sul e o estádio de rúgbi de Ballymore no limite oeste.\n\nAntes da colonização, a grota de York's Hollow, hoje incorporada ao Victoria Park e ao parque de exposições, era um local de acampamento aborígene e de combates cerimoniais, segundo relatos antigos reunidos num estudo da University of Queensland. Em 1859 Robert Herbert, que logo seria o primeiro premiê de Queensland, e o advogado John Bramston compraram terras a oeste da atual Bowen Bridge Road, construíram uma casa de pedra e abriram uma fazenda.\n\nO hospital da colônia se mudou de North Brisbane para cá em 1867 e funciona no mesmo terreno desde então; a faculdade de medicina da University of Queensland abriu ao lado em 1939. As grandes propriedades de comerciantes foram loteadas a partir dos anos 1910, o que deu a Herston, por décadas, um jeito de bairro operário, quase de cidade do interior. Mais recentemente, um terreno de cinco hectares ao lado do hospital virou o Herston Quarter, onde fica o serviço de cirurgia e reabilitação STARS."
+ },
+ "known_for": [
+  {
+   "en": "The Royal Brisbane and Women's Hospital, on this site since 1867",
+   "pt": "O Royal Brisbane and Women's Hospital, neste terreno desde 1867"
+  },
+  {
+   "en": "The Herston Health Precinct of hospitals and medical research",
+   "pt": "O Herston Health Precinct, de hospitais e pesquisa médica"
+  },
+  {
+   "en": "Ballymore, Brisbane's rugby union ground",
+   "pt": "Ballymore, o estádio de rúgbi union de Brisbane"
+  },
+  {
+   "en": "The former University of Queensland medical school building",
+   "pt": "O antigo prédio da faculdade de medicina da University of Queensland"
+  }
+ ],
+ "name_origin": {
+  "en": "From Herston, the house that Robert Herbert and John Bramston built in 1859: the name joins the start of Herbert's surname to the end of Bramston's. Sir James Garrick later bought the property and the name spread to the district.",
+  "pt": "Vem de Herston, a casa que Robert Herbert e John Bramston construíram em 1859: o nome junta o começo do sobrenome Herbert ao fim de Bramston. Mais tarde Sir James Garrick comprou a propriedade e o nome se estendeu à região."
+ },
+ "sources": [
+  {
+   "t": "Herston — Queensland Places",
+   "u": "https://queenslandplaces.com.au/herston"
+  },
+  {
+   "t": "Herston — State Library of Queensland",
+   "u": "https://www.slq.qld.gov.au/blog/herston"
+  },
+  {
+   "t": "About us — Royal Brisbane and Women's Hospital, Metro North Health",
+   "u": "https://metronorth.health.qld.gov.au/rbwh/about-us"
+  },
+  {
+   "t": "Specialist public health facility at Herston Quarter to be named STARS — Metro North Health",
+   "u": "https://metronorth.health.qld.gov.au/news/health-facility-named-stars"
+  },
+  {
+   "t": "Herston, Queensland — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Herston,_Queensland"
+  },
+  {
+   "t": "Aboriginal Places of Inner Brisbane — Aboriginal Environments Research Centre, University of Queensland",
+   "u": "https://adp.uq.edu.au/files/13189/Aboriginal-Places-of-Inner-Brisbane-2022.pdf"
+  }
+ ]
+}

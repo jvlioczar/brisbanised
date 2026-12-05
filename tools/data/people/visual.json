@@ -1,0 +1,454 @@
+{
+ "group": "visual",
+ "checked": "2026-11-30",
+ "people": [
+  {
+   "name": "Tracey Moffatt",
+   "slug": "tracey-moffatt",
+   "cat": "letters",
+   "born": 1960,
+   "role": {
+    "en": "Photographer and filmmaker",
+    "pt": "Fotógrafa e cineasta"
+   },
+   "desc": {
+    "en": "Her staged photo series, starting with Something More (1989), and her film Night Cries, selected for Cannes in 1990, brought her international attention. She represented Australia at the 2017 Venice Biennale.",
+    "pt": "Suas séries de fotos encenadas, a começar por Something More (1989), e o filme Night Cries, selecionado para Cannes em 1990, lhe deram projeção internacional. Representou a Austrália na Bienal de Veneza de 2017."
+   },
+   "tie": {
+    "en": "Born in Brisbane",
+    "pt": "Nasceu em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Tracey_Moffatt"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Tracey Moffatt — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Tracey_Moffatt"
+    },
+    {
+     "t": "Tracey Moffatt's 'Hell' at the 57th Venice Biennale — SBS NITV",
+     "u": "https://www.sbs.com.au/nitv/article/tracey-moffatts-hell-at-the-57th-venice-biennale/yymf0bb78"
+    }
+   ]
+  },
+  {
+   "name": "Michael Cook",
+   "slug": "michael-cook",
+   "cat": "letters",
+   "born": 1968,
+   "role": {
+    "en": "Bidjara photographic artist",
+    "pt": "Artista fotográfico bidjara"
+   },
+   "desc": {
+    "en": "A former commercial photographer, he turned to art in 2009 with staged digital series such as Undiscovered and Majority Rule, which recast Australia's colonial history from an Aboriginal point of view. His first career survey opened at the University of the Sunshine Coast in 2020.",
+    "pt": "Ex-fotógrafo comercial, passou à arte em 2009 com séries digitais encenadas como Undiscovered e Majority Rule, que recontam a história colonial da Austrália do ponto de vista aborígene. Sua primeira retrospectiva foi aberta na University of the Sunshine Coast em 2020."
+   },
+   "tie": {
+    "en": "Born in Brisbane",
+    "pt": "Nasceu em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Michael_Cook_(photographic_artist)"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Michael Cook (photographic artist) — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Michael_Cook_(photographic_artist)"
+    },
+    {
+     "t": "Explore the artworks in Michael Cook: Undiscovered — University of the Sunshine Coast",
+     "u": "https://www.unisc.edu.au/art-gallery/exhibitions/2020/august/michael-cook-undiscovered/explore-the-artworks-in-michael-cook-undiscovered"
+    }
+   ]
+  },
+  {
+   "name": "Tim Page",
+   "slug": "tim-page",
+   "cat": "letters",
+   "born": 1944,
+   "died": 2022,
+   "role": {
+    "en": "War photojournalist",
+    "pt": "Fotojornalista de guerra"
+   },
+   "desc": {
+    "en": "An English-born photographer known for his Vietnam War pictures of the 1960s. With Horst Faas he compiled Requiem (1997), a book of work by photographers killed in the Indochina wars, which won the Robert Capa Gold Medal and a George Polk Award.",
+    "pt": "Fotógrafo nascido na Inglaterra, conhecido por suas imagens da Guerra do Vietnã nos anos 1960. Com Horst Faas organizou Requiem (1997), livro com o trabalho de fotógrafos mortos nas guerras da Indochina, que ganhou a Robert Capa Gold Medal e um George Polk Award."
+   },
+   "tie": {
+    "en": "Moved to Australia in 2002 and was based in Brisbane as adjunct professor of photojournalism at Griffith University",
+    "pt": "Mudou-se para a Austrália em 2002 e se fixou em Brisbane como professor adjunto de fotojornalismo na Griffith University"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Tim_Page_(photographer)"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Tim Page (photographer) — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Tim_Page_(photographer)"
+    },
+    {
+     "t": "Tim Page (1944-2022) — Australian War Memorial",
+     "u": "https://www.awm.gov.au/about/our-work/publications/contact/photographers/tim-page"
+    },
+    {
+     "t": "Tim Page, storied Vietnam War photographer, dies at 78 — Stars and Stripes",
+     "u": "https://www.stripes.com/veterans/obituaries/2022-08-24/tim-page-vietnam-war-photographer-dies-7093827.html"
+    }
+   ]
+  },
+  {
+   "name": "Ruby Spowart",
+   "slug": "ruby-spowart",
+   "cat": "letters",
+   "born": 1928,
+   "died": 2024,
+   "role": {
+    "en": "Landscape photographer",
+    "pt": "Fotógrafa de paisagens"
+   },
+   "desc": {
+    "en": "Known for sepia-toned infrared photographs of the outback, she was a triple Master of Photography and an Honorary Fellow of the Australian Institute of Professional Photography. Her work is held by the National Gallery of Australia.",
+    "pt": "Conhecida por fotos infravermelhas em sépia do outback, foi três vezes Master of Photography e Honorary Fellow do Australian Institute of Professional Photography. Sua obra está no acervo da National Gallery of Australia."
+   },
+   "tie": {
+    "en": "Lived in Queensland from 1968; co-founded Imagery Gallery in Brisbane in 1980 and ran it until 1995",
+    "pt": "Viveu em Queensland a partir de 1968; cofundou a Imagery Gallery em Brisbane em 1980 e a dirigiu até 1995"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Ruby_Spowart"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Ruby Spowart — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Ruby_Spowart"
+    },
+    {
+     "t": "Ruby Spowart archive — State Library of Queensland",
+     "u": "https://collections.slq.qld.gov.au/guide/33488/overview"
+    },
+    {
+     "t": "Imagery Gallery Archive — State Library of Queensland",
+     "u": "https://collections.slq.qld.gov.au/guide/30343/overview"
+    }
+   ]
+  },
+  {
+   "name": "Grahame Garner",
+   "slug": "grahame-garner",
+   "cat": "letters",
+   "born": 1928,
+   "died": 2015,
+   "role": {
+    "en": "Documentary photographer and peace activist",
+    "pt": "Fotógrafo documental e ativista pela paz"
+   },
+   "desc": {
+    "en": "A Brisbane tramways worker and self-taught photographer, he recorded the city's trams, May Day marches, Vietnam Moratorium rallies and student protests of the 1960s and early 1970s. The University of Queensland's Fryer Library holds hundreds of his negatives.",
+    "pt": "Funcionário dos bondes de Brisbane e fotógrafo autodidata, registrou os bondes da cidade, as marchas do Primeiro de Maio, os protestos do Vietnam Moratorium e as manifestações estudantis dos anos 1960 e início dos 1970. A Fryer Library da University of Queensland guarda centenas de seus negativos."
+   },
+   "tie": {
+    "en": "Lived and worked in Brisbane, where he photographed the city's street protests",
+    "pt": "Viveu e trabalhou em Brisbane, onde fotografou os protestos de rua da cidade"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Grahame_Garner"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Grahame Garner — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Grahame_Garner"
+    },
+    {
+     "t": "Images documenting radical protest and street marches in Brisbane — Fryer Library, The University of Queensland",
+     "u": "https://manuscripts.library.uq.edu.au/index.php/f3400"
+    }
+   ]
+  },
+  {
+   "name": "Bert Ive",
+   "slug": "bert-ive",
+   "cat": "letters",
+   "born": 1875,
+   "died": 1939,
+   "role": {
+    "en": "Cinematographer and still photographer",
+    "pt": "Cinegrafista e fotógrafo"
+   },
+   "desc": {
+    "en": "As the federal government's cinematographer from 1913 to 1939, he filmed and photographed Australia's landscapes, industries and events to promote the country overseas, in films such as The Conquest of the Pacific (1928).",
+    "pt": "Como cinegrafista do governo federal de 1913 a 1939, filmou e fotografou paisagens, indústrias e acontecimentos da Austrália para divulgar o país no exterior, em filmes como The Conquest of the Pacific (1928)."
+   },
+   "tie": {
+    "en": "Born in England; grew up in Brisbane after his family settled there when he was 11",
+    "pt": "Nasceu na Inglaterra; cresceu em Brisbane, onde a família se fixou quando ele tinha 11 anos"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Bert_Ive"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Bert Ive — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Bert_Ive"
+    },
+    {
+     "t": "Bert Ive: filming Australia for the world — National Film and Sound Archive",
+     "u": "https://www.nfsa.gov.au/stories/articles/bert-ive-filming-australia-for-the-world"
+    },
+    {
+     "t": "Telling the World – Bert Ive: Pioneer of Australia's Documentary Heritage — Australian Cinematographers Society",
+     "u": "https://cinematographer.org.au/?p=5553"
+    }
+   ]
+  },
+  {
+   "name": "Ada Driver",
+   "slug": "ada-driver",
+   "cat": "letters",
+   "born": 1868,
+   "died": 1956,
+   "role": {
+    "en": "Portrait photographer",
+    "pt": "Fotógrafa de retratos"
+   },
+   "desc": {
+    "en": "One of the women who ran successful photography studios in early 20th-century Brisbane, she took portraits from her Queen Street studio, opposite the rival Fegan studio.",
+    "pt": "Uma das mulheres que mantiveram estúdios fotográficos de sucesso na Brisbane do início do século XX, fazia retratos em seu estúdio da Queen Street, em frente ao concorrente Fegan."
+   },
+   "tie": {
+    "en": "Ran a portrait studio on Queen Street, Brisbane, from 1906 to 1919",
+    "pt": "Teve um estúdio de retratos na Queen Street, em Brisbane, de 1906 a 1919"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Ada_Driver"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Ada Driver — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Ada_Driver"
+    },
+    {
+     "t": "Northern exposure — National Portrait Gallery",
+     "u": "https://portrait.gov.au/magazines/57/northern-exposure"
+    }
+   ]
+  },
+  {
+   "name": "Daniel Marquis",
+   "slug": "daniel-marquis",
+   "cat": "letters",
+   "born": 1829,
+   "died": 1879,
+   "role": {
+    "en": "Colonial photographer",
+    "pt": "Fotógrafo colonial"
+   },
+   "desc": {
+    "en": "A Scottish-born studio photographer, he made portraits of colonists, views of the young town and a large series of portraits of Aboriginal people in the 1860s and 1870s. His work was shown in Captured, an exhibition on early Brisbane photographers and their Aboriginal subjects.",
+    "pt": "Fotógrafo de estúdio nascido na Escócia, fez retratos de colonos, vistas da cidade nascente e uma grande série de retratos de aborígenes nas décadas de 1860 e 1870. Seu trabalho esteve em Captured, exposição sobre os primeiros fotógrafos de Brisbane e seus retratados aborígenes."
+   },
+   "tie": {
+    "en": "Ran a studio in Brisbane from 1864 until his death",
+    "pt": "Manteve um estúdio em Brisbane de 1864 até sua morte"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Daniel_Marquis"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Daniel Marquis — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Daniel_Marquis"
+    },
+    {
+     "t": "Photographic exhibition displays Aboriginal collections — SBS NITV",
+     "u": "https://www.sbs.com.au/nitv/article/photographic-exhibition-displays-aboriginal-collections/ucg0ho0kh"
+    }
+   ]
+  },
+  {
+   "name": "Michael Bryce",
+   "slug": "michael-bryce",
+   "cat": "letters",
+   "born": 1938,
+   "died": 2021,
+   "role": {
+    "en": "Architect and graphic designer",
+    "pt": "Arquiteto e designer gráfico"
+   },
+   "desc": {
+    "en": "He designed the Opera House logo for Sydney's 2000 Olympic bid and the Wallabies logo, and did the signage for Brisbane's 1982 Commonwealth Games. He was made a Member of the Order of Australia and won the Australian Design Prize in 2020.",
+    "pt": "Criou o logotipo da Opera House para a candidatura de Sydney aos Jogos Olímpicos de 2000 e o logotipo dos Wallabies, e fez a sinalização dos Jogos da Commonwealth de 1982 em Brisbane. Foi nomeado Member of the Order of Australia e ganhou o Australian Design Prize em 2020."
+   },
+   "tie": {
+    "en": "Born in Brisbane; went to Brisbane State High School and the University of Queensland",
+    "pt": "Nasceu em Brisbane; estudou na Brisbane State High School e na University of Queensland"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Michael_Bryce"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Michael Bryce — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Michael_Bryce"
+    },
+    {
+     "t": "Remembering Michael Bryce 1938-2021 — Good Design Australia",
+     "u": "https://good-design.org/remembering-michael-bryce-1938-2021/"
+    },
+    {
+     "t": "Vale Michael Bryce AM, AE — Commonwealth Games Australia",
+     "u": "https://commonwealthgames.com.au/vale-michael-bryce/"
+    }
+   ]
+  },
+  {
+   "name": "Gregory Rogers",
+   "slug": "gregory-rogers",
+   "cat": "letters",
+   "born": 1957,
+   "died": 2013,
+   "role": {
+    "en": "Children's book illustrator",
+    "pt": "Ilustrador de livros infantis"
+   },
+   "desc": {
+    "en": "He was the first Australian to win the Kate Greenaway Medal (now the Carnegie Medal for Illustration), for Libby Hathorn's Way Home (1994). He then made a trio of wordless picture books, starting with The Boy, the Bear, the Baron, the Bard (2004).",
+    "pt": "Foi o primeiro australiano a ganhar a Kate Greenaway Medal (hoje Carnegie Medal for Illustration), pelas ilustrações de Way Home (1994), de Libby Hathorn. Depois fez uma trilogia de livros ilustrados sem texto, a começar por The Boy, the Bear, the Baron, the Bard (2004)."
+   },
+   "tie": {
+    "en": "Born in Brisbane, grew up in Coorparoo and studied at the Queensland College of Art",
+    "pt": "Nasceu em Brisbane, cresceu em Coorparoo e estudou no Queensland College of Art"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Gregory_Rogers"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Gregory Rogers — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Gregory_Rogers"
+    },
+    {
+     "t": "Gregory Rogers, 1957-2013 — Publishers Weekly",
+     "u": "https://www.publishersweekly.com/pw/by-topic/authors/obituaries/article/57057-gregory-rogers-1957-2013.html"
+    }
+   ]
+  },
+  {
+   "name": "Narelle Oliver",
+   "slug": "narelle-oliver",
+   "cat": "letters",
+   "born": 1960,
+   "died": 2016,
+   "role": {
+    "en": "Children's author-illustrator and printmaker",
+    "pt": "Autora-ilustradora infantil e gravurista"
+   },
+   "desc": {
+    "en": "Working mostly in linocut, she wrote and illustrated picture books about Australian nature. The Hunt won the Children's Book Council of Australia Picture Book of the Year in 1996, and Home won the NSW Premier's Patricia Wrightson Prize in 2007.",
+    "pt": "Trabalhando sobretudo com linoleogravura, escreveu e ilustrou livros sobre a natureza australiana. The Hunt ganhou o Picture Book of the Year do Children's Book Council of Australia em 1996, e Home levou o Patricia Wrightson Prize do NSW Premier's Literary Awards em 2007."
+   },
+   "tie": {
+    "en": "Born in Toowoomba; lived and worked in Brisbane",
+    "pt": "Nasceu em Toowoomba; viveu e trabalhou em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Narelle_Oliver"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Narelle Oliver — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Narelle_Oliver"
+    },
+    {
+     "t": "Narelle Oliver — Reading Australia",
+     "u": "https://readingaustralia.com.au/authors/narelle-oliver/"
+    },
+    {
+     "t": "Oliver, Narelle 1960- — Encyclopedia.com",
+     "u": "https://www.encyclopedia.com/people/literature-and-arts/australian-and-new-zealand-literature-biographies/narelle-oliver"
+    }
+   ]
+  },
+  {
+   "name": "Glenn Hunt",
+   "slug": "glenn-hunt",
+   "cat": "letters",
+   "role": {
+    "en": "Portrait and editorial photographer",
+    "pt": "Fotógrafo de retratos e editorial"
+   },
+   "desc": {
+    "en": "A commercial and editorial photographer, he won the 2022 Clayton Utz Art Award with Freedom Fighter, a portrait of journalist Peter Greste, and the digital prize at the 2020 Brisbane Portrait Prize with Prize Fighter.",
+    "pt": "Fotógrafo comercial e editorial, ganhou o Clayton Utz Art Award de 2022 com Freedom Fighter, retrato do jornalista Peter Greste, e o prêmio digital do Brisbane Portrait Prize de 2020 com Prize Fighter."
+   },
+   "tie": {
+    "en": "Based in Brisbane",
+    "pt": "Vive e trabalha em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Instagram",
+     "u": "https://www.instagram.com/glennhuntphoto"
+    },
+    {
+     "t": "Official site",
+     "u": "https://glennhunt.com/"
+    }
+   ],
+   "sources": [
+    {
+     "t": "“Powerful image” of free speech advocate Peter Greste takes out the 2022 Clayton Utz Art Award — Clayton Utz",
+     "u": "https://www.claytonutz.com/about/media-releases/2022/september/media-release-powerful-image-of-free-speech-advocate-peter-greste-takes-out-the-2022-clayton-utz-art-award"
+    },
+    {
+     "t": "BigLaw firm announces winner of its art award — Lawyers Weekly",
+     "u": "https://www.lawyersweekly.com.au/biglaw/35555-biglaw-firm-announces-winner-of-their-art-award"
+    },
+    {
+     "t": "Brisbane Portrait Prize — Indulge Magazine",
+     "u": "https://indulgemagazine.net/brisbane-portrait-prize-winners/"
+    },
+    {
+     "t": "Brisbane professional photographer — Glenn Hunt",
+     "u": "https://glennhunt.com/brisbane-professional-photographer/"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "slug": "west-end",
+ "name": "West End",
+ "checked": "2026-11-30",
+ "intro": {
+  "en": "West End fills a loop of the Brisbane River south-west of the city, and its main street, Boundary Street, is a long run of cafés, restaurants, bars and grocers. Every Saturday the West End Markets fill Davies Park by the river with produce, food and craft stalls.\n\nThe area is part of the country known as Kurilpa. In the 1850s and 1860s it was a district of small farms; the Boundary Hotel was licensed in 1864, shops spread along Boundary Street in the 1880s, along with the first horse trams. Industry grew along Montague Road, including a gasworks, sawmills, a tannery and later glass and pipe works. From about 1950 West End became the heart of Brisbane's Greek community.\n\nAs industry moved to the outer suburbs from the late 1980s, the riverside factories gave way to apartments, and the suburb has grown fast since. Floods are part of its story too, most recently in January 2011, when the river reached Montague Road. On Boundary Street, the Kurilpa Library of 1929, the first purpose-built municipal library in Queensland, still serves as the local branch library.",
+  "pt": "West End ocupa uma volta do Brisbane River a sudoeste do centro, e sua rua principal, a Boundary Street, é uma longa sequência de cafés, restaurantes, bares e mercearias. Todo sábado o West End Markets ocupa o Davies Park, à beira do rio, com bancas de produtos frescos, comida e artesanato.\n\nA área faz parte do território conhecido como Kurilpa. Nas décadas de 1850 e 1860 era uma região de pequenas lavouras; o Boundary Hotel recebeu licença em 1864, o comércio se espalhou pela Boundary Street nos anos 1880, junto com os primeiros bondes puxados a cavalo. A indústria cresceu ao longo da Montague Road, com usina de gás, serrarias, um curtume e, mais tarde, fábricas de vidro e de tubos. A partir de 1950, mais ou menos, West End se tornou o centro da comunidade grega de Brisbane.\n\nCom a saída da indústria para a periferia a partir do fim dos anos 1980, as fábricas da beira-rio deram lugar a prédios de apartamentos, e o bairro cresceu depressa desde então. As enchentes também fazem parte da sua história, a mais recente em janeiro de 2011, quando o rio chegou à Montague Road. Na Boundary Street, a Kurilpa Library, de 1929, a primeira biblioteca municipal construída para esse fim em Queensland, segue funcionando como biblioteca do bairro."
+ },
+ "known_for": [
+  {
+   "en": "Boundary Street's cafés, restaurants, bars and grocers",
+   "pt": "Os cafés, restaurantes, bares e mercearias da Boundary Street"
+  },
+  {
+   "en": "The Saturday West End Markets at Davies Park",
+   "pt": "O West End Markets, aos sábados, no Davies Park"
+  },
+  {
+   "en": "Kurilpa Library (1929), Queensland's first purpose-built municipal library",
+   "pt": "A Kurilpa Library (1929), primeira biblioteca municipal própria de Queensland"
+  },
+  {
+   "en": "Brisbane's long-established Greek community",
+   "pt": "A tradicional comunidade grega de Brisbane"
+  }
+ ],
+ "name_origin": {
+  "en": "Queensland Places says the name is presumed to come from the West End of London. The area's Aboriginal name is Kurilpa, which the State Library of Queensland translates as 'place of the fawn-footed melomys', a small native rodent.",
+  "pt": "Segundo o Queensland Places, presume-se que o nome venha do West End de Londres. O nome aborígene da área é Kurilpa, que a State Library of Queensland traduz como 'lugar do melomys-de-patas-castanhas', um pequeno roedor nativo."
+ },
+ "sources": [
+  {
+   "t": "West End (Brisbane) — Queensland Places",
+   "u": "https://queenslandplaces.com.au/node/894"
+  },
+  {
+   "t": "Aboriginal placenames of South-East Queensland — State Library of Queensland",
+   "u": "https://www.slq.qld.gov.au/sites/default/files/IYIL%20Factsheet%20-%20SEQ%20Placenames_0.pdf"
+  },
+  {
+   "t": "West End Markets — Time Out",
+   "u": "https://www.timeout.com/brisbane/things-to-do/west-end-markets"
+  },
+  {
+   "t": "Kurilpa Library — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Kurilpa_Library"
+  },
+  {
+   "t": "West End, Queensland — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/West_End,_Queensland"
+  }
+ ]
+}

@@ -1,0 +1,4083 @@
+{
+ "streets-beach": {
+  "src": "images/places/streets-beach.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Streets_Beach_at_South_Bank_Parklands,_Brisbane_03.jpg",
+  "article": "https://en.wikipedia.org/wiki/South_Bank_Parklands"
+ },
+ "wynnum": {
+  "src": "images/places/wynnum.webp",
+  "w": 1000,
+  "h": 562,
+  "author": "Kerry Raymond",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Wynnum_Wading_Pool,_2014_02.JPG",
+  "article": "https://en.wikipedia.org/wiki/Wynnum_Wading_Pool"
+ },
+ "manly-brisbane": {
+  "src": "images/places/manly-brisbane.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Original uploader was Nick carson at en.wikipedia",
+  "license": "Public domain",
+  "license_url": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Manly_1.JPG",
+  "article": "https://en.wikipedia.org/wiki/Manly%2C_Queensland"
+ },
+ "sandgate-shorncliffe": {
+  "src": "images/places/sandgate-shorncliffe.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Shorncliffe_Pier,_Queensland,_2020,_19.jpg",
+  "article": "https://en.wikipedia.org/wiki/Shorncliffe_pier"
+ },
+ "nudgee-beach": {
+  "src": "images/places/nudgee-beach.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Kgbo",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Nudgee_Beach,_Queensland_052013_491.jpg",
+  "article": "https://en.wikipedia.org/wiki/Nudgee_Beach%2C_Queensland"
+ },
+ "redcliffe": {
+  "src": "images/places/redcliffe.webp",
+  "w": 1000,
+  "h": 645,
+  "author": "Kgbo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Beach_at_Redcliffe,_Queensland.jpg",
+  "article": "https://en.wikipedia.org/wiki/Redcliffe%2C_Queensland"
+ },
+ "scarborough-qld": {
+  "src": "images/places/scarborough-qld.webp",
+  "w": 1000,
+  "h": 562,
+  "author": "StormcrowMithrandir",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Scarborough_Beach,_Redcliffe.jpg",
+  "article": "https://en.wikipedia.org/wiki/Scarborough%2C_Queensland"
+ },
+ "wellington-point": {
+  "src": "images/places/wellington-point.webp",
+  "w": 1000,
+  "h": 666,
+  "author": "NJM2010",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Wellington_Point_Jetty_2011.jpg",
+  "article": "https://en.wikipedia.org/wiki/Wellington_Point%2C_Queensland"
+ },
+ "cleveland-raby-bay": {
+  "src": "images/places/cleveland-raby-bay.webp",
+  "w": 1000,
+  "h": 595,
+  "author": "Panthus",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:G.J._Walter_Park_Araucaria_heterophylla_trees.jpg",
+  "article": "https://en.wikipedia.org/wiki/Cleveland%2C_Queensland"
+ },
+ "victoria-point": {
+  "src": "images/places/victoria-point.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Shiftchange",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Colburn_Avenue_Victoria_Point.jpg",
+  "article": "https://en.wikipedia.org/wiki/Victoria_Point%2C_Queensland"
+ },
+ "coochiemudlo-island": {
+  "src": "images/places/coochiemudlo-island.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Main_Beach_at_Coochiemudlo_Island_2.jpg",
+  "article": "https://en.wikipedia.org/wiki/Coochiemudlo_Island"
+ },
+ "north-stradbroke-island": {
+  "src": "images/places/north-stradbroke-island.webp",
+  "w": 1000,
+  "h": 666,
+  "author": "S. Newrick",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:View_of_Main_Beach_from_Point_Lookout_(North_Stradbroke_Island).JPG",
+  "article": "https://en.wikipedia.org/wiki/North_Stradbroke_Island"
+ },
+ "moreton-island": {
+  "src": "images/places/moreton-island.webp",
+  "w": 1000,
+  "h": 664,
+  "author": "James Niland",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/25027666@N02/8623549379",
+  "site": "Flickr",
+  "article": "https://en.wikipedia.org/wiki/Moreton_Island"
+ },
+ "tangalooma": {
+  "src": "images/places/tangalooma.webp",
+  "w": 1000,
+  "h": 660,
+  "author": "S. Newrick",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Tangalooma_Resort_on_Moreton_Island.jpg",
+  "article": "https://en.wikipedia.org/wiki/Tangalooma%2C_Queensland"
+ },
+ "st-helena-island": {
+  "src": "images/places/st-helena-island.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "merlin9911",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:St_Helena_Island_-_Butcher_Baker.jpg",
+  "article": "https://en.wikipedia.org/wiki/St_Helena_Island_National_Park"
+ },
+ "peel-island": {
+  "src": "images/places/peel-island.webp",
+  "w": 800,
+  "h": 600,
+  "author": "Heritage branch staff",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Peel_Island,_lazaret_huts,_2010.jpg",
+  "article": "https://en.wikipedia.org/wiki/Peel_Island_%28Queensland%29"
+ },
+ "story-bridge": {
+  "src": "images/places/story-bridge.webp",
+  "w": 800,
+  "h": 600,
+  "author": "MagpieShooter",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:BNE-StoryBridge-fromCityCat.jpg",
+  "article": "https://en.wikipedia.org/wiki/Story_Bridge"
+ },
+ "goodwill-bridge": {
+  "src": "images/places/goodwill-bridge.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "John Robert McPherson",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:CityCat_Mianjin_II_KittyCat_Taylor_and_Goodwill_Bridge_South_Brisbane_Reach_Brisbane_River_P1090572.jpg",
+  "article": "https://en.wikipedia.org/wiki/Goodwill_Bridge"
+ },
+ "victoria-bridge": {
+  "src": "images/places/victoria-bridge.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:CityCat,_Victoria_Bridge,_1_William_Street,_Brisbane,_July_2020,_02.jpg",
+  "article": "https://en.wikipedia.org/wiki/Victoria_Bridge%2C_Brisbane"
+ },
+ "william-jolly-bridge": {
+  "src": "images/places/william-jolly-bridge.webp",
+  "w": 1000,
+  "h": 377,
+  "author": "Bilious",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:William_Jolly_Bridge.jpg",
+  "article": "https://en.wikipedia.org/wiki/William_Jolly_Bridge"
+ },
+ "walter-taylor-bridge": {
+  "src": "images/places/walter-taylor-bridge.webp",
+  "w": 1000,
+  "h": 1237,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Walter_Taylor_Bridge_in_Brisbane,_Australia,_October_2019,_01.jpg",
+  "article": "https://en.wikipedia.org/wiki/Walter_Taylor_Bridge"
+ },
+ "neville-bonner-bridge": {
+  "src": "images/places/neville-bonner-bridge.webp",
+  "w": 1000,
+  "h": 636,
+  "author": "King Eliot",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Neville_Bonner_Bridge_Brisbane.jpg",
+  "article": "https://en.wikipedia.org/wiki/Neville_Bonner_Bridge"
+ },
+ "brisbane-city-hall": {
+  "src": "images/places/brisbane-city-hall.webp",
+  "w": 1000,
+  "h": 1023,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Christmas_tree_outside_Brisbane_City_Hall,_Brisbane,_Australia,_2020,_09.jpg",
+  "article": "https://en.wikipedia.org/wiki/Brisbane_City_Hall"
+ },
+ "king-george-square": {
+  "src": "images/places/king-george-square.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Christmas_tree_outside_Brisbane_City_Hall,_Australia_in_2020,_04.jpg",
+  "article": "https://en.wikipedia.org/wiki/King_George_Square"
+ },
+ "customs-house": {
+  "src": "images/places/customs-house.webp",
+  "w": 1000,
+  "h": 742,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Customs_House,_Brisbane,_Queensland,_2019,_04.jpg",
+  "article": "https://en.wikipedia.org/wiki/Customs_House%2C_Brisbane"
+ },
+ "treasury-building": {
+  "src": "images/places/treasury-building.webp",
+  "w": 1000,
+  "h": 637,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Treasury_Building,_Reddacliff_Place,_Brisbane_01.jpg",
+  "article": "https://en.wikipedia.org/wiki/Treasury_Building%2C_Brisbane"
+ },
+ "land-administration-building": {
+  "src": "images/places/land-administration-building.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Land_Administration_Building,_Queens_Gardens_fa%C3%A7ade,_Brisbane,_2021,_01.jpg",
+  "article": "https://en.wikipedia.org/wiki/Land_Administration_Building"
+ },
+ "old-windmill": {
+  "src": "images/places/old-windmill.webp",
+  "w": 1000,
+  "h": 1334,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Old_Windmill,_Brisbane,_2026.jpg",
+  "article": "https://en.wikipedia.org/wiki/The_Old_Windmill%2C_Brisbane"
+ },
+ "commissariat-store": {
+  "src": "images/places/commissariat-store.webp",
+  "w": 1000,
+  "h": 832,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Commissariat_Store,_Brisbane_10.jpg",
+  "article": "https://en.wikipedia.org/wiki/Commissariat_Store%2C_Brisbane"
+ },
+ "st-johns-cathedral": {
+  "src": "images/places/st-johns-cathedral.webp",
+  "w": 1000,
+  "h": 1200,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:St_John%27s_Cathedral,_Brisbane,_Queensland,_2020.jpg",
+  "article": "https://en.wikipedia.org/wiki/St_John%27s_Cathedral_%28Brisbane%29"
+ },
+ "cathedral-of-st-stephen": {
+  "src": "images/places/cathedral-of-st-stephen.webp",
+  "w": 1000,
+  "h": 1303,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Saint_Stephen%27s_Cathedral,_Brisbane_in_Jan_2020,_03.jpg",
+  "article": "https://en.wikipedia.org/wiki/Cathedral_of_St_Stephen%2C_Brisbane"
+ },
+ "albert-street-uniting-church": {
+  "src": "images/places/albert-street-uniting-church.webp",
+  "w": 1000,
+  "h": 1455,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Albert_Street_Uniting_Church,_Brisbane,_Jan_2020,_01.jpg",
+  "article": "https://en.wikipedia.org/wiki/Albert_Street_Uniting_Church"
+ },
+ "brisbane-arcade": {
+  "src": "images/places/brisbane-arcade.webp",
+  "w": 1000,
+  "h": 663,
+  "author": "Heritage branch staff",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Brisbane_Arcade,_balcony_level_(2016).jpg",
+  "article": "https://en.wikipedia.org/wiki/Brisbane_Arcade"
+ },
+ "macarthur-chambers": {
+  "src": "images/places/macarthur-chambers.webp",
+  "w": 1000,
+  "h": 1595,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:MacArthur_Chambers,_Brisbane,_Queensland,_2021.jpg",
+  "article": "https://en.wikipedia.org/wiki/MacArthur_Chambers"
+ },
+ "regent-theatre": {
+  "src": "images/places/regent-theatre.webp",
+  "w": 1000,
+  "h": 1334,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Regent_Theatre,_Brisbane_2020.jpg",
+  "article": "https://en.wikipedia.org/wiki/Regent_Theatre%2C_Brisbane"
+ },
+ "naldham-house": {
+  "src": "images/places/naldham-house.webp",
+  "w": 1000,
+  "h": 873,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Naldham_House,_Brisbane_2024.jpg",
+  "article": "https://en.wikipedia.org/wiki/Naldham_House"
+ },
+ "tattersalls-club": {
+  "src": "images/places/tattersalls-club.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Tattersalls_Club,_Edward_Street_facade,_Brisbane,_2021.jpg",
+  "article": "https://en.wikipedia.org/wiki/Tattersalls_Club"
+ },
+ "the-mansions": {
+  "src": "images/places/the-mansions.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Mansions,_Brisbane,_Jan_2020.jpg",
+  "article": "https://en.wikipedia.org/wiki/The_Mansions%2C_Brisbane"
+ },
+ "queensland-club": {
+  "src": "images/places/queensland-club.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Queensland_Club,_Brisbane_02.jpg",
+  "article": "https://en.wikipedia.org/wiki/Queensland_Club"
+ },
+ "st-andrews-uniting-church": {
+  "src": "images/places/st-andrews-uniting-church.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:St._Andrew%27s_Uniting_Church,_Brisbane_Oct_2015.jpg",
+  "article": "https://en.wikipedia.org/wiki/St_Andrew%27s_Uniting_Church%2C_Brisbane"
+ },
+ "wickham-terrace": {
+  "src": "images/places/wickham-terrace.webp",
+  "w": 1000,
+  "h": 1778,
+  "author": "Kerry Raymond",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Craigston,_Wickham_Terrace_as_viewed_from_King_Edward_Park,_2015.JPG",
+  "article": "https://en.wikipedia.org/wiki/Wickham_Terrace"
+ },
+ "spring-hill-reservoirs": {
+  "src": "images/places/spring-hill-reservoirs.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Spring_Hill_Reservoirs_interior,_Brisbane.jpg",
+  "article": "https://en.wikipedia.org/wiki/Spring_Hill_Reservoirs"
+ },
+ "howard-smith-wharves": {
+  "src": "images/places/howard-smith-wharves.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Howard_Smith_Wharves_under_Story_Bridge_seen_from_Wilson_Outlook_Reserve,_Brisbane,_Queensland.jpg",
+  "article": "https://en.wikipedia.org/wiki/Howard_Smith_Wharves"
+ },
+ "queens-wharf": {
+  "src": "images/places/queens-wharf.webp",
+  "w": 1000,
+  "h": 1334,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Queen%27s_Wharf,_Brisbane,_2025,_01.jpg",
+  "article": "https://en.wikipedia.org/wiki/Queen%27s_Wharf%2C_Brisbane"
+ },
+ "fortitude-valley": {
+  "src": "images/places/fortitude-valley.webp",
+  "w": 1000,
+  "h": 921,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:McWhirters_shopping_centre,_Fortiude_Valley,_Queensland,_2020,_02.jpg",
+  "article": "https://en.wikipedia.org/wiki/Fortitude_Valley"
+ },
+ "chinatown-brisbane": {
+  "src": "images/places/chinatown-brisbane.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Chinatown_Gate,_Brisbane,_Queensland,_2023.jpg",
+  "article": "https://en.wikipedia.org/wiki/Chinatown%2C_Brisbane"
+ },
+ "james-street": {
+  "src": "images/places/james-street.webp",
+  "w": 1000,
+  "h": 921,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:McWhirters_shopping_centre,_Fortiude_Valley,_Queensland,_2020,_02.jpg",
+  "article": "https://en.wikipedia.org/wiki/Fortitude_Valley"
+ },
+ "caxton-street": {
+  "src": "images/places/caxton-street.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Heritage branch staff",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Petrie_Terrace_Police_Depot_(former)_(2009),_view_from_Petrie_Terrace_(the_street).jpg",
+  "article": "https://en.wikipedia.org/wiki/Petrie_Terrace"
+ },
+ "new-farm": {
+  "src": "images/places/new-farm.webp",
+  "w": 1000,
+  "h": 665,
+  "author": "John Robert McPherson",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Rose_garden,_New_Farm_Park,_Brisbane_IMGP4009.jpg",
+  "article": "https://en.wikipedia.org/wiki/New_Farm%2C_Queensland"
+ },
+ "teneriffe-woolstores": {
+  "src": "images/places/teneriffe-woolstores.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "John Robert McPherson",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Teneriffe_Ferry_Terminal_Commercial_Rd_Teneriffe_P1230901.jpg",
+  "article": "https://en.wikipedia.org/wiki/Teneriffe%2C_Queensland"
+ },
+ "kangaroo-point-cliffs": {
+  "src": "images/places/kangaroo-point-cliffs.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Cassandra Black",
+  "license": "Public domain",
+  "license_url": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Kangaroo_Point_Cliffs.jpg",
+  "article": "https://en.wikipedia.org/wiki/Kangaroo_Point_Cliffs"
+ },
+ "kangaroo-point-heritage": {
+  "src": "images/places/kangaroo-point-heritage.webp",
+  "w": 1000,
+  "h": 1334,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Facade_of_Saint_Mary%27s_Anglican_Church,_Brisbane.jpg",
+  "article": "https://en.wikipedia.org/wiki/St_Mary%27s_Anglican_Church%2C_Kangaroo_Point"
+ },
+ "regatta-hotel": {
+  "src": "images/places/regatta-hotel.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Christmas_decorations_at_Regatta_Hotel,_Brisbane,_2020.jpg",
+  "article": "https://en.wikipedia.org/wiki/Regatta_Hotel"
+ },
+ "normanby-hotel": {
+  "src": "images/places/normanby-hotel.webp",
+  "w": 1000,
+  "h": 665,
+  "author": "Heritage branch staff",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Normanby_Hotel_(2008).jpg",
+  "article": "https://en.wikipedia.org/wiki/Normanby_Hotel"
+ },
+ "holy-trinity-church": {
+  "src": "images/places/holy-trinity-church.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "bertknot",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Holy_Trinity_Church,_Brisbane.jpg",
+  "article": "https://en.wikipedia.org/wiki/Holy_Trinity_Church%2C_Fortitude_Valley"
+ },
+ "nepal-peace-pagoda": {
+  "src": "images/places/nepal-peace-pagoda.webp",
+  "w": 1000,
+  "h": 1334,
+  "author": "John Robert McPherson",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Nepalese_Peace_Pagoda_Southbank_Parklands_South_Brisbane_P1100342.jpg",
+  "article": "https://en.wikipedia.org/wiki/Nepalese_Peace_Pagoda"
+ },
+ "wheel-of-brisbane": {
+  "src": "images/places/wheel-of-brisbane.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Juicedpixels",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:WheelofBrisbane9.JPG",
+  "article": "https://en.wikipedia.org/wiki/Wheel_of_Brisbane"
+ },
+ "shorncliffe-pier": {
+  "src": "images/places/shorncliffe-pier.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Shorncliffe_Pier,_Queensland,_2020,_19.jpg",
+  "article": "https://en.wikipedia.org/wiki/Shorncliffe_pier"
+ },
+ "sandgate-town-hall": {
+  "src": "images/places/sandgate-town-hall.webp",
+  "w": 850,
+  "h": 567,
+  "author": "Brisbane City Council",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Sandgate_Town_Hall_(8076224299).jpg",
+  "article": "https://en.wikipedia.org/wiki/Sandgate_Town_Hall"
+ },
+ "redcliffe-jetty": {
+  "src": "images/places/redcliffe-jetty.webp",
+  "w": 1000,
+  "h": 645,
+  "author": "Kgbo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Beach_at_Redcliffe,_Queensland.jpg",
+  "article": "https://en.wikipedia.org/wiki/Redcliffe%2C_Queensland"
+ },
+ "woody-point-jetty": {
+  "src": "images/places/woody-point-jetty.webp",
+  "w": 1000,
+  "h": 638,
+  "author": "Sheba_Also 43,000 photos",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Scotts_Point_Redcliffe-01%2B_(455048106).jpg",
+  "article": "https://en.wikipedia.org/wiki/Woody_Point%2C_Queensland"
+ },
+ "cleveland-point-lighthouse": {
+  "src": "images/places/cleveland-point-lighthouse.webp",
+  "w": 960,
+  "h": 1280,
+  "author": "Iorek85 at English Wikipedia",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Cleveland_Lighthouse.jpg",
+  "article": "https://en.wikipedia.org/wiki/Cleveland_Point_Light"
+ },
+ "wynnum-wading-pool": {
+  "src": "images/places/wynnum-wading-pool.webp",
+  "w": 1000,
+  "h": 562,
+  "author": "Kerry Raymond",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Wynnum_Wading_Pool,_2014_02.JPG",
+  "article": "https://en.wikipedia.org/wiki/Wynnum_Wading_Pool"
+ },
+ "manly-harbour": {
+  "src": "images/places/manly-harbour.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Original uploader was Nick carson at en.wikipedia",
+  "license": "Public domain",
+  "license_url": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Manly_1.JPG",
+  "article": "https://en.wikipedia.org/wiki/Manly%2C_Queensland"
+ },
+ "davies-park-market": {
+  "src": "images/places/davies-park-market.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Commander Keane",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Souths_vs_Townsville_12_April_2015_01.JPG",
+  "article": "https://en.wikipedia.org/wiki/Davies_Park"
+ },
+ "queensland-cultural-centre": {
+  "src": "images/places/queensland-cultural-centre.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Kgbo",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Queensland_Performing_Arts_Centre_01.jpg",
+  "article": "https://en.wikipedia.org/wiki/Queensland_Cultural_Centre"
+ },
+ "goma": {
+  "src": "images/places/goma.webp",
+  "w": 1000,
+  "h": 667,
+  "author": "Fairfieldstation",
+  "license": "Public domain",
+  "license_url": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Gallery_of_Modern_Art_Main_Entrance.JPG",
+  "article": "https://en.wikipedia.org/wiki/Gallery_of_Modern_Art%2C_Brisbane"
+ },
+ "state-library-of-queensland": {
+  "src": "images/places/state-library-of-queensland.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Exterior_of_the_State_Library_of_Queensland,_2021.jpg",
+  "article": "https://en.wikipedia.org/wiki/State_Library_of_Queensland"
+ },
+ "qpac": {
+  "src": "images/places/qpac.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Kgbo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Queensland_Performing_Arts_Centre_Grey_Street_facade,_Brisbane.jpg",
+  "article": "https://en.wikipedia.org/wiki/Queensland_Performing_Arts_Centre"
+ },
+ "museum-of-brisbane": {
+  "src": "images/places/museum-of-brisbane.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Museum_of_Brisbane_at_the_Brisbane_City_Hall_L3.jpg",
+  "article": "https://en.wikipedia.org/wiki/Museum_of_Brisbane"
+ },
+ "brisbane-planetarium": {
+  "src": "images/places/brisbane-planetarium.webp",
+  "w": 1000,
+  "h": 749,
+  "author": "Nemti",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Sir_Thomas_Brisbane_Planetarium.jpg",
+  "article": "https://en.wikipedia.org/wiki/Sir_Thomas_Brisbane_Planetarium"
+ },
+ "commissariat-store-museum": {
+  "src": "images/places/commissariat-store-museum.webp",
+  "w": 1000,
+  "h": 832,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Commissariat_Store,_Brisbane_10.jpg",
+  "article": "https://en.wikipedia.org/wiki/Commissariat_Store%2C_Brisbane"
+ },
+ "newstead-house": {
+  "src": "images/places/newstead-house.webp",
+  "w": 1000,
+  "h": 655,
+  "author": "Sheba_Also 43,000 photos",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Newstead_House_Brisbane-1_(22337365891).jpg",
+  "article": "https://en.wikipedia.org/wiki/Newstead_House%2C_Brisbane"
+ },
+ "macarthur-museum-brisbane": {
+  "src": "images/places/macarthur-museum-brisbane.webp",
+  "w": 1000,
+  "h": 1595,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:MacArthur_Chambers,_Brisbane,_Queensland,_2021.jpg",
+  "article": "https://en.wikipedia.org/wiki/MacArthur_Chambers"
+ },
+ "uq-art-museum": {
+  "src": "images/places/uq-art-museum.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:University_of_Queensland_Art_Museum,_2020,_03.jpg",
+  "article": "https://en.wikipedia.org/wiki/University_of_Queensland_Art_Museum"
+ },
+ "uq-anthropology-museum": {
+  "src": "images/places/uq-anthropology-museum.webp",
+  "w": 1000,
+  "h": 1334,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Michie_Building_UQ,_St_Lucia_Campus,Brisbane.jpg",
+  "article": "https://en.wikipedia.org/wiki/University_of_Queensland_Anthropology_Museum"
+ },
+ "miegunyah": {
+  "src": "images/places/miegunyah.webp",
+  "w": 1000,
+  "h": 770,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Miegunyah_House,_Bowen_Hills,_Queensland.jpg",
+  "article": "https://en.wikipedia.org/wiki/Miegunyah"
+ },
+ "boggo-road-gaol": {
+  "src": "images/places/boggo-road-gaol.webp",
+  "w": 1000,
+  "h": 696,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Boggo_Road_Gaol,_Brisbane_03.jpg",
+  "article": "https://en.wikipedia.org/wiki/Boggo_Road_Gaol"
+ },
+ "abbey-museum": {
+  "src": "images/places/abbey-museum.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "AbbeyMarketing",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Abbey_Museum_of_Art_and_Archaeology.jpg",
+  "article": "https://en.wikipedia.org/wiki/Abbey_Museum_of_Art_and_Archaeology"
+ },
+ "workshops-rail-museum": {
+  "src": "images/places/workshops-rail-museum.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Lobster1",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Queensland_Rail_Museum_Ipswich_-_panoramio_(2).jpg",
+  "article": "https://en.wikipedia.org/wiki/Queensland_Museum_Rail_Workshops"
+ },
+ "south-bank-parklands": {
+  "src": "images/places/south-bank-parklands.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Streets_Beach_at_South_Bank_Parklands,_Brisbane_03.jpg",
+  "article": "https://en.wikipedia.org/wiki/South_Bank_Parklands"
+ },
+ "city-botanic-gardens": {
+  "src": "images/places/city-botanic-gardens.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Original uploader was Lilywatanabe at en.wikipedia",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Alicestreet.jpg",
+  "article": "https://en.wikipedia.org/wiki/City_Botanic_Gardens"
+ },
+ "brisbane-botanic-gardens-mount-coot-tha": {
+  "src": "images/places/brisbane-botanic-gardens-mount-coot-tha.webp",
+  "w": 1000,
+  "h": 685,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Tropical_Display_Dome,_Brisbane_Botanic_Gardens,_Mount_Coot-tha_08.jpg",
+  "article": "https://en.wikipedia.org/wiki/Brisbane_Botanic_Gardens%2C_Mount_Coot-tha"
+ },
+ "sir-thomas-brisbane-planetarium": {
+  "src": "images/places/sir-thomas-brisbane-planetarium.webp",
+  "w": 1000,
+  "h": 749,
+  "author": "Nemti",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Sir_Thomas_Brisbane_Planetarium.jpg",
+  "article": "https://en.wikipedia.org/wiki/Sir_Thomas_Brisbane_Planetarium"
+ },
+ "roma-street-parkland": {
+  "src": "images/places/roma-street-parkland.webp",
+  "w": 1000,
+  "h": 625,
+  "author": "Andy Mitchell from Glasgow, UK",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Roma_Street_Parklands,_Brisbane_(3365542717).jpg",
+  "article": "https://en.wikipedia.org/wiki/Roma_Street_Parkland"
+ },
+ "new-farm-park": {
+  "src": "images/places/new-farm-park.webp",
+  "w": 900,
+  "h": 1200,
+  "author": "Anonymous",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:An_oasis_in_the_city,_New_Farm_Park,_looking_towards_the_Brisbane_CBD,_2021.jpg",
+  "article": "https://en.wikipedia.org/wiki/New_Farm_Park"
+ },
+ "kangaroo-point-cliffs-park": {
+  "src": "images/places/kangaroo-point-cliffs-park.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Cassandra Black",
+  "license": "Public domain",
+  "license_url": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Kangaroo_Point_Cliffs.jpg",
+  "article": "https://en.wikipedia.org/wiki/Kangaroo_Point_Cliffs"
+ },
+ "mount-coot-tha": {
+  "src": "images/places/mount-coot-tha.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Brisbane City Council",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Temperate_Garden_Lagoon_(5155643237).jpg",
+  "article": "https://en.wikipedia.org/wiki/Mount_Coot-tha"
+ },
+ "jc-slaughter-falls": {
+  "src": "images/places/jc-slaughter-falls.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Brisbane City Council",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Temperate_Garden_Lagoon_(5155643237).jpg",
+  "article": "https://en.wikipedia.org/wiki/Mount_Coot-tha"
+ },
+ "daguilar-national-park": {
+  "src": "images/places/daguilar-national-park.webp",
+  "w": 1000,
+  "h": 562,
+  "author": "StormcrowMithrandir",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Westridge_Outlook_view,_D%27Aguilar_National_Park.jpg",
+  "article": "https://en.wikipedia.org/wiki/D%27Aguilar_National_Park"
+ },
+ "enoggera-reservoir": {
+  "src": "images/places/enoggera-reservoir.webp",
+  "w": 1000,
+  "h": 665,
+  "author": "Figaro at English Wikipedia",
+  "license": "Public domain",
+  "license_url": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Enoggera-Reservoir.JPG",
+  "article": "https://en.wikipedia.org/wiki/Enoggera_Reservoir%2C_Queensland"
+ },
+ "boondall-wetlands": {
+  "src": "images/places/boondall-wetlands.webp",
+  "w": 1000,
+  "h": 666,
+  "author": "Brisbane City Council",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Boondall_Wetlands_(6968545822).jpg",
+  "article": "https://en.wikipedia.org/wiki/Boondall_Wetlands"
+ },
+ "mount-gravatt-outlook": {
+  "src": "images/places/mount-gravatt-outlook.webp",
+  "w": 1000,
+  "h": 503,
+  "author": "Andrew Sutherland from Brisbane, Australia",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Pentax_K-1000-2_-_Flickr_-_Fishyone1.jpg",
+  "article": "https://en.wikipedia.org/wiki/Mount_Gravatt%2C_Queensland"
+ },
+ "whites-hill-reserve": {
+  "src": "images/places/whites-hill-reserve.webp",
+  "w": 1000,
+  "h": 666,
+  "author": "Lyle Radford http://www.lyleradford.com.au",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Whites_Hill_Reserve_(7126364711).jpg",
+  "article": "https://en.wikipedia.org/wiki/Whites_Hill_Reserve"
+ },
+ "brisbane-koala-bushlands": {
+  "src": "images/places/brisbane-koala-bushlands.webp",
+  "w": 1000,
+  "h": 666,
+  "author": "Lyle Radford http://www.lyleradford.com.au",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Brisbane_Koala_Bushlands_(7114371799).jpg",
+  "article": "https://en.wikipedia.org/wiki/Brisbane_Koala_Bushlands"
+ },
+ "sherwood-arboretum": {
+  "src": "images/places/sherwood-arboretum.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Avenue_of_Queensland_kauri_at_Sherwood_Arboretum_2020,_11.jpg",
+  "article": "https://en.wikipedia.org/wiki/Sherwood_Arboretum"
+ },
+ "hanlon-park-buruda": {
+  "src": "images/places/hanlon-park-buruda.webp",
+  "w": 1000,
+  "h": 688,
+  "author": "Mary Doolan",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:HanlonPark-2025.jpg",
+  "article": "https://en.wikipedia.org/wiki/Hanlon_Park_/_Bur%27uda"
+ },
+ "orleigh-park": {
+  "src": "images/places/orleigh-park.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Maksym Kozlenko",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:West_End_QLD_4101,_Australia_-_panoramio_(23).jpg",
+  "article": "https://en.wikipedia.org/wiki/West_End%2C_Queensland"
+ },
+ "davies-park": {
+  "src": "images/places/davies-park.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Commander Keane",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Souths_vs_Townsville_12_April_2015_01.JPG",
+  "article": "https://en.wikipedia.org/wiki/Davies_Park"
+ },
+ "anzac-park-toowong": {
+  "src": "images/places/anzac-park-toowong.webp",
+  "w": 1000,
+  "h": 1167,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Memorial_gates,_Toowong_Memorial_Park,_Brisbane_02.jpg",
+  "article": "https://en.wikipedia.org/wiki/Toowong_Memorial_Park"
+ },
+ "enoggera-creek": {
+  "src": "images/places/enoggera-creek.webp",
+  "w": 575,
+  "h": 767,
+  "author": "Figaro at en.wikipedia",
+  "license": "Public domain",
+  "license_url": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Enoggera_Creek_at_the_The_Gap.jpg",
+  "article": "https://en.wikipedia.org/wiki/Enoggera_Creek"
+ },
+ "lake-wivenhoe": {
+  "src": "images/places/lake-wivenhoe.webp",
+  "w": 1000,
+  "h": 968,
+  "author": "Queensland State Archives",
+  "license": "Public domain",
+  "license_url": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_Wivenhoe_Dam,_Split_Card_Creek_and_picnic_area,_11_September_1985.jpg",
+  "article": "https://en.wikipedia.org/wiki/Wivenhoe_Dam"
+ },
+ "lake-manchester": {
+  "src": "images/places/lake-manchester.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Kerry Raymond",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Grazing_cattle,_off_Waverley_Road,_Lake_Manchester,_2022_01.jpg",
+  "article": "https://en.wikipedia.org/wiki/Lake_Manchester"
+ },
+ "lake-samsonvale": {
+  "src": "images/places/lake-samsonvale.webp",
+  "w": 960,
+  "h": 720,
+  "author": "Unknown author",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:NorthPineDam.JPG",
+  "article": "https://en.wikipedia.org/wiki/North_Pine_Dam"
+ },
+ "daisy-hill-conservation-park": {
+  "src": "images/places/daisy-hill-conservation-park.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Brass razoo",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Daisy_Hill_Koala_Centre,_Queensland,_Australia.jpg",
+  "article": "https://en.wikipedia.org/wiki/Daisy_Hill%2C_Queensland"
+ },
+ "nerima-gardens": {
+  "src": "images/places/nerima-gardens.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Shiftchange",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:View_south_from_Limestone_Hill_Lookout,_Queens_Park,_Ipswich,_Queensland.jpg",
+  "article": "https://en.wikipedia.org/wiki/Queens_Park%2C_Ipswich"
+ },
+ "cylinder-beach": {
+  "src": "images/places/cylinder-beach.webp",
+  "w": 640,
+  "h": 427,
+  "author": "David Liu (User:Naskies)",
+  "license": "CC BY-SA 2.5",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:NorthGorgeLookingEast.jpg",
+  "article": "https://en.wikipedia.org/wiki/Point_Lookout%2C_Queensland"
+ },
+ "brown-lake-bummiera": {
+  "src": "images/places/brown-lake-bummiera.webp",
+  "w": 660,
+  "h": 557,
+  "author": "edited by M.Minderhoud",
+  "license": "Public domain",
+  "license_url": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Aus_-_North_Stradbroke_Island.PNG",
+  "article": "https://en.wikipedia.org/wiki/North_Stradbroke_Island"
+ },
+ "the-gabba": {
+  "src": "images/places/the-gabba.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Rae Allen",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Gabba_Panorama.jpg",
+  "article": "https://en.wikipedia.org/wiki/The_Gabba"
+ },
+ "brisbane-entertainment-centre": {
+  "src": "images/places/brisbane-entertainment-centre.webp",
+  "w": 1000,
+  "h": 270,
+  "author": "Ché Lydia Xyang",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Brisbane_Entertainment_Centre_-_panoramio.jpg",
+  "article": "https://en.wikipedia.org/wiki/Brisbane_Entertainment_Centre"
+ },
+ "nissan-arena": {
+  "src": "images/places/nissan-arena.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "DaHuzyBru",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Nissan_Arena_2022_01.jpg",
+  "article": "https://en.wikipedia.org/wiki/Queensland_State_Netball_Centre"
+ },
+ "perry-park": {
+  "src": "images/places/perry-park.webp",
+  "w": 960,
+  "h": 720,
+  "author": "StrikersFan",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Perrypark.jpg",
+  "article": "https://en.wikipedia.org/wiki/Perry_Park%2C_Brisbane"
+ },
+ "dolphin-stadium-kippa-ring": {
+  "src": "images/places/dolphin-stadium-kippa-ring.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Sampajanna",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Moreton_Daily_Stadium_view.jpg",
+  "article": "https://en.wikipedia.org/wiki/Dolphin_Stadium_%28Brisbane%29"
+ },
+ "princess-theatre-woolloongabba": {
+  "src": "images/places/princess-theatre-woolloongabba.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Shiftchange",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Princess_Theatre,_Woolloongabba.jpg",
+  "article": "https://en.wikipedia.org/wiki/Princess_Theatre_%28Woolloongabba%29"
+ },
+ "new-farm-cinemas": {
+  "src": "images/places/new-farm-cinemas.webp",
+  "w": 1000,
+  "h": 667,
+  "author": "Heritage branch staff",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Village_Twin_Cinemas_(1999).jpg",
+  "article": "https://en.wikipedia.org/wiki/New_Farm_Cinemas"
+ },
+ "dendy-coorparoo": {
+  "src": "images/places/dendy-coorparoo.webp",
+  "w": 1000,
+  "h": 670,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Coorparoo_State_School_September_2016_closeup.jpg",
+  "article": "https://en.wikipedia.org/wiki/Coorparoo"
+ },
+ "kangaroo-point-bridge": {
+  "src": "images/places/kangaroo-point-bridge.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Brisbane_CBD_seen_from_Kangaroo_Point,_2024,_03.jpg",
+  "article": "https://en.wikipedia.org/wiki/Kangaroo_Point_Green_Bridge"
+ },
+ "kurilpa-bridge": {
+  "src": "images/places/kurilpa-bridge.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "John Robert McPherson",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Kurilpa_Bridge_from_Bicentennial_Bikeway_Brisbane_P1170749.jpg",
+  "article": "https://en.wikipedia.org/wiki/Kurilpa_Bridge"
+ },
+ "go-between-bridge": {
+  "src": "images/places/go-between-bridge.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Paulguard ( talk )",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Go_between_bridge.jpg",
+  "article": "https://en.wikipedia.org/wiki/Go_Between_Bridge"
+ },
+ "old-government-house": {
+  "src": "images/places/old-government-house.webp",
+  "w": 1000,
+  "h": 724,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Old_Government_House,_Brisbane_02.jpg",
+  "article": "https://en.wikipedia.org/wiki/Old_Government_House%2C_Brisbane"
+ },
+ "anzac-square": {
+  "src": "images/places/anzac-square.webp",
+  "w": 1000,
+  "h": 697,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:ANZAC_Square,_Brisbane_in_February_2020.jpg",
+  "article": "https://en.wikipedia.org/wiki/ANZAC_Square%2C_Brisbane"
+ },
+ "brisbane-gpo": {
+  "src": "images/places/brisbane-gpo.webp",
+  "w": 1000,
+  "h": 773,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:General_Post_Office_seen_from_Post_Office_Square,_Brisbane,_February_2020.jpg",
+  "article": "https://en.wikipedia.org/wiki/General_Post_Office%2C_Brisbane"
+ },
+ "brisbane-synagogue": {
+  "src": "images/places/brisbane-synagogue.webp",
+  "w": 1000,
+  "h": 792,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Brisbane_Synagogue,_Queensland,_2019.jpg",
+  "article": "https://en.wikipedia.org/wiki/Brisbane_Synagogue"
+ },
+ "masonic-temple": {
+  "src": "images/places/masonic-temple.webp",
+  "w": 1000,
+  "h": 1334,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Masonic_Memorial_Temple,_Brisbane,_2026,_01.jpg",
+  "article": "https://en.wikipedia.org/wiki/Masonic_Temple%2C_Brisbane"
+ },
+ "west-end": {
+  "src": "images/places/west-end.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Maksym Kozlenko",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:West_End_QLD_4101,_Australia_-_panoramio_(23).jpg",
+  "article": "https://en.wikipedia.org/wiki/West_End%2C_Queensland"
+ },
+ "paddington-latrobe-terrace": {
+  "src": "images/places/paddington-latrobe-terrace.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Martha_Street,_Paddington,_Queensland,_2020.jpg",
+  "article": "https://en.wikipedia.org/wiki/Paddington%2C_Queensland"
+ },
+ "breakfast-creek-hotel": {
+  "src": "images/places/breakfast-creek-hotel.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Breakfast_Creek_Hotel,_Albion_QLD,_2025.jpg",
+  "article": "https://en.wikipedia.org/wiki/Breakfast_Creek_Hotel"
+ },
+ "kingston-butter-factory": {
+  "src": "images/places/kingston-butter-factory.webp",
+  "w": 1000,
+  "h": 562,
+  "author": "James Cridland",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Kingston_Butter_Factory.jpg",
+  "article": "https://en.wikipedia.org/wiki/Kingston_Butter_Factory"
+ },
+ "queensland-art-gallery": {
+  "src": "images/places/queensland-art-gallery.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Queensland_Art_Gallery_river_facade_03.jpg",
+  "article": "https://en.wikipedia.org/wiki/Queensland_Art_Gallery"
+ },
+ "queensland-museum-kurilpa": {
+  "src": "images/places/queensland-museum-kurilpa.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Facade_of_Queensland_Museum_02.jpg",
+  "article": "https://en.wikipedia.org/wiki/Queensland_Museum"
+ },
+ "metro-arts": {
+  "src": "images/places/metro-arts.webp",
+  "w": 1000,
+  "h": 743,
+  "author": "Figaro at English Wikipedia",
+  "license": "Public domain",
+  "license_url": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Metro-Arts-Brisbane.jpg",
+  "article": "https://en.wikipedia.org/wiki/Metro_Arts_Theatre"
+ },
+ "queensland-police-museum": {
+  "src": "images/places/queensland-police-museum.webp",
+  "w": 1000,
+  "h": 666,
+  "author": "GordonMakryllos",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Queensland_Police_Museum_-_Joy_of_Museums_-_External_2.jpg",
+  "article": "https://en.wikipedia.org/wiki/Queensland_Police_Museum"
+ },
+ "old-government-house-william-robinson-gallery": {
+  "src": "images/places/old-government-house-william-robinson-gallery.webp",
+  "w": 1000,
+  "h": 724,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Old_Government_House,_Brisbane_02.jpg",
+  "article": "https://en.wikipedia.org/wiki/Old_Government_House%2C_Brisbane"
+ },
+ "wolston-farmhouse": {
+  "src": "images/places/wolston-farmhouse.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Heritage branch staff",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Wolston_House_from_E_(2009).jpg",
+  "article": "https://en.wikipedia.org/wiki/Wolston_House"
+ },
+ "the-arbour-south-bank": {
+  "src": "images/places/the-arbour-south-bank.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Streets_Beach_at_South_Bank_Parklands,_Brisbane_03.jpg",
+  "article": "https://en.wikipedia.org/wiki/South_Bank_Parklands"
+ },
+ "karawatha-forest": {
+  "src": "images/places/karawatha-forest.webp",
+  "w": 560,
+  "h": 747,
+  "author": "Zeno Klinker ( talk )",
+  "license": "Public domain",
+  "license_url": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Stretton_Karawatha_forest.jpg",
+  "article": "https://en.wikipedia.org/wiki/Karawatha_Forest"
+ },
+ "musgrave-park": {
+  "src": "images/places/musgrave-park.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Rae Allen",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Musgrave_Park,_Brisbane.jpg",
+  "article": "https://en.wikipedia.org/wiki/Musgrave_Park%2C_Brisbane"
+ },
+ "frew-park": {
+  "src": "images/places/frew-park.webp",
+  "w": 1000,
+  "h": 586,
+  "author": "Queensland Newspapers Pty Ltd",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:1958_Davis_Cup_Brisbane.jpg",
+  "article": "https://en.wikipedia.org/wiki/Frew_Park"
+ },
+ "kedron-brook": {
+  "src": "images/places/kedron-brook.webp",
+  "w": 640,
+  "h": 424,
+  "author": "Paulrho at English Wikipedia",
+  "license": "CC BY 2.5",
+  "license_url": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:Kalinga_Park_1.jpg",
+  "article": "https://en.wikipedia.org/wiki/Kedron_Brook"
+ },
+ "venman-bushland": {
+  "src": "images/places/venman-bushland.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Shiftchange",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Venman_Bushland_National_Park_entrance.jpg",
+  "article": "https://en.wikipedia.org/wiki/Venman_Bushland_National_Park"
+ },
+ "queens-park-ipswich": {
+  "src": "images/places/queens-park-ipswich.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Shiftchange",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:View_south_from_Limestone_Hill_Lookout,_Queens_Park,_Ipswich,_Queensland.jpg",
+  "article": "https://en.wikipedia.org/wiki/Queens_Park%2C_Ipswich"
+ },
+ "westfield-chermside": {
+  "src": "images/places/westfield-chermside.webp",
+  "w": 1000,
+  "h": 1231,
+  "author": "BugMenn",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Westfield_Chermside_2025.jpg",
+  "article": "https://en.wikipedia.org/wiki/Westfield_Chermside"
+ },
+ "indooroopilly-shopping-centre": {
+  "src": "images/places/indooroopilly-shopping-centre.webp",
+  "w": 1000,
+  "h": 667,
+  "author": "Shiftchange ( talk )",
+  "license": "Public domain",
+  "license_url": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Indooroopilly_Shopping_Centre_2008.JPG",
+  "article": "https://en.wikipedia.org/wiki/Indooroopilly_Shopping_Centre"
+ },
+ "westfield-north-lakes": {
+  "src": "images/places/westfield-north-lakes.webp",
+  "w": 1000,
+  "h": 832,
+  "author": "Bollardant",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Westfield_North_Lakes_tower.jpg",
+  "article": "https://en.wikipedia.org/wiki/Westfield_North_Lakes"
+ },
+ "logan-hyperdome": {
+  "src": "images/places/logan-hyperdome.webp",
+  "w": 1000,
+  "h": 523,
+  "author": "Shiftchange",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Hyperdome_mall.jpg",
+  "article": "https://en.wikipedia.org/wiki/Logan_Hyperdome"
+ },
+ "capalaba-park": {
+  "src": "images/places/capalaba-park.webp",
+  "w": 1000,
+  "h": 562,
+  "author": "Neegzistuoja",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Capalaba_2018.jpg",
+  "article": "https://en.wikipedia.org/wiki/Capalaba%2C_Queensland"
+ },
+ "wintergarden-brisbane": {
+  "src": "images/places/wintergarden-brisbane.webp",
+  "w": 1000,
+  "h": 743,
+  "author": "Figaro at en.wikipedia",
+  "license": "Public domain",
+  "license_url": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Wintergarden-Brisbane-2.jpg",
+  "article": "https://en.wikipedia.org/wiki/Wintergarden%2C_Brisbane"
+ },
+ "macarthur-central": {
+  "src": "images/places/macarthur-central.webp",
+  "w": 1000,
+  "h": 668,
+  "author": "Macarthurcentral",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:001-macarthur-central.jpg",
+  "article": "https://en.wikipedia.org/wiki/MacArthur_Central"
+ },
+ "sleeman-sports-complex": {
+  "src": "images/places/sleeman-sports-complex.webp",
+  "w": 1000,
+  "h": 746,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Brisbane_Aquatic_Centre,_Brisbane_indoor_pool.jpg",
+  "article": "https://en.wikipedia.org/wiki/Sleeman_Sports_Complex"
+ },
+ "yeronga-park-pool": {
+  "src": "images/places/yeronga-park-pool.webp",
+  "w": 1000,
+  "h": 666,
+  "author": "Brisbane City Council",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Yeronga_Memorial_Park.jpg",
+  "article": "https://en.wikipedia.org/wiki/Yeronga_Memorial_Park"
+ },
+ "queensland-tennis-centre": {
+  "src": "images/places/queensland-tennis-centre.webp",
+  "w": 1000,
+  "h": 423,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Centre_Court,_Pat_Rafter_Arena,_Queensland_Tennis_Centre.jpg",
+  "article": "https://en.wikipedia.org/wiki/Queensland_Tennis_Centre"
+ },
+ "brisbane-valley-rail-trail": {
+  "src": "images/places/brisbane-valley-rail-trail.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "David Berry",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:BVRT_,_Cooragook_Bridge_-_panoramio.jpg",
+  "article": "https://en.wikipedia.org/wiki/Brisbane_Valley_Rail_Trail"
+ },
+ "moreton-bay-cycleway": {
+  "src": "images/places/moreton-bay-cycleway.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Advanstra",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:20100711_-_Hougton_Hwy_-_Ted_Smout_Bridge_Opening_1.JPG",
+  "article": "https://en.wikipedia.org/wiki/Ted_Smout_Memorial_Bridge"
+ },
+ "margate-woody-point": {
+  "src": "images/places/margate-woody-point.webp",
+  "w": 1000,
+  "h": 668,
+  "author": "Ché Lydia Xyang",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Beach,_Looking_South_-_panoramio.jpg",
+  "article": "https://en.wikipedia.org/wiki/Margate%2C_Queensland"
+ },
+ "bribie-island": {
+  "src": "images/places/bribie-island.webp",
+  "w": 388,
+  "h": 697,
+  "author": "Photograph: NASA",
+  "license": "Public domain",
+  "license_url": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Bribie.png",
+  "article": "https://en.wikipedia.org/wiki/Bribie_Island"
+ },
+ "suncorp-stadium": {
+  "src": "images/places/suncorp-stadium.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "MarioBayo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Suncorp_Stadium,_April_2024_(Reds_v_Blues).jpg",
+  "article": "https://en.wikipedia.org/wiki/Lang_Park"
+ },
+ "qsac": {
+  "src": "images/places/qsac.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Lugnuts ( talk )",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:QSAC2009-01.jpg",
+  "article": "https://en.wikipedia.org/wiki/Queensland_Sport_and_Athletics_Centre"
+ },
+ "moonlight-cinema-brisbane": {
+  "src": "images/places/moonlight-cinema-brisbane.webp",
+  "w": 1000,
+  "h": 625,
+  "author": "Andy Mitchell from Glasgow, UK",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Roma_Street_Parklands,_Brisbane_(3365542717).jpg",
+  "article": "https://en.wikipedia.org/wiki/Roma_Street_Parkland"
+ },
+ "hornibrook-bridge": {
+  "src": "images/places/hornibrook-bridge.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Craig Franklin",
+  "license": "CC BY-SA 3.0 au",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/au/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Hornibrook_Highway_Bridge_Southern_Portal_06.jpg",
+  "article": "https://en.wikipedia.org/wiki/Hornibrook_Bridge"
+ },
+ "parliament-house": {
+  "src": "images/places/parliament-house.webp",
+  "w": 764,
+  "h": 488,
+  "author": "Sardaka 08:04, 28 January 2008 (UTC)",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:QueenslandBuilding0005.jpg",
+  "article": "https://en.wikipedia.org/wiki/Parliament_House%2C_Brisbane"
+ },
+ "mount-coot-tha-lookout": {
+  "src": "images/places/mount-coot-tha-lookout.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Skyline_of_Brisbane_CBD_seen_from_Mount_Coot-tha_Lookout_03.jpg",
+  "article": "https://en.wikipedia.org/wiki/Mount_Coot-tha"
+ },
+ "ipswich-heritage-cbd": {
+  "src": "images/places/ipswich-heritage-cbd.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Ipswich,_Queensland_seen_from_Cunninghams_Knoll.jpg",
+  "article": "https://en.wikipedia.org/wiki/Ipswich%2C_Queensland"
+ },
+ "fort-lytton": {
+  "src": "images/places/fort-lytton.webp",
+  "w": 1000,
+  "h": 663,
+  "author": "Commander Keane",
+  "license": "Public domain",
+  "license_url": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Inside_Fort_Lytton_1a.jpg",
+  "article": "https://en.wikipedia.org/wiki/Fort_Lytton_National_Park"
+ },
+ "victoria-park-barrambin": {
+  "src": "images/places/victoria-park-barrambin.webp",
+  "w": 665,
+  "h": 1000,
+  "author": "Heritage branch staff",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Victoria_Park_(2008).jpg",
+  "article": "https://en.wikipedia.org/wiki/Victoria_Park%2C_Brisbane"
+ },
+ "orion-springfield-central": {
+  "src": "images/places/orion-springfield-central.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "JohnnyBflat",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Orion_Lagoon.jpg",
+  "article": "https://en.wikipedia.org/wiki/Springfield_Central%2C_Queensland"
+ },
+ "edward-street": {
+  "src": "images/places/edward-street.webp",
+  "w": 1000,
+  "h": 667,
+  "author": "John Robert McPherson",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Agathis_robusta_Edward_Street_and_Queen_Street_Mall_Brisbane_L1030112.jpg",
+  "article": "https://en.wikipedia.org/wiki/Edward_Street%2C_Brisbane"
+ },
+ "rosalie-village": {
+  "src": "images/places/rosalie-village.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Kgbo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Baroona_Road,_main_street_in_Rosalie,_Queensland_01.jpg",
+  "article": "https://en.wikipedia.org/wiki/Rosalie%2C_Queensland"
+ },
+ "riverstage": {
+  "src": "images/places/riverstage.webp",
+  "w": 1000,
+  "h": 666,
+  "author": "Brisbane City Council",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Riverstage2.jpg",
+  "article": "https://en.wikipedia.org/wiki/Riverstage"
+ },
+ "south-bank-piazza": {
+  "src": "images/places/south-bank-piazza.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Reubot",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Suncorp_piazza.jpg",
+  "article": "https://en.wikipedia.org/wiki/South_Bank_Piazza"
+ },
+ "australian-cinematheque": {
+  "src": "images/places/australian-cinematheque.webp",
+  "w": 1000,
+  "h": 753,
+  "author": "SkywalkerEccleston",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Australian_Cin%C3%A9math%C3%A8que_at_GOMA_2.jpg",
+  "article": "https://en.wikipedia.org/wiki/Australian_Cin%C3%A9math%C3%A8que"
+ },
+ "spring-hill-baths": {
+  "src": "images/places/spring-hill-baths.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Heritage branch staff",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Spring_Hill_Baths_(2004).jpg",
+  "article": "https://en.wikipedia.org/wiki/Spring_Hill_Baths"
+ },
+ "westfield-carindale": {
+  "src": "images/places/westfield-carindale.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Kyethepie21",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:CarindaleWestfield2026.jpg",
+  "article": "https://en.wikipedia.org/wiki/Westfield_Carindale"
+ },
+ "westfield-mt-gravatt": {
+  "src": "images/places/westfield-mt-gravatt.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Shiftchange",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Garden_City_main_entrace.JPG",
+  "article": "https://en.wikipedia.org/wiki/Westfield_Mt_Gravatt"
+ },
+ "grand-plaza-browns-plains": {
+  "src": "images/places/grand-plaza-browns-plains.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Shiftchange",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Browns_Plains_Plaza.jpg",
+  "article": "https://en.wikipedia.org/wiki/Browns_Plains%2C_Queensland"
+ },
+ "riverlife-naval-stores": {
+  "src": "images/places/riverlife-naval-stores.webp",
+  "w": 1000,
+  "h": 654,
+  "author": "Heritage branch staff",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Naval_Stores_(former).jpg",
+  "article": "https://en.wikipedia.org/wiki/Naval_Stores%2C_Kangaroo_Point"
+ },
+ "queen-street-mall": {
+  "src": "images/places/queen-street-mall.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Queen_Street_Mall,_Brisbane_in_Jan_2020.jpg",
+  "article": "https://en.wikipedia.org/wiki/Queen_Street_Mall"
+ },
+ "south-brisbane-cemetery": {
+  "src": "images/places/south-brisbane-cemetery.webp",
+  "w": 600,
+  "h": 400,
+  "author": "Unknown author",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:South-Brisbane-cemetery.jpg",
+  "article": "https://en.wikipedia.org/wiki/South_Brisbane_Cemetery"
+ },
+ "lutwyche-cemetery": {
+  "src": "images/places/lutwyche-cemetery.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Rocketrod1960",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lutwyche_Cemetery_4.JPG",
+  "article": "https://en.wikipedia.org/wiki/Lutwyche_Cemetery"
+ },
+ "nundah-cemetery": {
+  "src": "images/places/nundah-cemetery.webp",
+  "w": 1000,
+  "h": 562,
+  "author": "Gromithead",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Nundah_Cemetery_2026.jpg",
+  "article": "https://en.wikipedia.org/wiki/Nundah_Cemetery"
+ },
+ "ipswich-general-cemetery": {
+  "src": "images/places/ipswich-general-cemetery.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Q8682",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:AU-Qld-Ipswich-Cemetery-NW_corner-2021.jpg",
+  "article": "https://en.wikipedia.org/wiki/Ipswich_General_Cemetery"
+ },
+ "dunwich-cemetery": {
+  "src": "images/places/dunwich-cemetery.webp",
+  "w": 750,
+  "h": 1000,
+  "author": "Heritage branch staff",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Dunwich_Cemetery_(2015).jpg",
+  "article": "https://en.wikipedia.org/wiki/Dunwich_Cemetery"
+ },
+ "first-free-settlers-monument": {
+  "src": "images/places/first-free-settlers-monument.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Lankiveil",
+  "license": "Public domain",
+  "license_url": "",
+  "source": "https://commons.wikimedia.org/wiki/File:NundahFreeSettlersMonument.jpg",
+  "article": "https://en.wikipedia.org/wiki/First_Free_Settlers_Monument"
+ },
+ "new-farm-riverwalk": {
+  "src": "images/places/new-farm-riverwalk.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Skylines_of_Brisbane_in_winter_misty_morning_seen_from_Kangaroo_Point,_Queensland_04.jpg",
+  "article": "https://en.wikipedia.org/wiki/Brisbane_River"
+ },
+ "keperra-country-golf-club": {
+  "src": "images/places/keperra-country-golf-club.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Orderinchaos",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Keperra_arana_leagues_1.jpg",
+  "article": "https://en.wikipedia.org/wiki/Keperra%2C_Queensland"
+ },
+ "yeronga-memorial-park": {
+  "src": "images/places/yeronga-memorial-park.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Shiftchange",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Yeronga_Memorial_Park_cenotaph.jpg",
+  "article": "https://en.wikipedia.org/wiki/Yeronga_Memorial_Park"
+ },
+ "soldiers-memorial-hall-ipswich": {
+  "src": "images/places/soldiers-memorial-hall-ipswich.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Shiftchange",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Soldiers%27_Memorial_Hall,_Ipswich.jpg",
+  "article": "https://en.wikipedia.org/wiki/Soldiers%27_Memorial_Hall%2C_Ipswich"
+ },
+ "pancake-manor": {
+  "src": "images/places/pancake-manor.webp",
+  "w": 1000,
+  "h": 1334,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:St_Luke%E2%80%99s_Church_of_England,_Brisbane,_Queensland_03.jpg",
+  "article": "https://en.wikipedia.org/wiki/St_Luke%27s_Church_of_England%2C_Brisbane"
+ },
+ "mill-coffee-shop-ipswich": {
+  "src": "images/places/mill-coffee-shop-ipswich.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Shiftchange",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Flour_Mill,_Ipswich.jpg",
+  "article": "https://en.wikipedia.org/wiki/Flour_Mill%2C_Ipswich"
+ },
+ "1889-enoteca-woolloongabba": {
+  "src": "images/places/1889-enoteca-woolloongabba.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Shiftchange",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Taylor-Heaslop_Building_Stanley_Street_East.jpg",
+  "article": "https://en.wikipedia.org/wiki/Taylor-Heaslop_Building"
+ },
+ "plough-inn": {
+  "src": "images/places/plough-inn.webp",
+  "w": 1000,
+  "h": 739,
+  "author": "Kgbo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Plough_Inn_Hotel_facade,_South_Brisbane_04.jpg",
+  "article": "https://en.wikipedia.org/wiki/Plough_Inn%2C_Brisbane"
+ },
+ "prince-consort-hotel": {
+  "src": "images/places/prince-consort-hotel.webp",
+  "w": 1000,
+  "h": 738,
+  "author": "Tony Hisgett from Birmingham, UK",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Prince_Consort_Hotel_(30956089753).jpg",
+  "article": "https://en.wikipedia.org/wiki/Prince_Consort_Hotel"
+ },
+ "sandgate-war-memorial-park": {
+  "src": "images/places/sandgate-war-memorial-park.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Kgbo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Sandgate_War_Memorial_Park,_Queensland,_2020,_01.jpg",
+  "article": "https://en.wikipedia.org/wiki/Sandgate_War_Memorial_Park"
+ },
+ "windsor-war-memorial-park": {
+  "src": "images/places/windsor-war-memorial-park.webp",
+  "w": 1000,
+  "h": 1334,
+  "author": "Gmcgarry",
+  "license": "Public domain",
+  "license_url": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Windsor_War_Memorial_Queensland.gjm.JPG",
+  "article": "https://en.wikipedia.org/wiki/Windsor_War_Memorial_Park"
+ },
+ "anzac-memorial-avenue": {
+  "src": "images/places/anzac-memorial-avenue.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Shiftchange",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Mango_Trees_along_Anzac_Avenue_at_Mango_Hill,_Queensland.jpg",
+  "article": "https://en.wikipedia.org/wiki/Anzac_Avenue"
+ },
+ "albert-bridge": {
+  "src": "images/places/albert-bridge.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Albert_Bridge,_Brisbane_4.jpg",
+  "article": "https://en.wikipedia.org/wiki/Albert_Bridge%2C_Brisbane"
+ },
+ "indooroopilly-railway-bridge": {
+  "src": "images/places/indooroopilly-railway-bridge.webp",
+  "w": 1000,
+  "h": 667,
+  "author": "Paulguard at English Wikipedia",
+  "license": "Public domain",
+  "license_url": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Indooroopilly_Bridge.jpg",
+  "article": "https://en.wikipedia.org/wiki/Indooroopilly_Railway_Bridge"
+ },
+ "eleanor-schonell-bridge": {
+  "src": "images/places/eleanor-schonell-bridge.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Eleanor_Schonell_Bridge_at_sunset,_Brisbane,_January_2022.jpg",
+  "article": "https://en.wikipedia.org/wiki/Eleanor_Schonell_Bridge"
+ },
+ "captain-cook-bridge": {
+  "src": "images/places/captain-cook-bridge.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "BrisbanePom",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Captain_Cook_Bridge_at_dusk,_Brisbane.jpg",
+  "article": "https://en.wikipedia.org/wiki/Captain_Cook_Bridge%2C_Brisbane"
+ },
+ "sir-leo-hielscher-bridges": {
+  "src": "images/places/sir-leo-hielscher-bridges.webp",
+  "w": 800,
+  "h": 300,
+  "author": "en:User:Gaz~enwiki",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:GatewayBridge800.jpg",
+  "article": "https://en.wikipedia.org/wiki/Sir_Leo_Hielscher_Bridges"
+ },
+ "breakfast-creek-yowoggera-bridge": {
+  "src": "images/places/breakfast-creek-yowoggera-bridge.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Breakfast_Creek_Green_Bridge,_2025,_01.jpg",
+  "article": "https://en.wikipedia.org/wiki/Breakfast_Creek_Green_Bridge"
+ },
+ "sadliers-crossing-railway-bridge": {
+  "src": "images/places/sadliers-crossing-railway-bridge.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Shiftchange",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Sadliers_Crossing_Railway_Bridge_at_Wulkuraka,_Queensland.jpg",
+  "article": "https://en.wikipedia.org/wiki/Sadliers_Crossing_Railway_Bridge"
+ },
+ "mooney-memorial-fountain": {
+  "src": "images/places/mooney-memorial-fountain.webp",
+  "w": 1000,
+  "h": 1344,
+  "author": "Kgbo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Mooney_Memorial_Fountain,_Brisbane,_Queensland_01.jpg",
+  "article": "https://en.wikipedia.org/wiki/Mooney_Memorial_Fountain"
+ },
+ "speakers-corner-statues": {
+  "src": "images/places/speakers-corner-statues.webp",
+  "w": 820,
+  "h": 1712,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Emma_Miller_statue_in_Brisbane_01_(cropped).JPG",
+  "article": "https://en.wikipedia.org/wiki/Statue_of_Emma_Miller"
+ },
+ "kingsford-smith-memorial": {
+  "src": "images/places/kingsford-smith-memorial.webp",
+  "w": 1000,
+  "h": 749,
+  "author": "Item is held by John Oxley Library, State Library of Queensland.",
+  "license": "Public domain",
+  "license_url": "",
+  "source": "https://commons.wikimedia.org/wiki/File:StateLibQld_1_139254_Landing_the_aircraft,_Southern_Cross_in_Brisbane,_Queensland,_ca._1928.jpg",
+  "article": "https://en.wikipedia.org/wiki/Southern_Cross_%28aircraft%29"
+ },
+ "ann-street": {
+  "src": "images/places/ann-street.webp",
+  "w": 1000,
+  "h": 1334,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Ann_Street,_looking_for_intersection_with_Creek_Street,_Brisbane,_2026.jpg",
+  "article": "https://en.wikipedia.org/wiki/Ann_Street%2C_Brisbane"
+ },
+ "adelaide-street": {
+  "src": "images/places/adelaide-street.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Adelaide_Street,_Brisbane_07.2013.jpg",
+  "article": "https://en.wikipedia.org/wiki/Adelaide_Street%2C_Brisbane"
+ },
+ "elizabeth-street": {
+  "src": "images/places/elizabeth-street.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Elizabeth_Street,_Brisbane_06.2013_065.jpg",
+  "article": "https://en.wikipedia.org/wiki/Elizabeth_Street%2C_Brisbane"
+ },
+ "alice-street": {
+  "src": "images/places/alice-street.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Alice_Street,_Brisbane_052013_195.jpg",
+  "article": "https://en.wikipedia.org/wiki/Alice_Street%2C_Brisbane"
+ },
+ "creek-street": {
+  "src": "images/places/creek-street.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Kgbo",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Creek_Street,_Brisbane_05.2013_082.jpg",
+  "article": "https://en.wikipedia.org/wiki/Creek_Street%2C_Brisbane"
+ },
+ "brunswick-street": {
+  "src": "images/places/brunswick-street.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Brunswick_Street_Mall.JPG",
+  "article": "https://en.wikipedia.org/wiki/Brunswick_Street%2C_Brisbane"
+ },
+ "donna-chang-savings-bank": {
+  "src": "images/places/donna-chang-savings-bank.webp",
+  "w": 1000,
+  "h": 1389,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Family_Services_Building,_converted_into_Adina_Apartment_Hotel,_Brisbane_zoom.jpg",
+  "article": "https://en.wikipedia.org/wiki/Family_Services_Building"
+ },
+ "john-mills-himself": {
+  "src": "images/places/john-mills-himself.webp",
+  "w": 1000,
+  "h": 1334,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:John_Mills_Himself_Building,_Brisbane,_Queensland.jpg",
+  "article": "https://en.wikipedia.org/wiki/John_Mills_Himself_Building"
+ },
+ "patina-customs-house": {
+  "src": "images/places/patina-customs-house.webp",
+  "w": 1000,
+  "h": 742,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Customs_House,_Brisbane,_Queensland,_2019,_04.jpg",
+  "article": "https://en.wikipedia.org/wiki/Customs_House%2C_Brisbane"
+ },
+ "grand-view-hotel": {
+  "src": "images/places/grand-view-hotel.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Shiftchange",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Grand_View_Hotel_and_North_Street_Cleveland.jpg",
+  "article": "https://en.wikipedia.org/wiki/Grand_View_Hotel"
+ },
+ "royal-exchange-hotel-toowong": {
+  "src": "images/places/royal-exchange-hotel-toowong.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Royal_Exchange_Hotel,_Brisbane,_2025.jpg",
+  "article": "https://en.wikipedia.org/wiki/Royal_Exchange_Hotel%2C_Brisbane"
+ },
+ "port-office-hotel": {
+  "src": "images/places/port-office-hotel.webp",
+  "w": 1000,
+  "h": 715,
+  "author": "Mattinbgn",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:BrisbanePortOfficeHotel.JPG",
+  "article": "https://en.wikipedia.org/wiki/Port_Office_Hotel"
+ },
+ "toowong-cemetery": {
+  "src": "images/places/toowong-cemetery.webp",
+  "w": 1000,
+  "h": 505,
+  "author": "Commander Keane",
+  "license": "Public domain",
+  "license_url": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Toowong_Cemetery_gates_1.jpg",
+  "article": "https://en.wikipedia.org/wiki/Toowong_Cemetery"
+ },
+ "gods-acre-cemetery": {
+  "src": "images/places/gods-acre-cemetery.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Kerry Raymond",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:God%27s_Acre_Cemetery,_2005.JPG",
+  "article": "https://en.wikipedia.org/wiki/God%27s_Acre_Cemetery"
+ },
+ "centenary-bridge": {
+  "src": "images/places/centenary-bridge.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Centenary_Bridge,_Brisbane,_2020,_01.jpg",
+  "article": "https://en.wikipedia.org/wiki/Centenary_Bridge"
+ },
+ "jack-pesch-bridge": {
+  "src": "images/places/jack-pesch-bridge.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Jack_Pesch_Bridge_05.JPG",
+  "article": "https://en.wikipedia.org/wiki/Jack_Pesch_Bridge"
+ },
+ "colleges-crossing-bridge": {
+  "src": "images/places/colleges-crossing-bridge.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:College%27s_Crossing_Jan_2012.JPG",
+  "article": "https://en.wikipedia.org/wiki/Colleges_Crossing"
+ },
+ "merivale-bridge": {
+  "src": "images/places/merivale-bridge.webp",
+  "w": 1000,
+  "h": 898,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:River_views_of_Brisbane_CBD_seen_from_the_top_of_135_Coronation_Drive,_in_March_2019,_10-2.jpg",
+  "article": "https://en.wikipedia.org/wiki/Merivale_Bridge"
+ },
+ "ted-smout-memorial-bridge": {
+  "src": "images/places/ted-smout-memorial-bridge.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Advanstra",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:20100711_-_Hougton_Hwy_-_Ted_Smout_Bridge_Opening_1.JPG",
+  "article": "https://en.wikipedia.org/wiki/Ted_Smout_Memorial_Bridge"
+ },
+ "houghton-highway-bridge": {
+  "src": "images/places/houghton-highway-bridge.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Kgbo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Houghton_Highway_Bridge,_Queensland,_2019,_02.jpg",
+  "article": "https://en.wikipedia.org/wiki/Houghton_Highway"
+ },
+ "bribie-island-bridge": {
+  "src": "images/places/bribie-island-bridge.webp",
+  "w": 640,
+  "h": 480,
+  "author": "MichaelGG",
+  "license": "Public domain",
+  "license_url": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Bribie_Island_Bridge.jpg",
+  "article": "https://en.wikipedia.org/wiki/Bribie_Island_Bridge"
+ },
+ "bremer-river-rail-bridge": {
+  "src": "images/places/bremer-river-rail-bridge.webp",
+  "w": 1000,
+  "h": 661,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bremer_River_Rail_Bridge,_Ipswich,_Queensland_02.jpg",
+  "article": "https://en.wikipedia.org/wiki/Bremer_River_Rail_Bridge"
+ },
+ "sir-william-glasgow-memorial": {
+  "src": "images/places/sir-william-glasgow-memorial.webp",
+  "w": 898,
+  "h": 1920,
+  "author": "Figaro",
+  "license": "Public domain",
+  "license_url": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Major-General_Sir-William-Glasgow_Post-Office-Square.JPG",
+  "article": "https://en.wikipedia.org/wiki/Sir_William_Glasgow_Memorial"
+ },
+ "resilience-suffrage-memorial": {
+  "src": "images/places/resilience-suffrage-memorial.webp",
+  "w": 1000,
+  "h": 1291,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Resilience_(sculpture)_by_Cida_de_Aragon,_Brisbane.jpg",
+  "article": "https://en.wikipedia.org/wiki/Resilience_%28sculpture%29"
+ },
+ "planetarium-statues-mount-coot-tha": {
+  "src": "images/places/planetarium-statues-mount-coot-tha.webp",
+  "w": 1000,
+  "h": 1490,
+  "author": "Photastro",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Abigail_Allwood_statue_20231027_130323.jpg",
+  "article": "https://en.wikipedia.org/wiki/Abigail_Allwood"
+ },
+ "racecourse-road": {
+  "src": "images/places/racecourse-road.webp",
+  "w": 1000,
+  "h": 680,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Racecourse_Road,_Brisbane,_May_2013.jpg",
+  "article": "https://en.wikipedia.org/wiki/Racecourse_Road%2C_Brisbane"
+ },
+ "george-street": {
+  "src": "images/places/george-street.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Sam Hames",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:George_Street_from_Queen_Street_intersection,_Brisbane,_Australia.jpg",
+  "article": "https://en.wikipedia.org/wiki/George_Street%2C_Brisbane"
+ },
+ "albert-street": {
+  "src": "images/places/albert-street.webp",
+  "w": 1000,
+  "h": 1334,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Albert_Street,_Brisbane,_Queensland_01.jpg",
+  "article": "https://en.wikipedia.org/wiki/Albert_Street%2C_Brisbane"
+ },
+ "william-street": {
+  "src": "images/places/william-street.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:William_Street,_Brisbane_02.jpg",
+  "article": "https://en.wikipedia.org/wiki/William_Street%2C_Brisbane"
+ },
+ "charlotte-street": {
+  "src": "images/places/charlotte-street.webp",
+  "w": 1000,
+  "h": 1334,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Charlotte_Street,_Brisbane,_Queensland_in_2019.jpg",
+  "article": "https://en.wikipedia.org/wiki/Charlotte_Street%2C_Brisbane"
+ },
+ "mary-street": {
+  "src": "images/places/mary-street.webp",
+  "w": 1000,
+  "h": 838,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Mary_Street,_Brisbane_12.2013.jpg",
+  "article": "https://en.wikipedia.org/wiki/Mary_Street%2C_Brisbane"
+ },
+ "margaret-street": {
+  "src": "images/places/margaret-street.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Margaret_Street,_Brisbane_05.2013_179.jpg",
+  "article": "https://en.wikipedia.org/wiki/Margaret_Street%2C_Brisbane"
+ },
+ "coronation-drive": {
+  "src": "images/places/coronation-drive.webp",
+  "w": 1000,
+  "h": 1334,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Coronation_Drive_and_Brisbane_CBD_seen_from_Toowong_Village_Shopping_Centre,_Brisbane.jpg",
+  "article": "https://en.wikipedia.org/wiki/Coronation_Drive"
+ },
+ "kingsford-smith-drive": {
+  "src": "images/places/kingsford-smith-drive.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Shiftchange",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Kingsford_Smith_Drive,_Hamilton.jpg",
+  "article": "https://en.wikipedia.org/wiki/Kingsford_Smith_Drive%2C_Brisbane"
+ },
+ "gregory-terrace": {
+  "src": "images/places/gregory-terrace.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "John Robert McPherson",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Gregory_Tce_and_Brookes_St_Bowen_Hills_Brisbane_P1090486.jpg",
+  "article": "https://en.wikipedia.org/wiki/Gregory_Terrace"
+ },
+ "balmoral-cemetery": {
+  "src": "images/places/balmoral-cemetery.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Rocketrod1960",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Grave_of_Captain_John_Mackay.JPG",
+  "article": "https://en.wikipedia.org/wiki/Balmoral_Cemetery%2C_Brisbane"
+ },
+ "smallest-house-windsor": {
+  "src": "images/places/smallest-house-windsor.webp",
+  "w": 1000,
+  "h": 1328,
+  "author": "Sencientista",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Brisbane%27s_smallest_house.jpg",
+  "article": "https://en.wikipedia.org/wiki/Brisbane%27s_%27smallest_house%27%2C_Windsor"
+ },
+ "fiume-rooftop": {
+  "src": "images/places/fiume-rooftop.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Kgbo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Fantauzzo,_Art_Series_Hotel,_seen_from_the_Story_Bridge,_Brisbane_02.jpg",
+  "article": "https://en.wikipedia.org/wiki/Fiume_Rooftop_Bar"
+ },
+ "story-bridge-hotel": {
+  "src": "images/places/story-bridge-hotel.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Kgbo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Story_Bridge_Hotel_seen_from_Bridge_southern_approach_02.jpg",
+  "article": "https://en.wikipedia.org/wiki/Story_Bridge_Hotel"
+ },
+ "mount-crosby-weir-bridge": {
+  "src": "images/places/mount-crosby-weir-bridge.webp",
+  "w": 1000,
+  "h": 269,
+  "author": "Cybergothiche",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Mt_Crsby_Weir.jpg",
+  "article": "https://en.wikipedia.org/wiki/Mount_Crosby_Weir"
+ },
+ "david-trumpy-bridge": {
+  "src": "images/places/david-trumpy-bridge.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Kgbo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:David_Trumpy_Bridge_over_Bremer_River,_Ipswich,_Queensland.jpg",
+  "article": "https://en.wikipedia.org/wiki/David_Trumpy_Bridge"
+ },
+ "burnett-lane": {
+  "src": "images/places/burnett-lane.webp",
+  "w": 1000,
+  "h": 1334,
+  "author": "Kgbo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:View_of_Burnett_Lane,_Brisbane_01.jpg",
+  "article": "https://en.wikipedia.org/wiki/Early_Streets_of_Brisbane"
+ },
+ "fish-lane": {
+  "src": "images/places/fish-lane.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Grey_Street_end_of_Fish_Lane,_South_Brisbane,_Queensland_23.jpg",
+  "article": "https://en.wikipedia.org/wiki/Fish_Lane"
+ },
+ "oxford-street-bulimba": {
+  "src": "images/places/oxford-street-bulimba.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "John Robert McPherson",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Passenger_loading_zone_Bulimba_Ferry_Terminal_Oxford_Street_Bulimba_P1120553.jpg",
+  "article": "https://en.wikipedia.org/wiki/Oxford_Street%2C_Bulimba"
+ },
+ "stones-corner-logan-road": {
+  "src": "images/places/stones-corner-logan-road.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Kgbo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Logan_Road,_Stones_Corner,_Queensland.jpeg",
+  "article": "https://en.wikipedia.org/wiki/Stones_Corner%2C_Queensland"
+ },
+ "petrie-terrace-street": {
+  "src": "images/places/petrie-terrace-street.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "John Robert McPherson",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Clouds,_Petrie_Tce_Brisbane_DSCF3680.jpg",
+  "article": "https://en.wikipedia.org/wiki/Petrie_Terrace%2C_Queensland"
+ },
+ "white-rock-spring-mountain": {
+  "src": "images/places/white-rock-spring-mountain.webp",
+  "w": 1000,
+  "h": 1334,
+  "author": "NemoThorx",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Nugum_-_White_Rock_QLD.jpg",
+  "article": "https://en.wikipedia.org/wiki/White_Rock_Conservation_Park"
+ },
+ "flinders-goolman-conservation-estate": {
+  "src": "images/places/flinders-goolman-conservation-estate.webp",
+  "w": 1000,
+  "h": 512,
+  "author": "Factrules",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2011-05-09_Flinders_Peak_Sunset.jpg",
+  "article": "https://en.wikipedia.org/wiki/Flinders_Peak_Group"
+ },
+ "shingle-inn-city-hall": {
+  "src": "images/places/shingle-inn-city-hall.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Kerry Raymond",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Booths,_Shingle_Inn,_Brisbane_City_Hall,_2015.JPG",
+  "article": "https://en.wikipedia.org/wiki/Shingle_Inn"
+ },
+ "gardens-club-curators-cottage": {
+  "src": "images/places/gardens-club-curators-cottage.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Curator%27s_house_in_the_City_Botanic_Gardens,_Brisbane,_Queensland,_2020,_02.jpg",
+  "article": "https://en.wikipedia.org/wiki/City_Botanic_Gardens"
+ },
+ "the-brightside": {
+  "src": "images/places/the-brightside.webp",
+  "w": 1000,
+  "h": 785,
+  "author": "Ratboi21",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Mangroves_Performing_at_The_Brightside_on_1_April_2022.jpg",
+  "article": "https://en.wikipedia.org/wiki/The_Brightside"
+ },
+ "black-bear-lodge": {
+  "src": "images/places/black-bear-lodge.webp",
+  "w": 1000,
+  "h": 1334,
+  "author": "John Robert McPherson",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Brunswick_St_Mall_Black_Bear_Lodge_tenancy_Brunswick_St_Fortitude_Valley_P1350579.jpg",
+  "article": "https://en.wikipedia.org/wiki/Black_Bear_Lodge"
+ },
+ "palace-james-street": {
+  "src": "images/places/palace-james-street.webp",
+  "w": 1000,
+  "h": 1334,
+  "author": "Kgbo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Palace_Cinema,_James_Street,_Brisbane.jpg",
+  "article": "https://en.wikipedia.org/wiki/Palace_James_St"
+ },
+ "regal-twin-graceville": {
+  "src": "images/places/regal-twin-graceville.webp",
+  "w": 1000,
+  "h": 741,
+  "author": "Kgbo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Regal_Twin_Boutique_Arthouse_Cinema_Graceville,_Queensland.jpg",
+  "article": "https://en.wikipedia.org/wiki/Regal_Twin_Cinema"
+ },
+ "netherworld": {
+  "src": "images/places/netherworld.webp",
+  "w": 1000,
+  "h": 707,
+  "author": "Kgbo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Netherworld,_Brunswick_Street,_Fortitude_Valley,_Brisbane,_Queensland.jpg",
+  "article": "https://en.wikipedia.org/wiki/Netherworld"
+ },
+ "the-terrace-emporium": {
+  "src": "images/places/the-terrace-emporium.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Kgbo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Terrace_at_The_Terrace,_Emporium_Hotel_South_Bank.jpg",
+  "article": "https://en.wikipedia.org/wiki/The_Terrace%2C_Emporium_Hotel_South_Bank"
+ },
+ "maya-rooftop": {
+  "src": "images/places/maya-rooftop.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Kgbo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:MAYA_Mexican_rooftop_restaurant,_Fortitude_Valley,_2020,_03.jpg",
+  "article": "https://en.wikipedia.org/wiki/MAYA_Mexican"
+ },
+ "the-gresham-bar": {
+  "src": "images/places/the-gresham-bar.webp",
+  "w": 1000,
+  "h": 1334,
+  "author": "Kgbo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Gresham_Bar,_Queen_St,_Brisbane,_04.jpg",
+  "article": "https://en.wikipedia.org/wiki/The_Gresham"
+ },
+ "pineapple-hotel": {
+  "src": "images/places/pineapple-hotel.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Shiftchange",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Pineapple_Hotel_Kangaroo_Point.jpg",
+  "article": "https://en.wikipedia.org/wiki/Pineapple_Hotel"
+ },
+ "brisbane-powerhouse": {
+  "src": "images/places/brisbane-powerhouse.webp",
+  "w": 1000,
+  "h": 666,
+  "author": "Byron Wu",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Brisbane_Powerhouse_on_a_Sunday_07.JPG",
+  "article": "https://en.wikipedia.org/wiki/Brisbane_Powerhouse"
+ },
+ "queensland-theatre": {
+  "src": "images/places/queensland-theatre.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Kgbo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Queensland_Theatre_Company,_Montague_Rd,_South_Brisbane_QLD.JPG",
+  "article": "https://en.wikipedia.org/wiki/Queensland_Theatre"
+ },
+ "brisbane-jazz-club": {
+  "src": "images/places/brisbane-jazz-club.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Kgbo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Brisbane_Jazz_Club_seen_from_Kangaroo_Point,_Brisbane.jpg",
+  "article": "https://en.wikipedia.org/wiki/Brisbane_Jazz_Club"
+ },
+ "queensland-maritime-museum": {
+  "src": "images/places/queensland-maritime-museum.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Stern_view_of_the_former_HMAS_Diamantina_at_the_Queensland_Maritime_Museum_in_June_2018.jpg",
+  "article": "https://en.wikipedia.org/wiki/Queensland_Maritime_Museum"
+ },
+ "brisbane-tramway-museum": {
+  "src": "images/places/brisbane-tramway-museum.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Fork99",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Brisbane_Tramway_Museum_554_17-04-2022.jpg",
+  "article": "https://en.wikipedia.org/wiki/Brisbane_Tramway_Museum"
+ },
+ "riverside-green": {
+  "src": "images/places/riverside-green.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "John Robert McPherson",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Riverside_Green_Southbank_Parklands_South_Brisbane_P1330870.jpg",
+  "article": "https://en.wikipedia.org/wiki/Riverside_Green"
+ },
+ "captain-burke-park": {
+  "src": "images/places/captain-burke-park.webp",
+  "w": 1000,
+  "h": 691,
+  "author": "Lenny K Photography from Sydney, Australia",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Captain_Burke_Park_Brisbane_(22139000941).jpg",
+  "article": "https://en.wikipedia.org/wiki/Captain_Burke_Park"
+ },
+ "toohey-forest": {
+  "src": "images/places/toohey-forest.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Brizpom",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Toohey_Forest_Park,_Nathan,_Brisbane,_Queensland.JPG",
+  "article": "https://en.wikipedia.org/wiki/Toohey_Forest_Park"
+ },
+ "oxley-creek-common": {
+  "src": "images/places/oxley-creek-common.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Kgbo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Secret_Forest_at_Oxley_Creek_Common,_Brisbane_01.jpg",
+  "article": "https://en.wikipedia.org/wiki/Oxley_Creek_Common"
+ },
+ "rocks-riverside-park": {
+  "src": "images/places/rocks-riverside-park.webp",
+  "w": 1000,
+  "h": 666,
+  "author": "Tatters ✾",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:View_across_Rocks_Riverside_Park_to_the_Brisbane_River_and_beyond_to_the_Brisbane_CBD_on_the_horizon,_Seventeen_Mile_Rocks,_2019.jpg",
+  "article": "https://en.wikipedia.org/wiki/Rocks_Riverside_Park"
+ },
+ "petrie-tableau": {
+  "src": "images/places/petrie-tableau.webp",
+  "w": 1000,
+  "h": 1334,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Petrie_Tableau_sculpture_at_King_George_Square,_Brisbane,_2020.jpg",
+  "article": "https://en.wikipedia.org/wiki/List_of_public_art_in_Brisbane"
+ },
+ "the-banker-sculpture": {
+  "src": "images/places/the-banker-sculpture.webp",
+  "w": 1000,
+  "h": 1334,
+  "author": "Kgbo",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Banker_(sculpture)_01.jpg",
+  "article": "https://en.wikipedia.org/wiki/List_of_public_art_in_Brisbane"
+ },
+ "walter-hill-fountain": {
+  "src": "images/places/walter-hill-fountain.webp",
+  "w": 1000,
+  "h": 609,
+  "author": "Craig Franklin",
+  "license": "CC BY-SA 3.0 au",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/au/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Walter_Hill_Fountain_08.jpg",
+  "article": "https://en.wikipedia.org/wiki/List_of_public_art_in_Brisbane"
+ },
+ "morning-star-ii": {
+  "src": "images/places/morning-star-ii.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Morning_Star_sculpture,_2019,_02.jpg",
+  "article": "https://en.wikipedia.org/wiki/List_of_public_art_in_Brisbane"
+ },
+ "gestation-queen-street-mall": {
+  "src": "images/places/gestation-queen-street-mall.webp",
+  "w": 1000,
+  "h": 869,
+  "author": "Kgbo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Gestation_(sculpture)_at_Queen_Street_Mall,_Brisbane.jpg",
+  "article": "https://en.wikipedia.org/wiki/List_of_public_art_in_Brisbane"
+ },
+ "city-roos": {
+  "src": "images/places/city-roos.webp",
+  "w": 1000,
+  "h": 710,
+  "author": "Kgbo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Christopher_Trotter_City_Roos,_Brisbane_in_January_2020,_02.jpg",
+  "article": "https://en.wikipedia.org/wiki/List_of_public_art_in_Brisbane"
+ },
+ "pride-sculpture": {
+  "src": "images/places/pride-sculpture.webp",
+  "w": 1000,
+  "h": 1334,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Pride_1999_sculpture_by_Grant_Lehmann,_Brisbane.jpg",
+  "article": "https://en.wikipedia.org/wiki/List_of_public_art_in_Brisbane"
+ },
+ "echoes-from-the-north": {
+  "src": "images/places/echoes-from-the-north.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Echoes_from_the_North_05.2013_089.jpg",
+  "article": "https://en.wikipedia.org/wiki/List_of_public_art_in_Brisbane"
+ },
+ "the-guardian-ann-street": {
+  "src": "images/places/the-guardian-ann-street.webp",
+  "w": 1000,
+  "h": 1334,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Guardian_sculpture_by_Cezary_Stulgis,_Brisbane,_2025,_02.jpg",
+  "article": "https://en.wikipedia.org/wiki/List_of_public_art_in_Brisbane"
+ },
+ "poinsettia-riverfire": {
+  "src": "images/places/poinsettia-riverfire.webp",
+  "w": 1000,
+  "h": 1334,
+  "author": "Kgbo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Poinsettia_Riverfire_(sculpture)_at_Emma_Miller_Place,_Brisbane.jpg",
+  "article": "https://en.wikipedia.org/wiki/List_of_public_art_in_Brisbane"
+ },
+ "clem-jones-statue": {
+  "src": "images/places/clem-jones-statue.webp",
+  "w": 1000,
+  "h": 1334,
+  "author": "Aliceinthealice",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Dr_Clem_Jones_statue_in_Brisbane_01.jpg",
+  "article": "https://en.wikipedia.org/wiki/Clem_Jones_statue"
+ },
+ "venus-rising-kangaroo-point": {
+  "src": "images/places/venus-rising-kangaroo-point.webp",
+  "w": 1000,
+  "h": 1334,
+  "author": "Kgbo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Venus_Rising,_sculpture_in_Kangaroo_Point,_Bribane,_Queensland_1.jpg",
+  "article": "https://en.wikipedia.org/wiki/List_of_public_art_in_Brisbane"
+ },
+ "being-swallowed-by-the-milky-way": {
+  "src": "images/places/being-swallowed-by-the-milky-way.webp",
+  "w": 960,
+  "h": 1766,
+  "author": "Mark Whybird",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Sculpture_%E2%80%9CBeing_Swallowed_by_the_Milky_Way%E2%80%9D_by_Lindy_Lee.jpg",
+  "article": "https://en.wikipedia.org/wiki/Being_Swallowed_by_the_Milky_Way"
+ },
+ "eyes-are-singing-out": {
+  "src": "images/places/eyes-are-singing-out.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Kgbo",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Eyes_Are_Singing_Out_3.jpg",
+  "article": "https://en.wikipedia.org/wiki/List_of_public_art_in_Brisbane"
+ },
+ "the-world-turns-goma": {
+  "src": "images/places/the-world-turns-goma.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:The_World_Turns_(sculpture),_Brisbane,_2026,_03.jpg",
+  "article": "https://en.wikipedia.org/wiki/List_of_public_art_in_Brisbane"
+ },
+ "leviathan-play": {
+  "src": "images/places/leviathan-play.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Kgbo",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Leviathan_Play_04.jpg",
+  "article": "https://en.wikipedia.org/wiki/List_of_public_art_in_Brisbane"
+ },
+ "brisbane-sign-south-bank": {
+  "src": "images/places/brisbane-sign-south-bank.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Kgbo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Brisbane_Sign_at_South_Bank_Parklands_06.jpg",
+  "article": "https://en.wikipedia.org/wiki/BRISBANE_sign"
+ },
+ "lady-diamantina-bowen-statue": {
+  "src": "images/places/lady-diamantina-bowen-statue.webp",
+  "w": 1000,
+  "h": 1334,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lady_Diamantina_Bowen_statue,_Brisbane_02.jpg",
+  "article": "https://en.wikipedia.org/wiki/Diamantina_Bowen"
+ },
+ "riverlink-ipswich": {
+  "src": "images/places/riverlink-ipswich.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Kgbo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Riverlink_Shopping_Centre,_North_Ipswich,_Queensland_02.jpg",
+  "article": "https://en.wikipedia.org/wiki/Riverlink_Shopping_Centre"
+ },
+ "dfo-brisbane": {
+  "src": "images/places/dfo-brisbane.webp",
+  "w": 1000,
+  "h": 749,
+  "author": "Kgbo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:DFO_Brisbane_at_Brisbane_Airport,_Queensland.jpg",
+  "article": "https://en.wikipedia.org/wiki/DFO_Brisbane"
+ },
+ "queensplaza": {
+  "src": "images/places/queensplaza.webp",
+  "w": 1000,
+  "h": 1162,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Christmas_tree_at_QueensPlaza,_Brisbane,_2025.jpg",
+  "article": "https://en.wikipedia.org/wiki/QueensPlaza"
+ },
+ "saturday-fresh-market-rocklea": {
+  "src": "images/places/saturday-fresh-market-rocklea.webp",
+  "w": 1000,
+  "h": 734,
+  "author": "Kgbo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Saturday_Fresh_Market_at_Rocklea,_Queensland,_2024,_04.jpg",
+  "article": "https://en.wikipedia.org/wiki/Saturday_Fresh_Market_%28Rocklea_Markets%29"
+ },
+ "eat-street-northshore": {
+  "src": "images/places/eat-street-northshore.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Misaochan2",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Eat_street_northshore.jpg",
+  "article": "https://en.wikipedia.org/wiki/Eat_Street_Northshore"
+ },
+ "collective-markets-south-bank": {
+  "src": "images/places/collective-markets-south-bank.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Kgbo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Collective_Market_South_Bank,_Brisbane.jpg",
+  "article": "https://en.wikipedia.org/wiki/Collective_Markets_South_Bank"
+ },
+ "anna-meares-velodrome": {
+  "src": "images/places/anna-meares-velodrome.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Kgbo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Anna_Meares_Velodrome,_Brisbane,_Queensland_04.jpg",
+  "article": "https://en.wikipedia.org/wiki/Sleeman_Sports_Complex"
+ },
+ "valley-pool": {
+  "src": "images/places/valley-pool.webp",
+  "w": 1000,
+  "h": 634,
+  "author": "Kgbo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Valley_Pool,_Brisbane_Municipal_Baths_01.jpg",
+  "article": "https://en.wikipedia.org/wiki/Valley_Pool"
+ },
+ "st-lucia-golf-links": {
+  "src": "images/places/st-lucia-golf-links.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:St_Lucia_Golf_Links,_St_Lucia,_Queensland_07.jpg",
+  "article": "https://en.wikipedia.org/wiki/St_Lucia_Golf_Links"
+ },
+ "bicentennial-bikeway": {
+  "src": "images/places/bicentennial-bikeway.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "John Robert McPherson",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bicentennial_Bikeway_viewing_area_Bicentennial_Bikeway_Brisbane_P1350012.jpg",
+  "article": "https://en.wikipedia.org/wiki/Bicentennial_Bikeway"
+ },
+ "indooroopilly-golf-club": {
+  "src": "images/places/indooroopilly-golf-club.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Kgbo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Indooroopilly_Golf_Club,_Indooroopilly,_Queensland,_01.jpg",
+  "article": "https://en.wikipedia.org/wiki/Indooroopilly_Golf_Club"
+ },
+ "paddington-skate-park": {
+  "src": "images/places/paddington-skate-park.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "John Robert McPherson",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Paddington_Skate_Park_Caxton_St_Petrie_Terrace_P1430041.jpg",
+  "article": "https://en.wikipedia.org/wiki/Neal_Macrossan_Playground"
+ },
+ "lake-kurwongbah": {
+  "src": "images/places/lake-kurwongbah.webp",
+  "w": 500,
+  "h": 375,
+  "author": "CrazyBirdLady63",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lake_Kurwongbah_Sunset.jpg",
+  "article": "https://en.wikipedia.org/wiki/Sideling_Creek_Dam"
+ },
+ "woorim-beach": {
+  "src": "images/places/woorim-beach.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Kgbo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Woorim_Beach,_Bribie_Island,_Queensland_01.JPG",
+  "article": "https://en.wikipedia.org/wiki/Woorim%2C_Queensland"
+ },
+ "bongaree-jetty": {
+  "src": "images/places/bongaree-jetty.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "bertknot",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bongaree_Jetty_looking_north,_2006.jpg",
+  "article": "https://en.wikipedia.org/wiki/Bongaree%2C_Queensland"
+ },
+ "main-beach-minjerribah": {
+  "src": "images/places/main-beach-minjerribah.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Stephan Ridgway from Brisbane, Australia",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Main_Beach_from_Mooloomba_(Point_Lookout)_(50709012262).jpg",
+  "article": "https://en.wikipedia.org/wiki/North_Stradbroke_Island"
+ },
+ "amity-point": {
+  "src": "images/places/amity-point.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Pacificwizard",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Amity_Point_Jetty_at_Sunset._North_Stradbroke_Island,_Queensland,_Australia.jpg",
+  "article": "https://en.wikipedia.org/wiki/Amity%2C_Queensland"
+ },
+ "north-gorge-walk": {
+  "src": "images/places/north-gorge-walk.webp",
+  "w": 1000,
+  "h": 663,
+  "author": "Rodandersen",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:North_Gorge_North_Stradbroke_Island.JPG",
+  "article": "https://en.wikipedia.org/wiki/Point_Lookout%2C_Queensland"
+ },
+ "blue-lake-kaboora": {
+  "src": "images/places/blue-lake-kaboora.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "John tibby",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Blue_Lake_(Kaboora),_North_Stradbroke_Island_(Minjerribah),_south-east_Queensland.jpg",
+  "article": "https://en.wikipedia.org/wiki/Blue_Lake_%28Queensland%29"
+ },
+ "southern-moreton-bay-islands": {
+  "src": "images/places/southern-moreton-bay-islands.webp",
+  "w": 500,
+  "h": 281,
+  "author": "NASA",
+  "license": "Public domain",
+  "license_url": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Bay_Islands.jpg",
+  "article": "https://en.wikipedia.org/wiki/Southern_Moreton_Bay_Islands_%28Redland_City%29"
+ },
+ "cape-moreton-lighthouse": {
+  "src": "images/places/cape-moreton-lighthouse.webp",
+  "w": 1000,
+  "h": 1210,
+  "author": "Cape_Moreton_lighthouse.jpg : Andrew Napier derivative work: Muhandes ( talk )",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Cape_Moreton_lighthouse_cropped.jpg",
+  "article": "https://en.wikipedia.org/wiki/Cape_Moreton_Light"
+ },
+ "the-desert-moreton-island": {
+  "src": "images/places/the-desert-moreton-island.webp",
+  "w": 1000,
+  "h": 562,
+  "author": "The hungry pandabear",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:The_desert_on_Moreton_Island.jpg",
+  "article": "https://en.wikipedia.org/wiki/The_Desert%2C_Mulgumpin_%28Moreton_Island%29"
+ },
+ "bulwer": {
+  "src": "images/places/bulwer.webp",
+  "w": 1000,
+  "h": 664,
+  "author": "Flickr user: Xplore Dive",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bulwer_wrecks,_2011.jpg",
+  "article": "https://en.wikipedia.org/wiki/Bulwer%2C_Queensland"
+ },
+ "deception-bay-sea-baths": {
+  "src": "images/places/deception-bay-sea-baths.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Shiftchange",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Deception_Bay_Sea_Baths_2_at_Deception_Bay,_Queensland.jpg",
+  "article": "https://en.wikipedia.org/wiki/Deception_Bay_Sea_Baths"
+ },
+ "bribie-island-seaside-museum": {
+  "src": "images/places/bribie-island-seaside-museum.webp",
+  "w": 960,
+  "h": 720,
+  "author": "Robertwhyteus",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Flinders_bongaree_Bribie.jpg",
+  "article": "https://en.wikipedia.org/wiki/Bribie_Island_Seaside_Museum"
+ },
+ "old-petrie-town": {
+  "src": "images/places/old-petrie-town.webp",
+  "w": 500,
+  "h": 752,
+  "author": "Heritage branch staff",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:North_Pine_Presbyterian_Church_(1992).jpg",
+  "article": "https://en.wikipedia.org/wiki/North_Pine_Presbyterian_Church"
+ },
+ "mayes-cottage": {
+  "src": "images/places/mayes-cottage.webp",
+  "w": 1000,
+  "h": 562,
+  "author": "Ash.david",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Mayes_Cottage,_2017.jpg",
+  "article": "https://en.wikipedia.org/wiki/Mayes_Cottage"
+ },
+ "beenleigh-historical-village": {
+  "src": "images/places/beenleigh-historical-village.webp",
+  "w": 1000,
+  "h": 1334,
+  "author": "Shiftchange",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:St_George%27s_Anglican_Church,_Beenleigh.jpg",
+  "article": "https://en.wikipedia.org/wiki/Beenleigh_Historical_Village"
+ },
+ "cooneana-heritage-centre": {
+  "src": "images/places/cooneana-heritage-centre.webp",
+  "w": 1000,
+  "h": 562,
+  "author": "Neegzistuoja",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Cooneana_Heritage_Centre_2023.jpg",
+  "article": "https://en.wikipedia.org/wiki/Cooneana_Heritage_Centre"
+ },
+ "rd-milns-antiquities-museum": {
+  "src": "images/places/rd-milns-antiquities-museum.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "SpringbokSam",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:RD_Milns_Antiquities_Museum_Main_Entrance.jpg",
+  "article": "https://en.wikipedia.org/wiki/RD_Milns_Antiquities_Museum"
+ },
+ "marks-hirschfeld-museum": {
+  "src": "images/places/marks-hirschfeld-museum.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Kgbo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Mayne_Medical_School,_Herston_Campus,_Brisbane,_2021.jpg",
+  "article": "https://en.wikipedia.org/wiki/Marks-Hirschfeld_Museum_of_Medical_History"
+ },
+ "museum-of-lands-mapping-surveying": {
+  "src": "images/places/museum-of-lands-mapping-surveying.webp",
+  "w": 321,
+  "h": 450,
+  "author": "Unknown author Unknown author",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Compass_theodolite.jpg",
+  "article": "https://en.wikipedia.org/wiki/Museum_of_Lands%2C_Mapping_and_Surveying"
+ },
+ "ormiston-house": {
+  "src": "images/places/ormiston-house.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Shiftchange",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Ormiston_House.jpg",
+  "article": "https://en.wikipedia.org/wiki/Ormiston_House_Estate"
+ },
+ "redland-art-gallery": {
+  "src": "images/places/redland-art-gallery.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Kgbo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Redland_Art_Gallery,_Cleveland,_Queensland.jpg",
+  "article": "https://en.wikipedia.org/wiki/Redland_Art_Gallery"
+ },
+ "thomas-dixon-centre": {
+  "src": "images/places/thomas-dixon-centre.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Shiftchange",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Thomas_Dixon_Centre_Montague_Road.jpg",
+  "article": "https://en.wikipedia.org/wiki/Thomas_Dixon_Centre"
+ },
+ "queensland-conservatorium": {
+  "src": "images/places/queensland-conservatorium.webp",
+  "w": 1000,
+  "h": 694,
+  "author": "Kgbo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Queensland_Conservatorium,_Griffith_University_at_South_Bank_Parklands,_Brisbane_01.jpg",
+  "article": "https://en.wikipedia.org/wiki/Queensland_Conservatorium_Griffith_University"
+ },
+ "ipswich-civic-centre": {
+  "src": "images/places/ipswich-civic-centre.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Kgbo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Ipswich_Civic_Centre,_Queensland.jpg",
+  "article": "https://en.wikipedia.org/wiki/Ipswich_Civic_Centre"
+ },
+ "old-museum-building": {
+  "src": "images/places/old-museum-building.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Old_Museum_Building,_Brisbane_in_2019.jpg",
+  "article": "https://en.wikipedia.org/wiki/Old_Museum_Building%2C_Brisbane"
+ },
+ "brisbane-square-library": {
+  "src": "images/places/brisbane-square-library.webp",
+  "w": 960,
+  "h": 1280,
+  "author": "Iorek85",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Brisbane_Square_July_06.jpg",
+  "article": "https://en.wikipedia.org/wiki/Brisbane_Square"
+ },
+ "newstead-park": {
+  "src": "images/places/newstead-park.webp",
+  "w": 1000,
+  "h": 655,
+  "author": "Sheba_Also 43,000 photos",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Newstead_House_Brisbane-1_(22337365891).jpg",
+  "article": "https://en.wikipedia.org/wiki/Newstead_House%2C_Brisbane"
+ },
+ "mowbray-park": {
+  "src": "images/places/mowbray-park.webp",
+  "w": 1000,
+  "h": 1334,
+  "author": "Shiftchange",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Mowbray_Park_War_Memorial.jpg",
+  "article": "https://en.wikipedia.org/wiki/Mowbray_Park_and_East_Brisbane_War_Memorial"
+ },
+ "kalinga-park": {
+  "src": "images/places/kalinga-park.webp",
+  "w": 500,
+  "h": 331,
+  "author": "Paulrho at English Wikipedia",
+  "license": "CC BY 2.5",
+  "license_url": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:Kalinga_Park_1.jpg",
+  "article": "https://en.wikipedia.org/wiki/Kalinga_Park"
+ },
+ "simpson-falls": {
+  "src": "images/places/simpson-falls.webp",
+  "w": 500,
+  "h": 637,
+  "author": "Robert Whyte",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Simpson_Falls,_Mount_Coot-tha_Forest.jpg",
+  "article": "https://en.wikipedia.org/wiki/Simpson_Falls"
+ },
+ "dowse-lagoon": {
+  "src": "images/places/dowse-lagoon.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "zpunout",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Binoculars_%5E_view_of_Dowse_Lagoon_-_panoramio.jpg",
+  "article": "https://en.wikipedia.org/wiki/Dowse_Lagoon"
+ },
+ "gold-creek-reservoir": {
+  "src": "images/places/gold-creek-reservoir.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Ezykron",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:GoldCreekDam.JPG",
+  "article": "https://en.wikipedia.org/wiki/Gold_Creek_Dam"
+ },
+ "bartleys-hill-lookout": {
+  "src": "images/places/bartleys-hill-lookout.webp",
+  "w": 1000,
+  "h": 664,
+  "author": "John Robert McPherson",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Brisbane_from_Bartley%27s_Hill_Hamilton_IMGP4633.jpg",
+  "article": "https://en.wikipedia.org/wiki/Nehemiah_Bartley"
+ },
+ "jollys-lookout": {
+  "src": "images/places/jollys-lookout.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Kgbo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Jolly%27s_Lookout,_D%27Aguilar_National_Park,_Queensland,_2022,_03.jpg",
+  "article": "https://en.wikipedia.org/wiki/Jollys_Lookout%2C_Queensland"
+ },
+ "the-gantry-mount-mee": {
+  "src": "images/places/the-gantry-mount-mee.webp",
+  "w": 330,
+  "h": 153,
+  "author": "Centophobia",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Mt_mee_lookout_panorama.jpg",
+  "article": "https://en.wikipedia.org/wiki/Mount_Mee%2C_Queensland"
+ },
+ "osprey-house": {
+  "src": "images/places/osprey-house.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Shiftchange",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Osprey_House_boardwalk_Griffin,_Queensland.jpg",
+  "article": "https://en.wikipedia.org/wiki/Griffin%2C_Queensland"
+ },
+ "buckleys-hole-conservation-park": {
+  "src": "images/places/buckleys-hole-conservation-park.webp",
+  "w": 500,
+  "h": 375,
+  "author": "Anonymous",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Buckleys_Hole_Conservation_Park,_Bribie_Island,_2022.jpg",
+  "article": "https://en.wikipedia.org/wiki/Bongaree%2C_Queensland"
+ },
+ "berrinba-wetlands": {
+  "src": "images/places/berrinba-wetlands.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Shiftchange",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Berrinba_Wetlands_picnic_area.jpg",
+  "article": "https://en.wikipedia.org/wiki/Berrinba%2C_Queensland"
+ },
+ "eagleby-wetlands": {
+  "src": "images/places/eagleby-wetlands.webp",
+  "w": 1000,
+  "h": 562,
+  "author": "Vincat1",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2021-04-12_EagelbyWetlands_(3_of_4).jpg",
+  "article": "https://en.wikipedia.org/wiki/Eagleby%2C_Queensland"
+ },
+ "kangaroo-point-cliffs-climbing": {
+  "src": "images/places/kangaroo-point-cliffs-climbing.webp",
+  "w": 960,
+  "h": 720,
+  "author": "Cassandra Black",
+  "license": "Public domain",
+  "license_url": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Kangaroo_Point_Cliffs.jpg",
+  "article": "https://en.wikipedia.org/wiki/Kangaroo_Point_Cliffs"
+ },
+ "mount-coot-tha-road-cycling": {
+  "src": "images/places/mount-coot-tha-road-cycling.webp",
+  "w": 1000,
+  "h": 666,
+  "author": "Lyle Radford http://www.lyleradford.com.au",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Mt_Coot-tha_Forest_(6971550344).jpg",
+  "article": "https://en.wikipedia.org/wiki/Mount_Coot-tha_Forest"
+ },
+ "lores-bonney-riverwalk": {
+  "src": "images/places/lores-bonney-riverwalk.webp",
+  "w": 1000,
+  "h": 759,
+  "author": "Kgbo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lores_Bonney_Riverwalk,_Hamilton,_Queensland,_2019,_03.jpg",
+  "article": "https://en.wikipedia.org/wiki/Maude_Bonney"
+ },
+ "queensland-state-hockey-centre": {
+  "src": "images/places/queensland-state-hockey-centre.webp",
+  "w": 1000,
+  "h": 666,
+  "author": "Commander Keane",
+  "license": "Public domain",
+  "license_url": "",
+  "source": "https://commons.wikimedia.org/wiki/File:State_Hockey_Centre_gen_view_1a.jpg",
+  "article": "https://en.wikipedia.org/wiki/Queensland_State_Hockey_Centre"
+ },
+ "iceworld-boondall": {
+  "src": "images/places/iceworld-boondall.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "ウィ貴公子",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:202406221323_IMG_2739.jpg",
+  "article": "https://en.wikipedia.org/wiki/Ice_World_Boondall"
+ },
+ "new-farm-parkrun": {
+  "src": "images/places/new-farm-parkrun.webp",
+  "w": 500,
+  "h": 667,
+  "author": "Anonymous",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:An_oasis_in_the_city,_New_Farm_Park,_looking_towards_the_Brisbane_CBD,_2021.jpg",
+  "article": "https://en.wikipedia.org/wiki/New_Farm_Park"
+ },
+ "the-wickham": {
+  "src": "images/places/the-wickham.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "John Robert McPherson",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Wickham_Hotel_Wickham_St_Fortitude_Valley_P1070354.jpg",
+  "article": "https://en.wikipedia.org/wiki/Wickham_Hotel"
+ },
+ "felons-brewing-co": {
+  "src": "images/places/felons-brewing-co.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Kgbo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Felons_Brewing_Co.,_Howard_Smith_Wharves,_Brisbane.jpg",
+  "article": "https://en.wikipedia.org/wiki/Felons_Brewing_Co_and_Felons_Barrel_Hall"
+ },
+ "revel-brewing-rivermakers": {
+  "src": "images/places/revel-brewing-rivermakers.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Shiftchange",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Commonwealth_Acetate_of_Lime_Factory.jpg",
+  "article": "https://en.wikipedia.org/wiki/Commonwealth_Acetate_of_Lime_Factory"
+ },
+ "brisbane-convention-exhibition-centre": {
+  "src": "images/places/brisbane-convention-exhibition-centre.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Vanbasten 23",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Brisbane_Convention_%26_Exhibition_Centre_(1).jpg",
+  "article": "https://en.wikipedia.org/wiki/Brisbane_Convention_%26_Exhibition_Centre"
+ },
+ "sandstone-point-hotel": {
+  "src": "images/places/sandstone-point-hotel.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Kgbo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Sandstone_Point_Hotel,_Queensland,_2020,_01.jpg",
+  "article": "https://en.wikipedia.org/wiki/Sandstone_Point_Hotel"
+ },
+ "xxxx-brewery-milton": {
+  "src": "images/places/xxxx-brewery-milton.webp",
+  "w": 960,
+  "h": 640,
+  "author": "Kelly Hunter",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Castlemaine_Perkins_Brewery.jpg",
+  "article": "https://en.wikipedia.org/wiki/Castlemaine_Perkins"
+ },
+ "uq-great-court": {
+  "src": "images/places/uq-great-court.webp",
+  "w": 1000,
+  "h": 745,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Steele_Building_surrounding_the_Great_Court,_University_of_Queensland_01.jpg",
+  "article": "https://en.wikipedia.org/wiki/Great_Court%2C_University_of_Queensland"
+ },
+ "central-station-brisbane": {
+  "src": "images/places/central-station-brisbane.webp",
+  "w": 1000,
+  "h": 1016,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Central_railway_station,_Brisbane,_Queensland.jpg",
+  "article": "https://en.wikipedia.org/wiki/Central_railway_station%2C_Brisbane"
+ },
+ "south-brisbane-station": {
+  "src": "images/places/south-brisbane-station.webp",
+  "w": 1000,
+  "h": 562,
+  "author": "Bahnfrend",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:South_Brisbane_railway_station,_2017_(02).jpg",
+  "article": "https://en.wikipedia.org/wiki/South_Brisbane_railway_station"
+ },
+ "south-brisbane-town-hall": {
+  "src": "images/places/south-brisbane-town-hall.webp",
+  "w": 1000,
+  "h": 1334,
+  "author": "Ash.david",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:South_Brisbane_Municipal_Chambers.jpg",
+  "article": "https://en.wikipedia.org/wiki/South_Brisbane_Town_Hall"
+ },
+ "old-ipswich-courthouse": {
+  "src": "images/places/old-ipswich-courthouse.webp",
+  "w": 960,
+  "h": 575,
+  "author": "Soozle",
+  "license": "Public domain",
+  "license_url": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Ipswich_Courthouse_2009.JPG",
+  "article": "https://en.wikipedia.org/wiki/Old_Ipswich_Courthouse"
+ },
+ "peoples-palace": {
+  "src": "images/places/peoples-palace.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:People%27s_Palace,_Brisbane,_2025.jpg",
+  "article": "https://en.wikipedia.org/wiki/People%27s_Palace%2C_Brisbane"
+ },
+ "mcwhirters": {
+  "src": "images/places/mcwhirters.webp",
+  "w": 1000,
+  "h": 921,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:McWhirters_shopping_centre,_Fortiude_Valley,_Queensland,_2020,_02.jpg",
+  "article": "https://en.wikipedia.org/wiki/McWhirters"
+ },
+ "all-saints-wickham-terrace": {
+  "src": "images/places/all-saints-wickham-terrace.webp",
+  "w": 1000,
+  "h": 755,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:All_Saints_Anglican_Church,_Brisbane_14.jpg",
+  "article": "https://en.wikipedia.org/wiki/All_Saints_Anglican_Church%2C_Brisbane"
+ },
+ "st-pauls-presbyterian-spring-hill": {
+  "src": "images/places/st-pauls-presbyterian-spring-hill.webp",
+  "w": 500,
+  "h": 752,
+  "author": "Heritage branch staff",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:St_Pauls_Presbyterian_Church_(2008).jpg",
+  "article": "https://en.wikipedia.org/wiki/St_Paul%27s_Presbyterian_Church%2C_Spring_Hill"
+ },
+ "st-brigids-red-hill": {
+  "src": "images/places/st-brigids-red-hill.webp",
+  "w": 960,
+  "h": 718,
+  "author": "Heritage branch staff",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:St_Brigids_Church_(2009).jpg",
+  "article": "https://en.wikipedia.org/wiki/St_Brigid%27s_Church%2C_Red_Hill"
+ },
+ "st-marys-church-ipswich": {
+  "src": "images/places/st-marys-church-ipswich.webp",
+  "w": 1000,
+  "h": 1334,
+  "author": "Kgbo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:St_Marys_Roman_Catholic_Church,_Ipswich,_Queensland,_2020,_04.jpg",
+  "article": "https://en.wikipedia.org/wiki/St_Mary%27s_Roman_Catholic_Church%2C_Ipswich"
+ },
+ "bulimba-ferry-terminal": {
+  "src": "images/places/bulimba-ferry-terminal.webp",
+  "w": 1000,
+  "h": 588,
+  "author": "Reubot",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bulimba_ferry_wharf.jpg",
+  "article": "https://en.wikipedia.org/wiki/Bulimba_ferry_wharf"
+ },
+ "newstead-gasometer": {
+  "src": "images/places/newstead-gasometer.webp",
+  "w": 1000,
+  "h": 731,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Gasometer,_Newstead,_Queensland,_June_2020.jpg",
+  "article": "https://en.wikipedia.org/wiki/Newstead_Gasworks"
+ },
+ "portside-wharf": {
+  "src": "images/places/portside-wharf.webp",
+  "w": 330,
+  "h": 440,
+  "author": "Laserforce ( talk )laserforce",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Portsidewharf1.jpg",
+  "article": "https://en.wikipedia.org/wiki/Portside_Wharf"
+ },
+ "beenleigh-artisan-distillery": {
+  "src": "images/places/beenleigh-artisan-distillery.webp",
+  "w": 960,
+  "h": 720,
+  "author": "Heritage branch staff",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Beenleigh_Rum_Distillery.jpg",
+  "article": "https://en.wikipedia.org/wiki/Beenleigh_Rum_Distillery"
+ },
+ "skyneedle": {
+  "src": "images/places/skyneedle.webp",
+  "w": 1000,
+  "h": 1334,
+  "author": "Foundationexpo88 ( talk )Foundationexpo88",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Thestefanskyneedleandthemerivalebridge.jpg",
+  "article": "https://en.wikipedia.org/wiki/The_Skyneedle%2C_Brisbane"
+ },
+ "post-office-square": {
+  "src": "images/places/post-office-square.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Post_Office_Square_and_General_Post_Office_in_the_background,_Brisbane,_February_2020.jpg",
+  "article": "https://en.wikipedia.org/wiki/Post_Office_Square%2C_Brisbane"
+ },
+ "brisbane-square-reddacliff-place": {
+  "src": "images/places/brisbane-square-reddacliff-place.webp",
+  "w": 960,
+  "h": 1280,
+  "author": "Iorek85",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Brisbane_Square_July_06.jpg",
+  "article": "https://en.wikipedia.org/wiki/Brisbane_Square"
+ },
+ "steam-donna-marcus": {
+  "src": "images/places/steam-donna-marcus.webp",
+  "w": 500,
+  "h": 675,
+  "author": "Brisbane City Council",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:9._Steam_by_Donna_Marcuss_(8280381600).jpg",
+  "article": "https://en.wikipedia.org/wiki/List_of_public_art_in_Brisbane"
+ },
+ "confluence-daniel-templeman": {
+  "src": "images/places/confluence-daniel-templeman.webp",
+  "w": 500,
+  "h": 750,
+  "author": "Brisbane City Council",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:6._Confluence_by_Daniel_Templeman_(8279326657).jpg",
+  "article": "https://en.wikipedia.org/wiki/List_of_public_art_in_Brisbane"
+ },
+ "plant-form-robert-juniper": {
+  "src": "images/places/plant-form-robert-juniper.webp",
+  "w": 960,
+  "h": 1280,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Plant_Form_042.jpg",
+  "article": "https://en.wikipedia.org/wiki/List_of_public_art_in_Brisbane"
+ },
+ "uptown-brisbane": {
+  "src": "images/places/uptown-brisbane.webp",
+  "w": 1000,
+  "h": 1334,
+  "author": "BugMenn",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Uptown_Brisbane.jpg",
+  "article": "https://en.wikipedia.org/wiki/Uptown%2C_Brisbane"
+ },
+ "tattersalls-arcade": {
+  "src": "images/places/tattersalls-arcade.webp",
+  "w": 1000,
+  "h": 873,
+  "author": "Kgbo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Tattersalls_Arcade,_Brisbane,_December_2019.jpg",
+  "article": "https://en.wikipedia.org/wiki/Tattersalls_Club"
+ },
+ "toowong-village": {
+  "src": "images/places/toowong-village.webp",
+  "w": 1000,
+  "h": 1334,
+  "author": "John Robert McPherson",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Toowong_Village_Shopping_Centre_Benson_St_Toowong_P1340599.jpg",
+  "article": "https://en.wikipedia.org/wiki/Toowong_Village"
+ },
+ "brookside-shopping-centre": {
+  "src": "images/places/brookside-shopping-centre.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Reubot",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Brookside_Shopping_Centre-2023-03-31_17-31-18.jpg",
+  "article": "https://en.wikipedia.org/wiki/Brookside_Shopping_Centre"
+ },
+ "mt-ommaney-centre": {
+  "src": "images/places/mt-ommaney-centre.webp",
+  "w": 1000,
+  "h": 727,
+  "author": "Kgbo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Mt_Ommaney_Centre_main_entrance,_Queensland,_2021,_01.jpg",
+  "article": "https://en.wikipedia.org/wiki/Mt_Ommaney_Centre"
+ },
+ "sunnybank-plaza-market-square": {
+  "src": "images/places/sunnybank-plaza-market-square.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Orderinchaos",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Sunnybank_Plaza_sign_from_footbridge.jpg",
+  "article": "https://en.wikipedia.org/wiki/Sunnybank%2C_Queensland"
+ },
+ "strathpine-centre": {
+  "src": "images/places/strathpine-centre.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "ASphericalBird",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Strathpine_Centre_20250922_091638.jpg",
+  "article": "https://en.wikipedia.org/wiki/Strathpine_Centre"
+ },
+ "gasworks-plaza": {
+  "src": "images/places/gasworks-plaza.webp",
+  "w": 1000,
+  "h": 460,
+  "author": "Kgbo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Gasometer,_Newstead,_Brisbane_in_March_2019,_01.jpg",
+  "article": "https://en.wikipedia.org/wiki/Gasworks_Newstead"
+ },
+ "skygate": {
+  "src": "images/places/skygate.webp",
+  "w": 1000,
+  "h": 749,
+  "author": "Kgbo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Skygate_Shopping_Center,_Brisbane_01.jpg",
+  "article": "https://en.wikipedia.org/wiki/Skygate%2C_Brisbane_Airport"
+ },
+ "archives-fine-books": {
+  "src": "images/places/archives-fine-books.webp",
+  "w": 1000,
+  "h": 1334,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:John_Mills_Himself_Building,_Brisbane,_Queensland.jpg",
+  "article": "https://en.wikipedia.org/wiki/John_Mills_Himself_Building"
+ },
+ "empire-revival": {
+  "src": "images/places/empire-revival.webp",
+  "w": 1000,
+  "h": 648,
+  "author": "Kgbo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Empire_Revival,_Paddington_Antique_Centre,_2020,_01.jpg",
+  "article": "https://en.wikipedia.org/wiki/Plaza_Theatre%2C_Paddington"
+ },
+ "orion-lagoon": {
+  "src": "images/places/orion-lagoon.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "JohnnyBflat",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Orion_Lagoon.jpg",
+  "article": "https://en.wikipedia.org/wiki/Orion_Lagoon"
+ },
+ "sky-deck-the-star-brisbane": {
+  "src": "images/places/sky-deck-the-star-brisbane.webp",
+  "w": 1000,
+  "h": 753,
+  "author": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Queen%27s_Wharf,_Brisbane_CBD_seen_from_South_Bank,_2025,_04.jpg",
+  "article": "https://en.wikipedia.org/wiki/Queen%27s_Wharf%2C_Brisbane"
+ },
+ "city-hall-clock-tower": {
+  "src": "images/places/city-hall-clock-tower.webp",
+  "w": 1000,
+  "h": 664,
+  "author": "John Robert McPherson",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Brisbane_City_Hall_Clock_Tower_view_Brisbane_IMGP4719.jpg",
+  "article": "https://en.wikipedia.org/wiki/Brisbane_City_Hall"
+ },
+ "fox-rooftop-hotel-terminus": {
+  "src": "images/places/fox-rooftop-hotel-terminus.webp",
+  "w": 1000,
+  "h": 767,
+  "author": "Kgbo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Fox_Hotel,_South_Brisbane.jpg",
+  "article": "https://en.wikipedia.org/wiki/Fox_Rooftop%2C_Hotel_Terminus"
+ },
+ "iris-rooftop": {
+  "src": "images/places/iris-rooftop.webp",
+  "w": 1000,
+  "h": 1334,
+  "author": "Kgbo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Hotel_X_Brisbane_Fortitude_Valley,_Brunswick_Street,_Brisbane,_2023.jpg",
+  "article": "https://en.wikipedia.org/wiki/Iris_Rooftop"
+ },
+ "wilson-outlook-reserve": {
+  "src": "images/places/wilson-outlook-reserve.webp",
+  "w": 1000,
+  "h": 635,
+  "author": "Kgbo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Story_Bridge_seen_from_Wilson_Outlook_Reserve,_Brisbane,_Queensland.jpg",
+  "article": "https://en.wikipedia.org/wiki/Howard_Smith_Wharves"
+ },
+ "highgate-hill-park": {
+  "src": "images/places/highgate-hill-park.webp",
+  "w": 1000,
+  "h": 702,
+  "author": "Kgbo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Skylines_in_Brisbane_seen_from_Highgate_Hill_Park_in_January_2019.jpg",
+  "article": "https://en.wikipedia.org/wiki/Highgate_Hill%2C_Queensland"
+ },
+ "eildon-hill-reserve": {
+  "src": "images/places/eildon-hill-reserve.webp",
+  "w": 1000,
+  "h": 676,
+  "author": "Sheba_Also 43,000 photos",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Brisbane_from_Eildon_Hill-04%2B_(200869095).jpg",
+  "article": "https://en.wikipedia.org/wiki/Eildon_Hill_Reserve"
+ },
+ "francis-lookout": {
+  "src": "images/places/francis-lookout.webp",
+  "w": 1000,
+  "h": 562,
+  "author": "Shiftchange",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Francis_Lookout_lychgate.jpg",
+  "article": "https://en.wikipedia.org/wiki/Francis_Lookout"
+ },
+ "green-hill-reservoir-park": {
+  "src": "images/places/green-hill-reservoir-park.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Kerry Raymond",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Green_Hill_Reservoir,_Chapel_Hill,_2022_01.jpg",
+  "article": "https://en.wikipedia.org/wiki/Green_Hill_Reservoir"
+ },
+ "westridge-outlook": {
+  "src": "images/places/westridge-outlook.webp",
+  "w": 1000,
+  "h": 562,
+  "author": "StormcrowMithrandir",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Westridge_Outlook_view,_D%27Aguilar_National_Park.jpg",
+  "article": "https://en.wikipedia.org/wiki/Banks_Creek%2C_Queensland"
+ },
+ "camp-mountain-lookout": {
+  "src": "images/places/camp-mountain-lookout.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Kgbo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:City_of_Brisbane_view_from_Camp_Mountain_Lookout,_2022,_01.jpg",
+  "article": "https://en.wikipedia.org/wiki/Camp_Mountain%2C_Queensland"
+ },
+ "mount-mee-lookout": {
+  "src": "images/places/mount-mee-lookout.webp",
+  "w": 330,
+  "h": 153,
+  "author": "Centophobia",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Mt_mee_lookout_panorama.jpg",
+  "article": "https://en.wikipedia.org/wiki/Mount_Mee%2C_Queensland"
+ },
+ "falls-lookout-mount-mee": {
+  "src": "images/places/falls-lookout-mount-mee.webp",
+  "w": 1000,
+  "h": 1334,
+  "author": "Jo Cheryl Davies",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bulls_falls_Mount_Mee_01.jpg",
+  "article": "https://en.wikipedia.org/wiki/Mount_Mee%2C_Queensland"
+ },
+ "glass-house-mountains-lookout": {
+  "src": "images/places/glass-house-mountains-lookout.webp",
+  "w": 1000,
+  "h": 665,
+  "author": "John Robert McPherson",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Glasshouse_Mountains_from_Glasshouse_Mountains_Lookout_Queensland_IMGP6670.jpg",
+  "article": "https://en.wikipedia.org/wiki/Glass_House_Mountains"
+ },
+ "mount-ngungun-summit": {
+  "src": "images/places/mount-ngungun-summit.webp",
+  "w": 1000,
+  "h": 666,
+  "author": "Newretreads",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Glasshouse_Mountains_from_Mt_Ngungun_3.jpg",
+  "article": "https://en.wikipedia.org/wiki/Glass_House_Mountains_National_Park"
+ },
+ "oreillys-tree-top-walk": {
+  "src": "images/places/oreillys-tree-top-walk.webp",
+  "w": 1000,
+  "h": 664,
+  "author": "John Robert McPherson",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Tree_Top_Walk_Lamington_National_Park_Queensland_IMGP2683.jpg",
+  "article": "https://en.wikipedia.org/wiki/Lamington_National_Park"
+ },
+ "skypoint-observation-deck": {
+  "src": "images/places/skypoint-observation-deck.webp",
+  "w": 1000,
+  "h": 666,
+  "author": "Phalinn Ooi from Kuala Lumpur, Malaysia",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Skypoint_Observation_Deck_looking_north_1.jpg",
+  "article": "https://en.wikipedia.org/wiki/Q1_Tower"
+ },
+ "the-overseer-sculpture": {
+  "src": "images/places/the-overseer-sculpture.webp",
+  "w": 1000,
+  "h": 1334,
+  "author": "Kgbo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Overseer_(sculpture)_2003_by_Cezary_Stulgis_in_2024.jpg",
+  "article": "https://en.wikipedia.org/wiki/The_Overseer"
+ },
+ "rapture-sculpture": {
+  "src": "images/places/rapture-sculpture.webp",
+  "w": 1000,
+  "h": 1334,
+  "author": "Kgbo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Rupture,_2017_sculpture_by_Stephen_Hart_in_Brisbane.jpg",
+  "article": "https://en.wikipedia.org/wiki/Rapture"
+ },
+ "dialogue-sculpture": {
+  "src": "images/places/dialogue-sculpture.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Birkett83",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Dialogue_Sculpture,_Brisbane_01.jpg",
+  "article": "https://en.wikipedia.org/wiki/List_of_public_art_in_Brisbane"
+ }
+}

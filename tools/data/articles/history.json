@@ -1,0 +1,60 @@
+{
+ "intro": {
+  "en": "Brisbane is a young city with an old story. People have lived along this river for thousands of years; the European chapter began with three lost convicts in 1823, a penal outpost in 1824 and a move to the present site in 1825, which is the year the city counts as its birthday. It took 17 years to open to free settlers, 34 to become a capital, and a century to grow into the single council that runs it today, the largest local government in Australia.\n\nMuch of that century is a story of services. The first council, elected in 1859, had nine aldermen and very little money, and gas lamps, piped water, bridges and sewers arrived slowly, often after long tussles between the council, the colonial government and a crowd of smaller councils and boards. The 1925 amalgamation folded them into one City of Brisbane, which went on to build City Hall, run the trams and buses and, in the end, sewer the suburbs.\n\nThe river is the thread. It gave the city its site, its name and its worst days, in 1893, 1974, 2011 and 2022, and it is where Brisbane celebrates, from Expo 88 to Riverfire. The next chapter already has a date: the Olympic and Paralympic Games of 2032.\n\nEvery entry below names its sources. Where accounts disagree, as they do about the exact day the <em>Amity</em> landed at Redcliffe or how many people came to Expo, we say so.",
+  "pt": "Brisbane é uma cidade jovem com uma história antiga. Há milhares de anos vive gente ao longo deste rio; o capítulo europeu começou com três condenados perdidos em 1823, um posto penal em 1824 e a mudança para o local atual em 1825, o ano que a cidade conta como aniversário. Foram 17 anos até abrir aos colonos livres, 34 até virar capital e um século até se tornar o conselho único que a administra hoje, o maior governo local da Austrália.\n\nBoa parte desse século é uma história de serviços públicos. O primeiro conselho, eleito em 1859, tinha nove vereadores e pouquíssimo dinheiro, e lampiões a gás, água encanada, pontes e esgoto chegaram devagar, muitas vezes depois de longas disputas entre o conselho, o governo colonial e um monte de conselhos e juntas menores. A fusão de 1925 reuniu todos numa só City of Brisbane, que depois construiu a City Hall, assumiu bondes e ônibus e, por fim, levou o esgoto aos subúrbios.\n\nO rio é o fio. Ele deu à cidade o lugar, o nome e os piores dias, em 1893, 1974, 2011 e 2022, e é onde Brisbane celebra, da Expo 88 ao Riverfire. O próximo capítulo já tem data: os Jogos Olímpicos e Paralímpicos de 2032.\n\nCada entrada abaixo nomeia suas fontes. Onde os relatos divergem, como sobre o dia exato em que o <em>Amity</em> desembarcou em Redcliffe ou quantas pessoas foram à Expo, dizemos."
+ },
+ "sources": [
+  {
+   "t": "History of Brisbane — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/History_of_Brisbane"
+  },
+  {
+   "t": "Brisbane — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Brisbane"
+  },
+  {
+   "t": "Timeline of Brisbane — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Timeline_of_Brisbane"
+  },
+  {
+   "t": "Council history — Brisbane City Council",
+   "u": "https://www.brisbane.qld.gov.au/about-council/news-and-community-updates/council-history"
+  },
+  {
+   "t": "Founding of Brisbane — National Museum of Australia",
+   "u": "https://www.nma.gov.au/defining-moments/resources/founding-of-brisbane"
+  },
+  {
+   "t": "Brisbane: a short history — Australian Geographic",
+   "u": "https://www.australiangeographic.com.au/?p=382040"
+  },
+  {
+   "t": "Moreton Bay convict settlement — State Library of Queensland",
+   "u": "https://www.slq.qld.gov.au/blog/moreton-bay-convict-settlement-origins-queensland"
+  },
+  {
+   "t": "Moreton Bay penal settlement 1824 to 1842 — Queensland State Archives",
+   "u": "https://blogs.archives.qld.gov.au/2014/06/06/moreton-bay-penal-settlement-1824-to-1842/"
+  },
+  {
+   "t": "Brisbane River catchment historical factsheet — Queensland Reconstruction Authority",
+   "u": "https://www.qra.qld.gov.au/sites/default/files/2018-11/brisbane_river_catchment_historical_factsheet.pdf"
+  },
+  {
+   "t": "Brisbane River flood history — Bureau of Meteorology",
+   "u": "https://www.bom.gov.au/qld/flood/brochures/brisbane_lower/brisbane_lower.shtml"
+  },
+  {
+   "t": "Regional population 2024-25 — Australian Bureau of Statistics",
+   "u": "https://www.abs.gov.au/statistics/people/population/regional-population/2024-25"
+  },
+  {
+   "t": "2021 Census QuickStats: Greater Brisbane — ABS",
+   "u": "https://www.abs.gov.au/census/find-census-data/quickstats/2021/3GBRI"
+  },
+  {
+   "t": "Brisbane 1859–1959: A History of Local Government — Council of the City of Brisbane (1959), via QUT Digital Collections",
+   "u": "https://digitalcollections.qut.edu.au/6335"
+  }
+ ]
+}

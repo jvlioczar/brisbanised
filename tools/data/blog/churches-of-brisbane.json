@@ -1,0 +1,113 @@
+{
+ "slug": "churches-of-brisbane",
+ "order": 11,
+ "date": "2026-11-30",
+ "title": {
+  "en": "Five historic churches of Brisbane",
+  "pt": "Cinco igrejas históricas de Brisbane"
+ },
+ "dek": {
+  "en": "Gothic stone, red brick and a tower on Ann Street: the CBD's churches span the 1850s to 2009 and stand just a few blocks apart, an easy and rewarding walk.",
+  "pt": "Pedra gótica, tijolo vermelho e uma torre na Ann Street: as igrejas do centro vão dos anos 1850 a 2009 e ficam a poucas quadras umas das outras, num passeio fácil e que vale muito a pena."
+ },
+ "image": "File:St John's Cathedral, Brisbane, Queensland, 2020.jpg",
+ "intro": {
+  "en": "Brisbane's churches are some of the oldest and most carefully built structures in the city, and the lovely surprise is that most of them sit right in the CBD, between office towers and busy streets. Several are still active congregations and open their doors to visitors, offering a quiet pause and plenty of fine craftsmanship to admire.\n\nThese five span several denominations and styles, from a Pugin chapel of 1850 to a cathedral that took more than a century to finish. Patience, it turns out, is a building material too.",
+  "pt": "As igrejas de Brisbane estão entre as construções mais antigas e caprichadas da cidade, e a boa surpresa é que a maioria fica bem no centro, entre torres de escritórios e ruas movimentadas. Várias ainda têm congregações ativas e abrem as portas a visitantes, com uma pausa tranquila e muito trabalho bem-feito para admirar.\n\nEstas cinco passam por várias denominações e estilos, de uma capela de Pugin de 1850 a uma catedral que levou mais de um século para ficar pronta. Paciência, pelo visto, também é material de construção."
+ },
+ "items": [
+  {
+   "title": {
+    "en": "St John's Cathedral",
+    "pt": "St John's Cathedral"
+   },
+   "text": {
+    "en": "The Anglican cathedral on Ann Street was begun in 1901 and built in three campaigns, the last running from 1989 to 2009, when it was finally reconsecrated. The design is by the English architect John Loughborough Pearson, revised by his son Frank, in a Gothic Revival style modelled on French cathedrals. The walls are Brisbane tuff outside and Helidon sandstone inside, and visitors can walk in and look up, and up, at the soaring nave.",
+    "pt": "A catedral anglicana da Ann Street começou a ser erguida em 1901 e foi construída em três etapas; a última foi de 1989 a 2009, quando ela enfim foi reconsagrada. O projeto é do arquiteto inglês John Loughborough Pearson, revisto pelo filho Frank, num neogótico inspirado nas catedrais francesas. As paredes são de Brisbane tuff por fora e arenito de Helidon por dentro, e os visitantes podem entrar e olhar para cima, bem para cima, para a nave altíssima."
+   },
+   "place_slug": "st-johns-cathedral"
+  },
+  {
+   "title": {
+    "en": "Cathedral of St Stephen and Pugin's chapel",
+    "pt": "Cathedral of St Stephen e a capela de Pugin"
+   },
+   "text": {
+    "en": "Brisbane's Catholic cathedral on Elizabeth Street was consecrated in 1874, with spires added in 1884 and transepts in the early 1920s. Beside it stands St Stephen's Chapel, designed by Augustus Pugin and built between 1847 and 1850, the oldest surviving church building in Queensland. Together they form a quiet sandstone enclave a block from Queen Street.",
+    "pt": "A catedral católica de Brisbane, na Elizabeth Street, foi consagrada em 1874; as torres vieram em 1884 e os transeptos no começo dos anos 1920. Ao lado fica a St Stephen's Chapel, projetada por Augustus Pugin e construída entre 1847 e 1850, o prédio de igreja mais antigo que sobrevive em Queensland. Juntas, formam um recanto tranquilo de arenito a uma quadra da Queen Street."
+   },
+   "image": "File:Saint Stephen's Cathedral, Brisbane in Jan 2020, 03.jpg",
+   "place_slug": "cathedral-of-st-stephen"
+  },
+  {
+   "title": {
+    "en": "Albert Street Uniting Church",
+    "pt": "Albert Street Uniting Church"
+   },
+   "text": {
+    "en": "Built in red brick in 1888 and 1889 for £10,000, this Gothic Revival church stands on the corner of King George Square, and its pointed spire appears in many photos of City Hall. It was a Methodist church until 1977, when it joined the newly formed Uniting Church. The congregation is still active.",
+    "pt": "Construída em tijolo vermelho em 1888 e 1889 por 10 mil libras, esta igreja neogótica fica na esquina da King George Square, e a sua torre pontiaguda aparece em muitas fotos do City Hall. Foi metodista até 1977, quando passou a fazer parte da recém-criada Uniting Church. A congregação continua ativa."
+   },
+   "image": "File:Albert Street Uniting Church, Brisbane, Jan 2020, 01.jpg",
+   "place_slug": "albert-street-uniting-church"
+  },
+  {
+   "title": {
+    "en": "St Andrew's Uniting Church",
+    "pt": "St Andrew's Uniting Church"
+   },
+   "text": {
+    "en": "Dedicated in August 1905 for Brisbane's Presbyterians, St Andrew's was designed by George David Payne in the Romanesque Revival style. Its gables and tower command the corner of Ann and Creek streets, near Central station. It joined the Uniting Church in 1977 and still hosts services and concerts.",
+    "pt": "Dedicada em agosto de 1905 aos presbiterianos de Brisbane, a St Andrew's foi projetada por George David Payne em estilo neorromânico. As empenas e a torre dominam a esquina das ruas Ann e Creek, perto da estação Central. Entrou para a Uniting Church em 1977 e ainda recebe cultos e concertos."
+   },
+   "image": "File:St. Andrew's Uniting Church, Brisbane Oct 2015.jpg",
+   "place_slug": "st-andrews-uniting-church"
+  },
+  {
+   "title": {
+    "en": "Holy Trinity, Fortitude Valley",
+    "pt": "Holy Trinity, Fortitude Valley"
+   },
+   "text": {
+    "en": "A few streets from the Valley's nightlife, this dark-brick Gothic Revival church was built in 1876 and 1877 to a design by F.D.G. Stanley, the second church on the site. A chancel came in 1920 and 1921 and a clerestory in 1925. Its parish hall and rectory are heritage-listed with it, making a small Victorian precinct.",
+    "pt": "A poucas ruas da vida noturna do Valley, esta igreja neogótica de tijolo escuro foi construída em 1876 e 1877 com projeto de F.D.G. Stanley, a segunda igreja no terreno. A capela-mor veio em 1920 e 1921, e o clerestório em 1925. O salão paroquial e a casa paroquial são tombados junto com ela, formando um pequeno conjunto vitoriano."
+   },
+   "image": "File:Holy Trinity Church, Brisbane.jpg",
+   "place_slug": "holy-trinity-church"
+  }
+ ],
+ "outro": {
+  "en": "And there is one more gem: the full list also includes the Brisbane Synagogue on Margaret Street, consecrated in 1886 and still home to the Brisbane Hebrew Congregation.",
+  "pt": "E há mais uma joia: a lista completa inclui também a Brisbane Synagogue, na Margaret Street, consagrada em 1886 e até hoje sede da Brisbane Hebrew Congregation."
+ },
+ "cta": {
+  "route": "places",
+  "hash": "church",
+  "label": {
+   "en": "See all 6 places of worship",
+   "pt": "Veja os 6 templos"
+  }
+ },
+ "sources": [
+  {
+   "t": "St John's Cathedral (Brisbane) — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/St_John%27s_Cathedral_(Brisbane)"
+  },
+  {
+   "t": "Cathedral of St Stephen, Brisbane — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Cathedral_of_St_Stephen,_Brisbane"
+  },
+  {
+   "t": "Albert Street Uniting Church — Queensland Heritage Register",
+   "u": "https://web.archive.org/web/20260222183251/https://apps.des.qld.gov.au/heritage-register/detail/?id=600066"
+  },
+  {
+   "t": "St Andrew's Uniting Church — Queensland Heritage Register",
+   "u": "https://web.archive.org/web/20251101064417/https://apps.des.qld.gov.au/heritage-register/detail/?id=600086"
+  },
+  {
+   "t": "Holy Trinity Church, Fortitude Valley — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Holy_Trinity_Church,_Fortitude_Valley"
+  }
+ ]
+}

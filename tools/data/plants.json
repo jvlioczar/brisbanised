@@ -1,0 +1,2077 @@
+{
+ "intro": {
+  "en": "Brisbane's warm, humid subtropical climate is generous to plants. Eucalypt forests still cover the hills of Mt Coot-tha and Toohey Forest, pockets of rainforest survive in the gullies of the D'Aguilar Range, and mangroves fringe the Brisbane River and the shores of Moreton Bay. Then every spring the city turns purple: the jacarandas bloom just as university exams loom, and nobody is quite sure whether to celebrate or study.\n\nThis page brings together the plants you are most likely to notice in Greater Brisbane, from native trees and wildflowers to a few introduced favourites. It ends with a short list of environmental weeds, garden escapes that now smother bushland and creeks. If you are planting, local natives feed local birds and insects, and Brisbane City Council's Free Native Plants program gives eligible residents free plants every year.",
+  "pt": "O clima subtropical quente e úmido de Brisbane é generoso com as plantas. Matas de eucalipto ainda cobrem os morros do Mt Coot-tha e da Toohey Forest, restos de floresta tropical resistem nas grotas da D'Aguilar Range, e manguezais margeiam o Brisbane River e as praias da Moreton Bay. E toda primavera a cidade fica roxa: os jacarandás florescem bem quando as provas da universidade se aproximam, e ninguém sabe direito se é hora de comemorar ou de estudar.\n\nEsta página reúne as plantas que você mais tem chance de notar na Grande Brisbane, de árvores e flores nativas a algumas favoritas que vieram de fora. No fim há uma lista curta de plantas invasoras, fugitivas de jardim que hoje sufocam matas e córregos. Se for plantar, prefira as nativas da região, que alimentam as aves e os insetos daqui; o programa Free Native Plants da prefeitura dá mudas nativas gratuitas todo ano aos moradores que têm direito."
+ },
+ "groups": [
+  {
+   "id": "trees",
+   "name": {
+    "en": "Iconic trees",
+    "pt": "Árvores marcantes"
+   },
+   "intro": {
+    "en": "Brisbane's skyline of shade trees mixes local natives, such as figs, brush box and hoop pines, with exotic flowering trees that arrived in the colonial era. Two of the most famous, the jacaranda and the poinciana, are introduced: they are loved and widely planted, but they are not part of the original bush. The gum trees, which make up most of the bush, have their own section below.",
+    "pt": "As árvores de sombra de Brisbane misturam nativas daqui, como figueiras, Brisbane box e pinheiros-de-anéis, com árvores floríferas exóticas que chegaram na época colonial. Duas das mais famosas, o jacarandá e o flamboyant, vieram de fora: são queridas e muito plantadas, mas não fazem parte da mata original. Os eucaliptos (gum trees), que formam a maior parte da mata, têm uma seção própria logo abaixo."
+   },
+   "animals": [
+    {
+     "name": {
+      "en": "Moreton Bay fig",
+      "pt": "Figueira-da-baía-de-moreton"
+     },
+     "sci": "Ficus macrophylla",
+     "text": {
+      "en": "Massive buttressed trunk, a broad dome of big leathery leaves with rusty undersides, and small round figs that ripen from orange to purple: once you know it, you will spot it in every older park. Like many rainforest figs it can start life as a seedling perched on another tree before sending roots down to the ground. Native to the coastal rainforests of eastern Australia, it is still on Brisbane City Council's list of trees for major roads.",
+      "pt": "Tronco enorme com sapopemas, uma copa larga em forma de cúpula, com folhas grandes e coriáceas de verso cor de ferrugem, e figuinhos redondos que passam de laranja a roxo: depois que você aprende a reconhecer, encontra em todo parque antigo. Como muitas figueiras de floresta tropical, pode começar a vida como uma mudinha empoleirada em outra árvore, antes de mandar raízes até o chão. Nativa das florestas tropicais do litoral leste da Austrália, ainda está na lista da prefeitura de árvores para as grandes avenidas."
+     },
+     "where": {
+      "en": "Roma Street and George Street in the CBD, New Farm Park and the City Botanic Gardens (whose famous fig avenue is a different species, the weeping fig)",
+      "pt": "Roma Street e George Street, no centro, New Farm Park e o City Botanic Gardens (cuja famosa alameda de figueiras é de outra espécie, a figueira-benjamina)"
+     },
+     "image": "File:Ficus macrophylla Roma St Brisbane P1020383.jpg",
+     "sources": [
+      {
+       "t": "Ficus macrophylla — PlantNET (Royal Botanic Garden Sydney)",
+       "u": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Ficus~macrophylla"
+      },
+      {
+       "t": "Ficus macrophylla — Atlas of Living Australia",
+       "u": "https://bie.ala.org.au/species/https://id.biodiversity.org.au/node/apni/2892956"
+      },
+      {
+       "t": "Brisbane's beautiful jacarandas and other flowering trees — Brisbane City Council",
+       "u": "https://brisbane.qld.gov.au/clean-and-green/natural-environment-and-water/plants-trees-and-gardens/brisbanes-trees/brisbanes-beautiful-jacarandas-and-other-flowering-trees"
+      },
+      {
+       "t": "City Botanic Gardens self-guided walks — Brisbane City Council",
+       "u": "https://brisbane.qld.gov.au/things-to-see-and-do/council-venues-and-precincts/parks/city-botanic-gardens/self-guided-walks"
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Jacaranda",
+      "pt": "Jacarandá-mimoso"
+     },
+     "sci": "Jacaranda mimosifolia",
+     "text": {
+      "en": "Brisbane's purple season arrives in October and November, when jacarandas drop their fine, fern-like leaves and cover footpaths in lilac bells. The species is not Australian at all: it comes from Argentina and Bolivia, and colonial botanist Walter Hill planted a tree raised from imported seed in Brisbane in 1864. At the University of Queensland, where curator Ernest Bick planted more than 130 of them in the 1940s, students say the first flowers mean exams are about a month away.",
+      "pt": "A estação roxa de Brisbane chega em outubro e novembro, quando os jacarandás trocam as folhas miúdas, parecidas com samambaia, por cachos de flores lilás que forram as calçadas. A espécie nem é australiana: vem da Argentina e da Bolívia, e o botânico colonial Walter Hill plantou em Brisbane, em 1864, uma árvore criada de sementes importadas. Na University of Queensland, onde o curador Ernest Bick plantou mais de 130 delas nos anos 1940, os alunos dizem que as primeiras flores avisam que as provas estão a cerca de um mês."
+     },
+     "where": {
+      "en": "New Farm Park, the City Botanic Gardens, Kangaroo Point, Wilson Outlook Reserve and the UQ St Lucia campus; also countless suburban streets",
+      "pt": "New Farm Park, City Botanic Gardens, Kangaroo Point, Wilson Outlook Reserve e o campus da UQ em St Lucia; além de inúmeras ruas dos bairros"
+     },
+     "image": "File:Jacaranda mimosifolia flowering in Brisbane, 2021, 01.jpg",
+     "sources": [
+      {
+       "t": "Jacaranda mimosifolia — PlantNET (Royal Botanic Garden Sydney)",
+       "u": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Jacaranda~mimosifolia"
+      },
+      {
+       "t": "UQ's purple heart — University of Queensland Contact magazine",
+       "u": "https://stories.uq.edu.au/contact-magazine/2023/ernest-walter-bick-the-man-who-planted-130-jacarandas-at-uq/index.html"
+      },
+      {
+       "t": "Where to see jacarandas and spring flowers in Brisbane — Brisbane City Council",
+       "u": "https://www.brisbane.qld.gov.au/about-council/your-brisbane/things-to-do-and-see/lifestyle/where-to-see-jacarandas-and-spring-flowers-in-brisbane"
+      },
+      {
+       "t": "Walter Hill (garden curator) — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Walter_Hill_(garden_curator)"
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Royal poinciana",
+      "pt": "Flamboyant"
+     },
+     "sci": "Delonix regia",
+     "text": {
+      "en": "A wide, umbrella-shaped crown that turns scarlet in summer, just as the jacarandas fade, followed by long, flat, woody brown pods. Brazilians know it as the flamboyant; it is native to Madagascar and is grown across the tropics and subtropics as a shade tree. In Brisbane it is a planted ornamental, listed by the council among its flowering street and park trees.",
+      "pt": "Copa larga, em forma de guarda-chuva, que fica vermelha no verão, justo quando os jacarandás perdem a cor, seguida de vagens longas, achatadas, lenhosas e marrons. É o nosso flamboyant: nativo de Madagascar, é plantado como árvore de sombra em regiões tropicais e subtropicais do mundo todo. Em Brisbane é uma árvore ornamental plantada, que aparece na lista da prefeitura de árvores floríferas para ruas e parques."
+     },
+     "where": {
+      "en": "New Farm Park, South Bank and the banks of the Brisbane River, plus many older suburbs",
+      "pt": "New Farm Park, South Bank e as margens do Brisbane River, além de muitos bairros antigos"
+     },
+     "image": "File:Royal Poinciana (Delonix regia) in full bloom in the Brisbane, Australia 01.jpg",
+     "sources": [
+      {
+       "t": "Delonix regia — PlantNET (Royal Botanic Garden Sydney)",
+       "u": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Delonix~regia"
+      },
+      {
+       "t": "Delonix regia — Atlas of Living Australia",
+       "u": "https://bie.ala.org.au/species/https://id.biodiversity.org.au/node/apni/2911400"
+      },
+      {
+       "t": "Brisbane's beautiful jacarandas and other flowering trees — Brisbane City Council",
+       "u": "https://brisbane.qld.gov.au/clean-and-green/natural-environment-and-water/plants-trees-and-gardens/brisbanes-trees/brisbanes-beautiful-jacarandas-and-other-flowering-trees"
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Hoop pine",
+      "pt": "Pinheiro-de-anéis"
+     },
+     "sci": "Araucaria cunninghamii",
+     "text": {
+      "en": "A tall, straight conifer with tufts of short, sharp foliage clustered at the ends of the branches and dark bark that cracks into horizontal rings. A relative of Brazil's Paraná pine, it grows wild as an emergent above dry rainforest from northern New South Wales to Queensland. Its pale timber is prized for plywood, so today most hoop pine grows in plantations.",
+      "pt": "Conífera alta e reta, com tufos de folhagem curta e pontuda reunidos nas pontas dos galhos e casca escura que racha em anéis horizontais. Parente da nossa araucária, cresce na natureza acima do dossel das florestas secas do norte de Nova Gales do Sul até Queensland. A madeira clara é valorizada para compensado, por isso hoje a maior parte dos pinheiros-de-anéis cresce em plantações."
+     },
+     "where": {
+      "en": "Bushland at Mt Coot-tha, Enoggera Reservoir and D'Aguilar National Park; planted in Wickham Park and around the CBD",
+      "pt": "Mata do Mt Coot-tha, Enoggera Reservoir e D'Aguilar National Park; plantado no Wickham Park e no centro"
+     },
+     "image": "File:Araucaria cunninghamii in Wickham Park Spring Hill from Roma St Brisbane P1140385.jpg",
+     "sources": [
+      {
+       "t": "Araucaria cunninghamii — PlantNET (Royal Botanic Garden Sydney)",
+       "u": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Araucaria~cunninghamii"
+      },
+      {
+       "t": "Araucaria cunninghamii — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Araucaria_cunninghamii"
+      },
+      {
+       "t": "Brisbane's beautiful jacarandas and other flowering trees — Brisbane City Council",
+       "u": "https://brisbane.qld.gov.au/clean-and-green/natural-environment-and-water/plants-trees-and-gardens/brisbanes-trees/brisbanes-beautiful-jacarandas-and-other-flowering-trees"
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Bunya pine",
+      "pt": "Pinheiro-bunya"
+     },
+     "sci": "Araucaria bidwillii",
+     "text": {
+      "en": "Another Brazilian araucaria cousin, with a dome-shaped crown and stiff, sharp leaves. In summer, from about late January to March, it drops cones the size of a football that can weigh up to 10 kg, so do not linger underneath. Its home is south-east Queensland, especially the Bunya Mountains, where Aboriginal peoples held great gatherings to share the nut harvest; Walter Hill planted a row of them in the City Botanic Gardens in the 1800s.",
+      "pt": "Mais uma prima da nossa araucária, com copa em forma de cúpula e folhas duras e pontiagudas. No verão, mais ou menos do fim de janeiro a março, solta pinhas do tamanho de uma bola de futebol que podem pesar até 10 kg, então não fique parado embaixo. Sua terra é o sudeste de Queensland, sobretudo as Bunya Mountains, onde povos aborígenes faziam grandes encontros para dividir a colheita das sementes; Walter Hill plantou uma fileira delas no City Botanic Gardens no século XIX."
+     },
+     "where": {
+      "en": "The Bunya Walk in the City Botanic Gardens, Musgrave Park and Wickham Park; in the wild, the Bunya Mountains",
+      "pt": "O Bunya Walk no City Botanic Gardens, o Musgrave Park e o Wickham Park; na natureza, as Bunya Mountains"
+     },
+     "image": "File:Araucaria bidwillii, City Botanic Gardens, Brisbane L1030429.jpg",
+     "sources": [
+      {
+       "t": "Araucaria bidwillii — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Araucaria_bidwillii"
+      },
+      {
+       "t": "Bunya Mountains National Park: visiting safely — Queensland Parks and Wildlife Service",
+       "u": "https://parks.qld.gov.au/parks/bunya-mountains/visiting-safely"
+      },
+      {
+       "t": "City Botanic Gardens self-guided walks — Brisbane City Council",
+       "u": "https://brisbane.qld.gov.au/things-to-see-and-do/council-venues-and-precincts/parks/city-botanic-gardens/self-guided-walks"
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Brush box",
+      "pt": "Brisbane box"
+     },
+     "sci": "Lophostemon confertus",
+     "text": {
+      "en": "Also called Brisbane box, this is one of the most familiar street trees in eastern Australian cities: rough brown bark low on the trunk, smooth pinkish-brown bark higher up, and fluffy white flowers from October to December. In the wild it grows on the edges of rainforest. Brisbane City Council notes that local koalas eat its leaves too.",
+      "pt": "Também chamada de Brisbane box, é uma das árvores de rua mais comuns nas cidades do leste australiano: casca marrom e áspera na parte baixa do tronco, casca lisa marrom-rosada mais acima e flores brancas e felpudas de outubro a dezembro. Na natureza cresce nas bordas da floresta tropical. A prefeitura de Brisbane lembra que os coalas daqui também comem suas folhas."
+     },
+     "where": {
+      "en": "Street plantings across the suburbs; in the wild in D'Aguilar National Park, Mt Coot-tha and Toohey Forest",
+      "pt": "Ruas de praticamente todos os bairros; na natureza, no D'Aguilar National Park, no Mt Coot-tha e na Toohey Forest"
+     },
+     "image": "File:Lophostemon confertus, flower buds and new growth, 188 Pfingst Rd, Chermside IMGP2969.jpg",
+     "sources": [
+      {
+       "t": "Lophostemon confertus — PlantNET (Royal Botanic Garden Sydney)",
+       "u": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Lophostemon~confertus"
+      },
+      {
+       "t": "Lophostemon confertus — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Lophostemon_confertus"
+      },
+      {
+       "t": "Brisbane's beautiful jacarandas and other flowering trees — Brisbane City Council",
+       "u": "https://brisbane.qld.gov.au/clean-and-green/natural-environment-and-water/plants-trees-and-gardens/brisbanes-trees/brisbanes-beautiful-jacarandas-and-other-flowering-trees"
+      },
+      {
+       "t": "Koala conservation — Brisbane City Council",
+       "u": "https://www.brisbane.qld.gov.au/environment-and-water/wildlife-and-conservation/koala-conservation"
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Broad-leaved paperbark",
+      "pt": "Melaleuca"
+     },
+     "sci": "Melaleuca quinquenervia",
+     "text": {
+      "en": "Peel-able, cream-coloured bark in many thin layers, stiff leaves with five parallel veins (hence quinquenervia) and creamy bottlebrush flowers in autumn and winter. It forms swampy forests on the coastal lowlands, and koalas in Brisbane feed on it. The council recommends it for streets in coastal, wetland and creek-side areas.",
+      "pt": "Casca cor de creme, que se solta em muitas camadas finas como papel, folhas firmes com cinco nervuras paralelas (daí o quinquenervia) e flores creme em forma de escovinha no outono e no inverno. Forma matas alagadas nas baixadas do litoral, e os coalas de Brisbane se alimentam dela. A prefeitura recomenda a espécie para ruas do litoral, de áreas alagadas e de beira de córrego."
+     },
+     "where": {
+      "en": "The melaleuca wetlands of Boondall Wetlands, Toohey Forest, Karawatha Forest and many roadside and park plantings",
+      "pt": "As matas de melaleuca do Boondall Wetlands, a Toohey Forest, a Karawatha Forest e muitos plantios em ruas e parques"
+     },
+     "image": "File:Melaleuca quinquenervia Pine Ridge Conservation Park, Queensland IMG 0069.jpg",
+     "sources": [
+      {
+       "t": "Melaleuca quinquenervia — PlantNET (Royal Botanic Garden Sydney)",
+       "u": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Melaleuca~quinquenervia"
+      },
+      {
+       "t": "Boondall Wetlands — Brisbane City Council",
+       "u": "https://www.brisbane.qld.gov.au/things-to-see-and-do/council-venues-and-precincts/boondall-wetlands"
+      },
+      {
+       "t": "Koala conservation — Brisbane City Council",
+       "u": "https://www.brisbane.qld.gov.au/environment-and-water/wildlife-and-conservation/koala-conservation"
+      },
+      {
+       "t": "Brisbane's beautiful jacarandas and other flowering trees — Brisbane City Council",
+       "u": "https://brisbane.qld.gov.au/clean-and-green/natural-environment-and-water/plants-trees-and-gardens/brisbanes-trees/brisbanes-beautiful-jacarandas-and-other-flowering-trees"
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Weeping lilly pilly",
+      "pt": "Jambo-chorão"
+     },
+     "sci": "Syzygium floribundum",
+     "text": {
+      "en": "Long, narrow leaves on drooping branches give this riverside tree its soft, weeping look; fluffy cream flowers appear from about August to October. It naturally lines the banks of rainforest streams. Also listed under its older name, Waterhousea floribunda, it is one of the council's recommended trees for creek-side streets.",
+      "pt": "Folhas longas e estreitas em galhos pendentes dão a esta árvore de beira de rio o seu jeito de chorão; as flores creme e felpudas aparecem mais ou menos de agosto a outubro. Na natureza, ela margeia os riachos de floresta tropical. Também aparece com o nome antigo, Waterhousea floribunda, e é uma das árvores recomendadas pela prefeitura para ruas perto de córregos."
+     },
+     "where": {
+      "en": "Creek banks at Mt Coot-tha and Enoggera Reservoir; planted in parks such as Heinrich Gerns Park, Wavell Heights",
+      "pt": "Margens de córregos no Mt Coot-tha e no Enoggera Reservoir; plantada em parques como o Heinrich Gerns Park, em Wavell Heights"
+     },
+     "image": "File:Waterhousea floribunda Heinrich Gerns Park Wavell Heights P1390167.jpg",
+     "sources": [
+      {
+       "t": "Waterhousea floribunda — PlantNET (Royal Botanic Garden Sydney)",
+       "u": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Waterhousea~floribunda"
+      },
+      {
+       "t": "Syzygium floribundum — Atlas of Living Australia",
+       "u": "https://bie.ala.org.au/species/https://id.biodiversity.org.au/node/apni/2891080"
+      },
+      {
+       "t": "Brisbane's beautiful jacarandas and other flowering trees — Brisbane City Council",
+       "u": "https://brisbane.qld.gov.au/clean-and-green/natural-environment-and-water/plants-trees-and-gardens/brisbanes-trees/brisbanes-beautiful-jacarandas-and-other-flowering-trees"
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Illawarra flame tree",
+      "pt": "Árvore-chama"
+     },
+     "sci": "Brachychiton acerifolius",
+     "text": {
+      "en": "In late spring this rainforest tree often drops its big, lobed leaves and covers itself in bright red, bell-shaped flowers, so a whole crown glows like coals. Native to subtropical rainforest from southern New South Wales to Queensland, it is a favourite in parks and along roads. Afterwards come boat-shaped pods lined with irritating hairs, so handle them with care.",
+      "pt": "No fim da primavera esta árvore da floresta tropical costuma perder as folhas grandes e lobadas e se cobrir de flores vermelhas em forma de sininho, deixando a copa inteira parecendo brasa. Nativa da floresta subtropical do sul de Nova Gales do Sul até Queensland, é uma das preferidas em parques e avenidas. Depois vêm vagens em forma de barquinho, forradas de pelos que irritam a pele, então cuidado ao mexer."
+     },
+     "where": {
+      "en": "The RNA Showgrounds, the City Botanic Gardens, Brisbane Botanic Gardens Mt Coot-tha and roadside plantings across the city",
+      "pt": "RNA Showgrounds, City Botanic Gardens, Brisbane Botanic Gardens Mt Coot-tha e canteiros de avenidas por toda a cidade"
+     },
+     "image": "File:Brachychiton acerifolius and Porphry Block Wall, RNA Showgrounds, Bowen Hills P1130163.jpg",
+     "sources": [
+      {
+       "t": "Brachychiton acerifolius — PlantNET (Royal Botanic Garden Sydney)",
+       "u": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Brachychiton~acerifolius"
+      },
+      {
+       "t": "Brachychiton acerifolius — Atlas of Living Australia",
+       "u": "https://bie.ala.org.au/species/https://id.biodiversity.org.au/node/apni/2916722"
+      },
+      {
+       "t": "Brisbane's beautiful jacarandas and other flowering trees — Brisbane City Council",
+       "u": "https://brisbane.qld.gov.au/clean-and-green/natural-environment-and-water/plants-trees-and-gardens/brisbanes-trees/brisbanes-beautiful-jacarandas-and-other-flowering-trees"
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Tuckeroo",
+      "pt": "Tuckeroo"
+     },
+     "sci": "Cupaniopsis anacardioides",
+     "text": {
+      "en": "A tidy, dense, mid-sized tree with leathery leaflets and tiny yellowish flowers, best known for its bright orange three-lobed capsules that split to show black seeds wrapped in a red-orange coat. It comes from coastal rainforest and estuaries, and the council recommends it for coastal and arterial streets.",
+      "pt": "Árvore de porte médio, densa e arrumadinha, com folíolos coriáceos e florzinhas amareladas, famosa pelos frutos cor de laranja com três gomos, que se abrem e mostram sementes pretas envoltas numa capa vermelho-alaranjada. Vem das matas litorâneas e dos estuários, e a prefeitura recomenda a espécie para ruas do litoral e avenidas."
+     },
+     "where": {
+      "en": "Bayside parks from Wynnum to Shorncliffe, Boondall Wetlands, Toohey Forest and many street plantings",
+      "pt": "Parques à beira da baía, de Wynnum a Shorncliffe, Boondall Wetlands, Toohey Forest e muitas ruas"
+     },
+     "image": "File:Cupaniopsis anacardioides fruit.jpg",
+     "sources": [
+      {
+       "t": "Cupaniopsis anacardioides — PlantNET (Royal Botanic Garden Sydney)",
+       "u": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Cupaniopsis~anacardioides"
+      },
+      {
+       "t": "Cupaniopsis anacardioides — Atlas of Living Australia",
+       "u": "https://bie.ala.org.au/species/https://id.biodiversity.org.au/node/apni/2890288"
+      },
+      {
+       "t": "Brisbane's beautiful jacarandas and other flowering trees — Brisbane City Council",
+       "u": "https://brisbane.qld.gov.au/clean-and-green/natural-environment-and-water/plants-trees-and-gardens/brisbanes-trees/brisbanes-beautiful-jacarandas-and-other-flowering-trees"
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Silky oak",
+      "pt": "Grevílea"
+     },
+     "sci": "Grevillea robusta",
+     "text": {
+      "en": "The giant of the grevilleas: a tall tree with fern-like, silvery-backed leaves that lights up with combs of golden-orange flowers from September to November. It is native to rainforest and moist forest in south-east Queensland and northern New South Wales. Its finely figured timber was long used for furniture, and in Brazil it is widely planted as grevílea.",
+      "pt": "A gigante das grevíleas: uma árvore alta, de folhas recortadas como samambaia e prateadas por baixo, que se enche de flores laranja-douradas em forma de pente de setembro a novembro. É nativa da floresta tropical e das matas úmidas do sudeste de Queensland e do norte de Nova Gales do Sul. A madeira, de veios bonitos, foi muito usada em móveis, e no Brasil a árvore é bastante plantada com o nome de grevílea."
+     },
+     "where": {
+      "en": "Bowen Hills, the City Botanic Gardens, Mt Coot-tha and D'Aguilar National Park",
+      "pt": "Bowen Hills, City Botanic Gardens, Mt Coot-tha e D'Aguilar National Park"
+     },
+     "image": "File:Grevillea robusta, O'Connell Tce Bowen Hills IMGP2839.jpg",
+     "sources": [
+      {
+       "t": "Grevillea robusta — PlantNET (Royal Botanic Garden Sydney)",
+       "u": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Grevillea~robusta"
+      },
+      {
+       "t": "Grevillea robusta — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Grevillea_robusta"
+      },
+      {
+       "t": "Brisbane's beautiful jacarandas and other flowering trees — Brisbane City Council",
+       "u": "https://brisbane.qld.gov.au/clean-and-green/natural-environment-and-water/plants-trees-and-gardens/brisbanes-trees/brisbanes-beautiful-jacarandas-and-other-flowering-trees"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gum-trees",
+   "name": {
+    "en": "Gum trees",
+    "pt": "Eucaliptos (gum trees)"
+   },
+   "intro": {
+    "en": "\"Gum tree\" is the everyday name for the eucalypts: the genera Eucalyptus, Corymbia and Angophora. The name comes from the sticky gum (properly called kino) that some species ooze from breaks in the bark. Counts vary, but Australia has between 800 and 900 kinds, almost all found nowhere else, and they dominate what remains of Brisbane's bushland. Bark is the quickest way to tell them apart: smooth gums, stringybarks, ironbarks, tile-barked bloodwoods and half-barked trees. Koalas depend on their leaves, and old trees form the hollows that gliders, bats and birds shelter in; Brisbane City Council notes that a lost hollow may take 200 years or more to replace.",
+    "pt": "\"Gum tree\" é o nome popular dos eucaliptos na Austrália: os gêneros Eucalyptus, Corymbia e Angophora. O nome vem da goma pegajosa (na verdade, quino) que algumas espécies soltam por feridas na casca. A conta varia, mas a Austrália tem entre 800 e 900 tipos, quase todos exclusivos do país, e são eles que dominam o que resta de mata em Brisbane. A casca é o melhor jeito de diferenciá-los: lisa, fibrosa (stringybark), dura e sulcada (ironbark), em plaquinhas (bloodwood) ou áspera só embaixo. Os coalas dependem das folhas, e as árvores velhas formam os ocos que abrigam planadores, morcegos e aves; segundo a prefeitura de Brisbane, um oco perdido pode levar 200 anos ou mais para ser substituído."
+   },
+   "animals": [
+    {
+     "name": {
+      "en": "Forest red gum",
+      "pt": "Eucalipto-vermelho"
+     },
+     "sci": "Eucalyptus tereticornis",
+     "text": {
+      "en": "Known locally as Queensland blue gum, it sheds its bark in irregular sheets, leaving a smooth trunk patched in white, grey and blue. It grows in grassy forest and woodland on fertile soils and has been recorded flowering in most months of the year. Brisbane City Council puts it first on its list of the eucalypts koalas eat in south-east Queensland.",
+      "pt": "Conhecido por aqui como Queensland blue gum, solta a casca em placas irregulares e deixa um tronco liso, manchado de branco, cinza e azul. Cresce em matas e campos arborizados de solo fértil e já foi visto florindo em quase todos os meses do ano. A prefeitura de Brisbane coloca esse eucalipto em primeiro lugar na lista das espécies que os coalas comem no sudeste de Queensland."
+     },
+     "where": {
+      "en": "Enoggera Reservoir, Mt Coot-tha, Raven Street Reserve (Chermside West), Boondall Wetlands and many creek corridors",
+      "pt": "Enoggera Reservoir, Mt Coot-tha, Raven Street Reserve (Chermside West), Boondall Wetlands e muitos corredores de córregos"
+     },
+     "image": "File:Eucalyptus tereticornis, Raven Street Reserve, Chermside West, Queensland P1140420.jpg",
+     "sources": [
+      {
+       "t": "Eucalyptus tereticornis — PlantNET (Royal Botanic Garden Sydney)",
+       "u": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Eucalyptus~tereticornis"
+      },
+      {
+       "t": "Eucalyptus tereticornis — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Eucalyptus_tereticornis"
+      },
+      {
+       "t": "Koala conservation — Brisbane City Council",
+       "u": "https://www.brisbane.qld.gov.au/environment-and-water/wildlife-and-conservation/koala-conservation"
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Scribbly gum",
+      "pt": "Eucalipto-rabiscado"
+     },
+     "sci": "Eucalyptus racemosa",
+     "text": {
+      "en": "Look for a smooth, pale trunk covered in zigzag doodles, as if someone had been practising handwriting on it. The scribbles are tunnels left by the tiny larvae of scribbly gum moths, which feed between layers of bark and show up when the old bark falls away. The tree prefers poor, sandy soils in dry open forest.",
+      "pt": "Procure um tronco liso e claro, coberto de rabiscos em zigue-zague, como se alguém tivesse treinado caligrafia nele. Os rabiscos são túneis deixados pelas larvas minúsculas de mariposas que se alimentam entre as camadas da casca e aparecem quando a casca velha cai. A árvore prefere solos pobres e arenosos em matas abertas e secas."
+     },
+     "where": {
+      "en": "Toohey Forest, Karawatha Forest and the bayside bushland of the Redlands",
+      "pt": "Toohey Forest, Karawatha Forest e as matas à beira da baía, nas Redlands"
+     },
+     "image": "File:Eucalyptus racemosa bark Weippin Street Conservation Area Cleaveland IMG 0071.jpg",
+     "sources": [
+      {
+       "t": "Eucalyptus racemosa — PlantNET (Royal Botanic Garden Sydney)",
+       "u": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Eucalyptus~racemosa"
+      },
+      {
+       "t": "Scribbly gum moth — Australian National Botanic Gardens",
+       "u": "https://www.anbg.gov.au/gardens/visiting/exploring/fauna/insects/ogmograptis.html"
+      },
+      {
+       "t": "Eucalyptus racemosa — Atlas of Living Australia",
+       "u": "https://bie.ala.org.au/species/https://id.biodiversity.org.au/node/apni/2914136"
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Spotted gum",
+      "pt": "Eucalipto-pintado"
+     },
+     "sci": "Corymbia citriodora subsp. variegata",
+     "text": {
+      "en": "A tall, straight tree whose smooth bark falls away in thin flakes, leaving the trunk mottled in white, pink and grey. It dominates dry open forest on the hills and ranges of south-east Queensland, and Brisbane City Council counts it among the critical trees for the city's gliders. The lemon-scented gum grown in parks and gardens is the northern form of the same species; a larger-leaved cousin, Corymbia henryi, grows only from the Brisbane area to northern New South Wales.",
+      "pt": "Árvore alta e reta, de casca lisa que se solta em lascas finas e deixa o tronco manchado de branco, rosa e cinza. Domina as matas secas e abertas dos morros e serras do sudeste de Queensland, e a prefeitura de Brisbane a inclui entre as árvores essenciais para os planadores da cidade. O eucalipto-limão (lemon-scented gum) de parques e jardins é a forma do norte da mesma espécie; já um parente de folhas maiores, Corymbia henryi, só existe da região de Brisbane ao norte de New South Wales."
+     },
+     "where": {
+      "en": "D'Aguilar National Park, the Chermside Hills Reserves, Samford Conservation Park and Daisy Hill Conservation Park",
+      "pt": "D'Aguilar National Park, Chermside Hills Reserves, Samford Conservation Park e Daisy Hill Conservation Park"
+     },
+     "image": "File:Corymbia variegata trunk Mount Annan.jpg",
+     "sources": [
+      {
+       "t": "Corymbia citriodora — EUCLID, Centre for Australian National Biodiversity Research",
+       "u": "https://apps.lucidcentral.org/euclid/text/entities/corymbia_citriodora.htm"
+      },
+      {
+       "t": "Corymbia citriodora — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Corymbia_citriodora"
+      },
+      {
+       "t": "Regional ecosystem details for 12.11.5 — Queensland Government",
+       "u": "https://apps.des.qld.gov.au/regional-ecosystems/details/?re=12.11.5"
+      },
+      {
+       "t": "Gliders Conservation Action Statement — Brisbane City Council",
+       "u": "https://www.brisbane.qld.gov.au/content/dam/brisbanecitycouncil/corpwebsite/environment-and-water/documents/gliders-conservation-action-statement.pdf.coredownload.pdf"
+      },
+      {
+       "t": "Chermside Hills Reserves — Brisbane City Council",
+       "u": "https://www.brisbane.qld.gov.au/clean-and-green/natural-environment-and-water/bushland-reserves/chermside-hills-reserves"
+      },
+      {
+       "t": "Wildlife of D'Aguilar National Park — WetlandInfo, Queensland Government",
+       "u": "https://wetlandinfo.des.qld.gov.au/wetlands/facts-maps/wildlife/?AreaID=national-park-daguilar"
+      },
+      {
+       "t": "Corymbia henryi — EUCLID, Centre for Australian National Biodiversity Research",
+       "u": "https://apps.lucidcentral.org/euclid/text/entities/corymbia_henryi.htm"
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Grey gum",
+      "pt": "Eucalipto-cinzento"
+     },
+     "sci": "Eucalyptus propinqua, Eucalyptus major",
+     "text": {
+      "en": "The grey gum sheds its old bark in strips, exposing patches of fresh orange that weather back to a dull grey with a slightly gritty feel. Two near-twins share the name here: the small-fruited grey gum, which can reach 40 metres, and the smaller Eucalyptus major. Both are on Brisbane City Council's list of koala food trees, and at Daisy Hill the state parks service suggests looking for the scratch marks koalas leave on the trunks.",
+      "pt": "O grey gum solta a casca velha em tiras e deixa à mostra manchas alaranjadas, que com o tempo voltam a um cinza fosco, levemente áspero ao toque. Dois quase gêmeos dividem o nome por aqui: o small-fruited grey gum, que pode chegar a 40 metros, e o Eucalyptus major, menor. Os dois estão na lista da prefeitura de Brisbane de árvores que alimentam os coalas, e no Daisy Hill o serviço estadual de parques sugere procurar nos troncos os arranhões deixados por eles."
+     },
+     "where": {
+      "en": "Daisy Hill Conservation Park, D'Aguilar National Park and Toohey Forest; Eucalyptus major also grows on Mt Coot-tha",
+      "pt": "Daisy Hill Conservation Park, D'Aguilar National Park e Toohey Forest; o Eucalyptus major também cresce no Mt Coot-tha"
+     },
+     "image": "File:Eucalyptus propinqua bark 7th Brigade Park Chermside P1030471.jpg",
+     "sources": [
+      {
+       "t": "Eucalyptus propinqua — EUCLID, Centre for Australian National Biodiversity Research",
+       "u": "https://apps.lucidcentral.org/euclid/text/entities/eucalyptus_propinqua.htm"
+      },
+      {
+       "t": "Eucalyptus major — EUCLID, Centre for Australian National Biodiversity Research",
+       "u": "https://apps.lucidcentral.org/euclid/text/entities/eucalyptus_major.htm"
+      },
+      {
+       "t": "Eucalyptus propinqua — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Eucalyptus_propinqua"
+      },
+      {
+       "t": "Know your Eucalypts: a guide to Eucalyptus identification in the Redlands — Redland City Council IndigiScapes",
+       "u": "https://koalagroup.asn.au/wp-content/uploads/2017/01/7943-Eucalyptus-Identification-Booklet.pdf"
+      },
+      {
+       "t": "Koala conservation — Brisbane City Council",
+       "u": "https://www.brisbane.qld.gov.au/environment-and-water/wildlife-and-conservation/koala-conservation"
+      },
+      {
+       "t": "Nature, culture and history — Daisy Hill Conservation Park, Queensland Parks and Wildlife Service",
+       "u": "https://parks.qld.gov.au/parks/daisy-hill/about/culture"
+      },
+      {
+       "t": "Wildlife of D'Aguilar National Park — WetlandInfo, Queensland Government",
+       "u": "https://wetlandinfo.des.qld.gov.au/wetlands/facts-maps/wildlife/?AreaID=national-park-daguilar"
+      },
+      {
+       "t": "Wildlife of Toohey Forest Conservation Park — WetlandInfo, Queensland Government",
+       "u": "https://wetlandinfo.des.qld.gov.au/wetlands/facts-maps/wildlife/?AreaID=conservation-park-toohey-forest"
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Tallowwood",
+      "pt": "Tallowwood"
+     },
+     "sci": "Eucalyptus microcorys",
+     "text": {
+      "en": "Rough, softly fibrous bark in shades of red-brown covers this tree right out to the small branches, and its glossy leaves are dark above and paler beneath. Tallowwood can reach 60 metres in tall forest and carries white to lemon-yellow flowers from late winter into summer. It comes second on Brisbane City Council's list of koala food trees, and the council also records greater gliders using tallowwoods in the local area.",
+      "pt": "O tallowwood (sem nome em português) tem casca áspera, de fibras macias e marrom-avermelhadas, que cobre a árvore até os galhos finos, e folhas brilhantes, escuras em cima e mais claras embaixo. Pode chegar a 60 metros nas matas altas e dá flores brancas a amarelo-limão do fim do inverno ao verão. Vem em segundo lugar na lista da prefeitura de Brisbane de árvores que alimentam os coalas, e a prefeitura também registra planadores-gigantes (greater gliders) usando a espécie na região."
+     },
+     "where": {
+      "en": "Daisy Hill Conservation Park, Toohey Forest and the Thylogale track in D'Aguilar National Park",
+      "pt": "Daisy Hill Conservation Park, Toohey Forest e a trilha Thylogale, no D'Aguilar National Park"
+     },
+     "image": "File:Eucalyptus microcorys, Raven Street Reserve, Chermside West, Queensland P1140406.jpg",
+     "sources": [
+      {
+       "t": "Eucalyptus microcorys — EUCLID, Centre for Australian National Biodiversity Research",
+       "u": "https://apps.lucidcentral.org/euclid/text/entities/eucalyptus_microcorys.htm"
+      },
+      {
+       "t": "Eucalyptus microcorys — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Eucalyptus_microcorys"
+      },
+      {
+       "t": "Koala conservation — Brisbane City Council",
+       "u": "https://www.brisbane.qld.gov.au/environment-and-water/wildlife-and-conservation/koala-conservation"
+      },
+      {
+       "t": "Gliders Conservation Action Statement — Brisbane City Council",
+       "u": "https://www.brisbane.qld.gov.au/content/dam/brisbanecitycouncil/corpwebsite/environment-and-water/documents/gliders-conservation-action-statement.pdf.coredownload.pdf"
+      },
+      {
+       "t": "Nature, culture and history — Daisy Hill Conservation Park, Queensland Parks and Wildlife Service",
+       "u": "https://parks.qld.gov.au/parks/daisy-hill/about/culture"
+      },
+      {
+       "t": "Thylogale track — D'Aguilar National Park, Queensland Parks and Wildlife Service",
+       "u": "https://parks.qld.gov.au/parks/daguilar/journeys/thylogale-walking-track"
+      },
+      {
+       "t": "Wildlife of Toohey Forest Conservation Park — WetlandInfo, Queensland Government",
+       "u": "https://wetlandinfo.des.qld.gov.au/wetlands/facts-maps/wildlife/?AreaID=conservation-park-toohey-forest"
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Blackbutt",
+      "pt": "Blackbutt"
+     },
+     "sci": "Eucalyptus pilularis",
+     "text": {
+      "en": "A tree in two halves: rough, finely fibrous grey-brown bark clothes the lower trunk, then gives way to smooth white or cream bark above, often marked with insect scribbles. Blackbutt is one of the giants of the east coast, reaching 70 metres in the best forests between southern New South Wales and K'gari (Fraser Island). The Latin name pilularis, \"little pill\", describes the rounded gumnuts, and Land for Wildlife counts the species among the koala food trees of south-east Queensland.",
+      "pt": "Uma árvore em duas metades: casca áspera, de fibras finas e cinza-amarronzada, cobre a parte de baixo do tronco e depois dá lugar a uma casca lisa, branca ou creme, muitas vezes rabiscada por insetos. O blackbutt é um dos gigantes da costa leste e chega a 70 metros nas melhores matas, do sul de New South Wales até K'gari (Fraser Island). O nome latino pilularis, \"pilulazinha\", descreve os frutos arredondados, e o programa Land for Wildlife inclui a espécie entre as que alimentam os coalas no sudeste de Queensland."
+     },
+     "where": {
+      "en": "D'Aguilar National Park, Venman Bushland National Park and Naree Budjong Djara National Park on North Stradbroke Island (Minjerribah)",
+      "pt": "D'Aguilar National Park, Venman Bushland National Park e Naree Budjong Djara National Park, na North Stradbroke Island (Minjerribah)"
+     },
+     "image": "File:Blackbutt at Turiban Reserve.jpg",
+     "sources": [
+      {
+       "t": "Eucalyptus pilularis — EUCLID, Centre for Australian National Biodiversity Research",
+       "u": "https://apps.lucidcentral.org/euclid/text/entities/eucalyptus_pilularis.htm"
+      },
+      {
+       "t": "Eucalyptus pilularis — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Eucalyptus_pilularis"
+      },
+      {
+       "t": "Know your Eucalypts: a guide to Eucalyptus identification in the Redlands — Redland City Council IndigiScapes",
+       "u": "https://koalagroup.asn.au/wp-content/uploads/2017/01/7943-Eucalyptus-Identification-Booklet.pdf"
+      },
+      {
+       "t": "Note A4: Koalas — Land for Wildlife South East Queensland",
+       "u": "https://www.lfwseq.org.au/wp-content/uploads/2022/05/LfW-Note-ANIMALS-A4_Koalas_WEB.pdf"
+      },
+      {
+       "t": "Wildlife of D'Aguilar National Park — WetlandInfo, Queensland Government",
+       "u": "https://wetlandinfo.des.qld.gov.au/wetlands/facts-maps/wildlife/?AreaID=national-park-daguilar"
+      },
+      {
+       "t": "Wildlife of Naree Budjong Djara National Park — WetlandInfo, Queensland Government",
+       "u": "https://wetlandinfo.des.qld.gov.au/wetlands/facts-maps/wildlife/?AreaID=national-park-naree-budjong-djara"
+      },
+      {
+       "t": "Wildlife of Venman Bushland National Park — WetlandInfo, Queensland Government",
+       "u": "https://wetlandinfo.des.qld.gov.au/wetlands/facts-maps/wildlife/?AreaID=national-park-venman-bushland"
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Flooded gum",
+      "pt": "Eucalipto-grandis"
+     },
+     "sci": "Eucalyptus grandis",
+     "text": {
+      "en": "Also called rose gum, this is the tall, straight tree of wet gullies and creek flats: a powdery white or pale grey trunk rising from a short stocking of rough bark at the base. Mature trees reach about 50 metres, and the Latin name grandis simply means large. In D'Aguilar National Park, the giants beside the Piccabeen walk and the Westside track are Sydney blue gums, a close and very similar relative.",
+      "pt": "Chamado de flooded gum ou rose gum, é a árvore alta e reta das grotas úmidas e das várzeas de córrego: tronco branco ou cinza-claro, coberto por um pó fino, saindo de uma \"meia\" curta de casca áspera na base. As árvores adultas chegam a uns 50 metros, e o nome latino grandis quer dizer apenas \"grande\". No D'Aguilar National Park, os gigantes à beira das trilhas Piccabeen walk e Westside track são Sydney blue gums, um parente próximo e muito parecido."
+     },
+     "where": {
+      "en": "Wet gullies and creek flats in D'Aguilar National Park and the hills of the Moreton Bay council area",
+      "pt": "Grotas úmidas e várzeas de córrego no D'Aguilar National Park e nos morros da área de Moreton Bay"
+     },
+     "image": "File:Eucalyptus grandis tall open forest Mt Spec national park Paluma North Queensland July 1984 IMG 0057 (3).jpg",
+     "sources": [
+      {
+       "t": "Eucalyptus grandis — EUCLID, Centre for Australian National Biodiversity Research",
+       "u": "https://apps.lucidcentral.org/euclid/text/entities/eucalyptus_grandis.htm"
+      },
+      {
+       "t": "Eucalyptus grandis — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Eucalyptus_grandis"
+      },
+      {
+       "t": "Regional ecosystem details for 12.3.2 — Queensland Government",
+       "u": "https://apps.des.qld.gov.au/regional-ecosystems/details/?re=12.3.2"
+      },
+      {
+       "t": "Wildlife of D'Aguilar National Park — WetlandInfo, Queensland Government",
+       "u": "https://wetlandinfo.des.qld.gov.au/wetlands/facts-maps/wildlife/?AreaID=national-park-daguilar"
+      },
+      {
+       "t": "Wildlife of Moreton Bay local government area — WetlandInfo, Queensland Government",
+       "u": "https://wetlandinfo.des.qld.gov.au/wetlands/facts-maps/wildlife/?AreaID=lga-moreton-bay"
+      },
+      {
+       "t": "Piccabeen walk — D'Aguilar National Park, Queensland Parks and Wildlife Service",
+       "u": "https://parks.qld.gov.au/parks/daguilar/journeys/piccabeen-walk"
+      },
+      {
+       "t": "Westside track — D'Aguilar National Park, Queensland Parks and Wildlife Service",
+       "u": "https://parks.qld.gov.au/parks/daguilar/journeys/westside-track"
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Ironbarks",
+      "pt": "Ironbarks (eucaliptos casca-de-ferro)"
+     },
+     "sci": "Eucalyptus siderophloia, Eucalyptus crebra",
+     "text": {
+      "en": "Ironbarks never shed their bark. It builds up year after year into a hard, deeply furrowed armour, dark grey to black, from the base of the trunk to the small branches; siderophloia is simply Greek for \"iron bark\". Two species are common here: the grey ironbark, and the narrow-leaved ironbark with its slim, dull grey-green leaves. Both carry white flowers, and Land for Wildlife lists both among the koala food trees of south-east Queensland.",
+      "pt": "Os ironbarks nunca trocam de casca. Ela se acumula ano após ano até virar uma armadura dura, de sulcos fundos, entre o cinza-escuro e o preto, da base do tronco aos galhos finos; siderophloia é simplesmente \"casca de ferro\" em grego. Duas espécies são comuns por aqui: o grey ironbark e o narrow-leaved ironbark, de folhas estreitas e verde-acinzentadas. As duas dão flores brancas, e o programa Land for Wildlife inclui ambas entre as árvores que alimentam os coalas no sudeste de Queensland."
+     },
+     "where": {
+      "en": "Samford Conservation Park (Ironbark Gully and the Crebra circuit) and D'Aguilar National Park",
+      "pt": "Samford Conservation Park (Ironbark Gully e a trilha Crebra circuit) e D'Aguilar National Park"
+     },
+     "image": "File:Eucalyptus crebra bark 7th Brigade Park Chermside P1080971.jpg",
+     "sources": [
+      {
+       "t": "Eucalyptus siderophloia — EUCLID, Centre for Australian National Biodiversity Research",
+       "u": "https://apps.lucidcentral.org/euclid/text/entities/eucalyptus_siderophloia.htm"
+      },
+      {
+       "t": "Eucalyptus crebra — EUCLID, Centre for Australian National Biodiversity Research",
+       "u": "https://apps.lucidcentral.org/euclid/text/entities/eucalyptus_crebra.htm"
+      },
+      {
+       "t": "Learn about eucalypts — EUCLID, Centre for Australian National Biodiversity Research",
+       "u": "https://apps.lucidcentral.org/euclid/text/intro/learn.htm"
+      },
+      {
+       "t": "Eucalyptus siderophloia — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Eucalyptus_siderophloia"
+      },
+      {
+       "t": "Eucalyptus crebra — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Eucalyptus_crebra"
+      },
+      {
+       "t": "Know your Eucalypts: a guide to Eucalyptus identification in the Redlands — Redland City Council IndigiScapes",
+       "u": "https://koalagroup.asn.au/wp-content/uploads/2017/01/7943-Eucalyptus-Identification-Booklet.pdf"
+      },
+      {
+       "t": "Note A4: Koalas — Land for Wildlife South East Queensland",
+       "u": "https://www.lfwseq.org.au/wp-content/uploads/2022/05/LfW-Note-ANIMALS-A4_Koalas_WEB.pdf"
+      },
+      {
+       "t": "About — Samford Conservation Park, Queensland Parks and Wildlife Service",
+       "u": "https://parks.qld.gov.au/parks/samford/about"
+      },
+      {
+       "t": "Wildlife of D'Aguilar National Park — WetlandInfo, Queensland Government",
+       "u": "https://wetlandinfo.des.qld.gov.au/wetlands/facts-maps/wildlife/?AreaID=national-park-daguilar"
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Pink bloodwood",
+      "pt": "Pink bloodwood"
+     },
+     "sci": "Corymbia intermedia",
+     "text": {
+      "en": "Bloodwoods wear rough bark broken into small, tile-like plates, and on the pink bloodwood that grey-brown mosaic runs all the way to the small branches. Common across the region, it flowers white in summer and then carries urn-shaped gumnuts up to two centimetres long. The group is named for the dark red gum, or kino, that collects in the wood. Squirrel gliders have been recorded biting into the bark to lick the sap, and Brisbane City Council notes greater gliders using local trees.",
+      "pt": "Os bloodwoods (\"madeira-de-sangue\") têm casca áspera, quebrada em plaquinhas que lembram ladrilhos, e no pink bloodwood esse mosaico marrom-acinzentado vai até os galhos finos. Comum em toda a região, floresce em branco no verão e depois carrega frutos lenhosos em forma de urna, de até dois centímetros. O grupo deve o nome à goma vermelho-escura, o quino, que se acumula na madeira. Já se registraram petauros-esquilo mordendo a casca para lamber a seiva, e a prefeitura de Brisbane cita planadores-gigantes (greater gliders) usando a espécie na região."
+     },
+     "where": {
+      "en": "Toohey Forest, the Chermside Hills Reserves, Daisy Hill Conservation Park, D'Aguilar National Park and Bribie Island National Park",
+      "pt": "Toohey Forest, Chermside Hills Reserves, Daisy Hill Conservation Park, D'Aguilar National Park e Bribie Island National Park"
+     },
+     "image": "File:Corymbia intermedia bark 7th Brigade Park Chermside P1030154.jpg",
+     "sources": [
+      {
+       "t": "Corymbia intermedia — EUCLID, Centre for Australian National Biodiversity Research",
+       "u": "https://apps.lucidcentral.org/euclid/text/entities/corymbia_intermedia.htm"
+      },
+      {
+       "t": "Corymbia intermedia — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Corymbia_intermedia"
+      },
+      {
+       "t": "Know your Eucalypts: a guide to Eucalyptus identification in the Redlands — Redland City Council IndigiScapes",
+       "u": "https://koalagroup.asn.au/wp-content/uploads/2017/01/7943-Eucalyptus-Identification-Booklet.pdf"
+      },
+      {
+       "t": "Eucalypts: Eucalyptus, Corymbia, Angophora — Australian Native Plants Society (Australia)",
+       "u": "https://anpsa.org.au/genera/eucalypts-eucalyptus-corymbia-angophora/"
+      },
+      {
+       "t": "Gliders Conservation Action Statement — Brisbane City Council",
+       "u": "https://www.brisbane.qld.gov.au/content/dam/brisbanecitycouncil/corpwebsite/environment-and-water/documents/gliders-conservation-action-statement.pdf.coredownload.pdf"
+      },
+      {
+       "t": "Wildlife of Toohey Forest Conservation Park — WetlandInfo, Queensland Government",
+       "u": "https://wetlandinfo.des.qld.gov.au/wetlands/facts-maps/wildlife/?AreaID=conservation-park-toohey-forest"
+      },
+      {
+       "t": "Chermside Hills Reserves — Brisbane City Council",
+       "u": "https://www.brisbane.qld.gov.au/clean-and-green/natural-environment-and-water/bushland-reserves/chermside-hills-reserves"
+      },
+      {
+       "t": "Wildlife of Bribie Island National Park — WetlandInfo, Queensland Government",
+       "u": "https://wetlandinfo.des.qld.gov.au/wetlands/facts-maps/wildlife/?AreaID=national-park-bribie-island"
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Swamp mahogany",
+      "pt": "Eucalipto-robusta"
+     },
+     "sci": "Eucalyptus robusta",
+     "text": {
+      "en": "The eucalypt with wet feet: it grows in swampy ground on the coastal lowlands and the bay islands, often scattered among paperbarks. Look for thick, spongy, red-brown bark, broad glossy leaves and spindle-shaped buds with a long beak, opening into white or cream flowers from late autumn through winter. The gumnuts are cylindrical. Swamp mahogany appears on the koala food tree lists of both Brisbane City Council and Land for Wildlife.",
+      "pt": "O eucalipto de pé molhado: cresce em terreno encharcado nas baixadas do litoral e nas ilhas da baía, muitas vezes espalhado entre as melaleucas. Procure a casca grossa, esponjosa e marrom-avermelhada, as folhas largas e brilhantes e os botões em forma de fuso, de bico comprido, que se abrem em flores brancas ou creme do fim do outono ao inverno. Os frutos são cilíndricos. A espécie está nas listas de árvores que alimentam os coalas da prefeitura de Brisbane e do programa Land for Wildlife."
+     },
+     "where": {
+      "en": "Bribie Island National Park, Naree Budjong Djara National Park on North Stradbroke Island (Minjerribah) and swampy ground along the Redlands coast",
+      "pt": "Bribie Island National Park, Naree Budjong Djara National Park, na North Stradbroke Island (Minjerribah), e terrenos alagados do litoral das Redlands"
+     },
+     "image": "File:Eucalyptus robusta bark 7th Brigade Park Chermside L1020975.jpg",
+     "sources": [
+      {
+       "t": "Eucalyptus robusta — EUCLID, Centre for Australian National Biodiversity Research",
+       "u": "https://apps.lucidcentral.org/euclid/text/entities/eucalyptus_robusta.htm"
+      },
+      {
+       "t": "Eucalyptus robusta — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Eucalyptus_robusta"
+      },
+      {
+       "t": "Know your Eucalypts: a guide to Eucalyptus identification in the Redlands — Redland City Council IndigiScapes",
+       "u": "https://koalagroup.asn.au/wp-content/uploads/2017/01/7943-Eucalyptus-Identification-Booklet.pdf"
+      },
+      {
+       "t": "Regional ecosystem details for 12.3.5 — Queensland Government",
+       "u": "https://apps.des.qld.gov.au/regional-ecosystems/details/?re=12.3.5"
+      },
+      {
+       "t": "Koala conservation — Brisbane City Council",
+       "u": "https://www.brisbane.qld.gov.au/environment-and-water/wildlife-and-conservation/koala-conservation"
+      },
+      {
+       "t": "Note A4: Koalas — Land for Wildlife South East Queensland",
+       "u": "https://www.lfwseq.org.au/wp-content/uploads/2022/05/LfW-Note-ANIMALS-A4_Koalas_WEB.pdf"
+      },
+      {
+       "t": "Wildlife of Bribie Island National Park — WetlandInfo, Queensland Government",
+       "u": "https://wetlandinfo.des.qld.gov.au/wetlands/facts-maps/wildlife/?AreaID=national-park-bribie-island"
+      },
+      {
+       "t": "Wildlife of Naree Budjong Djara National Park — WetlandInfo, Queensland Government",
+       "u": "https://wetlandinfo.des.qld.gov.au/wetlands/facts-maps/wildlife/?AreaID=national-park-naree-budjong-djara"
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Moreton Bay ash",
+      "pt": "Moreton Bay ash"
+     },
+     "sci": "Corymbia tessellaris",
+     "text": {
+      "en": "A tree in two outfits: the lowest few metres of the trunk are wrapped in dark, rough bark cracked into little squares, which stops abruptly and gives way to smooth, whitish bark above. That chequered stocking is what tessellaris means. The crown is light, with narrow leaves on slender branches, and the gumnuts are thin-walled. Also called carbeen, the species ranges from northern New South Wales up to Cape York and southern New Guinea.",
+      "pt": "Uma árvore de duas roupas: os primeiros metros do tronco são cobertos por uma casca escura e áspera, rachada em quadradinhos, que termina de repente e dá lugar a uma casca lisa e esbranquiçada. Essa \"meia\" quadriculada é o que tessellaris quer dizer. A copa é leve, de folhas estreitas em galhos finos, e os frutos têm parede fina. Também chamada de carbeen, a espécie vai do norte de New South Wales até o Cape York e o sul da Nova Guiné."
+     },
+     "where": {
+      "en": "Open forest and creek flats, mostly in the Brisbane and Ipswich council areas; also planted in parks",
+      "pt": "Matas abertas e várzeas de córrego, principalmente nas áreas de Brisbane e Ipswich; também plantada em parques"
+     },
+     "image": "File:Corymbia tessellaris bark, Marchant Park, Aspley IMGP1093.jpg",
+     "sources": [
+      {
+       "t": "Corymbia tessellaris — EUCLID, Centre for Australian National Biodiversity Research",
+       "u": "https://apps.lucidcentral.org/euclid/text/entities/corymbia_tessellaris.htm"
+      },
+      {
+       "t": "Corymbia tessellaris — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Corymbia_tessellaris"
+      },
+      {
+       "t": "Know your Eucalypts: a guide to Eucalyptus identification in the Redlands — Redland City Council IndigiScapes",
+       "u": "https://koalagroup.asn.au/wp-content/uploads/2017/01/7943-Eucalyptus-Identification-Booklet.pdf"
+      },
+      {
+       "t": "Wildlife of Brisbane local government area — WetlandInfo, Queensland Government",
+       "u": "https://wetlandinfo.des.qld.gov.au/wetlands/facts-maps/wildlife/?AreaID=lga-brisbane"
+      },
+      {
+       "t": "Wildlife of Ipswich local government area — WetlandInfo, Queensland Government",
+       "u": "https://wetlandinfo.des.qld.gov.au/wetlands/facts-maps/wildlife/?AreaID=lga-ipswich"
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Rusty gum",
+      "pt": "Angófora (rusty gum)"
+     },
+     "sci": "Angophora leiocarpa",
+     "text": {
+      "en": "Not a eucalyptus in the strict sense: angophoras are the third genus of gum trees, told apart by leaves set in opposite pairs and by flower buds that have small petals instead of a cap. The rusty gum, also called smooth-barked apple, sheds its bark in small patches to leave a smooth trunk in pink, orange and grey. It grows to about 25 metres, usually on sandy or sandstone soils.",
+      "pt": "Não é um eucalipto no sentido estrito: as angóforas são o terceiro gênero dos gum trees e se distinguem pelas folhas em pares opostos e pelos botões de flor com pequenas pétalas no lugar da tampinha. O rusty gum, também chamado de smooth-barked apple, solta a casca em pequenas placas e fica com o tronco liso, em tons de rosa, laranja e cinza. Chega a uns 25 metros, em geral em solos arenosos ou de arenito."
+     },
+     "where": {
+      "en": "Daisy Hill, Samford and Plunkett conservation parks, Freshwater National Park and North Stradbroke Island (Minjerribah)",
+      "pt": "Daisy Hill, Samford e Plunkett (conservation parks), Freshwater National Park e North Stradbroke Island (Minjerribah)"
+     },
+     "image": "File:Angophora leiocarpa Little Cabbage Tree Creek Quarrion Court Taigum L1090383.jpg",
+     "sources": [
+      {
+       "t": "Angophora leiocarpa — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Angophora_leiocarpa"
+      },
+      {
+       "t": "Angophora leiocarpa — PlantNET (Royal Botanic Garden Sydney)",
+       "u": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Angophora~leiocarpa"
+      },
+      {
+       "t": "Know your Eucalypts: a guide to Eucalyptus identification in the Redlands — Redland City Council IndigiScapes",
+       "u": "https://koalagroup.asn.au/wp-content/uploads/2017/01/7943-Eucalyptus-Identification-Booklet.pdf"
+      },
+      {
+       "t": "Eucalypts: Eucalyptus, Corymbia, Angophora — Australian Native Plants Society (Australia)",
+       "u": "https://anpsa.org.au/genera/eucalypts-eucalyptus-corymbia-angophora/"
+      },
+      {
+       "t": "Wildlife of Daisy Hill Conservation Park — WetlandInfo, Queensland Government",
+       "u": "https://wetlandinfo.des.qld.gov.au/wetlands/facts-maps/wildlife/?AreaID=conservation-park-daisy-hill"
+      },
+      {
+       "t": "Wildlife of Samford Conservation Park — WetlandInfo, Queensland Government",
+       "u": "https://wetlandinfo.des.qld.gov.au/wetlands/facts-maps/wildlife/?AreaID=conservation-park-samford"
+      },
+      {
+       "t": "Wildlife of Freshwater National Park — WetlandInfo, Queensland Government",
+       "u": "https://wetlandinfo.des.qld.gov.au/wetlands/facts-maps/wildlife/?AreaID=national-park-freshwater"
+      },
+      {
+       "t": "Wildlife of Naree Budjong Djara National Park — WetlandInfo, Queensland Government",
+       "u": "https://wetlandinfo.des.qld.gov.au/wetlands/facts-maps/wildlife/?AreaID=national-park-naree-budjong-djara"
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Queensland white stringybark",
+      "pt": "Queensland white stringybark"
+     },
+     "sci": "Eucalyptus tindaliae",
+     "text": {
+      "en": "Stringybarks are named for bark that can be pulled off in long fibres: grey, rough and stringy from the ground to the branches. This one, also known as Tindal's stringybark, grows to around 30 metres, with white flowers and leaves the same green on both sides. EUCLID, the national eucalypt key, warns that the stringybarks of south-east Queensland are hard to tell apart. At Daisy Hill the state parks service names it among the trees koalas feed on.",
+      "pt": "Os stringybarks devem o nome à casca que sai em fibras compridas: cinza, áspera e fibrosa do chão aos galhos. Este, também conhecido como Tindal's stringybark, chega a uns 30 metros, com flores brancas e folhas do mesmo verde dos dois lados. O EUCLID, a chave nacional de identificação de eucaliptos, avisa que os stringybarks do sudeste de Queensland são difíceis de distinguir uns dos outros. No Daisy Hill, o serviço estadual de parques cita a espécie entre as árvores que alimentam os coalas."
+     },
+     "where": {
+      "en": "Daisy Hill Conservation Park, Toohey Forest, Springwood Conservation Park and D'Aguilar National Park",
+      "pt": "Daisy Hill Conservation Park, Toohey Forest, Springwood Conservation Park e D'Aguilar National Park"
+     },
+     "image": "File:Eucalyptus tindaliae stringybark.jpg",
+     "sources": [
+      {
+       "t": "Eucalyptus tindaliae — EUCLID, Centre for Australian National Biodiversity Research",
+       "u": "https://apps.lucidcentral.org/euclid/text/entities/eucalyptus_tindaliae.htm"
+      },
+      {
+       "t": "Eucalyptus tindaliae — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Eucalyptus_tindaliae"
+      },
+      {
+       "t": "Know your Eucalypts: a guide to Eucalyptus identification in the Redlands — Redland City Council IndigiScapes",
+       "u": "https://koalagroup.asn.au/wp-content/uploads/2017/01/7943-Eucalyptus-Identification-Booklet.pdf"
+      },
+      {
+       "t": "Nature, culture and history — Daisy Hill Conservation Park, Queensland Parks and Wildlife Service",
+       "u": "https://parks.qld.gov.au/parks/daisy-hill/about/culture"
+      },
+      {
+       "t": "Wildlife of Daisy Hill Conservation Park — WetlandInfo, Queensland Government",
+       "u": "https://wetlandinfo.des.qld.gov.au/wetlands/facts-maps/wildlife/?AreaID=conservation-park-daisy-hill"
+      },
+      {
+       "t": "Wildlife of Toohey Forest Conservation Park — WetlandInfo, Queensland Government",
+       "u": "https://wetlandinfo.des.qld.gov.au/wetlands/facts-maps/wildlife/?AreaID=conservation-park-toohey-forest"
+      },
+      {
+       "t": "Wildlife of D'Aguilar National Park — WetlandInfo, Queensland Government",
+       "u": "https://wetlandinfo.des.qld.gov.au/wetlands/facts-maps/wildlife/?AreaID=national-park-daguilar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "flowers-shrubs",
+   "name": {
+    "en": "Flowers and shrubs",
+    "pt": "Flores e arbustos"
+   },
+   "intro": {
+    "en": "Most Australian wildflowers are shrubs and climbers rather than bedding flowers, and many are built for nectar-feeding birds. Late winter and spring are the showiest seasons in the bush, when wattles, peas and climbers flower together.",
+    "pt": "A maioria das flores silvestres australianas vem de arbustos e trepadeiras, e não de canteiros, e muitas são feitas para aves que se alimentam de néctar. O fim do inverno e a primavera são as estações mais vistosas na mata, quando acácias, ervilhas nativas e trepadeiras florescem juntas."
+   },
+   "animals": [
+    {
+     "name": {
+      "en": "Brisbane wattle",
+      "pt": "Acácia-de-brisbane"
+     },
+     "sci": "Acacia fimbriata",
+     "text": {
+      "en": "A bushy shrub or small tree with narrow, fringed leaves and masses of fluffy, golden ball-shaped flowers from mid-winter into spring. After community consultation in 2023, Brisbane City Council chose it as an additional floral emblem, alongside the red poinsettia picked back in 1930. Bees, butterflies and small birds all visit the flowers.",
+      "pt": "Arbusto cheio ou arvoreta de folhas estreitas e franjadas, que do meio do inverno até a primavera se cobre de bolinhas felpudas douradas. Depois de uma consulta pública em 2023, a prefeitura de Brisbane escolheu a espécie como emblema floral adicional da cidade, ao lado do bico-de-papagaio vermelho escolhido lá em 1930. Abelhas, borboletas e passarinhos visitam as flores."
+     },
+     "where": {
+      "en": "Toohey Forest, Mt Coot-tha and the creeks of Toowong, Paddington and Yeronga; also Downfall Creek at Chermside",
+      "pt": "Toohey Forest, Mt Coot-tha e os córregos de Toowong, Paddington e Yeronga; também o Downfall Creek, em Chermside"
+     },
+     "image": "File:Acacia fimbriata at Downfall Creek 7th Brigade Park Chermside P1140333.jpg",
+     "sources": [
+      {
+       "t": "Brisbane's additional floral emblem — Brisbane City Council",
+       "u": "https://brisbane.qld.gov.au/about-council/council-information-and-rates/council-history/symbols-used-by-council/brisbane-additional-floral-emblem-community-consultation"
+      },
+      {
+       "t": "Acacia fimbriata — PlantNET (Royal Botanic Garden Sydney)",
+       "u": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Acacia~fimbriata"
+      },
+      {
+       "t": "Where to see jacarandas and spring flowers in Brisbane — Brisbane City Council",
+       "u": "https://www.brisbane.qld.gov.au/about-council/your-brisbane/things-to-do-and-see/lifestyle/where-to-see-jacarandas-and-spring-flowers-in-brisbane"
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Poinsettia",
+      "pt": "Bico-de-papagaio"
+     },
+     "sci": "Euphorbia pulcherrima",
+     "text": {
+      "en": "Brisbane's original floral emblem, chosen by the people of the city in 1930, even though it comes from Mexico and Central America. The red 'petals' are really coloured leaves called bracts surrounding small yellowish true flowers. Since 2023 it has shared the title with a local native, the Brisbane wattle.",
+      "pt": "O primeiro emblema floral de Brisbane, escolhido pelos moradores em 1930, apesar de vir do México e da América Central. As \"pétalas\" vermelhas são na verdade folhas coloridas, as brácteas, em volta das verdadeiras flores, pequenas e amareladas. Desde 2023 divide o posto com uma nativa daqui, a acácia-de-brisbane."
+     },
+     "where": {
+      "en": "Suburban gardens, especially in older suburbs",
+      "pt": "Jardins de casas, principalmente nos bairros mais antigos"
+     },
+     "image": "File:Red Poinsettia (5103833892).jpg",
+     "sources": [
+      {
+       "t": "Brisbane's additional floral emblem — Brisbane City Council",
+       "u": "https://brisbane.qld.gov.au/about-council/council-information-and-rates/council-history/symbols-used-by-council/brisbane-additional-floral-emblem-community-consultation"
+      },
+      {
+       "t": "Poinsettia — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Poinsettia"
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Weeping bottlebrush",
+      "pt": "Escova-de-garrafa-chorona"
+     },
+     "sci": "Callistemon viminalis",
+     "text": {
+      "en": "Drooping branches tipped with bright red brushes of stamens, mainly in spring and early summer and sometimes again later. In the wild it lines rocky creeks; in town it is a classic garden and street shrub. Nectar-feeding birds visit the flowers.",
+      "pt": "Galhos pendentes com pontas de escovinhas vermelhas de estames, principalmente na primavera e no começo do verão, às vezes de novo mais tarde. Na natureza margeia riachos pedregosos; na cidade é um arbusto clássico de jardins e calçadas. Aves que se alimentam de néctar visitam as flores."
+     },
+     "where": {
+      "en": "Creeks at Mt Coot-tha and Enoggera Reservoir; streets and gardens everywhere, for example in Geebung",
+      "pt": "Córregos no Mt Coot-tha e no Enoggera Reservoir; ruas e jardins de toda a cidade, como em Geebung"
+     },
+     "image": "File:Melaleuca viminalis Sunbury Street Geebung L1010185.jpg",
+     "sources": [
+      {
+       "t": "Callistemon viminalis — PlantNET (Royal Botanic Garden Sydney)",
+       "u": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Callistemon~viminalis"
+      },
+      {
+       "t": "Callistemon viminalis — Atlas of Living Australia",
+       "u": "https://bie.ala.org.au/species/https://id.biodiversity.org.au/taxon/apni/51781738"
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Grass tree",
+      "pt": "Árvore-capim"
+     },
+     "sci": "Xanthorrhoea johnsonii",
+     "text": {
+      "en": "A blackened trunk topped by a fountain of thin, grassy leaves, sometimes with a flower spike shooting up like a spear. Grass trees grow very slowly and often flower after a bushfire; their resin was an important adhesive for Aboriginal toolmakers. Like all native plants in Queensland they are protected by law, so admire them in the bush and buy any for your garden from a licensed nursery.",
+      "pt": "Um tronco enegrecido coroado por uma cascata de folhas finas como capim, às vezes com uma haste de flores que sobe feito lança. As árvores-capim crescem muito devagar e costumam florir depois de incêndios; sua resina era um adesivo importante para os povos aborígenes fazerem ferramentas. Como todas as plantas nativas de Queensland, são protegidas por lei: admire-as na mata e, se quiser uma no jardim, compre em viveiro autorizado."
+     },
+     "where": {
+      "en": "Toohey Forest has large stands; also Karawatha Forest and Mt Coot-tha",
+      "pt": "A Toohey Forest tem grandes grupos delas; também a Karawatha Forest e o Mt Coot-tha"
+     },
+     "image": "File:Grass trees in Toohey Forest, Nathan, Brisbane, Queensland.JPG",
+     "sources": [
+      {
+       "t": "Xanthorrhoea johnsonii — PlantNET (Royal Botanic Garden Sydney)",
+       "u": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Xanthorrhoea~johnsonii"
+      },
+      {
+       "t": "Xanthorrhoea — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Xanthorrhoea"
+      },
+      {
+       "t": "Harvesting protected plants — Queensland Government",
+       "u": "https://www.qld.gov.au/environment/plants-animals/plants/protected-plants/harvesting"
+      },
+      {
+       "t": "Xanthorrhoea johnsonii — Atlas of Living Australia",
+       "u": "https://bie.ala.org.au/species/https://id.biodiversity.org.au/node/apni/2888002"
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Native rosella",
+      "pt": "Hibisco-australiano"
+     },
+     "sci": "Hibiscus heterophyllus",
+     "text": {
+      "en": "A prickly-stemmed shrub or small tree with classic hibiscus flowers in white, pale pink or yellow, each with a dark red-purple centre, from spring into summer. It grows in open forest and on rainforest edges near the coast. Aboriginal people used the strong bark fibre for nets and bags.",
+      "pt": "Arbusto ou arvoreta de caule espinhento com flores típicas de hibisco, brancas, rosa-claro ou amarelas, cada uma com o centro vermelho-arroxeado, da primavera ao verão. Cresce em matas abertas e bordas de floresta tropical perto do litoral. Os povos aborígenes usavam a fibra resistente da casca para fazer redes e bolsas."
+     },
+     "where": {
+      "en": "Bushland at Mt Coot-tha, Enoggera Reservoir and D'Aguilar National Park; also in native gardens",
+      "pt": "Matas do Mt Coot-tha, do Enoggera Reservoir e do D'Aguilar National Park; também em jardins de plantas nativas"
+     },
+     "image": "File:Hibiscus heterophyllus flower.jpg",
+     "sources": [
+      {
+       "t": "Hibiscus heterophyllus — PlantNET (Royal Botanic Garden Sydney)",
+       "u": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Hibiscus~heterophyllus"
+      },
+      {
+       "t": "Hibiscus heterophyllus — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Hibiscus_heterophyllus"
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Wonga vine",
+      "pt": "Trepadeira-wonga"
+     },
+     "sci": "Pandorea pandorana",
+     "text": {
+      "en": "A vigorous native climber that from winter to early summer hangs out clusters of small trumpet flowers, usually creamy with maroon or purple markings in the throat. It scrambles through rainforest edges and moist, rocky gullies. A tough choice for covering a fence with something local.",
+      "pt": "Trepadeira nativa e vigorosa que, do inverno ao início do verão, solta cachos de florzinhas em forma de trombeta, geralmente creme com pintas vinho ou roxas na garganta. Sobe pelas bordas da floresta tropical e por grotas úmidas e pedregosas. Boa opção para cobrir uma cerca com algo daqui."
+     },
+     "where": {
+      "en": "Toohey Forest, Mt Coot-tha and D'Aguilar National Park",
+      "pt": "Toohey Forest, Mt Coot-tha e D'Aguilar National Park"
+     },
+     "image": "File:Pandorea pandorana mygarden.jpg",
+     "sources": [
+      {
+       "t": "Pandorea pandorana — PlantNET (Royal Botanic Garden Sydney)",
+       "u": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Pandorea~pandorana"
+      },
+      {
+       "t": "Pandorea pandorana — Atlas of Living Australia",
+       "u": "https://bie.ala.org.au/species/https://id.biodiversity.org.au/taxon/apni/51269199"
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Purple coral pea",
+      "pt": "Hardenbérgia"
+     },
+     "sci": "Hardenbergia violacea",
+     "text": {
+      "en": "A slender twining plant that splashes the bush with sprays of small purple pea flowers, mostly in late winter and spring. It sprawls over the ground or climbs through shrubs in dry forest. Also sold as false sarsaparilla or happy wanderer, it is an easy native for garden fences.",
+      "pt": "Planta fina e trepadeira que salpica a mata com cachinhos de florzinhas roxas de ervilha, principalmente no fim do inverno e na primavera. Espalha-se pelo chão ou sobe pelos arbustos nas matas secas. Também vendida como false sarsaparilla ou happy wanderer, é uma nativa fácil para cercas de jardim."
+     },
+     "where": {
+      "en": "Mt Coot-tha, Toohey Forest, Raven Street Reserve (Chermside West) and Karawatha Forest",
+      "pt": "Mt Coot-tha, Toohey Forest, Raven Street Reserve (Chermside West) e Karawatha Forest"
+     },
+     "image": "File:Hardenbergia violacea, Raven Street Reserve, Chermside West, Queensland P1140457.jpg",
+     "sources": [
+      {
+       "t": "Hardenbergia violacea — PlantNET (Royal Botanic Garden Sydney)",
+       "u": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Hardenbergia~violacea"
+      },
+      {
+       "t": "Hardenbergia violacea — Atlas of Living Australia",
+       "u": "https://bie.ala.org.au/species/https://id.biodiversity.org.au/node/apni/2894403"
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Cooktown orchid",
+      "pt": "Orquídea-de-cooktown"
+     },
+     "sci": "Dendrobium bigibbum",
+     "text": {
+      "en": "Queensland's floral emblem since 1959, with sprays of mauve to purple flowers on cane-like stems. It grows wild only in far north Queensland, so you will not find it in Brisbane's bush; here it lives in gardens and orchid collections. Botanists still debate its exact name, and it is also sold as Dendrobium phalaenopsis.",
+      "pt": "Emblema floral de Queensland desde 1959, com hastes de flores lilás a roxas em caules parecidos com bambu. Na natureza só cresce no extremo norte de Queensland, então não vai aparecer nas matas de Brisbane; aqui ela vive em jardins e coleções de orquídeas. Os botânicos ainda discutem o nome exato, e ela também é vendida como Dendrobium phalaenopsis."
+     },
+     "where": {
+      "en": "Not wild in Brisbane: look for it in gardens, nurseries and orchid shows",
+      "pt": "Não é nativa de Brisbane: procure em jardins, viveiros e exposições de orquídeas"
+     },
+     "image": "File:Dendrobium bigibbum, commonly known as the Cooktown orchid.jpg",
+     "sources": [
+      {
+       "t": "Floral emblem — Queensland Government",
+       "u": "https://www.qld.gov.au/about/how-government-works/flags-emblems-icons/floral-emblem"
+      },
+      {
+       "t": "Cooktown Orchid, floral emblem of Queensland — Australian National Botanic Gardens",
+       "u": "https://www.anbg.gov.au/emblems/qld.emblem.html"
+      },
+      {
+       "t": "Dendrobium bigibbum — Atlas of Living Australia",
+       "u": "https://bie.ala.org.au/species/https://id.biodiversity.org.au/taxon/apni/51459598"
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Firewheel tree",
+      "pt": "Árvore-roda-de-fogo"
+     },
+     "sci": "Stenocarpus sinuatus",
+     "text": {
+      "en": "Its flowers really do look like wheels: red tubes arranged in a ring around a central hub, mainly in autumn. A rainforest tree from northern New South Wales to north Queensland, it has glossy, often lobed leaves and makes a slim street or garden tree. It was one of the four natives shortlisted in 2023 for Brisbane's additional floral emblem.",
+      "pt": "As flores parecem mesmo rodas: tubinhos vermelhos dispostos em círculo em volta de um eixo central, principalmente no outono. Árvore da floresta tropical do norte de Nova Gales do Sul ao norte de Queensland, tem folhas brilhantes, muitas vezes recortadas, e forma uma árvore esguia para ruas e jardins. Foi uma das quatro nativas finalistas em 2023 na escolha do emblema floral adicional de Brisbane."
+     },
+     "where": {
+      "en": "The City Botanic Gardens, Brisbane Botanic Gardens Mt Coot-tha and D'Aguilar National Park",
+      "pt": "City Botanic Gardens, Brisbane Botanic Gardens Mt Coot-tha e D'Aguilar National Park"
+     },
+     "image": "File:Stenocarpus-sinuatus-SF24355-02.jpg",
+     "sources": [
+      {
+       "t": "Stenocarpus sinuatus — PlantNET (Royal Botanic Garden Sydney)",
+       "u": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Stenocarpus~sinuatus"
+      },
+      {
+       "t": "Vote for Brisbane's additional floral emblem — Brisbane City Council Your Say",
+       "u": "https://yoursay.brisbane.qld.gov.au/vote-for-brisbanes-additional-floral-emblem"
+      },
+      {
+       "t": "Stenocarpus sinuatus — Atlas of Living Australia",
+       "u": "https://bie.ala.org.au/species/https://id.biodiversity.org.au/node/apni/2886064"
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Native frangipani",
+      "pt": "Frangipani-australiano"
+     },
+     "sci": "Hymenosporum flavum",
+     "text": {
+      "en": "Not related to the tropical frangipani, but just as fragrant: in spring it bears clusters of cream flowers that age to deep yellow. It is a slender rainforest tree from eastern Australia and a popular garden tree.",
+      "pt": "Não é parente do jasmim-manga tropical, mas é igualmente perfumado: na primavera dá cachos de flores creme que vão ficando amarelo-forte com o tempo. É uma árvore esguia da floresta tropical do leste australiano e muito plantada em jardins."
+     },
+     "where": {
+      "en": "Mt Coot-tha, D'Aguilar National Park and Enoggera Reservoir; often planted in gardens",
+      "pt": "Mt Coot-tha, D'Aguilar National Park e Enoggera Reservoir; muito plantado em jardins"
+     },
+     "image": "File:Hymenosporum flavum 1.jpg",
+     "sources": [
+      {
+       "t": "Hymenosporum flavum — PlantNET (Royal Botanic Garden Sydney)",
+       "u": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Hymenosporum~flavum"
+      },
+      {
+       "t": "Hymenosporum flavum — Atlas of Living Australia",
+       "u": "https://bie.ala.org.au/species/https://id.biodiversity.org.au/node/apni/2912289"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rainforest",
+   "name": {
+    "en": "Rainforest and creeks",
+    "pt": "Floresta tropical e córregos"
+   },
+   "intro": {
+    "en": "Subtropical rainforest once lined Brisbane's rivers and creeks; today the best remnants are in the gullies of D'Aguilar National Park and Mt Coot-tha. The Australian rainforest section of Brisbane Botanic Gardens Mt Coot-tha is an easy way to meet many of these plants up close.",
+    "pt": "A floresta tropical subtropical já margeou os rios e córregos de Brisbane; hoje os melhores remanescentes estão nas grotas do D'Aguilar National Park e do Mt Coot-tha. A área de floresta tropical australiana do Brisbane Botanic Gardens Mt Coot-tha é um jeito fácil de conhecer muitas dessas plantas de perto."
+   },
+   "animals": [
+    {
+     "name": {
+      "en": "Piccabeen palm",
+      "pt": "Palmeira-real-australiana"
+     },
+     "sci": "Archontophoenix cunninghamiana",
+     "text": {
+      "en": "A tall, slender palm with arching feather leaves and, in autumn, hanging sprays of pink to lilac flowers that become bright red fruit. It grows in moist gullies and along rainforest creeks, sometimes in dense groves. Aboriginal people used parts of the palm for weaving, and early surveyors reportedly used lengths of stem as measuring rods.",
+      "pt": "Palmeira alta e esguia, de folhas em forma de pena arqueadas e, no outono, cachos pendentes de flores rosa a lilás que viram frutinhos vermelhos. Cresce em grotas úmidas e ao longo de riachos de floresta tropical, às vezes em bosques densos. Os povos aborígenes usavam partes da palmeira para trançar, e os primeiros agrimensores teriam usado pedaços do tronco como réguas de medida."
+     },
+     "where": {
+      "en": "Rainforest creeks in D'Aguilar National Park; planted in parks and gardens",
+      "pt": "Riachos de floresta tropical no D'Aguilar National Park; plantada em parques e jardins"
+     },
+     "image": "File:Archontophoenix cunninghamiana Bryron Bay New South Wales 1980s IMG 0104 (2).jpg",
+     "sources": [
+      {
+       "t": "Archontophoenix cunninghamiana — PlantNET (Royal Botanic Garden Sydney)",
+       "u": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Archontophoenix~cunninghamiana"
+      },
+      {
+       "t": "Archontophoenix cunninghamiana — Atlas of Living Australia",
+       "u": "https://bie.ala.org.au/species/https://id.biodiversity.org.au/taxon/apni/51310382"
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Black bean",
+      "pt": "Castanheira-da-baía-de-moreton"
+     },
+     "sci": "Castanospermum australe",
+     "text": {
+      "en": "Also called Moreton Bay chestnut, this big rainforest tree carries red-and-yellow pea flowers on its branches in spring, then fat pods holding large brown seeds. The raw seeds are poisonous, and the Queensland Poisons Information Centre lists vomiting, diarrhoea and dizziness among the effects. Aboriginal people made them edible through a long process of roasting, slicing and soaking in running water.",
+      "pt": "Também chamada de Moreton Bay chestnut, esta grande árvore da floresta tropical dá flores de ervilha vermelhas e amarelas nos galhos na primavera e depois vagens gordas com sementes grandes e marrons. As sementes cruas são venenosas, e o centro de informação toxicológica de Queensland lista vômito, diarreia e tontura entre os efeitos. Os povos aborígenes as tornavam comestíveis com um longo processo de assar, fatiar e deixar de molho em água corrente."
+     },
+     "where": {
+      "en": "Mt Coot-tha, D'Aguilar National Park, Bunyaville and the City Botanic Gardens",
+      "pt": "Mt Coot-tha, D'Aguilar National Park, Bunyaville e City Botanic Gardens"
+     },
+     "image": "File:Castanospermum australe flowers.jpg",
+     "sources": [
+      {
+       "t": "Castanospermum australe — PlantNET (Royal Botanic Garden Sydney)",
+       "u": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Castanospermum~australe"
+      },
+      {
+       "t": "Castanospermum — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Castanospermum"
+      },
+      {
+       "t": "Black bean (Castanospermum australe) — Queensland Poisons Information Centre",
+       "u": "https://www.poisonsinfo.health.qld.gov.au/plants-and-mushrooms/black-bean-castanospermum-australe"
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Staghorn fern",
+      "pt": "Chifre-de-veado-gigante"
+     },
+     "sci": "Platycerium superbum",
+     "text": {
+      "en": "A huge fern that grows on tree trunks: broad 'nest' leaves wrap around the host and catch falling leaves, while long forked fronds hang down like antlers. Each plant is a single big rosette, which helps tell it apart from the elkhorn. It is native to rainforest in south-east Queensland and northern New South Wales.",
+      "pt": "Uma samambaia enorme que cresce em troncos de árvores: folhas largas em forma de ninho abraçam a árvore e acumulam folhas caídas, enquanto frondes longas e bifurcadas pendem como chifres. Cada planta é uma roseta única e grande, o que ajuda a diferenciar do chifre-de-veado comum. É nativa da floresta tropical do sudeste de Queensland e do norte de Nova Gales do Sul."
+     },
+     "where": {
+      "en": "On trees in the City Botanic Gardens, Mt Coot-tha and D'Aguilar National Park",
+      "pt": "Em árvores do City Botanic Gardens, do Mt Coot-tha e do D'Aguilar National Park"
+     },
+     "image": "File:Platycerium superbum SF26212-01.jpg",
+     "sources": [
+      {
+       "t": "Platycerium superbum — PlantNET (Royal Botanic Garden Sydney)",
+       "u": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Platycerium~superbum"
+      },
+      {
+       "t": "Platycerium superbum — Atlas of Living Australia",
+       "u": "https://bie.ala.org.au/species/https://id.biodiversity.org.au/node/apni/2901084"
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Elkhorn fern",
+      "pt": "Chifre-de-veado"
+     },
+     "sci": "Platycerium bifurcatum",
+     "text": {
+      "en": "The staghorn's smaller cousin forms clusters of many rosettes, each with rounded shield leaves and forked grey-green fronds. It clings to trees and rocks in rainforest and is a favourite on backyard trees around Brisbane. Choose nursery-grown plants: wild ferns belong where they are.",
+      "pt": "Primo menor do chifre-de-veado-gigante, forma touceiras de várias rosetas, cada uma com folhas arredondadas em forma de escudo e frondes bifurcadas verde-acinzentadas. Agarra-se a árvores e pedras na floresta tropical e é presença certa nas árvores de quintal em Brisbane. Prefira plantas de viveiro: samambaias silvestres ficam onde estão."
+     },
+     "where": {
+      "en": "Raven Street Reserve (Chermside West), Toohey Forest, Mt Coot-tha and D'Aguilar National Park",
+      "pt": "Raven Street Reserve (Chermside West), Toohey Forest, Mt Coot-tha e D'Aguilar National Park"
+     },
+     "image": "File:Platycerium bifurcatum, Raven Street Reserve, Chermside West, Queensland P1140428.jpg",
+     "sources": [
+      {
+       "t": "Platycerium bifurcatum — PlantNET (Royal Botanic Garden Sydney)",
+       "u": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Platycerium~bifurcatum"
+      },
+      {
+       "t": "Platycerium bifurcatum — Atlas of Living Australia",
+       "u": "https://bie.ala.org.au/species/https://id.biodiversity.org.au/node/apni/2902475"
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Straw tree fern",
+      "pt": "Samambaiaçu-australiano"
+     },
+     "sci": "Cyathea cooperi",
+     "text": {
+      "en": "A fast-growing tree fern whose slender trunk is patterned with neat oval scars where old fronds have dropped off cleanly. The crown of lacy fronds can spread several metres across. Wild plants grow in gullies of warm rainforest; it is also a popular garden tree fern.",
+      "pt": "Samambaiaçu de crescimento rápido, cujo tronco fino é marcado por cicatrizes ovais bem certinhas onde as frondes velhas caíram. A copa de folhas rendadas pode abrir vários metros. As plantas silvestres crescem em grotas de floresta tropical quente; também é um samambaiaçu muito usado em jardins."
+     },
+     "where": {
+      "en": "D'Aguilar National Park, Toohey Forest and Karawatha Forest; common in gardens",
+      "pt": "D'Aguilar National Park, Toohey Forest e Karawatha Forest; comum em jardins"
+     },
+     "image": "File:Cyathea cooperi 74 Sunbury St Geebung P1000662.jpg",
+     "sources": [
+      {
+       "t": "Cyathea cooperi — PlantNET (Royal Botanic Garden Sydney)",
+       "u": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Cyathea~cooperi"
+      },
+      {
+       "t": "Cyathea cooperi — Atlas of Living Australia",
+       "u": "https://bie.ala.org.au/species/https://id.biodiversity.org.au/taxon/apni/51762250"
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Bird's nest fern",
+      "pt": "Asplênio"
+     },
+     "sci": "Asplenium australasicum",
+     "text": {
+      "en": "A rosette of broad, glossy, undivided fronds arranged like a giant bowl, which catches leaf litter that slowly turns into the plant's own compost. It perches on trees and rocks in rainforest. Brazilians will recognise it from apartment balconies, where it is grown as asplênio.",
+      "pt": "Uma roseta de frondes largas, brilhantes e inteiras, arrumadas como uma tigela gigante, que recolhe folhas caídas e as transforma aos poucos em adubo para a própria planta. Vive empoleirada em árvores e pedras na floresta tropical. Os brasileiros vão reconhecer das varandas de apartamento, onde é cultivada como asplênio."
+     },
+     "where": {
+      "en": "D'Aguilar National Park and Mt Coot-tha",
+      "pt": "D'Aguilar National Park e Mt Coot-tha"
+     },
+     "image": "File:Asplenium australasicum Bunya Mountains National Park Queensland 1980s IMG 0062.jpg",
+     "sources": [
+      {
+       "t": "Asplenium australasicum — PlantNET (Royal Botanic Garden Sydney)",
+       "u": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Asplenium~australasicum"
+      },
+      {
+       "t": "Asplenium australasicum — Atlas of Living Australia",
+       "u": "https://bie.ala.org.au/species/https://id.biodiversity.org.au/node/apni/2887780"
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Spiny-headed mat-rush",
+      "pt": "Lomandra"
+     },
+     "sci": "Lomandra longifolia",
+     "text": {
+      "en": "Tough tussocks of long, strappy leaves with spiky cream flower heads in spring. Aboriginal people wove the fibrous leaves into baskets, mats and dilly bags. Its toughness has made lomandra a staple of Australian landscaping.",
+      "pt": "Touceiras resistentes de folhas longas e estreitas, com cachos espinhentos de flores creme na primavera. Os povos aborígenes trançavam as folhas fibrosas para fazer cestos, esteiras e bolsas. A resistência transformou a lomandra num clássico do paisagismo australiano."
+     },
+     "where": {
+      "en": "Creek banks and bushland at Toohey Forest, Mt Coot-tha and Enoggera Reservoir; landscaped verges and parks everywhere",
+      "pt": "Margens de córregos e matas da Toohey Forest, do Mt Coot-tha e do Enoggera Reservoir; canteiros e parques por toda parte"
+     },
+     "image": "File:Lomandra longifolia habit.jpg",
+     "sources": [
+      {
+       "t": "Lomandra longifolia — PlantNET (Royal Botanic Garden Sydney)",
+       "u": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Lomandra~longifolia"
+      },
+      {
+       "t": "Lomandra longifolia — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Lomandra_longifolia"
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Giant stinging tree",
+      "pt": "Árvore-urtiga-gigante"
+     },
+     "sci": "Dendrocnide excelsa",
+     "text": {
+      "en": "Large, heart-shaped, finely toothed leaves covered in fine stinging hairs: a brush against them causes an intense, long-lasting sting. It is a fast-growing rainforest tree that pops up quickly in gaps and along disturbed edges. Admire it from the track, and never touch the leaves or fallen leaves.",
+      "pt": "Folhas grandes em forma de coração, com bordas serrilhadas e cobertas de pelinhos urticantes: um simples roçar provoca uma ardência intensa e duradoura. É uma árvore da floresta tropical de crescimento rápido, que aparece logo em clareiras e bordas alteradas. Admire da trilha e nunca toque nas folhas, nem nas que estão no chão."
+     },
+     "where": {
+      "en": "Rainforest gullies of D'Aguilar National Park",
+      "pt": "Grotas de floresta tropical do D'Aguilar National Park"
+     },
+     "image": "File:Dendrocnide excelsa SF25083-08.jpg",
+     "sources": [
+      {
+       "t": "Dendrocnide excelsa — PlantNET (Royal Botanic Garden Sydney)",
+       "u": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Dendrocnide~excelsa"
+      },
+      {
+       "t": "Dendrocnide excelsa — Atlas of Living Australia",
+       "u": "https://bie.ala.org.au/species/https://id.biodiversity.org.au/node/apni/2889839"
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Native ginger",
+      "pt": "Gengibre-nativo"
+     },
+     "sci": "Alpinia caerulea",
+     "text": {
+      "en": "Upright, ginger-like leafy stems up to about three metres, with spikes of small flowers in spring followed by round fruits in a startling bright blue skin. It forms colonies along shady rainforest creeks. A good one for spotting on bushwalks, as the blue fruits stand out in the gloom.",
+      "pt": "Hastes eretas e folhosas, como as do gengibre, que chegam a uns três metros, com espigas de florzinhas na primavera e depois frutinhos redondos de casca azul vibrante. Forma touceiras ao longo de riachos sombreados de floresta tropical. Fácil de achar nas trilhas, porque o azul dos frutos se destaca na penumbra."
+     },
+     "where": {
+      "en": "D'Aguilar National Park, Mt Coot-tha and Enoggera Reservoir",
+      "pt": "D'Aguilar National Park, Mt Coot-tha e Enoggera Reservoir"
+     },
+     "image": "File:Alpinia caerulea fruit.jpg",
+     "sources": [
+      {
+       "t": "Alpinia caerulea — PlantNET (Royal Botanic Garden Sydney)",
+       "u": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Alpinia~caerulea"
+      },
+      {
+       "t": "Alpinia caerulea — Atlas of Living Australia",
+       "u": "https://bie.ala.org.au/species/https://id.biodiversity.org.au/taxon/apni/51294760"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "coast-wetland",
+   "name": {
+    "en": "Coast and wetlands",
+    "pt": "Litoral e áreas alagadas"
+   },
+   "intro": {
+    "en": "Where the Brisbane River meets Moreton Bay, mangroves, saltmarsh and paperbark swamps form a living buffer against storms and a nursery for fish and crabs. Boondall Wetlands, on the edge of the bay, has mangroves, saltmarsh, melaleuca wetlands and she-oak forest within a short walk.",
+    "pt": "Onde o Brisbane River encontra a Moreton Bay, manguezais, marismas e brejos de melaleuca formam uma barreira viva contra tempestades e um berçário para peixes e caranguejos. O Boondall Wetlands, à beira da baía, reúne mangue, marisma, matas de melaleuca e de casuarina a poucos passos umas das outras."
+   },
+   "animals": [
+    {
+     "name": {
+      "en": "Grey mangrove",
+      "pt": "Mangue-cinzento"
+     },
+     "sci": "Avicennia marina",
+     "text": {
+      "en": "The most common mangrove around Brisbane, with leathery leaves that are silvery underneath and get rid of excess salt through their surface. Around each tree, hundreds of pencil-like breathing roots (pneumatophores) poke out of the mud. Its seed starts to germinate while still on the tree.",
+      "pt": "O mangue mais comum em Brisbane, com folhas coriáceas prateadas por baixo que eliminam o excesso de sal pela superfície. Em volta de cada árvore, centenas de raízes respiratórias parecidas com lápis (os pneumatóforos) brotam da lama. A semente começa a germinar ainda presa à árvore."
+     },
+     "where": {
+      "en": "The Brisbane River beside the City Botanic Gardens, Boondall Wetlands and the Wynnum-Manly foreshore",
+      "pt": "O Brisbane River ao lado do City Botanic Gardens, o Boondall Wetlands e a orla de Wynnum-Manly"
+     },
+     "image": "File:Avicennia marina South Brisbane Reach Gardens Point Brisbane DSCF2237.jpg",
+     "sources": [
+      {
+       "t": "Avicennia marina — PlantNET (Royal Botanic Garden Sydney)",
+       "u": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Avicennia~marina"
+      },
+      {
+       "t": "Avicennia marina — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Avicennia_marina"
+      },
+      {
+       "t": "Boondall Wetlands — Brisbane City Council",
+       "u": "https://www.brisbane.qld.gov.au/things-to-see-and-do/council-venues-and-precincts/boondall-wetlands"
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "River mangrove",
+      "pt": "Mangue-de-rio"
+     },
+     "sci": "Aegiceras corniculatum",
+     "text": {
+      "en": "A shrubby mangrove, usually under four metres, with fragrant clusters of small white flowers and curved, horn-shaped fruits (corniculatum means 'little horn'). It often grows with the grey mangrove but reaches further upstream into less salty water. Look for it as a dense, rounded fringe along tidal creeks.",
+      "pt": "Um mangue arbustivo, geralmente com menos de quatro metros, com cachos perfumados de florzinhas brancas e frutos curvos em forma de chifre (corniculatum quer dizer \"chifrinho\"). Muitas vezes cresce junto com o mangue-cinzento, mas sobe mais o rio, onde a água é menos salgada. Procure uma faixa densa e arredondada ao longo dos córregos de maré."
+     },
+     "where": {
+      "en": "Boondall Wetlands, the Wynnum-Manly foreshore and the Brisbane River near the City Botanic Gardens",
+      "pt": "Boondall Wetlands, a orla de Wynnum-Manly e o Brisbane River perto do City Botanic Gardens"
+     },
+     "image": "File:River Mangrove - Aegiceras corniculatum 01979.jpg",
+     "sources": [
+      {
+       "t": "Aegiceras corniculatum — PlantNET (Royal Botanic Garden Sydney)",
+       "u": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Aegiceras~corniculatum"
+      },
+      {
+       "t": "Aegiceras corniculatum — Atlas of Living Australia",
+       "u": "https://bie.ala.org.au/species/https://id.biodiversity.org.au/node/apni/2913346"
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Beaded samphire",
+      "pt": "Salicórnia"
+     },
+     "sci": "Salicornia quinqueflora",
+     "text": {
+      "en": "A low, succulent saltmarsh plant made of jointed, bead-like green stems that often blush red, with no obvious leaves. It carpets the salt flats behind the mangroves, where few other plants survive. The old name glasswort comes from burning its relatives to make soda ash for glass and soap.",
+      "pt": "Planta baixa e suculenta de marisma, feita de caules verdes articulados que parecem contas e muitas vezes ficam avermelhados, sem folhas visíveis. Forma tapetes nas planícies salgadas atrás do mangue, onde quase nenhuma outra planta sobrevive. O nome inglês glasswort vem do costume antigo de queimar plantas da família para fazer cinzas usadas no vidro e no sabão."
+     },
+     "where": {
+      "en": "The saltmarsh at Boondall Wetlands and along the bayside at Wynnum and Manly",
+      "pt": "A marisma do Boondall Wetlands e a beira da baía em Wynnum e Manly"
+     },
+     "image": "File:Salicornia quinqueflora 5074939.jpg",
+     "sources": [
+      {
+       "t": "Salicornia quinqueflora — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Salicornia_quinqueflora"
+      },
+      {
+       "t": "Salicornia quinqueflora — Atlas of Living Australia",
+       "u": "https://bie.ala.org.au/species/https://id.biodiversity.org.au/taxon/apni/51613009"
+      },
+      {
+       "t": "Boondall Wetlands — Brisbane City Council",
+       "u": "https://www.brisbane.qld.gov.au/things-to-see-and-do/council-venues-and-precincts/boondall-wetlands"
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Swamp she-oak",
+      "pt": "Casuarina-do-brejo"
+     },
+     "sci": "Casuarina glauca",
+     "text": {
+      "en": "What look like drooping pine needles are actually slender green branchlets; the true leaves are tiny teeth around each joint. It grows in brackish ground along estuaries and streams, often in pure stands that spread by root suckers. Male and female flowers grow on separate trees, and only the females carry the small woody cones.",
+      "pt": "O que parecem agulhas de pinheiro pendentes são, na verdade, raminhos verdes e finos; as folhas de verdade são dentinhos em volta de cada articulação. Cresce em terreno salobro ao longo de estuários e riachos, muitas vezes em bosques puros que se espalham por brotos de raiz. Flores masculinas e femininas ficam em árvores separadas, e só as fêmeas carregam os pequenos cones lenhosos."
+     },
+     "where": {
+      "en": "Boondall Wetlands and the edges of Moreton Bay",
+      "pt": "Boondall Wetlands e as margens da Moreton Bay"
+     },
+     "image": "File:Casuarina glauca Currumbin Creek Estuary Palm Beach Gold Coast Queensland 1980s IMG 0047 (10).jpg",
+     "sources": [
+      {
+       "t": "Casuarina glauca — PlantNET (Royal Botanic Garden Sydney)",
+       "u": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Casuarina~glauca"
+      },
+      {
+       "t": "Casuarina glauca — Atlas of Living Australia",
+       "u": "https://bie.ala.org.au/species/https://id.biodiversity.org.au/node/apni/2893120"
+      },
+      {
+       "t": "Boondall Wetlands — Brisbane City Council",
+       "u": "https://www.brisbane.qld.gov.au/things-to-see-and-do/council-venues-and-precincts/boondall-wetlands"
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Pandanus",
+      "pt": "Pândano"
+     },
+     "sci": "Pandanus tectorius",
+     "text": {
+      "en": "Spiral tufts of long, saw-edged leaves on branching trunks propped up by stilt roots, and big, rounded fruits that look a little like pineapples. It grows on exposed headlands and beaches. Since the 1990s many trees in Queensland and New South Wales have suffered dieback caused by a sap-sucking planthopper.",
+      "pt": "Tufos em espiral de folhas longas com bordas serrilhadas, sobre troncos ramificados apoiados em raízes-escora, e frutos grandes e arredondados que lembram um pouco um abacaxi. Cresce em pontais expostos e praias. Desde os anos 1990, muitas árvores em Queensland e Nova Gales do Sul sofrem com uma doença que as faz definhar, causada por uma cigarrinha sugadora de seiva."
+     },
+     "where": {
+      "en": "Moreton Bay beaches, especially on Minjerribah (North Stradbroke Island), and the bayside around Nudgee Beach",
+      "pt": "Praias da Moreton Bay, sobretudo em Minjerribah (North Stradbroke Island), e a beira da baía perto de Nudgee Beach"
+     },
+     "image": "File:Pandanus tectorius Pacific Pde Currumbin IMGP9024.jpg",
+     "sources": [
+      {
+       "t": "Pandanus tectorius — PlantNET (Royal Botanic Garden Sydney)",
+       "u": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Pandanus~tectorius"
+      },
+      {
+       "t": "Pandanus dieback — NSW Department of Climate Change, Energy, the Environment and Water",
+       "u": "https://www.environment.nsw.gov.au/vegetation/pandanusdieback.htm"
+      },
+      {
+       "t": "Pandanus tectorius — Atlas of Living Australia",
+       "u": "https://bie.ala.org.au/species/https://id.biodiversity.org.au/node/apni/2891749"
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Cottonwood",
+      "pt": "Algodoeiro-da-praia"
+     },
+     "sci": "Hibiscus tiliaceus",
+     "text": {
+      "en": "A spreading coastal tree with heart-shaped leaves, pale underneath, and yellow hibiscus flowers with a red centre that often turn red before they drop. It grows on tidal riverbanks and rainforest edges near the sea. Brazilians know it from mangrove edges as algodoeiro-da-praia.",
+      "pt": "Árvore litorânea de copa larga, com folhas em forma de coração, claras por baixo, e flores amarelas de hibisco com centro vermelho que muitas vezes ficam vermelhas antes de cair. Cresce em margens de rios com maré e bordas de mata perto do mar. Os brasileiros conhecem das beiras de mangue como algodoeiro-da-praia ou guaxuma-do-mangue."
+     },
+     "where": {
+      "en": "Boondall Wetlands, Shorncliffe and the Wynnum-Manly foreshore",
+      "pt": "Boondall Wetlands, Shorncliffe e a orla de Wynnum-Manly"
+     },
+     "image": "File:Hibiscus tiliaceus flower IMGP0147.jpg",
+     "sources": [
+      {
+       "t": "Hibiscus tiliaceus — PlantNET (Royal Botanic Garden Sydney)",
+       "u": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Hibiscus~tiliaceus"
+      },
+      {
+       "t": "Hibiscus tiliaceus — Atlas of Living Australia",
+       "u": "https://bie.ala.org.au/species/https://id.biodiversity.org.au/taxon/apni/51288506"
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Common reed",
+      "pt": "Caniço"
+     },
+     "sci": "Phragmites australis",
+     "text": {
+      "en": "A giant grass that can reach several metres, with feathery purplish-brown plumes in spring. It spreads by creeping underground stems into dense reed beds at the edges of ponds, creeks and tidal waters. Those beds filter water and shelter waterbirds and frogs.",
+      "pt": "Um capim gigante que pode passar de vários metros, com plumas arroxeadas e plumosas na primavera. Espalha-se por caules subterrâneos e forma juncais densos nas margens de lagoas, córregos e águas de maré. Esses juncais filtram a água e abrigam aves aquáticas e sapos."
+     },
+     "where": {
+      "en": "Wetland edges at Boondall, lakes and creeks across the city, and Minjerribah (North Stradbroke Island)",
+      "pt": "Margens alagadas no Boondall Wetlands, lagos e córregos da cidade e Minjerribah (North Stradbroke Island)"
+     },
+     "image": "File:Phragmites australis habit1 (8253933528).jpg",
+     "sources": [
+      {
+       "t": "Phragmites australis — PlantNET (Royal Botanic Garden Sydney)",
+       "u": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Phragmites~australis"
+      },
+      {
+       "t": "Phragmites australis — Atlas of Living Australia",
+       "u": "https://bie.ala.org.au/species/https://id.biodiversity.org.au/node/apni/2901931"
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Swamp lily",
+      "pt": "Lírio-crino"
+     },
+     "sci": "Crinum pedunculatum",
+     "text": {
+      "en": "A big clumping lily with broad, fleshy leaves and, in summer, tall stalks topped by scented white flowers with long, thin petals and purple-tipped stamens. It grows in swamps and along stream banks near the coast. Because it copes with wet ground, it is sometimes planted along drains and in creek parklands.",
+      "pt": "Um lírio grande, que forma touceiras de folhas largas e carnudas e, no verão, hastes altas com flores brancas perfumadas de pétalas longas e finas e estames de ponta roxa. Cresce em brejos e margens de riachos perto do litoral. Como aguenta terreno encharcado, às vezes é plantado ao longo de valas de drenagem e em parques de córregos."
+     },
+     "where": {
+      "en": "Creek parklands such as 7th Brigade Park (Chermside) and the islands of Moreton Bay",
+      "pt": "Parques de córregos, como o 7th Brigade Park (Chermside), e as ilhas da Moreton Bay"
+     },
+     "image": "File:Crinum pedunculatum flowers 7th Brigade Park Chermside IMGP9414.jpg",
+     "sources": [
+      {
+       "t": "Crinum pedunculatum — PlantNET (Royal Botanic Garden Sydney)",
+       "u": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Crinum~pedunculatum"
+      },
+      {
+       "t": "Crinum pedunculatum — Atlas of Living Australia",
+       "u": "https://bie.ala.org.au/species/https://id.biodiversity.org.au/node/apni/6892801"
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Coast banksia",
+      "pt": "Banksia-costeira"
+     },
+     "sci": "Banksia integrifolia",
+     "text": {
+      "en": "Leathery leaves that are dark green above and silvery white below, and pale yellow flower spikes like candles, mainly from summer to early winter. The old spikes turn into grey, knobbly cones. It is a coastal tree, but it also grows inland on sandy soils, and the council plants it along coastal and arterial streets.",
+      "pt": "Folhas coriáceas, verde-escuras em cima e branco-prateadas embaixo, e espigas de flores amarelo-claras em forma de vela, principalmente do verão ao início do inverno. As espigas velhas viram cones cinzentos e cheios de calombos. É uma árvore do litoral, mas também cresce mais para dentro em solos arenosos, e a prefeitura a planta em ruas do litoral e avenidas."
+     },
+     "where": {
+      "en": "Karawatha Forest, the bayside suburbs and Minjerribah (North Stradbroke Island)",
+      "pt": "Karawatha Forest, os bairros à beira da baía e Minjerribah (North Stradbroke Island)"
+     },
+     "image": "File:Banksia integrifolia Pine Ridge Conservation Park, Queensland IMG 0005.jpg",
+     "sources": [
+      {
+       "t": "Banksia integrifolia — PlantNET (Royal Botanic Garden Sydney)",
+       "u": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Banksia~integrifolia"
+      },
+      {
+       "t": "Banksia integrifolia — Atlas of Living Australia",
+       "u": "https://bie.ala.org.au/species/https://id.biodiversity.org.au/taxon/apni/51732899"
+      },
+      {
+       "t": "Brisbane's beautiful jacarandas and other flowering trees — Brisbane City Council",
+       "u": "https://brisbane.qld.gov.au/clean-and-green/natural-environment-and-water/plants-trees-and-gardens/brisbanes-trees/brisbanes-beautiful-jacarandas-and-other-flowering-trees"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "weeds",
+   "name": {
+    "en": "Weeds to recognise",
+    "pt": "Invasoras para reconhecer"
+   },
+   "intro": {
+    "en": "Many of Brisbane's worst environmental weeds arrived as garden plants. Learning to recognise them helps: do not plant or share them, and check Brisbane City Council's Weed Identification Tool for advice on control. Several are restricted matter under Queensland's Biosecurity Act 2014, which means they must not be given away, sold or released into the environment.",
+    "pt": "Muitas das piores plantas invasoras de Brisbane chegaram como plantas de jardim. Saber reconhecê-las ajuda: não plante nem distribua mudas, e consulte a ferramenta de identificação de invasoras da prefeitura (Weed Identification Tool) para saber como controlar. Várias são de uso restrito pela lei de biossegurança de Queensland (Biosecurity Act 2014), o que significa que não podem ser doadas, vendidas nem soltas na natureza."
+   },
+   "animals": [
+    {
+     "name": {
+      "en": "Lantana",
+      "pt": "Cambará"
+     },
+     "sci": "Lantana camara",
+     "text": {
+      "en": "A prickly, scrambling shrub with rough leaves and domed clusters of small flowers that can be pink, yellow, orange, red or a mix, followed by glossy black berries. Native to tropical America, it is a Weed of National Significance, listed by Brisbane City Council as the most serious environmental weed in south-east Queensland, and some forms are toxic to livestock. In Queensland it is restricted matter: it must not be given away, sold or dumped.",
+      "pt": "Arbusto espinhento e escandente, de folhas ásperas e buquês arredondados de florzinhas que podem ser rosa, amarelas, laranja, vermelhas ou misturadas, seguidas de frutinhos pretos e brilhantes. Nativo da América tropical, é uma das ervas daninhas de importância nacional da Austrália, apontado pela prefeitura como a pior invasora ambiental do sudeste de Queensland, e algumas formas são tóxicas para o gado. Em Queensland é de uso restrito: não pode ser doado, vendido nem descartado na natureza."
+     },
+     "where": {
+      "en": "Bushland edges, creek banks and vacant blocks across the city",
+      "pt": "Bordas de mata, margens de córregos e terrenos baldios por toda a cidade"
+     },
+     "image": "File:Lantana camara flower hunterc.jpg",
+     "sources": [
+      {
+       "t": "Lantana — Brisbane City Council Weed Identification Tool",
+       "u": "https://weeds.brisbane.qld.gov.au/weeds/lantana"
+      },
+      {
+       "t": "Lantana camara — PlantNET (Royal Botanic Garden Sydney)",
+       "u": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Lantana~camara"
+      },
+      {
+       "t": "Lantana — Weeds Australia",
+       "u": "https://weeds.org.au/profiles/lantana-common-kamara/"
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Camphor laurel",
+      "pt": "Canforeira"
+     },
+     "sci": "Cinnamomum camphora",
+     "text": {
+      "en": "A large, spreading tree with glossy leaves that smell strongly of camphor when crushed, and small black berries that birds spread widely. Native to China and Japan, it was once a popular shade tree and is now ranked among the ten most invasive plants in south-east Queensland, crowding out rainforest regrowth. It is restricted matter in Queensland, so it must not be sold or planted.",
+      "pt": "Árvore grande e copada, de folhas brilhantes que soltam um cheiro forte de cânfora quando amassadas, e frutinhos pretos que as aves espalham por toda parte. Nativa da China e do Japão, já foi uma árvore de sombra popular e hoje está entre as dez plantas mais invasoras do sudeste de Queensland, sufocando a regeneração da floresta. É de uso restrito em Queensland, então não pode ser vendida nem plantada."
+     },
+     "where": {
+      "en": "Old parks, creek corridors and backyards, for example around Wavell Heights and Chermside",
+      "pt": "Parques antigos, corredores de córregos e quintais, como em Wavell Heights e Chermside"
+     },
+     "image": "File:Cinnamomum camphora Turquoise Place Park Wavell Heights P1070606.jpg",
+     "sources": [
+      {
+       "t": "Camphor laurel — Brisbane City Council Weed Identification Tool",
+       "u": "https://weeds.brisbane.qld.gov.au/weeds/camphor-laurel"
+      },
+      {
+       "t": "Cinnamomum camphora — PlantNET (Royal Botanic Garden Sydney)",
+       "u": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Cinnamomum~camphora"
+      },
+      {
+       "t": "Camphor laurel — Weeds Australia",
+       "u": "https://weeds.org.au/profiles/camphor-laurel-tree/"
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Singapore daisy",
+      "pt": "Vedélia"
+     },
+     "sci": "Sphagneticola trilobata",
+     "text": {
+      "en": "A glossy groundcover with three-lobed, toothed leaves and cheerful yellow daisies almost all year, which is exactly why it was planted. Native from Mexico to Argentina, it roots wherever a stem touches the soil and smothers creek banks and dunes. It is restricted matter in Queensland and is listed among the world's worst invasive species.",
+      "pt": "Forração brilhante de folhas com três lobos e bordas dentadas, com margaridas amarelas alegres quase o ano todo, que é justamente o motivo de ter sido plantada. Nativa do México à Argentina, cria raiz onde quer que um ramo toque o chão e sufoca margens de córregos e dunas. É de uso restrito em Queensland e aparece na lista das piores espécies invasoras do mundo."
+     },
+     "where": {
+      "en": "Creek banks, drains and old gardens, especially near the coast",
+      "pt": "Margens de córregos, valas e jardins antigos, principalmente perto do litoral"
+     },
+     "image": "File:Sphagneticola trilobata flowers.jpg",
+     "sources": [
+      {
+       "t": "Singapore daisy — Brisbane City Council Weed Identification Tool",
+       "u": "https://weeds.brisbane.qld.gov.au/weeds/singapore-daisy"
+      },
+      {
+       "t": "Sphagneticola trilobata — PlantNET (Royal Botanic Garden Sydney)",
+       "u": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Sphagneticola~trilobata"
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Cat's claw creeper",
+      "pt": "Unha-de-gato"
+     },
+     "sci": "Dolichandra unguis-cati",
+     "text": {
+      "en": "A climber that grips with tiny three-pronged tendrils like a cat's claw, with showy yellow trumpet flowers in spring and long, flat seed pods. Native to Brazil and Argentina, it can blanket entire riverside forests, climbing to the top of tall trees and smothering them. Brisbane City Council ranks it among the most invasive weeds of south-east Queensland, and it is restricted matter.",
+      "pt": "Trepadeira que se agarra com gavinhas minúsculas de três pontas, como uma unha de gato, com flores amarelas vistosas em forma de trombeta na primavera e vagens longas e achatadas. Nativa do Brasil e da Argentina, pode cobrir matas ciliares inteiras, subindo até o alto de árvores grandes e sufocando-as. A prefeitura de Brisbane a coloca entre as plantas mais invasoras do sudeste de Queensland, e ela é de uso restrito."
+     },
+     "where": {
+      "en": "Riverbanks and creek corridors, including along the Brisbane River",
+      "pt": "Margens de rios e corredores de córregos, inclusive ao longo do Brisbane River"
+     },
+     "image": "File:Dolichandra unguis-cati kz01.jpg",
+     "sources": [
+      {
+       "t": "Cat's claw creeper — Brisbane City Council Weed Identification Tool",
+       "u": "https://weeds.brisbane.qld.gov.au/weeds/cats-claw-creeper"
+      },
+      {
+       "t": "Dolichandra unguis-cati — PlantNET (Royal Botanic Garden Sydney)",
+       "u": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Dolichandra~unguis-cati"
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Umbrella tree",
+      "pt": "Cheflera"
+     },
+     "sci": "Heptapleurum actinophyllum",
+     "text": {
+      "en": "Long-stalked leaves spread like the spokes of an umbrella, and tall red flower spikes stick out of the top like octopus arms. It is native to tropical north Queensland, but in Brisbane it spreads from gardens into bushland, sometimes even growing on other trees. Brisbane City Council lists it as pest vegetation under a local law, and its roots can damage pipes and paving.",
+      "pt": "As folhas de pecíolo longo se abrem como as varetas de um guarda-chuva, e hastes altas de flores vermelhas saem do topo como braços de polvo. É nativa do norte tropical de Queensland, mas em Brisbane escapa dos jardins para a mata, às vezes crescendo até em cima de outras árvores. A prefeitura a classifica como vegetação-praga numa lei municipal, e as raízes podem estragar canos e calçadas."
+     },
+     "where": {
+      "en": "Gardens, bushland edges and even the forks of older trees in the CBD",
+      "pt": "Jardins, bordas de mata e até forquilhas de árvores antigas no centro"
+     },
+     "image": "File:Heptapleurum actinophyllum, Kuranda, Queensland 1.jpg",
+     "sources": [
+      {
+       "t": "Umbrella tree — Brisbane City Council Weed Identification Tool",
+       "u": "https://weeds.brisbane.qld.gov.au/weeds/umbrella-tree"
+      },
+      {
+       "t": "Heptapleurum actinophyllum — PlantNET (Royal Botanic Garden Sydney)",
+       "u": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Heptapleurum~actinophyllum"
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Broad-leaved pepper tree",
+      "pt": "Aroeira-vermelha"
+     },
+     "sci": "Schinus terebinthifolia",
+     "text": {
+      "en": "Brazilians know it at once as aroeira, the source of pink peppercorns: a spreading shrub or tree with leaves of five to nine leaflets and bunches of small red berries. In Australia it has escaped into coastal dunes, wetlands and creek banks, forming dense thickets. It is restricted matter in Queensland, and the state notes that its resins can affect human and animal health.",
+      "pt": "Os brasileiros reconhecem na hora: é a aroeira, a da pimenta-rosa, um arbusto ou árvore copada de folhas com cinco a nove folíolos e cachos de frutinhos vermelhos. Na Austrália escapou para dunas, áreas alagadas e margens de córregos, onde forma moitas densas. É de uso restrito em Queensland, e o governo estadual alerta que suas resinas podem afetar a saúde de pessoas e animais."
+     },
+     "where": {
+      "en": "Bayside wetlands, creek banks and vacant land",
+      "pt": "Áreas alagadas à beira da baía, margens de córregos e terrenos baldios"
+     },
+     "image": "File:Schinus terebinthifolius 00537.jpg",
+     "sources": [
+      {
+       "t": "Broadleaved pepper — Brisbane City Council Weed Identification Tool",
+       "u": "https://weeds.brisbane.qld.gov.au/weeds/broadleaved-pepper"
+      },
+      {
+       "t": "Broad-leaved pepper tree — Business Queensland",
+       "u": "https://www.business.qld.gov.au/industries/farms-fishing-forestry/agriculture/biosecurity/plants/invasive/restricted/broadleaved-pepper-tree"
+      },
+      {
+       "t": "Broad-leaved pepper — Weeds Australia",
+       "u": "https://weeds.org.au/profiles/broad-leaved-pepper/"
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Madeira vine",
+      "pt": "Bertalha-coração"
+     },
+     "sci": "Anredera cordifolia",
+     "text": {
+      "en": "A vigorous climber with fleshy, heart-shaped leaves, drooping spikes of fragrant cream flowers and warty potato-like tubers that dangle from the stems. Native to South America, it can climb tens of metres and smother rainforest canopies; every fallen tuber can start a new plant. It is restricted matter in Queensland.",
+      "pt": "Trepadeira vigorosa de folhas carnudas em forma de coração, espigas pendentes de flores creme perfumadas e tubérculos verrugosos, parecidos com batatinhas, pendurados nos ramos. Nativa da América do Sul, pode subir dezenas de metros e sufocar a copa da floresta; cada tubérculo que cai pode virar uma planta nova. É de uso restrito em Queensland."
+     },
+     "where": {
+      "en": "Rainforest edges, creek corridors and old house yards",
+      "pt": "Bordas de floresta, corredores de córregos e quintais de casas antigas"
+     },
+     "image": "File:Anredera cordifolia plant NC1.jpg",
+     "sources": [
+      {
+       "t": "Madeira vine — Brisbane City Council Weed Identification Tool",
+       "u": "https://weeds.brisbane.qld.gov.au/weeds/madeira-vine"
+      },
+      {
+       "t": "Anredera cordifolia — PlantNET (Royal Botanic Garden Sydney)",
+       "u": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Anredera~cordifolia"
+      },
+      {
+       "t": "Madeira vine — Weeds Australia",
+       "u": "https://weeds.org.au/profiles/madeira-vine-jalap/"
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Water hyacinth",
+      "pt": "Aguapé"
+     },
+     "sci": "Pontederia crassipes",
+     "text": {
+      "en": "A floating plant with glossy rounded leaves on swollen, spongy stalks and spikes of lilac flowers, the top petal marked with a yellow spot. Native to South America and long known as Eichhornia crassipes, it spreads by runners into mats that block light and oxygen in still water. It is restricted matter in Queensland, so never tip aquarium or pond plants into waterways.",
+      "pt": "Planta flutuante de folhas arredondadas e brilhantes sobre pecíolos inchados e esponjosos, com espigas de flores lilás, a pétala de cima marcada por uma mancha amarela. Nativa da América do Sul e conhecida por muito tempo como Eichhornia crassipes, espalha-se por estolões e forma tapetes que bloqueiam luz e oxigênio em águas paradas. É de uso restrito em Queensland, então nunca jogue plantas de aquário ou lago em rios e córregos."
+     },
+     "where": {
+      "en": "Still or slow-moving water in dams, ponds and lagoons",
+      "pt": "Águas paradas ou lentas em represas, lagos e lagoas"
+     },
+     "image": "File:Eichhornia crassipes infestation1 (13920407771).jpg",
+     "sources": [
+      {
+       "t": "Water hyacinth — Brisbane City Council Weed Identification Tool",
+       "u": "https://weeds.brisbane.qld.gov.au/weeds/water-hyacinth"
+      },
+      {
+       "t": "Pontederia crassipes — PlantNET (Royal Botanic Garden Sydney)",
+       "u": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Pontederia~crassipes"
+      },
+      {
+       "t": "Water hyacinth — Weeds Australia",
+       "u": "https://weeds.org.au/profiles/water-hyacinth-orchid/"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "t": "Brisbane's beautiful jacarandas and other flowering trees — Brisbane City Council",
+   "u": "https://brisbane.qld.gov.au/clean-and-green/natural-environment-and-water/plants-trees-and-gardens/brisbanes-trees/brisbanes-beautiful-jacarandas-and-other-flowering-trees"
+  },
+  {
+   "t": "Free Native Plants program — Brisbane City Council",
+   "u": "https://brisbane.qld.gov.au/environment-and-water/plants--trees-and-gardening/free-native-plants-program"
+  },
+  {
+   "t": "Weed Identification Tool — Brisbane City Council",
+   "u": "https://weeds.brisbane.qld.gov.au/"
+  },
+  {
+   "t": "Brisbane's additional floral emblem — Brisbane City Council",
+   "u": "https://brisbane.qld.gov.au/about-council/council-information-and-rates/council-history/symbols-used-by-council/brisbane-additional-floral-emblem-community-consultation"
+  },
+  {
+   "t": "Brisbane Botanic Gardens Mt Coot-tha — Brisbane City Council",
+   "u": "https://www.brisbane.qld.gov.au/things-to-see-and-do/council-venues-and-precincts/parks/brisbane-botanic-gardens-mt-coot-tha"
+  },
+  {
+   "t": "PlantNET (NSW Flora Online) — Royal Botanic Garden Sydney",
+   "u": "https://plantnet.rbgsyd.nsw.gov.au/"
+  },
+  {
+   "t": "Atlas of Living Australia",
+   "u": "https://www.ala.org.au/"
+  },
+  {
+   "t": "Harvesting protected plants — Queensland Government",
+   "u": "https://www.qld.gov.au/environment/plants-animals/plants/protected-plants/harvesting"
+  },
+  {
+   "t": "Eucalypts: Eucalyptus, Corymbia, Angophora — Australian Native Plants Society (Australia)",
+   "u": "https://anpsa.org.au/genera/eucalypts-eucalyptus-corymbia-angophora/"
+  },
+  {
+   "t": "Learn about eucalypts — EUCLID, Centre for Australian National Biodiversity Research",
+   "u": "https://apps.lucidcentral.org/euclid/text/intro/learn.htm"
+  },
+  {
+   "t": "The story of our eucalypts — Australian Academy of Science",
+   "u": "https://www.science.org.au/curious/earth-environment/story-our-eucalypts"
+  },
+  {
+   "t": "Eucalyptus — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Eucalyptus"
+  },
+  {
+   "t": "Know your Eucalypts: a guide to Eucalyptus identification in the Redlands — Redland City Council IndigiScapes",
+   "u": "https://koalagroup.asn.au/wp-content/uploads/2017/01/7943-Eucalyptus-Identification-Booklet.pdf"
+  },
+  {
+   "t": "Koala conservation — Brisbane City Council",
+   "u": "https://www.brisbane.qld.gov.au/environment-and-water/wildlife-and-conservation/koala-conservation"
+  },
+  {
+   "t": "Gliders Conservation Action Statement — Brisbane City Council",
+   "u": "https://www.brisbane.qld.gov.au/content/dam/brisbanecitycouncil/corpwebsite/environment-and-water/documents/gliders-conservation-action-statement.pdf.coredownload.pdf"
+  }
+ ],
+ "checked": "2026-12-05"
+}

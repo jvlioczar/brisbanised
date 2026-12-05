@@ -1,0 +1,297 @@
+{
+ "slug": "brisbane-date-spots",
+ "order": 22,
+ "date": "2026-11-30",
+ "title": {
+  "en": "Brisbane date spots",
+  "pt": "Lugares para um encontro em Brisbane"
+ },
+ "dek": {
+  "en": "Fourteen date ideas, from a clifftop sunset to a night at the theatre, mostly free or cheap and all within easy reach of the river. Butterflies not included.",
+  "pt": "Catorze ideias para um encontro, de um pôr do sol no alto do penhasco a uma noite de teatro, quase todas gratuitas ou baratas e todas perto do rio. O frio na barriga é por sua conta."
+ },
+ "image": "File:BNE-StoryBridge-fromCityCat.jpg",
+ "intro": {
+  "en": "Brisbane practically plays Cupid: mild evenings for much of the year, a river that ties the best spots together, public parks open around the clock and ferry rides that cost less than a coffee. All you need to bring is good conversation (and maybe an umbrella, in case the afternoon sky has plans of its own).\n\nThese fourteen ideas lean on places you can read more about on this site. Some are free, some need a ticket or a booking, and a few are best timed to the sunset, so check the tips at the end before you plan the big night.",
+  "pt": "Brisbane praticamente faz o papel de cupido: noites amenas em boa parte do ano, um rio que costura os melhores lugares, parques públicos abertos o tempo todo e passeios de ferry que custam menos que um café. Você só precisa levar o papo (e talvez um guarda-chuva, caso o céu da tarde resolva aprontar).\n\nEstas catorze ideias se apoiam em lugares que têm página própria neste site. Algumas são gratuitas, outras pedem ingresso ou reserva, e algumas ficam melhores no horário do pôr do sol, então dê uma olhada nas dicas do final antes de planejar a grande noite."
+ },
+ "items": [
+  {
+   "title": {
+    "en": "Watch the sunset from the Kangaroo Point Cliffs",
+    "pt": "Ver o pôr do sol dos Kangaroo Point Cliffs"
+   },
+   "text": {
+    "en": "The clifftop park faces the CBD across the river, so the towers catch the last light while the sky turns behind them. It is free and open around the clock, and after dark the old quarry face is floodlit. Alcohol is banned in the clifftop park and parking fills early, so come on foot over the Kangaroo Point Bridge from Edward Street or by ferry.",
+    "pt": "O parque no alto do penhasco fica de frente para o centro, do outro lado do rio, e os prédios pegam a última luz enquanto o céu muda de cor atrás deles. É gratuito e fica aberto o tempo todo, e depois que escurece a parede da antiga pedreira ganha iluminação. Bebida alcoólica é proibida no parque do alto e o estacionamento lota cedo, então vá a pé pela Kangaroo Point Bridge, saindo da Edward Street, ou de ferry."
+   },
+   "image": "File:Kangaroo Point Cliffs.jpg",
+   "place_slug": "kangaroo-point-cliffs"
+  },
+  {
+   "title": {
+    "en": "Ride a CityCat at golden hour",
+    "pt": "Andar de CityCat no fim da tarde"
+   },
+   "text": {
+    "en": "The all-stops CityCat runs daily between UQ St Lucia and Northshore Hamilton, gliding past South Bank, the CBD, the Story Bridge and New Farm on the way. As of November 2026 a trip costs the flat 50-cent Translink fare, and you can tap on with a contactless bank card. Ride the whole line and back for a river cruise at commuter prices.",
+    "pt": "O CityCat que para em todas as estações roda todos os dias entre UQ St Lucia e Northshore Hamilton, passando por South Bank, pelo centro, pela Story Bridge e por New Farm. Em novembro de 2026, a viagem custa a tarifa única de 50 centavos da Translink, e dá para pagar encostando o cartão de banco por aproximação. Faça a linha inteira, ida e volta, e você ganha um passeio pelo rio a preço de passagem."
+   },
+   "sources": [
+    {
+     "t": "CityCats and ferries — Brisbane City Council",
+     "u": "https://www.brisbane.qld.gov.au/traffic-and-transport/public-transport/citycat-and-ferry-services"
+    },
+    {
+     "t": "50 cent fares — Translink",
+     "u": "https://translink.com.au/tickets-and-fares/50-cent-fares"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Make a day of Mount Coot-tha",
+    "pt": "Passar o dia no Mount Coot-tha"
+   },
+   "text": {
+    "en": "Start in the free Brisbane Botanic Gardens at the foot of the mountain, with its Japanese Garden from Expo 88, catch a show under the planetarium dome, then head up to the lookout for the city lights. The lookout is open around the clock and bus 471 runs from the city; parking at the top is limited. As of November 2026 the planetarium opens Tuesday to Sunday and a show costs $17.50 for an adult, and the gardens close at 6pm from September to March.",
+    "pt": "Comece pelo Brisbane Botanic Gardens, gratuito, no pé da montanha, com o seu Jardim Japonês vindo da Expo 88, assista a uma sessão sob a cúpula do planetário e depois suba até o mirante para ver as luzes da cidade. O mirante fica aberto o tempo todo e o ônibus 471 sai do centro; o estacionamento lá em cima é pequeno. Em novembro de 2026, o planetário abre de terça a domingo e uma sessão custa 17,50 dólares para adultos, e o jardim fecha às 18h entre setembro e março."
+   },
+   "image": "File:Mt Coot-tha Lookout view of Brisbane 005.jpg",
+   "place_slug": "mount-coot-tha-lookout"
+  },
+  {
+   "title": {
+    "en": "Dinner under the Story Bridge at Howard Smith Wharves",
+    "pt": "Jantar sob a Story Bridge no Howard Smith Wharves"
+   },
+   "text": {
+    "en": "These Depression-era wharves below the bridge reopened in 2018 as a riverside precinct of restaurants and bars, and wartime air-raid shelters still stand among them. Entry is free, but the venues get busy on weekends, so book a table. Arrive along the Riverwalk from the CBD or New Farm, or take the ferry straight to the wharves.",
+    "pt": "Estes cais da época da Grande Depressão, embaixo da ponte, reabriram em 2018 como um polo de restaurantes e bares à beira do rio, e abrigos antiaéreos da Segunda Guerra continuam de pé entre eles. A entrada é livre, mas os lugares lotam nos fins de semana, então reserve mesa. Chegue pela Riverwalk, vindo do centro ou de New Farm, ou desça do ferry direto nos cais."
+   },
+   "place_slug": "howard-smith-wharves"
+  },
+  {
+   "title": {
+    "en": "Stroll South Bank after dark",
+    "pt": "Caminhar por South Bank à noite"
+   },
+   "text": {
+    "en": "The riverfront parkland on the old Expo 88 site is free to enter and made for wandering: follow the bougainvillea-covered Arbour, stop at the Nepal Peace Pagoda and look across at the lit-up CBD. The Cultural Centre is next door if you want to turn the walk into a show or an exhibition. South Bank stations and the CityCat terminals put it a few minutes from anywhere central.",
+    "pt": "O parque à beira do rio, no antigo terreno da Expo 88, tem entrada livre e foi feito para passear sem pressa: siga a Arbour coberta de buganvílias, pare no Nepal Peace Pagoda e olhe o centro iluminado do outro lado. O Cultural Centre fica ao lado, caso queira transformar a caminhada num espetáculo ou numa exposição. As estações de South Bank e os terminais do CityCat deixam o parque a poucos minutos de qualquer ponto central."
+   },
+   "place_slug": "south-bank-parklands"
+  },
+  {
+   "title": {
+    "en": "Swim at Streets Beach, then stay for the skyline",
+    "pt": "Nadar em Streets Beach e ficar para ver o skyline"
+   },
+   "text": {
+    "en": "A beach in the middle of the city? Yes: a free lagoon beach with white sand and lifeguards, right in South Bank and facing the CBD towers. Go for a late-afternoon swim, then dry off on the sand as the city lights come on across the water. Lifeguard hours change with the season and the lagoon closes now and then for maintenance, so check South Bank's site before you go (as of November 2026).",
+    "pt": "Praia no meio da cidade? Sim: uma praia de lagoa gratuita, com areia branca e salva-vidas, bem no meio de South Bank e de frente para os prédios do centro. Vá nadar no fim da tarde e depois fique secando na areia enquanto as luzes da cidade acendem do outro lado da água. O horário dos salva-vidas muda conforme a estação e a lagoa fecha de vez em quando para manutenção, então confira o site de South Bank antes de ir (em novembro de 2026)."
+   },
+   "image": "File:Streets Beach at South Bank Parklands, Brisbane 03.jpg",
+   "place_slug": "streets-beach"
+  },
+  {
+   "title": {
+    "en": "Walk the avenues of the City Botanic Gardens",
+    "pt": "Percorrer as alamedas do City Botanic Gardens"
+   },
+   "text": {
+    "en": "Queensland's oldest heritage garden curves around a river bend beside the CBD, with an avenue of bunya pines from the 1850s and weeping figs from the 1870s. It is free and open around the clock, with more than a kilometre of river frontage for a slow walk. The council runs free volunteer-led tours Monday to Saturday, at 10am and 12pm from December to March (as of November 2026).",
+    "pt": "O jardim histórico mais antigo de Queensland acompanha uma curva do rio ao lado do centro, com uma alameda de araucárias-bunya dos anos 1850 e figueiras-chorona dos anos 1870. É gratuito e fica aberto o tempo todo, com mais de um quilômetro de margem de rio para caminhar devagar. A prefeitura organiza visitas guiadas gratuitas com voluntários de segunda a sábado, às 10h e ao meio-dia entre dezembro e março (em novembro de 2026)."
+   },
+   "place_slug": "city-botanic-gardens"
+  },
+  {
+   "title": {
+    "en": "Art and a film at GOMA",
+    "pt": "Arte e cinema na GOMA"
+   },
+   "text": {
+    "en": "Queensland's gallery of modern and contemporary art sits on the river at South Bank and is free to enter, which makes it an easy, low-pressure first date (with conversation starters on every wall). Inside is the Australian Cinémathèque, so you can pair the galleries with a ticketed film session. As of November 2026 the gallery opens daily from 10am to 5pm; major exhibitions and screenings are ticketed.",
+    "pt": "A galeria de arte moderna e contemporânea de Queensland fica à beira do rio, em South Bank, e tem entrada livre, o que faz dela um primeiro encontro fácil e sem pressão (e com assunto pendurado em cada parede). Lá dentro funciona a Australian Cinémathèque, então dá para juntar as galerias com uma sessão de cinema paga. Em novembro de 2026, a galeria abre todos os dias das 10h às 17h; grandes exposições e sessões de cinema são pagas."
+   },
+   "place_slug": "goma"
+  },
+  {
+   "title": {
+    "en": "Dress up for a night at QPAC",
+    "pt": "Se arrumar para uma noite no QPAC"
+   },
+   "text": {
+    "en": "The state's main performing arts centre has five theatres, from the 2,000-seat Lyric to the Glasshouse, which opened in March 2026. Tickets are sold through QTIX, so book ahead for popular seasons. Arrive early and walk along the river first: South Brisbane station and the Cultural Centre busway are both close by.",
+    "pt": "O principal centro de artes cênicas do estado tem cinco teatros, do Lyric, de 2.000 lugares, ao Glasshouse, inaugurado em março de 2026. Os ingressos são vendidos pela QTIX, então compre com antecedência para as temporadas mais procuradas. Chegue cedo e caminhe antes pela beira do rio: a estação South Brisbane e a estação de ônibus Cultural Centre ficam pertinho."
+   },
+   "place_slug": "qpac"
+  },
+  {
+   "title": {
+    "en": "Picnic in New Farm Park, then a show at the Powerhouse",
+    "pt": "Piquenique no New Farm Park e depois um espetáculo no Powerhouse"
+   },
+   "text": {
+    "en": "This riverside park on a former racecourse is free, open around the clock and known for its rose gardens and the jacarandas that turn the drive purple in October. Spread a blanket under the trees in the late afternoon, then walk to the Brisbane Powerhouse at the eastern end, a 1928 tram power station turned arts centre for theatre and comedy. The CityCat stops at New Farm Park, so you can arrive and leave by river.",
+    "pt": "Este parque à beira do rio, num antigo hipódromo, é gratuito, fica aberto o tempo todo e é conhecido pelos roseirais e pelos jacarandás que deixam a alameda roxa em outubro. Estenda uma toalha embaixo das árvores no fim da tarde e depois caminhe até o Brisbane Powerhouse, na ponta leste, uma usina de bondes de 1928 transformada em centro de artes, com teatro e comédia. O CityCat para no New Farm Park, então dá para chegar e ir embora pelo rio."
+   },
+   "image": "File:Brisbane CBD seen from New Farm Park, Queensland.jpg",
+   "place_slug": "new-farm-park"
+  },
+  {
+   "title": {
+    "en": "Graze the shipping-container stalls at Eat Street Northshore",
+    "pt": "Beliscar nas barracas de contêiner do Eat Street Northshore"
+   },
+   "text": {
+    "en": "On the river at Hamilton, dozens of tiny kitchens and bars are built out of shipping containers and strung with fairy lights, with live music to match. It opens on Friday, Saturday and Sunday evenings, and as of November 2026 entry is $6 (the price can vary), with cards only for food and drinks. The Northshore Hamilton ferry terminal is two minutes from the gate, so you can arrive and leave by river.",
+    "pt": "À beira do rio, em Hamilton, dezenas de cozinhas e bares minúsculos foram montados em contêineres e enfeitados com luzinhas, com música ao vivo para completar. Funciona nas noites de sexta, sábado e domingo, e em novembro de 2026 a entrada custa 6 dólares (o valor pode variar), com pagamento só no cartão para comer e beber. O terminal de ferry Northshore Hamilton fica a dois minutos do portão, então dá para chegar e ir embora pelo rio."
+   },
+   "sources": [
+    {
+     "t": "Eat Street Northshore — Eat Street Northshore",
+     "u": "https://www.eatstreetnorthshore.com.au/"
+    },
+    {
+     "t": "26 Brisbane date ideas under $50 — BuzzFeed",
+     "u": "https://www.buzzfeed.com/jessicariga/cheap-dates-in-brisbane"
+    }
+   ],
+   "place_slug": "eat-street-northshore"
+  },
+  {
+   "title": {
+    "en": "Ride the Wheel of Brisbane",
+    "pt": "Subir na Wheel of Brisbane"
+   },
+   "text": {
+    "en": "The big wheel on the South Bank riverfront gives a slow, private loop above the river and the CBD, and it pairs neatly with a swim at Streets Beach or a stroll afterwards. As of November 2026 it runs from 10am to 10pm Sunday to Thursday and until 11pm on Friday and Saturday, weather permitting. Prices change, so check the official site before you go.",
+    "pt": "A roda-gigante da beira do rio de South Bank faz uma volta lenta e reservada acima do rio e do centro, e combina bem com um mergulho em Streets Beach ou uma caminhada depois. Em novembro de 2026 ela funciona das 10h às 22h de domingo a quinta e até as 23h na sexta e no sábado, se o tempo ajudar. Os preços mudam, então confira o site oficial antes de ir."
+   },
+   "sources": [
+    {
+     "t": "The Wheel of Brisbane — Visit South Bank",
+     "u": "https://www.visitsouthbank.com.au/places/the-wheel-of-brisbane"
+    },
+    {
+     "t": "26 Brisbane date ideas under $50 — BuzzFeed",
+     "u": "https://www.buzzfeed.com/jessicariga/cheap-dates-in-brisbane"
+    }
+   ],
+   "place_slug": "wheel-of-brisbane"
+  },
+  {
+   "title": {
+    "en": "Browse the Saturday farmers market at the Powerhouse",
+    "pt": "Passear pela feira de produtores de sábado no Powerhouse"
+   },
+   "text": {
+    "en": "Beside the Brisbane Powerhouse, the Jan Powers market fills the riverfront with fresh produce, bread, coffee and breakfast stalls, and it is free to wander. It runs on Saturday mornings and breaks for Christmas after 19 December, returning on 16 January 2027. Pair it with a walk into New Farm Park and you have a first date that costs about as much as a coffee.",
+    "pt": "Ao lado do Brisbane Powerhouse, a feira da Jan Powers enche a beira do rio de hortifrúti, pão, café e barracas de café da manhã, e dá para passear sem pagar nada. Acontece nas manhãs de sábado e faz pausa de Natal depois de 19 de dezembro, voltando em 16 de janeiro de 2027. Junte com uma caminhada pelo New Farm Park e você tem um primeiro encontro que custa mais ou menos o preço de um café."
+   },
+   "sources": [
+    {
+     "t": "Powerhouse Farmers Markets — Jan Powers Farmers Markets",
+     "u": "https://janpowersfarmersmarkets.com.au/powerhouse-farmers-markets/"
+    }
+   ],
+   "place_slug": "jan-powers-farmers-markets"
+  },
+  {
+   "title": {
+    "en": "Play pinball at Netherworld",
+    "pt": "Jogar pinball no Netherworld"
+   },
+   "text": {
+    "en": "A retro arcade bar in Fortitude Valley with arcade cabinets, pinball tables, old consoles and shelves of board games, so the conversation has something to do with its hands. The diner's menu is vegan by default. As of November 2026 it opens at noon every day except Monday, closing at 11pm Sunday to Thursday and at 1am on Friday and Saturday.",
+    "pt": "Um bar de fliperama retrô no Fortitude Valley, com máquinas de arcade, mesas de pinball, consoles antigos e prateleiras de jogos de tabuleiro, para a conversa ter o que fazer com as mãos. O cardápio da lanchonete é vegano por padrão. Em novembro de 2026 abre ao meio-dia todos os dias, menos segunda, e fecha às 23h de domingo a quinta e à 1h na sexta e no sábado."
+   },
+   "sources": [
+    {
+     "t": "Netherworld — Netherworld",
+     "u": "http://netherworldarcade.com/"
+    },
+    {
+     "t": "26 Brisbane date ideas under $50 — BuzzFeed",
+     "u": "https://www.buzzfeed.com/jessicariga/cheap-dates-in-brisbane"
+    }
+   ],
+   "place_slug": "netherworld"
+  },
+  {
+   "title": {
+    "en": "Escape to Bribie Island for a day",
+    "pt": "Fugir para Bribie Island por um dia"
+   },
+   "text": {
+    "en": "About an hour north of the city, a bridge from Sandstone Point leads to a sand island with a surf side at Woorim and a calm side at Bongaree, facing the Pumicestone Passage, where wild dugongs, turtles and dolphins live in the marine park. The beaches and foreshore are free, so bring a picnic and keep your distance from the wildlife. Allow for the drive and check the surf conditions before you go.",
+    "pt": "A cerca de uma hora ao norte da cidade, uma ponte a partir de Sandstone Point leva a uma ilha de areia com o lado de mar aberto em Woorim e o lado calmo em Bongaree, de frente para o Pumicestone Passage, onde dugongos, tartarugas e golfinhos vivem soltos no parque marinho. As praias e a orla são gratuitas, então leve um piquenique e mantenha distância dos animais. Conte com o tempo de carro e veja as condições do mar antes de sair."
+   },
+   "sources": [
+    {
+     "t": "Woorim Foreshore — City of Moreton Bay",
+     "u": "https://www.moretonbay.qld.gov.au/Services/Sport-Recreation/Parks/Woorim-Foreshore"
+    },
+    {
+     "t": "26 Brisbane date ideas under $50 — BuzzFeed",
+     "u": "https://www.buzzfeed.com/jessicariga/cheap-dates-in-brisbane"
+    }
+   ],
+   "place_slug": "bribie-island"
+  }
+ ],
+ "outro": {
+  "en": "First, let the sun set the schedule. Queensland does not use daylight saving, so evenings stay on the same clock all year, but the sunset moves a lot: in 2026 it fell as early as 5pm in mid-June and as late as about 6:47pm in mid-January, and at the end of November it is around 6:30pm. Check the time on the day and arrive twenty minutes early for the cliffs or the lookout: nobody wants to watch the big moment from the car park.\n\nBook what can fill up: restaurants at Howard Smith Wharves on weekends, theatre seats at QPAC and the Powerhouse, and planetarium shows. Most of the rest, from the cliffs and the gardens to Streets Beach, the farmers market and GOMA's collection, is free, the paid exceptions (Eat Street, the Wheel and Netherworld's games) stay modest, and the ferry that joins them costs 50 cents (as of November 2026). Which leaves more in the budget for dessert.",
+  "pt": "Primeiro, deixe o sol montar a agenda. Queensland não adota horário de verão, então o relógio das noites é o mesmo o ano inteiro, mas o pôr do sol muda bastante: em 2026 ele caiu cedo, às 17h, em meados de junho, e tarde, por volta das 18h47, em meados de janeiro, e no fim de novembro fica perto das 18h30. Confira o horário no dia e chegue vinte minutos antes aos penhascos ou ao mirante: ninguém merece ver o grande momento do estacionamento.\n\nReserve o que pode lotar: restaurantes do Howard Smith Wharves nos fins de semana, lugares de teatro no QPAC e no Powerhouse e sessões do planetário. A maior parte do resto, dos penhascos e jardins a Streets Beach, à feira de produtores e ao acervo da GOMA, é gratuita, as exceções pagas (Eat Street, a roda-gigante e os jogos do Netherworld) saem em conta, e o ferry que liga tudo custa 50 centavos (em novembro de 2026). Sobra mais para a sobremesa."
+ },
+ "cta": {
+  "route": "visit",
+  "label": {
+   "en": "See all places to visit",
+   "pt": "Veja todos os lugares para visitar"
+  }
+ },
+ "sources": [
+  {
+   "t": "Sunrise and sunset times in Brisbane — timeanddate.com",
+   "u": "https://www.timeanddate.com/sun/australia/brisbane"
+  },
+  {
+   "t": "Daylight saving time in Australia — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Daylight_saving_time_in_Australia"
+  },
+  {
+   "t": "CityCats and ferries — Brisbane City Council",
+   "u": "https://www.brisbane.qld.gov.au/traffic-and-transport/public-transport/citycat-and-ferry-services"
+  },
+  {
+   "t": "50 cent fares — Translink",
+   "u": "https://translink.com.au/tickets-and-fares/50-cent-fares"
+  },
+  {
+   "t": "26 Brisbane date ideas under $50 — BuzzFeed",
+   "u": "https://www.buzzfeed.com/jessicariga/cheap-dates-in-brisbane"
+  },
+  {
+   "t": "Eat Street Northshore — Eat Street Northshore",
+   "u": "https://www.eatstreetnorthshore.com.au/"
+  },
+  {
+   "t": "The Wheel of Brisbane — Visit South Bank",
+   "u": "https://www.visitsouthbank.com.au/places/the-wheel-of-brisbane"
+  },
+  {
+   "t": "Powerhouse Farmers Markets — Jan Powers Farmers Markets",
+   "u": "https://janpowersfarmersmarkets.com.au/powerhouse-farmers-markets/"
+  },
+  {
+   "t": "Netherworld — Netherworld",
+   "u": "http://netherworldarcade.com/"
+  },
+  {
+   "t": "Woorim Foreshore — City of Moreton Bay",
+   "u": "https://www.moretonbay.qld.gov.au/Services/Sport-Recreation/Parks/Woorim-Foreshore"
+  }
+ ]
+}

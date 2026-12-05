@@ -1,0 +1,66 @@
+{
+ "h1": {
+  "en": "<span class=\"h1-a\">Brisbane:</span> <span class=\"h1-b\">to <em>know</em>, to <em>do</em>, to <em>live</em>.</span>",
+  "pt": "<span class=\"h1-a\">Brisbane:</span> <span class=\"h1-b\">para <em>conhecer</em>, <em>fazer</em> e <em>viver</em>.</span>"
+ },
+ "lede": {
+  "en": "Welcome to the river city, home of the CityCat, the jacarandas and the ibis who runs the bins. Here is everything worth knowing and doing in Brisbane, checked, sourced and kept up to date. The ibis was not consulted.",
+  "pt": "Bem-vindo à cidade do rio, terra do CityCat, dos jacarandás e do íbis que manda nas lixeiras. Aqui está tudo o que vale saber e fazer em Brisbane, checado, com fonte e atualizado. O íbis não foi consultado."
+ },
+ "numbers": [
+  {
+   "v": {
+    "en": "3rd",
+    "pt": "3ª"
+   },
+   "l": {
+    "en": "largest city in Australia",
+    "pt": "maior cidade da Austrália"
+   }
+  },
+  {
+   "v": {
+    "en": "2.83 m",
+    "pt": "2,83 mi"
+   },
+   "l": {
+    "en": "people in Greater Brisbane",
+    "pt": "habitantes na Grande Brisbane"
+   }
+  },
+  {
+   "v": {
+    "en": "1825",
+    "pt": "1825"
+   },
+   "l": {
+    "en": "founded on the Brisbane River",
+    "pt": "fundada às margens do rio Brisbane"
+   }
+  },
+  {
+   "v": {
+    "en": "1859",
+    "pt": "1859"
+   },
+   "l": {
+    "en": "became the capital of Queensland",
+    "pt": "tornou-se a capital de Queensland"
+   }
+  }
+ ],
+ "featured": [
+  "story-bridge",
+  "brisbane-city-hall",
+  "south-bank-parklands",
+  "goma",
+  "mount-coot-tha-lookout",
+  "daguilar-national-park",
+  "redcliffe-jetty",
+  "north-stradbroke-island"
+ ],
+ "intro": {
+  "en": "Brisbane bends around its river, and so does this guide. Start with the <a href=\"history.html\">history</a> if you want to know how a penal outpost became an Olympic city, or jump straight to the <a href=\"places.html\">places</a> if you have a free afternoon. The <a href=\"bucket-list.html\">bucket list</a> is the short version: the things to do here at least once, with a checkbox for each.\n\nTwo promises hold the whole thing together. Every fact is checked against at least two sources and those sources are named on the page. And nothing here is built on using animals: no races, no rodeos, no zoos. The city is more than big enough without them.",
+  "pt": "Brisbane se curva em torno do rio, e este guia também. Comece pela <a href=\"historia.html\">história</a> se quer saber como um posto penal virou cidade olímpica, ou vá direto aos <a href=\"lugares.html\">lugares</a> se tem uma tarde livre. A <a href=\"bucket-list.html\">bucket list</a> é a versão curta: as coisas para fazer aqui pelo menos uma vez, com uma caixinha para marcar cada uma.\n\nDuas promessas seguram tudo isso. Cada fato é checado em pelo menos duas fontes, e essas fontes ficam nomeadas na página. E nada aqui se apoia no uso de animais: sem corridas, sem rodeios, sem zoológicos. A cidade é mais do que grande o bastante sem eles."
+ }
+}

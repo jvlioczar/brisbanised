@@ -1,0 +1,118 @@
+{
+ "slug": "bridges-of-brisbane",
+ "order": 5,
+ "date": "2026-11-30",
+ "title": {
+  "en": "Five bridges that tell Brisbane's story",
+  "pt": "Cinco pontes que contam a história de Brisbane"
+ },
+ "dek": {
+  "en": "In a city where the river refuses to run straight, bridges are everything: steel from the 1930s, a convict-era route and the new car-free spans of the 2000s.",
+  "pt": "Numa cidade em que o rio se recusa a andar em linha reta, ponte é tudo: aço dos anos 1930, uma rota da época colonial e as novas pontes sem carros dos anos 2000."
+ },
+ "image": "File:Kurilpa Point and bridges Brisbane P1210177.jpg",
+ "intro": {
+  "en": "The Brisbane River loops back and forth through the city as if it cannot quite make up its mind, so for almost everyone here the day involves crossing it. Each generation has left its own kind of bridge on the water, and reading them in order is a quick (and very scenic) lesson in how the city grew.\n\nHere are five worth knowing, from the steel silhouette on every postcard to the footbridges that turned the inner river into one long invitation to go for a walk.",
+  "pt": "O rio Brisbane serpenteia de um lado para o outro pela cidade, feito quem não consegue se decidir, e quase todo mundo aqui atravessa o rio em algum momento do dia. Cada geração deixou sobre a água o seu tipo de ponte, e olhar para elas em ordem é uma aula rápida (e com vista) sobre como a cidade cresceu.\n\nAqui vão cinco que vale a pena conhecer, da silhueta de aço que estrela todo cartão-postal às passarelas que transformaram o trecho central do rio num convite permanente para caminhar."
+ },
+ "items": [
+  {
+   "title": {
+    "en": "Story Bridge",
+    "pt": "Story Bridge"
+   },
+   "text": {
+    "en": "Opened on 6 July 1940, the Story Bridge is Australia's longest cantilever bridge, designed by John Bradfield with Montreal's Jacques Cartier Bridge as a model. The council says about 100,000 vehicles cross it each day, while walkers get the footpaths and the view of the CBD bend. As of November 2026 the council plans to close it to traffic from 27 December 2026 to about 18 January 2027 for repairs, so check before you go.",
+    "pt": "Inaugurada em 6 de julho de 1940, a Story Bridge é a ponte cantiléver mais longa da Austrália, projetada por John Bradfield tendo como modelo a Jacques Cartier Bridge, de Montreal. Segundo a prefeitura, cerca de 100 mil veículos passam por ela a cada dia, e os pedestres ficam com as calçadas e a vista da curva do rio no centro. Em novembro de 2026, a prefeitura previa fechá-la ao trânsito de 27 de dezembro de 2026 até cerca de 18 de janeiro de 2027 para reparos; confira antes de ir."
+   },
+   "image": "File:BNE-StoryBridge-fromCityCat.jpg",
+   "place_slug": "story-bridge"
+  },
+  {
+   "title": {
+    "en": "Walter Taylor Bridge",
+    "pt": "Walter Taylor Bridge"
+   },
+   "text": {
+    "en": "Upstream at Indooroopilly, this 1936 suspension bridge was designed, built and paid for by a local contractor, Walter Taylor, who reused cables from the Sydney Harbour Bridge works. Engineers Australia says it was the country's longest suspension bridge when it was finished. Its towers held apartments, and people really did live in them until 2010.",
+    "pt": "Rio acima, em Indooroopilly, esta ponte pênsil de 1936 foi projetada, construída e financiada por um empreiteiro local, Walter Taylor, que reaproveitou cabos das obras da Sydney Harbour Bridge. Segundo a Engineers Australia, era a ponte pênsil mais longa do país quando ficou pronta. As torres tinham apartamentos, e teve gente morando nelas, de verdade, até 2010."
+   },
+   "image": "File:Walter Taylor Bridge in Brisbane, Australia, October 2019, 01.jpg",
+   "place_slug": "walter-taylor-bridge"
+  },
+  {
+   "title": {
+    "en": "Victoria Bridge",
+    "pt": "Victoria Bridge"
+   },
+   "text": {
+    "en": "This is the city's oldest river crossing, and the 1969 concrete bridge is the fourth on the spot, after versions from 1865, 1874 and 1897. A piece of the 1897 bridge survives on the southern bank, with a memorial to Hector Vasyli, who was killed in 1918. Closed to general traffic in 2021, it was rebuilt for Brisbane Metro buses, walkers and cyclists.",
+    "pt": "Esta é a travessia mais antiga do rio, e a ponte de concreto de 1969 é a quarta no mesmo lugar, depois das versões de 1865, 1874 e 1897. Um trecho da ponte de 1897 sobrevive na margem sul, com um memorial a Hector Vasyli, morto em 1918. Fechada ao trânsito comum em 2021, foi refeita para os ônibus do Brisbane Metro, pedestres e ciclistas."
+   },
+   "image": "File:CityCat, Victoria Bridge, 1 William Street, Brisbane, July 2020, 02.jpg",
+   "place_slug": "victoria-bridge"
+  },
+  {
+   "title": {
+    "en": "Kurilpa Bridge",
+    "pt": "Kurilpa Bridge"
+   },
+   "text": {
+    "en": "A glorious tangle of slanting masts and cables, a bit like a giant game of pick-up sticks, that opened in October 2009, the Kurilpa Bridge is described as the largest tensegrity bridge in the world. It carries only people on foot and on bikes, from Tank Street in the CBD to Kurilpa Point. Step off and you are beside GOMA and the State Library of Queensland.",
+    "pt": "Um belo emaranhado de mastros inclinados e cabos, meio pega-varetas gigante, inaugurado em outubro de 2009, a Kurilpa Bridge é descrita como a maior ponte de tensegridade do mundo. Só passam pedestres e ciclistas, da Tank Street, no centro, até Kurilpa Point. Do outro lado, você desce ao lado da GOMA e da State Library of Queensland."
+   },
+   "image": "File:Kurilpa Bridge, Brisbane, April 2021, 02.jpg",
+   "place_slug": "kurilpa-bridge"
+  },
+  {
+   "title": {
+    "en": "Kangaroo Point Bridge",
+    "pt": "Kangaroo Point Bridge"
+   },
+   "text": {
+    "en": "The newest landmark on the river opened on 15 December 2024: a car-free, cable-stayed bridge between the CBD and Kangaroo Point, about 460 m long according to the council. Its single mast rises more than 90 m, Austroads says. Halfway across, and yes, this is real, a restaurant and bar sits about 10 m above the water.",
+    "pt": "O marco mais novo do rio foi inaugurado em 15 de dezembro de 2024: uma ponte estaiada, sem carros, entre o centro e Kangaroo Point, com cerca de 460 m segundo a prefeitura. O mastro único passa dos 90 m de altura, de acordo com a Austroads. No meio da travessia (sim, é isso mesmo), um restaurante e bar fica a uns 10 m acima da água."
+   },
+   "image": "File:Kangaroo Point Bridge, Brisbane CBD to Kangaroo Point, Town Reach of Brisbane River P1120789.jpg",
+   "place_slug": "kangaroo-point-bridge"
+  }
+ ],
+ "outro": {
+  "en": "Still keen? There is more to cross: the 1932 William Jolly Bridge, the Goodwill and Neville Bonner footbridges at South Bank, the toll bridge named after the band The Go-Betweens (a toll with excellent taste in music), and the surviving Art Deco portals of the Hornibrook Bridge out on Hays Inlet. Comfortable shoes recommended.",
+  "pt": "Ainda com fôlego? Há mais para atravessar: a William Jolly Bridge, de 1932, as passarelas Goodwill e Neville Bonner em South Bank, a ponte com pedágio batizada em homenagem à banda The Go-Betweens (um pedágio de ótimo gosto musical) e os portais art déco que restam da Hornibrook Bridge, lá em Hays Inlet. Tênis confortável recomendado."
+ },
+ "cta": {
+  "route": "places",
+  "hash": "bridge",
+  "label": {
+   "en": "See all 10 bridges",
+   "pt": "Veja as 10 pontes"
+  }
+ },
+ "sources": [
+  {
+   "t": "Story Bridge — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Story_Bridge"
+  },
+  {
+   "t": "Story Bridge restoration — Brisbane City Council",
+   "u": "https://www.brisbane.qld.gov.au/transport-and-parking/transport-projects/story-bridge-restoration"
+  },
+  {
+   "t": "Walter Taylor Bridge — Engineers Australia Engineering Heritage",
+   "u": "https://heritage.engineersaustralia.org.au/wiki/Place:Walter_Taylor_Bridge"
+  },
+  {
+   "t": "Victoria Bridge, Brisbane — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Victoria_Bridge,_Brisbane"
+  },
+  {
+   "t": "Kurilpa Bridge — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Kurilpa_Bridge"
+  },
+  {
+   "t": "Kangaroo Point Bridge — Brisbane City Council",
+   "u": "https://www.brisbane.qld.gov.au/transport-and-parking/transport-projects/bridges-for-brisbane/kangaroo-point-bridge"
+  }
+ ]
+}

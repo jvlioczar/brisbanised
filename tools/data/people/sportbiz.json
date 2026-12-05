@@ -1,0 +1,1333 @@
+{
+ "group": "sportbiz",
+ "checked": "2026-11-30",
+ "people": [
+  {
+   "name": "Wally Lewis",
+   "slug": "wally-lewis",
+   "cat": "sport",
+   "born": 1959,
+   "role": {
+    "en": "Rugby league player and Immortal",
+    "pt": "Jogador de rugby league e “Imortal” do esporte"
+   },
+   "desc": {
+    "en": "Captained Queensland in 30 of his 31 State of Origin games and led Australia from 1984 to 1989. Named one of rugby league's Immortals in 1999; his statue stands at Suncorp Stadium. He later presented sport on Nine News Queensland for many years, until January 2023.",
+    "pt": "Foi capitão de Queensland em 30 de seus 31 jogos de State of Origin e liderou a Austrália de 1984 a 1989. Entrou para os “Imortais” do rugby league em 1999; sua estátua fica no Suncorp Stadium. Depois apresentou o esporte do Nine News Queensland por muitos anos, até janeiro de 2023."
+   },
+   "tie": {
+    "en": "Born in Hawthorne, Brisbane; first captain of the Brisbane Broncos",
+    "pt": "Nasceu em Hawthorne, Brisbane; primeiro capitão do Brisbane Broncos"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Wally_Lewis"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Wally Lewis — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Wally_Lewis"
+    },
+    {
+     "t": "Wally Lewis — Former Origin greats — Queensland Rugby League",
+     "u": "https://www.qrl.com.au/maroons-history/former-origin-greats/wally-lewis/"
+    }
+   ]
+  },
+  {
+   "name": "Allan Langer",
+   "slug": "allan-langer",
+   "cat": "sport",
+   "born": 1966,
+   "role": {
+    "en": "Rugby league halfback",
+    "pt": "Meio-scrum (halfback) de rugby league"
+   },
+   "desc": {
+    "en": "Won four premierships with the Brisbane Broncos and the 1992 Clive Churchill Medal, and played State of Origin for Queensland. A statue of him stands at Suncorp Stadium.",
+    "pt": "Conquistou quatro títulos com o Brisbane Broncos e a Clive Churchill Medal de 1992, além de jogar o State of Origin por Queensland. Uma estátua dele fica no Suncorp Stadium."
+   },
+   "tie": {
+    "en": "Born in Ipswich",
+    "pt": "Nasceu em Ipswich"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Allan_Langer"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Allan Langer — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Allan_Langer"
+    },
+    {
+     "t": "'Alf' a Queensland crowd favourite — Suncorp Stadium",
+     "u": "https://suncorpstadium.com.au/about/history-and-honours/statues-of-legends/allan-langer"
+    },
+    {
+     "t": "Allan Langer — Sport Australia Hall of Fame",
+     "u": "https://sahof.org.au/hall-of-fame-member/allan-langer/"
+    }
+   ]
+  },
+  {
+   "name": "Darren Lockyer",
+   "slug": "darren-lockyer",
+   "cat": "sport",
+   "born": 1977,
+   "role": {
+    "en": "Rugby league fullback and five-eighth",
+    "pt": "Jogador de rugby league (fullback e five-eighth)"
+   },
+   "desc": {
+    "en": "Played his whole career with the Brisbane Broncos, a club-record 355 games and four premierships. Captained Australia from 2003 to 2011 and Queensland in 22 Origin games.",
+    "pt": "Jogou a carreira inteira pelo Brisbane Broncos: recorde de 355 partidas pelo clube e quatro títulos. Foi capitão da Austrália de 2003 a 2011 e de Queensland em 22 jogos de Origin."
+   },
+   "tie": {
+    "en": "Born in Brisbane; a one-club Broncos player",
+    "pt": "Nasceu em Brisbane; jogou só pelo Broncos"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Darren_Lockyer"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Darren Lockyer — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Darren_Lockyer"
+    },
+    {
+     "t": "Champion player and leader — Suncorp Stadium",
+     "u": "https://suncorpstadium.com.au/about/history-and-honours/statues-of-legends/darren-lockyer"
+    },
+    {
+     "t": "Darren Lockyer — Former Origin greats — Queensland Rugby League",
+     "u": "https://qrl.com.au/maroons-history/former-origin-greats/darren-lockyer"
+    }
+   ]
+  },
+  {
+   "name": "Johnathan Thurston",
+   "slug": "johnathan-thurston",
+   "cat": "sport",
+   "born": 1983,
+   "role": {
+    "en": "Rugby league halfback",
+    "pt": "Meio-scrum (halfback) de rugby league"
+   },
+   "desc": {
+    "en": "Won a record four Dally M Medals and three Golden Boot awards as the world's best player. A Gunggari man, he represented Queensland, Australia and the Indigenous All Stars.",
+    "pt": "Ganhou um recorde de quatro Dally M Medals e três Golden Boot, prêmio de melhor jogador do mundo. Homem gunggari, defendeu Queensland, a Austrália e o time Indigenous All Stars."
+   },
+   "tie": {
+    "en": "Born in Brisbane; grew up in Sunnybank Hills and played juniors for Souths Sunnybank",
+    "pt": "Nasceu em Brisbane; cresceu em Sunnybank Hills e começou no Souths Sunnybank"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Johnathan_Thurston"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Johnathan Thurston — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Johnathan_Thurston"
+    },
+    {
+     "t": "Johnathan Thurston — Former Origin greats — Queensland Rugby League",
+     "u": "https://qrl.com.au/maroons-history/former-origin-greats/johnathan-thurston"
+    },
+    {
+     "t": "Johnathan Thurston — NRL",
+     "u": "https://nrl.com/players/nrl-premiership/retired/johnathan-thurston"
+    }
+   ]
+  },
+  {
+   "name": "Petero Civoniceva",
+   "slug": "petero-civoniceva",
+   "cat": "sport",
+   "born": 1976,
+   "role": {
+    "en": "Rugby league prop",
+    "pt": "Pilar (prop) de rugby league"
+   },
+   "desc": {
+    "en": "Won three premierships with the Brisbane Broncos and in 2009 set the record for most Tests by an Australian forward. Later captained Fiji at the 2013 Rugby League World Cup.",
+    "pt": "Conquistou três títulos com o Brisbane Broncos e em 2009 bateu o recorde de testes de um forward pela Austrália. Depois foi capitão de Fiji na Copa do Mundo de Rugby League de 2013."
+   },
+   "tie": {
+    "en": "Born in Suva, Fiji; raised in Redcliffe from infancy",
+    "pt": "Nasceu em Suva, Fiji; criado em Redcliffe desde bebê"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Petero_Civoniceva"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Petero Civoniceva — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Petero_Civoniceva"
+    },
+    {
+     "t": "Petero Civoniceva — Former Origin greats — Queensland Rugby League",
+     "u": "https://qrl.com.au/maroons-history/former-origin-greats/petero-civoniceva"
+    },
+    {
+     "t": "Who's Who of 22, Sport: Petero Civoniceva — Moreton Daily",
+     "u": "https://moretondaily.com.au/news/whos-who-of-22-sport-petero-civoniceva"
+    }
+   ]
+  },
+  {
+   "name": "Cameron Smith",
+   "slug": "cameron-smith-rugby-league",
+   "cat": "sport",
+   "born": 1983,
+   "role": {
+    "en": "Rugby league hooker",
+    "pt": "Hooker de rugby league"
+   },
+   "desc": {
+    "en": "Played a record 430 NRL games, all for Melbourne Storm, and retired as the competition's top career points scorer. Captained Queensland and Australia.",
+    "pt": "Disputou um recorde de 430 jogos na NRL, todos pelo Melbourne Storm, e se aposentou como maior pontuador da história da competição. Foi capitão de Queensland e da Austrália."
+   },
+   "tie": {
+    "en": "Grew up in Logan; junior footballer with Logan Brothers",
+    "pt": "Cresceu em Logan; começou no clube Logan Brothers"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Cameron_Smith_(rugby_league,_born_1983)"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Cameron Smith (rugby league, born 1983) — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Cameron_Smith_(rugby_league,_born_1983)"
+    },
+    {
+     "t": "Cameron Smith — Former Origin greats — Queensland Rugby League",
+     "u": "https://qrl.com.au/maroons-history/former-origin-greats/cameron-smith"
+    },
+    {
+     "t": "Cameron Smith retirement — Melbourne Storm",
+     "u": "https://melbournestorm.com.au/news/2021/03/10/cameron-smith-retirement"
+    }
+   ]
+  },
+  {
+   "name": "Ash Barty",
+   "slug": "ash-barty",
+   "cat": "sport",
+   "born": 1996,
+   "role": {
+    "en": "Tennis player, former world No. 1",
+    "pt": "Tenista, ex-número 1 do mundo"
+   },
+   "desc": {
+    "en": "Won the 2019 French Open, 2021 Wimbledon and 2022 Australian Open singles titles and spent 121 weeks as world No. 1. A Ngarigo woman, she also played professional cricket. She also won Olympic bronze in the mixed doubles at Tokyo 2020.",
+    "pt": "Venceu Roland Garros 2019, Wimbledon 2021 e o Australian Open 2022 em simples e passou 121 semanas como número 1 do mundo. Mulher ngarigo, também jogou críquete profissional. Também ganhou o bronze olímpico nas duplas mistas em Tóquio 2020."
+   },
+   "tie": {
+    "en": "Born and raised in Ipswich",
+    "pt": "Nasceu e cresceu em Ipswich"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Ash_Barty"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Ash Barty — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Ash_Barty"
+    },
+    {
+     "t": "Ash Barty — Australian Olympic Committee",
+     "u": "https://olympics.com.au/olympians/ash-barty"
+    },
+    {
+     "t": "Ashleigh Barty AO, 2022 Person of the Year — NAIDOC",
+     "u": "https://naidoc.org.au/awards/winner-profiles/ashleigh-barty-ao"
+    },
+    {
+     "t": "Ash Barty: the Ipswich effect — Australian Open",
+     "u": "https://ausopen.com/node/54016"
+    },
+    {
+     "t": "Ash Barty — Olympedia",
+     "u": "https://www.olympedia.org/athletes/140696"
+    }
+   ]
+  },
+  {
+   "name": "Roy Emerson",
+   "slug": "roy-emerson",
+   "cat": "sport",
+   "born": 1936,
+   "role": {
+    "en": "Tennis player",
+    "pt": "Tenista"
+   },
+   "desc": {
+    "en": "Won 12 Grand Slam singles and 16 doubles titles, and was part of eight Davis Cup-winning teams between 1959 and 1967. Inducted into the International Tennis Hall of Fame in 1982.",
+    "pt": "Ganhou 12 títulos de Grand Slam em simples e 16 em duplas, e fez parte de oito equipes campeãs da Copa Davis entre 1959 e 1967. Entrou para o International Tennis Hall of Fame em 1982."
+   },
+   "tie": {
+    "en": "Born near Blackbutt; his family moved to Brisbane, where he attended Brisbane Grammar",
+    "pt": "Nasceu perto de Blackbutt; a família se mudou para Brisbane, onde estudou na Brisbane Grammar"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Roy_Emerson"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Roy Emerson — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Roy_Emerson"
+    },
+    {
+     "t": "Roy Emerson — ATP Tour",
+     "u": "https://www.atptour.com/en/players/roy-emerson/e030/bio"
+    },
+    {
+     "t": "Roy Emerson — Tennis Australia",
+     "u": "https://www.tennis.com.au/fan-zone/australian-players/roy-emerson"
+    },
+    {
+     "t": "Roy Emerson — International Tennis Hall of Fame",
+     "u": "https://www.tennisfame.com/hall-of-famers/inductees/roy-emerson"
+    }
+   ]
+  },
+  {
+   "name": "Allan Border",
+   "slug": "allan-border",
+   "cat": "sport",
+   "born": 1955,
+   "role": {
+    "en": "Cricketer and former Australian captain",
+    "pt": "Jogador de críquete e ex-capitão da Austrália"
+   },
+   "desc": {
+    "en": "Captained Australia to its first Cricket World Cup title in 1987 and retired in 1994 as the most-capped Test cricketer, with 156 Tests. Allan Border Field in Albion is named after him.",
+    "pt": "Foi capitão da Austrália no primeiro título da Copa do Mundo de Críquete, em 1987, e se aposentou em 1994 como o jogador com mais testes disputados, 156. O campo Allan Border Field, em Albion, leva seu nome."
+   },
+   "tie": {
+    "en": "Moved to Brisbane in 1980 to play for Queensland",
+    "pt": "Mudou-se para Brisbane em 1980 para jogar por Queensland"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Allan_Border"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Allan Border — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Allan_Border"
+    },
+    {
+     "t": "Allan Border: a symbol of defiance — Wisden Cricketers' Almanack",
+     "u": "https://wisden.com/wisden-cricketers-almanack/allan-border-a-symbol-of-defiance-and-unrelenting-concentration-almanack"
+    },
+    {
+     "t": "Allan Border AO — Australian of the Year Awards",
+     "u": "https://australianoftheyear.org.au/recipients/allan-border-ao"
+    },
+    {
+     "t": "Allan Border Field — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Allan_Border_Field"
+    }
+   ]
+  },
+  {
+   "name": "Ian Healy",
+   "slug": "ian-healy",
+   "cat": "sport",
+   "born": 1964,
+   "role": {
+    "en": "Cricket wicketkeeper",
+    "pt": "Wicketkeeper de críquete"
+   },
+   "desc": {
+    "en": "Australia's Test wicketkeeper from 1988, he retired holding the world record for Test dismissals by a keeper. He later became a cricket commentator.",
+    "pt": "Wicketkeeper da seleção australiana em testes a partir de 1988, aposentou-se com o recorde mundial de eliminações por um wicketkeeper em testes. Depois virou comentarista de críquete."
+   },
+   "tie": {
+    "en": "Born in Spring Hill, Brisbane; played for Queensland",
+    "pt": "Nasceu em Spring Hill, Brisbane; jogou por Queensland"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Ian_Healy"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Ian Healy — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Ian_Healy"
+    },
+    {
+     "t": "Ian Healy — Sport Australia Hall of Fame",
+     "u": "https://sahof.org.au/hall-of-fame-member/ian-healy/"
+    },
+    {
+     "t": "Ian Healy — ESPNcricinfo",
+     "u": "https://www.espncricinfo.com/cricketers/ian-healy-5628"
+    }
+   ]
+  },
+  {
+   "name": "Eddie Gilbert",
+   "slug": "eddie-gilbert",
+   "cat": "sport",
+   "died": 1978,
+   "role": {
+    "en": "Aboriginal fast bowler",
+    "pt": "Arremessador rápido (fast bowler) aborígene"
+   },
+   "desc": {
+    "en": "Kaanju fast bowler who played for Queensland in the Sheffield Shield from 1930 to 1936, remembered for dismissing Don Bradman for a duck in 1931. A bronze statue of him stands at Allan Border Field.",
+    "pt": "Fast bowler kaanju que jogou por Queensland na Sheffield Shield de 1930 a 1936, lembrado por eliminar Don Bradman sem pontos em 1931. Uma estátua de bronze dele fica no Allan Border Field."
+   },
+   "tie": {
+    "en": "Born at the Durundur Aboriginal reserve near Woodford, now in the Moreton Bay region",
+    "pt": "Nasceu na reserva aborígene de Durundur, perto de Woodford, hoje na região de Moreton Bay"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Eddie_Gilbert_(cricketer)"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Eddie Gilbert (cricketer) — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Eddie_Gilbert_(cricketer)"
+    },
+    {
+     "t": "Gilbert, Edward (Eddie) — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/gilbert-edward-eddie-6379"
+    },
+    {
+     "t": "Indigenous quick puts Don on his backside — cricket.com.au",
+     "u": "https://www.cricket.com.au/news/3240234"
+    }
+   ]
+  },
+  {
+   "name": "Kieren Perkins",
+   "slug": "kieren-perkins",
+   "cat": "sport",
+   "born": 1973,
+   "role": {
+    "en": "Olympic swimmer",
+    "pt": "Nadador olímpico"
+   },
+   "desc": {
+    "en": "Won Olympic 1500 m freestyle gold at Barcelona 1992, in world-record time, and again at Atlanta 1996, and took silver at Sydney 2000. He also won silver in the 400 m freestyle at Barcelona 1992.",
+    "pt": "Ganhou o ouro olímpico nos 1500 m livre em Barcelona 1992, com recorde mundial, e de novo em Atlanta 1996, além da prata em Sydney 2000. Também levou a prata nos 400 m livre em Barcelona 1992."
+   },
+   "tie": {
+    "en": "Born in Brisbane",
+    "pt": "Nasceu em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Kieren_Perkins"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Kieren Perkins — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Kieren_Perkins"
+    },
+    {
+     "t": "Kieren Perkins — Olympedia",
+     "u": "https://www.olympedia.org/athletes/45268"
+    }
+   ]
+  },
+  {
+   "name": "Ariarne Titmus",
+   "slug": "ariarne-titmus",
+   "cat": "sport",
+   "born": 2000,
+   "role": {
+    "en": "Olympic swimmer",
+    "pt": "Nadadora olímpica"
+   },
+   "desc": {
+    "en": "Won the Olympic 400 m freestyle at Tokyo 2020 and Paris 2024 and the 200 m freestyle at Tokyo, and holds the 200 m freestyle world record. Retired in 2025. She also won 4×200 m freestyle relay gold at Paris 2024: four Olympic golds, three silvers and a bronze in all, according to the Australian Olympic Committee.",
+    "pt": "Venceu os 400 m livre olímpicos em Tóquio 2020 e Paris 2024 e os 200 m livre em Tóquio, e detém o recorde mundial dos 200 m livre. Aposentou-se em 2025. Também ganhou o ouro no revezamento 4×200 m livre em Paris 2024: ao todo, quatro ouros, três pratas e um bronze olímpicos, segundo o Comitê Olímpico Australiano."
+   },
+   "tie": {
+    "en": "Moved from Tasmania to Brisbane in 2015 to train with coach Dean Boxall",
+    "pt": "Mudou-se da Tasmânia para Brisbane em 2015 para treinar com Dean Boxall"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Ariarne_Titmus"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Ariarne Titmus — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Ariarne_Titmus"
+    },
+    {
+     "t": "Ariarne Titmus — Commonwealth Games Australia",
+     "u": "https://commonwealthgames.com.au/athletes/ariarne-titmus/"
+    },
+    {
+     "t": "Ariarne Titmus, Olympic gold medallist, retires from swimming — Al Jazeera",
+     "u": "https://www.aljazeera.com/sports/2025/10/16/ariarne-titmus-olympic-gold-medallist-retires-from-swimming"
+    }
+   ]
+  },
+  {
+   "name": "Cate Campbell",
+   "slug": "cate-campbell",
+   "cat": "sport",
+   "born": 1992,
+   "role": {
+    "en": "Olympic swimmer",
+    "pt": "Nadadora olímpica"
+   },
+   "desc": {
+    "en": "Won four Olympic relay gold medals across London 2012, Rio 2016 and Tokyo 2020, among eight Olympic medals, and set world records in the 100 m freestyle.",
+    "pt": "Conquistou quatro ouros olímpicos em revezamentos entre Londres 2012, Rio 2016 e Tóquio 2020, num total de oito medalhas olímpicas, e bateu recordes mundiais nos 100 m livre."
+   },
+   "tie": {
+    "en": "Born in Malawi; her family settled in Brisbane in 2001, where she swam for Indooroopilly",
+    "pt": "Nasceu no Malawi; a família se fixou em Brisbane em 2001, onde nadou pelo Indooroopilly"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Cate_Campbell"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Cate Campbell — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Cate_Campbell"
+    },
+    {
+     "t": "Cate Campbell — Australian Olympic Committee",
+     "u": "https://www.olympics.com.au/olympians/cate-campbell/"
+    }
+   ]
+  },
+  {
+   "name": "Stephanie Rice",
+   "slug": "stephanie-rice",
+   "cat": "sport",
+   "born": 1988,
+   "role": {
+    "en": "Olympic swimmer",
+    "pt": "Nadadora olímpica"
+   },
+   "desc": {
+    "en": "Won three gold medals at Beijing 2008, each in world-record time: the 200 m and 400 m individual medley and the 4×200 m freestyle relay. Inducted into the International Swimming Hall of Fame in 2019.",
+    "pt": "Ganhou três ouros em Pequim 2008, todos com recorde mundial: 200 m e 400 m medley e revezamento 4×200 m livre. Entrou para o International Swimming Hall of Fame em 2019."
+   },
+   "tie": {
+    "en": "Born in Brisbane; attended Clayfield College",
+    "pt": "Nasceu em Brisbane; estudou no Clayfield College"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Stephanie_Rice"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Stephanie Rice — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Stephanie_Rice"
+    },
+    {
+     "t": "Steph Rice — Olympedia",
+     "u": "https://www.olympedia.org/athletes/112288"
+    },
+    {
+     "t": "Stephanie Rice — Australian Olympic Committee",
+     "u": "https://www.olympics.com.au/olympians/stephanie-rice/"
+    }
+   ]
+  },
+  {
+   "name": "Susie O'Neill",
+   "slug": "susie-oneill",
+   "cat": "sport",
+   "born": 1973,
+   "role": {
+    "en": "Olympic swimmer",
+    "pt": "Nadadora olímpica"
+   },
+   "desc": {
+    "en": "Won Olympic gold in the 200 m butterfly at Atlanta 1996 and in the 200 m freestyle at Sydney 2000. A member of the Sport Australia Hall of Fame. In all she won eight Olympic medals between 1992 and 2000: two gold, four silver and two bronze, according to the Australian Olympic Committee.",
+    "pt": "Ganhou o ouro olímpico nos 200 m borboleta em Atlanta 1996 e nos 200 m livre em Sydney 2000. Está no Sport Australia Hall of Fame. Ao todo ganhou oito medalhas olímpicas entre 1992 e 2000: dois ouros, quatro pratas e dois bronzes, segundo o Comitê Olímpico Australiano."
+   },
+   "tie": {
+    "en": "Born in Mackay; her family moved to Brisbane, where she attended Lourdes Hill College",
+    "pt": "Nasceu em Mackay; a família se mudou para Brisbane, onde estudou no Lourdes Hill College"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Susie_O%27Neill"
+    },
+    {
+     "t": "Instagram",
+     "u": "https://www.instagram.com/susie_oneill1"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Susie O'Neill — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Susie_O%27Neill"
+    },
+    {
+     "t": "Susie O'Neill — Sport Australia Hall of Fame",
+     "u": "https://sahof.org.au/hall-of-fame-member/susie-oneill/"
+    },
+    {
+     "t": "Susie O'Neill — Olympedia",
+     "u": "https://www.olympedia.org/athletes/45105"
+    }
+   ]
+  },
+  {
+   "name": "Clare Polkinghorne",
+   "slug": "clare-polkinghorne",
+   "cat": "sport",
+   "born": 1989,
+   "role": {
+    "en": "Footballer, Matildas defender",
+    "pt": "Jogadora de futebol, zagueira das Matildas"
+   },
+   "desc": {
+    "en": "Became Australia's most capped footballer in 2023 and finished with 169 Matildas appearances between 2006 and 2024. Received the Medal of the Order of Australia in 2025.",
+    "pt": "Tornou-se em 2023 a jogadora com mais partidas pela seleção australiana e encerrou com 169 jogos pelas Matildas entre 2006 e 2024. Recebeu a Medalha da Ordem da Austrália em 2025."
+   },
+   "tie": {
+    "en": "Born in Brisbane",
+    "pt": "Nasceu em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Clare_Polkinghorne"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Clare Polkinghorne — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Clare_Polkinghorne"
+    },
+    {
+     "t": "Clare Polkinghorne: she is, and always will be, a true legend — Matildas",
+     "u": "https://www.matildas.com.au/news/clare-polkinghorne-she-and-always-will-be-a-true-legend"
+    },
+    {
+     "t": "Clare Polkinghorne OAM — Governor-General of Australia",
+     "u": "https://www.gg.gov.au/clare-polkinghorne-oam"
+    },
+    {
+     "t": "Clare Polkinghorne — Australian Olympic Committee",
+     "u": "https://www.olympics.com.au/olympians/clare-polkinghorne/"
+    }
+   ]
+  },
+  {
+   "name": "John Eales",
+   "slug": "john-eales",
+   "cat": "sport",
+   "born": 1970,
+   "role": {
+    "en": "Rugby union lock and Wallabies captain",
+    "pt": "Jogador de rugby union e capitão dos Wallabies"
+   },
+   "desc": {
+    "en": "Won Rugby World Cups in 1991 and 1999, captaining the Wallabies to the 1999 title. Played 86 Tests from 1991 to 2001, 55 of them as captain.",
+    "pt": "Venceu as Copas do Mundo de Rugby de 1991 e 1999, como capitão dos Wallabies no título de 1999. Disputou 86 testes de 1991 a 2001, 55 deles como capitão."
+   },
+   "tie": {
+    "en": "Born in Brisbane; educated at Marist College Ashgrove",
+    "pt": "Nasceu em Brisbane; estudou no Marist College Ashgrove"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/John_Eales"
+    }
+   ],
+   "sources": [
+    {
+     "t": "John Eales — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/John_Eales"
+    },
+    {
+     "t": "John Anthony Eales — Classic Wallabies",
+     "u": "https://classicwallabies.com.au/players/john-anthony-eales"
+    },
+    {
+     "t": "John Eales AM — Marist College Ashgrove",
+     "u": "https://msa.edu.au/marist-alumni/2023/4/20/john-eales-am"
+    }
+   ]
+  },
+  {
+   "name": "Jason Dunstall",
+   "slug": "jason-dunstall",
+   "cat": "sport",
+   "born": 1964,
+   "role": {
+    "en": "Australian rules full-forward",
+    "pt": "Atacante (full-forward) de futebol australiano"
+   },
+   "desc": {
+    "en": "Kicked 1,254 goals for Hawthorn and won three Coleman Medals. Elevated to Legend status in the Australian Football Hall of Fame in 2024.",
+    "pt": "Marcou 1.254 gols pelo Hawthorn e ganhou três Coleman Medals. Foi elevado a “Lenda” no Australian Football Hall of Fame em 2024."
+   },
+   "tie": {
+    "en": "Born in Brisbane; began with the Coorparoo club",
+    "pt": "Nasceu em Brisbane; começou no clube Coorparoo"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Jason_Dunstall"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Jason Dunstall — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Jason_Dunstall"
+    },
+    {
+     "t": "Australian Football Hall of Fame 2024: Dunstall named Legend — AFL",
+     "u": "https://www.afl.com.au/news/1154211/australian-football-hall-of-fame-2024-dunstall-named-legend-and-six-new-inductees-are-announced"
+    },
+    {
+     "t": "Jason Dunstall — Hawthorn Football Club",
+     "u": "https://hawthornfc.com.au/club/history/hall-of-fame/jason-dunstall"
+    }
+   ]
+  },
+  {
+   "name": "Michael Voss",
+   "slug": "michael-voss",
+   "cat": "sport",
+   "born": 1975,
+   "role": {
+    "en": "Australian rules midfielder and coach",
+    "pt": "Meio-campista e técnico de futebol australiano"
+   },
+   "desc": {
+    "en": "Shared the 1996 Brownlow Medal and captained the Brisbane Lions from 1997 to 2006, including three premierships from 2001 to 2003. Inducted into the Australian Football Hall of Fame.",
+    "pt": "Dividiu a Brownlow Medal de 1996 e foi capitão do Brisbane Lions de 1997 a 2006, incluindo três títulos de 2001 a 2003. Está no Australian Football Hall of Fame."
+   },
+   "tie": {
+    "en": "His family moved from Victoria to Brisbane in 1987, when he was 11",
+    "pt": "A família se mudou de Victoria para Brisbane em 1987, quando ele tinha 11 anos"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Michael_Voss"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Michael Voss — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Michael_Voss"
+    },
+    {
+     "t": "Hall of Famer Voss proud to be Qld — AFL",
+     "u": "https://www.afl.com.au/news/477687/hall-of-famer-voss-proud-to-be-qld"
+    }
+   ]
+  },
+  {
+   "name": "Jeff Horn",
+   "slug": "jeff-horn",
+   "cat": "sport",
+   "born": 1988,
+   "role": {
+    "en": "Boxer, former world champion",
+    "pt": "Boxeador, ex-campeão mundial"
+   },
+   "desc": {
+    "en": "Won the WBO welterweight world title by beating Manny Pacquiao at Suncorp Stadium in 2017. A former schoolteacher, he boxed for Australia at the 2012 Olympics.",
+    "pt": "Conquistou o título mundial dos meio-médios da OMB ao vencer Manny Pacquiao no Suncorp Stadium em 2017. Ex-professor, lutou pela Austrália nos Jogos Olímpicos de 2012."
+   },
+   "tie": {
+    "en": "Born in Brisbane",
+    "pt": "Nasceu em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Jeff_Horn"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Jeff Horn — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Jeff_Horn"
+    },
+    {
+     "t": "Australia's Jeff Horn wins Battle of Brisbane over Manny Pacquiao — SBS",
+     "u": "https://www.sbs.com.au/news/article/australias-jeff-horn-wins-battle-of-brisbane-over-manny-pacquiao/gg6j14c7w"
+    }
+   ]
+  },
+  {
+   "name": "Dick Johnson",
+   "slug": "dick-johnson",
+   "cat": "sport",
+   "born": 1945,
+   "role": {
+    "en": "Touring car driver and team owner",
+    "pt": "Piloto de turismo e dono de equipe"
+   },
+   "desc": {
+    "en": "Five-time Australian Touring Car Champion and three-time Bathurst 1000 winner, and part-owner of the team that bears his name. Inducted into the V8 Supercars Hall of Fame in 2001.",
+    "pt": "Cinco vezes campeão australiano de carros de turismo e três vezes vencedor da Bathurst 1000, é sócio da equipe que leva seu nome. Entrou para o Hall da Fama da V8 Supercars em 2001."
+   },
+   "tie": {
+    "en": "Born in Brisbane",
+    "pt": "Nasceu em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Dick_Johnson_(racing_driver)"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Dick Johnson (racing driver) — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Dick_Johnson_(racing_driver)"
+    },
+    {
+     "t": "Dick Johnson profile and stats — Motorsport.com",
+     "u": "https://au.motorsport.com/v8supercars/news/dick-johnson-profile-and-stats/1914336/"
+    }
+   ]
+  },
+  {
+   "name": "Jacqueline Freney",
+   "slug": "jacqueline-freney",
+   "cat": "sport",
+   "born": 1992,
+   "role": {
+    "en": "Paralympic swimmer",
+    "pt": "Nadadora paralímpica"
+   },
+   "desc": {
+    "en": "Won eight gold medals at the London 2012 Paralympics, the most of any athlete at those Games, after three bronzes at Beijing 2008. Named Young Australian of the Year for 2014.",
+    "pt": "Ganhou oito ouros nos Jogos Paralímpicos de Londres 2012, mais do que qualquer outro atleta, depois de três bronzes em Pequim 2008. Foi eleita Jovem Australiana do Ano de 2014."
+   },
+   "tie": {
+    "en": "Born in Brisbane",
+    "pt": "Nasceu em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Jacqueline_Freney"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Jacqueline Freney — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Jacqueline_Freney"
+    },
+    {
+     "t": "Freney takes it all — International Paralympic Committee",
+     "u": "https://www.paralympic.org/feature/freney-takes-it-all"
+    },
+    {
+     "t": "Jacqueline Freney OAM — Australian of the Year Awards",
+     "u": "https://australianoftheyear.org.au/recipients/jacqueline-freney-oam"
+    }
+   ]
+  },
+  {
+   "name": "Ali Brigginshaw",
+   "slug": "ali-brigginshaw",
+   "cat": "sport",
+   "born": 1989,
+   "role": {
+    "en": "Rugby league playmaker, former Jillaroos captain",
+    "pt": "Armadora de rugby league, ex-capitã das Jillaroos"
+   },
+   "desc": {
+    "en": "Captained the Brisbane Broncos to several NRL Women's Premiership titles and first led the Jillaroos, Australia's women's team, in 2018.",
+    "pt": "Foi capitã do Brisbane Broncos em vários títulos da liga feminina (NRLW) e liderou pela primeira vez as Jillaroos, a seleção feminina australiana, em 2018."
+   },
+   "tie": {
+    "en": "Born in Ipswich; played her club football for the Brisbane Broncos",
+    "pt": "Nasceu em Ipswich; jogou pelo Brisbane Broncos"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Ali_Brigginshaw"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Ali Brigginshaw — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Ali_Brigginshaw"
+    },
+    {
+     "t": "Ali Brigginshaw — NRL",
+     "u": "https://nrl.com/players/womens-premiership/brisbane-broncos-women/ali-brigginshaw"
+    },
+    {
+     "t": "Brigginshaw announced as Jillaroos captain — SBS",
+     "u": "https://www.sbs.com.au/news/article/brigginshaw-announced-as-jillaroos-captain/v1k1h4yj8"
+    }
+   ]
+  },
+  {
+   "name": "Thomas Finney",
+   "slug": "thomas-finney",
+   "cat": "business",
+   "born": 1837,
+   "died": 1903,
+   "role": {
+    "en": "Draper, co-founder of Finney Isles & Co.",
+    "pt": "Comerciante de tecidos, cofundador da Finney Isles & Co."
+   },
+   "desc": {
+    "en": "With James Isles he set up the drapery firm Finney Isles & Co., later one of Brisbane's main department stores. Pioneered 6 p.m. closing in Brisbane shops in 1879 and was MLA for Toowong from 1896.",
+    "pt": "Com James Isles, fundou a loja de tecidos Finney Isles & Co., que se tornou uma das principais lojas de departamentos de Brisbane. Foi pioneiro no fechamento às 18h no comércio da cidade, em 1879, e deputado por Toowong a partir de 1896."
+   },
+   "tie": {
+    "en": "Arrived in Brisbane from Ireland in 1862 and lived there until his death",
+    "pt": "Chegou da Irlanda a Brisbane em 1862 e viveu lá até morrer"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Thomas_Finney_(politician)"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Thomas Finney (politician) — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Thomas_Finney_(politician)"
+    },
+    {
+     "t": "Finney, Thomas — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/finney-thomas-3518"
+    }
+   ]
+  },
+  {
+   "name": "James Campbell",
+   "slug": "james-campbell",
+   "cat": "business",
+   "born": 1830,
+   "died": 1904,
+   "role": {
+    "en": "Building-materials merchant and manufacturer",
+    "pt": "Comerciante e fabricante de materiais de construção"
+   },
+   "desc": {
+    "en": "Built a business of lime kilns, sawmills, quarries, brickworks and ships that became James Campbell and Sons in 1882, long one of Brisbane's main building suppliers. Also served as a Brisbane alderman.",
+    "pt": "Montou um negócio de fornos de cal, serrarias, pedreiras, olarias e navios que virou a James Campbell and Sons em 1882, por muito tempo uma das principais fornecedoras de materiais de construção de Brisbane. Também foi vereador da cidade."
+   },
+   "tie": {
+    "en": "Arrived at Moreton Bay from Scotland in 1853; lived in Brisbane until his death",
+    "pt": "Chegou da Escócia à baía de Moreton em 1853; viveu em Brisbane até morrer"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/James_Campbell_(timber_merchant)"
+    }
+   ],
+   "sources": [
+    {
+     "t": "James Campbell (timber merchant) — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/James_Campbell_(timber_merchant)"
+    },
+    {
+     "t": "Campbell, James — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/campbell-james-5490"
+    },
+    {
+     "t": "James Campbell and Sons — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/James_Campbell_and_Sons"
+    }
+   ]
+  },
+  {
+   "name": "Thomas Beirne",
+   "slug": "thomas-beirne",
+   "cat": "business",
+   "born": 1860,
+   "died": 1949,
+   "role": {
+    "en": "Department store founder and philanthropist",
+    "pt": "Fundador de loja de departamentos e filantropo"
+   },
+   "desc": {
+    "en": "Opened a small Fortitude Valley store in 1891 that grew into Queensland's leading department store, TC Beirne. Sat in the Legislative Council from 1905 to 1922 and in 1935 funded the TC Beirne School of Law at the University of Queensland.",
+    "pt": "Abriu em 1891 uma pequena loja em Fortitude Valley que virou a principal loja de departamentos de Queensland, a TC Beirne. Foi membro do Conselho Legislativo de 1905 a 1922 e em 1935 financiou a TC Beirne School of Law da Universidade de Queensland."
+   },
+   "tie": {
+    "en": "Irish-born; built his business in Fortitude Valley and died in Brisbane",
+    "pt": "Nascido na Irlanda; construiu seu negócio em Fortitude Valley e morreu em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Thomas_Beirne_(businessman)"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Thomas Beirne (businessman) — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Thomas_Beirne_(businessman)"
+    },
+    {
+     "t": "Beirne, Thomas Charles — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/beirne-thomas-charles-5186"
+    },
+    {
+     "t": "TC Beirne Department Store — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/TC_Beirne_Department_Store"
+    }
+   ]
+  },
+  {
+   "name": "James McWhirter",
+   "slug": "james-mcwhirter",
+   "cat": "business",
+   "born": 1848,
+   "died": 1925,
+   "role": {
+    "en": "Draper, founder of McWhirters",
+    "pt": "Comerciante de tecidos, fundador da McWhirters"
+   },
+   "desc": {
+    "en": "Opened McWhirter & Son in Fortitude Valley in 1898, across Brunswick Street from Beirne's store. It became McWhirters Ltd, a landmark Brisbane department store, which he ran as managing director until his death.",
+    "pt": "Abriu a McWhirter & Son em Fortitude Valley em 1898, do outro lado da Brunswick Street em relação à loja de Beirne. Ela virou a McWhirters Ltd, loja de departamentos marcante de Brisbane, que ele dirigiu até morrer."
+   },
+   "tie": {
+    "en": "Scottish-born; migrated in 1878 and built his business in Fortitude Valley",
+    "pt": "Nascido na Escócia; imigrou em 1878 e construiu seu negócio em Fortitude Valley"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/James_McWhirter"
+    }
+   ],
+   "sources": [
+    {
+     "t": "James McWhirter — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/James_McWhirter"
+    },
+    {
+     "t": "120th anniversary of McWhirter & Son — State Library of Queensland",
+     "u": "https://www.slq.qld.gov.au/blog/120th-anniversary-mcwhirter-son"
+    },
+    {
+     "t": "McWhirters — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/McWhirters"
+    }
+   ]
+  },
+  {
+   "name": "Alfred Bushell",
+   "slug": "alfred-bushell",
+   "cat": "business",
+   "role": {
+    "en": "Tea merchant, founder of Bushells",
+    "pt": "Comerciante de chá, fundador da Bushells"
+   },
+   "desc": {
+    "en": "Set up a grocery and tea business in Brisbane in 1883, the origin of the Bushells tea brand. His sons later moved the firm to Sydney, where it grew into a national name.",
+    "pt": "Abriu um armazém e comércio de chá em Brisbane em 1883, origem da marca de chá Bushells. Seus filhos depois levaram a empresa para Sydney, onde ela ficou conhecida em todo o país."
+   },
+   "tie": {
+    "en": "Started his tea business in Brisbane in 1883",
+    "pt": "Começou seu negócio de chá em Brisbane em 1883"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Alfred_Bushell"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Bushells — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Bushells"
+    },
+    {
+     "t": "Bushell, Philip Howard — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/bushell-philip-howard-5439"
+    }
+   ]
+  },
+  {
+   "name": "Betty Byrne Henderson",
+   "slug": "betty-byrne-henderson",
+   "cat": "business",
+   "born": 1932,
+   "died": 2025,
+   "role": {
+    "en": "Car dealership owner and philanthropist",
+    "pt": "Empresária do setor automotivo e filantropa"
+   },
+   "desc": {
+    "en": "Took charge of the Byrne Ford dealership in Chermside in 1977, when few women ran car businesses, and led it for almost two decades. Named a Queensland Great in 2011 and inducted into the Queensland Business Leaders Hall of Fame in 2025.",
+    "pt": "Assumiu em 1977 a concessionária Byrne Ford, em Chermside, numa época em que poucas mulheres comandavam revendas de carros, e a dirigiu por quase duas décadas. Foi nomeada Queensland Great em 2011 e entrou para o Queensland Business Leaders Hall of Fame em 2025."
+   },
+   "tie": {
+    "en": "Built her business in Brisbane's north, at Chermside and Kedron",
+    "pt": "Construiu seu negócio na zona norte de Brisbane, em Chermside e Kedron"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Betty_Byrne_Henderson"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Betty Byrne Henderson — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Betty_Byrne_Henderson"
+    },
+    {
+     "t": "2025 Queensland Business Leaders Hall of Fame inductees — QUT",
+     "u": "https://www.qut.edu.au/news?id=200950"
+    },
+    {
+     "t": "From Chermside showroom to state recognition: Betty Byrne Henderson AM honoured — Chermside News",
+     "u": "https://chermsidenews.com.au/?p=15635"
+    }
+   ]
+  },
+  {
+   "name": "Sarina Russo",
+   "slug": "sarina-russo",
+   "cat": "business",
+   "role": {
+    "en": "Founder of the Sarina Russo Group",
+    "pt": "Fundadora do Sarina Russo Group"
+   },
+   "desc": {
+    "en": "Founded a Brisbane typing school, The Office Business Academy, in 1979 with nine students; it grew into the Sarina Russo Group, an education, training and employment provider. Inducted into the Queensland Business Leaders Hall of Fame in 2026.",
+    "pt": "Fundou em 1979 uma escola de datilografia em Brisbane, The Office Business Academy, com nove alunos; ela cresceu até virar o Sarina Russo Group, de educação, formação profissional e emprego. Entrou para o Queensland Business Leaders Hall of Fame em 2026."
+   },
+   "tie": {
+    "en": "Born in Sicily; built her business in Brisbane from 1979",
+    "pt": "Nasceu na Sicília; construiu seu negócio em Brisbane a partir de 1979"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Sarina_Russo"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Sarina Russo — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Sarina_Russo"
+    },
+    {
+     "t": "Dr Sarina Russo AM inducted into the 2026 Queensland Business Leaders Hall of Fame — James Cook University",
+     "u": "https://www.jcu.edu.au/brisbane/news-and-events/Dr-Sarina-Russo-AM-inducted-into-the-2026-Queensland-Business-Leaders-Hall-of-Fame"
+    },
+    {
+     "t": "2026 Queensland Business Leaders Hall of Fame inductees — QUT",
+     "u": "https://www.qut.edu.au/news?id=205190"
+    },
+    {
+     "t": "Sarina Russo: how getting fired led to a business empire — SmartCompany",
+     "u": "https://smartcompany.com.au/?p=47314"
+    }
+   ]
+  },
+  {
+   "name": "Lorna Jane Clarkson",
+   "slug": "lorna-jane-clarkson",
+   "cat": "business",
+   "born": 1964,
+   "role": {
+    "en": "Founder of the Lorna Jane activewear brand",
+    "pt": "Fundadora da marca de roupas esportivas Lorna Jane"
+   },
+   "desc": {
+    "en": "Founded the women's activewear label Lorna Jane in 1989 and opened its first store at Broadway on the Mall in Brisbane in 1990. Named among Forbes Asia's 50 Power Businesswomen in 2016.",
+    "pt": "Fundou em 1989 a marca de roupas esportivas femininas Lorna Jane e abriu a primeira loja no Broadway on the Mall, em Brisbane, em 1990. Esteve na lista das 50 empresárias mais influentes da Ásia da Forbes em 2016."
+   },
+   "tie": {
+    "en": "Born in Lancashire, England; moved to Brisbane aged ten",
+    "pt": "Nasceu em Lancashire, na Inglaterra; mudou-se para Brisbane aos dez anos"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Lorna_Jane_Clarkson"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Lorna Jane Clarkson — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Lorna_Jane_Clarkson"
+    },
+    {
+     "t": "Lorna Jane — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Lorna_Jane"
+    },
+    {
+     "t": "The $500 million offer Lorna Jane refused — Forbes Australia",
+     "u": "https://www.forbes.com.au/covers/entrepreneurs/the-500-million-offer-lorna-jane-refused-and-the-28-million-bargain-that-followed/"
+    }
+   ]
+  },
+  {
+   "name": "Graeme Wood",
+   "slug": "graeme-wood",
+   "cat": "business",
+   "born": 1947,
+   "role": {
+    "en": "Co-founder of Wotif.com and philanthropist",
+    "pt": "Cofundador do Wotif.com e filantropo"
+   },
+   "desc": {
+    "en": "Co-founded the online accommodation booking site Wotif.com, then backed arts, youth and conservation projects through his foundation. Named 2008 Queenslander of the Year and appointed AM in 2012.",
+    "pt": "Cofundou o site de reservas de hospedagem Wotif.com e depois apoiou projetos de arte, juventude e conservação por meio de sua fundação. Foi eleito Queenslander of the Year em 2008 e recebeu o título de AM em 2012."
+   },
+   "tie": {
+    "en": "Studied at the University of Queensland and built Wotif in Brisbane",
+    "pt": "Estudou na Universidade de Queensland e criou o Wotif em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Graeme_Wood_(businessman)"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Graeme Wood (businessman) — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Graeme_Wood_(businessman)"
+    },
+    {
+     "t": "Travel industry great awarded 2008 Queenslander of the Year — Queensland Government",
+     "u": "https://statements.qld.gov.au/statements/51981"
+    }
+   ]
+  },
+  {
+   "name": "Graham “Skroo” Turner",
+   "slug": "graham-skroo-turner",
+   "cat": "business",
+   "role": {
+    "en": "Co-founder of Flight Centre",
+    "pt": "Cofundador da Flight Centre"
+   },
+   "desc": {
+    "en": "Co-founded the Topdeck tour company in 1973 and the Flight Centre travel agency in the early 1980s, and leads Flight Centre Travel Group as its founder and chief executive.",
+    "pt": "Cofundou a empresa de excursões Topdeck em 1973 e a agência de viagens Flight Centre no início dos anos 1980, e comanda o Flight Centre Travel Group como fundador e diretor-executivo."
+   },
+   "tie": {
+    "en": "Runs Flight Centre from its South Brisbane headquarters",
+    "pt": "Comanda a Flight Centre a partir da sede em South Brisbane"
+   },
+   "links": [
+    {
+     "t": "Official site",
+     "u": "https://fctgl.com/about"
+    },
+    {
+     "t": "Flight Centre — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Flight_Centre_Travel_Group"
+    }
+   ],
+   "sources": [
+    {
+     "t": "About us — Flight Centre Travel Group",
+     "u": "https://fctgl.com/about"
+    },
+    {
+     "t": "Inside the comeback of Australia's $5 billion travel giant — Forbes Australia",
+     "u": "https://www.forbes.com.au/covers/investing/flight-centre-covid-comeback"
+    },
+    {
+     "t": "Flight Centre Travel Group — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Flight_Centre_Travel_Group"
+    }
+   ]
+  },
+  {
+   "name": "Brett Godfrey",
+   "slug": "brett-godfrey",
+   "cat": "business",
+   "role": {
+    "en": "Co-founder of Virgin Blue",
+    "pt": "Cofundador da Virgin Blue"
+   },
+   "desc": {
+    "en": "Wrote the business plan for Virgin Blue, now Virgin Australia, and was its founding chief executive from the August 2000 launch until 2010. Later chaired Tourism and Events Queensland.",
+    "pt": "Escreveu o plano de negócios da Virgin Blue, hoje Virgin Australia, e foi seu primeiro diretor-executivo do lançamento, em agosto de 2000, até 2010. Depois presidiu a Tourism and Events Queensland."
+   },
+   "tie": {
+    "en": "Moved to Brisbane in 2000 to launch the Brisbane-based airline",
+    "pt": "Mudou-se para Brisbane em 2000 para lançar a companhia aérea sediada na cidade"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Brett_Godfrey"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Brett Godfrey — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Brett_Godfrey"
+    },
+    {
+     "t": "True blue — FlightGlobal",
+     "u": "https://www.flightglobal.com/true-blue/60364.article"
+    },
+    {
+     "t": "Brett's big farewell — Australian Aviation",
+     "u": "https://australianaviation.com.au/2010/05/bretts-big-farewell/"
+    }
+   ]
+  }
+ ]
+}

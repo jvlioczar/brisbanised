@@ -1,0 +1,164 @@
+# -*- coding: utf-8 -*-
+"""Validate one data file for the Brisbane site. Usage: python tools/check_data.py <file.json>
+Detects the shape (places array, events array, article object) and prints problems."""
+import json, os, sys, re
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+UI = json.load(open(os.path.join(HERE, 'data', 'ui.json'), encoding='utf-8'))
+TYPES = set(UI['types']); REGIONS = set(UI['regions']); SECTIONS = {'places', 'parks', 'beaches', 'lookouts', 'museums', 'art', 'entertainment', 'dining', 'shopping', 'sport'}
+
+def bil(v, where, probs, required=True):
+    if v is None:
+        if required: probs.append(f'{where}: missing')
+        return
+    if not isinstance(v, dict) or not v.get('en') or not v.get('pt'):
+        probs.append(f'{where}: needs {{"en","pt"}} both non-empty')
+
+def sources(v, where, probs):
+    if not isinstance(v, list) or len(v) < 2:
+        probs.append(f'{where}: needs at least 2 sources'); return
+    for s in v:
+        if not isinstance(s, dict) or not s.get('t') or not str(s.get('u', '')).startswith('http'):
+            probs.append(f'{where}: bad source {s}')
+        elif ' by ' in s['t'].lower() and ',' in s['t']:
+            probs.append(f'{where}: source title looks like it names an author: {s["t"]}')
+
+def check_place(p, probs):
+    w = p.get('slug', '?')
+    for k in ('slug', 'section', 'type', 'name', 'suburb', 'region', 'lat', 'lng', 'summary', 'desc', 'facts', 'sources'):
+        if k not in p: probs.append(f'{w}: missing {k}')
+    if not re.fullmatch(r'[a-z0-9-]+', str(p.get('slug', ''))): probs.append(f'{w}: bad slug')
+    if p.get('section') not in SECTIONS: probs.append(f'{w}: bad section {p.get("section")}')
+    if p.get('type') not in TYPES: probs.append(f'{w}: unknown type {p.get("type")} (allowed: {sorted(TYPES)})')
+    if p.get('region') not in REGIONS: probs.append(f'{w}: unknown region {p.get("region")}')
+    for s2, t2 in (p.get('also') or {}).items():  # extra sections: {section: type in that section}
+        if s2 not in SECTIONS or s2 == p.get('section'): probs.append(f'{w}: bad extra section {s2}')
+        if t2 not in TYPES: probs.append(f'{w}: unknown type {t2} for extra section {s2}')
+    for k in ('name', 'summary', 'desc'): bil(p.get(k), f'{w}.{k}', probs)
+    if isinstance(p.get('summary'), dict) and len(p['summary'].get('en', '')) > 220: probs.append(f'{w}: summary.en too long')
+    if not isinstance(p.get('facts'), list) or len(p['facts']) < 2: probs.append(f'{w}: needs 2+ facts')
+    for i, f in enumerate(p.get('facts') or []): bil(f, f'{w}.facts[{i}]', probs)
+    pr = p.get('practical') or {}
+    for k in ('hours', 'price', 'access'):
+        if k in pr: bil(pr[k], f'{w}.practical.{k}', probs)
+    if 'bucket' in p: bil(p['bucket'], f'{w}.bucket', probs)
+    if p.get('animal_use') is True: probs.append(f'{w}: animal_use entries must be excluded')
+    sources(p.get('sources'), w, probs)
+    for k in ('lat', 'lng'):
+        if not isinstance(p.get(k), (int, float)): probs.append(f'{w}: {k} must be a number')
+
+def check_event(e, probs):
+    w = e.get('slug', '?')
+    for k in ('slug', 'kind', 'name', 'months', 'when', 'summary', 'desc', 'sources'):
+        if k not in e: probs.append(f'{w}: missing {k}')
+    for k in ('kind', 'name', 'when', 'summary', 'desc'): bil(e.get(k), f'{w}.{k}', probs)
+    if 'venue' in e: bil(e['venue'], f'{w}.venue', probs)
+    if not isinstance(e.get('months'), list) or any(not isinstance(m, int) or m < 1 or m > 12 for m in e.get('months', [])): probs.append(f'{w}: months must be a list of 1-12')
+    for i, f in enumerate(e.get('facts') or []): bil(f, f'{w}.facts[{i}]', probs)
+    if e.get('animal_use') is True: probs.append(f'{w}: animal_use entries must be excluded')
+    sources(e.get('sources'), w, probs)
+
+def check_article(a, probs):
+    for k in ('title', 'lede'): bil(a.get(k), k, probs)
+    if not isinstance(a.get('sections'), list) or len(a['sections']) < 3: probs.append('needs 3+ sections')
+    for i, s in enumerate(a.get('sections') or []):
+        bil(s.get('h'), f'sections[{i}].h', probs); bil(s.get('p'), f'sections[{i}].p', probs)
+        for j, x in enumerate(s.get('list') or []): bil(x, f'sections[{i}].list[{j}]', probs)
+    if 'table' in a:
+        rows = (a['table'] or {}).get('rows')
+        if not isinstance(rows, list) or len(rows) != 12: probs.append('table.rows must have 12 rows')
+        else:
+            for r in rows:
+                for k in ('max', 'min', 'rain', 'days'):
+                    if not isinstance(r.get(k), (int, float)): probs.append(f'table row missing numeric {k}')
+        bil((a['table'] or {}).get('caption'), 'table.caption', probs)
+    sources(a.get('sources'), 'article', probs)
+
+ROUTE_KEYS = {'visit', 'places', 'parks', 'beaches', 'lookouts', 'museums', 'entertainment', 'shopping', 'sport', 'people', 'flora', 'art', 'dining', 'education', 'heritage', 'buildings', 'waste', 'events', 'bucket', 'map', 'history', 'geography', 'climate',
+              'wildlife', 'sites', 'az', 'blog', 'live', 'transport', 'driving', 'weather', 'work', 'taxes', 'documents', 'news'}
+
+def place_slugs():
+    out = set()
+    for f in os.listdir(os.path.join(HERE, 'data', 'places')):
+        if f.endswith('.json'):
+            out |= {p['slug'] for p in json.load(open(os.path.join(HERE, 'data', 'places', f), encoding='utf-8'))}
+    return out
+
+def check_image(v, where, probs):
+    if v is not None and not (isinstance(v, str) and ((v.startswith('File:') and re.search(r'\.(jpe?g|png|webp|tiff?)$', v, re.I))
+                                                       or re.fullmatch(r'openverse:[0-9a-f-]{36}', v))):
+        probs.append(f'{where}: image must be "File:Name.jpg" from Wikimedia Commons or "openverse:<id>"')
+
+def check_blog(d, probs):
+    for k in ('slug', 'order', 'date', 'title', 'dek', 'intro', 'items', 'sources'):
+        if k not in d: probs.append(f'missing {k}')
+    if not re.fullmatch(r'[a-z0-9-]+', str(d.get('slug', ''))): probs.append('bad slug')
+    for k in ('title', 'dek', 'intro'): bil(d.get(k), k, probs)
+    if 'outro' in d: bil(d['outro'], 'outro', probs)
+    check_image(d.get('image'), 'cover', probs)
+    slugs = place_slugs()
+    items = d.get('items') or []
+    if len(items) < 3: probs.append('needs 3+ items')
+    for i, it in enumerate(items):
+        w = f'items[{i}]'
+        bil(it.get('title'), w + '.title', probs); bil(it.get('text'), w + '.text', probs)
+        check_image(it.get('image'), w, probs)
+        if it.get('place_slug') and it['place_slug'] not in slugs: probs.append(f'{w}: unknown place_slug {it["place_slug"]}')
+        if not it.get('place_slug'):
+            if not isinstance(it.get('sources'), list) or len(it['sources']) < 1: probs.append(f'{w}: needs sources or a place_slug')
+    if 'cta' in d:
+        c = d['cta']
+        if c.get('route') not in ROUTE_KEYS: probs.append(f'cta.route must be one of {sorted(ROUTE_KEYS)}')
+        bil(c.get('label'), 'cta.label', probs)
+    sources(d.get('sources'), 'post', probs)
+
+def check_animals(d, probs):
+    bil(d.get('intro'), 'intro', probs)
+    n = 0
+    for gi, g in enumerate(d.get('groups') or []):
+        bil(g.get('name'), f'groups[{gi}].name', probs)
+        for ai, a in enumerate(g.get('animals') or []):
+            n += 1; w = f'groups[{gi}].animals[{ai}]'
+            for k in ('name', 'text'): bil(a.get(k), f'{w}.{k}', probs)
+            if not a.get('sci'): probs.append(f'{w}: missing sci')
+            check_image(a.get('image'), w, probs)
+            if not isinstance(a.get('sources'), list) or len(a['sources']) < 1: probs.append(f'{w}: needs sources')
+    if n < 10: probs.append('needs 10+ animals')
+    sources(d.get('sources'), 'animals', probs)
+
+def check_neighbours(d, probs):
+    bil(d.get('intro'), 'intro', probs)
+    for i, n in enumerate(d.get('neighbours') or []):
+        w = f'neighbours[{i}]'
+        for k in ('name', 'lga', 'population', 'distance_km', 'lat', 'lng', 'desc', 'sources'):
+            if k not in n: probs.append(f'{w}: missing {k}')
+        bil(n.get('desc'), w + '.desc', probs); bil(n.get('direction'), w + '.direction', probs)
+    sources(d.get('sources'), 'neighbours', probs)
+
+def main(path):
+    try:
+        data = json.load(open(path, encoding='utf-8'))
+    except Exception as e:
+        print('INVALID JSON:', e); sys.exit(1)
+    probs = []
+    if isinstance(data, dict) and 'items' in data and 'dek' in data:
+        check_blog(data, probs)
+    elif isinstance(data, dict) and 'groups' in data:
+        check_animals(data, probs)
+    elif isinstance(data, dict) and 'neighbours' in data:
+        check_neighbours(data, probs)
+    elif isinstance(data, list):
+        slugs = set()
+        for it in data:
+            if it.get('slug') in slugs: probs.append(f'duplicate slug {it.get("slug")}')
+            slugs.add(it.get('slug'))
+            (check_event if 'months' in it or 'kind' in it else check_place)(it, probs)
+        print(f'{len(data)} items')
+    else:
+        check_article(data, probs)
+    for p in probs: print('PROBLEM', p)
+    print('OK' if not probs else f'{len(probs)} problems')
+    sys.exit(1 if probs else 0)
+
+if __name__ == '__main__':
+    main(sys.argv[1])

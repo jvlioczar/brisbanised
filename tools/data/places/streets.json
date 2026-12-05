@@ -1,0 +1,1623 @@
+[
+ {
+  "slug": "george-street",
+  "section": "places",
+  "type": "street",
+  "name": {
+   "en": "George Street",
+   "pt": "George Street"
+  },
+  "suburb": "Brisbane City",
+  "region": "brisbane",
+  "lat": -27.4706,
+  "lng": 153.0231,
+  "tags": [
+   "free",
+   "heritage",
+   "history",
+   "walking"
+  ],
+  "summary": {
+   "en": "The CBD's government street, running from Roma Street down to Parliament House past the Treasury, The Mansions and the gates of Queen's Wharf.",
+   "pt": "A rua do governo no centro, da Roma Street até o Parlamento, passando pelo Treasury, pelas Mansions e pela entrada do Queen's Wharf."
+  },
+  "desc": {
+   "en": "George Street is one of the male-named streets of Brisbane's 1840s grid, which cross Queen Street at right angles; Wikipedia ties the name to George IV, king when the penal settlement began. It runs from Roma Street station south-east to Alice Street, where Parliament House, the QUT Gardens Point campus and the City Botanic Gardens close the view.\n\nThe lower half is the old government quarter. Along it stand the Treasury Building, the Lands Administration Building, the leafy Queens Gardens, the terrace row of The Mansions (about 1889) and the Queensland Club. Its history has rough edges too: the Bellevue Hotel of about 1885, on the Alice Street corner, was demolished overnight by the state government on 20 April 1979.",
+   "pt": "A George Street é uma das ruas com nome masculino da grade dos anos 1840, que cruzam a Queen Street em ângulo reto; a Wikipédia liga o nome a George IV, rei quando a colônia penal começou. Ela vai da estação Roma Street, a noroeste, até a Alice Street, onde o Parlamento, o campus Gardens Point da QUT e o City Botanic Gardens fecham a paisagem.\n\nA metade de baixo é o antigo bairro do governo. Ali ficam o Treasury Building, o Lands Administration Building, os Queens Gardens, a fileira de sobrados The Mansions, de por volta de 1889, e o Queensland Club. A história também tem arestas: o Bellevue Hotel, de por volta de 1885, na esquina com a Alice Street, foi demolido durante a noite pelo governo estadual em 20 de abril de 1979."
+  },
+  "facts": [
+   {
+    "en": "Named after King George IV, according to Wikipedia.",
+    "pt": "Nome em homenagem ao rei George IV, segundo a Wikipédia."
+   },
+   {
+    "en": "Runs from Roma Street to Alice Street and Parliament House.",
+    "pt": "Vai da Roma Street até a Alice Street e o Parlamento."
+   },
+   {
+    "en": "The Bellevue Hotel (about 1885) on the Alice Street corner was demolished overnight on 20 April 1979.",
+    "pt": "O Bellevue Hotel (por volta de 1885), na esquina com a Alice Street, foi demolido durante a noite em 20 de abril de 1979."
+   },
+   {
+    "en": "Sections of George Street are part of the heritage-listed 'Early Streets of Brisbane' archaeological site (2010).",
+    "pt": "Trechos da George Street fazem parte do sítio arqueológico tombado 'Early Streets of Brisbane' (2010)."
+   },
+   {
+    "en": "Its lower blocks border the Queen's Wharf precinct, which took in all of neighbouring William Street.",
+    "pt": "Os quarteirões de baixo fazem divisa com o Queen's Wharf, que incorporou toda a vizinha William Street."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "A public street, open at all times.",
+    "pt": "Rua pública, aberta a qualquer hora."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Grátis."
+   },
+   "access": {
+    "en": "Roma Street station at the top end; QUT Gardens Point ferry terminal near the bottom. Walk it downhill from Roma Street to Parliament (a little over a kilometre) and finish in the Botanic Gardens.",
+    "pt": "Estação Roma Street na ponta de cima; terminal de barcas QUT Gardens Point perto da ponta de baixo. Faça o trajeto descendo da Roma Street até o Parlamento (pouco mais de um quilômetro) e termine no Botanic Gardens."
+   },
+   "address": "George Street, Brisbane City"
+  },
+  "sources": [
+   {
+    "t": "George Street, Brisbane — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/George_Street,_Brisbane"
+   },
+   {
+    "t": "Brisbane's city streets — State Library of Queensland",
+    "u": "https://www.slq.qld.gov.au/blog/brisbanes-city-streets"
+   },
+   {
+    "t": "Early Streets of Brisbane — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Early_Streets_of_Brisbane"
+   }
+  ],
+  "checked": "2026-11-30"
+ },
+ {
+  "slug": "albert-street",
+  "section": "places",
+  "type": "street",
+  "name": {
+   "en": "Albert Street",
+   "pt": "Albert Street"
+  },
+  "suburb": "Brisbane City",
+  "region": "brisbane",
+  "lat": -27.4705,
+  "lng": 153.0254,
+  "tags": [
+   "free",
+   "heritage",
+   "walking"
+  ],
+  "summary": {
+   "en": "Named after Prince Albert, this CBD street runs from the Botanic Gardens up to Wickham Terrace and is being turned into a tree-lined 'green spine'.",
+   "pt": "Batizada em homenagem ao príncipe Albert, esta rua do centro vai do Botanic Gardens até a Wickham Terrace e está virando uma 'espinha verde' arborizada."
+  },
+  "desc": {
+   "en": "Albert Street is one of Brisbane's earliest streets and one of the two exceptions in the royal grid: there was never a King Albert, and the name honours Prince Albert, Queen Victoria's husband. It climbs from Alice Street, by the City Botanic Gardens, to Wickham Terrace, crossing the Queen Street Mall on the way. The block between Adelaide and Ann Streets was closed to traffic in 1968 and is now part of King George Square, in front of City Hall.\n\nThe council's 2014 City Centre Master Plan imagined Albert Street as a subtropical 'green spine' linking Roma Street Parkland with the Botanic Gardens. Cross River Rail is building that first stretch, between Elizabeth and Mary Streets, above its new underground Albert Street station; works on the public space began in June 2024.",
+   "pt": "A Albert Street é uma das ruas mais antigas de Brisbane e uma das duas exceções da grade real: nunca houve um rei Albert, e o nome homenageia o príncipe Albert, marido da rainha Vitória. Ela sobe da Alice Street, junto ao City Botanic Gardens, até a Wickham Terrace, cruzando a Queen Street Mall. O quarteirão entre a Adelaide e a Ann Street foi fechado ao trânsito em 1968 e hoje faz parte da King George Square, em frente à prefeitura.\n\nO plano diretor do centro, de 2014, imaginou a Albert Street como uma 'espinha verde' subtropical ligando o Roma Street Parkland ao Botanic Gardens. O Cross River Rail está construindo o primeiro trecho, entre a Elizabeth e a Mary Street, sobre a nova estação subterrânea Albert Street; as obras do espaço público começaram em junho de 2024."
+  },
+  "facts": [
+   {
+    "en": "Named after Prince Albert, Prince Consort of Queen Victoria.",
+    "pt": "Nome em homenagem ao príncipe Albert, consorte da rainha Vitória."
+   },
+   {
+    "en": "The block between Adelaide and Ann Streets was closed to traffic in 1968 and became part of King George Square.",
+    "pt": "O quarteirão entre a Adelaide e a Ann Street foi fechado ao trânsito em 1968 e passou a fazer parte da King George Square."
+   },
+   {
+    "en": "The 2014 City Centre Master Plan made it a 'park-to-park' green spine.",
+    "pt": "O plano diretor de 2014 a definiu como uma espinha verde 'de parque a parque'."
+   },
+   {
+    "en": "Green-spine works between Elizabeth and Mary Streets began in June 2024, above the Cross River Rail Albert Street station.",
+    "pt": "As obras da espinha verde entre a Elizabeth e a Mary Street começaram em junho de 2024, sobre a estação Albert Street do Cross River Rail."
+   },
+   {
+    "en": "The heritage-listed Albert Street Uniting Church stands at number 319.",
+    "pt": "A Albert Street Uniting Church, tombada, fica no número 319."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "A public street, open at all times.",
+    "pt": "Rua pública, aberta a qualquer hora."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Grátis."
+   },
+   "access": {
+    "en": "Central station and King George Square busway station are a block away; Queen Street bus station sits under the mall crossing. Parts of the street may still have construction detours as of November 2026.",
+    "pt": "A estação Central e a estação de ônibus King George Square ficam a uma quadra; a estação de ônibus Queen Street fica sob o cruzamento com a Mall. Partes da rua ainda podem ter desvios de obra em novembro de 2026."
+   },
+   "address": "Albert Street, Brisbane City"
+  },
+  "sources": [
+   {
+    "t": "Albert Street, Brisbane — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Albert_Street,_Brisbane"
+   },
+   {
+    "t": "Why are Brisbane CBD streets running north-east named after women and the opposite after men? — ABC News",
+    "u": "https://www.abc.net.au/news/2017-12-20/curious-brisbane-why-royal-cbd-street-names-run-parallel/9271056"
+   },
+   {
+    "t": "Constructing the Green Spine — Cross River Rail",
+    "u": "https://crossriverrail.qld.gov.au/construction/albert-street-construction/constructing-the-green-spine/"
+   }
+  ],
+  "checked": "2026-11-30"
+ },
+ {
+  "slug": "william-street",
+  "section": "places",
+  "type": "street",
+  "name": {
+   "en": "William Street",
+   "pt": "William Street"
+  },
+  "suburb": "Brisbane City",
+  "region": "brisbane",
+  "lat": -27.4731,
+  "lng": 153.022,
+  "year": 1825,
+  "tags": [
+   "free",
+   "heritage",
+   "history",
+   "walking"
+  ],
+  "summary": {
+   "en": "A short riverside street where Brisbane began: the first convict buildings went up here in 1825, and the 1829 Commissariat Store still stands.",
+   "pt": "Uma rua curta à beira do rio onde Brisbane começou: os primeiros prédios da colônia penal foram erguidos aqui em 1825, e o Commissariat Store, de 1829, continua de pé."
+  },
+  "desc": {
+   "en": "William Street is short and easy to miss, squeezed between George Street and the Riverside Expressway, but it is where the penal settlement put its first buildings in 1825. The convict-built Commissariat Store of 1829, one of Brisbane's two surviving convict-era buildings, still faces the river here, and the Old State Library, the former Government Printing Office and the Queens Gardens line the way.\n\nThe street runs from the Victoria Bridge end of Queen Street south to Alice Street and Parliament House. Today it is folded into the Queen's Wharf precinct, so a stroll here mixes sandstone and porphyry with new resort towers. Its royal name follows the grid's rule for the streets crossing Queen Street, which the State Library lists among the kings' names.",
+   "pt": "A William Street é curta e fácil de passar despercebida, espremida entre a George Street e a Riverside Expressway, mas foi aqui que a colônia penal ergueu seus primeiros prédios, em 1825. O Commissariat Store, construído por presos em 1829 e um dos dois únicos prédios da era dos condenados que restam em Brisbane, ainda olha para o rio, e a Old State Library, a antiga Government Printing Office e os Queens Gardens completam o caminho.\n\nA rua vai da ponta da Queen Street junto à Victoria Bridge até a Alice Street e o Parlamento. Hoje está incorporada ao Queen's Wharf, então o passeio mistura arenito e pórfiro com as novas torres do resort. O nome real segue a regra da grade para as ruas que cruzam a Queen Street, que a State Library lista entre os nomes de reis."
+  },
+  "facts": [
+   {
+    "en": "The first convict buildings were built along it in 1825.",
+    "pt": "Os primeiros prédios da colônia penal foram erguidos ao longo dela em 1825."
+   },
+   {
+    "en": "The Commissariat Store (1829) at 115–127 William Street is one of only two surviving convict-era buildings in Brisbane.",
+    "pt": "O Commissariat Store (1829), nos números 115–127, é um dos dois únicos prédios da era penal que restam em Brisbane."
+   },
+   {
+    "en": "The Queensland Museum was once housed in the building now known as the Old State Library.",
+    "pt": "O Queensland Museum já funcionou no prédio hoje conhecido como Old State Library."
+   },
+   {
+    "en": "The whole street lies within the Queen's Wharf precinct.",
+    "pt": "A rua inteira fica dentro do Queen's Wharf."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "A public street, open at all times.",
+    "pt": "Rua pública, aberta a qualquer hora."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Grátis."
+   },
+   "access": {
+    "en": "A five-minute walk from the Queen Street Mall along Queen Street; North Quay ferry terminal is close by. Pair it with the Queen's Wharf Sky Deck and Parliament House.",
+    "pt": "A cinco minutos a pé da Queen Street Mall pela Queen Street; o terminal de barcas North Quay fica perto. Combine com o Sky Deck do Queen's Wharf e o Parlamento."
+   },
+   "address": "William Street, Brisbane City"
+  },
+  "sources": [
+   {
+    "t": "William Street, Brisbane — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/William_Street,_Brisbane"
+   },
+   {
+    "t": "Early Streets of Brisbane — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Early_Streets_of_Brisbane"
+   },
+   {
+    "t": "Brisbane's city streets — State Library of Queensland",
+    "u": "https://www.slq.qld.gov.au/blog/brisbanes-city-streets"
+   }
+  ],
+  "checked": "2026-11-30"
+ },
+ {
+  "slug": "ann-street",
+  "section": "places",
+  "type": "street",
+  "name": {
+   "en": "Ann Street",
+   "pt": "Ann Street"
+  },
+  "suburb": "Brisbane City",
+  "region": "brisbane",
+  "lat": -27.4668,
+  "lng": 153.0263,
+  "tags": [
+   "free",
+   "heritage",
+   "history",
+   "walking"
+  ],
+  "summary": {
+   "en": "A 3 km one-way artery from the river to Fortitude Valley, passing City Hall, Central station, Anzac Square's Shrine of Remembrance and St John's Cathedral.",
+   "pt": "Uma artéria de mão única de 3 km, do rio até Fortitude Valley, passando pela prefeitura, pela estação Central, pelo Shrine of Remembrance da Anzac Square e pela St John's Cathedral."
+  },
+  "desc": {
+   "en": "Ann Street, named after Queen Anne, is the northernmost of the CBD's female-named streets and a major link between the city and Fortitude Valley. It runs about 3 km one way, from the Riverside Expressway to the far side of the Valley, with street numbers counting in the opposite direction to the traffic.\n\nIt is a walk through civic Brisbane: King George Square and City Hall, the sandstone Central station, then Anzac Square, where the Shrine of Remembrance with its eternal flame was dedicated on Armistice Day in 1930 and draws the city's Anzac Day dawn service each 25 April. Further on come St Andrew's Uniting Church and St John's Cathedral before the street dips into the Valley.",
+   "pt": "A Ann Street, em homenagem à rainha Anne, é a mais ao norte das ruas com nome feminino do centro e uma ligação importante entre a cidade e Fortitude Valley. Tem cerca de 3 km de mão única, da Riverside Expressway até o outro lado do Valley, com a numeração correndo no sentido contrário ao trânsito.\n\nÉ um passeio pela Brisbane cívica: a King George Square e a prefeitura, a estação Central de arenito e depois a Anzac Square, onde o Shrine of Remembrance, com sua chama eterna, foi inaugurado no Dia do Armistício de 1930 e recebe a cerimônia do amanhecer do Anzac Day todo 25 de abril. Mais adiante vêm a St Andrew's Uniting Church e a St John's Cathedral, antes de a rua descer para o Valley."
+  },
+  "facts": [
+   {
+    "en": "Named after Anne, Queen of Great Britain.",
+    "pt": "Nome em homenagem a Anne, rainha da Grã-Bretanha."
+   },
+   {
+    "en": "About 3 km long, one-way towards the city; address numbers run the other way.",
+    "pt": "Cerca de 3 km, mão única em direção à cidade; a numeração corre no sentido oposto."
+   },
+   {
+    "en": "The Shrine of Remembrance in Anzac Square was dedicated on Armistice Day 1930.",
+    "pt": "O Shrine of Remembrance, na Anzac Square, foi inaugurado no Dia do Armistício de 1930."
+   },
+   {
+    "en": "Hosts Brisbane's Anzac Day dawn service at the Shrine every 25 April.",
+    "pt": "Recebe a cerimônia do amanhecer do Anzac Day no Shrine todo 25 de abril."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "A public street, open at all times.",
+    "pt": "Rua pública, aberta a qualquer hora."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Grátis."
+   },
+   "access": {
+    "en": "Central station faces Anzac Square; Fortitude Valley station is near the Valley end. Walking from City Hall to St John's Cathedral takes about 15 minutes.",
+    "pt": "A estação Central fica em frente à Anzac Square; a estação Fortitude Valley fica perto da ponta do Valley. A caminhada da prefeitura até a St John's Cathedral leva uns 15 minutos."
+   },
+   "address": "Ann Street, Brisbane City"
+  },
+  "sources": [
+   {
+    "t": "Ann Street, Brisbane — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Ann_Street,_Brisbane"
+   },
+   {
+    "t": "Brisbane's city streets — State Library of Queensland",
+    "u": "https://www.slq.qld.gov.au/blog/brisbanes-city-streets"
+   },
+   {
+    "t": "Why are Brisbane CBD streets running north-east named after women and the opposite after men? — ABC News",
+    "u": "https://www.abc.net.au/news/2017-12-20/curious-brisbane-why-royal-cbd-street-names-run-parallel/9271056"
+   }
+  ],
+  "checked": "2026-11-30"
+ },
+ {
+  "slug": "adelaide-street",
+  "section": "places",
+  "type": "street",
+  "name": {
+   "en": "Adelaide Street",
+   "pt": "Adelaide Street"
+  },
+  "suburb": "Brisbane City",
+  "region": "brisbane",
+  "lat": -27.4668,
+  "lng": 153.0275,
+  "tags": [
+   "free",
+   "heritage",
+   "history",
+   "walking"
+  ],
+  "summary": {
+   "en": "A 1.4 km CBD street widened in the 1920s, with City Hall, King George Square and Anzac Square along its length and a busway tunnel beneath.",
+   "pt": "Rua de 1,4 km no centro, alargada nos anos 1920, com a prefeitura, a King George Square e a Anzac Square ao longo do caminho e um túnel de ônibus por baixo."
+  },
+  "desc": {
+   "en": "Adelaide Street runs about 1.4 km between North Quay and Boundary Street, one block up from Queen Street. Part of its line is older than the grid: between George and Albert Streets it follows a track that ran behind the convict Prisoners' Barracks towards the windmill.\n\nFrom 1923 to 1928 the council widened the whole street by 14 feet, its most ambitious improvement scheme to that date, starting beside the new City Hall. Some buildings simply lost their fronts and gained new facades on the new line. Today the street passes City Hall, King George Square, Anzac Square and the 1920s warehouses towards Petrie Bight, while a tunnel built from November 2021 carries Brisbane Metro vehicles and buses underneath.",
+   "pt": "A Adelaide Street tem cerca de 1,4 km entre a North Quay e a Boundary Street, uma quadra acima da Queen Street. Parte do traçado é mais antiga que a grade: entre a George e a Albert Street, ela segue uma trilha que passava atrás do quartel dos presos rumo ao moinho.\n\nDe 1923 a 1928 a prefeitura alargou a rua inteira em 14 pés (uns 4,3 m), o projeto de melhoria urbana mais ambicioso até então, começando ao lado da nova prefeitura. Alguns prédios só perderam a frente e ganharam fachada nova no novo alinhamento. Hoje a rua passa pela prefeitura, pela King George Square, pela Anzac Square e pelos armazéns dos anos 1920 rumo a Petrie Bight, enquanto um túnel construído a partir de novembro de 2021 leva por baixo os veículos do Brisbane Metro e ônibus."
+  },
+  "facts": [
+   {
+    "en": "About 1.4 km long, from North Quay to Boundary Street.",
+    "pt": "Cerca de 1,4 km, da North Quay à Boundary Street."
+   },
+   {
+    "en": "Widened by 14 feet along its whole length between 1923 and 1928.",
+    "pt": "Alargada em 14 pés ao longo de toda a extensão entre 1923 e 1928."
+   },
+   {
+    "en": "Extended from George Street to North Quay in 1975.",
+    "pt": "Prolongada da George Street até a North Quay em 1975."
+   },
+   {
+    "en": "A busway tunnel for Brisbane Metro was built beneath it from November 2021.",
+    "pt": "Um túnel de ônibus para o Brisbane Metro foi construído sob ela a partir de novembro de 2021."
+   },
+   {
+    "en": "Heritage listings include City Hall (64 Adelaide St) and Anzac Square (228 Adelaide St).",
+    "pt": "Entre os imóveis tombados estão a prefeitura (nº 64) e a Anzac Square (nº 228)."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "A public street, open at all times.",
+    "pt": "Rua pública, aberta a qualquer hora."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Grátis."
+   },
+   "access": {
+    "en": "King George Square busway station and Central station are on or beside it. The Brisbane Arcade cuts through to the Queen Street Mall.",
+    "pt": "A estação de ônibus King George Square e a estação Central ficam nela ou ao lado. A Brisbane Arcade atravessa até a Queen Street Mall."
+   },
+   "address": "Adelaide Street, Brisbane City"
+  },
+  "sources": [
+   {
+    "t": "Adelaide Street, Brisbane — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Adelaide_Street,_Brisbane"
+   },
+   {
+    "t": "Early Streets of Brisbane — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Early_Streets_of_Brisbane"
+   },
+   {
+    "t": "Brisbane's city streets — State Library of Queensland",
+    "u": "https://www.slq.qld.gov.au/blog/brisbanes-city-streets"
+   }
+  ],
+  "checked": "2026-11-30"
+ },
+ {
+  "slug": "elizabeth-street",
+  "section": "places",
+  "type": "street",
+  "name": {
+   "en": "Elizabeth Street",
+   "pt": "Elizabeth Street"
+  },
+  "suburb": "Brisbane City",
+  "region": "brisbane",
+  "lat": -27.4703,
+  "lng": 153.026,
+  "tags": [
+   "free",
+   "heritage",
+   "shopping",
+   "walking"
+  ],
+  "summary": {
+   "en": "One of Brisbane's earliest streets, parallel to the Queen Street Mall, with St Stephen's Cathedral, Queens Gardens and a starring role in the film San Andreas.",
+   "pt": "Uma das ruas mais antigas de Brisbane, paralela à Queen Street Mall, com a St Stephen's Cathedral, os Queens Gardens e um papel de destaque no filme Terremoto: A Falha de San Andreas."
+  },
+  "desc": {
+   "en": "Elizabeth Street runs one block south of the Queen Street Mall, one way from west to east, and dates from the earliest years of the settlement: the first, slab-built Commissariat Store seems to have stood within its present line. At the river end the Queens Gardens and the Treasury Building set a formal tone.\n\nFurther along, it is a street of shop entrances and arcades, including the Myer Centre, MacArthur Central and the Elizabeth Arcade. The Myer Centre replaced the Theatre Royal, Brisbane's first theatre, built in 1865 and demolished in 1987. Near the eastern end stand Old St Stephen's Church and St Stephen's Cathedral. In 2015 the street played downtown San Francisco after an earthquake in the film San Andreas, with more than 300 extras.",
+   "pt": "A Elizabeth Street fica uma quadra ao sul da Queen Street Mall, em mão única de oeste para leste, e vem dos primeiros anos da colônia: o primeiro Commissariat Store, de madeira, parece ter ficado dentro do traçado atual. Na ponta do rio, os Queens Gardens e o Treasury Building dão um tom solene.\n\nMais adiante, é uma rua de entradas de lojas e galerias, como o Myer Centre, o MacArthur Central e a Elizabeth Arcade. O Myer Centre ocupou o lugar do Theatre Royal, o primeiro teatro de Brisbane, construído em 1865 e demolido em 1987. Perto da ponta leste ficam a Old St Stephen's Church e a St Stephen's Cathedral. Em 2015 a rua fez o papel do centro de San Francisco depois de um terremoto no filme Terremoto: A Falha de San Andreas, com mais de 300 figurantes."
+  },
+  "facts": [
+   {
+    "en": "Brisbane's first theatre, the Theatre Royal, stood at 80 Elizabeth Street from 1865 until 1987.",
+    "pt": "O primeiro teatro de Brisbane, o Theatre Royal, ficou no nº 80 de 1865 até 1987."
+   },
+   {
+    "en": "Used to portray downtown San Francisco in the 2015 film San Andreas, with over 300 extras.",
+    "pt": "Fez o papel do centro de San Francisco no filme Terremoto: A Falha de San Andreas (2015), com mais de 300 figurantes."
+   },
+   {
+    "en": "St Stephen's Cathedral (259–269) and Old St Stephen's Church (249) are heritage-listed.",
+    "pt": "A St Stephen's Cathedral (259–269) e a Old St Stephen's Church (249) são tombadas."
+   },
+   {
+    "en": "Traffic dropped after Victoria Bridge closed to general traffic in 2021.",
+    "pt": "O trânsito diminuiu depois que a Victoria Bridge foi fechada para carros em 2021."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "A public street, open at all times.",
+    "pt": "Rua pública, aberta a qualquer hora."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Grátis."
+   },
+   "access": {
+    "en": "Queen Street bus station is reached through the Myer Centre; Central station is about 10 minutes on foot.",
+    "pt": "A estação de ônibus Queen Street é acessada pelo Myer Centre; a estação Central fica a uns 10 minutos a pé."
+   },
+   "address": "Elizabeth Street, Brisbane City"
+  },
+  "sources": [
+   {
+    "t": "Elizabeth Street, Brisbane — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Elizabeth_Street,_Brisbane"
+   },
+   {
+    "t": "Early Streets of Brisbane — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Early_Streets_of_Brisbane"
+   },
+   {
+    "t": "Brisbane's city streets — State Library of Queensland",
+    "u": "https://www.slq.qld.gov.au/blog/brisbanes-city-streets"
+   }
+  ],
+  "checked": "2026-11-30"
+ },
+ {
+  "slug": "charlotte-street",
+  "section": "places",
+  "type": "street",
+  "name": {
+   "en": "Charlotte Street",
+   "pt": "Charlotte Street"
+  },
+  "suburb": "Brisbane City",
+  "region": "brisbane",
+  "lat": -27.4707,
+  "lng": 153.0273,
+  "tags": [
+   "free",
+   "heritage",
+   "walking"
+  ],
+  "summary": {
+   "en": "A CBD street of brick warehouses and an old church turned pancake house, once the heart of Brisbane's Greek community.",
+   "pt": "Uma rua do centro com armazéns de tijolo e uma antiga igreja que virou casa de panquecas, outrora o coração da comunidade grega de Brisbane."
+  },
+  "desc": {
+   "en": "Charlotte Street runs one way from Eagle Street, near the river, up to George Street, between Elizabeth and Mary Streets. It keeps a run of heritage-listed commercial buildings from Brisbane's warehouse days, among them the F.H. Faulding Warehouse and the John Mills Himself Building, plus St Stephen's School. At number 10 the former St Luke's Church of England has long housed The Pancake Manor.\n\nThe street also holds a chapter of migrant history. In 1921 the Greek Association bought a hall at 44–48 Charlotte Street and renamed it Hellenic House; St George's, the first Greek Orthodox church in Queensland, opened in front of it on 30 March 1929. The community moved to South Brisbane in 1960 and the site was sold in 1981.",
+   "pt": "A Charlotte Street corre em mão única da Eagle Street, perto do rio, até a George Street, entre a Elizabeth e a Mary Street. Guarda uma sequência de prédios comerciais tombados da época dos armazéns, como o F.H. Faulding Warehouse e o John Mills Himself Building, além da St Stephen's School. No número 10, a antiga igreja anglicana de St Luke abriga há muito tempo a The Pancake Manor.\n\nA rua também guarda um capítulo da história da imigração. Em 1921 a Associação Grega comprou um salão nos números 44–48 e o rebatizou de Hellenic House; a St George's, primeira igreja ortodoxa grega de Queensland, abriu na frente dele em 30 de março de 1929. A comunidade se mudou para South Brisbane em 1960 e o terreno foi vendido em 1981."
+  },
+  "facts": [
+   {
+    "en": "St George's, Queensland's first Greek Orthodox church, opened at Hellenic House on 30 March 1929.",
+    "pt": "A St George's, primeira igreja ortodoxa grega de Queensland, abriu na Hellenic House em 30 de março de 1929."
+   },
+   {
+    "en": "The former St Luke's Church of England at number 10 is heritage-listed and houses The Pancake Manor.",
+    "pt": "A antiga igreja anglicana de St Luke, no número 10, é tombada e abriga a The Pancake Manor."
+   },
+   {
+    "en": "Brisbane Festival Hall stood on the Albert Street corner before its demolition.",
+    "pt": "O Brisbane Festival Hall ficava na esquina com a Albert Street antes de ser demolido."
+   },
+   {
+    "en": "One-way, from Eagle Street up to George Street.",
+    "pt": "Mão única, da Eagle Street até a George Street."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "A public street, open at all times.",
+    "pt": "Rua pública, aberta a qualquer hora."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Grátis."
+   },
+   "access": {
+    "en": "About 10 minutes on foot from Central station; the Riverside ferry terminal on Eagle Street is at the lower end.",
+    "pt": "Uns 10 minutos a pé da estação Central; o terminal de barcas Riverside, na Eagle Street, fica na ponta de baixo."
+   },
+   "address": "Charlotte Street, Brisbane City"
+  },
+  "sources": [
+   {
+    "t": "Charlotte Street, Brisbane — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Charlotte_Street,_Brisbane"
+   },
+   {
+    "t": "Brisbane's city streets — State Library of Queensland",
+    "u": "https://www.slq.qld.gov.au/blog/brisbanes-city-streets"
+   },
+   {
+    "t": "Brisbane central business district — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Brisbane_central_business_district"
+   }
+  ],
+  "checked": "2026-11-30",
+  "photo": "Charlotte Street, Brisbane, Queensland in 2019.jpg"
+ },
+ {
+  "slug": "mary-street",
+  "section": "places",
+  "type": "street",
+  "name": {
+   "en": "Mary Street",
+   "pt": "Mary Street"
+  },
+  "suburb": "Brisbane City",
+  "region": "brisbane",
+  "lat": -27.4712,
+  "lng": 153.0284,
+  "tags": [
+   "free",
+   "heritage",
+   "walking"
+  ],
+  "summary": {
+   "en": "A CBD street of 1880s warehouses and riverside towers that stood in for New York in Thor: Ragnarok and is planned as a greener commuter link.",
+   "pt": "Uma rua do centro com armazéns dos anos 1880 e torres à beira-rio, que fez o papel de Nova York em Thor: Ragnarok e deve ficar mais verde."
+  },
+  "desc": {
+   "en": "Mary Street runs from George Street, opposite Queen's Wharf, down towards the river between Charlotte and Margaret Streets. Among the office towers it keeps a handful of heritage-listed survivors from the port era: Naldham House, a shipping office first built in 1864 and rebuilt in 1889, the 1883 Mooneys Building and warehouses from the late 1880s and about 1901.\n\nThe Queensland Club first met in premises here before moving to George Street. Film fans know the street from Thor: Ragnarok, where a scene used it to portray New York City. In September 2022 the state government released the Mary Street Vision, a plan for wider footpaths, more street trees and small eateries along a subtropical commuter and visitor link.",
+   "pt": "A Mary Street vai da George Street, em frente ao Queen's Wharf, descendo em direção ao rio, entre a Charlotte e a Margaret Street. Entre as torres de escritórios, guarda alguns sobreviventes tombados da época do porto: a Naldham House, escritório de navegação construído em 1864 e refeito em 1889, o Mooneys Building, de 1883, e armazéns do fim dos anos 1880 e de por volta de 1901.\n\nO Queensland Club funcionou primeiro aqui antes de ir para a George Street. Fãs de cinema conhecem a rua de Thor: Ragnarok, em que uma cena a usou como Nova York. Em setembro de 2022 o governo estadual lançou o Mary Street Vision, um plano de calçadas mais largas, mais árvores e pequenos restaurantes ao longo de uma ligação subtropical para quem trabalha e quem visita."
+  },
+  "facts": [
+   {
+    "en": "Naldham House (193 Mary Street) was built in 1864 and substantially rebuilt in 1889 for the Australian United Steam Navigation Company.",
+    "pt": "A Naldham House (nº 193) foi construída em 1864 e refeita em 1889 para a Australian United Steam Navigation Company."
+   },
+   {
+    "en": "Used to portray New York City in a scene of Thor: Ragnarok.",
+    "pt": "Fez o papel de Nova York numa cena de Thor: Ragnarok."
+   },
+   {
+    "en": "The Mary Street Vision plan was released in September 2022.",
+    "pt": "O plano Mary Street Vision foi lançado em setembro de 2022."
+   },
+   {
+    "en": "The Queensland Club's first premises were on Mary Street.",
+    "pt": "A primeira sede do Queensland Club ficava na Mary Street."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "A public street, open at all times.",
+    "pt": "Rua pública, aberta a qualquer hora."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Grátis."
+   },
+   "access": {
+    "en": "A short walk from the Queen Street Mall; the Riverside and Eagle Street ferry stops are near the lower end. Combine with Queen's Wharf at the top.",
+    "pt": "Pertinho da Queen Street Mall; as paradas de barca Riverside e Eagle Street ficam perto da ponta de baixo. Combine com o Queen's Wharf no alto."
+   },
+   "address": "Mary Street, Brisbane City"
+  },
+  "sources": [
+   {
+    "t": "Mary Street, Brisbane — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Mary_Street,_Brisbane"
+   },
+   {
+    "t": "Brisbane central business district — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Brisbane_central_business_district"
+   },
+   {
+    "t": "Brisbane's city streets — State Library of Queensland",
+    "u": "https://www.slq.qld.gov.au/blog/brisbanes-city-streets"
+   }
+  ],
+  "checked": "2026-11-30"
+ },
+ {
+  "slug": "margaret-street",
+  "section": "places",
+  "type": "street",
+  "name": {
+   "en": "Margaret Street",
+   "pt": "Margaret Street"
+  },
+  "suburb": "Brisbane City",
+  "region": "brisbane",
+  "lat": -27.4734,
+  "lng": 153.0272,
+  "tags": [
+   "free",
+   "heritage",
+   "walking"
+  ],
+  "summary": {
+   "en": "A CBD street near the Botanic Gardens with Brisbane's 1886 synagogue, the terrace row of The Mansions and new Queen's Wharf towers.",
+   "pt": "Rua do centro perto do Botanic Gardens, com a sinagoga de Brisbane, de 1886, a fileira de sobrados The Mansions e as novas torres do Queen's Wharf."
+  },
+  "desc": {
+   "en": "Margaret Street is the second-last of the female-named streets before the Botanic Gardens, running one way to the north-east from the Riverside Expressway ramp at William Street. Its upper end was once a prestigious address: around 1889 six attached houses, now known as The Mansions, went up on the George Street corner.\n\nA few doors along, the Brisbane Hebrew Congregation built its synagogue in 1885 and 1886, and the building still stands largely unaltered. Lower down, the street turns to apartment and office towers, with part of the Queen's Wharf development rising at the William Street end. It is a quiet, handy route between Queen's Wharf and the Eagle Street riverside.",
+   "pt": "A Margaret Street é a penúltima das ruas com nome feminino antes do Botanic Gardens, em mão única para nordeste a partir da rampa da Riverside Expressway na William Street. A ponta de cima já foi endereço nobre: por volta de 1889 seis casas geminadas, hoje chamadas The Mansions, foram erguidas na esquina com a George Street.\n\nAlgumas portas adiante, a Congregação Hebraica de Brisbane construiu sua sinagoga em 1885 e 1886, e o prédio continua de pé quase sem alterações. Mais abaixo, a rua vira um corredor de torres residenciais e de escritórios, com parte do Queen's Wharf subindo na ponta da William Street. É um caminho tranquilo e prático entre o Queen's Wharf e a orla da Eagle Street."
+  },
+  "facts": [
+   {
+    "en": "The Brisbane Synagogue at 98 Margaret Street was consecrated in 1886 and is heritage-listed.",
+    "pt": "A Sinagoga de Brisbane, no nº 98, foi consagrada em 1886 e é tombada."
+   },
+   {
+    "en": "The Mansions, six attached houses on the George Street corner, were built around 1889.",
+    "pt": "As Mansions, seis casas geminadas na esquina com a George Street, são de por volta de 1889."
+   },
+   {
+    "en": "One-way to the north-east; it begins as an exit ramp from the Riverside Expressway.",
+    "pt": "Mão única para nordeste; começa como rampa de saída da Riverside Expressway."
+   },
+   {
+    "en": "Part of the Queen's Wharf development fronts the street.",
+    "pt": "Parte do Queen's Wharf dá frente para a rua."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "A public street, open at all times.",
+    "pt": "Rua pública, aberta a qualquer hora."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Grátis."
+   },
+   "access": {
+    "en": "About 10 minutes on foot from the Queen Street Mall; QUT Gardens Point ferry terminal is nearby. The synagogue is seen from the street.",
+    "pt": "Uns 10 minutos a pé da Queen Street Mall; o terminal de barcas QUT Gardens Point fica perto. A sinagoga é vista da rua."
+   },
+   "address": "Margaret Street, Brisbane City"
+  },
+  "sources": [
+   {
+    "t": "Margaret Street, Brisbane — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Margaret_Street,_Brisbane"
+   },
+   {
+    "t": "Brisbane's city streets — State Library of Queensland",
+    "u": "https://www.slq.qld.gov.au/blog/brisbanes-city-streets"
+   },
+   {
+    "t": "Brisbane central business district — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Brisbane_central_business_district"
+   }
+  ],
+  "checked": "2026-11-30"
+ },
+ {
+  "slug": "alice-street",
+  "section": "places",
+  "type": "street",
+  "name": {
+   "en": "Alice Street",
+   "pt": "Alice Street"
+  },
+  "suburb": "Brisbane City",
+  "region": "brisbane",
+  "lat": -27.4741,
+  "lng": 153.0281,
+  "tags": [
+   "free",
+   "heritage",
+   "walking",
+   "views"
+  ],
+  "summary": {
+   "en": "The southern edge of the CBD grid, named after Princess Alice, with Parliament House and the City Botanic Gardens on its river side.",
+   "pt": "A borda sul da grade do centro, com nome da princesa Alice, tendo o Parlamento e o City Botanic Gardens do lado do rio."
+  },
+  "desc": {
+   "en": "Alice Street is the southernmost major street of the CBD and, like Albert Street, an exception to the kings-and-queens rule: there was never a Queen Alice. The name honours Princess Alice, daughter of Queen Victoria and Prince Albert. It is only about 550 m long, and every male-named street from William to Edward ends at it.\n\nOn its river side lie the City Botanic Gardens, on the site of the penal colony's Government Gardens of 1828, and Parliament House. Ferries ran from its eastern end as early as the 1860s. Old Mineral House on the Edward Street corner and the Britannia Foundry are among its heritage listings. For visitors it is the natural edge where a city walk turns into a garden stroll.",
+   "pt": "A Alice Street é a principal rua mais ao sul do centro e, como a Albert Street, uma exceção à regra de reis e rainhas: nunca houve uma rainha Alice. O nome homenageia a princesa Alice, filha da rainha Vitória e do príncipe Albert. Tem só uns 550 m, e todas as ruas com nome masculino, da William à Edward, terminam nela.\n\nDo lado do rio ficam o City Botanic Gardens, no lugar da horta do governo da colônia penal, de 1828, e o Parlamento. Já nos anos 1860 saíam barcas da ponta leste. A Old Mineral House, na esquina com a Edward Street, e a Britannia Foundry estão entre os imóveis tombados. Para quem visita, é a borda natural onde o passeio pela cidade vira passeio no jardim."
+  },
+  "facts": [
+   {
+    "en": "Named after Princess Alice, daughter of Queen Victoria.",
+    "pt": "Nome em homenagem à princesa Alice, filha da rainha Vitória."
+   },
+   {
+    "en": "About 0.55 km long; William, George, Albert and Edward Streets all end at it.",
+    "pt": "Cerca de 0,55 km; a William, a George, a Albert e a Edward Street terminam nela."
+   },
+   {
+    "en": "Parliament House is at 69 Alice Street and the City Botanic Gardens at 147.",
+    "pt": "O Parlamento fica no nº 69 e o City Botanic Gardens no nº 147."
+   },
+   {
+    "en": "Ferries operated from its eastern end as early as the 1860s.",
+    "pt": "Já nos anos 1860 saíam barcas da ponta leste."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "A public street, open at all times.",
+    "pt": "Rua pública, aberta a qualquer hora."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Grátis."
+   },
+   "access": {
+    "en": "QUT Gardens Point ferry terminal at the western end; the Goodwill Bridge to South Bank leaves from the Gardens nearby.",
+    "pt": "Terminal de barcas QUT Gardens Point na ponta oeste; a Goodwill Bridge para South Bank sai do Gardens ali perto."
+   },
+   "address": "Alice Street, Brisbane City"
+  },
+  "sources": [
+   {
+    "t": "Alice Street, Brisbane — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Alice_Street,_Brisbane"
+   },
+   {
+    "t": "Why are Brisbane CBD streets running north-east named after women and the opposite after men? — ABC News",
+    "u": "https://www.abc.net.au/news/2017-12-20/curious-brisbane-why-royal-cbd-street-names-run-parallel/9271056"
+   },
+   {
+    "t": "Early Streets of Brisbane — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Early_Streets_of_Brisbane"
+   }
+  ],
+  "checked": "2026-11-30"
+ },
+ {
+  "slug": "burnett-lane",
+  "section": "places",
+  "type": "laneway",
+  "name": {
+   "en": "Burnett Lane",
+   "pt": "Burnett Lane"
+  },
+  "suburb": "Brisbane City",
+  "region": "brisbane",
+  "lat": -27.4702,
+  "lng": 153.0236,
+  "tags": [
+   "free",
+   "heritage",
+   "history",
+   "night",
+   "walking"
+  ],
+  "summary": {
+   "en": "Brisbane's oldest laneway, once behind the convict barracks, now a narrow strip of small bars and cafés a few steps from the Queen Street Mall.",
+   "pt": "A viela mais antiga de Brisbane, que ficava atrás do quartel dos presos e hoje é uma faixa estreita de barzinhos e cafés a poucos passos da Queen Street Mall."
+  },
+  "desc": {
+   "en": "Burnett Lane runs between George and Albert Streets, halfway between Queen and Adelaide Streets, and is counted as Brisbane's oldest laneway. It is named after James Charles Burnett, one of Queensland's earliest surveyors. During the penal years the ground behind the Prisoners' Barracks served as an exercise yard and as a place of floggings and hangings; later the lane became the tradesmen's entrance to the shops of Queen and Adelaide Streets.\n\nIn 2008 the council announced a refurbishment that tied the lane into the Queen Street Mall precinct, and it grew into a small café and bar strip. It is also one of the CBD service lanes where the Brisbane Street Art Festival left murals. Delivery vans still use it, so keep your eyes open.",
+   "pt": "A Burnett Lane liga a George e a Albert Street, no meio do caminho entre a Queen e a Adelaide Street, e é considerada a viela mais antiga de Brisbane. O nome homenageia James Charles Burnett, um dos primeiros agrimensores de Queensland. Na época da colônia penal, o terreno atrás do quartel dos presos servia de pátio de exercícios e de lugar de açoitamentos e enforcamentos; depois a viela virou a entrada de serviço das lojas da Queen e da Adelaide Street.\n\nEm 2008 a prefeitura anunciou uma reforma que integrou a viela à área da Queen Street Mall, e ela virou uma pequena faixa de cafés e bares. É também uma das vielas de serviço do centro onde o Brisbane Street Art Festival deixou murais. Vans de entrega ainda passam por ali, então fique atento."
+  },
+  "facts": [
+   {
+    "en": "Described as Brisbane's oldest laneway.",
+    "pt": "Considerada a viela mais antiga de Brisbane."
+   },
+   {
+    "en": "Named after James Charles Burnett, one of Queensland's earliest surveyors.",
+    "pt": "Nome em homenagem a James Charles Burnett, um dos primeiros agrimensores de Queensland."
+   },
+   {
+    "en": "Behind the convict Prisoners' Barracks, used for floggings and hangings during the penal era.",
+    "pt": "Ficava atrás do quartel dos presos e era usada para açoitamentos e enforcamentos na era penal."
+   },
+   {
+    "en": "Part of the 'Early Streets of Brisbane' archaeological site on the Queensland Heritage Register (2010).",
+    "pt": "Faz parte do sítio arqueológico 'Early Streets of Brisbane', no Registro de Patrimônio de Queensland (2010)."
+   },
+   {
+    "en": "Refurbishment announced in 2008 brought cafés and bars.",
+    "pt": "A reforma anunciada em 2008 trouxe cafés e bares."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "A public laneway, open at all times; bars and shops keep their own hours.",
+    "pt": "Viela pública, aberta a qualquer hora; bares e lojas têm horários próprios."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Grátis."
+   },
+   "access": {
+    "en": "Enter from George or Albert Street, a minute from the Queen Street Mall; Queen Street bus station and Central station are close. Look for the decorative details honouring Burnett along the lane.",
+    "pt": "Entre pela George ou pela Albert Street, a um minuto da Queen Street Mall; a estação de ônibus Queen Street e a estação Central ficam perto. Repare nos detalhes decorativos em homenagem a Burnett ao longo da viela."
+   },
+   "address": "Burnett Lane, between George and Albert Streets, Brisbane City"
+  },
+  "sources": [
+   {
+    "t": "Early Streets of Brisbane — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Early_Streets_of_Brisbane"
+   },
+   {
+    "t": "Brisbane street art guide — Brisbane Street Art Festival",
+    "u": "https://bsafest.com.au/brisbane-street-art"
+   },
+   {
+    "t": "Queensland Heritage Register: Early Streets of Brisbane (645611) — Queensland Government",
+    "u": "https://apps.des.qld.gov.au/heritage-register/detail/?id=645611"
+   }
+  ],
+  "checked": "2026-11-30",
+  "photo": "View of Burnett Lane, Brisbane 01.jpg"
+ },
+ {
+  "slug": "fish-lane",
+  "section": "places",
+  "type": "laneway",
+  "name": {
+   "en": "Fish Lane",
+   "pt": "Fish Lane"
+  },
+  "suburb": "South Brisbane",
+  "region": "brisbane",
+  "lat": -27.4752,
+  "lng": 153.0153,
+  "tags": [
+   "free",
+   "art",
+   "food",
+   "night",
+   "walking"
+  ],
+  "summary": {
+   "en": "A South Brisbane service lane turned arts precinct, with murals, sculptures, tiny doors and restaurants between the Gallery of Modern Art and West End.",
+   "pt": "Uma viela de serviço de South Brisbane que virou polo de arte, com murais, esculturas, portinhas minúsculas e restaurantes entre a Gallery of Modern Art e West End."
+  },
+  "desc": {
+   "en": "Fish Lane runs from Grey Street, near the Gallery of Modern Art, back towards West End. In the 1800s it was Soda Water Lane, serving South Brisbane's working docks; in 1906 it was renamed after George Fish, an alderman who ran a steam laundry here. When most of the old service lanes were cleared for Expo 88, Fish Lane and Fleet Lane were the only two to survive.\n\nA developer began reviving it in 2014 and set up the Fish Lane Arts Precinct in 2019. Now nearly every surface carries murals, sculptures and lighting, including Fintan Magee's Head in the Clouds 2, the lane's largest mural, and three tiny doors by Mace Robertson. Fish Lane Town Square, opened in 2021 under the rail line, turned 38 car parks into a planted public space with live music on weekend nights.",
+   "pt": "A Fish Lane sai da Grey Street, perto da Gallery of Modern Art, em direção a West End. No século 19 era a Soda Water Lane, que servia as docas de South Brisbane; em 1906 ganhou o nome de George Fish, vereador que tinha uma lavanderia a vapor ali. Quando quase todas as vielas de serviço foram demolidas para a Expo 88, só a Fish Lane e a Fleet Lane sobreviveram.\n\nUma incorporadora começou a revitalizá-la em 2014 e criou o Fish Lane Arts Precinct em 2019. Hoje quase toda superfície tem murais, esculturas e iluminação, como Head in the Clouds 2, de Fintan Magee, o maior mural da viela, e três portinhas minúsculas de Mace Robertson. A Fish Lane Town Square, aberta em 2021 sob a linha do trem, trocou 38 vagas de estacionamento por uma praça cheia de plantas, com música ao vivo nas noites de fim de semana."
+  },
+  "facts": [
+   {
+    "en": "Known as Soda Water Lane in the 1800s; renamed in 1906 after alderman George Fish.",
+    "pt": "Chamava-se Soda Water Lane no século 19; ganhou o nome do vereador George Fish em 1906."
+   },
+   {
+    "en": "With Fleet Lane, the only survivor of the twelve service lanes cleared around the Expo 88 site.",
+    "pt": "Com a Fleet Lane, é a única sobrevivente das doze vielas de serviço removidas na área da Expo 88."
+   },
+   {
+    "en": "The Fish Lane Arts Precinct was set up in 2019.",
+    "pt": "O Fish Lane Arts Precinct foi criado em 2019."
+   },
+   {
+    "en": "Fintan Magee's Head in the Clouds 2 (2017) is its largest mural.",
+    "pt": "Head in the Clouds 2 (2017), de Fintan Magee, é o maior mural da viela."
+   },
+   {
+    "en": "Fish Lane Town Square opened in 2021 with more than 3,000 plants.",
+    "pt": "A Fish Lane Town Square abriu em 2021 com mais de 3.000 plantas."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "A public laneway, open at all times; bars and shops keep their own hours.",
+    "pt": "Viela pública, aberta a qualquer hora; bares e lojas têm horários próprios."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Grátis."
+   },
+   "access": {
+    "en": "South Brisbane station and Cultural Centre busway and Brisbane Metro stations are a few hundred metres away. Walk it from Grey Street towards West End, before or after a show at QPAC.",
+    "pt": "A estação South Brisbane e as estações Cultural Centre de ônibus e do Brisbane Metro ficam a poucas centenas de metros. Percorra a viela da Grey Street em direção a West End, antes ou depois de um espetáculo no QPAC."
+   },
+   "address": "Fish Lane, South Brisbane",
+   "website": "https://explorefishlane.com.au/"
+  },
+  "sources": [
+   {
+    "t": "A self-guided tour of Fish Lane — Brisbane Open House",
+    "u": "https://brisbaneopenhouse.com.au/a-self-guided-tour-of-fish-lane/"
+   },
+   {
+    "t": "Fish Lane — Visit Brisbane",
+    "u": "https://visit.brisbane.qld.au/things-to-do/inner-city/history-and-heritage/fish-lane-fb9e"
+   }
+  ],
+  "checked": "2026-11-30",
+  "photo": "The Grey Street end of Fish Lane, South Brisbane, Queensland 23.jpg"
+ },
+ {
+  "slug": "california-lane",
+  "section": "places",
+  "type": "laneway",
+  "name": {
+   "en": "California Lane",
+   "pt": "California Lane"
+  },
+  "suburb": "Fortitude Valley",
+  "region": "brisbane",
+  "lat": -27.4585,
+  "lng": 153.036,
+  "tags": [
+   "free",
+   "food",
+   "night",
+   "walking"
+  ],
+  "summary": {
+   "en": "A pastel-and-palm-tree laneway of small bars and eateries off Brunswick Street, named after the much-loved California Café that stood on the corner for decades.",
+   "pt": "Uma viela em tons pastel e com palmeiras, cheia de barzinhos e lugares para comer junto à Brunswick Street, batizada em homenagem ao querido California Café que ficou décadas na esquina."
+  },
+  "desc": {
+   "en": "California Lane opens off McLachlan Street at the corner of Brunswick Street, a calmer pocket beside the crowds of the Brunswick Street Mall. It takes its name from the California Café, a Valley institution that traded on the Brunswick and McLachlan corner for more than forty years, and dresses the part with palms, pastel walls and flamingo motifs.\n\nThe lane threads behind Carroll's Corner and the Rollinson Buildings, two Valley landmarks that turned 100 in 2025 and still house long-running names such as Giardinetto, open since 1966. Expect cocktail bars, a dumpling house and a coffee bar, made for an easy laneway bar-hop.",
+   "pt": "A California Lane sai da McLachlan Street na esquina com a Brunswick Street, um canto mais calmo ao lado do movimento da Brunswick Street Mall. O nome vem do California Café, uma instituição do Valley que funcionou na esquina da Brunswick com a McLachlan por mais de quarenta anos, e o visual combina: palmeiras, paredes pastel e flamingos desenhados.\n\nA viela passa por trás do Carroll's Corner e dos Rollinson Buildings, dois marcos do Valley que fizeram 100 anos em 2025 e ainda abrigam nomes tradicionais como o Giardinetto, aberto desde 1966. Espere bares de coquetéis, uma casa de dumplings e um café, ótimos para pular de bar em bar."
+  },
+  "facts": [
+   {
+    "en": "Named after the California Café, which stood on the corner of Brunswick and McLachlan Streets for more than forty years.",
+    "pt": "O nome vem do California Café, que ficou mais de quarenta anos na esquina da Brunswick com a McLachlan Street."
+   },
+   {
+    "en": "Carroll's Corner and the Rollinson Buildings beside it marked their centenary in 2025.",
+    "pt": "O Carroll's Corner e os Rollinson Buildings, ao lado, completaram 100 anos em 2025."
+   },
+   {
+    "en": "Giardinetto, in the same buildings, has traded since 1966.",
+    "pt": "O Giardinetto, nos mesmos prédios, funciona desde 1966."
+   },
+   {
+    "en": "A quieter pocket beside the Brunswick Street Mall, with outdoor seating among palms and pastel walls.",
+    "pt": "Um canto mais tranquilo ao lado da Brunswick Street Mall, com mesas ao ar livre entre palmeiras e paredes pastel."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "A public laneway, open at all times; bars and shops keep their own hours.",
+    "pt": "Viela pública, aberta a qualquer hora; bares e lojas têm horários próprios."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Grátis."
+   },
+   "access": {
+    "en": "About five minutes on foot from Fortitude Valley station via the Brunswick Street Mall; the entry is on McLachlan Street at the Brunswick Street corner.",
+    "pt": "Uns cinco minutos a pé da estação Fortitude Valley pela Brunswick Street Mall; a entrada fica na McLachlan Street, na esquina com a Brunswick Street."
+   },
+   "address": "California Lane, McLachlan Street (corner Brunswick Street), Fortitude Valley"
+  },
+  "sources": [
+   {
+    "t": "California Lane Fortitude Valley — Must Do Brisbane",
+    "u": "https://www.mustdobrisbane.com/attractions/california-lane-fortitude-valley"
+   },
+   {
+    "t": "A century of history will be celebrated with a full-day party in California Lane — The Weekend Edition",
+    "u": "https://www.indailyqld.com.au/theweekendedition-brisbane/culture/2025/11/11/100-years-100-stories-california-lane"
+   }
+  ],
+  "no_photo": true,
+  "checked": "2026-11-30"
+ },
+ {
+  "slug": "coronation-drive",
+  "section": "places",
+  "type": "street",
+  "name": {
+   "en": "Coronation Drive",
+   "pt": "Coronation Drive"
+  },
+  "suburb": "Milton",
+  "region": "brisbane",
+  "lat": -27.4718,
+  "lng": 153.0068,
+  "year": 1937,
+  "tags": [
+   "free",
+   "river",
+   "views",
+   "cycling"
+  ],
+  "summary": {
+   "en": "'Coro Drive', the riverside road from the CBD to Toowong, renamed in 1937 for the coronation of George VI and shadowed by the Bicentennial Bikeway.",
+   "pt": "A 'Coro Drive', avenida à beira-rio do centro até Toowong, rebatizada em 1937 pela coroação de George VI e acompanhada pela ciclovia Bicentennial Bikeway."
+  },
+  "desc": {
+   "en": "Coronation Drive, known to locals as Coro Drive, follows the north bank of the river from the end of the Riverside Expressway through Milton and Auchenflower to Toowong. It began as a rough track in the 1840s, was called Moggill Road and then, from the 1870s, the River Road. On coronation day, 12 May 1937, the Governor, Sir Leslie Wilson, planted a tree on North Quay at the start of the River Road, and from then on it was Coronation Drive; Archbishop James Duhig had suggested the name.\n\nIt is one of Brisbane's busiest roads, about six lanes wide for most of its length. For visitors the best way to see it is on foot or by bike along the Bicentennial Bikeway between the road and the river, with the Regatta Hotel and CityCat stops along the way.",
+   "pt": "A Coronation Drive, que os moradores chamam de Coro Drive, acompanha a margem norte do rio do fim da Riverside Expressway, passando por Milton e Auchenflower, até Toowong. Começou como trilha nos anos 1840, chamou-se Moggill Road e depois, a partir dos anos 1870, River Road. No dia da coroação, 12 de maio de 1937, o governador, Sir Leslie Wilson, plantou uma árvore na North Quay, no começo da River Road, e daí em diante ela passou a se chamar Coronation Drive; o nome foi sugestão do arcebispo James Duhig.\n\nÉ uma das vias mais movimentadas de Brisbane, com seis faixas na maior parte do trajeto. Para quem visita, o melhor jeito de conhecê-la é a pé ou de bicicleta pela Bicentennial Bikeway, entre a pista e o rio, com o Regatta Hotel e paradas do CityCat pelo caminho."
+  },
+  "facts": [
+   {
+    "en": "Earlier names: Moggill Road, then River Road from the 1870s.",
+    "pt": "Nomes anteriores: Moggill Road e, a partir dos anos 1870, River Road."
+   },
+   {
+    "en": "Renamed Coronation Drive in 1937 for the coronation of King George VI, at the suggestion of Archbishop James Duhig.",
+    "pt": "Rebatizada Coronation Drive em 1937 pela coroação do rei George VI, por sugestão do arcebispo James Duhig."
+   },
+   {
+    "en": "A 1974 flood landslide closed it and forced a detour that lasted almost 30 years, until the 2004 rebuild.",
+    "pt": "Um deslizamento na enchente de 1974 a fechou e obrigou a um desvio que durou quase 30 anos, até a reconstrução de 2004."
+   },
+   {
+    "en": "Carried an average of 75,560 vehicles a day in the second half of 2014.",
+    "pt": "Teve média de 75.560 veículos por dia no segundo semestre de 2014."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "A public street, open at all times.",
+    "pt": "Rua pública, aberta a qualquer hora."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Grátis."
+   },
+   "access": {
+    "en": "Ferry stops at North Quay, Milton and Regatta line the river beside it; Milton and Toowong stations are a short walk inland. Walk or ride the riverside bikeway rather than the footpath along the traffic.",
+    "pt": "Paradas de barca em North Quay, Milton e Regatta acompanham o rio ao lado; as estações Milton e Toowong ficam a poucos minutos a pé. Caminhe ou pedale pela ciclovia da beira-rio, e não pela calçada colada ao trânsito."
+   },
+   "address": "Coronation Drive, Milton"
+  },
+  "sources": [
+   {
+    "t": "Coronation Drive — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Coronation_Drive"
+   },
+   {
+    "t": "Trees in Toowong in 2014 — Toowong & District Historical Society",
+    "u": "https://toowonghistory.org.au/trees-in-toowong-in-2014/"
+   }
+  ],
+  "checked": "2026-11-30"
+ },
+ {
+  "slug": "kingsford-smith-drive",
+  "section": "places",
+  "type": "street",
+  "name": {
+   "en": "Kingsford Smith Drive",
+   "pt": "Kingsford Smith Drive"
+  },
+  "suburb": "Hamilton",
+  "region": "brisbane",
+  "lat": -27.4394,
+  "lng": 153.0637,
+  "tags": [
+   "free",
+   "river",
+   "views",
+   "walking",
+   "cycling"
+  ],
+  "summary": {
+   "en": "The riverside road from Breakfast Creek along the Hamilton Reach, named after the aviator and now lined by the Lores Bonney Riverwalk.",
+   "pt": "A avenida à beira-rio que sai de Breakfast Creek e acompanha o Hamilton Reach, com nome de aviador e hoje acompanhada pelo calçadão Lores Bonney Riverwalk."
+  },
+  "desc": {
+   "en": "Kingsford Smith Drive follows the Hamilton Reach of the river from Breakfast Creek at Albion through Hamilton to Eagle Farm and Pinkenba. The first road along this bank was cut by convicts in 1829 and 1830 to reach the women's gaol at Eagle Farm. Later known as Hamilton Road and Eagle Farm Road, it was renamed in 1953 after the aviator Charles Kingsford Smith, and for years it was the way to Brisbane's old airport.\n\nA major upgrade, finished in October 2020, rebuilt the road and added the Lores Bonney Riverwalk, named after the pioneering aviator, along the water. The walk is the reason to come: river views, the Hamilton hillside above, Racecourse Road's cafés at Bretts Wharf, and the historic Breakfast Creek Hotel at the city end.",
+   "pt": "A Kingsford Smith Drive acompanha o trecho Hamilton Reach do rio, de Breakfast Creek, em Albion, passando por Hamilton, até Eagle Farm e Pinkenba. A primeira estrada por essa margem foi aberta por presos em 1829 e 1830 para chegar à prisão feminina de Eagle Farm. Depois chamada Hamilton Road e Eagle Farm Road, ganhou em 1953 o nome do aviador Charles Kingsford Smith e por anos foi o caminho para o antigo aeroporto de Brisbane.\n\nUma grande obra, concluída em outubro de 2020, refez a via e criou ao longo da água o Lores Bonney Riverwalk, com o nome da pioneira da aviação. A caminhada é o motivo da visita: vista do rio, o morro de Hamilton logo acima, os cafés da Racecourse Road em Bretts Wharf e o histórico Breakfast Creek Hotel na ponta da cidade."
+  },
+  "facts": [
+   {
+    "en": "The first road on this bank was built by convicts in 1829–1830, to the women's gaol at Eagle Farm.",
+    "pt": "A primeira estrada nesta margem foi construída por presos em 1829–1830, até a prisão feminina de Eagle Farm."
+   },
+   {
+    "en": "Named after aviator Charles Kingsford Smith in 1953.",
+    "pt": "Recebeu o nome do aviador Charles Kingsford Smith em 1953."
+   },
+   {
+    "en": "A major upgrade started in 2016 and was completed in October 2020.",
+    "pt": "Uma grande obra começou em 2016 e terminou em outubro de 2020."
+   },
+   {
+    "en": "The Lores Bonney Riverwalk runs beside it, with a council recreation hub and pontoon at 402 Kingsford Smith Drive.",
+    "pt": "O Lores Bonney Riverwalk corre ao lado, com um ponto de lazer e píer da prefeitura no nº 402."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "A public street, open at all times.",
+    "pt": "Rua pública, aberta a qualquer hora."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Grátis."
+   },
+   "access": {
+    "en": "CityCat to Bretts Wharf or Northshore Hamilton, then walk the Lores Bonney Riverwalk back towards Newstead; buses run along the drive.",
+    "pt": "CityCat até Bretts Wharf ou Northshore Hamilton e depois caminhada pelo Lores Bonney Riverwalk de volta em direção a Newstead; há ônibus ao longo da avenida."
+   },
+   "address": "Kingsford Smith Drive, Hamilton"
+  },
+  "sources": [
+   {
+    "t": "Kingsford Smith Drive, Brisbane — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Kingsford_Smith_Drive,_Brisbane"
+   },
+   {
+    "t": "Find Brisbane River hubs and facilities — Brisbane City Council",
+    "u": "https://www.brisbane.qld.gov.au/parks-and-recreation/sports-and-leisure/find-brisbane-river-hubs-and-facilities"
+   },
+   {
+    "t": "Lores Bonney Riverwalk — WeekendNotes",
+    "u": "https://www.weekendnotes.com/lores-bonney-riverwalk/198642/"
+   }
+  ],
+  "checked": "2026-11-30"
+ },
+ {
+  "slug": "gregory-terrace",
+  "section": "places",
+  "type": "street",
+  "name": {
+   "en": "Gregory Terrace",
+   "pt": "Gregory Terrace"
+  },
+  "suburb": "Spring Hill",
+  "region": "brisbane",
+  "lat": -27.4573,
+  "lng": 153.0242,
+  "tags": [
+   "free",
+   "heritage",
+   "architecture",
+   "walking"
+  ],
+  "summary": {
+   "en": "A ridge road from Wickham Terrace to the Old Museum, lined with heritage schools, Victoria Park and the 1959 Centenary Pool.",
+   "pt": "Uma estrada de cumeada da Wickham Terrace até o Old Museum, com escolas históricas, o Victoria Park e a Centenary Pool, de 1959."
+  },
+  "desc": {
+   "en": "Gregory Terrace starts where Wickham Terrace meets College Road in Spring Hill and runs north-east along the ridge through Fortitude Valley to Herston. It is a street of institutions: Brisbane Grammar School moved to its Gregory Terrace site in 1881, Brisbane Girls Grammar School sits beside it, and St Joseph's College, founded in 1875, is so tied to the road that it is simply called 'Terrace'.\n\nFurther on come the Victoria Flats, Victoria Park and the Centenary Pool Complex, a modernist pool by James Birrell from 1959. The road ends near the Old Museum Building of 1891, one of only two 19th-century exhibition buildings left in Australia. It makes a fine, slightly hilly walk of grand facades and park views.",
+   "pt": "A Gregory Terrace começa onde a Wickham Terrace encontra a College Road, em Spring Hill, e segue para nordeste pela crista do morro, passando por Fortitude Valley até Herston. É uma rua de instituições: a Brisbane Grammar School se mudou para o terreno da Gregory Terrace em 1881, a Brisbane Girls Grammar School fica ao lado, e o St Joseph's College, fundado em 1875, é tão ligado à rua que é chamado simplesmente de 'Terrace'.\n\nMais adiante vêm os Victoria Flats, o Victoria Park e a Centenary Pool, piscina modernista de James Birrell, de 1959. A rua termina perto do Old Museum Building, de 1891, um dos dois únicos pavilhões de exposição do século 19 que restam na Austrália. É uma bela caminhada, com algumas subidas, entre fachadas imponentes e vista para o parque."
+  },
+  "facts": [
+   {
+    "en": "Runs from Wickham Terrace and College Road in Spring Hill to Brookes Street in Herston.",
+    "pt": "Vai da Wickham Terrace e da College Road, em Spring Hill, até a Brookes Street, em Herston."
+   },
+   {
+    "en": "Brisbane Grammar School moved to its Gregory Terrace site in 1881; its buildings are on the Queensland Heritage Register.",
+    "pt": "A Brisbane Grammar School se mudou para a Gregory Terrace em 1881; seus prédios estão no Registro de Patrimônio de Queensland."
+   },
+   {
+    "en": "St Joseph's College, Gregory Terrace, was founded in 1875.",
+    "pt": "O St Joseph's College, Gregory Terrace, foi fundado em 1875."
+   },
+   {
+    "en": "The Centenary Pool Complex at 400 Gregory Terrace was designed by James Birrell and built in 1959.",
+    "pt": "A Centenary Pool, no nº 400, foi projetada por James Birrell e construída em 1959."
+   },
+   {
+    "en": "The Old Museum Building (1891) is one of two surviving 19th-century exhibition buildings in Australia.",
+    "pt": "O Old Museum Building (1891) é um dos dois pavilhões de exposição do século 19 que restam na Austrália."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "A public street, open at all times.",
+    "pt": "Rua pública, aberta a qualquer hora."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Grátis."
+   },
+   "access": {
+    "en": "Roma Street station and Roma Street Parkland are at the Spring Hill end; buses run along the terrace. Walk it from Wickham Terrace to Victoria Park, about 2 km.",
+    "pt": "A estação Roma Street e o Roma Street Parkland ficam na ponta de Spring Hill; há ônibus ao longo da rua. Caminhe da Wickham Terrace até o Victoria Park, cerca de 2 km."
+   },
+   "address": "Gregory Terrace, Spring Hill"
+  },
+  "sources": [
+   {
+    "t": "Gregory Terrace — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Gregory_Terrace"
+   },
+   {
+    "t": "Brisbane Grammar School Buildings — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Brisbane_Grammar_School_Buildings"
+   },
+   {
+    "t": "Centenary Pool Complex — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Centenary_Pool_Complex"
+   }
+  ],
+  "checked": "2026-11-30",
+  "photo": "Gregory Tce and Brookes St Bowen Hills Brisbane P1090486.jpg"
+ },
+ {
+  "slug": "oxford-street-bulimba",
+  "section": "places",
+  "type": "shopping-street",
+  "name": {
+   "en": "Oxford Street, Bulimba",
+   "pt": "Oxford Street, Bulimba"
+  },
+  "suburb": "Bulimba",
+  "region": "brisbane",
+  "lat": -27.4509,
+  "lng": 153.0563,
+  "tags": [
+   "free",
+   "shopping",
+   "food",
+   "heritage",
+   "river"
+  ],
+  "summary": {
+   "en": "Bulimba's village high street, running up from the ferry terminal with cafés, restaurants, boutiques, a cinema and council heritage plaques.",
+   "pt": "A rua principal com clima de vilarejo de Bulimba, subindo do terminal de barcas, com cafés, restaurantes, butiques, cinema e placas de patrimônio da prefeitura."
+  },
+  "desc": {
+   "en": "Oxford Street climbs from the Bulimba ferry terminal on the river through the heart of the suburb. It was once called Ferry Road, which tells you how Bulimba was reached before bridges and buses: the Bulimba ferry ran from 1864, and the current terminal dates from the 1920s.\n\nBy the 1970s Bulimba had a run-down image, but from the late 1980s it was rediscovered as a riverside suburb, and the council's heritage records credit the Oxford Street shops and cinema as the centre of that revival. Today the street is a relaxed strip of alfresco dining, boutiques and the 1918 Yellowley's corner newsagency building. The council's self-guided Bulimba Heritage Trail starts and ends on Oxford Street, with plaques along the way.",
+   "pt": "A Oxford Street sobe do terminal de barcas de Bulimba, à beira do rio, atravessando o coração do bairro. Já se chamou Ferry Road, o que mostra como se chegava a Bulimba antes de pontes e ônibus: a barca de Bulimba funcionava desde 1864, e o terminal atual é dos anos 1920.\n\nNos anos 1970 Bulimba tinha fama de decadente, mas a partir do fim dos anos 1980 foi redescoberta como bairro à beira-rio, e os registros de patrimônio da prefeitura apontam as lojas e o cinema da Oxford Street como centro dessa virada. Hoje a rua é uma faixa tranquila de mesas na calçada, butiques e a esquina de 1918 da antiga banca Yellowley's. A trilha histórica autoguiada da prefeitura, a Bulimba Heritage Trail, começa e termina na Oxford Street, com placas pelo caminho."
+  },
+  "facts": [
+   {
+    "en": "Formerly known as Ferry Road.",
+    "pt": "Antigamente se chamava Ferry Road."
+   },
+   {
+    "en": "The Bulimba ferry began in 1864; the terminal at the foot of the street dates from the 1920s.",
+    "pt": "A barca de Bulimba começou em 1864; o terminal no pé da rua é dos anos 1920."
+   },
+   {
+    "en": "Bulimba's revival from the late 1980s centred on the Oxford Street shopping and cinema precinct.",
+    "pt": "A revitalização de Bulimba, a partir do fim dos anos 1980, teve como centro as lojas e o cinema da Oxford Street."
+   },
+   {
+    "en": "Yellowley's Newsagency, a corner shop built in 1918, is a stop on the Bulimba Heritage Trail.",
+    "pt": "A Yellowley's Newsagency, loja de esquina de 1918, é uma parada da Bulimba Heritage Trail."
+   },
+   {
+    "en": "Bulimba Memorial Park (129 Oxford Street) was dedicated on 4 November 1919.",
+    "pt": "O Bulimba Memorial Park (nº 129) foi inaugurado em 4 de novembro de 1919."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "A public street; shops and restaurants keep their own hours, busiest at weekends.",
+    "pt": "Rua pública; lojas e restaurantes têm horários próprios, com mais movimento nos fins de semana."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Grátis."
+   },
+   "access": {
+    "en": "CityCat to Bulimba, or the cross-river ferry from Teneriffe, lands you at the foot of the street. Walk up and back, following the heritage plaques.",
+    "pt": "O CityCat até Bulimba, ou a barca que atravessa de Teneriffe, deixa você no pé da rua. Suba e desça seguindo as placas históricas."
+   },
+   "address": "Oxford Street, Bulimba"
+  },
+  "sources": [
+   {
+    "t": "Bulimba Heritage Trail — Brisbane City Council",
+    "u": "https://www.brisbane.qld.gov.au/events-arts-and-culture/art-and-culture/heritage-trails/bulimba-heritage-trail-"
+   },
+   {
+    "t": "Residence, 40 Oxford Street — Brisbane City Council Heritage Register",
+    "u": "https://heritage.brisbane.qld.gov.au/heritage-places/451"
+   },
+   {
+    "t": "Bulimba — Queensland Places",
+    "u": "https://www.queenslandplaces.com.au/bulimba"
+   }
+  ],
+  "checked": "2026-11-30",
+  "photo": "Passenger loading zone Bulimba Ferry Terminal Oxford Street Bulimba P1120553.jpg"
+ },
+ {
+  "slug": "stones-corner-logan-road",
+  "section": "places",
+  "type": "shopping-street",
+  "name": {
+   "en": "Logan Road, Stones Corner",
+   "pt": "Logan Road, Stones Corner"
+  },
+  "suburb": "Stones Corner",
+  "region": "brisbane",
+  "lat": -27.499,
+  "lng": 153.045,
+  "year": 1875,
+  "tags": [
+   "free",
+   "shopping",
+   "heritage",
+   "food"
+  ],
+  "summary": {
+   "en": "A historic high street on Logan Road, named after a 1870s ginger-beer seller, with heritage shopfronts, a wartime air-raid shelter, shops and cafés.",
+   "pt": "Uma rua comercial histórica na Logan Road, com nome de um vendedor de cerveja de gengibre dos anos 1870, fachadas antigas, um abrigo antiaéreo da guerra, lojas e cafés."
+  },
+  "desc": {
+   "en": "Stones Corner grew where Logan Road meets Old Cleveland Road, on low ground once called Burnett's Swamp. James Stone bought the corner in 1875 hoping to sell alcohol to travellers; refused a licence, he sold ginger beer instead, and the spot became Stone's Corner. The Junction Hotel followed in 1888 and trades today as the Stones Corner Hotel.\n\nThe Logan Road strip became a renowned shopping destination, and the council's 2.3 km heritage trail follows its 'rags-to-riches' retail story along the historic high street. Look for the public air-raid shelter of about 1942 near the library, now on the Queensland Heritage Register, and the heritage shopfronts along the trail. Next door, the old concrete drain of Norman Creek became the 5.2-hectare Hanlon Park, Bur'uda, in 2022.",
+   "pt": "Stones Corner cresceu onde a Logan Road encontra a Old Cleveland Road, num terreno baixo que já se chamou Burnett's Swamp. James Stone comprou a esquina em 1875 querendo vender bebida aos viajantes; sem licença, passou a vender cerveja de gengibre, e o lugar virou Stone's Corner. O Junction Hotel veio em 1888 e hoje funciona como Stones Corner Hotel.\n\nO trecho da Logan Road virou um destino de compras conhecido, e a trilha histórica de 2,3 km da prefeitura conta essa história de ascensão do comércio pela antiga rua principal. Procure o abrigo antiaéreo público de por volta de 1942, perto da biblioteca, hoje no Registro de Patrimônio de Queensland, e as fachadas históricas ao longo da trilha. Ao lado, o velho canal de concreto do Norman Creek virou em 2022 o Hanlon Park, Bur'uda, de 5,2 hectares."
+  },
+  "facts": [
+   {
+    "en": "James Stone bought the corner in 1875 and sold ginger beer after being refused a liquor licence; the suburb carries his name.",
+    "pt": "James Stone comprou a esquina em 1875 e vendeu cerveja de gengibre depois de ter a licença de bebida negada; o bairro leva o nome dele."
+   },
+   {
+    "en": "The Junction Hotel opened on the corner in 1888; it is now the Stones Corner Hotel.",
+    "pt": "O Junction Hotel abriu na esquina em 1888; hoje é o Stones Corner Hotel."
+   },
+   {
+    "en": "The Stones Corner Air Raid Shelter at 286 Logan Road (about 1942) entered the Queensland Heritage Register on 6 April 2005.",
+    "pt": "O abrigo antiaéreo de Stones Corner, no nº 286 da Logan Road (por volta de 1942), entrou no Registro de Patrimônio de Queensland em 6 de abril de 2005."
+   },
+   {
+    "en": "The council's Stones Corner Heritage Trail is 2.3 km long with 11 points of interest.",
+    "pt": "A trilha histórica de Stones Corner, da prefeitura, tem 2,3 km e 11 pontos de interesse."
+   },
+   {
+    "en": "Stones Corner was part of Greenslopes from 1975 and became a suburb again in November 2017.",
+    "pt": "Stones Corner fez parte de Greenslopes a partir de 1975 e voltou a ser bairro em novembro de 2017."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "A public street; shops and restaurants keep their own hours.",
+    "pt": "Rua pública; lojas e restaurantes têm horários próprios."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Grátis."
+   },
+   "access": {
+    "en": "Stones Corner busway station on the South East Busway is a short walk away. The flat heritage trail starts at Burnett Swamp Bridge on Logan Road and suits most walkers.",
+    "pt": "A estação Stones Corner do South East Busway fica a poucos passos. A trilha histórica, plana, começa na Burnett Swamp Bridge, na Logan Road, e serve para quase todo mundo."
+   },
+   "address": "Logan Road, Stones Corner"
+  },
+  "sources": [
+   {
+    "t": "Stones Corner Heritage Trail — Brisbane City Council",
+    "u": "https://www.brisbane.qld.gov.au/events-arts-and-culture/art-and-culture/heritage-trails/stones-corner-heritage-trail"
+   },
+   {
+    "t": "Stones Corner, Queensland — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Stones_Corner,_Queensland"
+   }
+  ],
+  "checked": "2026-11-30",
+  "photo": "Logan Road, Stones Corner, Queensland.jpeg"
+ },
+ {
+  "slug": "creek-street",
+  "section": "places",
+  "type": "street",
+  "name": {
+   "en": "Creek Street",
+   "pt": "Creek Street"
+  },
+  "suburb": "Brisbane City",
+  "region": "brisbane",
+  "lat": -27.4665,
+  "lng": 153.0281,
+  "tags": [
+   "free",
+   "heritage",
+   "architecture",
+   "walking"
+  ],
+  "summary": {
+   "en": "The CBD street that breaks the royal-name rule: it follows an infilled creek, and today forms a canyon of skyscrapers in the 'Golden Triangle' financial district.",
+   "pt": "A rua do centro que quebra a regra dos nomes reais: segue um córrego aterrado e hoje forma um cânion de arranha-céus no distrito financeiro do 'Golden Triangle'."
+  },
+  "desc": {
+   "en": "Most CBD streets carry royal names, but Creek Street is plainly descriptive: it was built over a creek that was later filled in. As historian Thom Blake put it to the ABC, Creek Street used to be a creek, just as Wharf Street was the street down to the wharf. It runs one way from the Eagle and Charlotte Street corner near the river, across Elizabeth, Queen, Adelaide and Ann Streets, to Turbot Street.\n\nToday it lies in the financial 'Golden Triangle', lined with towers of 100 m or more such as Central Plaza 1 and NAB House. Older landmarks hold their ground: St Andrew's Uniting Church at number 131, the heritage-listed National Australia Bank on the Queen Street corner and the Eagle Street fig trees at its river end.",
+   "pt": "A maioria das ruas do centro tem nome real, mas a Creek Street é simplesmente descritiva: foi construída sobre um córrego que depois foi aterrado. Como disse o historiador Thom Blake à ABC, a Creek Street era um córrego, assim como a Wharf Street era a rua que descia até o cais. Ela corre em mão única da esquina da Eagle com a Charlotte Street, perto do rio, cruzando a Elizabeth, a Queen, a Adelaide e a Ann Street, até a Turbot Street.\n\nHoje fica no 'Golden Triangle' financeiro, ladeada por torres de 100 m ou mais, como a Central Plaza 1 e a NAB House. Marcos mais antigos resistem: a St Andrew's Uniting Church, no número 131, o prédio tombado do National Australia Bank na esquina com a Queen Street e as figueiras da Eagle Street, na ponta do rio."
+  },
+  "facts": [
+   {
+    "en": "Named after the infilled creek it was built over, an exception to the royal names of the grid.",
+    "pt": "O nome vem do córrego aterrado sobre o qual foi construída, uma exceção aos nomes reais da grade."
+   },
+   {
+    "en": "One-way from the Charlotte and Eagle Street corner to Turbot Street.",
+    "pt": "Mão única da esquina da Charlotte com a Eagle Street até a Turbot Street."
+   },
+   {
+    "en": "Part of the 'Golden Triangle' financial district, with several towers of 100 m or more.",
+    "pt": "Faz parte do distrito financeiro 'Golden Triangle', com várias torres de 100 m ou mais."
+   },
+   {
+    "en": "Heritage listings include St Andrew's Uniting Church (131 Creek St) and the Eagle Street fig trees.",
+    "pt": "Entre os bens tombados estão a St Andrew's Uniting Church (nº 131) e as figueiras da Eagle Street."
+   },
+   {
+    "en": "A 2008 plan to make it two-way was shelved after traffic tests.",
+    "pt": "Um plano de 2008 para torná-la mão dupla foi engavetado depois de testes de trânsito."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "A public street, open at all times.",
+    "pt": "Rua pública, aberta a qualquer hora."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Grátis."
+   },
+   "access": {
+    "en": "Central station is at the Ann Street end; the Riverside and Eagle Street ferry stops are at the river end. A five-minute walk links the two.",
+    "pt": "A estação Central fica na ponta da Ann Street; as paradas de barca Riverside e Eagle Street ficam na ponta do rio. Uma caminhada de cinco minutos liga as duas."
+   },
+   "address": "Creek Street, Brisbane City"
+  },
+  "sources": [
+   {
+    "t": "Creek Street, Brisbane — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Creek_Street,_Brisbane"
+   },
+   {
+    "t": "Why are Brisbane CBD streets running north-east named after women and the opposite after men? — ABC News",
+    "u": "https://www.abc.net.au/news/2017-12-20/curious-brisbane-why-royal-cbd-street-names-run-parallel/9271056"
+   },
+   {
+    "t": "Brisbane central business district — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Brisbane_central_business_district"
+   }
+  ],
+  "checked": "2026-11-30"
+ },
+ {
+  "slug": "brunswick-street",
+  "section": "places",
+  "type": "street",
+  "name": {
+   "en": "Brunswick Street",
+   "pt": "Brunswick Street"
+  },
+  "suburb": "Fortitude Valley",
+  "region": "brisbane",
+  "lat": -27.4578,
+  "lng": 153.0342,
+  "tags": [
+   "free",
+   "heritage",
+   "night",
+   "food",
+   "walking"
+  ],
+  "summary": {
+   "en": "The Valley's nightlife spine, with a pedestrian mall at its heart, running on through New Farm past old pubs and heritage shopfronts to New Farm Park.",
+   "pt": "O eixo da noite do Valley, com um calçadão no meio, que segue por New Farm passando por pubs antigos e fachadas históricas até o New Farm Park."
+  },
+  "desc": {
+   "en": "Brunswick Street starts at Gregory Terrace on the hill above Fortitude Valley and runs south-east through the Valley and the length of New Farm to New Farm Park. In the Valley it is the main nightclub and bar street, and for about a hundred metres between Wickham and Ann Streets it becomes the Brunswick Street Mall, built in 1991 and rebuilt in 2014 ahead of the G20 summit.\n\nThe street is lined with heritage buildings: Foresters' Hall at number 211, the Valley Fiveways Building at 187, the Royal George Hotel and Ruddle's Building at 323–335 and the Empire Hotel at 339. Past the Valley it becomes New Farm's main road, with the former Corbett and Son store, La Scala and the New Farm Cinemas at 701 before the park and the river.",
+   "pt": "A Brunswick Street começa na Gregory Terrace, no alto do morro acima de Fortitude Valley, e desce para sudeste atravessando o Valley e toda New Farm até o New Farm Park. No Valley é a principal rua de bares e casas noturnas, e por uns cem metros, entre a Wickham e a Ann Street, vira a Brunswick Street Mall, construída em 1991 e refeita em 2014 para a cúpula do G20.\n\nA rua é cheia de prédios históricos: o Foresters' Hall no número 211, o Valley Fiveways Building no 187, o Royal George Hotel e o Ruddle's Building nos números 323–335 e o Empire Hotel no 339. Depois do Valley ela vira a rua principal de New Farm, com o antigo armazém Corbett and Son, o La Scala e o New Farm Cinemas, no número 701, antes do parque e do rio."
+  },
+  "facts": [
+   {
+    "en": "Runs from Gregory Terrace through Fortitude Valley and New Farm to New Farm Park.",
+    "pt": "Vai da Gregory Terrace, passando por Fortitude Valley e New Farm, até o New Farm Park."
+   },
+   {
+    "en": "The Brunswick Street Mall, between Wickham and Ann Streets, was built in 1991, renovated in 1995 and rebuilt in 2014 for about $4 million.",
+    "pt": "A Brunswick Street Mall, entre a Wickham e a Ann Street, foi construída em 1991, reformada em 1995 e refeita em 2014 por cerca de 4 milhões de dólares."
+   },
+   {
+    "en": "Heritage listings include the Empire Hotel (339), the Royal George Hotel and Ruddle's Building (323–335), La Scala (517) and New Farm Cinemas (701).",
+    "pt": "Entre os imóveis tombados estão o Empire Hotel (339), o Royal George Hotel e o Ruddle's Building (323–335), o La Scala (517) e o New Farm Cinemas (701)."
+   },
+   {
+    "en": "The Valley Fiveways Building at 187 Brunswick Street (1923–24) was also a baby clinic and nurse training centre.",
+    "pt": "O Valley Fiveways Building, no número 187 (1923–24), também foi clínica infantil e centro de formação de enfermeiras."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "A public street, open at all times; Valley bars run late, especially Thursday to Saturday.",
+    "pt": "Rua pública, aberta a qualquer hora; os bares do Valley vão até tarde, principalmente de quinta a sábado."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Grátis."
+   },
+   "access": {
+    "en": "Fortitude Valley station is beside the mall. To see both faces of the street, walk from the mall to New Farm Park (about 2 km) and take the CityCat back from the New Farm Park terminal.",
+    "pt": "A estação Fortitude Valley fica ao lado da Mall. Para ver as duas caras da rua, caminhe da Mall até o New Farm Park (cerca de 2 km) e volte de CityCat a partir do terminal New Farm Park."
+   },
+   "address": "Brunswick Street, Fortitude Valley and New Farm"
+  },
+  "sources": [
+   {
+    "t": "Brunswick Street, Brisbane — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Brunswick_Street,_Brisbane"
+   },
+   {
+    "t": "Brunswick Street Mall — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Brunswick_Street_Mall"
+   },
+   {
+    "t": "Fortitude Valley Heritage Trail — Brisbane City Council",
+    "u": "https://www.brisbane.qld.gov.au/events-arts-and-culture/art-and-culture/heritage-trails/fortitude-valley-heritage-trail"
+   }
+  ],
+  "checked": "2026-11-30"
+ },
+ {
+  "slug": "petrie-terrace-street",
+  "section": "places",
+  "type": "street",
+  "name": {
+   "en": "Petrie Terrace and its terrace houses",
+   "pt": "Petrie Terrace e suas casas em fileira"
+  },
+  "suburb": "Petrie Terrace",
+  "region": "brisbane",
+  "lat": -27.4643,
+  "lng": 153.0142,
+  "tags": [
+   "free",
+   "heritage",
+   "architecture",
+   "walking",
+   "first-nations"
+  ],
+  "summary": {
+   "en": "A ridge road above the CBD with some of Brisbane's rare 19th-century terrace houses, from the 1863 Princess Row to Stombuco's Illawarra Buildings.",
+   "pt": "Uma estrada de cumeada acima do centro com algumas das raras casas em fileira do século 19 em Brisbane, da Princess Row, de 1863, aos Illawarra Buildings de Stombuco."
+  },
+  "desc": {
+   "en": "Petrie Terrace follows a ridge west of the CBD and gave its name to the suburb around it; both honour the pioneering Petrie family. Long before that, the ridge was a meeting place where Aboriginal groups from across South East Queensland gathered. The area was still called Green Hills, home only to a cemetery, when lots began to sell in the early 1860s.\n\nUnlike Sydney or Melbourne, Brisbane built few terrace houses, and this road keeps a remarkable run of them. Princess Row at number 194, first called Costin's Cottages, dates from 1863. Further along come O'Keefe's Buildings (226, 1881), the Illawarra Buildings by Andrea Stombuco (244, 1886–87), long known as Petrie Mansions, and Florence House (256, 1874), the city's only surviving single 19th-century terrace house. Hardgrave Park at 155 is Brisbane's earliest gazetted park reserve.",
+   "pt": "A Petrie Terrace segue uma crista a oeste do centro e deu nome ao bairro em volta; as duas homenageiam a família pioneira Petrie. Muito antes disso, a crista era um ponto de encontro onde grupos aborígenes de todo o sudeste de Queensland se reuniam. A área ainda se chamava Green Hills, com apenas um cemitério, quando os lotes começaram a ser vendidos no começo dos anos 1860.\n\nAo contrário de Sydney ou Melbourne, Brisbane construiu poucas casas em fileira, e esta rua guarda uma sequência notável delas. A Princess Row, no número 194, chamada primeiro de Costin's Cottages, é de 1863. Mais adiante vêm os O'Keefe's Buildings (226, de 1881), os Illawarra Buildings de Andrea Stombuco (244, de 1886–87), por muito tempo conhecidos como Petrie Mansions, e a Florence House (256, de 1874), a única casa em fileira isolada do século 19 que resta na cidade. O Hardgrave Park, no número 155, é a primeira reserva de parque oficializada de Brisbane."
+  },
+  "facts": [
+   {
+    "en": "Named after the Petrie family, headed by Andrew Petrie; the suburb took its name from the road.",
+    "pt": "Nome em homenagem à família Petrie, chefiada por Andrew Petrie; o bairro herdou o nome da rua."
+   },
+   {
+    "en": "Princess Row (194 Petrie Terrace), built in 1863, is among the earliest surviving terrace houses in Brisbane.",
+    "pt": "A Princess Row (nº 194), de 1863, está entre as casas em fileira mais antigas que restam em Brisbane."
+   },
+   {
+    "en": "The Illawarra Buildings (244), designed by Andrea Stombuco, were built in 1886–87 and were bought in 1980 and converted into the Petrie Mansions restaurant.",
+    "pt": "Os Illawarra Buildings (244), projetados por Andrea Stombuco, são de 1886–87; foram comprados em 1980 e transformados no restaurante Petrie Mansions."
+   },
+   {
+    "en": "Hardgrave Park (155) is Brisbane's earliest gazetted park reserve.",
+    "pt": "O Hardgrave Park (155) é a primeira reserva de parque oficializada de Brisbane."
+   },
+   {
+    "en": "The council's Petrie Terrace Heritage Trail covers 18 points of interest over 2.7 km.",
+    "pt": "A trilha histórica de Petrie Terrace, da prefeitura, tem 18 pontos de interesse em 2,7 km."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "A public street; the terrace houses are private and seen from the footpath.",
+    "pt": "Rua pública; as casas são particulares e vistas da calçada."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Grátis."
+   },
+   "access": {
+    "en": "Uphill from Roma Street station, or a short walk from Caxton Street and Suncorp Stadium; buses run along the terrace. Parts of the heritage trail are steep.",
+    "pt": "Subindo a partir da estação Roma Street, ou a poucos passos da Caxton Street e do Suncorp Stadium; há ônibus ao longo da rua. Alguns trechos da trilha histórica são íngremes."
+   },
+   "address": "Petrie Terrace, Petrie Terrace"
+  },
+  "sources": [
+   {
+    "t": "Petrie Terrace Heritage Trail — Brisbane City Council",
+    "u": "https://www.brisbane.qld.gov.au/events-arts-and-culture/art-and-culture/heritage-trails/petrie-terrace-heritage-trail"
+   },
+   {
+    "t": "Princess Row — Brisbane City Council Heritage Register",
+    "u": "https://heritage.brisbane.qld.gov.au/heritage-places/388"
+   },
+   {
+    "t": "Terrace Houses 'Illawarra Buildings' — Brisbane City Council Heritage Register",
+    "u": "https://heritage.brisbane.qld.gov.au/heritage-places/390"
+   },
+   {
+    "t": "Terrace House 'Florence House' — Brisbane City Council Heritage Register",
+    "u": "https://heritage.brisbane.qld.gov.au/heritage-places/391"
+   },
+   {
+    "t": "Petrie Terrace, Queensland — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Petrie_Terrace,_Queensland"
+   }
+  ],
+  "checked": "2026-11-30",
+  "photo": "Clouds, Petrie Tce Brisbane DSCF3680.jpg"
+ }
+]

@@ -1,0 +1,567 @@
+{
+ "group": "rock",
+ "checked": "2026-11-30",
+ "people": [
+  {
+   "name": "Robin Gibb",
+   "slug": "robin-gibb",
+   "cat": "music",
+   "born": 1949,
+   "died": 2012,
+   "role": {
+    "en": "Singer, songwriter and Bee Gees co-founder",
+    "pt": "Cantor, compositor e cofundador dos Bee Gees"
+   },
+   "desc": {
+    "en": "Co-founded the Bee Gees with his brothers Barry and Maurice, singing and writing songs for a group credited with more than 200 million records sold. The trio entered both the Rock and Roll Hall of Fame and the ARIA Hall of Fame in 1997.",
+    "pt": "Fundou os Bee Gees com os irmãos Barry e Maurice, cantando e compondo para um grupo com mais de 200 milhões de discos vendidos. O trio entrou no Rock and Roll Hall of Fame e no ARIA Hall of Fame em 1997."
+   },
+   "tie": {
+    "en": "Grew up in Redcliffe, on Moreton Bay, after the family emigrated from England in 1958",
+    "pt": "Cresceu em Redcliffe, na baía de Moreton, depois que a família emigrou da Inglaterra em 1958"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Robin_Gibb"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Robin Gibb — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Robin_Gibb"
+    },
+    {
+     "t": "Bee Gees Way — City of Moreton Bay",
+     "u": "https://www.moretonbay.qld.gov.au/Services/Arts-Culture-Heritage/Creative-Festivals-And-Experiences/Bee-Gees-Way"
+    },
+    {
+     "t": "Bee Gees — Rock & Roll Hall of Fame",
+     "u": "https://rockhall.com/inductees/bee-gees/"
+    },
+    {
+     "t": "ARIA Hall of Fame — ARIA",
+     "u": "https://www.aria.com.au/hall-of-fame/"
+    }
+   ]
+  },
+  {
+   "name": "Maurice Gibb",
+   "slug": "maurice-gibb",
+   "cat": "music",
+   "born": 1949,
+   "died": 2003,
+   "role": {
+    "en": "Musician, songwriter and Bee Gees co-founder",
+    "pt": "Músico, compositor e cofundador dos Bee Gees"
+   },
+   "desc": {
+    "en": "Sang, played and wrote songs in the Bee Gees alongside his brothers Barry and Robin, from their first shows as boys to worldwide success. The group was inducted into the Rock and Roll Hall of Fame and the ARIA Hall of Fame in 1997.",
+    "pt": "Cantou, tocou e compôs nos Bee Gees ao lado dos irmãos Barry e Robin, dos primeiros shows ainda meninos ao sucesso mundial. O grupo entrou no Rock and Roll Hall of Fame e no ARIA Hall of Fame em 1997."
+   },
+   "tie": {
+    "en": "Grew up in Redcliffe, on Moreton Bay, from 1958 until the family moved to Sydney in the early 1960s",
+    "pt": "Cresceu em Redcliffe, na baía de Moreton, de 1958 até a família se mudar para Sydney no começo dos anos 1960"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Maurice_Gibb"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Maurice Gibb — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Maurice_Gibb"
+    },
+    {
+     "t": "Bee Gees Way — City of Moreton Bay",
+     "u": "https://www.moretonbay.qld.gov.au/Services/Arts-Culture-Heritage/Creative-Festivals-And-Experiences/Bee-Gees-Way"
+    },
+    {
+     "t": "Bee Gees — Rock & Roll Hall of Fame",
+     "u": "https://rockhall.com/inductees/bee-gees/"
+    },
+    {
+     "t": "ARIA Hall of Fame — ARIA",
+     "u": "https://www.aria.com.au/hall-of-fame/"
+    }
+   ]
+  },
+  {
+   "name": "Billy Thorpe",
+   "slug": "billy-thorpe",
+   "cat": "music",
+   "born": 1946,
+   "died": 2007,
+   "role": {
+    "en": "Rock singer and guitarist, leader of the Aztecs",
+    "pt": "Cantor e guitarrista de rock, líder dos Aztecs"
+   },
+   "desc": {
+    "en": "Led Billy Thorpe & the Aztecs, whose cover of \"Poison Ivy\" reached number one in Australia in the 1960s, and in the 1970s had his signature hit with \"Most People I Know (Think That I'm Crazy)\". He entered the ARIA Hall of Fame in 1991.",
+    "pt": "Liderou o Billy Thorpe & the Aztecs, cuja versão de \"Poison Ivy\" chegou ao primeiro lugar na Austrália nos anos 1960, e nos anos 1970 emplacou o sucesso que virou sua marca, \"Most People I Know (Think That I'm Crazy)\". Entrou no ARIA Hall of Fame em 1991."
+   },
+   "tie": {
+    "en": "Grew up in Brisbane from 1955 and appeared on local TV as a boy under the name Little Rock Allen",
+    "pt": "Cresceu em Brisbane a partir de 1955 e, ainda menino, se apresentava na TV local com o nome Little Rock Allen"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Billy_Thorpe"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Billy Thorpe — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Billy_Thorpe"
+    },
+    {
+     "t": "Obituary: Billy Thorpe — The New Zealand Herald",
+     "u": "https://www.nzherald.co.nz/world/iobituaryi-billy-thorpe/G7E6QEHNN4OUYTN26ING7DLUCU/"
+    },
+    {
+     "t": "ARIA Hall of Fame — ARIA",
+     "u": "https://www.aria.com.au/hall-of-fame/"
+    }
+   ]
+  },
+  {
+   "name": "Lobby Loyde",
+   "slug": "lobby-loyde",
+   "cat": "music",
+   "born": 1941,
+   "died": 2007,
+   "role": {
+    "en": "Rock guitarist and songwriter",
+    "pt": "Guitarrista e compositor de rock"
+   },
+   "desc": {
+    "en": "Played lead guitar in the Purple Hearts, the Wild Cherries and Billy Thorpe & the Aztecs before leading his own hard-rock band, Coloured Balls, in the early 1970s. He was inducted into the ARIA Hall of Fame in 2006.",
+    "pt": "Foi guitarrista solo dos Purple Hearts, dos Wild Cherries e do Billy Thorpe & the Aztecs antes de liderar a própria banda de hard rock, Coloured Balls, no começo dos anos 1970. Entrou no ARIA Hall of Fame em 2006."
+   },
+   "tie": {
+    "en": "Born in Longreach, he grew up in Brisbane and co-founded the Purple Hearts there in 1964",
+    "pt": "Nascido em Longreach, cresceu em Brisbane e cofundou ali os Purple Hearts em 1964"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Lobby_Loyde"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Lobby Loyde — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Lobby_Loyde"
+    },
+    {
+     "t": "Lobby Loyde — Australian Music Database",
+     "u": "https://australianmusicdatabase.com/people/95"
+    },
+    {
+     "t": "Mick Hadley of Purple Hearts loses cancer battle — Noise11",
+     "u": "https://www.noise11.com/news/mick-hadley-of-purple-hearts-loses-cancer-battle-20121027"
+    },
+    {
+     "t": "ARIA Hall of Fame — ARIA",
+     "u": "https://www.aria.com.au/hall-of-fame/"
+    }
+   ]
+  },
+  {
+   "name": "Glenn Wheatley",
+   "slug": "glenn-wheatley",
+   "cat": "music",
+   "born": 1948,
+   "died": 2022,
+   "role": {
+    "en": "Bassist and music manager",
+    "pt": "Baixista e empresário musical"
+   },
+   "desc": {
+    "en": "Played bass in the Masters Apprentices from 1968 to 1972, then moved into management, guiding Little River Band and John Farnham and financing Farnham's 1986 album Whispering Jack. He later invested in FM radio.",
+    "pt": "Tocou baixo nos Masters Apprentices de 1968 a 1972 e depois virou empresário, cuidando da carreira do Little River Band e de John Farnham e bancando o álbum Whispering Jack, de Farnham, em 1986. Mais tarde investiu em rádio FM."
+   },
+   "tie": {
+    "en": "Grew up in Brisbane, in Stafford, and started out in local bands such as Bay City Union",
+    "pt": "Cresceu em Brisbane, no bairro de Stafford, e começou em bandas locais como a Bay City Union"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Glenn_Wheatley"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Glenn Wheatley — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Glenn_Wheatley"
+    },
+    {
+     "t": "Glenn Wheatley, Australian music industry great, dead at 74 — Rolling Stone Australia",
+     "u": "https://au.rollingstone.com/music/music-news/glenn-wheatley-dead-74-36752/"
+    }
+   ]
+  },
+  {
+   "name": "Tex Perkins",
+   "slug": "tex-perkins",
+   "cat": "music",
+   "role": {
+    "en": "Rock singer and songwriter",
+    "pt": "Cantor e compositor de rock"
+   },
+   "desc": {
+    "en": "Fronted Beasts of Bourbon and The Cruel Sea, formed the trio Tex, Don and Charlie, and played Johnny Cash in the touring stage show The Man in Black. He published an autobiography, Tex, in 2017.",
+    "pt": "Foi vocalista dos Beasts of Bourbon e do The Cruel Sea, formou o trio Tex, Don and Charlie e interpretou Johnny Cash no espetáculo itinerante The Man in Black. Publicou a autobiografia Tex em 2017."
+   },
+   "tie": {
+    "en": "Grew up in Brisbane and started out in its punk scene before moving to Sydney in 1982",
+    "pt": "Cresceu em Brisbane e começou na cena punk da cidade antes de se mudar para Sydney em 1982"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Tex_Perkins"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Tex Perkins — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Tex_Perkins"
+    },
+    {
+     "t": "Australian rock royalty Tex Perkins pens his autobiography, Tex — Scenestr",
+     "u": "https://scenestr.com.au/music/australian-rock-royalty-tex-perkins-pens-his-autobiography-tex"
+    },
+    {
+     "t": "Tex Perkins comes to town — Out In Perth",
+     "u": "https://www.outinperth.com/tex-perkins"
+    }
+   ]
+  },
+  {
+   "name": "Daniel Jones",
+   "slug": "daniel-jones",
+   "cat": "music",
+   "role": {
+    "en": "Songwriter, producer, Savage Garden co-founder",
+    "pt": "Compositor, produtor e cofundador do Savage Garden"
+   },
+   "desc": {
+    "en": "Formed Savage Garden with Darren Hayes, co-writing the songs and playing guitar and keyboards; their 1997 debut won ten ARIA Awards in a single night. After the duo split in 2001 he built a studio and launched the label Meridien Musik.",
+    "pt": "Formou o Savage Garden com Darren Hayes, compondo as músicas com ele e tocando guitarra e teclados; o álbum de estreia, de 1997, levou dez prêmios ARIA numa só noite. Depois do fim da dupla, em 2001, montou um estúdio e criou o selo Meridien Musik."
+   },
+   "tie": {
+    "en": "Raised in Brisbane after his family emigrated from England when he was about one",
+    "pt": "Criado em Brisbane depois que a família emigrou da Inglaterra quando ele tinha cerca de um ano"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Daniel_Jones_(musician)"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Daniel Jones (musician) — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Daniel_Jones_(musician)"
+    },
+    {
+     "t": "Savage Garden — Encyclopedia.com",
+     "u": "https://www.encyclopedia.com/education/news-wires-white-papers-and-books/savage-garden"
+    },
+    {
+     "t": "ARIA Music Awards of 1997 — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/ARIA_Music_Awards_of_1997"
+    }
+   ]
+  },
+  {
+   "name": "Darren Middleton",
+   "slug": "darren-middleton",
+   "cat": "music",
+   "role": {
+    "en": "Powderfinger guitarist and solo artist",
+    "pt": "Guitarrista do Powderfinger e artista solo"
+   },
+   "desc": {
+    "en": "Lead guitarist and songwriter in Powderfinger from 1989 until the band split in 2010, sharing the 2004 APRA Songwriter of the Year award. He also led the side project Drag and has released solo albums since Translations (2013).",
+    "pt": "Guitarrista solo e compositor do Powderfinger de 1989 até o fim da banda, em 2010, dividiu o prêmio APRA de Compositor do Ano de 2004. Também liderou o projeto paralelo Drag e lança discos solo desde Translations (2013)."
+   },
+   "tie": {
+    "en": "Grew up in Brisbane, went to Brisbane Boys' College and first played the city's clubs",
+    "pt": "Cresceu em Brisbane, estudou no Brisbane Boys' College e começou tocando nos clubes da cidade"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Darren_Middleton"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Darren Middleton — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Darren_Middleton"
+    },
+    {
+     "t": "Darren Middleton, Brisbane Boys' College, 1983–1988 — GPS 100 History Makers",
+     "u": "https://gps100.org.au/historymakers/darren-middleton-bbc-musician-powderfinger/"
+    }
+   ]
+  },
+  {
+   "name": "Ian Haug",
+   "slug": "ian-haug",
+   "cat": "music",
+   "role": {
+    "en": "Guitarist, Powderfinger co-founder",
+    "pt": "Guitarrista e cofundador do Powderfinger"
+   },
+   "desc": {
+    "en": "Co-founded Powderfinger in 1989 and played lead guitar in the band until it split in 2010. In 2013 he joined The Church in place of Marty Willson-Piper and has recorded with them since.",
+    "pt": "Cofundou o Powderfinger em 1989 e foi guitarrista solo da banda até o fim, em 2010. Em 2013 entrou no The Church no lugar de Marty Willson-Piper e grava com eles desde então."
+   },
+   "tie": {
+    "en": "Based in Brisbane, where he started Powderfinger in 1989",
+    "pt": "Radicado em Brisbane, onde criou o Powderfinger em 1989"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Ian_Haug"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Ian Haug — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Ian_Haug"
+    },
+    {
+     "t": "Powderfinger's Ian Haug joins The Church — Noise11",
+     "u": "https://www.noise11.com/news/powderfingers-ian-haug-joins-the-church-20131126"
+    }
+   ]
+  },
+  {
+   "name": "John Collins",
+   "slug": "john-collins",
+   "cat": "music",
+   "role": {
+    "en": "Powderfinger bassist and live music operator",
+    "pt": "Baixista do Powderfinger e empresário da música ao vivo"
+   },
+   "desc": {
+    "en": "Founding bassist of Powderfinger, he went on to co-own the Fortitude Valley venues The Triffid and Fortitude Music Hall. In 2024 he was appointed Queensland's first Night-Life Economy Commissioner.",
+    "pt": "Baixista fundador do Powderfinger, depois virou sócio das casas de show The Triffid e Fortitude Music Hall, em Fortitude Valley. Em 2024 foi nomeado o primeiro Comissário da Economia da Vida Noturna de Queensland."
+   },
+   "tie": {
+    "en": "Based in Brisbane, where he co-founded Powderfinger and runs live music venues",
+    "pt": "Radicado em Brisbane, onde cofundou o Powderfinger e administra casas de música ao vivo"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/John_Collins_(Australian_musician)"
+    }
+   ],
+   "sources": [
+    {
+     "t": "John Collins (Australian musician) — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/John_Collins_(Australian_musician)"
+    },
+    {
+     "t": "Powderfinger's John Collins appointed Queensland's first Night-Life Economy Commissioner — Queensland Government Ministerial Media Statements",
+     "u": "https://statements.qld.gov.au/statements/101429"
+    }
+   ]
+  },
+  {
+   "name": "Jon Coghill",
+   "slug": "jon-coghill",
+   "cat": "music",
+   "role": {
+    "en": "Powderfinger drummer and broadcaster",
+    "pt": "Baterista do Powderfinger e radialista"
+   },
+   "desc": {
+    "en": "Drummed for Powderfinger from the early 1990s until the band split in 2010. He then studied journalism and worked as an ABC radio presenter and reporter on the Sunshine Coast.",
+    "pt": "Foi baterista do Powderfinger do começo dos anos 1990 até o fim da banda, em 2010. Depois estudou jornalismo e trabalhou como apresentador e repórter de rádio da ABC na Sunshine Coast."
+   },
+   "tie": {
+    "en": "Moved from Nambour to Brisbane to study at university, and joined Powderfinger there",
+    "pt": "Saiu de Nambour para estudar na universidade em Brisbane e entrou no Powderfinger ali"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Jon_Coghill"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Jon Coghill — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Jon_Coghill"
+    },
+    {
+     "t": "Drummer's memories of Nambour: from Petrie Creek to Powderfinger — Sunshine Valley Gazette",
+     "u": "https://www.sunshinevalleygazette.com.au/blog/jon-coghill-powderfinger-nambour"
+    },
+    {
+     "t": "Powderfinger drummer turns screenwriter — Sunshine Coast News",
+     "u": "https://lifestyle.sunshinecoastnews.com.au/newsdesk/stories/powderfinger-drummer-turns-screenwriter"
+    }
+   ]
+  },
+  {
+   "name": "Quan Yeomans",
+   "slug": "quan-yeomans",
+   "cat": "music",
+   "role": {
+    "en": "Singer, guitarist and Regurgitator co-founder",
+    "pt": "Cantor, guitarrista e cofundador do Regurgitator"
+   },
+   "desc": {
+    "en": "Co-founded Regurgitator in Brisbane in 1993 and is its main songwriter. The band's second album, Unit, won ARIA Album of the Year in 1998.",
+    "pt": "Cofundou o Regurgitator em Brisbane em 1993 e é o principal compositor da banda. O segundo álbum do grupo, Unit, ganhou o prêmio ARIA de Álbum do Ano em 1998."
+   },
+   "tie": {
+    "en": "Grew up in Brisbane from 1984 and went to high school at Kelvin Grove",
+    "pt": "Cresceu em Brisbane a partir de 1984 e fez o ensino médio em Kelvin Grove"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Quan_Yeomans"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Quan Yeomans — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Quan_Yeomans"
+    },
+    {
+     "t": "Good stories — Peril Magazine",
+     "u": "https://peril.com.au/back-editions/good-stories/"
+    },
+    {
+     "t": "ARIA Awards 1998 winners — ARIA",
+     "u": "https://aria.com.au/awards/past-winners/1998"
+    }
+   ]
+  },
+  {
+   "name": "Ben Ely",
+   "slug": "ben-ely",
+   "cat": "music",
+   "role": {
+    "en": "Bassist, Regurgitator co-founder",
+    "pt": "Baixista e cofundador do Regurgitator"
+   },
+   "desc": {
+    "en": "Co-founded Regurgitator with Quan Yeomans in 1993, playing bass and singing, and fronts the Brisbane punk and metal band Pangaea. He has also released solo albums, among them Strange Tales of Drugs & Lost Love (2017).",
+    "pt": "Cofundou o Regurgitator com Quan Yeomans em 1993, no baixo e nos vocais, e lidera a banda brisbanense de punk e metal Pangaea. Também lançou discos solo, entre eles Strange Tales of Drugs & Lost Love (2017)."
+   },
+   "tie": {
+    "en": "Born in Brisbane and grew up in Cleveland, in the Redlands",
+    "pt": "Nasceu em Brisbane e cresceu em Cleveland, na região de Redlands"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Ben_Ely"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Ben Ely — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Ben_Ely"
+    },
+    {
+     "t": "Regurgitator's Ben Ely remembers his past in Queensland on his new solo record — Beat Magazine",
+     "u": "https://beat.com.au/regurgitators-ben-ely-remembers-his-past-in-queensland-on-his-new-solo-record"
+    },
+    {
+     "t": "ARIA Awards 1998 winners — ARIA",
+     "u": "https://aria.com.au/awards/past-winners/1998"
+    }
+   ]
+  },
+  {
+   "name": "Robert Vickers",
+   "slug": "robert-vickers",
+   "cat": "music",
+   "role": {
+    "en": "Go-Betweens bassist in the 1980s",
+    "pt": "Baixista dos Go-Betweens nos anos 1980"
+   },
+   "desc": {
+    "en": "Started out in the Brisbane band The Numbers, later The Riptides, then played bass on three Go-Betweens albums in the 1980s. He later worked in New York as a musician and music publicist.",
+    "pt": "Começou na banda brisbanense The Numbers, depois chamada The Riptides, e tocou baixo em três álbuns dos Go-Betweens nos anos 1980. Mais tarde trabalhou em Nova York como músico e assessor de imprensa musical."
+   },
+   "tie": {
+    "en": "Grew up in Oxley, where a playground, Robert Vickers Place, was named after him in 2019",
+    "pt": "Cresceu em Oxley, onde um parquinho, o Robert Vickers Place, recebeu seu nome em 2019"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Robert_Vickers"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Robert Vickers — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Robert_Vickers"
+    },
+    {
+     "t": "Oxley parks — Brisbane City Council",
+     "u": "https://www.brisbane.qld.gov.au/things-to-see-and-do/council-venues-and-precincts/parks/parks-by-suburb/oxley-parks"
+    },
+    {
+     "t": "50 Greatest Australian Artists of All Time: The Go-Betweens — Rolling Stone Australia",
+     "u": "https://au.rollingstone.com/music/music-features/50-greatest-australian-artists-of-all-time-the-go-betweens-22943"
+    }
+   ]
+  },
+  {
+   "name": "John Willsteed",
+   "slug": "john-willsteed",
+   "cat": "music",
+   "role": {
+    "en": "Musician, sound designer and lecturer",
+    "pt": "Músico, designer de som e professor"
+   },
+   "desc": {
+    "en": "Played in the Brisbane band Xero before joining The Go-Betweens on bass in the late 1980s, including the album 16 Lovers Lane. He later won awards for film and television sound and taught music at QUT.",
+    "pt": "Tocou na banda brisbanense Xero antes de entrar nos Go-Betweens como baixista no fim dos anos 1980, inclusive no álbum 16 Lovers Lane. Depois ganhou prêmios de som para cinema e TV e deu aulas de música na QUT."
+   },
+   "tie": {
+    "en": "Born in Brisbane, where he lives and plays with the band Halfway",
+    "pt": "Nasceu em Brisbane, onde mora e toca com a banda Halfway"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/John_Willsteed"
+    }
+   ],
+   "sources": [
+    {
+     "t": "John Willsteed — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/John_Willsteed"
+    },
+    {
+     "t": "John Willsteed — The Conversation",
+     "u": "https://theconversation.com/profiles/john-willsteed-107411"
+    },
+    {
+     "t": "50 Greatest Australian Artists of All Time: The Go-Betweens — Rolling Stone Australia",
+     "u": "https://au.rollingstone.com/music/music-features/50-greatest-australian-artists-of-all-time-the-go-betweens-22943"
+    }
+   ]
+  }
+ ]
+}

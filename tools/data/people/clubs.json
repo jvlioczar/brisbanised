@@ -1,0 +1,411 @@
+{
+ "group": "clubs",
+ "checked": "2026-11-30",
+ "people": [
+  {
+   "name": "Paul Morgan",
+   "slug": "paul-morgan-broncos",
+   "cat": "sport",
+   "died": 2001,
+   "role": {
+    "en": "Co-founder of the Brisbane Broncos (1988)",
+    "pt": "Cofundador do Brisbane Broncos (1988)"
+   },
+   "desc": {
+    "en": "A Brisbane stockbroker, he was one of the four men whose bid gave the city its first club in the national rugby league competition, which kicked off in 1988. The Broncos' player of the year award, the Paul Morgan Medal, bears his name.",
+    "pt": "Corretor de valores de Brisbane, foi um dos quatro homens cuja proposta deu à cidade seu primeiro clube na liga nacional de rugby league, estreante em 1988. O prêmio de melhor jogador do Broncos, a Paul Morgan Medal, leva o seu nome."
+   },
+   "tie": {
+    "en": "Educated at Brisbane State High School; co-founded the Broncos in Brisbane",
+    "pt": "Estudou na Brisbane State High School; cofundou o Broncos em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Paul_Morgan_(rugby_league,_died_2001)"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Paul Morgan (rugby league, died 2001) — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Paul_Morgan_(rugby_league,_died_2001)"
+    },
+    {
+     "t": "Business world remembers 'Porky Morgan' — ABC News (archived)",
+     "u": "https://web.archive.org/web/20020121141721/http://www.abc.net.au/news/business/2001/01/item20010127114411_1.htm"
+    },
+    {
+     "t": "Wayne Bennett pays tribute to Broncos founder Gary Balkin — NRL.com",
+     "u": "https://www.nrl.com/news/2018/06/15/wayne-bennett-pays-tribute-to-broncos-founder-gary-balkin/"
+    },
+    {
+     "t": "The Brisbane Broncos RLFC first five years — Brisbane Broncos Old Boys",
+     "u": "https://www.bbob.com.au/about/first-five-years/"
+    }
+   ]
+  },
+  {
+   "name": "Barry Maranta",
+   "slug": "barry-maranta",
+   "cat": "sport",
+   "role": {
+    "en": "Co-founder of the Brisbane Broncos (1988)",
+    "pt": "Cofundador do Brisbane Broncos (1988)"
+   },
+   "desc": {
+    "en": "A former first-grade rugby league and cricket player turned sports manager, he was one of the four founding owners of the Broncos, who joined the national competition in 1988. He was later involved with the London Broncos.",
+    "pt": "Ex-jogador de rugby league e de críquete da primeira divisão que virou empresário esportivo, foi um dos quatro donos fundadores do Broncos, que entrou na competição nacional em 1988. Mais tarde se envolveu com o London Broncos."
+   },
+   "tie": {
+    "en": "Old boy of Marist College Rosalie in Brisbane; co-founded the Broncos in Brisbane",
+    "pt": "Ex-aluno do Marist College Rosalie, em Brisbane; cofundou o Broncos na cidade"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Barry_Maranta"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Barry Maranta — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Barry_Maranta"
+    },
+    {
+     "t": "Hall of Fame — Rosalie Old Boys",
+     "u": "https://rosalieoldboys.com.au/hall-of-fame/"
+    },
+    {
+     "t": "Wayne Bennett pays tribute to Broncos founder Gary Balkin — NRL.com",
+     "u": "https://www.nrl.com/news/2018/06/15/wayne-bennett-pays-tribute-to-broncos-founder-gary-balkin/"
+    },
+    {
+     "t": "The Brisbane Broncos RLFC first five years — Brisbane Broncos Old Boys",
+     "u": "https://www.bbob.com.au/about/first-five-years/"
+    }
+   ]
+  },
+  {
+   "name": "Gary Balkin",
+   "slug": "gary-balkin",
+   "cat": "sport",
+   "died": 2018,
+   "role": {
+    "en": "Co-founder of the Brisbane Broncos (1988)",
+    "pt": "Cofundador do Brisbane Broncos (1988)"
+   },
+   "desc": {
+    "en": "A hotelier and former Souths player, he was one of the four founding owners and directors of the Broncos. He also launched the Kookaburra Queen paddlewheelers on the Brisbane River.",
+    "pt": "Hoteleiro e ex-jogador do Souths, foi um dos quatro donos e diretores fundadores do Broncos. Também lançou os barcos a roda Kookaburra Queen no rio Brisbane."
+   },
+   "tie": {
+    "en": "Played for Souths in Brisbane; co-founded the Broncos in Brisbane",
+    "pt": "Jogou pelo Souths, em Brisbane; cofundou o Broncos na cidade"
+   },
+   "links": [
+    {
+     "t": "Broncos Old Boys",
+     "u": "https://www.bbob.com.au/about/first-five-years/"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Wayne Bennett pays tribute to Broncos founder Gary Balkin — NRL.com",
+     "u": "https://www.nrl.com/news/2018/06/15/wayne-bennett-pays-tribute-to-broncos-founder-gary-balkin/"
+    },
+    {
+     "t": "The Brisbane Broncos RLFC first five years — Brisbane Broncos Old Boys",
+     "u": "https://www.bbob.com.au/about/first-five-years/"
+    },
+    {
+     "t": "Paul Morgan (rugby league, died 2001) — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Paul_Morgan_(rugby_league,_died_2001)"
+    }
+   ]
+  },
+  {
+   "name": "Steve Williams",
+   "slug": "steve-williams-broncos",
+   "cat": "sport",
+   "role": {
+    "en": "Co-founder of the Brisbane Broncos (1988)",
+    "pt": "Cofundador do Brisbane Broncos (1988)"
+   },
+   "desc": {
+    "en": "One of the four founding owners and directors who built the Broncos from scratch for their first season in 1988, alongside Barry Maranta, Paul Morgan and Gary Balkin.",
+    "pt": "Um dos quatro donos e diretores fundadores que montaram o Broncos do zero para a primeira temporada, em 1988, ao lado de Barry Maranta, Paul Morgan e Gary Balkin."
+   },
+   "tie": {
+    "en": "Co-founded the Broncos in Brisbane",
+    "pt": "Cofundou o Broncos em Brisbane"
+   },
+   "links": [
+    {
+     "t": "4BC",
+     "u": "https://www.4bc.com.au/podcast/how-a-100k-buyout-and-a-screaming-match-built-the-brisbane-broncos-39-years-ago/"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Wayne Bennett pays tribute to Broncos founder Gary Balkin — NRL.com",
+     "u": "https://www.nrl.com/news/2018/06/15/wayne-bennett-pays-tribute-to-broncos-founder-gary-balkin/"
+    },
+    {
+     "t": "The Brisbane Broncos RLFC first five years — Brisbane Broncos Old Boys",
+     "u": "https://www.bbob.com.au/about/first-five-years/"
+    },
+    {
+     "t": "How a $100k buyout and a screaming match built the Brisbane Broncos 39 years ago — 4BC",
+     "u": "https://www.4bc.com.au/podcast/how-a-100k-buyout-and-a-screaming-match-built-the-brisbane-broncos-39-years-ago/"
+    },
+    {
+     "t": "Barry Maranta — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Barry_Maranta"
+    }
+   ]
+  },
+  {
+   "name": "John Ribot",
+   "slug": "john-ribot",
+   "cat": "sport",
+   "role": {
+    "en": "Founding chief executive of the Brisbane Broncos",
+    "pt": "Primeiro diretor-executivo do Brisbane Broncos"
+   },
+   "desc": {
+    "en": "A winger who played rugby league for Queensland, New South Wales and Australia, he was hired as the Broncos' first chief executive before their 1988 debut. He later helped found the Melbourne Storm.",
+    "pt": "Ponta que jogou rugby league por Queensland, Nova Gales do Sul e Austrália, foi contratado como primeiro diretor-executivo do Broncos antes da estreia, em 1988. Depois ajudou a fundar o Melbourne Storm."
+   },
+   "tie": {
+    "en": "Came through the Wests juniors in Brisbane; first chief executive of the Broncos",
+    "pt": "Formou-se nas categorias de base do Wests, em Brisbane; primeiro diretor-executivo do Broncos"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/John_Ribot"
+    }
+   ],
+   "sources": [
+    {
+     "t": "John Ribot — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/John_Ribot"
+    },
+    {
+     "t": "John Ribot — Former Origin greats — Queensland Rugby League",
+     "u": "https://www.qrl.com.au/maroons-history/former-origin-greats/john-ribot/"
+    },
+    {
+     "t": "The Brisbane Broncos RLFC first five years — Brisbane Broncos Old Boys",
+     "u": "https://www.bbob.com.au/about/first-five-years/"
+    }
+   ]
+  },
+  {
+   "name": "Paul Cronin",
+   "slug": "paul-cronin",
+   "cat": "sport",
+   "born": 1938,
+   "died": 2019,
+   "role": {
+    "en": "Founder of the Brisbane Bears (1986)",
+    "pt": "Fundador do Brisbane Bears (1986)"
+   },
+   "desc": {
+    "en": "The actor known as Dave Sullivan in The Sullivans, winner of five Silver Logies, led the consortium that won the licence for the Brisbane Bears in 1986 and was club president from 1987 to 1989. The Bears became today's Brisbane Lions in 1996.",
+    "pt": "Ator conhecido como Dave Sullivan na série The Sullivans e vencedor de cinco Silver Logies, liderou o consórcio que obteve a licença do Brisbane Bears em 1986 e presidiu o clube de 1987 a 1989. Os Bears se tornaram o atual Brisbane Lions em 1996."
+   },
+   "tie": {
+    "en": "Founded the Brisbane Bears, forerunner of the Brisbane Lions",
+    "pt": "Fundou o Brisbane Bears, antecessor do Brisbane Lions"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Paul_Cronin"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Paul Cronin — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Paul_Cronin"
+    },
+    {
+     "t": "Australian actor Paul Cronin dies at 81 — SBS News",
+     "u": "https://www.sbs.com.au/news/article/australian-actor-paul-cronin-dies-at-81/vv32lg7eh"
+    },
+    {
+     "t": "Brisbane Bears — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Brisbane_Bears"
+    }
+   ]
+  },
+  {
+   "name": "Jack Fihelly",
+   "slug": "jack-fihelly",
+   "cat": "sport",
+   "born": 1882,
+   "died": 1945,
+   "role": {
+    "en": "Co-founder of the Queensland Rugby League (1908)",
+    "pt": "Cofundador da Queensland Rugby League (1908)"
+   },
+   "desc": {
+    "en": "A Wallaby forward, he was one of seven Brisbane footballers who formed the Queensland Rugby Association, forerunner of the QRL, in 1908, and went on the first Kangaroo tour as assistant manager. He was later Labor member for Paddington from 1912 and a state minister.",
+    "pt": "Avançado dos Wallabies, foi um dos sete jogadores de Brisbane que fundaram a Queensland Rugby Association, antecessora da QRL, em 1908, e foi gerente-assistente na primeira turnê dos Kangaroos. Depois foi deputado trabalhista por Paddington a partir de 1912 e ministro estadual."
+   },
+   "tie": {
+    "en": "Schooled at Petrie Terrace and Gregory Terrace in Brisbane; buried at Toowong Cemetery",
+    "pt": "Estudou em Petrie Terrace e Gregory Terrace, em Brisbane; sepultado no Toowong Cemetery"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/John_Fihelly"
+    }
+   ],
+   "sources": [
+    {
+     "t": "John Fihelly — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/John_Fihelly"
+    },
+    {
+     "t": "History — Queensland Rugby League",
+     "u": "https://www.qrl.com.au/about/history/"
+    },
+    {
+     "t": "John Fihelly – politician and patriot — Tinteán",
+     "u": "https://tintean.org.au/2013/01/05/john-fihelly-politician-and-patriot/"
+    }
+   ]
+  },
+  {
+   "name": "Sine Boland",
+   "slug": "sine-boland",
+   "cat": "sport",
+   "born": 1875,
+   "died": 1954,
+   "role": {
+    "en": "Co-founder of the Queensland Rugby League (1908)",
+    "pt": "Cofundador da Queensland Rugby League (1908)"
+   },
+   "desc": {
+    "en": "A former Wallaby, he borrowed five pence in February 1908 to post the letters that called the meeting where Queensland's rugby league body was formed, and became its first secretary.",
+    "pt": "Ex-jogador dos Wallabies, pegou cinco pence emprestados em fevereiro de 1908 para enviar as cartas que convocaram a reunião em que nasceu a entidade do rugby league de Queensland, da qual foi o primeiro secretário."
+   },
+   "tie": {
+    "en": "Called the 1908 founding meeting at the Railway Hotel, Roma Street, Brisbane",
+    "pt": "Convocou a reunião de fundação de 1908 no Railway Hotel, na Roma Street, em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Sine_Boland"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Sine Boland — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Sine_Boland"
+    },
+    {
+     "t": "History — Queensland Rugby League",
+     "u": "https://www.qrl.com.au/about/history/"
+    },
+    {
+     "t": "Sinon Bernard Boland — Classic Wallabies",
+     "u": "https://classicwallabies.com.au/players/sinon-bernard-boland/184"
+    },
+    {
+     "t": "Boland, Sinon Bernard — Virtual War Memorial Australia",
+     "u": "https://vwma.org.au/explore/people/144886"
+    }
+   ]
+  },
+  {
+   "name": "Micky Dore",
+   "slug": "micky-dore",
+   "cat": "sport",
+   "died": 1910,
+   "role": {
+    "en": "Co-founder of the Queensland Rugby League (1908)",
+    "pt": "Cofundador da Queensland Rugby League (1908)"
+   },
+   "desc": {
+    "en": "A Wallaby halfback, he sat on the first committee of the Queensland Rugby Association in 1908, and that year played in Queensland's first rugby league match and in Australia's first rugby league Test.",
+    "pt": "Meio-scrum dos Wallabies, integrou o primeiro comitê da Queensland Rugby Association em 1908 e, no mesmo ano, jogou a primeira partida de rugby league de Queensland e o primeiro teste da Austrália na modalidade."
+   },
+   "tie": {
+    "en": "Born in Brisbane; co-founded the code's governing body there",
+    "pt": "Nasceu em Brisbane; cofundou ali a entidade que comanda a modalidade"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Micky_Dore"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Micky Dore — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Micky_Dore"
+    },
+    {
+     "t": "History — Queensland Rugby League",
+     "u": "https://www.qrl.com.au/about/history/"
+    },
+    {
+     "t": "Michael Joseph Dore — Classic Wallabies",
+     "u": "https://classicwallabies.com.au/players/michael-joseph-dore/196"
+    },
+    {
+     "t": "Micky Dore — Rugby League Project",
+     "u": "https://www.rugbyleagueproject.org/players/3652"
+    }
+   ]
+  },
+  {
+   "name": "George Watson",
+   "slug": "george-watson-rugby",
+   "cat": "sport",
+   "born": 1885,
+   "died": 1961,
+   "role": {
+    "en": "Co-founder of the Queensland Rugby League (1908)",
+    "pt": "Cofundador da Queensland Rugby League (1908)"
+   },
+   "desc": {
+    "en": "A Wallaby winger and one of the seven founders of the Queensland Rugby Association in 1908, he captained Queensland in its first rugby league match that May and played a Test for Australia in Brisbane the same month.",
+    "pt": "Ponta dos Wallabies e um dos sete fundadores da Queensland Rugby Association em 1908, foi capitão de Queensland na primeira partida de rugby league do estado, em maio, e jogou um teste pela Austrália em Brisbane no mesmo mês."
+   },
+   "tie": {
+    "en": "Born in Brisbane; co-founded the code's governing body there",
+    "pt": "Nasceu em Brisbane; cofundou ali a entidade que comanda a modalidade"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/George_Watson_(rugby)"
+    }
+   ],
+   "sources": [
+    {
+     "t": "George Watson (rugby) — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/George_Watson_(rugby)"
+    },
+    {
+     "t": "History — Queensland Rugby League",
+     "u": "https://www.qrl.com.au/about/history/"
+    },
+    {
+     "t": "George William Watson — Classic Wallabies",
+     "u": "https://classicwallabies.com.au/players/george-william-watson/247"
+    },
+    {
+     "t": "George Watson — Rugby League Project",
+     "u": "https://www.rugbyleagueproject.org/players/3671"
+    }
+   ]
+  }
+ ]
+}

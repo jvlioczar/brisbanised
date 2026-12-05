@@ -1,0 +1,57 @@
+{
+ "slug": "petrie-terrace",
+ "name": "Petrie Terrace",
+ "checked": "2026-11-30",
+ "intro": {
+  "en": "Petrie Terrace is one of Brisbane's oldest suburbs: a small, tightly packed area on the ridge just west of the city centre, between Roma Street and Paddington. The Queensland Government's heritage trail for the area describes the ridgeline as traditional country of the Turrbal and Jagera peoples. It lay outside the convict settlement, and its first colonial buildings were institutions: Brisbane's gaol, built on the ridge around 1860, and Victoria Barracks, established in 1864 and still an Army site.\n\nLand between the gaol and the burial ground was sold from 1861 in very small lots, packing the slopes with cottages and terraces such as Princess Row (1863), among Brisbane's earliest surviving terrace houses. The gaol site later became a police depot, and its brick police barracks, finished by 1939, were kept when the site was redeveloped as The Barracks, a shopping, dining and cinema precinct completed in 2008.\n\nCaxton Street, with hotels dating back to the nineteenth century, is the suburb's nightlife strip and leads towards Suncorp Stadium in neighbouring Milton, built on the old North Brisbane Burial Ground. The heritage trail also recalls how, from the 1970s, the suburb's old houses filled with students, actors, artists and musicians.",
+  "pt": "Petrie Terrace é um dos bairros mais antigos de Brisbane: uma área pequena e densa no alto de um espigão logo a oeste do centro, entre a Roma Street e Paddington. A trilha de patrimônio do governo de Queensland descreve essa crista como território tradicional dos povos Turrbal e Jagera. A região ficava fora do assentamento penal, e suas primeiras construções coloniais foram instituições: a cadeia de Brisbane, erguida no alto por volta de 1860, e o Victoria Barracks, quartel fundado em 1864 que continua sendo uma área do Exército.\n\nAs terras entre a cadeia e o cemitério foram vendidas a partir de 1861 em lotes minúsculos, o que encheu as encostas de casinhas e casas geminadas como a Princess Row (1863), entre as mais antigas casas geminadas preservadas de Brisbane. O terreno da cadeia depois virou depósito da polícia, e seu quartel de tijolos, concluído até 1939, foi mantido quando a área foi transformada no The Barracks, um complexo de lojas, restaurantes e cinema inaugurado em 2008.\n\nA Caxton Street, com hotéis-bares que remontam ao século XIX, é a rua da vida noturna do bairro e leva ao Suncorp Stadium, no vizinho Milton, construído sobre o antigo cemitério North Brisbane Burial Ground. A trilha de patrimônio também lembra que, a partir dos anos 1970, as casas antigas do bairro se encheram de estudantes, atores, artistas e músicos."
+ },
+ "known_for": [
+  {
+   "en": "Victoria Barracks, established on Petrie Terrace in 1864",
+   "pt": "O Victoria Barracks, quartel fundado em Petrie Terrace em 1864"
+  },
+  {
+   "en": "The Barracks: former gaol and police depot site, reopened in 2008",
+   "pt": "The Barracks: antiga cadeia e depósito da polícia, reaberto em 2008"
+  },
+  {
+   "en": "Caxton Street's historic hotels, bars and restaurants",
+   "pt": "Os hotéis-bares históricos, bares e restaurantes da Caxton Street"
+  },
+  {
+   "en": "Princess Row (1863), among Brisbane's earliest surviving terrace houses",
+   "pt": "A Princess Row (1863), entre as casas geminadas mais antigas de Brisbane"
+  }
+ ],
+ "name_origin": {
+  "en": "Named after the ridge-top road Petrie Terrace, which honours the family of Andrew Petrie, an early Brisbane pioneer whose son John became the town's first mayor in 1859.",
+  "pt": "O nome vem da Petrie Terrace, a rua no alto do espigão, que homenageia a família de Andrew Petrie, pioneiro de Brisbane cujo filho John foi o primeiro prefeito da cidade, em 1859."
+ },
+ "sources": [
+  {
+   "t": "Petrie Terrace — Queensland Places",
+   "u": "https://queenslandplaces.com.au/petrie-terrace"
+  },
+  {
+   "t": "Petrie Terrace heritage trail — Brisbane City Council",
+   "u": "https://www.brisbane.qld.gov.au/things-to-see-and-do/outdoor-activities/walking/walking-trails/heritage-trails/petrie-terrace-heritage-trail"
+  },
+  {
+   "t": "Petrie Terrace: Heritage and music digital trail — Queensland Government",
+   "u": "https://www.qld.gov.au/recreation/arts/heritage/experience/music-trail/petrie-terrace"
+  },
+  {
+   "t": "History — The Barracks",
+   "u": "https://thebarracks.info/history"
+  },
+  {
+   "t": "Petrie Terrace, Queensland — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Petrie_Terrace,_Queensland"
+  },
+  {
+   "t": "Petrie Terrace Police Depot — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Petrie_Terrace_Police_Depot"
+  }
+ ]
+}

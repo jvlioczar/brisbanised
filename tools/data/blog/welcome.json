@@ -1,0 +1,172 @@
+{
+ "slug": "welcome",
+ "order": 1,
+ "date": "2026-11-30",
+ "title": {
+  "en": "Welcome to Brisbanised",
+  "pt": "Bem-vindo ao Brisbanised"
+ },
+ "dek": {
+  "en": "How this guide was born, why it exists, and why it checks everything twice.",
+  "pt": "Como este guia nasceu, por que ele existe e por que ele checa tudo duas vezes."
+ },
+ "image": "File:BNE-StoryBridge-fromCityCat.jpg",
+ "intro": {
+  "en": "Brisbane is Australia's third-largest city, with about 2.8 million people in Greater Brisbane, and one of the fastest-changing. Yet everything you need to know about it is scattered: history on one site, things to do on another, bus fares on a third, the weather on a fourth, and the small daily quirks nowhere at all.\n\nBrisbanised was born to put all of that in one place, and to do it carefully. The name is a made-up, informal word for what happens to people who spend long enough here: they adapt to, or adopt, the lifestyle, culture and quirks of Brisbane. This guide was started by a Brisbanerd who caught exactly that, and it wants to help you catch it too, whether you arrived yesterday or have lived here all your life.",
+  "pt": "Brisbane é a terceira maior cidade da Austrália, com cerca de 2,8 milhões de pessoas na Grande Brisbane, e uma das que mais mudam. Mesmo assim, tudo o que se precisa saber sobre ela está espalhado: a história num site, o que fazer em outro, a tarifa do ônibus num terceiro, o tempo num quarto, e as pequenas manias do dia a dia em lugar nenhum.\n\nO Brisbanised nasceu para reunir tudo isso em um só lugar, e com cuidado. O nome é uma palavra inventada e informal para o que acontece com quem passa tempo suficiente aqui: a pessoa se adapta ao estilo de vida, à cultura e às manias de Brisbane, ou os adota. Este guia foi começado por um Brisbanerd que pegou exatamente isso, e quer ajudar você a pegar também, seja para quem chegou ontem, seja para quem mora aqui a vida inteira."
+ },
+ "items": [
+  {
+   "title": {
+    "en": "To know: the encyclopedia",
+    "pt": "Para conhecer: a enciclopédia"
+   },
+   "text": {
+    "en": "How a penal outpost of 1824 became an Olympic city, the five councils and 464 localities of Greater Brisbane, the climate, the wildlife and an A to Z index of everything on the site.",
+    "pt": "Como um posto penal de 1824 virou uma cidade olímpica, as cinco prefeituras e as 464 localidades da Grande Brisbane, o clima, a fauna e um índice de A a Z de tudo o que há no site."
+   },
+   "sources": [
+    {
+     "t": "History of Brisbane — Brisbanised",
+     "u": "https://brisbanised.com/history.html"
+    },
+    {
+     "t": "Suburbs — Brisbanised",
+     "u": "https://brisbanised.com/suburbs.html"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "To do: the guide",
+    "pt": "Para fazer: o guia"
+   },
+   "text": {
+    "en": "Bridges, heritage buildings, lookouts, parks, beaches, islands, museums and the festivals that fill the year, each with its own page, its practical details, its place on the map and a bucket list to tick off.",
+    "pt": "Pontes, prédios históricos, mirantes, parques, praias, ilhas, museus e os festivais que preenchem o ano, cada um com sua própria página, os detalhes práticos, o lugar no mapa e uma bucket list para ir marcando."
+   },
+   "place_slug": "story-bridge"
+  },
+  {
+   "title": {
+    "en": "To live: the practical side",
+    "pt": "Para viver: o lado prático"
+   },
+   "text": {
+    "en": "Getting around for 50 cents, reading the weather like a local, work, taxes and documents, and where the city talks about itself every day.",
+    "pt": "Circular por 50 centavos, ler o tempo como quem mora aqui, trabalho, impostos e documentos, e onde a cidade fala de si mesma todos os dias."
+   },
+   "sources": [
+    {
+     "t": "Living in Brisbane — Brisbanised",
+     "u": "https://brisbanised.com/living.html"
+    },
+    {
+     "t": "Transport — Brisbanised",
+     "u": "https://brisbanised.com/transport.html"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Sources on every page",
+    "pt": "Fontes em todas as páginas"
+   },
+   "text": {
+    "en": "Enthusiasm is welcome here; invention is not. Every fact is checked against at least two independent sources, or comes from the official body responsible for it, and the sources are listed on the page itself. Where sources disagree, the text says so. Nothing is copied: every sentence was written for this site.",
+    "pt": "Entusiasmo é bem-vindo aqui; invenção, não. Cada fato é checado em pelo menos duas fontes independentes, ou vem do órgão oficial responsável, e as fontes ficam listadas na própria página. Quando as fontes discordam, o texto diz. Nada é copiado: cada frase foi escrita para este site."
+   },
+   "sources": [
+    {
+     "t": "About — Brisbanised",
+     "u": "https://brisbanised.com/about.html"
+    },
+    {
+     "t": "Image credits — Brisbanised",
+     "u": "https://brisbanised.com/credits.html"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "No events built on using animals",
+    "pt": "Nenhum evento baseado no uso de animais"
+   },
+   "text": {
+    "en": "You will not find horse or greyhound racing, rodeos, livestock shows, zoos or aquariums here, even when other guides list them. Wild animals in their own habitat, from the ibis at the bin to the dugongs of Moreton Bay, have a whole page of their own.",
+    "pt": "Aqui você não vai encontrar corridas de cavalos ou de galgos, rodeios, exposições de animais de criação, zoológicos ou aquários, mesmo quando outros guias os listam. Os animais selvagens no seu próprio habitat, do íbis na lixeira aos dugongos da Moreton Bay, têm uma página inteira só para eles."
+   },
+   "sources": [
+    {
+     "t": "About — Brisbanised",
+     "u": "https://brisbanised.com/about.html"
+    },
+    {
+     "t": "Wildlife — Brisbanised",
+     "u": "https://brisbanised.com/wildlife.html"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Two languages",
+    "pt": "Duas línguas"
+   },
+   "text": {
+    "en": "Everything is written in English and in Brazilian Portuguese, for the Brazilian community that calls Brisbane home. Both versions are written, not machine-translated, and they are updated together.",
+    "pt": "Tudo é escrito em inglês e em português do Brasil, para a comunidade brasileira que chama Brisbane de casa. As duas versões são escritas, não traduzidas por máquina, e são atualizadas juntas."
+   },
+   "sources": [
+    {
+     "t": "Brisbanised in Portuguese",
+     "u": "https://brisbanised.com/pt/"
+    },
+    {
+     "t": "Brazilians in Australia — BiblioVerse",
+     "u": "https://brasileirosnaaustralia.biblioverse.org/"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "And this blog",
+    "pt": "E este blog"
+   },
+   "text": {
+    "en": "Curiosities, lists and small stories: the details only locals notice, the birds you hear before you see, the bridges, the lookouts, the words people use here. Start anywhere.",
+    "pt": "Curiosidades, listas e pequenas histórias: os detalhes que só quem mora aqui percebe, as aves que você ouve antes de ver, as pontes, os mirantes, as palavras que se usam por aqui. Comece por onde quiser."
+   },
+   "sources": [
+    {
+     "t": "Blog — Brisbanised",
+     "u": "https://brisbanised.com/blog.html"
+    },
+    {
+     "t": "Details of Brisbane — Brisbanised",
+     "u": "https://brisbanised.com/blog/details-of-brisbane.html"
+    }
+   ]
+  }
+ ],
+ "outro": {
+  "en": "Brisbanised will keep growing, one checked fact at a time. Every page shows the date it was last checked. What it will never do is promise you what the sky will do at four in the afternoon.",
+  "pt": "O Brisbanised vai continuar crescendo, um fato checado de cada vez. Cada página mostra a data da última checagem. O que ele nunca vai fazer é prometer o que o céu vai aprontar às quatro da tarde."
+ },
+ "cta": {
+  "route": "visit",
+  "label": {
+   "en": "Start exploring",
+   "pt": "Comece a explorar"
+  }
+ },
+ "sources": [
+  {
+   "t": "Regional population 2024-25 — Australian Bureau of Statistics",
+   "u": "https://www.abs.gov.au/statistics/people/population/regional-population/2024-25"
+  },
+  {
+   "t": "Brisbane — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Brisbane"
+  }
+ ]
+}

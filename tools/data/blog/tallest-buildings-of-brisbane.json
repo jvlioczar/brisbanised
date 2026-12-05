@@ -1,0 +1,165 @@
+{
+ "slug": "tallest-buildings-of-brisbane",
+ "order": 32,
+ "date": "2026-11-30",
+ "title": {
+  "en": "The tallest buildings in Brisbane",
+  "pt": "Os prédios mais altos de Brisbane"
+ },
+ "dek": {
+  "en": "A city that spent forty years looking up at a clock tower now has towers brushing against an invisible ceiling set by the airport. Meet the five tallest, and the one planned to stop 50 cm short of the limit.",
+  "pt": "Uma cidade que passou quarenta anos olhando para cima em direção a uma torre de relógio agora tem prédios encostando num teto invisível definido pelo aeroporto. Conheça os cinco mais altos, e o que foi planejado para parar a 50 cm do limite."
+ },
+ "image": "File:Skylines of Brisbane from Kangaroo Point Cliffs Park, 2020, 03.jpg",
+ "intro": {
+  "en": "From its opening in 1930 until height limits were relaxed in the late 1960s, the tallest thing in Brisbane was the clock tower of City Hall, at about 91 metres. The first towers past 100 m arrived in the early 1970s, and in 1988 Central Plaza One became the first to clear 150 m.\n\nThe real growth spurt came after 2005, when one tower after another took the record. Today the ceiling is set by the sky rather than the council: buildings in the CBD are capped at about 274 m to keep clear of the instruments and flight paths serving Brisbane Airport, a limit The Age attributes to Airservices Australia. Heights below follow the Council on Tall Buildings and Urban Habitat (CTBUH), the international reference; some other sources quote taller figures.",
+  "pt": "Desde a inauguração, em 1930, até o afrouxamento dos limites de altura no fim dos anos 1960, a coisa mais alta de Brisbane era a torre do relógio da City Hall, com cerca de 91 metros. Os primeiros prédios acima de 100 m chegaram no começo dos anos 1970, e em 1988 o Central Plaza One foi o primeiro a passar dos 150 m.\n\nO grande estirão veio depois de 2005, quando uma torre atrás da outra tomou o recorde. Hoje quem define o teto é o céu, não a prefeitura: os prédios do centro têm limite de cerca de 274 m para não atrapalhar os instrumentos e as rotas de voo do Aeroporto de Brisbane, um limite que o jornal The Age atribui à Airservices Australia. As alturas abaixo seguem o Council on Tall Buildings and Urban Habitat (CTBUH), a referência internacional; outras fontes citam números maiores."
+ },
+ "items": [
+  {
+   "title": {
+    "en": "1. Brisbane Skytower, 269.6 m",
+    "pt": "1. Brisbane Skytower, 269,6 m"
+   },
+   "text": {
+    "en": "The current champion rises 90 floors above 222 Margaret Street and was finished in 2019. It stands on an equilateral-triangle footprint, an Australian first, which is why it looks slightly different from every angle. CTBUH measures it at 269.6 m; other sources give 274.3 m. Tip: the Kangaroo Point Cliffs across the river give a classic view of it and the whole skyline, as the photo above shows.",
+    "pt": "O campeão atual sobe 90 andares acima do número 222 da Margaret Street e ficou pronto em 2019. Ele se apoia numa base em triângulo equilátero, algo inédito na Austrália, e por isso parece um pouco diferente de cada ângulo. O CTBUH mede 269,6 m; outras fontes falam em 274,3 m. Dica: os penhascos de Kangaroo Point, do outro lado do rio, dão uma vista clássica dele e do skyline inteiro, como mostra a foto acima."
+   },
+   "sources": [
+    {
+     "t": "Brisbane Skytower — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Brisbane_Skytower"
+    },
+    {
+     "t": "Brisbane Skytower — The Skyscraper Center (CTBUH)",
+     "u": "https://www.skyscrapercenter.com/building/brisbane-skytower/17360"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "2. The One, 261.7 m",
+    "pt": "2. The One, 261,7 m"
+   },
+   "image": "File:The One, Brisbane Quarter, April 2021, 05.jpg",
+   "text": {
+    "en": "The tallest of the three towers of Brisbane Quarter, at 300 George Street, was completed in 2021 to a design by ZENX Architects. CTBUH gives it 261.7 m and 81 floors; Wikipedia lists 274 m and 82.",
+    "pt": "A mais alta das três torres do Brisbane Quarter, no número 300 da George Street, ficou pronta em 2021 com projeto do escritório ZENX Architects. O CTBUH dá 261,7 m e 81 andares; a Wikipédia, 274 m e 82."
+   },
+   "sources": [
+    {
+     "t": "Brisbane Quarter — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Brisbane_Quarter"
+    },
+    {
+     "t": "The One — The Skyscraper Center (CTBUH)",
+     "u": "https://www.skyscrapercenter.com/building/the-one/15955"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "3. 1 William Street, 259.8 m",
+    "pt": "3. 1 William Street, 259,8 m"
+   },
+   "image": "File:1 William Street, Brisbane in March 2017, 02.jpg",
+   "text": {
+    "en": "The only office tower in the top five, finished in 2016, is the seat of the Queensland Government's executive, which earned it the nickname 'Tower of Power'. CTBUH measures it at 259.8 m. Tip: it is a short walk from Parliament House and the City Botanic Gardens, a nice combination for a stroll.",
+    "pt": "A única torre de escritórios entre as cinco primeiras, pronta em 2016, abriga o Executivo do governo de Queensland, o que lhe rendeu o apelido de 'Tower of Power' (torre do poder). O CTBUH mede 259,8 m. Dica: ela fica a uma caminhada curta do Parlamento e do City Botanic Gardens, uma boa combinação para um passeio."
+   },
+   "sources": [
+    {
+     "t": "1 William Street, Brisbane — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/1_William_Street,_Brisbane"
+    },
+    {
+     "t": "List of tallest buildings in Brisbane — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Brisbane"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "4. Infinity, 249 m",
+    "pt": "4. Infinity, 249 m"
+   },
+   "image": "File:Infinity Tower, Riverside Expressway, Brisbane, Feb 2021.jpg",
+   "text": {
+    "en": "This Meriton apartment tower at 43 Herschel Street, designed by DBI, was Brisbane's tallest from 2014 until 1 William Street overtook it in 2016. CTBUH measures it at 249 m over 81 floors.",
+    "pt": "Esta torre residencial da Meriton, no número 43 da Herschel Street, projetada pelo escritório DBI, foi a mais alta de Brisbane de 2014 até ser superada pelo 1 William Street em 2016. O CTBUH mede 249 m e 81 andares."
+   },
+   "sources": [
+    {
+     "t": "Infinity Tower (Brisbane) — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Infinity_Tower_(Brisbane)"
+    },
+    {
+     "t": "List of tallest buildings in Brisbane — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Brisbane"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "5. Soleil, 243 m",
+    "pt": "5. Soleil, 243 m"
+   },
+   "image": "File:Soleil, Brisbane, May 2013, 1.jpg",
+   "text": {
+    "en": "Another Meriton tower, at 501 Adelaide Street, Soleil held the city record from 2012 to 2014. CTBUH gives it 243 m and 79 floors; Wikipedia lists 251 m and 74.",
+    "pt": "Outra torre da Meriton, no número 501 da Adelaide Street, o Soleil teve o recorde da cidade de 2012 a 2014. O CTBUH dá 243 m e 79 andares; a Wikipédia, 251 m e 74."
+   },
+   "sources": [
+    {
+     "t": "Soleil (Brisbane) — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Soleil_(Brisbane)"
+    },
+    {
+     "t": "List of tallest buildings in Brisbane — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Brisbane"
+    }
+   ]
+  }
+ ],
+ "outro": {
+  "en": "The podium will not stay put for long. Meriton's Oscar Tower A on Alice Street is planned to finish just 50 cm below the 274 m cap, and Queen's Wharf Tower 5 and the Waterfront Brisbane towers on Eagle Street are also under way. Lord Mayor Graham Quirk asked for the cap to be reviewed back in 2013, but it still stands, so the next record-breakers will be racing to the same invisible line.",
+  "pt": "O pódio não vai ficar parado por muito tempo. A Oscar Tower A, da Meriton, na Alice Street, foi planejada para terminar apenas 50 cm abaixo do limite de 274 m, e a Queen's Wharf Tower 5 e as torres do Waterfront Brisbane, na Eagle Street, também estão em obras. O então Lord Mayor Graham Quirk pediu a revisão do limite em 2013, mas ele continua valendo, então os próximos recordistas vão correr até a mesma linha invisível."
+ },
+ "sources": [
+  {
+   "t": "List of tallest buildings in Brisbane — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Brisbane"
+  },
+  {
+   "t": "Brisbane — The Skyscraper Center (CTBUH)",
+   "u": "https://www.skyscrapercenter.com/city/brisbane"
+  },
+  {
+   "t": "Brisbane Skytower — The Skyscraper Center (CTBUH)",
+   "u": "https://www.skyscrapercenter.com/building/brisbane-skytower/17360"
+  },
+  {
+   "t": "The One — The Skyscraper Center (CTBUH)",
+   "u": "https://www.skyscrapercenter.com/building/the-one/15955"
+  },
+  {
+   "t": "Brisbane City Hall — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Brisbane_City_Hall"
+  },
+  {
+   "t": "Brisbane Lord Mayor Graham Quirk wants a review of the 274m height cap on skyscrapers in the city — The Courier-Mail (2013, archived)",
+   "u": "https://web.archive.org/web/20130325224215/http://www.couriermail.com.au/news/queensland/brisbane-lord-mayor-graham-quirk-wants-a-review-of-the-274m-height-cap-on-skyscrapers-in-the-city/story-e6freoof-1226605787505"
+  },
+  {
+   "t": "Meriton billionaire bided his time. Now he plans to hit Brisbane's height ceiling — The Age (2024)",
+   "u": "https://www.theage.com.au/national/queensland/meriton-billionaire-bided-his-time-now-he-plans-to-hit-brisbane-s-height-ceiling-20240109-p5ew3t.html"
+  }
+ ],
+ "cta": {
+  "route": "buildings",
+  "label": {
+   "en": "See the full ranking of Brisbane's skyscrapers",
+   "pt": "Ver o ranking completo dos arranha-céus de Brisbane"
+  }
+ }
+}

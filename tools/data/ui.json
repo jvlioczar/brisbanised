@@ -1,0 +1,1903 @@
+{
+  "site": {
+    "en": "Brisbanised",
+    "pt": "Brisbanised"
+  },
+  "tagline": {
+    "en": "to know · to do · to live",
+    "pt": "para conhecer · para fazer · para viver"
+  },
+  "site_title": {
+    "en": "Brisbanised: the encyclopedia and guide to Brisbane, Australia",
+    "pt": "Brisbanised: enciclopédia e guia de Brisbane, Austrália"
+  },
+  "site_desc": {
+    "en": "Brisbanised: the cheerfully obsessive guide to Brisbane. History, suburbs, parks, beaches, events, transport, work and weather, with every fact checked and sourced.",
+    "pt": "Brisbanised: o guia alegremente obcecado por Brisbane. História, bairros, parques, praias, eventos, transporte, trabalho e clima, com cada fato checado e com fonte."
+  },
+  "pillars": {
+    "know": {
+      "en": "To Know",
+      "pt": "Para conhecer"
+    },
+    "do": {
+      "en": "To Do",
+      "pt": "Para fazer"
+    },
+    "live": {
+      "en": "To Live",
+      "pt": "Para viver"
+    }
+  },
+  "pillar_desc": {
+    "know": {
+      "en": "The encyclopedia: history, suburbs, climate and wildlife.",
+      "pt": "A enciclopédia: história, bairros, clima e fauna."
+    },
+    "do": {
+      "en": "The guide: places, parks, beaches, museums and events.",
+      "pt": "O guia: lugares, parques, praias, museus e eventos."
+    },
+    "live": {
+      "en": "The practical side: transport, weather, work, taxes and documents.",
+      "pt": "O lado prático: transporte, tempo, trabalho, impostos e documentos."
+    }
+  },
+  "nav": {
+    "home": {
+      "en": "Home",
+      "pt": "Início"
+    },
+    "history": {
+      "en": "History",
+      "pt": "História"
+    },
+    "places": {
+      "en": "Landmarks and heritage",
+      "pt": "Pontos turísticos e patrimônio"
+    },
+    "parks": {
+      "en": "Parks and gardens",
+      "pt": "Parques e jardins"
+    },
+    "beaches": {
+      "en": "Beaches and islands",
+      "pt": "Praias e ilhas"
+    },
+    "museums": {
+      "en": "Museums and culture",
+      "pt": "Museus e cultura"
+    },
+    "events": {
+      "en": "Major events",
+      "pt": "Grandes eventos"
+    },
+    "bucket": {
+      "en": "Bucket list",
+      "pt": "Bucket list"
+    },
+    "map": {
+      "en": "Map",
+      "pt": "Mapa"
+    },
+    "transport": {
+      "en": "Transport",
+      "pt": "Transporte"
+    },
+    "driving": {
+      "en": "Driving",
+      "pt": "Dirigir"
+    },
+    "climate": {
+      "en": "Climate",
+      "pt": "Clima"
+    },
+    "about": {
+      "en": "About",
+      "pt": "Sobre"
+    },
+    "sites": {
+      "en": "Websites",
+      "pt": "Sites"
+    },
+    "geography": {
+      "en": "Suburbs",
+      "pt": "Bairros"
+    },
+    "az": {
+      "en": "A to Z index",
+      "pt": "Índice de A a Z"
+    },
+    "visit": {
+      "en": "Places to visit",
+      "pt": "Lugares para visitar"
+    },
+    "wildlife": {
+      "en": "Wildlife",
+      "pt": "Fauna"
+    },
+    "blog": {
+      "en": "Blog",
+      "pt": "Blog"
+    },
+    "live": {
+      "en": "Living in Brisbane",
+      "pt": "Viver em Brisbane"
+    },
+    "weather": {
+      "en": "Weather today",
+      "pt": "Tempo hoje"
+    },
+    "work": {
+      "en": "Work",
+      "pt": "Trabalho"
+    },
+    "taxes": {
+      "en": "Taxes",
+      "pt": "Impostos"
+    },
+    "documents": {
+      "en": "Documents",
+      "pt": "Documentos"
+    },
+    "news": {
+      "en": "News",
+      "pt": "Notícias"
+    },
+    "people": {
+      "en": "People",
+      "pt": "Pessoas"
+    },
+    "entertainment": {
+      "en": "Entertainment",
+      "pt": "Entretenimento"
+    },
+    "shopping": {
+      "en": "Shopping",
+      "pt": "Compras"
+    },
+    "sport": {
+      "en": "Sport and fitness",
+      "pt": "Esporte e atividade física"
+    },
+    "flora": {
+      "en": "Flora",
+      "pt": "Flora"
+    },
+    "art": {
+      "en": "Public art",
+      "pt": "Arte pública"
+    },
+    "education": {
+      "en": "Education",
+      "pt": "Educação"
+    },
+    "heritage": {
+      "en": "Heritage register",
+      "pt": "Patrimônio histórico"
+    },
+    "buildings": {
+      "en": "Skyscrapers",
+      "pt": "Arranha-céus"
+    },
+    "dining": {
+      "en": "Cafés and restaurants",
+      "pt": "Cafés e restaurantes"
+    },
+    "waste": {
+      "en": "Bins and kerbside collection",
+      "pt": "Lixo e coleta de volumosos"
+    },
+    "facts": {
+      "en": "Facts and curiosities",
+      "pt": "Fatos e curiosidades"
+    },
+    "calendar": {
+      "en": "City calendar",
+      "pt": "Calendário da cidade"
+    },
+    "lookouts": {
+      "en": "Lookouts and viewpoints",
+      "pt": "Mirantes e vistas"
+    }
+  },
+  "nav_pillar": {
+    "az": "know",
+    "history": "know",
+    "geography": "know",
+    "climate": "know",
+    "wildlife": "know",
+    "sites": "know",
+    "visit": "do",
+    "places": "do",
+    "parks": "do",
+    "beaches": "do",
+    "museums": "do",
+    "events": "do",
+    "bucket": "do",
+    "map": "do",
+    "live": "live",
+    "transport": "live",
+    "driving": "live",
+    "weather": "live",
+    "work": "live",
+    "taxes": "live",
+    "documents": "live",
+    "news": "live",
+    "entertainment": "do",
+    "shopping": "do",
+    "sport": "do",
+    "flora": "know",
+    "art": "do",
+    "education": "live",
+    "heritage": "know",
+    "buildings": "know",
+    "dining": "do",
+    "waste": "live",
+    "facts": "know",
+    "calendar": "live",
+    "lookouts": "do"
+  },
+  "section_lede": {
+    "places": {
+      "en": "Bridges, heritage buildings, monuments and precincts: the places that give Brisbane its face.",
+      "pt": "Pontes, prédios históricos, monumentos e bairros: os lugares que dão a cara de Brisbane."
+    },
+    "parks": {
+      "en": "Brisbane is a city of parks, from the riverside gardens of the centre to rainforest an hour from the CBD.",
+      "pt": "Brisbane é uma cidade de parques, dos jardins à beira do rio no centro até a floresta a uma hora do CBD."
+    },
+    "beaches": {
+      "en": "A man-made beach in the middle of the city, bayside swimming spots and two big sand islands a ferry ride away.",
+      "pt": "Uma praia artificial no meio da cidade, pontos de banho na baía e duas grandes ilhas de areia a uma viagem de barco."
+    },
+    "museums": {
+      "en": "Galleries, museums, libraries and theatres, most of them free to enter, with South Bank's Cultural Centre at the heart of it.",
+      "pt": "Galerias, museus, bibliotecas e teatros, a maioria com entrada gratuita, com o Centro Cultural de South Bank no coração de tudo."
+    },
+    "events": {
+      "en": "The festivals and big dates that fill the city's year, month by month. Events built on using animals are not listed, by principle.",
+      "pt": "Os festivais e as grandes datas que preenchem o ano da cidade, mês a mês. Eventos baseados no uso de animais não entram na lista, por princípio."
+    },
+    "history": {
+      "en": "From Meanjin to the 2032 Olympic city: the story of Brisbane in dates.",
+      "pt": "De Meanjin à cidade olímpica de 2032: a história de Brisbane em datas."
+    },
+    "map": {
+      "en": "Every place in this guide on one map. Tap a pin to open it.",
+      "pt": "Todos os lugares deste guia em um só mapa. Toque em um pino para abrir."
+    },
+    "bucket": {
+      "en": "Printable checklists of things to do in Brisbane. Pick the essentials or a whole category, then print it or save it as a PDF or an image, and tick things off by hand.",
+      "pt": "Listas para imprimir do que fazer em Brisbane. Escolha os essenciais ou uma categoria inteira, imprima ou salve em PDF ou imagem, e vá marcando à mão."
+    },
+    "sites": {
+      "en": "The best websites about Brisbane, by category: references, guides, news, government, transport, weather and events. Not only this guide matters; these are the places we check too.",
+      "pt": "Os melhores sites sobre Brisbane, por categoria: referências, guias, notícias, governo, transporte, clima e eventos. Não é só este guia que importa; são os lugares que também consultamos."
+    },
+    "geography": {
+      "en": "Greater Brisbane is five cities and hundreds of suburbs. Here is every one of them, with which council it belongs to, its postcode and its place on the map.",
+      "pt": "A Grande Brisbane são cinco cidades e centenas de bairros. Aqui estão todos eles, com a prefeitura a que pertencem, o CEP e o lugar no mapa."
+    },
+    "az": {
+      "en": "Every place, event and topic in this guide, in alphabetical order. Jump to a letter or search.",
+      "pt": "Todos os lugares, eventos e temas deste guia, em ordem alfabética. Pule para uma letra ou faça uma busca."
+    },
+    "visit": {
+      "en": "Everything worth seeing in Greater Brisbane in one place: landmarks, parks, beaches, islands and museums. Start with the highlights or filter the full list.",
+      "pt": "Tudo o que vale a pena ver na Grande Brisbane em um só lugar: pontos turísticos, parques, praias, ilhas e museus. Comece pelos destaques ou filtre a lista completa."
+    },
+    "wildlife": {
+      "en": "The animals you will meet in Brisbane, in their own habitat: from the ibis at the bin to the dugongs of Moreton Bay.",
+      "pt": "Os animais que você vai encontrar em Brisbane, no seu próprio habitat: do íbis na lixeira aos dugongos da Moreton Bay."
+    },
+    "blog": {
+      "en": "Curiosities, lists and small stories about Brisbane, told with a grin and checked like everything else here.",
+      "pt": "Curiosidades, listas e pequenas histórias sobre Brisbane, contadas com um sorriso e checadas como todo o resto daqui."
+    },
+    "live": {
+      "en": "The practical side of the city: getting around, the weather, work, taxes, documents and the news.",
+      "pt": "O lado prático da cidade: locomoção, tempo, trabalho, impostos, documentos e notícias."
+    },
+    "weather": {
+      "en": "The forecast for today and the next days, plus how to read warnings, UV and storms like a local.",
+      "pt": "A previsão para hoje e os próximos dias, e como ler alertas, UV e tempestades como quem mora aqui."
+    },
+    "news": {
+      "en": "Where Brisbane talks about itself every day: newsrooms, local media and official channels.",
+      "pt": "Onde Brisbane fala de si mesma todos os dias: redações, mídia local e canais oficiais."
+    },
+    "people": {
+      "en": "The people who shaped Brisbane, and the people Brisbane shaped: famous names, popular faces and important ones, from premiers and poets to Olympians, radio hosts, creators, activists and founders.",
+      "pt": "As pessoas que fizeram Brisbane e as que Brisbane fez: nomes famosos, rostos populares e nomes importantes, de premiês e poetas a atletas olímpicos, locutores, criadores de conteúdo, ativistas e fundadores."
+    },
+    "entertainment": {
+      "en": "Where Brisbane goes out: the stadiums that roar on game night, the music halls and pub stages where bands cut their teeth, and the cinemas, from art-house screens to films under the stars.",
+      "pt": "Para onde Brisbane sai à noite: os estádios que vibram em dia de jogo, as casas de show e os palcos de pub onde as bandas começam, e os cinemas, das salas de arte aos filmes sob as estrelas."
+    },
+    "shopping": {
+      "en": "From heritage arcades with mosaic floors to the giant suburban centres where half the city does its weekly shop: where to spend a rainy afternoon, or a sunny one.",
+      "pt": "Das galerias históricas com piso de mosaico aos shoppings gigantes do subúrbio, onde meia cidade faz as compras da semana: onde passar uma tarde de chuva, ou de sol."
+    },
+    "sport": {
+      "en": "A warm city that loves to move: public pools, sports centres, courts, golf courses, climbing cliffs and skate parks, most of them open to anyone.",
+      "pt": "Uma cidade quente que adora se mexer: piscinas públicas, centros esportivos, quadras, campos de golfe, paredões de escalada e pistas de skate, a maioria aberta a qualquer pessoa."
+    },
+    "flora": {
+      "en": "Purple jacarandas, giant figs, gum trees and mangroves: the plants that give Brisbane its colours, and where to see them.",
+      "pt": "Jacarandás roxos, figueiras gigantes, eucaliptos e mangues: as plantas que dão cor a Brisbane, e onde vê-las."
+    },
+    "art": {
+      "en": "Giant heads, bronze swimmers, painted laneways and a few surprises around the corner: the open-air gallery you walk through every day in Brisbane.",
+      "pt": "Cabeças gigantes, nadadores de bronze, becos pintados e algumas surpresas na esquina: a galeria a céu aberto que você atravessa todo dia em Brisbane."
+    },
+    "education": {
+      "en": "From Prep to PhD: how schooling works in Queensland, and where to find the universities, TAFE campuses, English colleges and schools of Greater Brisbane.",
+      "pt": "Do Prep ao doutorado: como funciona o ensino em Queensland, e onde ficam as universidades, os campi do TAFE, as escolas de inglês e os colégios da Grande Brisbane."
+    },
+    "heritage": {
+      "en": "Every place in Greater Brisbane on the Queensland Heritage Register: old pubs and churches, Queenslanders, bridges, schools and the odd air-raid shelter, suburb by suburb.",
+      "pt": "Todos os lugares da Grande Brisbane no Queensland Heritage Register: pubs e igrejas antigos, casas queenslander, pontes, escolas e até abrigos antiaéreos, bairro por bairro."
+    },
+    "buildings": {
+      "en": "Brisbane's skyline, tower by tower: height, floors, year and use of the 40 tallest, plus the towers rising now.",
+      "pt": "O skyline de Brisbane, torre por torre: altura, andares, ano e uso das 40 mais altas, e as torres que estão subindo agora."
+    },
+    "dining": {
+      "en": "The cafés and restaurants that are landmarks in their own right: in old banks and boatsheds, under bridges, on clifftops and by the bay. Looking for where to eat vegan? The Brisbane Vegan Guide has you covered.",
+      "pt": "Os cafés e restaurantes que são pontos turísticos por si só: em antigos bancos e galpões de barcos, sob pontes, no alto de penhascos e à beira da baía. Procurando onde comer vegano? O Brisbane Vegan Guide resolve."
+    },
+    "waste": {
+      "en": "Which bin is which, when the truck comes, and the city-wide treasure hunt known as kerbside collection.",
+      "pt": "Qual lixeira é qual, quando o caminhão passa e a caça ao tesouro da cidade inteira chamada kerbside collection."
+    },
+    "facts": {
+      "en": "Surprising, fact-checked things about Brisbane, from its names to its river, weather and wildlife.",
+      "pt": "Coisas surpreendentes e checadas sobre Brisbane, dos nomes ao rio, ao clima e à vida selvagem."
+    },
+    "calendar": {
+      "en": "Everything with a date in one place: public holidays, school holidays, special days, events and the kerbside collection weeks.",
+      "pt": "Tudo o que tem data num lugar só: feriados, férias escolares, datas especiais, eventos e as semanas de coleta de volumosos."
+    },
+    "lookouts": {
+      "en": "Hilltops, cliff edges, observation decks, a sky deck and rooftops where Brisbane lays itself out below you: the river, the skyline, the bay and the ranges.",
+      "pt": "Topos de morro, beiras de penhasco, deques de observação, um sky deck e rooftops de onde Brisbane se abre lá embaixo: o rio, os prédios, a baía e as serras."
+    }
+  },
+  "types": {
+    "bridge": {
+      "en": "Bridge",
+      "pt": "Ponte"
+    },
+    "building": {
+      "en": "Heritage building",
+      "pt": "Prédio histórico"
+    },
+    "landmark": {
+      "en": "Landmark",
+      "pt": "Marco"
+    },
+    "monument": {
+      "en": "Monument",
+      "pt": "Monumento"
+    },
+    "lookout": {
+      "en": "Lookout",
+      "pt": "Mirante"
+    },
+    "church": {
+      "en": "Church",
+      "pt": "Igreja"
+    },
+    "precinct": {
+      "en": "Precinct",
+      "pt": "Bairro / área"
+    },
+    "street": {
+      "en": "Street",
+      "pt": "Rua"
+    },
+    "market": {
+      "en": "Market",
+      "pt": "Mercado"
+    },
+    "pub": {
+      "en": "Historic pub",
+      "pt": "Pub histórico"
+    },
+    "park": {
+      "en": "Park",
+      "pt": "Parque"
+    },
+    "garden": {
+      "en": "Garden",
+      "pt": "Jardim"
+    },
+    "reserve": {
+      "en": "Reserve / bushland",
+      "pt": "Reserva / mata"
+    },
+    "national-park": {
+      "en": "National park",
+      "pt": "Parque nacional"
+    },
+    "lake": {
+      "en": "Lake / dam",
+      "pt": "Lago / represa"
+    },
+    "beach": {
+      "en": "Beach",
+      "pt": "Praia"
+    },
+    "lagoon": {
+      "en": "Lagoon / pool",
+      "pt": "Lagoa / piscina"
+    },
+    "island": {
+      "en": "Island",
+      "pt": "Ilha"
+    },
+    "museum": {
+      "en": "Museum",
+      "pt": "Museu"
+    },
+    "gallery": {
+      "en": "Gallery",
+      "pt": "Galeria"
+    },
+    "library": {
+      "en": "Library",
+      "pt": "Biblioteca"
+    },
+    "theatre": {
+      "en": "Theatre / arts centre",
+      "pt": "Teatro / centro de artes"
+    },
+    "heritage": {
+      "en": "Heritage site",
+      "pt": "Sítio histórico"
+    },
+    "planetarium": {
+      "en": "Planetarium",
+      "pt": "Planetário"
+    },
+    "stadium": {
+      "en": "Stadium",
+      "pt": "Estádio"
+    },
+    "wetland": {
+      "en": "Wetland",
+      "pt": "Área úmida"
+    },
+    "arena": {
+      "en": "Arena",
+      "pt": "Arena"
+    },
+    "music-venue": {
+      "en": "Live music venue",
+      "pt": "Casa de shows"
+    },
+    "outdoor-venue": {
+      "en": "Outdoor venue",
+      "pt": "Palco ao ar livre"
+    },
+    "cinema": {
+      "en": "Cinema",
+      "pt": "Cinema"
+    },
+    "mall": {
+      "en": "Shopping centre",
+      "pt": "Shopping center"
+    },
+    "arcade": {
+      "en": "Arcade",
+      "pt": "Galeria"
+    },
+    "shopping-street": {
+      "en": "Shopping street",
+      "pt": "Rua de compras"
+    },
+    "pool": {
+      "en": "Swimming pool",
+      "pt": "Piscina"
+    },
+    "sports-centre": {
+      "en": "Sports centre",
+      "pt": "Centro esportivo"
+    },
+    "golf": {
+      "en": "Golf course",
+      "pt": "Campo de golfe"
+    },
+    "tennis": {
+      "en": "Tennis centre",
+      "pt": "Centro de tênis"
+    },
+    "climbing": {
+      "en": "Climbing",
+      "pt": "Escalada"
+    },
+    "skate-park": {
+      "en": "Skate park",
+      "pt": "Pista de skate"
+    },
+    "cycling": {
+      "en": "Cycling",
+      "pt": "Ciclismo"
+    },
+    "water-sport": {
+      "en": "Water sports",
+      "pt": "Esportes aquáticos"
+    },
+    "bar": {
+      "en": "Bar",
+      "pt": "Bar"
+    },
+    "cemetery": {
+      "en": "Cemetery",
+      "pt": "Cemitério"
+    },
+    "memorial": {
+      "en": "Memorial",
+      "pt": "Memorial"
+    },
+    "arcade-bar": {
+      "en": "Arcade bar",
+      "pt": "Bar de fliperama"
+    },
+    "sculpture": {
+      "en": "Sculpture",
+      "pt": "Escultura"
+    },
+    "statue": {
+      "en": "Statue",
+      "pt": "Estátua"
+    },
+    "mural": {
+      "en": "Mural",
+      "pt": "Mural"
+    },
+    "installation": {
+      "en": "Installation",
+      "pt": "Instalação"
+    },
+    "street-art": {
+      "en": "Street art",
+      "pt": "Arte de rua"
+    },
+    "fountain": {
+      "en": "Fountain",
+      "pt": "Chafariz"
+    },
+    "cafe": {
+      "en": "Café",
+      "pt": "Café"
+    },
+    "restaurant": {
+      "en": "Restaurant",
+      "pt": "Restaurante"
+    },
+    "bistro": {
+      "en": "Bistro",
+      "pt": "Bistrô"
+    },
+    "laneway": {
+      "en": "Laneway",
+      "pt": "Viela"
+    },
+    "trail": {
+      "en": "Walking track",
+      "pt": "Trilha"
+    },
+    "waterfall": {
+      "en": "Waterfall",
+      "pt": "Cachoeira"
+    },
+    "lighthouse": {
+      "en": "Lighthouse",
+      "pt": "Farol"
+    },
+    "brewery": {
+      "en": "Brewery",
+      "pt": "Cervejaria"
+    },
+    "bookshop": {
+      "en": "Bookshop",
+      "pt": "Livraria"
+    },
+    "observation-deck": {
+      "en": "Observation deck",
+      "pt": "Deque de observação"
+    },
+    "sky-deck": {
+      "en": "Sky deck",
+      "pt": "Sky deck"
+    },
+    "rooftop": {
+      "en": "Rooftop viewpoint",
+      "pt": "Rooftop com vista"
+    },
+    "observation-wheel": {
+      "en": "Observation wheel",
+      "pt": "Roda-gigante panorâmica"
+    },
+    "canopy-walk": {
+      "en": "Canopy walk",
+      "pt": "Passarela na copa das árvores"
+    }
+  },
+  "regions": {
+    "brisbane": {
+      "en": "Brisbane",
+      "pt": "Brisbane"
+    },
+    "logan": {
+      "en": "Logan",
+      "pt": "Logan"
+    },
+    "ipswich": {
+      "en": "Ipswich",
+      "pt": "Ipswich"
+    },
+    "moreton-bay": {
+      "en": "Moreton Bay",
+      "pt": "Moreton Bay"
+    },
+    "redlands": {
+      "en": "Redlands",
+      "pt": "Redlands"
+    },
+    "beyond": {
+      "en": "Beyond Greater Brisbane",
+      "pt": "Fora da Grande Brisbane"
+    }
+  },
+  "months": {
+    "en": [
+      "January",
+      "February",
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August",
+      "September",
+      "October",
+      "November",
+      "December"
+    ],
+    "pt": [
+      "Janeiro",
+      "Fevereiro",
+      "Março",
+      "Abril",
+      "Maio",
+      "Junho",
+      "Julho",
+      "Agosto",
+      "Setembro",
+      "Outubro",
+      "Novembro",
+      "Dezembro"
+    ]
+  },
+  "months_short": {
+    "en": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct",
+      "Nov",
+      "Dec"
+    ],
+    "pt": [
+      "Jan",
+      "Fev",
+      "Mar",
+      "Abr",
+      "Mai",
+      "Jun",
+      "Jul",
+      "Ago",
+      "Set",
+      "Out",
+      "Nov",
+      "Dez"
+    ]
+  },
+  "labels": {
+    "all": {
+      "en": "All",
+      "pt": "Todos"
+    },
+    "search": {
+      "en": "Search…",
+      "pt": "Buscar…"
+    },
+    "type": {
+      "en": "Type",
+      "pt": "Tipo"
+    },
+    "region": {
+      "en": "Region",
+      "pt": "Região"
+    },
+    "results": {
+      "en": "places",
+      "pt": "lugares"
+    },
+    "no_results": {
+      "en": "Nothing matches those filters.",
+      "pt": "Nada corresponde a esses filtros."
+    },
+    "facts": {
+      "en": "Good to know",
+      "pt": "Bom saber"
+    },
+    "practical": {
+      "en": "Practical",
+      "pt": "Na prática"
+    },
+    "hours": {
+      "en": "Hours",
+      "pt": "Horário"
+    },
+    "price": {
+      "en": "Price",
+      "pt": "Preço"
+    },
+    "access": {
+      "en": "Getting there",
+      "pt": "Como chegar"
+    },
+    "address": {
+      "en": "Address",
+      "pt": "Endereço"
+    },
+    "website": {
+      "en": "Website",
+      "pt": "Site"
+    },
+    "sources": {
+      "en": "Sources",
+      "pt": "Fontes"
+    },
+    "checked": {
+      "en": "Checked on",
+      "pt": "Checado em"
+    },
+    "on_map": {
+      "en": "See on the map",
+      "pt": "Ver no mapa"
+    },
+    "directions": {
+      "en": "Directions",
+      "pt": "Rota"
+    },
+    "in_bucket": {
+      "en": "On my bucket list ✓",
+      "pt": "Na minha bucket list ✓"
+    },
+    "nearby": {
+      "en": "Nearby",
+      "pt": "Perto daqui"
+    },
+    "back": {
+      "en": "Back to",
+      "pt": "Voltar para"
+    },
+    "since": {
+      "en": "since",
+      "pt": "desde"
+    },
+    "when": {
+      "en": "When",
+      "pt": "Quando"
+    },
+    "where": {
+      "en": "Where",
+      "pt": "Onde"
+    },
+    "this_month": {
+      "en": "This month",
+      "pt": "Este mês"
+    },
+    "year_round": {
+      "en": "Year round",
+      "pt": "O ano todo"
+    },
+    "share": {
+      "en": "Share my list",
+      "pt": "Compartilhar minha lista"
+    },
+    "copied": {
+      "en": "Link copied",
+      "pt": "Link copiado"
+    },
+    "reset": {
+      "en": "Clear",
+      "pt": "Limpar"
+    },
+    "open_map": {
+      "en": "Open the full map",
+      "pt": "Abrir o mapa completo"
+    },
+    "explore": {
+      "en": "Explore",
+      "pt": "Explorar"
+    },
+    "read_more": {
+      "en": "Read more",
+      "pt": "Ler mais"
+    },
+    "featured": {
+      "en": "Start here",
+      "pt": "Comece por aqui"
+    },
+    "coming_up": {
+      "en": "Coming up",
+      "pt": "Em breve"
+    },
+    "in_numbers": {
+      "en": "Brisbane in numbers",
+      "pt": "Brisbane em números"
+    },
+    "theme": {
+      "en": "Toggle dark mode",
+      "pt": "Alternar modo escuro"
+    },
+    "lang": {
+      "en": "Português",
+      "pt": "English"
+    },
+    "menu": {
+      "en": "Menu",
+      "pt": "Menu"
+    },
+    "free": {
+      "en": "Free",
+      "pt": "Grátis"
+    },
+    "updated": {
+      "en": "Updated",
+      "pt": "Atualizado em"
+    },
+    "excluded_note": {
+      "en": "Not listed here, by principle: horse and greyhound racing, rodeos, livestock shows and other events built on using animals.",
+      "pt": "Não entram aqui, por princípio: corridas de cavalos e de galgos, rodeios, exposições de animais de criação e outros eventos baseados no uso de animais."
+    },
+    "table_month": {
+      "en": "Month",
+      "pt": "Mês"
+    },
+    "table_max": {
+      "en": "Mean max (°C)",
+      "pt": "Máx. média (°C)"
+    },
+    "table_min": {
+      "en": "Mean min (°C)",
+      "pt": "Mín. média (°C)"
+    },
+    "table_rain": {
+      "en": "Rain (mm)",
+      "pt": "Chuva (mm)"
+    },
+    "table_days": {
+      "en": "Rain days",
+      "pt": "Dias de chuva"
+    },
+    "see_all": {
+      "en": "See all",
+      "pt": "Ver todos"
+    },
+    "nojs": {
+      "en": "This guide uses JavaScript for its filters, maps and bucket list. The content itself is right here even without it.",
+      "pt": "Este guia usa JavaScript para filtros, mapas e bucket list. O conteúdo em si está aqui mesmo sem ele."
+    },
+    "visit": {
+      "en": "Visit",
+      "pt": "Visitar"
+    },
+    "kind": {
+      "en": "Kind",
+      "pt": "Tipo"
+    },
+    "postcode": {
+      "en": "Postcode",
+      "pt": "CEP"
+    },
+    "lga": {
+      "en": "City (council)",
+      "pt": "Cidade (prefeitura)"
+    },
+    "population": {
+      "en": "Population (2021 Census)",
+      "pt": "População (Censo 2021)"
+    },
+    "localities": {
+      "en": "localities",
+      "pt": "localidades"
+    },
+    "inner": {
+      "en": "Inner suburb",
+      "pt": "Bairro central"
+    },
+    "seat": {
+      "en": "Seat",
+      "pt": "Sede"
+    },
+    "area": {
+      "en": "Area",
+      "pt": "Área"
+    },
+    "suburb_of": {
+      "en": "Suburb of",
+      "pt": "Bairro de"
+    },
+    "az_kinds": {
+      "event": {
+        "en": "Event",
+        "pt": "Evento"
+      },
+      "history": {
+        "en": "History",
+        "pt": "História"
+      },
+      "transport": {
+        "en": "Transport",
+        "pt": "Transporte"
+      },
+      "climate": {
+        "en": "Climate",
+        "pt": "Clima"
+      },
+      "page": {
+        "en": "Page",
+        "pt": "Página"
+      }
+    },
+    "entries": {
+      "en": "entries",
+      "pt": "verbetes"
+    },
+    "contents": {
+      "en": "Contents",
+      "pt": "Conteúdo"
+    },
+    "search_site": {
+      "en": "Search Brisbanised",
+      "pt": "Buscar no Brisbanised"
+    },
+    "search_hint": {
+      "en": "Places, events, suburbs, topics…",
+      "pt": "Lugares, eventos, bairros, temas…"
+    },
+    "no_match": {
+      "en": "Nothing found for that search.",
+      "pt": "Nada encontrado para essa busca."
+    },
+    "highlights": {
+      "en": "Highlights",
+      "pt": "Destaques"
+    },
+    "did_you_know": {
+      "en": "Did you know?",
+      "pt": "Você sabia?"
+    },
+    "by_type": {
+      "en": "Explore by type",
+      "pt": "Explore por tipo"
+    },
+    "all_list": {
+      "en": "The full list",
+      "pt": "A lista completa"
+    },
+    "on_the_map": {
+      "en": "On the map",
+      "pt": "No mapa"
+    },
+    "photo": {
+      "en": "Photo",
+      "pt": "Foto"
+    },
+    "first_nations": {
+      "en": "First Nations perspective",
+      "pt": "Olhar dos povos originários"
+    },
+    "more_events": {
+      "en": "Also in",
+      "pt": "Também em"
+    },
+    "see_page": {
+      "en": "See the page",
+      "pt": "Ver a página"
+    },
+    "read_more_post": {
+      "en": "Read the post",
+      "pt": "Ler o post"
+    },
+    "posts": {
+      "en": "posts",
+      "pt": "posts"
+    },
+    "min_read": {
+      "en": "min read",
+      "pt": "min de leitura"
+    },
+    "start_here_do": {
+      "en": "Start with these",
+      "pt": "Comece por estes"
+    },
+    "everything": {
+      "en": "Everything to see",
+      "pt": "Tudo para ver"
+    },
+    "free_only": {
+      "en": "Free entry",
+      "pt": "Entrada grátis"
+    },
+    "more_filters": {
+      "en": "More filters",
+      "pt": "Mais filtros"
+    },
+    "section_f": {
+      "en": "Category",
+      "pt": "Categoria"
+    },
+    "time_now": {
+      "en": "Brisbane time",
+      "pt": "Hora em Brisbane"
+    },
+    "weather_now": {
+      "en": "Weather now",
+      "pt": "Tempo agora"
+    },
+    "feels": {
+      "en": "feels like",
+      "pt": "sensação de"
+    },
+    "humidity": {
+      "en": "humidity",
+      "pt": "umidade"
+    },
+    "wind": {
+      "en": "wind",
+      "pt": "vento"
+    },
+    "uv": {
+      "en": "UV",
+      "pt": "UV"
+    },
+    "rain_chance": {
+      "en": "rain",
+      "pt": "chuva"
+    },
+    "forecast": {
+      "en": "The next 7 days",
+      "pt": "Os próximos 7 dias"
+    },
+    "weather_credit": {
+      "en": "Live data: Open-Meteo. Official forecasts and warnings: Bureau of Meteorology.",
+      "pt": "Dados ao vivo: Open-Meteo. Previsões e alertas oficiais: Bureau of Meteorology."
+    },
+    "weather_off": {
+      "en": "Live weather could not be loaded. See the Bureau of Meteorology forecast.",
+      "pt": "Não foi possível carregar o tempo ao vivo. Veja a previsão do Bureau of Meteorology."
+    },
+    "tip_today": {
+      "en": "Idea for today",
+      "pt": "Ideia para hoje"
+    },
+    "beyond": {
+      "en": "Beyond Greater Brisbane",
+      "pt": "Além da Grande Brisbane"
+    },
+    "beyond_note": {
+      "en": "Not part of Greater Brisbane: these are the cities and regions around it.",
+      "pt": "Não fazem parte da Grande Brisbane: são as cidades e regiões ao redor."
+    },
+    "distance": {
+      "en": "from the CBD",
+      "pt": "do centro"
+    },
+    "sort_hint": {
+      "en": "Click a column title to sort.",
+      "pt": "Clique no título de uma coluna para ordenar."
+    },
+    "credits": {
+      "en": "Image credits",
+      "pt": "Créditos das imagens"
+    },
+    "go_to": {
+      "en": "Go to",
+      "pt": "Ir para"
+    },
+    "explore_live": {
+      "en": "Everything for daily life",
+      "pt": "Tudo para o dia a dia"
+    },
+    "post_of": {
+      "en": "Post",
+      "pt": "Post"
+    },
+    "group": {
+      "en": "Group",
+      "pt": "Grupo"
+    },
+    "sci_name": {
+      "en": "Scientific name",
+      "pt": "Nome científico"
+    },
+    "more_in": {
+      "en": "More in",
+      "pt": "Mais em"
+    },
+    "hero_art_alt": {
+      "en": "Illustration of Brisbane: the Wheel of Brisbane, the city towers and the Story Bridge over the river, a CityCat on the water, a magpie and an ibis",
+      "pt": "Ilustração de Brisbane: a roda-gigante Wheel of Brisbane, os prédios do centro e a Story Bridge sobre o rio, um CityCat na água, uma pega-australiana e um íbis"
+    },
+    "places_in": {
+      "en": "Places to visit in",
+      "pt": "Lugares para visitar em"
+    },
+    "nearest_places": {
+      "en": "Nearest places to visit",
+      "pt": "Lugares para visitar mais perto"
+    },
+    "nearby_localities": {
+      "en": "Neighbouring localities",
+      "pt": "Localidades vizinhas"
+    },
+    "same_postcode": {
+      "en": "Same postcode",
+      "pt": "Mesmo CEP"
+    },
+    "about_council": {
+      "en": "The council",
+      "pt": "A prefeitura"
+    },
+    "events_here": {
+      "en": "Events held here",
+      "pt": "Eventos que acontecem aqui"
+    },
+    "other_neighbours": {
+      "en": "Other neighbours of Brisbane",
+      "pt": "Outros vizinhos de Brisbane"
+    },
+    "closest_in_gb": {
+      "en": "Closest places to visit in Greater Brisbane",
+      "pt": "Lugares para visitar mais perto, na Grande Brisbane"
+    },
+    "suburb_note": {
+      "en": "Population figures are from the 2021 Census (Australian Bureau of Statistics). Distances are straight-line from the Brisbane CBD and between locality centres, so the trip by road is longer.",
+      "pt": "A população vem do Censo de 2021 (Australian Bureau of Statistics). As distâncias são em linha reta, a partir do centro de Brisbane e entre os centros das localidades, então o trajeto de carro é maior."
+    },
+    "known_for": {
+      "en": "Known for",
+      "pt": "Conhecido por"
+    },
+    "name_origin": {
+      "en": "Where the name comes from",
+      "pt": "De onde vem o nome"
+    },
+    "people_n": {
+      "en": "people",
+      "pt": "pessoas"
+    },
+    "people_cats_n": {
+      "en": "fields",
+      "pt": "áreas"
+    },
+    "people_all": {
+      "en": "Everyone",
+      "pt": "Todo mundo"
+    },
+    "people_note": {
+      "en": "Every card sticks to documented facts about the person's public role and cites its sources: the media, official bodies, institutions, the person's own official channels or, for pageants, the pageant itself. The list keeps growing.",
+      "pt": "Cada card se limita a fatos documentados sobre o papel público da pessoa e cita as fontes: imprensa, órgãos oficiais, instituições, os canais oficiais da própria pessoa ou, nos concursos de beleza, o próprio concurso. A lista continua crescendo."
+    },
+    "tie_label": {
+      "en": "Brisbane link",
+      "pt": "Ligação com Brisbane"
+    },
+    "people_rules_h": {
+      "en": "Who is on this list",
+      "pt": "Quem está nesta lista"
+    },
+    "people_rules_p": {
+      "en": "Everyone here is an important and relevant figure for Brisbane: widely known, popular, famous or important to the city, with or without a Wikipedia page. Each one meets at least one of these Brisbane criteria, and each card says which under \"Brisbane link\".",
+      "pt": "Todo mundo aqui é uma figura importante e relevante para Brisbane: muito conhecida, popular, famosa ou importante para a cidade, com ou sem página na Wikipédia. Cada pessoa cumpre pelo menos um destes critérios ligados a Brisbane, e cada card diz qual em \"Ligação com Brisbane\"."
+    },
+    "mayors_h": {
+      "en": "Mayors of Brisbane",
+      "pt": "Prefeitos de Brisbane"
+    },
+    "mayor_years": {
+      "en": "Years",
+      "pt": "Anos"
+    },
+    "mayor_name": {
+      "en": "Name",
+      "pt": "Nome"
+    },
+    "mayor_title": {
+      "en": "Title",
+      "pt": "Título"
+    },
+    "mayor_party": {
+      "en": "Party",
+      "pt": "Partido"
+    },
+    "mayor_note": {
+      "en": "Note",
+      "pt": "Nota"
+    },
+    "mayor_terms": {
+      "en": "terms in office, oldest first; click a column title to sort",
+      "pt": "mandatos, do mais antigo ao mais recente; clique no título de uma coluna para ordenar"
+    },
+    "p_role": {
+      "en": "Known for",
+      "pt": "Conhecido por"
+    },
+    "p_more": {
+      "en": "More",
+      "pt": "Mais"
+    },
+    "see_all_places": {
+      "en": "See all places",
+      "pt": "Ver todos os lugares"
+    },
+    "other_councils": {
+      "en": "The other councils of Greater Brisbane",
+      "pt": "As outras prefeituras da Grande Brisbane"
+    },
+    "gb": {
+      "en": "Greater Brisbane",
+      "pt": "Grande Brisbane"
+    },
+    "mayor_terms_short": {
+      "en": "terms",
+      "pt": "mandatos"
+    },
+    "edu_sector": {
+      "en": "Type",
+      "pt": "Tipo"
+    },
+    "edu_level": {
+      "en": "Level",
+      "pt": "Nível"
+    },
+    "edu_where": {
+      "en": "Where",
+      "pt": "Onde"
+    },
+    "edu_founded": {
+      "en": "Founded",
+      "pt": "Fundação"
+    },
+    "edu_items": {
+      "en": "institutions",
+      "pt": "instituições"
+    },
+    "h_listed": {
+      "en": "Listed",
+      "pt": "Tombado em"
+    },
+    "h_register": {
+      "en": "Register entry",
+      "pt": "Registro"
+    },
+    "h_items": {
+      "en": "heritage-listed places",
+      "pt": "lugares tombados"
+    },
+    "h_all": {
+      "en": "All heritage-listed places",
+      "pt": "Todos os lugares tombados"
+    },
+    "h_here": {
+      "en": "Heritage-listed places here",
+      "pt": "Lugares tombados aqui"
+    },
+    "h_private": {
+      "en": "Many of these places are private homes or working buildings: enjoy them from the street and respect the owners.",
+      "pt": "Muitos desses lugares são casas particulares ou prédios em uso: aprecie da calçada e respeite os donos."
+    },
+    "b_height": {
+      "en": "Height (m)",
+      "pt": "Altura (m)"
+    },
+    "b_floors": {
+      "en": "Floors",
+      "pt": "Andares"
+    },
+    "b_year": {
+      "en": "Completed",
+      "pt": "Conclusão"
+    },
+    "b_use": {
+      "en": "Use",
+      "pt": "Uso"
+    },
+    "b_items": {
+      "en": "buildings",
+      "pt": "prédios"
+    },
+    "b_all": {
+      "en": "Ranked by height",
+      "pt": "Em ordem de altura"
+    },
+    "b_200": {
+      "en": "over 200 m",
+      "pt": "acima de 200 m"
+    },
+    "b_construction": {
+      "en": "Under construction",
+      "pt": "Em construção"
+    },
+    "b_planned_note": {
+      "en": "Planned heights and dates can change; * marks a planned completion year.",
+      "pt": "Alturas e datas previstas podem mudar; * indica ano de conclusão previsto."
+    },
+    "major_h": {
+      "en": "Major events in Brisbane history",
+      "pt": "Grandes eventos da história de Brisbane"
+    },
+    "major_more": {
+      "en": "More major events",
+      "pt": "Outros grandes eventos"
+    },
+    "legacy": {
+      "en": "What it left behind",
+      "pt": "O que ficou"
+    },
+    "upcoming": {
+      "en": "Coming up",
+      "pt": "Em breve"
+    },
+    "listen": {
+      "en": "Listen",
+      "pt": "Ouvir"
+    },
+    "pause": {
+      "en": "Pause",
+      "pt": "Pausar"
+    },
+    "resume": {
+      "en": "Resume",
+      "pt": "Continuar"
+    },
+    "stop": {
+      "en": "Stop",
+      "pt": "Parar"
+    },
+    "share_page": {
+      "en": "Share",
+      "pt": "Compartilhar"
+    },
+    "vegan_guide_cta": {
+      "en": "Where to eat vegan: Brisbane Vegan Guide",
+      "pt": "Onde comer vegano: Brisbane Vegan Guide"
+    },
+    "no_voice": {
+      "en": "Your browser has no English voice installed. Chrome and Edge include one; on Windows you can add voices in Settings › Time & language › Speech.",
+      "pt": "Seu navegador não tem uma voz em português do Brasil instalada. O Chrome e o Edge já trazem uma; no Windows, dá para adicionar em Configurações › Hora e idioma › Fala."
+    },
+    "cal_widget": {
+      "en": "Coming up",
+      "pt": "Vem aí"
+    },
+    "cal_cta": {
+      "en": "See everything on the city calendar",
+      "pt": "Ver tudo no calendário da cidade"
+    },
+    "cal_holiday": {
+      "en": "Public holidays",
+      "pt": "Feriados"
+    },
+    "cal_school": {
+      "en": "School holidays",
+      "pt": "Férias escolares"
+    },
+    "cal_special": {
+      "en": "Special days",
+      "pt": "Datas especiais"
+    },
+    "cal_event": {
+      "en": "Events",
+      "pt": "Eventos"
+    },
+    "cal_kerb": {
+      "en": "Kerbside collection",
+      "pt": "Coleta de volumosos"
+    },
+    "cal_city": {
+      "en": "City services",
+      "pt": "Serviços da cidade"
+    },
+    "cal_show": {
+      "en": "Show on the calendar",
+      "pt": "Mostrar no calendário"
+    },
+    "cal_prev": {
+      "en": "Previous month",
+      "pt": "Mês anterior"
+    },
+    "cal_next": {
+      "en": "Next month",
+      "pt": "Próximo mês"
+    },
+    "cal_today": {
+      "en": "Today",
+      "pt": "Hoje"
+    },
+    "cal_month_fest": {
+      "en": "Also this month (dates to be confirmed)",
+      "pt": "Também neste mês (datas a confirmar)"
+    },
+    "cal_nothing": {
+      "en": "Nothing dated this month yet.",
+      "pt": "Ainda não há nada com data neste mês."
+    },
+    "cal_expected": {
+      "en": "expected",
+      "pt": "previsto"
+    },
+    "cal_kerb_t": {
+      "en": "Kerbside week {w}: items out",
+      "pt": "Coleta de volumosos, semana {w}: itens na calçada"
+    },
+    "cal_kerb_now": {
+      "en": "Kerbside this week",
+      "pt": "Volumosos esta semana"
+    },
+    "cal_note": {
+      "en": "Dates come from official sources and can change, so confirm with the organiser or the council before you go. Festivals without a confirmed date appear under their month.",
+      "pt": "As datas vêm de fontes oficiais e podem mudar, então confirme com o organizador ou a prefeitura antes de ir. Festivais sem data confirmada aparecem no mês em que costumam acontecer."
+    },
+    "cal_wd": {
+      "en": "Mon Tue Wed Thu Fri Sat Sun",
+      "pt": "seg ter qua qui sex sáb dom"
+    },
+    "bl_essentials": {
+      "en": "Essentials of Brisbane",
+      "pt": "Essenciais de Brisbane"
+    },
+    "bl_choose": {
+      "en": "1. Choose your list",
+      "pt": "1. Escolha a lista"
+    },
+    "bl_generate": {
+      "en": "2. Generate",
+      "pt": "2. Gere a lista"
+    },
+    "bl_print": {
+      "en": "Print or save as PDF",
+      "pt": "Imprimir ou salvar em PDF"
+    },
+    "bl_image": {
+      "en": "Download as image",
+      "pt": "Baixar como imagem"
+    },
+    "bl_tip": {
+      "en": "For a PDF, choose \"Save as PDF\" as the printer in the print window. The image is a PNG you can keep on your phone or print later.",
+      "pt": "Para ter um PDF, escolha \"Salvar como PDF\" como impressora na janela de impressão. A imagem é um PNG para guardar no celular ou imprimir depois."
+    },
+    "bl_preview": {
+      "en": "Preview",
+      "pt": "Prévia"
+    },
+    "bl_title": {
+      "en": "Brisbane bucket list",
+      "pt": "Bucket list de Brisbane"
+    },
+    "bl_items": {
+      "en": "{n} things to tick off",
+      "pt": "{n} itens para marcar"
+    },
+    "bl_name": {
+      "en": "Name",
+      "pt": "Nome"
+    },
+    "bl_start": {
+      "en": "Started on",
+      "pt": "Começou em"
+    },
+    "bl_foot": {
+      "en": "The encyclopedia and guide to Brisbane",
+      "pt": "A enciclopédia e guia de Brisbane"
+    },
+    "on_bucket": {
+      "en": "On the essentials bucket list",
+      "pt": "Está na bucket list dos essenciais"
+    },
+    "official_site": {
+      "en": "Official site",
+      "pt": "Site oficial"
+    }
+  },
+  "footer": {
+    "ack": {
+      "en": "We acknowledge the Turrbal and Yuggera peoples, Traditional Custodians of the land on which Brisbane stands, and pay our respects to Elders past and present.",
+      "pt": "Reconhecemos os povos Turrbal e Yuggera, guardiões tradicionais da terra onde Brisbane se ergue, e prestamos respeito aos seus anciãos de ontem e de hoje."
+    },
+    "principle": {
+      "en": "Every fact here is checked against at least two sources and cited on its page. We do not list events or venues built on using animals.",
+      "pt": "Cada fato aqui é checado em pelo menos duas fontes e citado na própria página. Não listamos eventos ou locais baseados no uso de animais."
+    },
+    "tag": {
+      "en": "Brisbanised (informal): adapted to, or adopting, the lifestyle, culture and quirks of Brisbane.",
+      "pt": "Brisbanised (informal): adaptado ao estilo de vida, à cultura e às manias de Brisbane, ou adotando-os."
+    }
+  },
+  "kinds": {
+    "cbd": {
+      "en": "City centre",
+      "pt": "Centro"
+    },
+    "suburb": {
+      "en": "Suburb",
+      "pt": "Bairro"
+    },
+    "town": {
+      "en": "Town centre",
+      "pt": "Centro urbano"
+    },
+    "rural": {
+      "en": "Rural locality",
+      "pt": "Localidade rural"
+    },
+    "island": {
+      "en": "Island",
+      "pt": "Ilha"
+    }
+  },
+  "site_short": {
+    "en": "ised",
+    "pt": "ised"
+  },
+  "seo_titles": {
+    "places": {
+      "en": "Brisbane landmarks: heritage buildings, bridges and monuments",
+      "pt": "Pontos turísticos de Brisbane: patrimônio, pontes e monumentos"
+    },
+    "parks": {
+      "en": "Brisbane parks and gardens: the complete list",
+      "pt": "Parques e jardins de Brisbane: a lista completa"
+    },
+    "beaches": {
+      "en": "Beaches near Brisbane: bayside beaches and islands",
+      "pt": "Praias perto de Brisbane: praias da baía e ilhas"
+    },
+    "museums": {
+      "en": "Brisbane museums, galleries and theatres",
+      "pt": "Museus, galerias e teatros de Brisbane"
+    },
+    "events": {
+      "en": "What's on in Brisbane: festivals and events by month",
+      "pt": "Agenda de Brisbane: festivais e eventos mês a mês"
+    },
+    "bucket": {
+      "en": "Brisbane bucket list: printable checklists by category (PDF or image)",
+      "pt": "Bucket list de Brisbane: listas para imprimir por categoria (PDF ou imagem)"
+    },
+    "map": {
+      "en": "Map of Brisbane attractions, parks, beaches and museums",
+      "pt": "Mapa de Brisbane: atrações, parques, praias e museus"
+    },
+    "transport": {
+      "en": "Getting around Brisbane: public transport, fares and the airport",
+      "pt": "Como se locomover em Brisbane: transporte público, tarifas e aeroporto"
+    },
+    "driving": {
+      "en": "Driving in Brisbane: licences, road rules, parking signs and traffic lights",
+      "pt": "Dirigir em Brisbane: carteira, regras de trânsito, placas de estacionamento e semáforos"
+    },
+    "climate": {
+      "en": "Brisbane climate: seasons, rain, storms and floods",
+      "pt": "Clima de Brisbane: estações, chuva, tempestades e enchentes"
+    },
+    "history": {
+      "en": "History of Brisbane: a timeline from Meanjin to 2032",
+      "pt": "História de Brisbane: linha do tempo de Meanjin a 2032"
+    },
+    "geography": {
+      "en": "Brisbane suburbs: the full list by council",
+      "pt": "Bairros de Brisbane: a lista completa por prefeitura"
+    },
+    "sites": {
+      "en": "The best websites about Brisbane: guides, news and services",
+      "pt": "Os melhores sites sobre Brisbane: guias, notícias e serviços"
+    },
+    "about": {
+      "en": "About Brisbanised",
+      "pt": "Sobre o Brisbanised"
+    },
+    "az": {
+      "en": "Brisbane A to Z index: every place, event and topic",
+      "pt": "Índice de A a Z: todos os lugares, eventos e temas de Brisbane"
+    },
+    "visit": {
+      "en": "Things to do in Brisbane: places to visit",
+      "pt": "O que fazer em Brisbane: lugares para visitar"
+    },
+    "wildlife": {
+      "en": "Brisbane wildlife: birds, possums, flying foxes and more",
+      "pt": "Fauna de Brisbane: aves, gambás, morcegos e mais"
+    },
+    "blog": {
+      "en": "Brisbane blog: curiosities and stories about the city",
+      "pt": "Blog de Brisbane: curiosidades e histórias da cidade"
+    },
+    "live": {
+      "en": "Living in Brisbane: a practical guide",
+      "pt": "Viver em Brisbane: guia prático"
+    },
+    "weather": {
+      "en": "Brisbane weather today: forecast, UV and warnings",
+      "pt": "Tempo em Brisbane hoje: previsão, UV e alertas"
+    },
+    "work": {
+      "en": "Working in Brisbane: jobs, pay and rights",
+      "pt": "Trabalhar em Brisbane: empregos, salário e direitos"
+    },
+    "taxes": {
+      "en": "Taxes in Brisbane and Australia: TFN, tax return and more",
+      "pt": "Impostos em Brisbane e na Austrália: TFN, declaração e mais"
+    },
+    "documents": {
+      "en": "Documents for living in Brisbane: visa, Medicare and licence",
+      "pt": "Documentos para viver em Brisbane: visto, Medicare e carteira"
+    },
+    "news": {
+      "en": "Brisbane news: where to follow the city",
+      "pt": "Notícias de Brisbane: onde acompanhar a cidade"
+    },
+    "people": {
+      "en": "People of Brisbane: leaders, artists, athletes and founders",
+      "pt": "Pessoas de Brisbane: líderes, artistas, atletas e fundadores"
+    },
+    "entertainment": {
+      "en": "Brisbane stadiums, live music venues and cinemas",
+      "pt": "Estádios, casas de show e cinemas de Brisbane"
+    },
+    "shopping": {
+      "en": "Shopping in Brisbane: centres, arcades and shopping streets",
+      "pt": "Compras em Brisbane: shoppings, galerias e ruas de comércio"
+    },
+    "sport": {
+      "en": "Sport and fitness in Brisbane: pools, sports centres, courts and more",
+      "pt": "Esporte em Brisbane: piscinas, centros esportivos, quadras e mais"
+    },
+    "flora": {
+      "en": "Brisbane flora: trees, flowers and native plants",
+      "pt": "Flora de Brisbane: árvores, flores e plantas nativas"
+    },
+    "art": {
+      "en": "Public art in Brisbane: sculptures, statues and murals",
+      "pt": "Arte pública em Brisbane: esculturas, estátuas e murais"
+    },
+    "education": {
+      "en": "Education in Brisbane: universities, TAFE, English colleges and schools",
+      "pt": "Educação em Brisbane: universidades, TAFE, escolas de inglês e colégios"
+    },
+    "heritage": {
+      "en": "Heritage-listed places in Brisbane: the Queensland Heritage Register",
+      "pt": "Patrimônio tombado em Brisbane: o Queensland Heritage Register"
+    },
+    "buildings": {
+      "en": "Brisbane skyscrapers: every major tower, ranked by height",
+      "pt": "Arranha-céus de Brisbane: as grandes torres em ranking de altura"
+    },
+    "dining": {
+      "en": "Iconic cafés and restaurants of Brisbane: heritage buildings, river views, local institutions",
+      "pt": "Cafés e restaurantes icônicos de Brisbane: prédios históricos, vista para o rio, instituições locais"
+    },
+    "waste": {
+      "en": "Bins, recycling and kerbside collection in Brisbane",
+      "pt": "Lixo, reciclagem e kerbside collection em Brisbane"
+    },
+    "facts": {
+      "en": "Facts and curiosities about Brisbane",
+      "pt": "Fatos e curiosidades sobre Brisbane"
+    },
+    "calendar": {
+      "en": "Brisbane city calendar: holidays, school holidays, events and kerbside collection",
+      "pt": "Calendário de Brisbane: feriados, férias escolares, eventos e coleta de volumosos"
+    },
+    "lookouts": {
+      "en": "Brisbane lookouts, observation decks and rooftop views",
+      "pt": "Mirantes de Brisbane: lookouts, deques de observação e rooftops com vista"
+    }
+  },
+  "detail_title": {
+    "en": "{name} · {type} in Brisbane",
+    "pt": "{name} · {type} em Brisbane"
+  },
+  "nb_kinds": {
+    "city": {
+      "en": "City",
+      "pt": "Cidade"
+    },
+    "region": {
+      "en": "Region",
+      "pt": "Região"
+    },
+    "shire": {
+      "en": "Shire",
+      "pt": "Condado (shire)"
+    }
+  },
+  "people_cats": {
+    "history": {
+      "en": "Historical figures",
+      "pt": "Personagens históricos"
+    },
+    "politics": {
+      "en": "Politics and public office",
+      "pt": "Política e cargos públicos"
+    },
+    "community": {
+      "en": "Community leaders and activists",
+      "pt": "Lideranças e ativistas"
+    },
+    "science": {
+      "en": "Science, medicine and education",
+      "pt": "Ciência, medicina e educação"
+    },
+    "music": {
+      "en": "Music",
+      "pt": "Música"
+    },
+    "screen": {
+      "en": "Screen and stage",
+      "pt": "Cinema, TV e palco"
+    },
+    "letters": {
+      "en": "Writers and artists",
+      "pt": "Escritores e artistas"
+    },
+    "media": {
+      "en": "Media and creators",
+      "pt": "Mídia e criadores"
+    },
+    "fashion": {
+      "en": "Fashion, models and pageants",
+      "pt": "Moda, modelos e concursos de beleza"
+    },
+    "sport": {
+      "en": "Sport",
+      "pt": "Esporte"
+    },
+    "business": {
+      "en": "Business and founders",
+      "pt": "Negócios e fundadores"
+    }
+  },
+  "people_rules": [
+    {
+      "en": "From Brisbane: born, raised or long based in Greater Brisbane (the City of Brisbane, Logan, Ipswich, Moreton Bay or Redland).",
+      "pt": "De Brisbane: nasceu, cresceu ou viveu por muito tempo na Grande Brisbane (City of Brisbane, Logan, Ipswich, Moreton Bay ou Redland)."
+    },
+    {
+      "en": "Important to Brisbane's community: shaped the city's institutions, culture, causes or communities, even without being a household name.",
+      "pt": "Importante para a comunidade de Brisbane: ajudou a moldar as instituições, a cultura, as causas ou as comunidades da cidade, mesmo sem ser um nome conhecido."
+    },
+    {
+      "en": "Represented Brisbane: elected for a Brisbane seat or council, played for a Brisbane team, or held an official Brisbane title, such as a pageant crown.",
+      "pt": "Representou Brisbane: foi eleito por uma cadeira ou prefeitura de Brisbane, jogou por um time de Brisbane ou teve um título oficial de Brisbane, como uma coroa de concurso de beleza."
+    }
+  ],
+  "mayor_titles": {
+    "mayor": {
+      "en": "Mayor",
+      "pt": "Prefeito"
+    },
+    "lord_mayor": {
+      "en": "Lord Mayor",
+      "pt": "Lord Mayor"
+    }
+  },
+  "edu_types": {
+    "university": {
+      "en": "University",
+      "pt": "Universidade"
+    },
+    "tafe": {
+      "en": "TAFE",
+      "pt": "TAFE"
+    },
+    "vet": {
+      "en": "Vocational college",
+      "pt": "Faculdade técnica"
+    },
+    "english": {
+      "en": "English college",
+      "pt": "Escola de inglês"
+    },
+    "state": {
+      "en": "State school",
+      "pt": "Escola pública"
+    },
+    "catholic": {
+      "en": "Catholic school",
+      "pt": "Escola católica"
+    },
+    "independent": {
+      "en": "Independent school",
+      "pt": "Escola particular"
+    }
+  },
+  "edu_levels": {
+    "secondary": {
+      "en": "Secondary",
+      "pt": "Ensino médio"
+    },
+    "combined": {
+      "en": "Prep to Year 12",
+      "pt": "Prep ao Year 12"
+    },
+    "primary": {
+      "en": "Primary",
+      "pt": "Ensino fundamental"
+    },
+    "special": {
+      "en": "Special school",
+      "pt": "Escola especial"
+    }
+  },
+  "edu_gender": {
+    "boys": {
+      "en": "Boys",
+      "pt": "Masculina"
+    },
+    "girls": {
+      "en": "Girls",
+      "pt": "Feminina"
+    }
+  },
+  "b_uses": {
+    "residential": {
+      "en": "Residential",
+      "pt": "Residencial"
+    },
+    "office": {
+      "en": "Offices",
+      "pt": "Escritórios"
+    },
+    "hotel": {
+      "en": "Hotel",
+      "pt": "Hotel"
+    },
+    "mixed": {
+      "en": "Mixed use",
+      "pt": "Uso misto"
+    }
+  },
+  "major_kinds": {
+    "sport": {
+      "en": "Sport",
+      "pt": "Esporte"
+    },
+    "expo": {
+      "en": "World expo",
+      "pt": "Exposição mundial"
+    },
+    "summit": {
+      "en": "Summit",
+      "pt": "Cúpula"
+    },
+    "culture": {
+      "en": "Culture",
+      "pt": "Cultura"
+    }
+  }
+}

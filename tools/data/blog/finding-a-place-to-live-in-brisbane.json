@@ -1,0 +1,433 @@
+{
+ "slug": "finding-a-place-to-live-in-brisbane",
+ "order": 27,
+ "date": "2026-11-30",
+ "title": {
+  "en": "Finding a place to live in Brisbane",
+  "pt": "Como encontrar onde morar em Brisbane"
+ },
+ "dek": {
+  "en": "Share houses, studios and granny flats, where to search, how to dodge scams, how to read a suburb, and the rules that protect renters in Queensland: a practical, checked guide to your first Brisbane home.",
+  "pt": "Casas compartilhadas, estúdios e edículas, onde procurar, como fugir de golpes, como avaliar um bairro e as regras que protegem quem aluga em Queensland: um guia prático e checado para o seu primeiro lar em Brisbane."
+ },
+ "image": "File:Queenslanders in Sherwood, Queensland, 2025, 01.jpg",
+ "intro": {
+  "en": "Finding a home is the first big project for almost everyone who moves to Brisbane, and in a city where only about one rental in a hundred sits empty, it rewards a plan. The good news: Queensland's renting rules are written down and fairly clear, the tools to check a street are free, and two organisations exist precisely to answer renters' questions.\n\nThis guide walks through the whole search, from choosing between a share house, a studio and a granny flat to the first week with the keys, with the facts as of November 2026. The rules come from the bodies that set and explain them, chiefly the Residential Tenancies Authority (RTA) and Tenants Queensland. Nothing here is legal or financial advice; where the stakes are high, the text points you to the people whose job it is to help, for free.",
+  "pt": "Encontrar onde morar é o primeiro grande projeto de quase todo mundo que se muda para Brisbane, e numa cidade onde só cerca de um imóvel para alugar em cada cem está vago, ter um plano faz diferença. A boa notícia: as regras de aluguel de Queensland estão escritas e são bem claras, as ferramentas para avaliar uma rua são gratuitas e existem duas organizações criadas justamente para responder às dúvidas de quem aluga.\n\nEste guia percorre a busca inteira, da escolha entre casa compartilhada, estúdio e edícula até a primeira semana com a chave na mão, com os fatos de novembro de 2026. As regras vêm dos órgãos que as definem e explicam, principalmente a Residential Tenancies Authority (RTA) e a Tenants Queensland. Nada aqui é conselho jurídico ou financeiro; quando o assunto pesa, o texto indica quem tem a função de ajudar, de graça."
+ },
+ "items": [
+  {
+   "title": {
+    "en": "Start with the numbers, and a plan B",
+    "pt": "Comece pelos números, e tenha um plano B"
+   },
+   "text": {
+    "en": "Brisbane's rental market is tight, so it pays to know the numbers before the first inspection. The Residential Tenancies Authority (RTA), the state body that holds rental bonds, put the median weekly rent on new bonds across Queensland at $650 at 30 June 2026. Advertised rents in Brisbane run higher: SQM Research measured the city's combined asking rent at about $754 a week in September 2026, with a vacancy rate of 0.9% that month and 1.0% in October. Medians hide a wide range, so look up the exact postcode and type of home in the RTA's median rents quick finder, updated every quarter.\n\nTwo practical consequences. Start looking as early as you can, and book somewhere short-term for your first weeks: the federal Study Australia guide suggests a hotel, hostel or serviced stay as a base while you search, and the advice works just as well for people who are not students. A base in the city lets you see places in person, which is half the battle.",
+    "pt": "O mercado de aluguel de Brisbane está apertado, então vale conhecer os números antes da primeira visita. A Residential Tenancies Authority (RTA), o órgão estadual que guarda as cauções de aluguel, calculou o aluguel semanal mediano dos novos contratos em Queensland em 650 dólares em 30 de junho de 2026. Nos anúncios de Brisbane o valor é mais alto: a SQM Research mediu o aluguel pedido na cidade, somando casas e apartamentos, em cerca de 754 dólares por semana em setembro de 2026, com taxa de vacância de 0,9% naquele mês e de 1,0% em outubro. Mediana esconde muita variação, então consulte o código postal e o tipo de imóvel exatos no median rents quick finder da RTA, atualizado a cada trimestre.\n\nDuas consequências práticas. Comece a procurar o quanto antes e reserve algo temporário para as primeiras semanas: o guia federal Study Australia sugere hotel, hostel ou apart-hotel como base enquanto se procura, e o conselho serve igualmente para quem não é estudante. Estar na cidade permite visitar os imóveis pessoalmente, e isso já é meio caminho andado."
+   },
+   "sources": [
+    {
+     "t": "RTA Annual Report 2025–26 — Residential Tenancies Authority",
+     "u": "https://www.rta.qld.gov.au/sites/default/files/2026-09/RTA-Annual-Report-2025-26.pdf"
+    },
+    {
+     "t": "Median rents quick finder — Residential Tenancies Authority",
+     "u": "https://www.rta.qld.gov.au/forms-resources/rta-data-releases/median-rents-quick-finder"
+    },
+    {
+     "t": "Sydney leads easing rental conditions while smaller capitals stay tight — Australian Broker News",
+     "u": "https://www.brokernews.com.au/news/breaking-news/sydney-leads-easing-rental-conditions-while-smaller-capitals-stay-tight-290136.aspx"
+    },
+    {
+     "t": "Rental vacancy rate rises to 1.5% as Sydney and Melbourne ease — Australian Broker News",
+     "u": "https://www.brokernews.com.au/news/breaking-news/rental-vacancy-rate-rises-to-1-5-as-sydney-and-melbourne-ease-290337.aspx"
+    },
+    {
+     "t": "Accommodation — Study Australia",
+     "u": "https://www.studyaustralia.gov.au/en/life-in-australia/accommodation"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Share house, studio, granny flat or student room?",
+    "pt": "Casa compartilhada, estúdio, edícula ou quarto de estudante?"
+   },
+   "text": {
+    "en": "Most newcomers start in one of five kinds of home. A room in a share house is usually the cheapest way in and comes with instant company, plus a roster for the bins. A studio or one-bedroom unit buys privacy at a higher price. A granny flat, the self-contained secondary dwelling in someone's backyard, can be rented to people outside the owner's household since a state planning change of 2022, as long as it has the right approvals and smoke alarms, according to the RTA. Students can also choose purpose-built student accommodation, often furnished and with bills included, or a homestay with a local family, usually with meals; Study Queensland lists both, and Study Australia suggests checking whether a homestay provider follows recognised standards.\n\nBefore you start scrolling, decide which two of these three matter most: location, price and space. It is rare to get all three, and knowing your two saves a lot of weekends.",
+    "pt": "Quase todo mundo que chega começa por um de cinco tipos de moradia. Um quarto numa casa compartilhada (share house) costuma ser a porta de entrada mais barata e já vem com companhia, além de uma escala para pôr o lixo para fora. Um estúdio ou apartamento de um quarto compra privacidade por um preço maior. Uma edícula (granny flat), a casinha independente no quintal de alguém, pode ser alugada a quem não é da família do dono desde uma mudança nas regras de planejamento do estado em 2022, desde que tenha as aprovações e os detectores de fumaça exigidos, segundo a RTA. Estudantes também podem escolher as residências estudantis construídas para isso, muitas vezes mobiliadas e com contas incluídas, ou uma homestay com uma família local, geralmente com refeições; o Study Queensland lista as duas opções, e o Study Australia sugere verificar se a empresa de homestay segue padrões reconhecidos.\n\nAntes de começar a rolar a tela, decida quais dois destes três itens importam mais: localização, preço e espaço. É raro conseguir os três, e saber os seus dois economiza muitos fins de semana."
+   },
+   "sources": [
+    {
+     "t": "Secondary dwellings — Residential Tenancies Authority",
+     "u": "https://rta.qld.gov.au/before-renting/tenancy-agreements/secondary-dwellings"
+    },
+    {
+     "t": "Granny flats for rent — Queensland Government",
+     "u": "https://statements.qld.gov.au/statements/96181"
+    },
+    {
+     "t": "Find student accommodation in Queensland — Study Queensland",
+     "u": "https://qldstudenthub.qld.gov.au/live/student-accommodation"
+    },
+    {
+     "t": "Accommodation — Study Australia",
+     "u": "https://www.studyaustralia.gov.au/en/life-in-australia/accommodation"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "In a share house, know which kind of renter you are",
+    "pt": "Na casa compartilhada, saiba que tipo de inquilino você é"
+   },
+   "text": {
+    "en": "In a share house, the paperwork decides your rights. Tenants Queensland, the state's free renters' advice service, describes four situations. Co-tenants are all named on the agreement with the agent or owner. A sub-tenant rents from a head tenant who has the owner's permission, and that head tenant takes on the owner's duties towards the sub-tenant, from the written agreement to the bond receipt. A rooming accommodation resident rents a room and shares facilities, generally where four or more rooms are let or the provider lives elsewhere. A boarder or lodger rents from someone who lives in the home and lets three rooms or fewer, and is not covered by the tenancy law except for the bond, which still has to be lodged with the RTA within 10 days.\n\nAsk which one you will be before you pay anything. If the answer is vague, Tenants Queensland can help you work it out, and the Queensland Civil and Administrative Tribunal (QCAT) can decide it if there is a dispute.",
+    "pt": "Numa casa compartilhada, é a papelada que define os seus direitos. A Tenants Queensland, o serviço gratuito de orientação a inquilinos do estado, descreve quatro situações. Co-inquilinos (co-tenants) estão todos no contrato com a imobiliária ou o dono. O subinquilino (sub-tenant) aluga de um inquilino principal (head tenant) que tem a permissão do dono, e esse inquilino principal assume diante dele os deveres do dono, do contrato escrito ao recibo da caução. O morador de rooming accommodation aluga um quarto e divide as áreas comuns, em geral quando há quatro ou mais quartos para alugar ou quando quem aluga não mora no local. O boarder ou lodger aluga de alguém que mora na casa e aluga três quartos ou menos, e não é coberto pela lei de locação, a não ser pela caução, que mesmo assim precisa ser depositada na RTA em até 10 dias.\n\nPergunte em qual situação você vai ficar antes de pagar qualquer coisa. Se a resposta for vaga, a Tenants Queensland ajuda a esclarecer, e o Queensland Civil and Administrative Tribunal (QCAT), o tribunal administrativo do estado, pode decidir se houver disputa."
+   },
+   "sources": [
+    {
+     "t": "Share housing: your legal status — Tenants Queensland",
+     "u": "https://tenantsqld.org.au/share-housing-your-legal-status/"
+    },
+    {
+     "t": "Sub-letting fact sheet — Residential Tenancies Authority",
+     "u": "https://www.rta.qld.gov.au/forms-resources/factsheets/sub-letting-fact-sheet"
+    },
+    {
+     "t": "Rooming accommodation coverage fact sheet — Residential Tenancies Authority",
+     "u": "https://rta.qld.gov.au/forms-resources/factsheets/rooming-accommodation-coverage-fact-sheet"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Where to look",
+    "pt": "Onde procurar"
+   },
+   "text": {
+    "en": "Most rentals let through agencies appear on realestate.com.au and Domain, where you can filter by suburb, price, bedrooms and pets and set up alerts; rooms in share houses gather on Flatmates.com.au, which Study Queensland also points students to, along with their university's housing service. Classifieds such as Gumtree and Facebook groups, including the community groups many Brazilians use, can turn up good private rooms, but the RTA has warned that scammers use Facebook, Marketplace included, to advertise rentals that do not exist, so treat those listings with extra care (more in the next item).\n\nWhatever the platform, the law is on your side in one respect. Since 6 June 2024, every Queensland rental must be advertised at a fixed price, and owners and agents may not advertise a price range, run a rent auction, or invite, encourage or accept offers above the advertised rent. Offers below it are allowed. If you see a 'make an offer' listing, you can report it to the RTA.",
+    "pt": "A maioria dos imóveis alugados por imobiliária aparece no realestate.com.au e no Domain, onde dá para filtrar por bairro, preço, número de quartos e animais de estimação e criar alertas; os quartos em casas compartilhadas se concentram no Flatmates.com.au, que o Study Queensland também indica aos estudantes, junto com o serviço de moradia da própria universidade. Classificados como o Gumtree e grupos de Facebook, incluindo os grupos da comunidade que muitos brasileiros usam, podem render bons quartos particulares, mas a RTA já alertou que golpistas usam o Facebook, inclusive o Marketplace, para anunciar imóveis que não existem, então redobre o cuidado com esses anúncios (mais sobre isso no próximo item).\n\nSeja qual for a plataforma, num ponto a lei está do seu lado. Desde 6 de junho de 2024, todo imóvel para alugar em Queensland precisa ser anunciado com preço fixo, e donos e imobiliárias não podem anunciar uma faixa de preço, fazer leilão de aluguel nem convidar, incentivar ou aceitar ofertas acima do valor anunciado. Ofertas abaixo são permitidas. Se encontrar um anúncio do tipo 'faça sua oferta', você pode denunciá-lo à RTA."
+   },
+   "sources": [
+    {
+     "t": "Find student accommodation in Queensland — Study Queensland",
+     "u": "https://qldstudenthub.qld.gov.au/live/student-accommodation"
+    },
+    {
+     "t": "RTA issues rental scam warning — Residential Tenancies Authority",
+     "u": "https://www.rta.qld.gov.au/news/2025/06/05/rta-issues-rental-scam-warning"
+    },
+    {
+     "t": "Rent bidding — Residential Tenancies Authority",
+     "u": "https://rta.qld.gov.au/before-renting/choosing-a-rental-property/rent-bidding"
+    },
+    {
+     "t": "New rental laws commenced 6 June 2024 — Residential Tenancies Authority",
+     "u": "https://www.rta.qld.gov.au/news/2024/06/17/new-rental-laws-commenced-6-june-2024"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Spot the scam before it spots you",
+    "pt": "Descubra o golpe antes que ele descubra você"
+   },
+   "text": {
+    "en": "Rental scams follow tight markets, and the RTA's warning signs are worth memorising: a rent that seems too good to be true, an advertiser with an excuse for why you can't see the place, a personal email address instead of an agency one, pressure to sign and pay quickly, requests for personal information through social media, and any request for an application fee, which owners and agents cannot charge.\n\nThe RTA's advice: search the address and run a reverse image search on the photos, contact the agency through its official website or office, inspect in person or by video walkthrough (if you are still overseas, a friend can go for you), and get the tenancy agreement before you pay any money, with a receipt for everything you do pay. The bond goes to the RTA, and you can lodge it yourself through RTA Web Services. If you have been caught, call your bank at once and report it through ReportCyber or to Policelink on 131 444.",
+    "pt": "Golpe de aluguel acompanha mercado apertado, e vale decorar os sinais de alerta da RTA: um aluguel bom demais para ser verdade, um anunciante que sempre tem uma desculpa para você não ver o imóvel, um e-mail pessoal em vez do e-mail de uma imobiliária, pressa para assinar e pagar, pedidos de dados pessoais por rede social e qualquer cobrança de taxa de inscrição, que donos e imobiliárias não podem cobrar.\n\nO que a RTA recomenda: pesquise o endereço e faça uma busca reversa das fotos, procure a imobiliária pelo site oficial ou no escritório, visite pessoalmente ou por vídeo ao vivo (se você ainda estiver fora do país, um amigo pode ir no seu lugar) e receba o contrato antes de pagar qualquer valor, com recibo de tudo o que pagar. A caução vai para a RTA, e você mesmo pode depositá-la pelo RTA Web Services. Se cair num golpe, ligue para o banco na hora e registre a ocorrência pelo ReportCyber ou pelo Policelink, no 131 444."
+   },
+   "sources": [
+    {
+     "t": "Rental scams — Residential Tenancies Authority",
+     "u": "https://www.rta.qld.gov.au/before-renting/choosing-a-rental-property/rental-scams"
+    },
+    {
+     "t": "RTA issues rental scam warning — Residential Tenancies Authority",
+     "u": "https://www.rta.qld.gov.au/news/2025/06/05/rta-issues-rental-scam-warning"
+    },
+    {
+     "t": "Accommodation — Study Australia",
+     "u": "https://www.studyaustralia.gov.au/en/life-in-australia/accommodation"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Choose the commute, not just the suburb",
+    "pt": "Escolha o trajeto, não só o bairro"
+   },
+   "text": {
+    "en": "Every Translink trip costs 50 cents, whatever the distance, so the real price of a suburb is time. Suburbs along the busways, such as <a href=\"../suburbs/woolloongabba.html\">Woolloongabba</a> and <a href=\"../suburbs/kelvin-grove.html\">Kelvin Grove</a>, get frequent buses, and the Brisbane Metro runs on those busways: the M1 between Roma Street and Eight Mile Plains and the M2 between the RBWH and UQ Lakes. Riverside suburbs such as <a href=\"../suburbs/new-farm.html\">New Farm</a>, <a href=\"../suburbs/bulimba.html\">Bulimba</a> and <a href=\"../suburbs/west-end.html\">West End</a> have CityCat stops, and suburbs with a train station, such as <a href=\"../suburbs/toowong.html\">Toowong</a>, <a href=\"../suburbs/indooroopilly.html\">Indooroopilly</a> and <a href=\"../suburbs/nundah.html\">Nundah</a>, sit on lines that run straight through the CBD.\n\nBefore you apply, plan the trip to work or study in the Translink app for a weekday at peak hour, not a quiet Sunday, and then try it once for real. Our <a href=\"../transport.html\">transport page</a> explains the whole network, and every suburb page on this site shows its council, its straight-line distance from the CBD and what is nearby.",
+    "pt": "Toda viagem da Translink custa 50 centavos, seja qual for a distância, então o preço de verdade de um bairro é o tempo. Bairros ao longo dos corredores exclusivos de ônibus (busways), como <a href=\"../bairros/woolloongabba.html\">Woolloongabba</a> e <a href=\"../bairros/kelvin-grove.html\">Kelvin Grove</a>, têm ônibus frequentes, e o Brisbane Metro roda nesses corredores: a linha M1 entre Roma Street e Eight Mile Plains e a M2 entre o hospital RBWH e UQ Lakes. Bairros à beira do rio, como <a href=\"../bairros/new-farm.html\">New Farm</a>, <a href=\"../bairros/bulimba.html\">Bulimba</a> e <a href=\"../bairros/west-end.html\">West End</a>, têm paradas do CityCat, e bairros com estação de trem, como <a href=\"../bairros/toowong.html\">Toowong</a>, <a href=\"../bairros/indooroopilly.html\">Indooroopilly</a> e <a href=\"../bairros/nundah.html\">Nundah</a>, ficam em linhas que atravessam direto o centro.\n\nAntes de se candidatar a um imóvel, simule no app da Translink o trajeto até o trabalho ou a faculdade num dia útil em horário de pico, e não num domingo tranquilo, e depois faça o percurso uma vez de verdade. A nossa <a href=\"../transporte.html\">página de transporte</a> explica a rede inteira, e cada página de bairro deste site mostra a prefeitura, a distância em linha reta até o centro e o que há por perto."
+   },
+   "sources": [
+    {
+     "t": "50 cent fares — Translink",
+     "u": "https://translink.com.au/tickets-and-fares/50-cent-fares"
+    },
+    {
+     "t": "Brisbane Metro — Brisbane City Council",
+     "u": "https://metro.brisbane.qld.gov.au/"
+    },
+    {
+     "t": "Transport — Brisbanised",
+     "u": "https://brisbanised.com/transport.html"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Look up the flood map first",
+    "pt": "Consulte o mapa de alagamentos primeiro"
+   },
+   "text": {
+    "en": "Brisbane is a river city, and in the February 2022 floods Brisbane City Council counted more than 20,000 properties affected across 179 suburbs. So before you fall for a place, type its address into the council's free Flood Awareness Map. It rates river, creek and storm-tide flooding by likelihood, from high (about a 1 in 20 chance each year) to very low (about 1 in 2,000), and rates overland flow, the rainwater that runs across streets and yards in a downpour, by impact. It does not show how deep or fast the water would be.\n\nThe map covers only the City of Brisbane. The other councils of Greater Brisbane, <a href=\"../councils/ipswich.html\">Ipswich</a>, <a href=\"../councils/logan.html\">Logan</a>, <a href=\"../councils/moreton-bay.html\">Moreton Bay</a> and <a href=\"../councils/redlands.html\">Redland</a>, publish their own flood information, and the Queensland Government lists them in one place. It is also fair to ask the agent, and the neighbours, whether the home was affected in 2011 or 2022.",
+    "pt": "Brisbane é uma cidade de rio, e nas cheias de fevereiro de 2022 a Brisbane City Council contou mais de 20 mil imóveis atingidos em 179 bairros. Então, antes de se apaixonar por um imóvel, digite o endereço no Flood Awareness Map, o mapa gratuito de alagamentos da prefeitura. Ele classifica as cheias de rio, de córrego e de maré de tempestade pela probabilidade, de alta (cerca de 1 chance em 20 por ano) a muito baixa (cerca de 1 em 2.000), e classifica pelo impacto o escoamento superficial (overland flow), a água da chuva que corre pelas ruas e quintais num temporal. Ele não mostra a profundidade nem a velocidade da água.\n\nO mapa cobre só a City of Brisbane. As outras prefeituras da Grande Brisbane, <a href=\"../prefeituras/ipswich.html\">Ipswich</a>, <a href=\"../prefeituras/logan.html\">Logan</a>, <a href=\"../prefeituras/moreton-bay.html\">Moreton Bay</a> e <a href=\"../prefeituras/redlands.html\">Redland</a>, publicam as próprias informações sobre cheias, e o governo de Queensland reúne todas numa só página. Também vale perguntar à imobiliária, e aos vizinhos, se o imóvel foi atingido em 2011 ou em 2022."
+   },
+   "sources": [
+    {
+     "t": "Understanding flood likelihood and impact — Brisbane City Council",
+     "u": "https://www.brisbane.qld.gov.au/planning-and-building/planning-guidelines-and-tools/flood-awareness-map"
+    },
+    {
+     "t": "Flood maps and property reports — Brisbane City Council",
+     "u": "https://www.brisbane.qld.gov.au/community-support-and-safety/natural-disasters-and-emergencies/flooding-in-brisbane/flood-maps-and-reports"
+    },
+    {
+     "t": "Local government flood maps and data — Queensland Government",
+     "u": "https://www.qld.gov.au/emergency/dealing-disasters/disaster-types/flood/flood-aware/understand-your-flood-risk/local-government-flood-maps-and-data"
+    },
+    {
+     "t": "Brisbane's FloodSmart Future Strategy: 2023 update — Brisbane City Council",
+     "u": "https://www.brisbane.qld.gov.au/content/dam/brisbanecitycouncil/corpwebsite/about-council/documents/brisbanes-floodsmart-future-update-2023.pdf.coredownload.pdf"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Listen for the planes, and the trains",
+    "pt": "Preste atenção nos aviões, e nos trens"
+   },
+   "text": {
+    "en": "Brisbane Airport operates 24 hours a day with no curfew, and its two runways send flights over different parts of the city. Airservices Australia's free WebTrak lets you type in an address and see where aircraft actually fly, how high, and the noise levels recorded by nearby monitors, with history you can filter by month, time of day, and weekday or weekend. Brisbane Airport points residents to the same tool.\n\nCheck it, then visit the street at the hours you would actually be home: early morning, evening and the weekend. The same test works for the things no map shows well, such as a busy arterial road, a railway line, a school drop-off zone or a nightlife strip, all of which are great to live near and less great to live right next to.",
+    "pt": "O aeroporto de Brisbane funciona 24 horas por dia, sem toque de recolher, e as suas duas pistas mandam voos por cima de partes diferentes da cidade. O WebTrak, ferramenta gratuita da Airservices Australia, deixa você digitar um endereço e ver por onde os aviões passam de fato, a que altura e o nível de ruído registrado pelos monitores próximos, com um histórico que dá para filtrar por mês, horário e dia útil ou fim de semana. O próprio aeroporto de Brisbane indica essa ferramenta aos moradores.\n\nConsulte o WebTrak e depois visite a rua nos horários em que você estaria em casa de verdade: de manhã cedo, à noite e no fim de semana. O mesmo teste vale para o que nenhum mapa mostra bem, como uma avenida movimentada, uma linha de trem, a fila de carros na porta de uma escola ou uma rua de bares, ótimos para morar perto e nem tanto para morar colado."
+   },
+   "sources": [
+    {
+     "t": "WebTrak — Airservices Australia",
+     "u": "https://www.airservicesaustralia.com/aircraftnoise/webtrak/"
+    },
+    {
+     "t": "Noise monitors — Brisbane Airport",
+     "u": "https://www.bne.com.au/corporate/community-and-environment/flight-paths-aircraft-noise/noise-management"
+    },
+    {
+     "t": "Brisbane Airport — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Brisbane_Airport"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Have children? Check the school catchment",
+    "pt": "Tem filhos? Confira a área da escola"
+   },
+   "text": {
+    "en": "Every Queensland state school has a catchment, the area where its core intake of students must live, and the system is designed so that every student can enrol at their local state school, the one closest to home by the shortest road route. Enrolling outside the catchment is possible but not guaranteed. Schools that are close to capacity use a School Enrolment Management Plan to limit out-of-catchment places, and they may ask for proof of residence, such as a current lease.\n\nSo if a particular school matters to you, check the address on the Queensland Government's EdMap before you sign anything, and look up whether that school has an enrolment management plan. Catchments are a state-school system; non-state schools set their own enrolment rules.",
+    "pt": "Toda escola estadual de Queensland tem uma área de abrangência (catchment), a região onde precisam morar os alunos que formam a base das matrículas, e o sistema foi feito para que todo estudante consiga se matricular na sua escola estadual local, a mais próxima de casa pelo caminho mais curto de rua. Matricular-se fora da área é possível, mas não garantido. Escolas perto da lotação usam um School Enrolment Management Plan para limitar as vagas de quem mora fora da área, e podem pedir comprovante de residência, como o contrato de aluguel em vigor.\n\nEntão, se uma escola em especial importa para você, confira o endereço no EdMap, do governo de Queensland, antes de assinar qualquer coisa, e veja se aquela escola tem um plano de gestão de matrículas. As áreas de abrangência são um sistema das escolas estaduais; as escolas não estaduais definem as próprias regras de matrícula."
+   },
+   "sources": [
+    {
+     "t": "School catchment areas — Queensland Government",
+     "u": "https://www.qld.gov.au/education/schools/find/enrolment/catchment"
+    },
+    {
+     "t": "School enrolment management plans — Queensland Department of Education",
+     "u": "https://education.qld.gov.au/parents-and-carers/enrolment/management-plans"
+    },
+    {
+     "t": "EdMap — Queensland Government Statistician's Office",
+     "u": "https://www.qgso.qld.gov.au/maps/edmap/"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "What to check at the inspection",
+    "pt": "O que conferir na visita"
+   },
+   "text": {
+    "en": "Since 1 September 2024, every Queensland rental must meet minimum housing standards. In the RTA's list, the home must be weatherproof and structurally sound, in good repair, and free of vermin, damp and mould; have working locks or latches on external doors and on windows that can be reached without a ladder; have privacy coverings where you would expect them, such as bedrooms; have hot and cold drinkable water, adequate plumbing and a private bathroom with a flushing toilet; and, if there is a kitchen, a working cooktop. Rentals must also have interconnected photoelectric smoke alarms.\n\nUse the inspection to check: run the taps, open the windows, try the locks, look inside the wardrobes and at the ceilings for mould or water stains. Then add the Brisbane extras: ceiling fans or air conditioning for summer, insect screens, phone signal in every room, and which way the living areas face. Ask, too, whether the home is individually metered and water-efficient, because, under RTA rules, that decides whether you pay for the water you use.",
+    "pt": "Desde 1º de setembro de 2024, todo imóvel alugado em Queensland precisa cumprir padrões mínimos de moradia. Pela lista da RTA, o imóvel precisa ser à prova de chuva e estruturalmente seguro, estar em bom estado e livre de pragas, umidade e mofo; ter fechaduras ou trincos funcionando nas portas externas e nas janelas que dá para alcançar sem escada; ter cortinas ou persianas onde se espera privacidade, como nos quartos; ter água quente e fria potável, encanamento adequado e banheiro com privacidade e descarga; e, se houver cozinha, um fogão (cooktop) funcionando. O imóvel alugado também precisa ter detectores de fumaça fotoelétricos interligados.\n\nUse a visita para conferir: abra as torneiras, abra as janelas, teste as fechaduras, olhe dentro dos armários e no teto em busca de mofo ou manchas de infiltração. Depois, os extras de Brisbane: ventilador de teto ou ar-condicionado para o verão, telas contra insetos, sinal de celular em todos os cômodos e para que lado ficam as áreas de estar. Pergunte também se o imóvel tem hidrômetro individual e é eficiente no uso de água, porque, pelas regras da RTA, é isso que decide se você paga pela água que consome."
+   },
+   "sources": [
+    {
+     "t": "Minimum housing standards — Residential Tenancies Authority",
+     "u": "https://www.rta.qld.gov.au/during-a-tenancy/maintenance-and-repairs/minimum-housing-standards"
+    },
+    {
+     "t": "Minimum housing standards in Queensland — Tenants Queensland",
+     "u": "https://tenantsqld.org.au/factsheets/minimum-housing-standards-in-queensland/"
+    },
+    {
+     "t": "Smoke alarms — Residential Tenancies Authority",
+     "u": "https://www.rta.qld.gov.au/during-a-tenancy/maintenance-and-repairs/smoke-alarms"
+    },
+    {
+     "t": "Water charging — Residential Tenancies Authority",
+     "u": "https://rta.qld.gov.au/during-a-tenancy/rent-and-other-bills/water-charging"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Applying: what they can and cannot ask",
+    "pt": "A inscrição: o que podem e o que não podem pedir"
+   },
+   "text": {
+    "en": "Queensland has a standard rental application, the RTA's Form 22, and owners and agents must use it. They may ask for up to two supporting documents in each of three categories: identity, financial ability to pay the rent, and suitability for the property. You can offer more if you wish, and you can let them see your original identity document instead of handing over a copy; keeping a copy without your consent is an offence. They must offer at least two ways to apply, one of which does not depend on a third-party platform or require a payment, and they cannot charge an application fee. According to Tenants Queensland, an application cannot ask about matters such as your legal history or past bond disputes.\n\nNew to Australia, with no local rental history? The RTA notes that applicants without a regular income can offer other documents, such as earlier payslips. A letter from your employer, proof of savings and a reference from a previous landlord abroad are worth preparing in advance, in English.",
+    "pt": "Queensland tem um formulário padrão de inscrição para aluguel, o Form 22 da RTA, e donos e imobiliárias são obrigados a usá-lo. Eles podem pedir até dois documentos em cada uma de três categorias: identidade, capacidade financeira de pagar o aluguel e adequação ao imóvel. Você pode oferecer mais, se quiser, e pode apenas mostrar o documento de identidade original em vez de entregar uma cópia; guardar cópia sem o seu consentimento é infração. Também precisam oferecer pelo menos duas formas de se inscrever, sendo que uma delas não pode depender de plataforma de terceiros nem exigir pagamento, e não podem cobrar taxa de inscrição. Segundo a Tenants Queensland, a inscrição não pode perguntar sobre coisas como o seu histórico judicial ou disputas de caução anteriores.\n\nAcabou de chegar à Austrália e não tem histórico de aluguel aqui? A RTA lembra que quem não tem renda regular pode apresentar outros documentos, como contracheques de empregos anteriores. Vale preparar com antecedência, em inglês, uma carta do empregador, um comprovante de economias e uma referência de um locador anterior no exterior."
+   },
+   "sources": [
+    {
+     "t": "Application process — Residential Tenancies Authority",
+     "u": "https://www.rta.qld.gov.au/forms-resources/rental-law-changes/application-process"
+    },
+    {
+     "t": "Rental application (Form 22) — Residential Tenancies Authority",
+     "u": "https://rta.qld.gov.au/forms-resources/forms/rental-application-form-22"
+    },
+    {
+     "t": "Rental scams — Residential Tenancies Authority",
+     "u": "https://www.rta.qld.gov.au/before-renting/choosing-a-rental-property/rental-scams"
+    },
+    {
+     "t": "Starting a tenancy — Tenants Queensland",
+     "u": "https://tenantsqld.org.au/starting-a-tenancy"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "The money you need up front",
+    "pt": "O dinheiro que você precisa ter na mão"
+   },
+   "text": {
+    "en": "Budget for three things before the first night. First, the bond: at most four weeks' rent, and the person who takes it must give you a receipt and lodge it with the RTA within 10 days; the RTA then sends you an acknowledgement with the bond number. Second, rent in advance: at most two weeks on a periodic agreement, or one month on a fixed-term one. At the Queensland median of $650 a week, that means up to $2,600 of bond plus about $2,800 of rent on a fixed-term lease, before you have bought a single fork.\n\nThird, the bills. In South East Queensland, electricity retailers set their own prices, and the federal Energy Made Easy site compares the plans available at your postcode. You can be charged for the water you use only if the home is individually metered, water-efficient and the agreement says so. If the bond is out of reach, the Queensland Government offers interest-free, fee-free bond loans to eligible renters; eligibility criteria and income limits apply.",
+    "pt": "Separe dinheiro para três coisas antes da primeira noite. Primeiro, a caução (bond): no máximo quatro semanas de aluguel, e quem a recebe precisa dar recibo e depositá-la na RTA em até 10 dias; a RTA então manda para você uma confirmação com o número da caução. Segundo, o aluguel adiantado: no máximo duas semanas num contrato por prazo indeterminado (periodic) ou um mês num contrato de prazo fixo (fixed term). Com a mediana de Queensland de 650 dólares por semana, isso significa até 2.600 dólares de caução mais cerca de 2.800 de aluguel num contrato de prazo fixo, antes de você comprar um único garfo.\n\nTerceiro, as contas. No sudeste de Queensland, as empresas de energia definem os próprios preços, e o site federal Energy Made Easy compara os planos disponíveis no seu código postal. Você só pode ser cobrado pela água que usa se o imóvel tiver hidrômetro individual, for eficiente no uso de água e o contrato disser isso. Se a caução estiver fora de alcance, o governo de Queensland oferece empréstimos para caução (bond loans) sem juros e sem taxas a quem se enquadra; há critérios de elegibilidade e limites de renda."
+   },
+   "sources": [
+    {
+     "t": "Rental bond — Residential Tenancies Authority",
+     "u": "https://www.rta.qld.gov.au/starting-a-tenancy/rental-bond"
+    },
+    {
+     "t": "Starting a tenancy — Tenants Queensland",
+     "u": "https://tenantsqld.org.au/starting-a-tenancy"
+    },
+    {
+     "t": "Energy Made Easy — Australian Energy Regulator",
+     "u": "https://www.energymadeeasy.gov.au/"
+    },
+    {
+     "t": "Water charging — Residential Tenancies Authority",
+     "u": "https://rta.qld.gov.au/during-a-tenancy/rent-and-other-bills/water-charging"
+    },
+    {
+     "t": "Bond loans and rental grants — Queensland Government",
+     "u": "https://www.qld.gov.au/housing/renting/help-to-find-a-rental-home/bond-loan"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Your rights once you move in, and who to call",
+    "pt": "Os seus direitos depois da mudança, e para quem ligar"
+   },
+   "text": {
+    "en": "In Queensland, the rent on a property can go up only once every 12 months, and the limit stays with the property even when the tenant, the owner or the agency changes. The owner must give at least two months' written notice. The law sets no fixed cap on the size of an increase, but if you think one is excessive you can apply for the RTA's free dispute resolution within 30 days of receiving the notice, and the matter can then go to QCAT, which weighs things like market rents and the state of the property.\n\nFor questions about bonds, notices or repairs, the RTA answers on 1300 366 311, weekdays from 8:30 am to 5 pm, and offers a free interpreter service. For advice on your side of a problem, Tenants Queensland's free advice line is 1300 744 263, weekdays from 9 am to 5 pm, plus Tuesday and Wednesday evenings until 7 pm. Neither call costs you a favour, and both have heard your question before.",
+    "pt": "Em Queensland, o aluguel de um imóvel só pode subir uma vez a cada 12 meses, e o limite fica atrelado ao imóvel, mesmo que mude o inquilino, o dono ou a imobiliária. O dono precisa avisar por escrito com pelo menos dois meses de antecedência. A lei não fixa um teto para o tamanho do reajuste, mas, se você achar um aumento excessivo, pode pedir a mediação gratuita da RTA em até 30 dias depois de receber o aviso, e o caso pode seguir depois para o QCAT, que leva em conta coisas como os aluguéis de mercado e o estado do imóvel.\n\nPara dúvidas sobre caução, avisos ou consertos, a RTA atende no 1300 366 311, em dias úteis das 8h30 às 17h, com serviço de intérprete gratuito. Para orientação do lado do inquilino, a linha gratuita da Tenants Queensland é o 1300 744 263, em dias úteis das 9h às 17h, e também às terças e quartas à noite até as 19h. Nenhuma das duas ligações custa favor, e as duas já ouviram a sua pergunta antes."
+   },
+   "sources": [
+    {
+     "t": "Rent increases — Residential Tenancies Authority",
+     "u": "https://www.rta.qld.gov.au/during-a-tenancy/rent-and-other-bills/rent-increases"
+    },
+    {
+     "t": "New rental laws commenced 6 June 2024 — Residential Tenancies Authority",
+     "u": "https://www.rta.qld.gov.au/news/2024/06/17/new-rental-laws-commenced-6-june-2024"
+    },
+    {
+     "t": "Contact — Residential Tenancies Authority",
+     "u": "https://www.rta.qld.gov.au/contact-us"
+    },
+    {
+     "t": "Renting questions: statewide advice service — Tenants Queensland",
+     "u": "https://tenantsqld.org.au/"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Your first week with the keys",
+    "pt": "A primeira semana com a chave na mão"
+   },
+   "text": {
+    "en": "A short checklist for the first days. Fill in the entry condition report, adding your own comments and photos of every mark, and return it within seven days, keeping a copy: it is the record that counts if there is a disagreement about the bond when you leave. Make sure the RTA's bond acknowledgement has arrived. Press the test button on the smoke alarms: the owner must test them in the 30 days before a tenancy starts, and after that, testing and cleaning them at least once a year is your job. Connect electricity and internet in your name.\n\nLook into contents insurance too: as the federal Moneysmart site explains, the owner's insurance covers the building, not your belongings. Then the Brisbane extras: register for the council's free Severe Weather Alert, find your bin days on your council's website, and say hello to the neighbours, who know the street better than any map.",
+    "pt": "Um checklist curto para os primeiros dias. Preencha o relatório de vistoria de entrada (entry condition report), acrescentando os seus comentários e fotos de cada marca, e devolva em até sete dias, guardando uma cópia: é esse registro que vale se houver desacordo sobre a caução na saída. Confirme que chegou a confirmação de depósito da caução enviada pela RTA. Aperte o botão de teste dos detectores de fumaça: o dono precisa testá-los nos 30 dias antes do início do contrato e, depois disso, testar e limpar pelo menos uma vez por ano é tarefa sua. Ligue a luz e a internet no seu nome.\n\nPesquise também um seguro de conteúdo (contents insurance): como explica o site federal Moneysmart, o seguro do dono cobre o imóvel, não as suas coisas. Depois, os extras de Brisbane: cadastre-se no Severe Weather Alert, o alerta gratuito de tempo severo da prefeitura, descubra os dias de coleta de lixo no site da sua prefeitura e cumprimente os vizinhos, que conhecem a rua melhor do que qualquer mapa."
+   },
+   "sources": [
+    {
+     "t": "Entry condition report — Residential Tenancies Authority",
+     "u": "https://www.rta.qld.gov.au/starting-a-tenancy/entry-condition-report"
+    },
+    {
+     "t": "Rental bond — Residential Tenancies Authority",
+     "u": "https://www.rta.qld.gov.au/starting-a-tenancy/rental-bond"
+    },
+    {
+     "t": "Smoke alarms — Residential Tenancies Authority",
+     "u": "https://www.rta.qld.gov.au/during-a-tenancy/maintenance-and-repairs/smoke-alarms"
+    },
+    {
+     "t": "Contents insurance — Moneysmart",
+     "u": "https://moneysmart.gov.au/home-insurance/contents-insurance"
+    },
+    {
+     "t": "Brisbane Severe Weather Alert Service — Brisbane City Council",
+     "u": "https://bswa.brisbane.qld.gov.au/"
+    }
+   ]
+  }
+ ],
+ "outro": {
+  "en": "Finding a home in Brisbane takes patience, but the rules are on paper, the checks are free and the help is a phone call away. Once you have the keys, our <a href=\"../living.html\">guide to living in Brisbane</a> takes it from there, and for the honest small print about rent, storms and mosquitoes, read <a href=\"not-so-great-things-about-living-in-brisbane.html\">the not-so-great things about living in Brisbane</a>. Good luck at the inspections, and pack an umbrella: storm season loves a Saturday afternoon.",
+  "pt": "Encontrar onde morar em Brisbane pede paciência, mas as regras estão no papel, as checagens são gratuitas e a ajuda está a um telefonema de distância. Depois que a chave estiver na mão, o nosso <a href=\"../viver.html\">guia para viver em Brisbane</a> continua daí, e para as letras miúdas sinceras sobre aluguel, temporais e mosquitos, leia <a href=\"not-so-great-things-about-living-in-brisbane.html\">as partes não tão boas de morar em Brisbane</a>. Boa sorte nas visitas, e leve um guarda-chuva: a temporada de temporais adora uma tarde de sábado."
+ },
+ "cta": {
+  "route": "live",
+  "label": {
+   "en": "More practical tips for living here",
+   "pt": "Mais dicas práticas para morar aqui"
+  }
+ },
+ "sources": [
+  {
+   "t": "Residential Tenancies and Rooming Accommodation Act 2008 — Queensland Legislation",
+   "u": "https://www.legislation.qld.gov.au/view/html/inforce/current/act-2008-073"
+  },
+  {
+   "t": "Rental bond — Residential Tenancies Authority",
+   "u": "https://www.rta.qld.gov.au/starting-a-tenancy/rental-bond"
+  },
+  {
+   "t": "Starting a tenancy — Tenants Queensland",
+   "u": "https://tenantsqld.org.au/starting-a-tenancy"
+  },
+  {
+   "t": "Living in Brisbane — Brisbanised",
+   "u": "https://brisbanised.com/living.html"
+  }
+ ]
+}

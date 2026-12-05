@@ -1,0 +1,480 @@
+{
+ "group": "rising",
+ "checked": "2026-11-30",
+ "people": [
+  {
+   "name": "Gout Gout",
+   "slug": "gout-gout",
+   "cat": "sport",
+   "born": 2007,
+   "role": {
+    "en": "Sprinter",
+    "pt": "Velocista"
+   },
+   "desc": {
+    "en": "Set the world under-20 and Australian 200 m records with 19.67 s in April 2026. Named Queensland Young Australian of the Year (2027) and in Forbes Australia's 30 Under 30 (2025, Sport).",
+    "pt": "Bateu os recordes mundial sub-20 e australiano dos 200 m com 19s67 em abril de 2026. Foi eleito Jovem Australiano do Ano de Queensland (2027) e entrou na lista 30 Under 30 da Forbes Australia (2025, Esporte)."
+   },
+   "tie": {
+    "en": "Born in Ipswich; went to Ipswich Grammar School",
+    "pt": "Nasceu em Ipswich; estudou na Ipswich Grammar School"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Gout_Gout"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Gout Gout — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Gout_Gout"
+    },
+    {
+     "t": "Australian of the Year: 2027 Queensland recipients — Queensland Government",
+     "u": "https://events.premiers.qld.gov.au/australiaday/aus-of-the-year.aspx"
+    },
+    {
+     "t": "30 Under 30 2025: Sports — Forbes Australia",
+     "u": "https://www.forbes.com.au/30-under-30-2025-sports/"
+    }
+   ]
+  },
+  {
+   "name": "Katrina Wruck",
+   "slug": "katrina-wruck",
+   "cat": "science",
+   "role": {
+    "en": "Chemist and founder of Nguki Kula Green Labs",
+    "pt": "Química e fundadora da Nguki Kula Green Labs"
+   },
+   "desc": {
+    "en": "Mabuigilaig and Goemulgal scientist at QUT who turns mining by-products into materials that clean water and studies ways to break down \"forever chemicals\". Named Queensland and then national Young Australian of the Year (2025).",
+    "pt": "Cientista mabuigilaig e goemulgal da QUT que transforma resíduos de mineração em materiais para limpar a água e pesquisa como decompor os “químicos eternos”. Foi eleita Jovem Australiana do Ano de Queensland e depois do país (2025)."
+   },
+   "tie": {
+    "en": "From Logan",
+    "pt": "É de Logan"
+   },
+   "links": [
+    {
+     "t": "Australian of the Year Awards",
+     "u": "https://australianoftheyear.org.au/recipients/dr-katrina-wruck"
+    }
+   ],
+   "sources": [
+    {
+     "t": "2025 Australians of the Year for Queensland announced — Australian of the Year Awards",
+     "u": "https://www.australianoftheyear.org.au/news-and-media/news/article/2025-australians-year-queensland-announced"
+    },
+    {
+     "t": "Queenslander Dr Katrina Wruck named 2025 Young Australian of the Year — Queensland Government",
+     "u": "https://statements.qld.gov.au/statements/101896"
+    }
+   ]
+  },
+  {
+   "name": "Jacqui Romero",
+   "slug": "jacqui-romero",
+   "cat": "science",
+   "role": {
+    "en": "Quantum physicist",
+    "pt": "Física quântica"
+   },
+   "desc": {
+    "en": "Researches how the shape of light can carry quantum information for secure communication. Named a L'Oréal–UNESCO International Rising Talent (2019) and one of the 40 Under 40 Most Influential Asian-Australians (2020).",
+    "pt": "Pesquisa como o formato da luz pode transportar informação quântica para comunicações seguras. Foi escolhida International Rising Talent da L'Oréal–UNESCO (2019) e uma das 40 Under 40 Most Influential Asian-Australians (2020)."
+   },
+   "tie": {
+    "en": "Based at the University of Queensland since 2015",
+    "pt": "Trabalha na University of Queensland desde 2015"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Jacquiline_Romero"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Jacquiline Romero — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Jacquiline_Romero"
+    },
+    {
+     "t": "UQ researcher named in 40 Under 40 Most Influential Asian-Australians awards — UQ Faculty of Science",
+     "u": "https://science.uq.edu.au/node/5670"
+    }
+   ]
+  },
+  {
+   "name": "Taj Pabari",
+   "slug": "taj-pabari",
+   "cat": "business",
+   "role": {
+    "en": "Founder of Fiftysix Creations",
+    "pt": "Fundador da Fiftysix Creations"
+   },
+   "desc": {
+    "en": "Founded Fiftysix Creations in 2014 to teach children coding and technology through build-it-yourself tablet kits. Named Queensland Young Australian of the Year for 2017.",
+    "pt": "Fundou a Fiftysix Creations em 2014 para ensinar programação e tecnologia a crianças com kits de tablets para montar. Foi eleito Jovem Australiano do Ano de Queensland em 2017."
+   },
+   "tie": {
+    "en": "Raised in Brisbane from age one; went to John Paul College",
+    "pt": "Cresceu em Brisbane desde 1 ano de idade; estudou no John Paul College"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Taj_Pabari"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Taj Pabari — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Taj_Pabari"
+    },
+    {
+     "t": "Indian-origin teenage tech entrepreneur Taj Pabari wins Queensland's Young Australian of the Year award — SBS",
+     "u": "https://www.sbs.com.au/language/hindi/hi/article/indian-origin-teenage-tech-entrepreneur-taj-pabari-wins-qlds-young-australian-of-the-year-award/bx9iow4d7"
+    }
+   ]
+  },
+  {
+   "name": "Andrew Barnes",
+   "slug": "andrew-barnes-go1",
+   "cat": "business",
+   "role": {
+    "en": "Co-founder of the learning platform Go1",
+    "pt": "Cofundador da plataforma de ensino Go1"
+   },
+   "desc": {
+    "en": "Co-founded Go1, a workplace-training platform, with three school friends in 2015 and led it as co-CEO. The four were named Australian Young Entrepreneurs of the Year (2021).",
+    "pt": "Cofundou a Go1, plataforma de treinamento profissional, com três amigos de escola em 2015 e a comandou como co-CEO. Os quatro foram eleitos Jovens Empreendedores do Ano da Austrália (2021)."
+   },
+   "tie": {
+    "en": "Schooled at Cannon Hill Anglican College; started Go1 in Brisbane",
+    "pt": "Estudou no Cannon Hill Anglican College; fundou a Go1 em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Go1",
+     "u": "https://www.go1.com/"
+    }
+   ],
+   "sources": [
+    {
+     "t": "The Brisbane schoolmates who built a $3 billion edtech juggernaut — Forbes Australia",
+     "u": "https://www.forbes.com.au/?p=46508"
+    },
+    {
+     "t": "Andrew Barnes and Chris Eigeland — EY Entrepreneur Of The Year 2023 finalists",
+     "u": "https://ey.com/en_au/entrepreneur-of-the-year/australia/finalists-2023/andrew-barnes-chris-eigeland"
+    },
+    {
+     "t": "Founders of Queensland unicorn Go1 named 2021 Australian Young Entrepreneurs of the Year — Business News Australia",
+     "u": "https://www.businessnewsaustralia.com/articles/founders-of-queensland-unicorn-go1-named-2021-australian-young-entrepreneurs-of-the-year.html"
+    }
+   ]
+  },
+  {
+   "name": "Chris Eigeland",
+   "slug": "chris-eigeland",
+   "cat": "business",
+   "role": {
+    "en": "Co-founder of the learning platform Go1",
+    "pt": "Cofundador da plataforma de ensino Go1"
+   },
+   "desc": {
+    "en": "Co-founded the workplace-training platform Go1 in 2015 and has led it as co-CEO. Named, with his three co-founders, Australian Young Entrepreneur of the Year (2021).",
+    "pt": "Cofundou a Go1, plataforma de treinamento profissional, em 2015 e a comanda como co-CEO. Com os três cofundadores, foi eleito Jovem Empreendedor do Ano da Austrália (2021)."
+   },
+   "tie": {
+    "en": "Schooled at Cannon Hill Anglican College; co-founded Go1 in Brisbane",
+    "pt": "Estudou no Cannon Hill Anglican College; cofundou a Go1 em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Go1",
+     "u": "https://www.go1.com/"
+    }
+   ],
+   "sources": [
+    {
+     "t": "The Brisbane schoolmates who built a $3 billion edtech juggernaut — Forbes Australia",
+     "u": "https://www.forbes.com.au/?p=46508"
+    },
+    {
+     "t": "Andrew Barnes and Chris Eigeland — EY Entrepreneur Of The Year 2023 finalists",
+     "u": "https://ey.com/en_au/entrepreneur-of-the-year/australia/finalists-2023/andrew-barnes-chris-eigeland"
+    },
+    {
+     "t": "Founders of Queensland unicorn Go1 named 2021 Australian Young Entrepreneurs of the Year — Business News Australia",
+     "u": "https://www.businessnewsaustralia.com/articles/founders-of-queensland-unicorn-go1-named-2021-australian-young-entrepreneurs-of-the-year.html"
+    }
+   ]
+  },
+  {
+   "name": "Emily Wurramara",
+   "slug": "emily-wurramara",
+   "cat": "music",
+   "role": {
+    "en": "Singer-songwriter",
+    "pt": "Cantora e compositora"
+   },
+   "desc": {
+    "en": "Aboriginal singer-songwriter who spent her early childhood on Groote Eylandt; her albums include Milyakburra (2018) and Nara (2024). Named Emerging Songwriter of the Year at the 2026 APRA Music Awards.",
+    "pt": "Cantora e compositora aborígine que passou a primeira infância em Groote Eylandt; lançou os álbuns Milyakburra (2018) e Nara (2024). Foi eleita Compositora Revelação do Ano no APRA Music Awards de 2026."
+   },
+   "tie": {
+    "en": "Grew up in Brisbane from age six",
+    "pt": "Cresceu em Brisbane desde os 6 anos"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Emily_Wurramara"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Emily Wurramara — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Emily_Wurramara"
+    },
+    {
+     "t": "Emily Wurramara named Emerging Songwriter of the Year at the 2026 APRA Music Awards — National Indigenous Times",
+     "u": "https://nit.com.au/30-04-2026/24001/emily-wurramara-named-emerging-songwriter-of-the-year-at-the-2026-apra-music-awards"
+    },
+    {
+     "t": "Winners of the 2026 APRA Music Awards announced — APRA AMCOS",
+     "u": "https://www.apraamcos.com.au/about-us/news-and-events/2026-apra-music-award-winners"
+    },
+    {
+     "t": "'There is no shame': Emily Wurramara determined to preserve culture through song — SBS NITV",
+     "u": "https://www.sbs.com.au/nitv/nitv-news/article/2017/05/30/there-no-shame-emily-wurramara-determined-preserve-culture-through-song"
+    }
+   ]
+  },
+  {
+   "name": "Jacob Elordi",
+   "slug": "jacob-elordi",
+   "cat": "screen",
+   "role": {
+    "en": "Actor",
+    "pt": "Ator"
+   },
+   "desc": {
+    "en": "Rose to fame in Netflix's The Kissing Booth films and HBO's Euphoria. Named in Forbes Australia's inaugural 30 Under 30 list (2024, Music & The Arts).",
+    "pt": "Ficou conhecido pelos filmes A Barraca do Beijo, da Netflix, e pela série Euphoria, da HBO. Entrou na primeira lista 30 Under 30 da Forbes Australia (2024, Música e Artes)."
+   },
+   "tie": {
+    "en": "Born in Brisbane; returned in 2013 to finish school at St Joseph's College, Nudgee",
+    "pt": "Nasceu em Brisbane; voltou em 2013 para terminar a escola no St Joseph's College, Nudgee"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Jacob_Elordi"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Jacob Elordi — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Jacob_Elordi"
+    },
+    {
+     "t": "Forbes Australia presents the inaugural 30 Under 30 list — Forbes Australia",
+     "u": "https://www.forbes.com.au/media/forbes-australia-presents-the-inaugural-30-under-30-list"
+    },
+    {
+     "t": "Introducing Forbes Australia's inaugural 30 Under 30 list — Forbes Australia",
+     "u": "https://www.forbes.com.au/news/magazine/forbes-australia-30-under-30-list/"
+    },
+    {
+     "t": "Meet Jacob Elordi's supportive Australian family — South China Morning Post",
+     "u": "https://www.scmp.com/magazines/style/entertainment/article/3251067/meet-jacob-elordis-supportive-australian-family-saltburn-star-was-born-brisbane-parents-john-and"
+    }
+   ]
+  },
+  {
+   "name": "Anisa Nandaula",
+   "slug": "anisa-nandaula",
+   "cat": "screen",
+   "born": 1998,
+   "role": {
+    "en": "Comedian and poet",
+    "pt": "Humorista e poeta"
+   },
+   "desc": {
+    "en": "Won the Queensland Poetry Slam in 2016 and published the collection Melanin Garden (2017) before moving into stand-up and TV, including Taskmaster Australia. Named marie claire's Rising Star of 2026.",
+    "pt": "Venceu o Queensland Poetry Slam em 2016 e lançou o livro de poemas Melanin Garden (2017) antes de migrar para a comédia stand-up e a TV, incluindo o Taskmaster Australia. Foi a Rising Star de 2026 da revista marie claire."
+   },
+   "tie": {
+    "en": "Moved to Brisbane as a child; went to Runcorn State High School and Griffith University",
+    "pt": "Mudou-se para Brisbane na infância; estudou na Runcorn State High School e na Griffith University"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Anisa_Nandaula"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Anisa Nandaula — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Anisa_Nandaula"
+    },
+    {
+     "t": "Women of the Year winners 2026 — marie claire Australia",
+     "u": "https://www.marieclaire.com.au/events/women-of-the-year-winners-2026/"
+    }
+   ]
+  },
+  {
+   "name": "Lachlan Power",
+   "slug": "lachlan-power",
+   "cat": "media",
+   "born": 1995,
+   "role": {
+    "en": "YouTuber and founder of PWR",
+    "pt": "YouTuber e fundador da PWR"
+   },
+   "desc": {
+    "en": "Started his gaming channel in 2013, best known for Fortnite videos, and founded the esports and content group PWR in 2020. Named in Forbes Australia's 30 Under 30 (2025, Media & Entertainment).",
+    "pt": "Criou seu canal de games em 2013, conhecido sobretudo pelos vídeos de Fortnite, e fundou em 2020 a PWR, grupo de e-sports e conteúdo. Entrou na lista 30 Under 30 da Forbes Australia (2025, Mídia e Entretenimento)."
+   },
+   "tie": {
+    "en": "Born in Brisbane; grew up in Shailer Park, Logan",
+    "pt": "Nasceu em Brisbane; cresceu em Shailer Park, em Logan"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Lachlan_Power"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Lachlan Power — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Lachlan_Power"
+    },
+    {
+     "t": "From high school gamer to 8-billion-view content king: Meet Lachlan Power — Forbes Australia",
+     "u": "https://www.forbes.com.au/?p=168333"
+    },
+    {
+     "t": "30 Under 30 2025: Media & Entertainment — Forbes Australia",
+     "u": "https://www.forbes.com.au/30-under-30-2025-media-entertainment/"
+    }
+   ]
+  },
+  {
+   "name": "Ellen van Neerven",
+   "slug": "ellen-van-neerven",
+   "cat": "letters",
+   "born": 1990,
+   "role": {
+    "en": "Writer and poet",
+    "pt": "Pessoa escritora e poeta"
+   },
+   "desc": {
+    "en": "Mununjali Yugambeh writer of fiction, poetry and nonfiction, including Heat and Light (2014) and Throat (2020). Named one of The Sydney Morning Herald's Best Young Australian Novelists (2015).",
+    "pt": "Com raízes mununjali yugambeh, publica ficção, poesia e não ficção, como Heat and Light (2014) e Throat (2020). Entrou na lista de Melhores Jovens Romancistas Australianos do Sydney Morning Herald (2015)."
+   },
+   "tie": {
+    "en": "Grew up in Brisbane; studied creative writing at QUT",
+    "pt": "Cresceu em Brisbane; estudou escrita criativa na QUT"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Ellen_van_Neerven"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Ellen van Neerven — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Ellen_van_Neerven"
+    },
+    {
+     "t": "Sydney Morning Herald's Best Young Australian Novelists 2015 — Readings",
+     "u": "https://www.readings.com.au/news/sydney-morning-heralds-best-young-australian-novelists-2015"
+    },
+    {
+     "t": "Q&A: Ellen van Neerven — Museum of Brisbane",
+     "u": "https://www.museumofbrisbane.com.au/qa-ellen-van-neerven/"
+    }
+   ]
+  },
+  {
+   "name": "Emily O'Grady",
+   "slug": "emily-ogrady",
+   "cat": "letters",
+   "born": 1991,
+   "role": {
+    "en": "Novelist",
+    "pt": "Romancista"
+   },
+   "desc": {
+    "en": "Won The Australian/Vogel's Literary Award (2018) for her debut The Yellow House; her second novel, Feast, was shortlisted for the 2024 Stella Prize. Named one of The Sydney Morning Herald's Best Young Australian Novelists (2024).",
+    "pt": "Venceu o The Australian/Vogel's Literary Award (2018) com a estreia The Yellow House; o segundo romance, Feast, foi finalista do Stella Prize de 2024. Entrou na lista de Melhores Jovens Romancistas Australianos do Sydney Morning Herald (2024)."
+   },
+   "tie": {
+    "en": "Born in Brisbane; earned her PhD at QUT",
+    "pt": "Nasceu em Brisbane; fez doutorado na QUT"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Emily_O%27Grady"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Emily O'Grady — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Emily_O%27Grady"
+    },
+    {
+     "t": "Emily O'Grady — Brisbane Writers Festival",
+     "u": "https://bwf.org.au/artists/emily-o-grady"
+    },
+    {
+     "t": "Dao, Morrissey and O'Grady named SMH Best Young Australian Novelists 2024 — Books+Publishing",
+     "u": "https://www.booksandpublishing.com.au/articles/2024/05/19/254790/dao-morrissey-and-ogrady-named-smh-best-young-australian-novelists-2024/"
+    }
+   ]
+  },
+  {
+   "name": "William and Daniel Clarke",
+   "slug": "william-and-daniel-clarke",
+   "cat": "community",
+   "role": {
+    "en": "Brothers campaigning for orangutans",
+    "pt": "Irmãos que fazem campanha pelos orangotangos"
+   },
+   "desc": {
+    "en": "Since 2008 they have raised over $900,000 to protect critically endangered orangutans in Borneo and Sumatra and spoken to more than 60,000 students. Named Queensland Young Australians of the Year for 2021.",
+    "pt": "Desde 2008 arrecadaram mais de 900 mil dólares para proteger os orangotangos criticamente ameaçados de Bornéu e Sumatra e falaram para mais de 60 mil estudantes. Foram eleitos Jovens Australianos do Ano de Queensland em 2021."
+   },
+   "tie": {
+    "en": "From Redland City",
+    "pt": "São de Redland City"
+   },
+   "links": [
+    {
+     "t": "Australian of the Year Awards",
+     "u": "https://australianoftheyear.org.au/recipients/william-and-daniel-clarke"
+    }
+   ],
+   "sources": [
+    {
+     "t": "William and Daniel Clarke — Australian of the Year Awards",
+     "u": "https://australianoftheyear.org.au/recipients/william-and-daniel-clarke"
+    },
+    {
+     "t": "2021 Queensland Australian of the Year Award recipients announced — Queensland Government",
+     "u": "https://statements.qld.gov.au/statements/91012"
+    }
+   ]
+  }
+ ]
+}

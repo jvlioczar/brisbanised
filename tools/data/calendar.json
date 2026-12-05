@@ -1,0 +1,1837 @@
+{
+ "entries": [
+  {
+   "id": "city-hall-lights-2026",
+   "cat": "event",
+   "start": "2026-12-04",
+   "end": "2026-12-24",
+   "title": {
+    "en": "City Hall Lights (Christmas in Brisbane)",
+    "pt": "City Hall Lights (Natal em Brisbane)"
+   },
+   "note": {
+    "en": "Free light show on City Hall, King George Square, every 15 minutes from 7:30pm to midnight.",
+    "pt": "Show de luzes gratuito na fachada da City Hall, King George Square, a cada 15 minutos, das 19h30 à meia-noite."
+   },
+   "event_slug": "christmas-in-brisbane",
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "City Hall Lights 2026 — Visit Brisbane",
+     "u": "https://visit.brisbane.qld.au/whats-on/the-city/festivals-and-celebrations/city-hall-lights-2026"
+    },
+    {
+     "t": "City Hall Lights — Brisbane City Council",
+     "u": "https://www.brisbane.qld.gov.au/events/city-hall-lights/213006333"
+    }
+   ]
+  },
+  {
+   "id": "term-4-ends-2026",
+   "cat": "school",
+   "start": "2026-12-11",
+   "end": "2026-12-11",
+   "title": {
+    "en": "Last day of Term 4 (state schools)",
+    "pt": "Último dia do 4º período (escolas estaduais)"
+   },
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "Term dates — Department of Education Queensland",
+     "u": "https://education.qld.gov.au/about-us/calendar/term-dates"
+    },
+    {
+     "t": "Term dates — Redcliffe State High School",
+     "u": "https://redcliffeshs.eq.edu.au/calendar-and-news/term-dates"
+    }
+   ]
+  },
+  {
+   "id": "school-holidays-summer-2026-27",
+   "cat": "school",
+   "start": "2026-12-12",
+   "end": "2027-01-26",
+   "title": {
+    "en": "School holidays (summer)",
+    "pt": "Férias escolares (verão)"
+   },
+   "note": {
+    "en": "Queensland state schools; classes resume Wednesday 27 January.",
+    "pt": "Escolas estaduais de Queensland; as aulas voltam na quarta, 27 de janeiro."
+   },
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "Term dates — Department of Education Queensland",
+     "u": "https://education.qld.gov.au/about-us/calendar/term-dates"
+    },
+    {
+     "t": "Term dates — Redcliffe State High School",
+     "u": "https://redcliffeshs.eq.edu.au/calendar-and-news/term-dates"
+    }
+   ]
+  },
+  {
+   "id": "bbl-heat-sixers-2026",
+   "cat": "event",
+   "start": "2026-12-15",
+   "end": "2026-12-15",
+   "title": {
+    "en": "Big Bash: Brisbane Heat v Sydney Sixers at the Gabba",
+    "pt": "Big Bash: Brisbane Heat x Sydney Sixers no Gabba"
+   },
+   "note": {
+    "en": "Evening match, first ball around 6:15pm.",
+    "pt": "Jogo à noite, primeira bola por volta das 18h15."
+   },
+   "event_slug": "gabba-cricket",
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "Heat set for prime-time Big Bash — Brisbane Heat",
+     "u": "https://www.brisbaneheat.com.au/news/4534951/heat-set-for-prime-time-big-bash"
+    },
+    {
+     "t": "2026-27 Cricket Calendar — The Gabba",
+     "u": "https://thegabba.com.au/content/dam/sqld/bcg/gabba-members/documents/2026-27%20Gabba%20Members%20Cricket%20Calendar.pdf.coredownload.pdf"
+    },
+    {
+     "t": "BBL home games — Brisbane Heat",
+     "u": "https://www.brisbaneheat.com.au/bbl-home-games"
+    }
+   ]
+  },
+  {
+   "id": "summer-solstice-2026",
+   "cat": "special",
+   "start": "2026-12-22",
+   "end": "2026-12-22",
+   "title": {
+    "en": "Summer solstice",
+    "pt": "Solstício de verão"
+   },
+   "note": {
+    "en": "Longest day of the year; the solstice falls at 6:50am Brisbane time.",
+    "pt": "O dia mais longo do ano; o solstício acontece às 6h50 no horário de Brisbane."
+   },
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "Solstices and equinoxes for Brisbane — timeanddate.com",
+     "u": "https://www.timeanddate.com/calendar/seasons.html?n=47"
+    },
+    {
+     "t": "Earth's seasons 2026 (UTC+10) — US Naval Observatory",
+     "u": "https://aa.usno.navy.mil/calculated/seasons?year=2026&tz=10&tz_sign=1&tz_label=false&dst=false"
+    }
+   ]
+  },
+  {
+   "id": "christmas-eve-2026",
+   "cat": "holiday",
+   "start": "2026-12-24",
+   "end": "2026-12-24",
+   "title": {
+    "en": "Christmas Eve (part-day public holiday)",
+    "pt": "Véspera de Natal (feriado parcial)"
+   },
+   "note": {
+    "en": "Public holiday from 6pm to midnight.",
+    "pt": "Feriado das 18h à meia-noite."
+   },
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "Public holidays — Queensland Government",
+     "u": "https://www.qld.gov.au/recreation/travel/holidays/public"
+    },
+    {
+     "t": "Queensland public holidays 2026 — Office Holidays",
+     "u": "https://www.officeholidays.com/countries/australia/queensland/2026"
+    }
+   ]
+  },
+  {
+   "id": "christmas-day-2026",
+   "cat": "holiday",
+   "start": "2026-12-25",
+   "end": "2026-12-25",
+   "title": {
+    "en": "Christmas Day",
+    "pt": "Natal"
+   },
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "Public holidays — Queensland Government",
+     "u": "https://www.qld.gov.au/recreation/travel/holidays/public"
+    },
+    {
+     "t": "Queensland public holidays 2026 — Office Holidays",
+     "u": "https://www.officeholidays.com/countries/australia/queensland/2026"
+    }
+   ]
+  },
+  {
+   "id": "boxing-day-2026",
+   "cat": "holiday",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "title": {
+    "en": "Boxing Day",
+    "pt": "Boxing Day"
+   },
+   "note": {
+    "en": "Falls on a Saturday this year, so Monday 28 December is also a holiday.",
+    "pt": "Cai num sábado este ano, então a segunda, 28 de dezembro, também é feriado."
+   },
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "Public holidays — Queensland Government",
+     "u": "https://www.qld.gov.au/recreation/travel/holidays/public"
+    },
+    {
+     "t": "Queensland public holidays 2026 — Office Holidays",
+     "u": "https://www.officeholidays.com/countries/australia/queensland/2026"
+    }
+   ]
+  },
+  {
+   "id": "woodford-folk-festival-2026-27",
+   "cat": "event",
+   "start": "2026-12-27",
+   "end": "2027-01-01",
+   "title": {
+    "en": "Woodford Folk Festival",
+    "pt": "Woodford Folk Festival"
+   },
+   "note": {
+    "en": "At Woodfordia, Woodford; dates from local listings, the organiser site could not be checked.",
+    "pt": "Em Woodfordia, Woodford; datas de guias locais, o site do festival não pôde ser conferido."
+   },
+   "event_slug": "woodford-folk-festival",
+   "status": "expected",
+   "sources": [
+    {
+     "t": "Woodford Folk Festival — Moreton Daily",
+     "u": "https://www.moretondaily.com.au/events/woodford-folk-festival"
+    },
+    {
+     "t": "Woodford Folk Festival returns for 2026 as ticket sales surge — Caboolture Today",
+     "u": "https://caboolturetoday.com.au/?p=13854"
+    }
+   ]
+  },
+  {
+   "id": "bbl-heat-strikers-2026",
+   "cat": "event",
+   "start": "2026-12-28",
+   "end": "2026-12-28",
+   "title": {
+    "en": "Big Bash: Brisbane Heat v Adelaide Strikers at the Gabba",
+    "pt": "Big Bash: Brisbane Heat x Adelaide Strikers no Gabba"
+   },
+   "note": {
+    "en": "Evening match, first ball around 6:15pm.",
+    "pt": "Jogo à noite, primeira bola por volta das 18h15."
+   },
+   "event_slug": "gabba-cricket",
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "Heat set for prime-time Big Bash — Brisbane Heat",
+     "u": "https://www.brisbaneheat.com.au/news/4534951/heat-set-for-prime-time-big-bash"
+    },
+    {
+     "t": "2026-27 Cricket Calendar — The Gabba",
+     "u": "https://thegabba.com.au/content/dam/sqld/bcg/gabba-members/documents/2026-27%20Gabba%20Members%20Cricket%20Calendar.pdf.coredownload.pdf"
+    },
+    {
+     "t": "Heat v Strikers — The Gabba",
+     "u": "https://thegabba.com.au/events/heat-v-strikers"
+    }
+   ]
+  },
+  {
+   "id": "boxing-day-extra-2026",
+   "cat": "holiday",
+   "start": "2026-12-28",
+   "end": "2026-12-28",
+   "title": {
+    "en": "Boxing Day (additional Monday holiday)",
+    "pt": "Boxing Day (feriado extra na segunda)"
+   },
+   "note": {
+    "en": "Extra holiday because Boxing Day falls on a Saturday.",
+    "pt": "Feriado extra porque o Boxing Day cai num sábado."
+   },
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "Public holidays — Queensland Government",
+     "u": "https://www.qld.gov.au/recreation/travel/holidays/public"
+    },
+    {
+     "t": "Queensland public holidays 2026 — Office Holidays",
+     "u": "https://www.officeholidays.com/countries/australia/queensland/2026"
+    }
+   ]
+  },
+  {
+   "id": "new-years-eve-fireworks-2026",
+   "cat": "event",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "title": {
+    "en": "New Year's Eve fireworks",
+    "pt": "Fogos de Réveillon"
+   },
+   "note": {
+    "en": "Council's annual fireworks on the river; 2026 times not yet announced (last year: an early show and a midnight show).",
+    "pt": "Queima de fogos anual da prefeitura no rio; horários de 2026 ainda não divulgados (no ano passado: um show mais cedo e outro à meia-noite)."
+   },
+   "event_slug": "new-years-eve-fireworks",
+   "status": "expected",
+   "sources": [
+    {
+     "t": "Show-stopping New Year's Eve fireworks — Lord Mayor of Brisbane",
+     "u": "https://www.adrianschrinner.com.au/media-announcements/show-stopping-new-years-eve-fireworks/"
+    },
+    {
+     "t": "Lord Mayor's New Year's Eve Fireworks at South Bank 2026 — NYE in Brisbane",
+     "u": "https://nyeinbrisbane.com/events/lord-mayors-nye-fireworks-south-bank/"
+    }
+   ]
+  },
+  {
+   "id": "bbl-heat-hurricanes-2027",
+   "cat": "event",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "title": {
+    "en": "Big Bash: Brisbane Heat v Hobart Hurricanes at the Gabba",
+    "pt": "Big Bash: Brisbane Heat x Hobart Hurricanes no Gabba"
+   },
+   "note": {
+    "en": "Evening match, first ball around 6:15pm.",
+    "pt": "Jogo à noite, primeira bola por volta das 18h15."
+   },
+   "event_slug": "gabba-cricket",
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "Heat set for prime-time Big Bash — Brisbane Heat",
+     "u": "https://www.brisbaneheat.com.au/news/4534951/heat-set-for-prime-time-big-bash"
+    },
+    {
+     "t": "2026-27 Cricket Calendar — The Gabba",
+     "u": "https://thegabba.com.au/content/dam/sqld/bcg/gabba-members/documents/2026-27%20Gabba%20Members%20Cricket%20Calendar.pdf.coredownload.pdf"
+    }
+   ]
+  },
+  {
+   "id": "new-years-day-2027",
+   "cat": "holiday",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "title": {
+    "en": "New Year's Day",
+    "pt": "Ano-Novo"
+   },
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "Public holidays — Queensland Government",
+     "u": "https://www.qld.gov.au/recreation/travel/holidays/public"
+    },
+    {
+     "t": "Queensland public holidays 2027 — Office Holidays",
+     "u": "https://www.officeholidays.com/countries/australia/queensland/2027"
+    }
+   ]
+  },
+  {
+   "id": "bbl-heat-scorchers-2027",
+   "cat": "event",
+   "start": "2027-01-08",
+   "end": "2027-01-08",
+   "title": {
+    "en": "Big Bash: Brisbane Heat v Perth Scorchers at the Gabba",
+    "pt": "Big Bash: Brisbane Heat x Perth Scorchers no Gabba"
+   },
+   "note": {
+    "en": "Evening match, first ball around 6:15pm.",
+    "pt": "Jogo à noite, primeira bola por volta das 18h15."
+   },
+   "event_slug": "gabba-cricket",
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "Heat set for prime-time Big Bash — Brisbane Heat",
+     "u": "https://www.brisbaneheat.com.au/news/4534951/heat-set-for-prime-time-big-bash"
+    },
+    {
+     "t": "2026-27 Cricket Calendar — The Gabba",
+     "u": "https://thegabba.com.au/content/dam/sqld/bcg/gabba-members/documents/2026-27%20Gabba%20Members%20Cricket%20Calendar.pdf.coredownload.pdf"
+    }
+   ]
+  },
+  {
+   "id": "bbl-heat-thunder-2027",
+   "cat": "event",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "title": {
+    "en": "Big Bash: Brisbane Heat v Sydney Thunder at the Gabba",
+    "pt": "Big Bash: Brisbane Heat x Sydney Thunder no Gabba"
+   },
+   "note": {
+    "en": "Evening match, first ball around 6:15pm.",
+    "pt": "Jogo à noite, primeira bola por volta das 18h15."
+   },
+   "event_slug": "gabba-cricket",
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "Heat set for prime-time Big Bash — Brisbane Heat",
+     "u": "https://www.brisbaneheat.com.au/news/4534951/heat-set-for-prime-time-big-bash"
+    },
+    {
+     "t": "2026-27 Cricket Calendar — The Gabba",
+     "u": "https://thegabba.com.au/content/dam/sqld/bcg/gabba-members/documents/2026-27%20Gabba%20Members%20Cricket%20Calendar.pdf.coredownload.pdf"
+    }
+   ]
+  },
+  {
+   "id": "australia-day-2027",
+   "cat": "holiday",
+   "start": "2027-01-26",
+   "end": "2027-01-26",
+   "title": {
+    "en": "Australia Day",
+    "pt": "Australia Day (Dia da Austrália)"
+   },
+   "note": {
+    "en": "Public holiday on Tuesday 26 January.",
+    "pt": "Feriado na terça-feira, 26 de janeiro."
+   },
+   "event_slug": "australia-day-brisbane",
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "Public holidays — Queensland Government",
+     "u": "https://www.qld.gov.au/recreation/travel/holidays/public"
+    },
+    {
+     "t": "Queensland public holidays 2027 — Office Holidays",
+     "u": "https://www.officeholidays.com/countries/australia/queensland/2027"
+    }
+   ]
+  },
+  {
+   "id": "term-1-starts-2027",
+   "cat": "school",
+   "start": "2027-01-27",
+   "end": "2027-01-27",
+   "title": {
+    "en": "Term 1 starts",
+    "pt": "Começa o 1º período"
+   },
+   "note": {
+    "en": "Runs to Thursday 25 March.",
+    "pt": "Vai até a quinta, 25 de março."
+   },
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "Future dates — Department of Education Queensland",
+     "u": "https://education.qld.gov.au/about-us/calendar/future-dates"
+    },
+    {
+     "t": "Term dates — Brisbane Bayside State College",
+     "u": "https://brisbanebaysidesc.eq.edu.au/calendar-and-news/term-dates"
+    },
+    {
+     "t": "School calendar 2027 — Department of Education Queensland",
+     "u": "https://education.qld.gov.au/about/Documents/2027-school-calendar.pdf"
+    }
+   ]
+  },
+  {
+   "id": "brisasia-festival-2027",
+   "cat": "event",
+   "start": "2027-02-05",
+   "end": "2027-02-14",
+   "title": {
+    "en": "BrisAsia Festival (Lunar New Year)",
+    "pt": "BrisAsia Festival (Ano-Novo Lunar)"
+   },
+   "note": {
+    "en": "Council festival of Asian arts and culture across the city; full program due by end of December.",
+    "pt": "Festival da prefeitura de artes e culturas asiáticas pela cidade; programação completa até o fim de dezembro."
+   },
+   "event_slug": "brisasia-lunar-new-year",
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "BrisAsia Festival — Brisbane City Council",
+     "u": "https://www.brisbane.qld.gov.au/things-to-see-and-do/whats-on-and-events/brisasia-festival"
+    },
+    {
+     "t": "BrisAsia Comedy Gala — Brisbane City Council",
+     "u": "https://www.brisbane.qld.gov.au/events/brisasia-comedy-gala/213290282"
+    },
+    {
+     "t": "Vietnamese Lunar New Year Festival — Brisbane City Council",
+     "u": "https://www.brisbane.qld.gov.au/events/vietnamese-lunar-new-year-festival/214550642"
+    }
+   ]
+  },
+  {
+   "id": "lunar-new-year-2027",
+   "cat": "special",
+   "start": "2027-02-06",
+   "end": "2027-02-06",
+   "title": {
+    "en": "Lunar New Year (Year of the Goat)",
+    "pt": "Ano-Novo Lunar (Ano da Cabra)"
+   },
+   "event_slug": "brisasia-lunar-new-year",
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "Lunar New Year: dates and zodiac animals — Royal Museums Greenwich",
+     "u": "https://www.rmg.co.uk/stories/topics/lunar-new-year-dates-animals-zodiac"
+    },
+    {
+     "t": "Lunar New Year in Australia — timeanddate.com",
+     "u": "https://www.timeanddate.com/holidays/australia/chinese-new-year"
+    }
+   ]
+  },
+  {
+   "id": "international-womens-day-2027",
+   "cat": "special",
+   "start": "2027-03-08",
+   "end": "2027-03-08",
+   "title": {
+    "en": "International Women's Day",
+    "pt": "Dia Internacional da Mulher"
+   },
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "International Women's Day — internationalwomensday.com",
+     "u": "https://www.internationalwomensday.com/"
+    },
+    {
+     "t": "International Women's Day 2027 — Awareness Days",
+     "u": "https://www.awarenessdays.com/awareness-days-calendar/international-womens-day/"
+    }
+   ]
+  },
+  {
+   "id": "world-science-festival-brisbane-2027",
+   "cat": "event",
+   "start": "2027-03-17",
+   "end": "2027-03-21",
+   "title": {
+    "en": "World Science Festival Brisbane",
+    "pt": "World Science Festival Brisbane"
+   },
+   "note": {
+    "en": "Schools program runs 17–19 March.",
+    "pt": "O programa para escolas vai de 17 a 19 de março."
+   },
+   "event_slug": "world-science-festival-brisbane",
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "World Science Festival Brisbane",
+     "u": "https://www.worldsciencefestival.com.au/"
+    },
+    {
+     "t": "World Science Festival Brisbane — Visit Brisbane",
+     "u": "https://visit.brisbane.qld.au/inspiration/world-science-festival-brisbane"
+    }
+   ]
+  },
+  {
+   "id": "cmc-rocks-qld-2027",
+   "cat": "event",
+   "start": "2027-03-19",
+   "end": "2027-03-21",
+   "title": {
+    "en": "CMC Rocks QLD",
+    "pt": "CMC Rocks QLD"
+   },
+   "note": {
+    "en": "20th edition at Willowbank Raceway, Ipswich; some listings give a 17–21 March window including early camping days.",
+    "pt": "20ª edição no Willowbank Raceway, em Ipswich; alguns anúncios citam 17 a 21 de março, contando os dias de camping."
+   },
+   "event_slug": "cmc-rocks-qld",
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "CMC Rocks QLD 2027 — CMC Rocks",
+     "u": "https://www.cmcrocks.com/"
+    },
+    {
+     "t": "CMC Rocks QLD 2027 dates — Rolling Stone Australia",
+     "u": "https://au.rollingstone.com/?p=98973"
+    }
+   ]
+  },
+  {
+   "id": "earth-hour-2027",
+   "cat": "special",
+   "start": "2027-03-20",
+   "end": "2027-03-20",
+   "title": {
+    "en": "Earth Hour",
+    "pt": "Hora do Planeta"
+   },
+   "note": {
+    "en": "Lights off at 8:30pm local time; moved a week earlier because the usual Saturday is Easter Saturday.",
+    "pt": "Luzes apagadas às 20h30; foi antecipada uma semana porque o sábado habitual é Sábado de Aleluia."
+   },
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "Switch off — Earth Hour Australia (WWF)",
+     "u": "https://www.earthhour.org.au/switch-off"
+    },
+    {
+     "t": "Earth Hour — WWF-UK",
+     "u": "https://www.wwf.org.uk/node/37341"
+    }
+   ]
+  },
+  {
+   "id": "harmony-day-2027",
+   "cat": "special",
+   "start": "2027-03-21",
+   "end": "2027-03-21",
+   "title": {
+    "en": "Harmony Day",
+    "pt": "Harmony Day (Dia da Harmonia)"
+   },
+   "note": {
+    "en": "Celebrates cultural diversity and coincides with the UN day against racial discrimination; Harmony Week runs around it.",
+    "pt": "Celebra a diversidade cultural e coincide com o dia da ONU contra a discriminação racial; a Harmony Week acontece ao redor dessa data."
+   },
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "Queenslanders unite to celebrate Harmony Day — Queensland Government Media Statements",
+     "u": "https://statements.qld.gov.au/statements/99943"
+    },
+    {
+     "t": "Harmony Day in Australia — timeanddate.com",
+     "u": "https://www.timeanddate.com/holidays/australia/harmony-day"
+    },
+    {
+     "t": "Harmony Week — City of Moreton Bay",
+     "u": "https://www.moretonbay.qld.gov.au/Services/Community-Support/Multicultural-Services/Harmony-Week"
+    }
+   ]
+  },
+  {
+   "id": "good-friday-2027",
+   "cat": "holiday",
+   "start": "2027-03-26",
+   "end": "2027-03-26",
+   "title": {
+    "en": "Good Friday",
+    "pt": "Sexta-feira Santa"
+   },
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "Public holidays — Queensland Government",
+     "u": "https://www.qld.gov.au/recreation/travel/holidays/public"
+    },
+    {
+     "t": "Queensland public holidays 2027 — Office Holidays",
+     "u": "https://www.officeholidays.com/countries/australia/queensland/2027"
+    }
+   ]
+  },
+  {
+   "id": "school-holidays-autumn-2027",
+   "cat": "school",
+   "start": "2027-03-26",
+   "end": "2027-04-11",
+   "title": {
+    "en": "School holidays (autumn)",
+    "pt": "Férias escolares (outono)"
+   },
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "Future dates — Department of Education Queensland",
+     "u": "https://education.qld.gov.au/about-us/calendar/future-dates"
+    },
+    {
+     "t": "Term dates — Brisbane Bayside State College",
+     "u": "https://brisbanebaysidesc.eq.edu.au/calendar-and-news/term-dates"
+    }
+   ]
+  },
+  {
+   "id": "easter-saturday-2027",
+   "cat": "holiday",
+   "start": "2027-03-27",
+   "end": "2027-03-27",
+   "title": {
+    "en": "Easter Saturday (day after Good Friday)",
+    "pt": "Sábado de Aleluia"
+   },
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "Public holidays — Queensland Government",
+     "u": "https://www.qld.gov.au/recreation/travel/holidays/public"
+    },
+    {
+     "t": "Queensland public holidays 2027 — Office Holidays",
+     "u": "https://www.officeholidays.com/countries/australia/queensland/2027"
+    }
+   ]
+  },
+  {
+   "id": "easter-sunday-2027",
+   "cat": "holiday",
+   "start": "2027-03-28",
+   "end": "2027-03-28",
+   "title": {
+    "en": "Easter Sunday",
+    "pt": "Domingo de Páscoa"
+   },
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "Public holidays — Queensland Government",
+     "u": "https://www.qld.gov.au/recreation/travel/holidays/public"
+    },
+    {
+     "t": "Queensland public holidays 2027 — Office Holidays",
+     "u": "https://www.officeholidays.com/countries/australia/queensland/2027"
+    }
+   ]
+  },
+  {
+   "id": "easter-monday-2027",
+   "cat": "holiday",
+   "start": "2027-03-29",
+   "end": "2027-03-29",
+   "title": {
+    "en": "Easter Monday",
+    "pt": "Segunda-feira de Páscoa"
+   },
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "Public holidays — Queensland Government",
+     "u": "https://www.qld.gov.au/recreation/travel/holidays/public"
+    },
+    {
+     "t": "Queensland public holidays 2027 — Office Holidays",
+     "u": "https://www.officeholidays.com/countries/australia/queensland/2027"
+    }
+   ]
+  },
+  {
+   "id": "term-2-starts-2027",
+   "cat": "school",
+   "start": "2027-04-12",
+   "end": "2027-04-12",
+   "title": {
+    "en": "Term 2 starts",
+    "pt": "Começa o 2º período"
+   },
+   "note": {
+    "en": "Runs to Friday 25 June.",
+    "pt": "Vai até a sexta, 25 de junho."
+   },
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "Future dates — Department of Education Queensland",
+     "u": "https://education.qld.gov.au/about-us/calendar/future-dates"
+    },
+    {
+     "t": "Term dates — Brisbane Bayside State College",
+     "u": "https://brisbanebaysidesc.eq.edu.au/calendar-and-news/term-dates"
+    }
+   ]
+  },
+  {
+   "id": "anzac-day-brisbane-2027",
+   "cat": "event",
+   "start": "2027-04-25",
+   "end": "2027-04-25",
+   "title": {
+    "en": "Anzac Day in Brisbane",
+    "pt": "Anzac Day em Brisbane"
+   },
+   "note": {
+    "en": "Dawn service at the Shrine of Remembrance, Anzac Square, then the city march; 2027 times not yet published.",
+    "pt": "Cerimônia ao amanhecer no Shrine of Remembrance, na Anzac Square, seguida do desfile no centro; horários de 2027 ainda não divulgados."
+   },
+   "event_slug": "anzac-day-brisbane",
+   "status": "expected",
+   "sources": [
+    {
+     "t": "Public holidays — Queensland Government",
+     "u": "https://www.qld.gov.au/recreation/travel/holidays/public"
+    },
+    {
+     "t": "Attend the Anzac Day dawn service — Anzac Square Memorial Galleries",
+     "u": "https://www.anzacsquare.qld.gov.au/commemorate/anzac-day/attend-anzac-day-dawn-service"
+    },
+    {
+     "t": "Annual Anzac Day ceremonies — Anzac Day Commemoration Committee",
+     "u": "https://anzacday.org.au/annual-anzac-day-ceremonies"
+    }
+   ]
+  },
+  {
+   "id": "anzac-day-holiday-2027",
+   "cat": "holiday",
+   "start": "2027-04-26",
+   "end": "2027-04-26",
+   "title": {
+    "en": "Anzac Day public holiday",
+    "pt": "Feriado do Anzac Day"
+   },
+   "note": {
+    "en": "Anzac Day falls on Sunday 25 April, so the public holiday moves to Monday.",
+    "pt": "O Anzac Day cai no domingo, 25 de abril, então o feriado passa para a segunda."
+   },
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "Public holidays — Queensland Government",
+     "u": "https://www.qld.gov.au/recreation/travel/holidays/public"
+    },
+    {
+     "t": "Queensland public holidays 2027 — Office Holidays",
+     "u": "https://www.officeholidays.com/countries/australia/queensland/2027"
+    }
+   ]
+  },
+  {
+   "id": "anywhere-festival-2027",
+   "cat": "event",
+   "start": "2027-05-01",
+   "end": "2027-05-31",
+   "title": {
+    "en": "Brisbane Anywhere Festival",
+    "pt": "Brisbane Anywhere Festival"
+   },
+   "note": {
+    "en": "Performances in unusual spaces across the city all month.",
+    "pt": "Apresentações em lugares inusitados pela cidade durante o mês todo."
+   },
+   "event_slug": "anywhere-festival",
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "2027 Brisbane Anywhere Festival — Visit Brisbane",
+     "u": "https://visit.brisbane.qld.au/whats-on/inner-city/festivals-and-celebrations/2027-brisbane-anywhere-festival-c31a"
+    },
+    {
+     "t": "Anywhere Festival",
+     "u": "https://anywhere.is/"
+    }
+   ]
+  },
+  {
+   "id": "labour-day-2027",
+   "cat": "holiday",
+   "start": "2027-05-03",
+   "end": "2027-05-03",
+   "title": {
+    "en": "Labour Day",
+    "pt": "Dia do Trabalho"
+   },
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "Public holidays — Queensland Government",
+     "u": "https://www.qld.gov.au/recreation/travel/holidays/public"
+    },
+    {
+     "t": "Queensland public holidays 2027 — Office Holidays",
+     "u": "https://www.officeholidays.com/countries/australia/queensland/2027"
+    }
+   ]
+  },
+  {
+   "id": "mothers-day-2027",
+   "cat": "special",
+   "start": "2027-05-09",
+   "end": "2027-05-09",
+   "title": {
+    "en": "Mother's Day",
+    "pt": "Dia das Mães"
+   },
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "Mother's Day in Australia — timeanddate.com",
+     "u": "https://www.timeanddate.com/holidays/australia/mother-day"
+    },
+    {
+     "t": "Queensland public holidays 2027 — Office Holidays",
+     "u": "https://www.officeholidays.com/countries/australia/queensland/2027"
+    }
+   ]
+  },
+  {
+   "id": "nrl-magic-round-2027",
+   "cat": "event",
+   "start": "2027-05-13",
+   "end": "2027-05-16",
+   "title": {
+    "en": "NRL Magic Round",
+    "pt": "NRL Magic Round"
+   },
+   "note": {
+    "en": "All 18 clubs play over four days at Suncorp Stadium.",
+    "pt": "Os 18 clubes jogam em quatro dias no Suncorp Stadium."
+   },
+   "event_slug": "nrl-magic-round",
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "NRL Magic Round — Visit Brisbane",
+     "u": "https://visit.brisbane.qld.au/nrl-magic-round"
+    },
+    {
+     "t": "What's on — Suncorp Stadium",
+     "u": "https://suncorpstadium.com.au/whats-on"
+    },
+    {
+     "t": "NRL Magic Round 2027: every game date — Zero Tackle",
+     "u": "https://www.zerotackle.com/nrl-magic-round-2027-every-game-date-and-new-timeslot-confirmed-261832/"
+    }
+   ]
+  },
+  {
+   "id": "state-of-origin-game-1-2027",
+   "cat": "event",
+   "start": "2027-05-26",
+   "end": "2027-05-26",
+   "title": {
+    "en": "State of Origin Game 1 at Suncorp Stadium",
+    "pt": "State of Origin, jogo 1, no Suncorp Stadium"
+   },
+   "note": {
+    "en": "Kick-off 8:05pm. Game 2 is in Auckland; the Game 3 venue is still to be named.",
+    "pt": "Início às 20h05. O jogo 2 é em Auckland; o local do jogo 3 ainda não foi definido."
+   },
+   "event_slug": "state-of-origin-suncorp",
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "What's on — Suncorp Stadium",
+     "u": "https://suncorpstadium.com.au/whats-on"
+    },
+    {
+     "t": "NRL 2027 draw: what you need to know — League Unlimited",
+     "u": "https://leagueunlimited.com/news/44795-nrl-2027-draw-what-you-need-to-know/"
+    }
+   ]
+  },
+  {
+   "id": "national-reconciliation-week-2027",
+   "cat": "special",
+   "start": "2027-05-27",
+   "end": "2027-06-03",
+   "title": {
+    "en": "National Reconciliation Week",
+    "pt": "Semana Nacional da Reconciliação"
+   },
+   "note": {
+    "en": "Same dates every year, marking the 1967 referendum and the 1992 Mabo decision.",
+    "pt": "Mesmas datas todo ano, lembrando o referendo de 1967 e a decisão Mabo de 1992."
+   },
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "National Reconciliation Week — Reconciliation Australia",
+     "u": "https://www.reconciliation.org.au/our-work/national-reconciliation-week/"
+    },
+    {
+     "t": "National Reconciliation Week — Queensland Government",
+     "u": "https://www.qld.gov.au/firstnations/cultural-awareness-heritage-arts/events-awards/reconciliation/reconciliation-week"
+    }
+   ]
+  },
+  {
+   "id": "brisbane-marathon-festival-2027",
+   "cat": "event",
+   "start": "2027-06-06",
+   "end": "2027-06-06",
+   "title": {
+    "en": "Brisbane Marathon Festival",
+    "pt": "Brisbane Marathon Festival"
+   },
+   "note": {
+    "en": "Marathon, half marathon and shorter runs; event precinct in the City Botanic Gardens.",
+    "pt": "Maratona, meia maratona e corridas menores; área do evento no City Botanic Gardens."
+   },
+   "event_slug": "brisbane-marathon-festival",
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "FAQs — Brisbane Marathon Festival",
+     "u": "https://www.brisbanemarathon.com.au/faqs"
+    },
+    {
+     "t": "Brisbane Marathon Festival — Visit Brisbane",
+     "u": "https://visit.brisbane.qld.au/whats-on/inner-city/sporting-events/brisbane-marathon-festival-2919"
+    }
+   ]
+  },
+  {
+   "id": "queensland-day-2027",
+   "cat": "special",
+   "start": "2027-06-06",
+   "end": "2027-06-06",
+   "title": {
+    "en": "Queensland Day",
+    "pt": "Queensland Day (Dia de Queensland)"
+   },
+   "note": {
+    "en": "Marks Queensland's separation from New South Wales in 1859; not a public holiday.",
+    "pt": "Lembra a separação de Queensland de Nova Gales do Sul em 1859; não é feriado."
+   },
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "Queensland Day — Queensland Government",
+     "u": "https://www.qld.gov.au/about/events-awards-honours/events/queensland-day"
+    },
+    {
+     "t": "Queensland Day — timeanddate.com",
+     "u": "https://www.timeanddate.com/holidays/australia/queensland-day"
+    }
+   ]
+  },
+  {
+   "id": "winter-solstice-2027",
+   "cat": "special",
+   "start": "2027-06-22",
+   "end": "2027-06-22",
+   "title": {
+    "en": "Winter solstice",
+    "pt": "Solstício de inverno"
+   },
+   "note": {
+    "en": "The solstice falls just after midnight (12:10am Brisbane time), so the shortest day is around 21–22 June.",
+    "pt": "O solstício acontece logo depois da meia-noite (0h10 no horário de Brisbane), então o dia mais curto fica por volta de 21–22 de junho."
+   },
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "Solstices and equinoxes for Brisbane — timeanddate.com",
+     "u": "https://www.timeanddate.com/calendar/seasons.html?n=47"
+    },
+    {
+     "t": "Earth's seasons 2027 (UTC+10) — US Naval Observatory",
+     "u": "https://aa.usno.navy.mil/calculated/seasons?year=2027&tz=10&tz_sign=1&tz_label=false&dst=false"
+    }
+   ]
+  },
+  {
+   "id": "school-holidays-winter-2027",
+   "cat": "school",
+   "start": "2027-06-26",
+   "end": "2027-07-11",
+   "title": {
+    "en": "School holidays (winter)",
+    "pt": "Férias escolares (inverno)"
+   },
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "Future dates — Department of Education Queensland",
+     "u": "https://education.qld.gov.au/about-us/calendar/future-dates"
+    },
+    {
+     "t": "Term dates — Brisbane Bayside State College",
+     "u": "https://brisbanebaysidesc.eq.edu.au/calendar-and-news/term-dates"
+    }
+   ]
+  },
+  {
+   "id": "naidoc-week-2027",
+   "cat": "special",
+   "start": "2027-07-04",
+   "end": "2027-07-11",
+   "title": {
+    "en": "NAIDOC Week",
+    "pt": "Semana NAIDOC"
+   },
+   "note": {
+    "en": "National week celebrating Aboriginal and Torres Strait Islander history and culture.",
+    "pt": "Semana nacional que celebra a história e a cultura aborígine e dos povos do Estreito de Torres."
+   },
+   "event_slug": "naidoc-musgrave-park",
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "NAIDOC Week — National NAIDOC Committee",
+     "u": "https://www.naidoc.org.au/"
+    },
+    {
+     "t": "NAIDOC Week in Australia — timeanddate.com",
+     "u": "https://www.timeanddate.com/holidays/australia/naidoc-week"
+    }
+   ]
+  },
+  {
+   "id": "term-3-starts-2027",
+   "cat": "school",
+   "start": "2027-07-12",
+   "end": "2027-07-12",
+   "title": {
+    "en": "Term 3 starts",
+    "pt": "Começa o 3º período"
+   },
+   "note": {
+    "en": "Runs to Friday 17 September.",
+    "pt": "Vai até a sexta, 17 de setembro."
+   },
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "Future dates — Department of Education Queensland",
+     "u": "https://education.qld.gov.au/about-us/calendar/future-dates"
+    },
+    {
+     "t": "Term dates — Brisbane Bayside State College",
+     "u": "https://brisbanebaysidesc.eq.edu.au/calendar-and-news/term-dates"
+    }
+   ]
+  },
+  {
+   "id": "brisbane-open-house-2027",
+   "cat": "event",
+   "start": "2027-07-16",
+   "end": "2027-07-18",
+   "title": {
+    "en": "Brisbane Open House",
+    "pt": "Brisbane Open House"
+   },
+   "note": {
+    "en": "Three days this year; program to come.",
+    "pt": "Três dias este ano; programação a ser divulgada."
+   },
+   "event_slug": "brisbane-open-house",
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "Brisbane Open House",
+     "u": "https://brisbaneopenhouse.com.au/"
+    },
+    {
+     "t": "Brisbane Open House 2027 — ArchitectureAU",
+     "u": "https://architectureau.com/calendar/public-event/brisbane-open-house-2027/"
+    }
+   ]
+  },
+  {
+   "id": "royal-queensland-show-holiday-2027",
+   "cat": "holiday",
+   "start": "2027-08-11",
+   "end": "2027-08-11",
+   "title": {
+    "en": "Royal Queensland Show public holiday (Brisbane area)",
+    "pt": "Feriado do Royal Queensland Show (região de Brisbane)"
+   },
+   "note": {
+    "en": "Applies only in the Brisbane area.",
+    "pt": "Vale só na região de Brisbane."
+   },
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "Public holidays — Queensland Government",
+     "u": "https://www.qld.gov.au/recreation/travel/holidays/public"
+    },
+    {
+     "t": "Queensland public holidays 2027 — Office Holidays",
+     "u": "https://www.officeholidays.com/countries/australia/queensland/2027"
+    }
+   ]
+  },
+  {
+   "id": "brisbane-festival-2027",
+   "cat": "event",
+   "start": "2027-09-03",
+   "end": "2027-09-25",
+   "title": {
+    "en": "Brisbane Festival",
+    "pt": "Brisbane Festival"
+   },
+   "event_slug": "brisbane-festival",
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "FAQs — Brisbane Festival",
+     "u": "https://www.brisbanefestival.com.au/faqs"
+    },
+    {
+     "t": "Brisbane Festival 2027 — Carnifest",
+     "u": "https://www.carnifest.com/brisbane-festival-2027/"
+    }
+   ]
+  },
+  {
+   "id": "staff-development-day-sep-2027",
+   "cat": "school",
+   "start": "2027-09-03",
+   "end": "2027-09-03",
+   "title": {
+    "en": "Flexible staff development day (possible pupil-free day)",
+    "pt": "Dia flexível de formação dos professores (pode não haver aula)"
+   },
+   "note": {
+    "en": "Each school decides whether to close for students; check with your school.",
+    "pt": "Cada escola decide se fecha para os alunos; confirme com a sua."
+   },
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "Future dates — Department of Education Queensland",
+     "u": "https://education.qld.gov.au/about-us/calendar/future-dates"
+    },
+    {
+     "t": "School calendar 2027 — Department of Education Queensland",
+     "u": "https://education.qld.gov.au/about/Documents/2027-school-calendar.pdf"
+    }
+   ]
+  },
+  {
+   "id": "riverfire-2027",
+   "cat": "event",
+   "start": "2027-09-04",
+   "end": "2027-09-04",
+   "title": {
+    "en": "Riverfire",
+    "pt": "Riverfire"
+   },
+   "note": {
+    "en": "Fireworks over the river that open Brisbane Festival.",
+    "pt": "Fogos sobre o rio que abrem o Brisbane Festival."
+   },
+   "event_slug": "riverfire",
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "FAQs — Brisbane Festival",
+     "u": "https://www.brisbanefestival.com.au/faqs"
+    },
+    {
+     "t": "Riverfire — Brisbane Kids",
+     "u": "https://brisbanekids.com.au/event/riverfire/"
+    }
+   ]
+  },
+  {
+   "id": "fathers-day-2027",
+   "cat": "special",
+   "start": "2027-09-05",
+   "end": "2027-09-05",
+   "title": {
+    "en": "Father's Day",
+    "pt": "Dia dos Pais"
+   },
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "Father's Day in Australia — timeanddate.com",
+     "u": "https://www.timeanddate.com/holidays/australia/father-day"
+    },
+    {
+     "t": "Queensland public holidays 2027 — Office Holidays",
+     "u": "https://www.officeholidays.com/countries/australia/queensland/2027"
+    }
+   ]
+  },
+  {
+   "id": "school-holidays-spring-2027",
+   "cat": "school",
+   "start": "2027-09-18",
+   "end": "2027-10-04",
+   "title": {
+    "en": "School holidays (spring)",
+    "pt": "Férias escolares (primavera)"
+   },
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "Future dates — Department of Education Queensland",
+     "u": "https://education.qld.gov.au/about-us/calendar/future-dates"
+    },
+    {
+     "t": "Term dates — Brisbane Bayside State College",
+     "u": "https://brisbanebaysidesc.eq.edu.au/calendar-and-news/term-dates"
+    }
+   ]
+  },
+  {
+   "id": "rugby-world-cup-england-tonga-2027",
+   "cat": "event",
+   "start": "2027-10-02",
+   "end": "2027-10-02",
+   "title": {
+    "en": "Rugby World Cup: England v Tonga",
+    "pt": "Copa do Mundo de Rugby: Inglaterra x Tonga"
+   },
+   "note": {
+    "en": "Pool match at Suncorp Stadium, kick-off 8:15pm.",
+    "pt": "Jogo da fase de grupos no Suncorp Stadium, início às 20h15."
+   },
+   "major_slug": "rugby-world-cup-2027",
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "2027 Men's Rugby World Cup match schedule released — Suncorp Stadium",
+     "u": "https://suncorpstadium.com.au/about/news/2027-rugby-world-cup-match-schedule"
+    },
+    {
+     "t": "Rugby World Cup 2027: fixtures, dates, kick-off times and venues — Planet Rugby",
+     "u": "https://www.planetrugby.com/news/rugby-world-cup-2027-fixtures-dates-kick-off-times-and-venues-confirmed"
+    },
+    {
+     "t": "What's on — Suncorp Stadium",
+     "u": "https://suncorpstadium.com.au/whats-on"
+    }
+   ]
+  },
+  {
+   "id": "rugby-world-cup-argentina-canada-2027",
+   "cat": "event",
+   "start": "2027-10-04",
+   "end": "2027-10-04",
+   "title": {
+    "en": "Rugby World Cup: Argentina v Canada",
+    "pt": "Copa do Mundo de Rugby: Argentina x Canadá"
+   },
+   "note": {
+    "en": "Pool match at Suncorp Stadium, kick-off 6:45pm.",
+    "pt": "Jogo da fase de grupos no Suncorp Stadium, início às 18h45."
+   },
+   "major_slug": "rugby-world-cup-2027",
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "2027 Men's Rugby World Cup match schedule released — Suncorp Stadium",
+     "u": "https://suncorpstadium.com.au/about/news/2027-rugby-world-cup-match-schedule"
+    },
+    {
+     "t": "Rugby World Cup 2027: fixtures, dates, kick-off times and venues — Planet Rugby",
+     "u": "https://www.planetrugby.com/news/rugby-world-cup-2027-fixtures-dates-kick-off-times-and-venues-confirmed"
+    },
+    {
+     "t": "What's on — Suncorp Stadium",
+     "u": "https://suncorpstadium.com.au/whats-on"
+    }
+   ]
+  },
+  {
+   "id": "kings-birthday-2027",
+   "cat": "holiday",
+   "start": "2027-10-04",
+   "end": "2027-10-04",
+   "title": {
+    "en": "King's Birthday",
+    "pt": "Aniversário do Rei"
+   },
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "Public holidays — Queensland Government",
+     "u": "https://www.qld.gov.au/recreation/travel/holidays/public"
+    },
+    {
+     "t": "Queensland public holidays 2027 — Office Holidays",
+     "u": "https://www.officeholidays.com/countries/australia/queensland/2027"
+    }
+   ]
+  },
+  {
+   "id": "term-4-starts-2027",
+   "cat": "school",
+   "start": "2027-10-05",
+   "end": "2027-10-05",
+   "title": {
+    "en": "Term 4 starts",
+    "pt": "Começa o 4º período"
+   },
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "Future dates — Department of Education Queensland",
+     "u": "https://education.qld.gov.au/about-us/calendar/future-dates"
+    },
+    {
+     "t": "Term dates — Brisbane Bayside State College",
+     "u": "https://brisbanebaysidesc.eq.edu.au/calendar-and-news/term-dates"
+    }
+   ]
+  },
+  {
+   "id": "brisbane-writers-festival-2027",
+   "cat": "event",
+   "start": "2027-10-07",
+   "end": "2027-10-10",
+   "title": {
+    "en": "Brisbane Writers Festival",
+    "pt": "Brisbane Writers Festival"
+   },
+   "note": {
+    "en": "At Brisbane Powerhouse, New Farm.",
+    "pt": "No Brisbane Powerhouse, em New Farm."
+   },
+   "event_slug": "brisbane-writers-festival",
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "Brisbane Writers Festival",
+     "u": "https://bwf.org.au/"
+    },
+    {
+     "t": "Brisbane Writers Festival 2027 — Visit Brisbane",
+     "u": "https://visit.brisbane.qld.au/whats-on/inner-city/festivals-and-celebrations/brisbane-writers-festival-2027-21f7"
+    }
+   ]
+  },
+  {
+   "id": "rugby-world-cup-france-japan-2027",
+   "cat": "event",
+   "start": "2027-10-09",
+   "end": "2027-10-09",
+   "title": {
+    "en": "Rugby World Cup: France v Japan",
+    "pt": "Copa do Mundo de Rugby: França x Japão"
+   },
+   "note": {
+    "en": "Pool match at Suncorp Stadium, kick-off 6:45pm.",
+    "pt": "Jogo da fase de grupos no Suncorp Stadium, início às 18h45."
+   },
+   "major_slug": "rugby-world-cup-2027",
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "2027 Men's Rugby World Cup match schedule released — Suncorp Stadium",
+     "u": "https://suncorpstadium.com.au/about/news/2027-rugby-world-cup-match-schedule"
+    },
+    {
+     "t": "Rugby World Cup 2027: fixtures, dates, kick-off times and venues — Planet Rugby",
+     "u": "https://www.planetrugby.com/news/rugby-world-cup-2027-fixtures-dates-kick-off-times-and-venues-confirmed"
+    },
+    {
+     "t": "What's on — Suncorp Stadium",
+     "u": "https://suncorpstadium.com.au/whats-on"
+    }
+   ]
+  },
+  {
+   "id": "rugby-world-cup-south-africa-georgia-2027",
+   "cat": "event",
+   "start": "2027-10-10",
+   "end": "2027-10-10",
+   "title": {
+    "en": "Rugby World Cup: South Africa v Georgia",
+    "pt": "Copa do Mundo de Rugby: África do Sul x Geórgia"
+   },
+   "note": {
+    "en": "Pool match at Suncorp Stadium, kick-off 4:45pm.",
+    "pt": "Jogo da fase de grupos no Suncorp Stadium, início às 16h45."
+   },
+   "major_slug": "rugby-world-cup-2027",
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "2027 Men's Rugby World Cup match schedule released — Suncorp Stadium",
+     "u": "https://suncorpstadium.com.au/about/news/2027-rugby-world-cup-match-schedule"
+    },
+    {
+     "t": "Rugby World Cup 2027: fixtures, dates, kick-off times and venues — Planet Rugby",
+     "u": "https://www.planetrugby.com/news/rugby-world-cup-2027-fixtures-dates-kick-off-times-and-venues-confirmed"
+    },
+    {
+     "t": "What's on — Suncorp Stadium",
+     "u": "https://suncorpstadium.com.au/whats-on"
+    }
+   ]
+  },
+  {
+   "id": "rugby-world-cup-australia-chile-2027",
+   "cat": "event",
+   "start": "2027-10-16",
+   "end": "2027-10-16",
+   "title": {
+    "en": "Rugby World Cup: Australia v Chile",
+    "pt": "Copa do Mundo de Rugby: Austrália x Chile"
+   },
+   "note": {
+    "en": "Pool match at Suncorp Stadium, kick-off 3:10pm.",
+    "pt": "Jogo da fase de grupos no Suncorp Stadium, início às 15h10."
+   },
+   "major_slug": "rugby-world-cup-2027",
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "2027 Men's Rugby World Cup match schedule released — Suncorp Stadium",
+     "u": "https://suncorpstadium.com.au/about/news/2027-rugby-world-cup-match-schedule"
+    },
+    {
+     "t": "Rugby World Cup 2027: fixtures, dates, kick-off times and venues — Planet Rugby",
+     "u": "https://www.planetrugby.com/news/rugby-world-cup-2027-fixtures-dates-kick-off-times-and-venues-confirmed"
+    },
+    {
+     "t": "What's on — Suncorp Stadium",
+     "u": "https://suncorpstadium.com.au/whats-on"
+    }
+   ]
+  },
+  {
+   "id": "rugby-world-cup-scotland-portugal-2027",
+   "cat": "event",
+   "start": "2027-10-17",
+   "end": "2027-10-17",
+   "title": {
+    "en": "Rugby World Cup: Scotland v Portugal",
+    "pt": "Copa do Mundo de Rugby: Escócia x Portugal"
+   },
+   "note": {
+    "en": "Pool match at Suncorp Stadium, kick-off 4:15pm.",
+    "pt": "Jogo da fase de grupos no Suncorp Stadium, início às 16h15."
+   },
+   "major_slug": "rugby-world-cup-2027",
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "2027 Men's Rugby World Cup match schedule released — Suncorp Stadium",
+     "u": "https://suncorpstadium.com.au/about/news/2027-rugby-world-cup-match-schedule"
+    },
+    {
+     "t": "Rugby World Cup 2027: fixtures, dates, kick-off times and venues — Planet Rugby",
+     "u": "https://www.planetrugby.com/news/rugby-world-cup-2027-fixtures-dates-kick-off-times-and-venues-confirmed"
+    },
+    {
+     "t": "What's on — Suncorp Stadium",
+     "u": "https://suncorpstadium.com.au/whats-on"
+    }
+   ]
+  },
+  {
+   "id": "rugby-world-cup-round-of-16-brisbane-2027",
+   "cat": "event",
+   "start": "2027-10-23",
+   "end": "2027-10-24",
+   "title": {
+    "en": "Rugby World Cup: round of 16 in Brisbane",
+    "pt": "Copa do Mundo de Rugby: oitavas de final em Brisbane"
+   },
+   "note": {
+    "en": "Two knockout matches at Suncorp Stadium.",
+    "pt": "Dois jogos eliminatórios no Suncorp Stadium."
+   },
+   "major_slug": "rugby-world-cup-2027",
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "2027 Men's Rugby World Cup match schedule released — Suncorp Stadium",
+     "u": "https://suncorpstadium.com.au/about/news/2027-rugby-world-cup-match-schedule"
+    },
+    {
+     "t": "Rugby World Cup 2027: fixtures, dates, kick-off times and venues — Planet Rugby",
+     "u": "https://www.planetrugby.com/news/rugby-world-cup-2027-fixtures-dates-kick-off-times-and-venues-confirmed"
+    },
+    {
+     "t": "What's on — Suncorp Stadium",
+     "u": "https://suncorpstadium.com.au/whats-on"
+    }
+   ]
+  },
+  {
+   "id": "diwali-2027",
+   "cat": "special",
+   "start": "2027-10-29",
+   "end": "2027-10-29",
+   "title": {
+    "en": "Diwali",
+    "pt": "Diwali"
+   },
+   "note": {
+    "en": "Main day (Lakshmi Puja) as calculated for Brisbane.",
+    "pt": "Dia principal (Lakshmi Puja), calculado para Brisbane."
+   },
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "Diwali puja calendar 2027 for Brisbane — Drik Panchang",
+     "u": "https://www.drikpanchang.com/diwali/diwali-puja-calendar.html?year=2027&geoname-id=2174003"
+    },
+    {
+     "t": "Diwali/Deepavali in Australia — timeanddate.com",
+     "u": "https://www.timeanddate.com/holidays/australia/diwali"
+    }
+   ]
+  },
+  {
+   "id": "rugby-world-cup-quarter-finals-brisbane-2027",
+   "cat": "event",
+   "start": "2027-10-30",
+   "end": "2027-10-31",
+   "title": {
+    "en": "Rugby World Cup: quarter-finals in Brisbane",
+    "pt": "Copa do Mundo de Rugby: quartas de final em Brisbane"
+   },
+   "note": {
+    "en": "Two quarter-finals at Suncorp Stadium.",
+    "pt": "Duas quartas de final no Suncorp Stadium."
+   },
+   "major_slug": "rugby-world-cup-2027",
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "2027 Men's Rugby World Cup match schedule released — Suncorp Stadium",
+     "u": "https://suncorpstadium.com.au/about/news/2027-rugby-world-cup-match-schedule"
+    },
+    {
+     "t": "Rugby World Cup 2027: fixtures, dates, kick-off times and venues — Planet Rugby",
+     "u": "https://www.planetrugby.com/news/rugby-world-cup-2027-fixtures-dates-kick-off-times-and-venues-confirmed"
+    },
+    {
+     "t": "What's on — Suncorp Stadium",
+     "u": "https://suncorpstadium.com.au/whats-on"
+    }
+   ]
+  },
+  {
+   "id": "remembrance-day-2027",
+   "cat": "special",
+   "start": "2027-11-11",
+   "end": "2027-11-11",
+   "title": {
+    "en": "Remembrance Day",
+    "pt": "Remembrance Day (Dia da Lembrança)"
+   },
+   "note": {
+    "en": "A minute's silence is held at 11am; not a public holiday.",
+    "pt": "Um minuto de silêncio às 11h; não é feriado."
+   },
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "Remembrance Day — Australian War Memorial",
+     "u": "https://www.awm.gov.au/commemoration/remembrance-day"
+    },
+    {
+     "t": "Remembrance Day in Australia — timeanddate.com",
+     "u": "https://www.timeanddate.com/holidays/australia/remembrance-day"
+    }
+   ]
+  },
+  {
+   "id": "term-4-ends-2027",
+   "cat": "school",
+   "start": "2027-12-10",
+   "end": "2027-12-10",
+   "title": {
+    "en": "Last day of Term 4 (state schools)",
+    "pt": "Último dia do 4º período (escolas estaduais)"
+   },
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "Future dates — Department of Education Queensland",
+     "u": "https://education.qld.gov.au/about-us/calendar/future-dates"
+    },
+    {
+     "t": "Term dates — Brisbane Bayside State College",
+     "u": "https://brisbanebaysidesc.eq.edu.au/calendar-and-news/term-dates"
+    }
+   ]
+  },
+  {
+   "id": "school-holidays-summer-2027-28",
+   "cat": "school",
+   "start": "2027-12-11",
+   "end": "2028-01-23",
+   "title": {
+    "en": "School holidays (summer)",
+    "pt": "Férias escolares (verão)"
+   },
+   "note": {
+    "en": "Term 1 2028 starts Monday 24 January.",
+    "pt": "O 1º período de 2028 começa na segunda, 24 de janeiro."
+   },
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "Future dates — Department of Education Queensland",
+     "u": "https://education.qld.gov.au/about-us/calendar/future-dates"
+    },
+    {
+     "t": "Term dates — Brisbane Bayside State College",
+     "u": "https://brisbanebaysidesc.eq.edu.au/calendar-and-news/term-dates"
+    }
+   ]
+  },
+  {
+   "id": "summer-solstice-2027",
+   "cat": "special",
+   "start": "2027-12-22",
+   "end": "2027-12-22",
+   "title": {
+    "en": "Summer solstice",
+    "pt": "Solstício de verão"
+   },
+   "note": {
+    "en": "Longest day of the year; the solstice falls at 12:42pm Brisbane time.",
+    "pt": "O dia mais longo do ano; o solstício acontece às 12h42 no horário de Brisbane."
+   },
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "Solstices and equinoxes for Brisbane — timeanddate.com",
+     "u": "https://www.timeanddate.com/calendar/seasons.html?n=47"
+    },
+    {
+     "t": "Earth's seasons 2027 (UTC+10) — US Naval Observatory",
+     "u": "https://aa.usno.navy.mil/calculated/seasons?year=2027&tz=10&tz_sign=1&tz_label=false&dst=false"
+    }
+   ]
+  },
+  {
+   "id": "christmas-eve-2027",
+   "cat": "holiday",
+   "start": "2027-12-24",
+   "end": "2027-12-24",
+   "title": {
+    "en": "Christmas Eve (part-day public holiday)",
+    "pt": "Véspera de Natal (feriado parcial)"
+   },
+   "note": {
+    "en": "Public holiday from 6pm to midnight.",
+    "pt": "Feriado das 18h à meia-noite."
+   },
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "Public holidays — Queensland Government",
+     "u": "https://www.qld.gov.au/recreation/travel/holidays/public"
+    },
+    {
+     "t": "Queensland public holidays 2027 — Office Holidays",
+     "u": "https://www.officeholidays.com/countries/australia/queensland/2027"
+    }
+   ]
+  },
+  {
+   "id": "christmas-day-2027",
+   "cat": "holiday",
+   "start": "2027-12-25",
+   "end": "2027-12-25",
+   "title": {
+    "en": "Christmas Day",
+    "pt": "Natal"
+   },
+   "note": {
+    "en": "Falls on a Saturday, so Monday 27 December is also a holiday.",
+    "pt": "Cai num sábado, então a segunda, 27 de dezembro, também é feriado."
+   },
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "Public holidays — Queensland Government",
+     "u": "https://www.qld.gov.au/recreation/travel/holidays/public"
+    },
+    {
+     "t": "Queensland public holidays 2027 — Office Holidays",
+     "u": "https://www.officeholidays.com/countries/australia/queensland/2027"
+    }
+   ]
+  },
+  {
+   "id": "boxing-day-2027",
+   "cat": "holiday",
+   "start": "2027-12-26",
+   "end": "2027-12-26",
+   "title": {
+    "en": "Boxing Day",
+    "pt": "Boxing Day"
+   },
+   "note": {
+    "en": "Falls on a Sunday, so Tuesday 28 December is also a holiday.",
+    "pt": "Cai num domingo, então a terça, 28 de dezembro, também é feriado."
+   },
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "Public holidays — Queensland Government",
+     "u": "https://www.qld.gov.au/recreation/travel/holidays/public"
+    },
+    {
+     "t": "Queensland public holidays 2027 — Office Holidays",
+     "u": "https://www.officeholidays.com/countries/australia/queensland/2027"
+    }
+   ]
+  },
+  {
+   "id": "christmas-day-extra-2027",
+   "cat": "holiday",
+   "start": "2027-12-27",
+   "end": "2027-12-27",
+   "title": {
+    "en": "Christmas Day (additional Monday holiday)",
+    "pt": "Natal (feriado extra na segunda)"
+   },
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "Public holidays — Queensland Government",
+     "u": "https://www.qld.gov.au/recreation/travel/holidays/public"
+    },
+    {
+     "t": "Queensland public holidays 2027 — Office Holidays",
+     "u": "https://www.officeholidays.com/countries/australia/queensland/2027"
+    }
+   ]
+  },
+  {
+   "id": "boxing-day-extra-2027",
+   "cat": "holiday",
+   "start": "2027-12-28",
+   "end": "2027-12-28",
+   "title": {
+    "en": "Boxing Day (additional Tuesday holiday)",
+    "pt": "Boxing Day (feriado extra na terça)"
+   },
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "Public holidays — Queensland Government",
+     "u": "https://www.qld.gov.au/recreation/travel/holidays/public"
+    },
+    {
+     "t": "Queensland public holidays 2027 — Office Holidays",
+     "u": "https://www.officeholidays.com/countries/australia/queensland/2027"
+    }
+   ]
+  }
+ ],
+ "checked": "2026-12-04"
+}

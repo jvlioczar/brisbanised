@@ -1,0 +1,529 @@
+{
+ "slug": "details-of-brisbane",
+ "order": 2,
+ "date": "2026-11-30",
+ "title": {
+  "en": "Details of Brisbane",
+  "pt": "Os detalhes de Brisbane"
+ },
+ "dek": {
+  "en": "Twenty-four small things, from a clock tower lift to a bin lid, that make up daily life in the river city. Recognise them all and you are officially Brisbanised.",
+  "pt": "Vinte e quatro pequenas coisas, do elevador de uma torre de relógio à tampa de uma lixeira, que formam o dia a dia na cidade do rio. Reconheceu todas? Parabéns, você já está oficialmente Brisbanised."
+ },
+ "image": "File:Spring with Jacaranda mimosifolia in Brisbane, 2024, 02.jpg",
+ "intro": {
+  "en": "A city is more than its landmarks. It is also the tick of a crossing button, the colour of the bin lids on collection day and the bird that eyes your sandwich at a café table with unsettling focus. This list gathers the details that people who live in Brisbane stop noticing and visitors notice straight away, often with delight.\n\nSome of them are not Brisbane inventions at all. Swooping magpies, school hats and tap-on cards are found across Australia, or at least across Queensland. They are still part of the texture of life here, so they earn their place alongside the clock tower and the CityCat. Think of it as a field guide to everyday Brisbane.",
+  "pt": "Uma cidade não é feita só de cartões-postais. Ela também é o tique-taque do botão do semáforo de pedestres, a cor da tampa da lixeira no dia da coleta e a ave que encara o seu sanduíche na mesa do café com um interesse nada discreto. Esta lista reúne os detalhes que quem mora em Brisbane deixa de perceber e que quem chega nota na hora, muitas vezes encantado.\n\nAlguns deles nem são invenção de Brisbane. Pegas que dão rasantes, chapéus de escola e cartões de aproximação existem pela Austrália inteira, ou pelo menos por todo o Queensland. Mesmo assim fazem parte da textura da vida aqui, e por isso dividem espaço com a torre do relógio e o CityCat. Pense nesta lista como um guia de campo do dia a dia de Brisbane."
+ },
+ "items": [
+  {
+   "title": {
+    "en": "The top of The Star at Queen's Wharf",
+    "pt": "O alto do The Star, em Queen's Wharf"
+   },
+   "text": {
+    "en": "On level 23 of the new Queen's Wharf towers, about 100 m above William Street, the Sky Deck runs for some 250 m and includes a stretch of glass floor for the brave. It opened with the precinct in August 2024 and, as of November 2026, entry is free. From up there the river, South Bank and the bridges line up like a map.",
+    "pt": "No 23º andar das novas torres de Queen's Wharf, a cerca de 100 m acima da William Street, o Sky Deck se estende por uns 250 m e tem um trecho de piso de vidro para os corajosos. Ele abriu junto com o complexo em agosto de 2024 e, em novembro de 2026, a entrada é gratuita. Lá de cima, o rio, South Bank e as pontes se alinham como num mapa."
+   },
+   "image": "File:Queen's Wharf, Brisbane, 2025, 01.jpg",
+   "place_slug": "queens-wharf",
+   "sources": [
+    {
+     "t": "Now Open: Queen's Wharf's Sky Deck — Concrete Playground",
+     "u": "https://concreteplayground.com/brisbane/food-drink/now-open-sky-deck-cicada-blu-babblers/amp"
+    },
+    {
+     "t": "The Sky Deck tops out The Star Grand Hotel — Queen's Wharf Brisbane",
+     "u": "https://queenswharfbrisbane.com.au/news/the-sky-deck-tops-out-the-star-grand-hotel/"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "The top of City Hall's clock tower",
+    "pt": "O alto da torre do relógio da City Hall"
+   },
+   "text": {
+    "en": "The Museum of Brisbane runs short clock tower tours that start with a ride in a hand-operated cage lift, one of the oldest still working in the city. The lift climbs to an observation platform at about 64 m, just above the four clock faces. As of November 2026 the tours are free but must be booked, and they leave roughly every 15 minutes during the day.",
+    "pt": "O Museum of Brisbane organiza visitas curtas à torre do relógio que começam num elevador de grade operado à mão, um dos mais antigos ainda em funcionamento na cidade. Ele sobe até um mirante a cerca de 64 m, logo acima dos quatro mostradores. Em novembro de 2026 as visitas são gratuitas, mas exigem reserva, e saem mais ou menos a cada 15 minutos ao longo do dia."
+   },
+   "image": "File:Brisbane City Hall Clock Tower IMGP2762.jpg",
+   "place_slug": "brisbane-city-hall",
+   "sources": [
+    {
+     "t": "Clock Tower Tours — Brisbane City Council",
+     "u": "https://www.brisbane.qld.gov.au/whats-on-and-events/event/clock-tower-tours-161172081"
+    },
+    {
+     "t": "City Hall Clock Tower Tours — Visit Brisbane",
+     "u": "https://visit.brisbane.qld.au/whats-on/inner-city/eat-and-drink-events/city-hall-clock-tower-tours-5c0e"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "The columns of the Shrine of Remembrance",
+    "pt": "As colunas do Shrine of Remembrance"
+   },
+   "text": {
+    "en": "Count the sandstone columns of the circular shrine in Anzac Square and you get 18, a number chosen for 1918, the year the First World War ended. They ring an Eternal Flame in a bronze urn. The shrine was dedicated on Armistice Day, 11 November 1930, and still anchors the city's Anzac Day services.",
+    "pt": "Conte as colunas de arenito do templete circular da Anzac Square e você chega a 18, número escolhido por causa de 1918, o ano em que terminou a Primeira Guerra Mundial. Elas cercam uma Chama Eterna numa urna de bronze. O memorial foi dedicado no Dia do Armistício, 11 de novembro de 1930, e continua sendo o centro das cerimônias do Anzac Day na cidade."
+   },
+   "image": "File:Shrine of Remembrance, seen from ANZAC Square, Brisbane, 2020.jpg",
+   "place_slug": "anzac-square",
+   "sources": [
+    {
+     "t": "Anzac Square Shrine of Remembrance — Anzac Square",
+     "u": "https://www.anzacsquare.qld.gov.au/memorials/anzac-square-shrine-remembrance"
+    },
+    {
+     "t": "Anzac Square — Queensland Heritage Register",
+     "u": "https://web.archive.org/web/20250418205751/https://apps.des.qld.gov.au/heritage-register/detail/?id=600062"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Central Station",
+    "pt": "A estação Central"
+   },
+   "text": {
+    "en": "Right across Ann Street from the shrine, Central Station has been the inner-city link of Queensland's railways since 18 August 1889. The complex has been rebuilt many times underneath, but the Ann Street front, with its clock tower and two-storey wings, survives and is on the Queensland Heritage Register. Commuters stream past it every weekday, mostly without looking up.",
+    "pt": "Do outro lado da Ann Street, bem em frente ao memorial, a estação Central faz a ligação das ferrovias de Queensland com o centro desde 18 de agosto de 1889. Por baixo, o complexo foi refeito muitas vezes, mas a fachada da Ann Street, com sua torre de relógio e alas de dois andares, sobreviveu e está no Registro de Patrimônio de Queensland. Todo dia útil uma multidão de passageiros passa por ela, quase sempre sem levantar os olhos."
+   },
+   "image": "File:Central Railway Station clock tower Ann St Brisbane P1040065.jpg",
+   "sources": [
+    {
+     "t": "Central Railway Station — Queensland Heritage Register",
+     "u": "https://web.archive.org/web/20250418214520/https://apps.des.qld.gov.au/heritage-register/detail/?id=600073"
+    },
+    {
+     "t": "Central Railway Station (QHR) — Brisbane City Council Heritage Register",
+     "u": "https://heritage.brisbane.qld.gov.au/heritage-places/303"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "The Museum of Brisbane",
+    "pt": "O Museum of Brisbane"
+   },
+   "text": {
+    "en": "On level 3 of City Hall, the Museum of Brisbane tells the story of the city through art, objects and the lives of the people who live here. General entry is listed as free, with charges for some special exhibitions (as of November 2026), so it is an easy half hour on a hot afternoon. It is also the starting point for the clock tower tours.",
+    "pt": "No terceiro andar da City Hall, o Museum of Brisbane conta a história da cidade por meio da arte, de objetos e da vida de quem mora aqui. A entrada geral consta como gratuita, com cobrança em algumas exposições especiais (em novembro de 2026), o que faz dele uma boa meia hora numa tarde quente. É também dali que saem as visitas à torre do relógio."
+   },
+   "image": "File:Museum of Brisbane at the Brisbane City Hall L3.jpg",
+   "place_slug": "museum-of-brisbane"
+  },
+  {
+   "title": {
+    "en": "The City Botanic Gardens",
+    "pt": "O City Botanic Gardens"
+   },
+   "text": {
+    "en": "At the bottom of the CBD, the river wraps around Queensland's oldest heritage garden, declared a botanic reserve in 1855. Walter Hill, its first curator, planted the bunya pines that still line one avenue. At lunchtime the lawns fill with office workers, students from the university next door.",
+    "pt": "Na ponta do centro, o rio contorna o jardim histórico mais antigo de Queensland, declarado reserva botânica em 1855. Walter Hill, seu primeiro curador, plantou as araucárias-bunya que ainda formam uma das alamedas. Na hora do almoço os gramados se enchem de gente dos escritórios e de estudantes da universidade vizinha."
+   },
+   "place_slug": "city-botanic-gardens"
+  },
+  {
+   "title": {
+    "en": "The Story Bridge",
+    "pt": "A Story Bridge"
+   },
+   "text": {
+    "en": "Opened in 1940, the steel cantilever bridge between Fortitude Valley and Kangaroo Point is the city's best-known outline. Walking across costs nothing, and after dark the frame is lit in changing colours. Every September it becomes the launch pad for the Riverfire fireworks.",
+    "pt": "Inaugurada em 1940, a ponte de aço em cantiléver entre Fortitude Valley e Kangaroo Point é o contorno mais conhecido da cidade. Atravessá-la a pé não custa nada, e à noite a estrutura ganha luzes que mudam de cor. Todo mês de setembro ela vira plataforma de lançamento dos fogos do Riverfire."
+   },
+   "image": "File:BNE-StoryBridge-fromCityCat.jpg",
+   "place_slug": "story-bridge"
+  },
+  {
+   "title": {
+    "en": "The CityCat",
+    "pt": "O CityCat"
+   },
+   "text": {
+    "en": "Brisbane City Council put its first fast catamaran ferries on the river in November 1996, and the CityCat quickly became both commuter transport and a river cruise for the price of a bus fare. RiverCity Ferries has run the service since November 2020. Standing on the open deck as the boat slides under the Story Bridge is a ritual that never quite wears off.",
+    "pt": "A prefeitura de Brisbane colocou seus primeiros catamarãs rápidos no rio em novembro de 1996, e o CityCat logo virou ao mesmo tempo transporte de quem vai trabalhar e um passeio pelo rio pelo preço de uma passagem de ônibus. Desde novembro de 2020 o serviço é operado pela RiverCity Ferries. Ficar no convés aberto enquanto o barco passa por baixo da Story Bridge é um ritual que não perde a graça."
+   },
+   "image": "File:CityCat Binkinba Town Reach Brisbane River P1090249.jpg",
+   "sources": [
+    {
+     "t": "CityCat ferry services — Brisbane City Council",
+     "u": "https://www.brisbane.qld.gov.au/traffic-transport/public-transport/citycat-ferry-services"
+    },
+    {
+     "t": "Brisbane River ferries — State Library of Queensland",
+     "u": "https://www.slq.qld.gov.au/blog/brisbane-river-ferries"
+    },
+    {
+     "t": "RiverCity Ferries — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/RiverCity_Ferries"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Tapping on and off",
+    "pt": "Encostar o cartão na entrada e na saída"
+   },
+   "text": {
+    "en": "On Brisbane's buses, trains and ferries, you tap a go card, a Visa or Mastercard, or a phone on the reader as you board and again as you leave. Translink asks you to use the same card or device at both ends, or you are charged a default fare. As of November 2026 every trip costs 50 cents, a flat fare the Queensland Government made permanent in 2025.",
+    "pt": "Nos ônibus, trens e barcos de Brisbane, você encosta o go card, um cartão Visa ou Mastercard, ou o celular no leitor ao embarcar e de novo ao descer. A Translink pede que se use o mesmo cartão ou aparelho nas duas pontas, senão é cobrada uma tarifa padrão. Em novembro de 2026 toda viagem custa 50 centavos, tarifa única que o governo de Queensland tornou permanente em 2025."
+   },
+   "image": "File:TransLink Go Card validation machine.jpg",
+   "sources": [
+    {
+     "t": "Contactless payments — Translink",
+     "u": "https://translink.com.au/tickets-and-fares/contactless-payments"
+    },
+    {
+     "t": "Permanent 50 cent fares — Queensland Government Media Statements",
+     "u": "https://statements.qld.gov.au/statements/102232"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "The crossing button and its sound",
+    "pt": "O botão do semáforo e o seu som"
+   },
+   "text": {
+    "en": "Press the button at a pedestrian crossing and you will hear a slow tick while you wait, then a burst of rapid ticks when the walk signal comes on. The design, known as the PB/5, was commissioned in 1984 in New South Wales to help blind and low-vision pedestrians, and the panel also vibrates and carries a raised arrow pointing across the road. In 2026 the National Film and Sound Archive added its sound to the Sounds of Australia collection.",
+    "pt": "Aperte o botão de uma faixa de pedestres e você ouve um tique lento enquanto espera, e depois uma rajada de tiques rápidos quando o sinal abre. O modelo, conhecido como PB/5, foi encomendado em 1984 em Nova Gales do Sul para ajudar pedestres cegos ou com baixa visão, e o painel também vibra e tem uma seta em relevo apontando para o outro lado da rua. Em 2026 o National Film and Sound Archive incluiu esse som na coleção Sounds of Australia."
+   },
+   "sources": [
+    {
+     "t": "The sound of our cities: why the Australian pedestrian button belongs in our archives — ArchitectureAU",
+     "u": "https://architectureau.com/articles/the-sound-of-our-cities-why-the-australian-pedestrian-button-belongs-in-our-archives/"
+    },
+    {
+     "t": "National Film & Sound Archive announces 2026 Sounds of Australia — Radio Today",
+     "u": "https://radiotoday.com.au/national-film-sound-archive-announces-2026-sounds-of-australia/"
+    },
+    {
+     "t": "PB/5 pedestrian crossing button — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/PB/5_pedestrian_crossing_button"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Coffee, ordered at the counter",
+    "pt": "O café pedido no balcão"
+   },
+   "text": {
+    "en": "Brisbane runs on independent cafés and local roasters, and the flat white, espresso under a thin layer of silky milk, is one of the best-known Australian orders. In many places you order and pay at the counter, take a number to your table and wait for the coffee to be brought over; if it is takeaway, you hover by the machine until your name is called.",
+    "pt": "Brisbane funciona à base de cafés independentes e torrefações locais, e o flat white, espresso com uma camada fina de leite vaporizado e sedoso, é um dos pedidos australianos mais conhecidos. Em muitos lugares você pede e paga no balcão, leva um número para a mesa e espera o café chegar até você; se for para viagem, fica perto da máquina até ouvir seu nome."
+   },
+   "sources": [
+    {
+     "t": "Coffee in Brisbane — Visit Brisbane",
+     "u": "https://visit.brisbane.qld.au/inspiration/best-coffee-brisbane"
+    },
+    {
+     "t": "Australia coffee culture: what newcomers need to know — Cities Insider",
+     "u": "https://citiesinsider.com/country/australia/blog/australia-coffee-culture-types-newcomers/en"
+    },
+    {
+     "t": "Australia coffee culture: what newcomers need to know — Remitly",
+     "u": "https://www.remitly.com/blog/en-au/lifestyle-culture/australia-coffee-culture/"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Schoolchildren in uniform",
+    "pt": "Crianças de uniforme"
+   },
+   "text": {
+    "en": "Every Queensland state school has a dress code, and in practice that means a uniform in school colours, so mornings and afternoons fill the buses with polo shirts, checked dresses and the odd blazer. The principal approves the code after consulting families, and Department of Education rules expect students to wear a hat outdoors, which is why broad-brimmed school hats are everywhere. Many schools put it simply: no hat, play in the shade.",
+    "pt": "Toda escola estadual de Queensland tem um código de vestimenta, o que na prática quer dizer uniforme nas cores da escola; por isso, de manhã e no fim da tarde os ônibus se enchem de camisas polo, vestidinhos xadrez e um ou outro blazer. O diretor aprova o código depois de consultar as famílias, e as regras do Departamento de Educação esperam que os alunos usem chapéu ao ar livre; daí os chapéus de aba larga por toda parte. Muitas escolas resumem assim: sem chapéu, só brinca na sombra."
+   },
+   "sources": [
+    {
+     "t": "Student dress code procedure — Queensland Department of Education",
+     "u": "https://ppr.qed.qld.gov.au/pp/student-dress-code-procedure"
+    },
+    {
+     "t": "Sun safety in state schools procedure — Queensland Department of Education",
+     "u": "https://ppr.qed.qld.gov.au/pp/sun-safety-in-state-schools-procedure"
+    },
+    {
+     "t": "2026 Sun Safety Policy — McDowall State School",
+     "u": "https://mcdowallss.eq.edu.au/SupportAndResources/FormsAndDocuments/Documents/School%20plans%20and%20policies/2026-Sun-Safety-Policy.pdf"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "The wooden Queenslander house",
+    "pt": "A casa de madeira Queenslander"
+   },
+   "text": {
+    "en": "Timber walls, a corrugated iron roof, deep verandahs and the whole house lifted on stumps: the Queenslander is the house that most inner suburbs were built from. The design lets breezes pass underneath and through the rooms, keeps termites at a distance and copes with sloping blocks. Brisbane's planning rules now protect many of the older ones.",
+    "pt": "Paredes de madeira, telhado de zinco ondulado, varandas fundas e a casa toda erguida sobre pilotis: a Queenslander é a casa que formou a maioria dos bairros centrais. O desenho deixa a brisa passar por baixo e pelos cômodos, mantém os cupins à distância e se adapta a terrenos inclinados. Hoje as regras urbanísticas de Brisbane protegem muitas das mais antigas."
+   },
+   "image": "File:Queenslander style house in Sherwood, Queensland, 2022, 01.jpg",
+   "sources": [
+    {
+     "t": "Sublime design: the Queenslander — The Conversation",
+     "u": "https://theconversation.com/sublime-design-the-queenslander-27225"
+    },
+    {
+     "t": "Heritage and character buildings — Brisbane City Council",
+     "u": "https://www.brisbane.qld.gov.au/planning-and-building/planning-guidelines-and-tools/brisbane-city-plan-2014/fact-sheets/heritage-and-character-buildings"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Wheelie bins and their coloured lids",
+    "pt": "As lixeiras de rodinha e suas tampas coloridas"
+   },
+   "text": {
+    "en": "Every house has a set of wheelie bins, wheeled out to the kerb by 5.30am on collection day. According to the council, the red lid (general waste) goes out every week, while the yellow lid (recycling) and the green lid (garden organics) alternate fortnightly; garden bins became part of the standard service for eligible homes on 1 July 2025. Soft plastics such as chip packets go in the red bin, not the yellow.",
+    "pt": "Toda casa tem seu jogo de lixeiras de rodinha, levadas até o meio-fio até as 5h30 do dia da coleta. Segundo a prefeitura, a de tampa vermelha (lixo comum) sai toda semana, enquanto a amarela (reciclagem) e a verde (resíduos de jardim) se alternam a cada quinze dias; a verde passou a fazer parte do serviço padrão das casas elegíveis em 1º de julho de 2025. Plásticos moles, como pacotes de salgadinho, vão na vermelha, não na amarela."
+   },
+   "image": "File:Decorated rubbish bins in Graceville, Queensland.jpg",
+   "sources": [
+    {
+     "t": "Bin collections — Brisbane City Council",
+     "u": "https://www.brisbane.qld.gov.au/bins-waste-and-recycling/waste-and-recycling-bins/bin-collections"
+    },
+    {
+     "t": "Green waste recycling service — Brisbane City Council",
+     "u": "https://www.brisbane.qld.gov.au/bins-waste-and-recycling/waste-and-recycling-bins/green-waste-recycling-service"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Jacarandas in spring",
+    "pt": "Os jacarandás na primavera"
+   },
+   "text": {
+    "en": "Through October the city turns purple as the jacarandas flower, from New Farm Park's avenue to ordinary suburban footpaths. The tree is South American; the Museum of Brisbane says the first one here was most likely planted in 1864 by Walter Hill, curator of the Botanic Gardens. At the University of Queensland the bloom carries an old warning: if you have not started studying by now, you will fail your exams.",
+    "pt": "Ao longo de outubro a cidade fica roxa com a florada dos jacarandás, da alameda do New Farm Park às calçadas de qualquer bairro. A árvore é sul-americana; segundo o Museum of Brisbane, a primeira daqui foi provavelmente plantada em 1864 por Walter Hill, curador do Jardim Botânico. Na University of Queensland a florada traz um aviso antigo: quem ainda não começou a estudar vai rodar nas provas."
+   },
+   "image": "File:Jacaranda mimosifolia flowering in Brisbane, 2021, 01.jpg",
+   "sources": [
+    {
+     "t": "Brisbane's first jacaranda — Museum of Brisbane",
+     "u": "https://museumofbrisbane.com.au/mob-sunday-stories-brisbanes-first-jacaranda"
+    },
+    {
+     "t": "Where to find the jacarandas in Brisbane — Visit Brisbane",
+     "u": "https://visit.brisbane.qld.au/inspiration/where-to-find-the-jacarandas-in-brisbane"
+    },
+    {
+     "t": "Times are a-changin' for UQ's jacarandas — The University of Queensland",
+     "u": "https://stories.uq.edu.au/small-change/2020/times-a-changin-for-UQ-jacarandas/index.html"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "The magpie",
+    "pt": "A pega-australiana"
+   },
+   "text": {
+    "en": "Black and white, sharp-eyed and confident on the lawn, the Australian magpie is the bird most people in Brisbane can name. Family groups sing together in a rich, warbling carol to mark their territory. For most of the year they ignore people; in spring, a few of them do not.",
+    "pt": "Preta e branca, de olhar atento e cheia de confiança no gramado, a pega-australiana é a ave que quase todo mundo em Brisbane sabe nomear. Os grupos familiares cantam juntos um gorjeio cheio e melodioso para marcar território. Na maior parte do ano elas ignoram as pessoas; na primavera, algumas não."
+   },
+   "image": "File:Australian Magpie, Brisbane 1.jpg",
+   "sources": [
+    {
+     "t": "Magpies — Brisbane City Council",
+     "u": "https://brisbane.qld.gov.au/environment-waste/natural-environment/protecting-wildlife-brisbane/living-wildlife/magpies"
+    },
+    {
+     "t": "Australian magpie — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Australian_magpie"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Swooping-bird warning signs",
+    "pt": "As placas de alerta de rasantes"
+   },
+   "text": {
+    "en": "From about August to November, magpies defend their eggs and young, and some of them swoop at people walking or cycling past; the Australian Museum says it is usually the males. Councils put up warning signs near known nests, and the Queensland Government's advice is to take another route where you can, wear a hat or carry an umbrella, and for cyclists to get off and walk. Fighting back only makes a magpie more aggressive next time.",
+    "pt": "Mais ou menos de agosto a novembro, as pegas defendem ovos e filhotes, e algumas dão rasantes em quem passa a pé ou de bicicleta; segundo o Australian Museum, quase sempre é o macho. As prefeituras instalam placas de alerta perto dos ninhos conhecidos, e o conselho do governo de Queensland é mudar de caminho quando der, usar chapéu ou levar um guarda-chuva e, para ciclistas, descer e empurrar a bicicleta. Revidar só deixa a pega mais agressiva da próxima vez."
+   },
+   "image": "File:Australian Magpies swooping bird alert sign in Brisbane, 2022.jpg",
+   "sources": [
+    {
+     "t": "Stay safe from swooping magpies — Queensland Government",
+     "u": "https://qld.gov.au/environment/plants-animals/animals/living-with/magpies/swooping"
+    },
+    {
+     "t": "Why do magpies swoop? — Australian Museum",
+     "u": "https://australian.museum/learn/species-identification/ask-an-expert/why-do-magpies-swoop/"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "The ibis in the street",
+    "pt": "O íbis na rua"
+   },
+   "text": {
+    "en": "The Australian white ibis, with that long curved bill, works through bins and café tables with the total calm of a paying customer, which has earned the bird the nicknames bin chicken and tip turkey. Ibis are wetland birds, and BirdLife Australia has linked their move into cities such as Brisbane to drought in the inland breeding grounds. The council's stated approach is to work towards a natural balance rather than remove them.",
+    "pt": "O íbis-branco-australiano, de bico longo e curvo, revira lixeiras e mesas de café com a tranquilidade de quem paga aluguel, o que lhe rendeu os apelidos de bin chicken (galinha da lixeira) e tip turkey (peru do lixão). O íbis é uma ave de áreas alagadas, e a BirdLife Australia associa a mudança dele para cidades como Brisbane às secas nas áreas de reprodução do interior. A abordagem declarada da prefeitura é buscar um equilíbrio natural, e não removê-los."
+   },
+   "image": "File:Australian white ibis in Brisbane, 2023.jpg",
+   "sources": [
+    {
+     "t": "Australian White Ibis — Brisbane City Council",
+     "u": "https://brisbane.qld.gov.au/environment-waste/natural-environment/protecting-wildlife-brisbane/living-wildlife/australian-white-ibis"
+    },
+    {
+     "t": "Drought sees bin chickens in urban areas — The Canberra Times",
+     "u": "https://www.canberratimes.com.au/story/6490174/drought-sees-bin-chickens-in-urban-areas/"
+    },
+    {
+     "t": "Australian White Ibis — Redland City Council",
+     "u": "https://redland.qld.gov.au/info/20254/wildlife_in_redlands_coast/1064/australian_white_ibis"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Free barbecues in parks",
+    "pt": "Churrasqueiras gratuitas nos parques"
+   },
+   "text": {
+    "en": "Brisbane City Council has public barbecues in more than 420 parks and natural areas, most of them electric hotplates that are free to use. You press a button, wait for the plate to heat and cook; the next family is often waiting with their tongs. Wood-fired ones close during fire bans, but the gas and electric plates stay on.",
+    "pt": "A prefeitura de Brisbane mantém churrasqueiras públicas em mais de 420 parques e áreas naturais, a maioria chapas elétricas de uso gratuito. Você aperta um botão, espera a chapa esquentar e cozinha; muitas vezes a próxima família já está esperando de pegador na mão. As de lenha fecham durante as proibições de fogo, mas as chapas a gás e elétricas continuam funcionando."
+   },
+   "sources": [
+    {
+     "t": "Smart ways to enjoy a BBQ — Brisbane City Council",
+     "u": "https://brisbane.qld.gov.au/about-council/governance-and-strategy/vision-and-strategy/smart-connected-brisbane/smart-connected-brisbane-blog/smart-ways-to-enjoy-a-bbq"
+    },
+    {
+     "t": "Wood-fired barbecues rapidly disappearing from Brisbane parks — InQueensland",
+     "u": "https://inqld.com.au/news/2021/02/11/wood-fired-barbecues-rapidly-disappearing-from-brisbane-parks"
+    },
+    {
+     "t": "Wood-fired barbecues at council locations temporarily closed — Brisbane City Council",
+     "u": "https://www.brisbane.qld.gov.au/about-council/news-and-community-updates/community-service-announcements/october-2025/wood-fired-barbecues-at-council-locations-temporarily-closed-due"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "People exercising outdoors",
+    "pt": "Gente se exercitando ao ar livre"
+   },
+   "text": {
+    "en": "Early morning, before the heat, is when Brisbane exercises: runners on the riverwalks, groups doing boot camp on the lawns, people climbing the stairs at Kangaroo Point. The council counts more than 170 parks with free outdoor gym equipment, and it runs free and low-cost classes, a program it is relaunching as Move Well Brisbane in late 2026.",
+    "pt": "É bem cedo, antes do calor, que Brisbane faz exercício: corredores nas passarelas do rio, turmas de treino funcional nos gramados, gente subindo as escadarias de Kangaroo Point. A prefeitura conta mais de 170 parques com aparelhos de ginástica ao ar livre gratuitos e oferece aulas grátis ou baratas, um programa que está sendo relançado como Move Well Brisbane no fim de 2026."
+   },
+   "sources": [
+    {
+     "t": "Exercise equipment in parks — Brisbane City Council",
+     "u": "https://www.brisbane.qld.gov.au/facilities-recreation/sports-leisure/exercise-equipment-parks"
+    },
+    {
+     "t": "Active and healthy activities — Brisbane City Council",
+     "u": "https://www.brisbane.qld.gov.au/parks-and-recreation/sports-and-leisure/active-and-healthy-activities"
+    }
+   ],
+   "image": "File:Runners Kangaroo Point cliff stairs Kangaroo Point P1410404.jpg"
+  },
+  {
+   "title": {
+    "en": "The beach at South Bank",
+    "pt": "A praia de South Bank"
+   },
+   "text": {
+    "en": "Streets Beach is a man-made lagoon with real sand, opened with South Bank Parklands in 1992, and you swim in it while the CBD towers stand across the river. Lifeguards patrol all year and entry is free (as of November 2026). On summer weekends it is the city's shared backyard pool.",
+    "pt": "A Streets Beach é uma lagoa artificial com areia de verdade, aberta junto com o South Bank Parklands em 1992, e dá para nadar ali olhando as torres do centro do outro lado do rio. Há salva-vidas o ano todo e a entrada é gratuita (em novembro de 2026). Nos fins de semana de verão, ela vira a piscina de quintal da cidade inteira."
+   },
+   "image": "File:Streets Beach at South Bank Parklands, Brisbane 03.jpg",
+   "place_slug": "streets-beach"
+  },
+  {
+   "title": {
+    "en": "The Wheel of Brisbane",
+    "pt": "A Wheel of Brisbane"
+   },
+   "text": {
+    "en": "Since 2008 the 60 m wheel has turned beside the Cultural Centre at South Bank, its 42 enclosed gondolas giving a slow loop over the river and the city. At night its ring of lights is part of the view from the north bank.",
+    "pt": "Desde 2008 a roda-gigante de 60 m gira ao lado do Cultural Centre, em South Bank, e suas 42 gôndolas fechadas dão uma volta lenta sobre o rio e a cidade. À noite, o anel de luzes faz parte da paisagem vista da margem norte."
+   },
+   "image": "File:WheelofBrisbane9.JPG",
+   "place_slug": "wheel-of-brisbane"
+  },
+  {
+   "title": {
+    "en": "Suncorp Stadium",
+    "pt": "O Suncorp Stadium"
+   },
+   "text": {
+    "en": "The ground in Milton has been Lang Park since 1914, named after the clergyman John Dunmore Lang, and was rebuilt as a rectangular stadium for about 52,500 people between 2001 and 2003. It hosted the first State of Origin rugby league match in 1980 and is still where Queensland plays at home. On game nights the trains, buses and Caxton Street fill with maroon.",
+    "pt": "O terreno em Milton é o Lang Park desde 1914, nome dado em homenagem ao clérigo John Dunmore Lang, e foi reconstruído entre 2001 e 2003 como estádio retangular para cerca de 52.500 pessoas. Ali aconteceu o primeiro jogo do State of Origin de rugby league, em 1980, e é ali que Queensland ainda joga em casa. Em noite de jogo, os trens, os ônibus e a Caxton Street ficam tomados de bordô."
+   },
+   "image": "File:Lang Park (Suncorp Stadium) 01.jpg",
+   "sources": [
+    {
+     "t": "Stadium history — Suncorp Stadium",
+     "u": "https://suncorpstadium.com.au/About-Us/About-The-Stadium/Stadium-History.aspx"
+    },
+    {
+     "t": "Lang Park — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Lang_Park"
+    },
+    {
+     "t": "Suncorp Stadium — Austadiums",
+     "u": "https://www.austadiums.com/stadiums/stadiums.php?id=110"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Fortitude Valley",
+    "pt": "Fortitude Valley"
+   },
+   "text": {
+    "en": "Named after the ship that brought Scottish immigrants in 1849, the Valley became Australia's first Special Entertainment Precinct in 2005. Live music venues, laneway bars, Chinatown and the Brunswick Street Mall sit within a few blocks. It is where a Brisbane night out usually ends up.",
+    "pt": "Batizado com o nome do navio que trouxe imigrantes escoceses em 1849, o Valley virou em 2005 o primeiro Special Entertainment Precinct (distrito oficial de entretenimento) da Austrália. Casas de música ao vivo, bares em vielas, a Chinatown e o Brunswick Street Mall ficam a poucas quadras uns dos outros. É onde uma noite de Brisbane costuma terminar."
+   },
+   "image": "File:Brunswick Street Mall, Brisbane.jpg",
+   "place_slug": "fortitude-valley"
+  }
+ ],
+ "outro": {
+  "en": "None of these will make a postcard on its own, but put together they are what it feels like to live here: a coffee number on the table, a magpie on the lawn, a purple footpath in October and a 50-cent ferry home. Not a bad way to live, really.",
+  "pt": "Nenhum desses detalhes vira cartão-postal sozinho, mas juntos eles são a sensação de morar aqui: o número do café na mesa, a pega no gramado, a calçada roxa em outubro e o barco de 50 centavos de volta para casa. Convenhamos: nada mal."
+ },
+ "cta": {
+  "route": "visit",
+  "label": {
+   "en": "See all places to visit",
+   "pt": "Veja todos os lugares para visitar"
+  }
+ },
+ "sources": [
+  {
+   "t": "Symbols used by Council — Brisbane City Council",
+   "u": "https://www.brisbane.qld.gov.au/about-council/council-information-and-rates/council-history/symbols-used-by-council"
+  },
+  {
+   "t": "Contactless payments — Translink",
+   "u": "https://translink.com.au/tickets-and-fares/contactless-payments"
+  },
+  {
+   "t": "Stay safe from swooping magpies — Queensland Government",
+   "u": "https://qld.gov.au/environment/plants-animals/animals/living-with/magpies/swooping"
+  },
+  {
+   "t": "Bin collections — Brisbane City Council",
+   "u": "https://www.brisbane.qld.gov.au/bins-waste-and-recycling/waste-and-recycling-bins/bin-collections"
+  }
+ ]
+}

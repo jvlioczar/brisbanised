@@ -1,0 +1,49 @@
+{
+ "slug": "bardon",
+ "name": "Bardon",
+ "checked": "2026-11-30",
+ "intro": {
+  "en": "Bardon is a leafy, hilly residential suburb spread over ridges and gullies in the eastern foothills of Mount Coot-tha, with Ithaca Creek running down from the mountain through its valleys. Detached houses make up most of its homes, many of them timber Queenslanders, and the mood is quiet and green, with a local shopping strip on Macgregor Terrace and open space at Bowman Park and Bardon Park.\n\nLong before the suburban streets, Aboriginal people camped at what was called Cobbler's Flat, now Bowman Park, as a University of Queensland study of inner-Brisbane places records. The land was surveyed and sold from 1862, and the following year Joshua Jeays, later a mayor of Brisbane, built Bardon House, a stone villa now on the Queensland heritage register. Close by, the explorer and Surveyor-General Augustus Gregory made his home at Rainworth.\n\nFor decades the district was simply Upper Paddington and grew slowly, served first by horse omnibus and then by trams that inched up the ridges until the last extension reached Bowman Park in 1937. It took the name Bardon in the mid-1920s. Post-war car ownership made it a sought-after family suburb, and it has kept growing gently, from about 7,700 residents in 1976 to more than 10,000 at the 2021 census.",
+  "pt": "Bardon é um bairro residencial arborizado e cheio de morros, espalhado por cristas e grotões no sopé leste do Mount Coot-tha, com o Ithaca Creek descendo da montanha pelos seus vales. A maioria das moradias são casas isoladas, muitas delas Queenslanders de madeira, e o clima é tranquilo e verde, com um pequeno comércio na Macgregor Terrace e áreas abertas no Bowman Park e no Bardon Park.\n\nMuito antes das ruas, povos aborígenes acampavam no lugar chamado Cobbler's Flat, hoje o Bowman Park, segundo um estudo da University of Queensland sobre os lugares aborígenes do centro de Brisbane. As terras foram medidas e vendidas a partir de 1862 e, no ano seguinte, Joshua Jeays, que depois seria prefeito de Brisbane, construiu a Bardon House, uma casa de pedra hoje tombada no registro de patrimônio de Queensland. Ali perto, o explorador e agrimensor-geral Augustus Gregory fez sua casa, Rainworth.\n\nPor décadas a região se chamou apenas Upper Paddington e cresceu devagar, atendida primeiro por ônibus a cavalo e depois por bondes que foram subindo os morros até a última extensão chegar ao Bowman Park em 1937. O nome Bardon veio em meados dos anos 1920. Com a popularização do carro no pós-guerra, virou um bairro disputado por famílias, e segue crescendo aos poucos: de cerca de 7.700 moradores em 1976 para mais de 10 mil no Censo de 2021."
+ },
+ "known_for": [
+  {
+   "en": "Bardon House, Joshua Jeays's heritage-listed stone villa of 1863",
+   "pt": "Bardon House, a casa de pedra de Joshua Jeays, de 1863, tombada"
+  },
+  {
+   "en": "Rainworth, the home of explorer Augustus Gregory",
+   "pt": "Rainworth, a casa do explorador Augustus Gregory"
+  },
+  {
+   "en": "Green ridges in the foothills of Mount Coot-tha",
+   "pt": "Morros verdes no sopé do Mount Coot-tha"
+  },
+  {
+   "en": "Bowman Park, at the end of the old tram line",
+   "pt": "Bowman Park, no fim da antiga linha de bonde"
+  },
+  {
+   "en": "Ithaca Creek, which rises on Mount Coot-tha",
+   "pt": "Ithaca Creek, que nasce no Mount Coot-tha"
+  }
+ ],
+ "name_origin": {
+  "en": "Named after Bardon House, the villa Joshua Jeays built in 1863 and named after Bardon Hill in his native Leicestershire, England. The area was called Upper Paddington until the change, which sources date to 1925 or 1926.",
+  "pt": "Vem da Bardon House, a casa que Joshua Jeays construiu em 1863 e batizou com o nome de Bardon Hill, em Leicestershire, Inglaterra, sua terra natal. A região se chamava Upper Paddington até a mudança, que as fontes datam de 1925 ou 1926."
+ },
+ "sources": [
+  {
+   "t": "Bardon — Queensland Places",
+   "u": "https://queenslandplaces.com.au/bardon"
+  },
+  {
+   "t": "Bardon, Queensland — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Bardon,_Queensland"
+  },
+  {
+   "t": "Aboriginal Places of Inner Brisbane — Aboriginal Environments Research Centre, University of Queensland",
+   "u": "https://adp.uq.edu.au/files/13189/Aboriginal-Places-of-Inner-Brisbane-2022.pdf"
+  }
+ ]
+}

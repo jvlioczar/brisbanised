@@ -1,0 +1,482 @@
+{
+ "group": "inventors",
+ "checked": "2026-11-30",
+ "people": [
+  {
+   "name": "Joseph William Sutton",
+   "slug": "joseph-william-sutton",
+   "cat": "science",
+   "died": 1914,
+   "role": {
+    "en": "Engineer and inventor, electric light pioneer",
+    "pt": "Engenheiro e inventor, pioneiro da luz elétrica"
+   },
+   "desc": {
+    "en": "Engineer, shipbuilder and inventor whose Kangaroo Point works built early Brisbane River vessels. He demonstrated electric arc lighting in Queen Street in December 1882 and carried out some of Brisbane's first X-ray experiments in 1896.",
+    "pt": "Engenheiro, construtor naval e inventor cuja oficina em Kangaroo Point fez algumas das primeiras embarcações do rio Brisbane. Demonstrou a iluminação elétrica a arco na Queen Street em dezembro de 1882 e fez algumas das primeiras experiências com raios X de Brisbane, em 1896."
+   },
+   "tie": {
+    "en": "Engineer in Brisbane from 1868",
+    "pt": "Engenheiro em Brisbane a partir de 1868"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Joseph_William_Sutton"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Joseph William Sutton — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Joseph_William_Sutton"
+    },
+    {
+     "t": "Sutton, J. W. — Encyclopedia of Australian Science and Innovation",
+     "u": "https://www.eoas.info/biogs/P001819b.htm"
+    },
+    {
+     "t": "Joseph William Sutton — Friends of Toowong Cemetery",
+     "u": "https://www.fotc.au/research/joseph-william-sutton"
+    },
+    {
+     "t": "The coming of electric light to Queensland — State Library of Queensland",
+     "u": "https://www.slq.qld.gov.au/blog/coming-electric-light-queensland"
+    }
+   ]
+  },
+  {
+   "name": "Edward Barton",
+   "slug": "edward-barton",
+   "cat": "science",
+   "born": 1857,
+   "died": 1942,
+   "role": {
+    "en": "Electrical engineer, Queensland electricity pioneer",
+    "pt": "Engenheiro eletricista, pioneiro da eletricidade em Queensland"
+   },
+   "desc": {
+    "en": "As government electrical engineer he completed the electric lighting of Parliament House in 1886. From 1888 his firm Barton, White & Co. supplied electricity to the public from Edison Lane, and in 1901 he installed Queensland's first steam turbine.",
+    "pt": "Como engenheiro eletricista do governo, concluiu a iluminação elétrica do Parlamento em 1886. A partir de 1888, sua firma Barton, White & Co. passou a fornecer eletricidade ao público a partir da Edison Lane e, em 1901, ele instalou a primeira turbina a vapor de Queensland."
+   },
+   "tie": {
+    "en": "Worked in Brisbane from 1886",
+    "pt": "Trabalhou em Brisbane a partir de 1886"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Edward_Gustavus_Campbell_Barton"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Edward Gustavus Campbell Barton (1857–1942) — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/barton-edward-gustavus-campbell-9445"
+    },
+    {
+     "t": "Edward Gustavus Campbell Barton: electricity pioneer — State Library of Queensland",
+     "u": "https://www.slq.qld.gov.au/blog/edward-gustavus-campbell-barton-electricity-pioneer"
+    },
+    {
+     "t": "Edward Gustavus Campbell Barton — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Edward_Gustavus_Campbell_Barton"
+    }
+   ]
+  },
+  {
+   "name": "John Graeme Balsillie",
+   "slug": "john-graeme-balsillie",
+   "cat": "science",
+   "born": 1885,
+   "died": 1924,
+   "role": {
+    "en": "Inventor of a wireless telegraphy system",
+    "pt": "Inventor de um sistema de telegrafia sem fio"
+   },
+   "desc": {
+    "en": "Engineer who patented his own wireless telegraphy system and, as the Commonwealth's wireless expert from 1911, oversaw Australia's first coastal radio network, which used his system and was ready in time for the First World War.",
+    "pt": "Engenheiro que patenteou seu próprio sistema de telegrafia sem fio e, como especialista em rádio do governo federal a partir de 1911, comandou a criação da primeira rede de rádio costeira da Austrália, que usava o seu sistema e ficou pronta a tempo da Primeira Guerra Mundial."
+   },
+   "tie": {
+    "en": "Born in Brisbane; studied at Brisbane Grammar School",
+    "pt": "Nasceu em Brisbane e estudou na Brisbane Grammar School"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/John_Graeme_Balsillie"
+    }
+   ],
+   "sources": [
+    {
+     "t": "John Graeme Balsillie (1885–1924) — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/balsillie-john-graeme-5117"
+    },
+    {
+     "t": "Balsillie, John Graeme — Encyclopedia of Australian Science and Innovation",
+     "u": "https://www.eoas.info/biogs/P000036b.htm"
+    },
+    {
+     "t": "John Graeme Balsillie — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/John_Graeme_Balsillie"
+    }
+   ]
+  },
+  {
+   "name": "Sarah Jenyns",
+   "slug": "sarah-jenyns",
+   "cat": "science",
+   "born": 1865,
+   "died": 1952,
+   "role": {
+    "en": "Corset designer and inventor",
+    "pt": "Designer e inventora de espartilhos"
+   },
+   "desc": {
+    "en": "Trained nurse who patented a series of supportive surgical and fashion corsets in 1910–12 and built the Jenyns Patent Corset company on George Street. She was inducted into the Queensland Business Leaders Hall of Fame in 2014.",
+    "pt": "Enfermeira de formação que patenteou, entre 1910 e 1912, uma série de espartilhos de sustentação, cirúrgicos e de moda, e construiu a empresa Jenyns Patent Corset na George Street. Entrou para o Hall da Fama dos Líderes Empresariais de Queensland em 2014."
+   },
+   "tie": {
+    "en": "Settled in Brisbane in 1896",
+    "pt": "Mudou-se para Brisbane em 1896"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Sarah_Ann_Jenyns"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Sarah Ann Jenyns — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Sarah_Ann_Jenyns"
+    },
+    {
+     "t": "Ebenezer Randolphus Jenyns and Sarah Ann Jenyns — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/jenyns-sarah-ann-10711"
+    },
+    {
+     "t": "Jenyns Patent Corsetry papers and photographs — State Library of Queensland",
+     "u": "https://collections.slq.qld.gov.au/node/503"
+    },
+    {
+     "t": "Corset wars — National Archives of Australia",
+     "u": "https://www.naa.gov.au/blog/corset-wars"
+    }
+   ]
+  },
+  {
+   "name": "Thomas Pennington Lucas",
+   "slug": "thomas-pennington-lucas",
+   "cat": "science",
+   "born": 1843,
+   "died": 1917,
+   "role": {
+    "en": "Doctor, creator of Lucas' Papaw Ointment",
+    "pt": "Médico, criador da Lucas' Papaw Ointment"
+   },
+   "desc": {
+    "en": "Physician and naturalist who formulated Lucas' Papaw Ointment, made from fermented papaya. More than a century later his descendants still produce it at Acacia Ridge, and it is sold across Australia.",
+    "pt": "Médico e naturalista que criou a Lucas' Papaw Ointment, pomada feita de mamão fermentado. Mais de um século depois, seus descendentes ainda a produzem em Acacia Ridge, e ela é vendida em toda a Austrália."
+   },
+   "tie": {
+    "en": "Lived and practised medicine in Brisbane from the 1880s",
+    "pt": "Viveu e clinicou em Brisbane a partir da década de 1880"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Thomas_Pennington_Lucas"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Thomas Pennington Lucas — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Thomas_Pennington_Lucas"
+    },
+    {
+     "t": "Lucas, Thomas Pennington — Encyclopedia of Australian Science and Innovation",
+     "u": "https://www.eoas.info/biogs/P001907b.htm"
+    },
+    {
+     "t": "The story behind the Lucas' Papaw empire — The New Daily",
+     "u": "https://www.thenewdaily.com.au/life/health/2015/09/12/lucas-papaw-ointment"
+    }
+   ]
+  },
+  {
+   "name": "Walter Hill",
+   "slug": "walter-hill",
+   "cat": "science",
+   "died": 1904,
+   "role": {
+    "en": "Horticulturist, first Botanic Gardens superintendent",
+    "pt": "Horticultor, primeiro superintendente do Jardim Botânico"
+   },
+   "desc": {
+    "en": "First superintendent of the Brisbane Botanic Gardens, where in 1858 he planted what is believed to be the first cultivated macadamia tree. His sugar cane trials produced sugar in 1862, helping to start a major Queensland crop.",
+    "pt": "Primeiro superintendente do Jardim Botânico de Brisbane, onde em 1858 plantou aquela que é considerada a primeira macadâmia cultivada. Seus testes com cana-de-açúcar produziram açúcar em 1862 e ajudaram a criar uma das grandes culturas de Queensland."
+   },
+   "tie": {
+    "en": "Ran the Brisbane Botanic Gardens, 1855–1881",
+    "pt": "Dirigiu o Jardim Botânico de Brisbane de 1855 a 1881"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Walter_Hill_(garden_curator)"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Walter Hill (1819–1904) — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/hill-walter-12981"
+    },
+    {
+     "t": "Walter Hill: the gardener who helped grow a state — State Library of Queensland",
+     "u": "https://www.slq.qld.gov.au/blog/walter-hill-gardener-who-helped-grow-state"
+    },
+    {
+     "t": "City Botanic Gardens history — Brisbane City Council",
+     "u": "https://www.brisbane.qld.gov.au/things-to-see-and-do/council-venues-and-precincts/parks/city-botanic-gardens/history"
+    },
+    {
+     "t": "Walter Hill (garden curator) — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Walter_Hill_(garden_curator)"
+    }
+   ]
+  },
+  {
+   "name": "Manuel Hornibrook",
+   "slug": "manuel-hornibrook",
+   "cat": "science",
+   "born": 1893,
+   "died": 1970,
+   "role": {
+    "en": "Master builder of Brisbane's river bridges",
+    "pt": "Construtor das pontes do rio Brisbane"
+   },
+   "desc": {
+    "en": "Builder and civil engineer behind the Hornibrook Bridge (1935), a toll crossing of Bramble Bay he conceived and financed, and builder of Brisbane's William Jolly and Story bridges. His firm later built the Sydney Opera House roof shells. Knighted in 1960.",
+    "pt": "Construtor e engenheiro civil por trás da Hornibrook Bridge (1935), travessia com pedágio sobre a Bramble Bay que ele idealizou e financiou, e construtor das pontes William Jolly e Story, em Brisbane. Sua empresa depois ergueu as conchas do teto da Ópera de Sydney. Recebeu o título de sir em 1960."
+   },
+   "tie": {
+    "en": "Born at Enoggera, Brisbane",
+    "pt": "Nasceu em Enoggera, Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Manuel_Hornibrook"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Manuel Hornibrook — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Manuel_Hornibrook"
+    },
+    {
+     "t": "Sir Manuel Richard Hornibrook (1893–1970) — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/hornibrook-sir-manuel-richard-10547"
+    },
+    {
+     "t": "Historic Hornibrook turns 90 — City of Moreton Bay",
+     "u": "https://www.moretonbay.qld.gov.au/News/Media/Historic-Hornibrook-turns-90"
+    },
+    {
+     "t": "Sir Manuel Hornibrook: father of the Australian building industry — State Library of Queensland",
+     "u": "https://www.slq.qld.gov.au/blog/sir-manuel-hornibrook-father-australian-building-industry"
+    }
+   ]
+  },
+  {
+   "name": "Mark Kendall",
+   "slug": "mark-kendall",
+   "cat": "science",
+   "role": {
+    "en": "Biomedical engineer, inventor of the Nanopatch",
+    "pt": "Engenheiro biomédico, inventor do Nanopatch"
+   },
+   "desc": {
+    "en": "Invented the Nanopatch, a postage-stamp-sized patch with thousands of tiny projections that delivers vaccines into the skin without a needle, and the UQ spin-out Vaxxas was set up in 2011 to develop it. Awarded the 2016 CSL Young Florey Medal.",
+    "pt": "Inventou o Nanopatch, adesivo do tamanho de um selo com milhares de microprojeções que aplica vacinas na pele sem agulha, e a Vaxxas, empresa derivada da UQ, foi criada em 2011 para desenvolvê-lo. Recebeu a medalha CSL Young Florey em 2016."
+   },
+   "tie": {
+    "en": "Studied at UQ and invented the Nanopatch there (2006–2018)",
+    "pt": "Estudou na UQ e inventou o Nanopatch lá (2006–2018)"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Mark_Kendall_(engineer)"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Mark Kendall (engineer) — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Mark_Kendall_(engineer)"
+    },
+    {
+     "t": "Nanopatch to help WHO battle polio — UQ News",
+     "u": "https://news.uq.edu.au/2014-09-17-nanopatch-help-who-battle-polio"
+    },
+    {
+     "t": "Nanopatch: revolutionising treatment of disease across the globe — Australian Research Council",
+     "u": "https://www.arc.gov.au/node/11191"
+    }
+   ]
+  },
+  {
+   "name": "Daniel Timms",
+   "slug": "daniel-timms",
+   "cat": "science",
+   "role": {
+    "en": "Biomedical engineer, inventor of the BiVACOR heart",
+    "pt": "Engenheiro biomédico, inventor do coração BiVACOR"
+   },
+   "desc": {
+    "en": "Invented the BiVACOR total artificial heart, which uses a single magnetically levitated rotor to do the work of both ventricles. Begun as his PhD project, it was first implanted in a patient in Texas in July 2024.",
+    "pt": "Inventou o coração artificial total BiVACOR, que usa um único rotor em levitação magnética para fazer o trabalho dos dois ventrículos. Nascido como seu projeto de doutorado, foi implantado pela primeira vez num paciente no Texas, em julho de 2024."
+   },
+   "tie": {
+    "en": "Grew up in Brisbane; began the design during his PhD at QUT",
+    "pt": "Cresceu em Brisbane e começou o projeto no doutorado na QUT"
+   },
+   "links": [
+    {
+     "t": "BiVACOR",
+     "u": "https://bivacor.com/"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Plumbing the heart with BiVACOR — Department of Industry, Science and Resources",
+     "u": "https://www.industry.gov.au/news/plumbing-heart-bivacor"
+    },
+    {
+     "t": "Australia's first durable total artificial heart implant announced as a success — Monash University",
+     "u": "https://www.monash.edu/newsroom/news/2025/australias-first-durable-total-artificial-heart-implant-announced-as-a-success"
+    },
+    {
+     "t": "Man survives 105 days with electromagnetic heart — IEEE Spectrum",
+     "u": "https://spectrum.ieee.org/artificial-heart"
+    }
+   ]
+  },
+  {
+   "name": "Maree Smith",
+   "slug": "maree-smith",
+   "cat": "science",
+   "role": {
+    "en": "Pharmacologist, inventor of the pain drug EMA401",
+    "pt": "Farmacologista, inventora do remédio para dor EMA401"
+   },
+   "desc": {
+    "en": "Led the University of Queensland research behind EMA401, an experimental non-opioid treatment for nerve pain. Spinifex Pharmaceuticals, the UQ spin-out that took it into clinical trials, was bought by Novartis in 2015. In 2016 she received the ATSE Clunies Ross Award for knowledge commercialisation.",
+    "pt": "Liderou a pesquisa da University of Queensland que deu origem ao EMA401, tratamento experimental não opioide para dor neuropática. A Spinifex Pharmaceuticals, empresa derivada da UQ que levou o remédio aos testes clínicos, foi comprada pela Novartis em 2015. Em 2016 recebeu o ATSE Clunies Ross Award de comercialização do conhecimento."
+   },
+   "tie": {
+    "en": "Based at the University of Queensland",
+    "pt": "Trabalha na University of Queensland"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Maree_Smith"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Maree Smith — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Maree_Smith"
+    },
+    {
+     "t": "UQ research gains $48m boost for new pain treatment — UQ News",
+     "u": "https://news.uq.edu.au/2014-04-11-uq-research-gains-48m-boost-new-pain-treatment"
+    },
+    {
+     "t": "Spinifex Pharmaceuticals to be acquired by Novartis — Fierce Biotech",
+     "u": "https://www.fiercebiotech.com/biotech/spinifex-pharmaceuticals-to-be-acquired-by-novartis"
+    },
+    {
+     "t": "Prestigious award for UQ superstar scientist — UQ Faculty of Medicine",
+     "u": "https://medicine.uq.edu.au/node/487"
+    }
+   ]
+  },
+  {
+   "name": "Matthew Sanders",
+   "slug": "matthew-sanders",
+   "cat": "science",
+   "role": {
+    "en": "Psychologist, creator of the Triple P parenting program",
+    "pt": "Psicólogo, criador do programa parental Triple P"
+   },
+   "desc": {
+    "en": "Founded the Positive Parenting Program (Triple P) at the University of Queensland. It has been translated into more than 20 languages and used in 28 countries. Named a Queensland Great in 2018.",
+    "pt": "Criou na University of Queensland o Positive Parenting Program (Triple P), programa de apoio a pais traduzido para mais de 20 idiomas e usado em 28 países. Foi nomeado Queensland Great em 2018."
+   },
+   "tie": {
+    "en": "Professor at the University of Queensland in Brisbane",
+    "pt": "Professor da University of Queensland, em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Matthew_Sanders_(parenting_researcher)"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Matthew Sanders (parenting researcher) — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Matthew_Sanders_(parenting_researcher)"
+    },
+    {
+     "t": "Community-minded leaders recognised in awards — UQ School of Psychology",
+     "u": "https://psychology.uq.edu.au/node/6181"
+    },
+    {
+     "t": "UQ's Triple P program goes to the White House — UQ News",
+     "u": "https://news.uq.edu.au/2016-10-17-uqs-triple-p-program-goes-white-house"
+    }
+   ]
+  },
+  {
+   "name": "Neena Mitter",
+   "slug": "neena-mitter",
+   "cat": "science",
+   "role": {
+    "en": "Plant biotechnologist, developer of BioClay",
+    "pt": "Biotecnologista vegetal, criadora do BioClay"
+   },
+   "desc": {
+    "en": "Led the University of Queensland team behind BioClay, published in Nature Plants in 2017: a spray of degradable clay particles carrying RNA that protects crops from specific diseases without altering the plant's genome.",
+    "pt": "Liderou a equipe da University of Queensland que criou o BioClay, publicado na Nature Plants em 2017: um spray de partículas de argila degradável que levam RNA e protegem as lavouras contra doenças específicas sem alterar o genoma da planta."
+   },
+   "tie": {
+    "en": "Developed BioClay at the University of Queensland in Brisbane",
+    "pt": "Desenvolveu o BioClay na University of Queensland, em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Neena_Mitter"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Neena Mitter — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Neena_Mitter"
+    },
+    {
+     "t": "'BioClay' a ground-breaking discovery for world food security — UQ News",
+     "u": "https://news.uq.edu.au/2017-01-10-bioclay-ground-breaking-discovery-world-food-security"
+    },
+    {
+     "t": "UQ research to revolutionise pest control around the world — University of Queensland",
+     "u": "https://stories.uq.edu.au/research/2022/pest-control-around-the-world/index.html"
+    }
+   ]
+  }
+ ]
+}

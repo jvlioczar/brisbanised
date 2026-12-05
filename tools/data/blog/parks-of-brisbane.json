@@ -1,0 +1,113 @@
+{
+ "slug": "parks-of-brisbane",
+ "order": 7,
+ "date": "2026-11-30",
+ "title": {
+  "en": "Five Brisbane parks worth crossing town for",
+  "pt": "Cinco parques de Brisbane que valem a viagem"
+ },
+ "dek": {
+  "en": "A convict-era garden, a lagoon beach on the Expo site, a park on old railway yards, jacaranda lanes and a wetland on the bay. Picnic blanket strongly advised.",
+  "pt": "Um jardim da época dos condenados, uma praia artificial no terreno da Expo, um parque sobre antigos pátios ferroviários, alamedas de jacarandás e um mangue à beira da baía. Leve a toalha de piquenique."
+ },
+ "image": "File:An oasis in the city, New Farm Park, looking towards the Brisbane CBD, 2021.jpg",
+ "intro": {
+  "en": "With a warm climate and a river running through the middle, Brisbane spends a lot of its life outdoors, and its parks show it. Several of the best ones have had earlier lives as convict farms, a racecourse, railway goods yards or a world's fair. Quite the CV.\n\nThese five give a good spread: two in the CBD, one across the river, one on a riverside peninsula and one where the city meets Moreton Bay. Add sunscreen and a hat, and you are set.",
+  "pt": "Com clima quente e um rio cortando o meio da cidade, Brisbane vive boa parte do tempo ao ar livre, e os parques mostram isso. Vários dos melhores tiveram outras vidas antes: roça de condenados, hipódromo, pátio ferroviário de cargas ou exposição mundial. Um currículo e tanto.\n\nEstes cinco dão uma boa amostra: dois no centro, um do outro lado do rio, um numa península à beira-rio e um onde a cidade encontra a Moreton Bay. Junte protetor solar e chapéu, e pronto."
+ },
+ "items": [
+  {
+   "title": {
+    "en": "City Botanic Gardens",
+    "pt": "City Botanic Gardens"
+   },
+   "text": {
+    "en": "Convicts grew food on this river bend from 1825, and in 1855 it became a botanic reserve with Walter Hill as its first curator. The avenues of bunya pines from the 1850s and weeping figs from the 1870s still shade the paths, a few steps from Parliament House. The river has flooded the gardens nine times between 1870 and 2011, and they keep coming back.",
+    "pt": "Condenados plantavam comida nesta curva do rio desde 1825, e em 1855 o lugar virou reserva botânica, com Walter Hill como primeiro curador. As alamedas de bunya pines dos anos 1850 e de figueiras-chorão dos anos 1870 ainda fazem sombra nos caminhos, a poucos passos do Parliament House. O rio inundou os jardins nove vezes entre 1870 e 2011, e eles sempre se recuperam."
+   },
+   "image": "File:Formal Garden and Rotunda City Botanic Gardens Gardens Point Brisbane P1180580.jpg",
+   "place_slug": "city-botanic-gardens"
+  },
+  {
+   "title": {
+    "en": "South Bank Parklands",
+    "pt": "South Bank Parklands"
+   },
+   "text": {
+    "en": "When World Expo 88 closed, its riverfront site became this park, opened on 20 June 1992 across the water from the CBD. About 17.5 hectares hold Streets Beach, a lagoon with sand, the bougainvillea Arbour and the Nepal Peace Pagoda. South Bank Corporation counts about 16 million visits a year.",
+    "pt": "Quando a World Expo 88 terminou, o terreno à beira-rio virou este parque, inaugurado em 20 de junho de 1992 bem em frente ao centro. Seus cerca de 17,5 hectares reúnem a Streets Beach, uma lagoa com areia, o Arbour coberto de buganvílias e o Nepal Peace Pagoda. A South Bank Corporation contabiliza cerca de 16 milhões de visitas por ano."
+   },
+   "image": "File:Streets Beach at South Bank Parklands, Brisbane 03.jpg",
+   "place_slug": "south-bank-parklands"
+  },
+  {
+   "title": {
+    "en": "Roma Street Parkland",
+    "pt": "Roma Street Parkland"
+   },
+   "text": {
+    "en": "Opened in April 2001 on the old Roma Street railway goods yards, this subtropical garden wraps a lake, a rainforest walk and the showpiece Spectacle Garden around the CBD's western edge. Tourism bodies bill it as the world's largest subtropical garden in a city centre. As of 2026, Cross River Rail's new underground station is being built beside it.",
+    "pt": "Inaugurado em abril de 2001 sobre os antigos pátios de carga da estação Roma Street, este jardim subtropical reúne um lago, uma trilha de mata tropical e o vistoso Spectacle Garden na borda oeste do centro. Os órgãos de turismo o apresentam como o maior jardim subtropical em área central de cidade no mundo. Em 2026, a nova estação subterrânea do Cross River Rail estava sendo construída ao lado."
+   },
+   "image": "File:Roma Street Parklands, Brisbane (3365542717).jpg",
+   "place_slug": "roma-street-parkland"
+  },
+  {
+   "title": {
+    "en": "New Farm Park",
+    "pt": "New Farm Park"
+   },
+   "text": {
+    "en": "A racecourse from 1846, this bend of the river was turned into a park from 1914, though the First World War pushed the official opening to July 1919. More than 100 jacarandas were planted around the drive at the start, which is why the park turns purple every October. Rose gardens, giant figs and the Brisbane Powerhouse arts centre at the eastern end complete the picture.",
+    "pt": "Hipódromo desde 1846, esta curva do rio começou a virar parque em 1914, mas a Primeira Guerra empurrou a inauguração oficial para julho de 1919. Mais de 100 jacarandás foram plantados em volta da alameda logo no início, e é por isso que o parque fica roxo todo mês de outubro. Roseirais, figueiras gigantes e o centro de artes Brisbane Powerhouse, na ponta leste, completam o quadro."
+   },
+   "image": "File:Rose garden, New Farm Park, Brisbane IMGP4009.jpg",
+   "place_slug": "new-farm-park"
+  },
+  {
+   "title": {
+    "en": "Boondall Wetlands",
+    "pt": "Boondall Wetlands"
+   },
+   "text": {
+    "en": "Brisbane's largest wetland reserve covers about 1,100 hectares on the edge of Moreton Bay and has been part of the bay's Ramsar site since 1993. More than 190 bird species have been recorded, among them migratory shorebirds that Brisbane shares with Narashino, in Japan, under a 1998 agreement. A mangrove boardwalk and a flat bikeway to Nudgee Beach make it easy to explore (binoculars are a bonus).",
+    "pt": "A maior reserva de áreas úmidas de Brisbane cobre cerca de 1.100 hectares à beira da Moreton Bay e faz parte do sítio Ramsar da baía desde 1993. Já foram registradas mais de 190 espécies de aves, entre elas aves limícolas migratórias que Brisbane divide com Narashino, no Japão, por um acordo de 1998. Uma passarela sobre o mangue e uma ciclovia plana até Nudgee Beach facilitam o passeio (binóculo é bônus)."
+   },
+   "image": "File:Boondall Wetlands (6968545822).jpg",
+   "place_slug": "boondall-wetlands"
+  }
+ ],
+ "outro": {
+  "en": "Still want more green? Good news: the Brisbane Botanic Gardens at the foot of Mount Coot-tha, the 1925 Sherwood Arboretum and the bushland reserves of the outer suburbs are all on the full list.",
+  "pt": "Quer mais verde? Boa notícia: os Brisbane Botanic Gardens, no pé do Mount Coot-tha, o Sherwood Arboretum, de 1925, e as reservas de mata dos bairros mais afastados estão todos na lista completa."
+ },
+ "cta": {
+  "route": "parks",
+  "label": {
+   "en": "See all 43 parks and green spaces",
+   "pt": "Veja os 43 parques e áreas verdes"
+  }
+ },
+ "sources": [
+  {
+   "t": "City Botanic Gardens — Brisbane City Council",
+   "u": "https://www.brisbane.qld.gov.au/things-to-see-and-do/council-venues-and-precincts/parks/botanic-gardens-in-brisbane/city-botanic-gardens"
+  },
+  {
+   "t": "South Bank Parklands — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/South_Bank_Parklands"
+  },
+  {
+   "t": "Roma Street Parkland — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Roma_Street_Parkland"
+  },
+  {
+   "t": "New Farm Park — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/New_Farm_Park"
+  },
+  {
+   "t": "Boondall Wetlands — Brisbane City Council",
+   "u": "https://www.brisbane.qld.gov.au/clean-and-green/natural-environment-and-water/bushland-reserves/boondall-wetlands"
+  }
+ ]
+}

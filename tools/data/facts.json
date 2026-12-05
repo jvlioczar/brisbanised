@@ -1,0 +1,1534 @@
+{
+ "title": {
+  "en": "Facts and curiosities about Brisbane",
+  "pt": "Fatos e curiosidades sobre Brisbane"
+ },
+ "lede": {
+  "en": "A convict windmill that broadcast TV, a stadium built on a cemetery, sharks in the river and a bridge named after a band: the surprising side of Brisbane, every fact checked in at least two sources.",
+  "pt": "Um moinho de presidiários que transmitiu TV, um estádio construído sobre um cemitério, tubarões no rio e uma ponte com nome de banda: o lado surpreendente de Brisbane, com cada fato checado em pelo menos duas fontes."
+ },
+ "intro": {
+  "en": "Every city has its stories, and Brisbane has more than most people expect. Here they are, grouped by theme. Each fact was checked in at least two independent sources, with official ones first; where sources disagree on a date or a number, the text says so or leaves the number out.",
+  "pt": "Toda cidade tem suas histórias, e Brisbane tem mais do que a maioria das pessoas imagina. Aqui estão elas, agrupadas por tema. Cada fato foi checado em pelo menos duas fontes independentes, com as oficiais em primeiro lugar; quando as fontes discordam de uma data ou de um número, o texto avisa ou deixa o número de fora."
+ },
+ "groups": [
+  {
+   "id": "history",
+   "h": {
+    "en": "History",
+    "pt": "História"
+   },
+   "items": [
+    {
+     "id": "penal-settlement-redcliffe",
+     "title": {
+      "en": "Brisbane started out in Redcliffe",
+      "pt": "Brisbane começou em Redcliffe"
+     },
+     "text": {
+      "en": "The first European settlement in what is now Queensland was a convict outpost set up at Redcliffe in September 1824. About a year later it was abandoned and moved roughly 28 km south to the banks of the Brisbane River, on the site of today’s city centre. So the seaside suburb of Redcliffe can fairly claim to be Queensland’s birthplace.",
+      "pt": "O primeiro povoado europeu no atual Queensland foi um posto para presos instalado em Redcliffe em setembro de 1824. Cerca de um ano depois ele foi abandonado e transferido uns 28 km ao sul, para a margem do rio Brisbane, onde hoje fica o centro da cidade. Por isso o bairro litorâneo de Redcliffe pode, com razão, se dizer o berço de Queensland."
+     },
+     "sources": [
+      {
+       "t": "The Moreton Bay convict settlement: origins of Queensland — State Library of Queensland",
+       "u": "https://www.slq.qld.gov.au/blog/moreton-bay-convict-settlement-origins-queensland"
+      },
+      {
+       "t": "Redcliffe, Queensland — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Redcliffe,_Queensland"
+      },
+      {
+       "t": "Moreton Bay penal settlement 1824 to 1842 — Queensland State Archives",
+       "u": "https://blogs.archives.qld.gov.au/2014/06/06/moreton-bay-penal-settlement-1824-to-1842/"
+      }
+     ],
+     "link": {
+      "place": "redcliffe-jetty"
+     }
+    },
+    {
+     "id": "free-settlement-1842",
+     "title": {
+      "en": "From penal colony to free town in 1842",
+      "pt": "De colônia penal a cidade livre em 1842"
+     },
+     "text": {
+      "en": "For its first 18 years the Moreton Bay settlement was a place of secondary punishment for repeat offenders and was closed to free settlers. Queensland State Archives counts nearly 2,400 men and 145 women held at depots stretching from Stradbroke Island to Ipswich. The penal settlement was wound up and the district opened to free settlement in 1842, with Brisbane Town at its centre.",
+      "pt": "Nos primeiros 18 anos, o povoado de Moreton Bay foi um lugar de punição extra para reincidentes e ficou fechado a colonos livres. O Arquivo do Estado de Queensland contabiliza quase 2.400 homens e 145 mulheres em postos que iam de Stradbroke Island até Ipswich. A colônia penal foi encerrada e a região, aberta à colonização livre em 1842, com Brisbane Town como centro."
+     },
+     "sources": [
+      {
+       "t": "Moreton Bay penal settlement 1824 to 1842 — Queensland State Archives",
+       "u": "https://blogs.archives.qld.gov.au/2014/06/06/moreton-bay-penal-settlement-1824-to-1842/"
+      },
+      {
+       "t": "The Moreton Bay convict settlement: origins of Queensland — State Library of Queensland",
+       "u": "https://www.slq.qld.gov.au/blog/moreton-bay-convict-settlement-origins-queensland"
+      },
+      {
+       "t": "Moreton Bay Penal Settlement — Museums of History NSW",
+       "u": "https://mhnsw.au/guides/moreton-bay-penal-settlement/"
+      }
+     ],
+     "link": {
+      "route": "history"
+     }
+    },
+    {
+     "id": "queensland-born-1859",
+     "title": {
+      "en": "A colony named by the Queen herself",
+      "pt": "Uma colônia batizada pela própria rainha"
+     },
+     "text": {
+      "en": "Queensland split from New South Wales in 1859, with Brisbane as the capital of the new colony. The founding document was signed on 6 June 1859, the date now celebrated as Queensland Day, under a name that the state archives describe as proposed by Queen Victoria herself. The separation was formally proclaimed in Brisbane in December that year.",
+      "pt": "Queensland se separou de New South Wales em 1859, com Brisbane como capital da nova colônia. O documento de criação foi assinado em 6 de junho de 1859, data hoje celebrada como Queensland Day, com um nome que, segundo o Arquivo do Estado, foi sugerido pela própria rainha Vitória. A separação foi proclamada oficialmente em Brisbane em dezembro daquele ano."
+     },
+     "sources": [
+      {
+       "t": "The historical significance of Queensland Day — Queensland State Archives",
+       "u": "https://blogs.archives.qld.gov.au/2016/06/06/the-historical-significance-of-queensland-day/"
+      },
+      {
+       "t": "Separation of Queensland — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Separation_of_Queensland"
+      },
+      {
+       "t": "Queensland Day history — Queensland Government",
+       "u": "https://campaigns.premiers.qld.gov.au/queenslandday/history.aspx"
+      }
+     ],
+     "link": {
+      "route": "history"
+     }
+    },
+    {
+     "id": "dawson-labour-1899",
+     "title": {
+      "en": "The world’s first Labour government lasted one week",
+      "pt": "O primeiro governo trabalhista do mundo durou uma semana"
+     },
+     "text": {
+      "en": "In December 1899 Anderson Dawson formed a Labour ministry in Queensland’s parliament in Brisbane, widely described as the first Labour government anywhere in the world. It was a minority government and was voted out after just seven days, from 1 to 7 December. Short as it was, it earned the city a footnote in world political history.",
+      "pt": "Em dezembro de 1899, Anderson Dawson formou no parlamento de Queensland, em Brisbane, um ministério trabalhista, amplamente descrito como o primeiro governo trabalhista do mundo. Era um governo de minoria e caiu depois de apenas sete dias, de 1º a 7 de dezembro. Curto como foi, rendeu à cidade uma nota de rodapé na história política mundial."
+     },
+     "sources": [
+      {
+       "t": "Andrew (Anderson) Dawson — Museum of Australian Democracy",
+       "u": "https://explore.moadoph.gov.au/people/andrew-anderson-dawson.html"
+      },
+      {
+       "t": "Anderson Dawson — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Anderson_Dawson"
+      }
+     ],
+     "link": {
+      "route": "history"
+     }
+    },
+    {
+     "id": "macarthur-hq",
+     "title": {
+      "en": "General MacArthur ran the Pacific war from Queen Street",
+      "pt": "O general MacArthur comandou a guerra no Pacífico a partir da Queen Street"
+     },
+     "text": {
+      "en": "In July 1942 US General Douglas MacArthur moved the headquarters of the Allied South West Pacific Area from Melbourne to Brisbane. He set up in the AMP building on Queen Street, picked for its size, central location and reinforced concrete roof. The building is now called MacArthur Chambers and houses a small museum about those years.",
+      "pt": "Em julho de 1942, o general americano Douglas MacArthur transferiu de Melbourne para Brisbane o quartel-general das forças aliadas do Sudoeste do Pacífico. Ele se instalou no prédio da AMP, na Queen Street, escolhido pelo tamanho, pela localização central e pelo telhado de concreto armado. O edifício hoje se chama MacArthur Chambers e abriga um pequeno museu sobre aquele período."
+     },
+     "sources": [
+      {
+       "t": "MacArthur Chambers — Anzac Square (Queensland Government)",
+       "u": "https://www.anzacsquare.qld.gov.au/historic-places/queensland-wwii-history-map/macarthur-chambers"
+      },
+      {
+       "t": "MacArthur Chambers — Queensland WWII Historic Places",
+       "u": "https://www.ww2places.qld.gov.au/place?id=152"
+      },
+      {
+       "t": "MacArthur Chambers — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/MacArthur_Chambers"
+      }
+     ],
+     "link": {
+      "place": "macarthur-museum-brisbane"
+     }
+    },
+    {
+     "id": "battle-of-brisbane",
+     "title": {
+      "en": "The night the allies fought each other",
+      "pt": "A noite em que os aliados brigaram entre si"
+     },
+     "text": {
+      "en": "On 26 and 27 November 1942, simmering tension between Australian servicemen and American military police spilled into two nights of rioting in central Brisbane, remembered as the Battle of Brisbane. One Australian soldier was killed and many men were injured. Wartime censors were told not to report the clashes.",
+      "pt": "Em 26 e 27 de novembro de 1942, a tensão entre militares australianos e a polícia militar americana virou duas noites de tumulto no centro de Brisbane, episódio lembrado como a Batalha de Brisbane. Um soldado australiano morreu e muitos homens ficaram feridos. A censura de guerra recebeu ordem de não noticiar os confrontos."
+     },
+     "sources": [
+      {
+       "t": "Battle of Brisbane — State Library of Queensland",
+       "u": "https://www.slq.qld.gov.au/blog/battle-brisbane"
+      },
+      {
+       "t": "Battle of Brisbane riot in World War II — Anzac Portal (Department of Veterans’ Affairs)",
+       "u": "https://anzacportal.dva.gov.au/wars-and-missions/ww2/homefront/battle-of-brisbane-riot"
+      }
+     ],
+     "link": {
+      "route": "history"
+     }
+    },
+    {
+     "id": "qantas-brisbane-1930",
+     "title": {
+      "en": "Qantas once called Brisbane home",
+      "pt": "A Qantas já teve sede em Brisbane"
+     },
+     "text": {
+      "en": "Qantas was born in outback Queensland in 1920, first in Winton and then in Longreach. In 1930 the airline moved its headquarters to Brisbane, where it had already built a hangar and flying school at Eagle Farm in 1927. The head office later moved on to Sydney.",
+      "pt": "A Qantas nasceu no interior de Queensland em 1920, primeiro em Winton e depois em Longreach. Em 1930 a companhia aérea mudou a sede para Brisbane, onde já tinha construído um hangar e uma escola de pilotagem em Eagle Farm, em 1927. Mais tarde o escritório central seguiu para Sydney."
+     },
+     "sources": [
+      {
+       "t": "Birth of Qantas – the flying kangaroo — Queensland State Archives",
+       "u": "https://blogs.archives.qld.gov.au/2021/11/23/birth-of-qantas-the-flying-kangaroo/"
+      },
+      {
+       "t": "Qantas: Australia’s international airline — State Library of New South Wales",
+       "u": "https://www2.sl.nsw.gov.au/archive/discover_collections/history_nation/aviation/passenger/qantas.html"
+      },
+      {
+       "t": "Qantas Hangar, Longreach — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Qantas_Hangar,_Longreach"
+      }
+     ]
+    },
+    {
+     "id": "greater-brisbane-1925",
+     "title": {
+      "en": "One council for (almost) a whole city",
+      "pt": "Uma prefeitura para (quase) a cidade inteira"
+     },
+     "text": {
+      "en": "On 1 October 1925, 20 separate local authorities and joint boards merged into a single ‘Greater Brisbane’ council. That merger is why Brisbane City Council is the most populous local government area in Australia, with well over a million residents, and the Council describes itself as the country’s largest local government.",
+      "pt": "Em 1º de outubro de 1925, 20 governos locais e conselhos separados se fundiram numa única prefeitura da ‘Grande Brisbane’. É por causa dessa fusão que o Brisbane City Council é a área de governo local mais populosa da Austrália, com bem mais de um milhão de moradores, e a própria prefeitura se apresenta como o maior governo local do país."
+     },
+     "sources": [
+      {
+       "t": "Council history — Brisbane City Council",
+       "u": "https://www.brisbane.qld.gov.au/about-council/council-information-and-rates/council-history"
+      },
+      {
+       "t": "City of Brisbane — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/City_of_Brisbane"
+      },
+      {
+       "t": "Budget summary 2026–27 — Brisbane City Council",
+       "u": "https://www.brisbane.qld.gov.au/content/dam/brisbanecitycouncil/corpwebsite/about-council/documents/budget-summary-2026-27.pdf"
+      }
+     ],
+     "link": {
+      "route": "geography"
+     }
+    },
+    {
+     "id": "first-railway-ipswich",
+     "title": {
+      "en": "Queensland’s railways began in Ipswich",
+      "pt": "As ferrovias de Queensland começaram em Ipswich"
+     },
+     "text": {
+      "en": "Queensland’s first railway opened on 31 July 1865, running about 34 km west from Ipswich to Bigge’s Camp, later renamed Grandchester. The government chose a narrow gauge to build faster and cheaper, a controversial call at the time. Ipswich, now part of Greater Brisbane, had also been a serious contender to become the colony’s capital.",
+      "pt": "A primeira ferrovia de Queensland foi inaugurada em 31 de julho de 1865 e ia por cerca de 34 km a oeste, de Ipswich até Bigge’s Camp, depois rebatizada de Grandchester. O governo escolheu a bitola estreita para construir mais rápido e mais barato, uma decisão polêmica na época. Ipswich, hoje parte da Grande Brisbane, também foi forte candidata a capital da colônia."
+     },
+     "sources": [
+      {
+       "t": "Queensland places: Queensland’s first railway — State Library of Queensland",
+       "u": "https://www.slq.qld.gov.au/blog/queensland-places-queenslands-first-railway"
+      },
+      {
+       "t": "Happy birthday Ipswich: the city that was almost Queensland capital — Ipswich City Council",
+       "u": "https://www.ipswich.qld.gov.au/News-Articles-Folder/2025/Happy-birthday-Ipswich-The-city-that-was-almost-Queensland-capital-turns-1"
+      },
+      {
+       "t": "Ipswich, Queensland — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Ipswich,_Queensland"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "names_and_symbols",
+   "h": {
+    "en": "Names and symbols",
+    "pt": "Nomes e símbolos"
+   },
+   "items": [
+    {
+     "id": "thomas-brisbane",
+     "title": {
+      "en": "Named after a stargazing governor",
+      "pt": "Batizada em homenagem a um governador astrônomo"
+     },
+     "text": {
+      "en": "Brisbane takes its name from Sir Thomas Brisbane, Governor of New South Wales from 1821 to 1825; the river got his name first and the settlement followed. He was a passionate astronomer who built an observatory at Parramatta, and a catalogue of 7,385 southern stars bears his name. Fittingly, the city’s planetarium at Mount Coot-tha is named after him too.",
+      "pt": "Brisbane leva o nome de Sir Thomas Brisbane, governador de New South Wales de 1821 a 1825; primeiro o rio recebeu o nome dele, depois o povoado. Ele era um astrônomo apaixonado, construiu um observatório em Parramatta, e um catálogo de 7.385 estrelas do hemisfério sul leva o seu nome. Nada mais justo que o planetário da cidade, no Mount Coot-tha, também se chame Sir Thomas Brisbane."
+     },
+     "sources": [
+      {
+       "t": "Thomas Brisbane — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Thomas_Brisbane"
+      },
+      {
+       "t": "Thomas Brisbane (1773–1860) — University of Edinburgh Alumni",
+       "u": "https://alumni.ed.ac.uk/services/notable-alumni/alumni-in-history/thomas-brisbane"
+      },
+      {
+       "t": "Sir Thomas Brisbane Planetarium — Brisbane City Council",
+       "u": "https://brisbane.qld.gov.au/facilities-recreation/parks-venues/sir-thomas-brisbane-planetarium"
+      }
+     ],
+     "link": {
+      "place": "brisbane-planetarium"
+     }
+    },
+    {
+     "id": "meanjin",
+     "title": {
+      "en": "Meanjin, the older name",
+      "pt": "Meanjin, o nome mais antigo"
+     },
+     "text": {
+      "en": "Long before 1824, the Turrbal and Yuggera peoples knew the area where the city centre stands as Meanjin, also written Meeanjin or Magandjin. Its meaning is explained in different ways: one account links it to a spear-shaped point of land in the river, another to the tulipwood tree. The name is widely used today alongside Brisbane, although the city has not been officially renamed.",
+      "pt": "Muito antes de 1824, os povos Turrbal e Yuggera chamavam de Meanjin a área onde hoje fica o centro da cidade; o nome também aparece como Meeanjin ou Magandjin. O significado é explicado de formas diferentes: uma versão o liga a uma ponta de terra em forma de lança no rio, outra à árvore tulipwood. Hoje o nome é muito usado ao lado de Brisbane, mas a cidade não foi oficialmente rebatizada."
+     },
+     "sources": [
+      {
+       "t": "The meaning of Meanjin: exploring the Traditional Place name of Brisbane — Australia Post",
+       "u": "https://auspost.com.au/community-hub/traditional-place-names/meanjin-exploring-traditional-place-name-of-brisbane"
+      },
+      {
+       "t": "Turrbal — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Turrbal"
+      },
+      {
+       "t": "Brisbane — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Brisbane"
+      },
+      {
+       "t": "Brisbane has not been officially renamed — RMIT FactLab",
+       "u": "https://www.rmit.edu.au/news/factlab-meta/brisbane-has-not-been-officially-renamed"
+      }
+     ]
+    },
+    {
+     "id": "royal-streets",
+     "title": {
+      "en": "Queens one way, kings the other",
+      "pt": "Rainhas para um lado, reis para o outro"
+     },
+     "text": {
+      "en": "The CBD grid follows a royal rule. Streets running in one direction carry the names of British queens and princesses — Adelaide, Alice, Ann, Charlotte, Elizabeth, Margaret and Mary — and run parallel to Queen Street, while the streets crossing them are named after kings and princes: William, George, Albert and Edward. Once you know the pattern, it’s a handy way to keep your bearings.",
+      "pt": "O traçado do centro segue uma regra real. As ruas que correm numa direção levam nomes de rainhas e princesas britânicas — Adelaide, Alice, Ann, Charlotte, Elizabeth, Margaret e Mary — e são paralelas à Queen Street; as que as cruzam homenageiam reis e príncipes: William, George, Albert e Edward. Sabendo o padrão, fica fácil se orientar."
+     },
+     "sources": [
+      {
+       "t": "Brisbane’s city streets — State Library of Queensland",
+       "u": "https://www.slq.qld.gov.au/blog/brisbanes-city-streets"
+      },
+      {
+       "t": "Brisbane central business district — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Brisbane_central_business_district"
+      }
+     ]
+    },
+    {
+     "id": "motto-and-emblems",
+     "title": {
+      "en": "‘We aim for the best’",
+      "pt": "‘Buscamos o melhor’"
+     },
+     "text": {
+      "en": "The City of Brisbane’s coat of arms carries the Latin motto Meliora Sequimur, which the Council translates as ‘We aim for the best’. Its shield pays tribute to Sir Thomas Brisbane, and the city’s floral emblems are the red poinsettia, chosen back in 1930, and the Brisbane wattle, added in 2023.",
+      "pt": "O brasão da cidade de Brisbane traz o lema em latim Meliora Sequimur, que a prefeitura traduz como ‘Buscamos o melhor’. O escudo homenageia Sir Thomas Brisbane, e as flores-símbolo da cidade são a poinsétia vermelha, escolhida lá em 1930, e a acácia Brisbane wattle, incluída em 2023."
+     },
+     "sources": [
+      {
+       "t": "Symbols used by Council — Brisbane City Council",
+       "u": "https://www.brisbane.qld.gov.au/about-council/council-information-and-rates/council-history/symbols-used-by-council"
+      },
+      {
+       "t": "Coat of arms of Brisbane — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Coat_of_arms_of_Brisbane"
+      },
+      {
+       "t": "Brisbane — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Brisbane"
+      }
+     ]
+    },
+    {
+     "id": "brisvegas",
+     "title": {
+      "en": "Why Brisbane is ‘Brisvegas’",
+      "pt": "Por que Brisbane é ‘Brisvegas’"
+     },
+     "text": {
+      "en": "Brisbane’s best-known nickname, Brisvegas, blends Brisbane with Las Vegas. According to the Macquarie Dictionary it started as an ironic jab at a city with very little Vegas-style glitz. Other nicknames include Brissie and the River City.",
+      "pt": "O apelido mais famoso de Brisbane, Brisvegas, mistura Brisbane com Las Vegas. Segundo o dicionário Macquarie, ele começou como uma ironia com uma cidade que de Las Vegas não tinha quase nada de brilho e ostentação. Outros apelidos são Brissie e River City (‘cidade do rio’)."
+     },
+     "sources": [
+      {
+       "t": "Great Aussie places: the bright lights of Brisvegas — Macquarie Dictionary",
+       "u": "https://www.macquariedictionary.com.au/great-aussie-places-the-bright-lights-of-brisvegas/"
+      },
+      {
+       "t": "Brisbane — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Brisbane"
+      }
+     ]
+    },
+    {
+     "id": "coot-tha-honey",
+     "title": {
+      "en": "Mount Coot-tha, the hill of honey",
+      "pt": "Mount Coot-tha, o morro do mel"
+     },
+     "text": {
+      "en": "Mount Coot-tha, the forested peak behind the city with Brisbane’s favourite lookout, takes its name from an Aboriginal word for honey, usually written kuta, linked to the native stingless bees that nested in its trees. Settlers had called it One Tree Hill until the area became a public reserve in the 1880s. Spelling and language attribution are still debated, but ‘place of honey’ is the meaning most often given.",
+      "pt": "O Mount Coot-tha, o morro coberto de mata atrás da cidade, com o mirante preferido de Brisbane, tem nome tirado de uma palavra aborígene para mel, geralmente escrita kuta, ligada às abelhas nativas sem ferrão que faziam ninho nas árvores. Os colonos o chamavam de One Tree Hill até a área virar reserva pública, nos anos 1880. A grafia e a língua de origem ainda geram debate, mas ‘lugar do mel’ é o significado mais citado."
+     },
+     "sources": [
+      {
+       "t": "Mt Coot-tha Reserve — Brisbane City Council",
+       "u": "https://brisbane.qld.gov.au/node/18281"
+      },
+      {
+       "t": "Mount Coot-tha, Queensland — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Mount_Coot-tha,_Queensland"
+      },
+      {
+       "t": "Brisbane Botanic Gardens Mt Coot-tha children’s trail — Brisbane City Council",
+       "u": "https://brisbane.qld.gov.au/content/dam/brisbanecitycouncil/corpwebsite/parks-and-recreation/documents/brisbane-botanic-gardens-mt-coot-tha-childrens-trail.pdf.coredownload.pdf"
+      }
+     ],
+     "link": {
+      "place": "mount-coot-tha-lookout"
+     }
+    },
+    {
+     "id": "woolloongabba",
+     "title": {
+      "en": "The Gabba’s disputed name",
+      "pt": "O nome discutido do Gabba"
+     },
+     "text": {
+      "en": "‘The Gabba’ is short for Woolloongabba, the suburb around the stadium. The name comes from an Aboriginal expression whose meaning is disputed: ‘whirling water’ is the favourite reading, inspired by a chain of waterholes that once ran across the cricket-ground site, while ‘fight talk place’ is another.",
+      "pt": "‘The Gabba’ é a abreviação de Woolloongabba, o bairro em volta do estádio. O nome vem de uma expressão aborígene de significado discutido: ‘água que gira’ é a leitura preferida, inspirada numa sequência de poços d’água que atravessava o terreno do campo de críquete, mas ‘lugar de conversa de briga’ é outra versão."
+     },
+     "sources": [
+      {
+       "t": "Woolloongabba — Queensland Places",
+       "u": "https://queenslandplaces.com.au/node/914"
+      },
+      {
+       "t": "Woolloongabba — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Woolloongabba"
+      }
+     ],
+     "link": {
+      "place": "the-gabba"
+     }
+    },
+    {
+     "id": "logan-name",
+     "title": {
+      "en": "Logan is named after a commandant",
+      "pt": "Logan leva o nome de um comandante"
+     },
+     "text": {
+      "en": "Logan City, just south of Brisbane, takes its name from the Logan River, which honours Captain Patrick Logan, commandant of the Moreton Bay penal settlement. Logan explored the river in 1826 and wanted it named the Darling, after the governor; Governor Darling decided to name it after Logan instead. Logan was declared a city on 1 January 1981.",
+      "pt": "Logan City, logo ao sul de Brisbane, leva o nome do rio Logan, que homenageia o capitão Patrick Logan, comandante da colônia penal de Moreton Bay. Logan explorou o rio em 1826 e queria batizá-lo de Darling, em honra ao governador; o governador Darling preferiu dar ao rio o nome de Logan. Logan virou cidade em 1º de janeiro de 1981."
+     },
+     "sources": [
+      {
+       "t": "An early history of Logan — Logan City Council",
+       "u": "https://www.logan.qld.gov.au/community/arts-culture-and-heritage/heritage/an-early-history-of-logan"
+      },
+      {
+       "t": "Patrick Logan — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Patrick_Logan"
+      },
+      {
+       "t": "Logan City — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Logan_City"
+      }
+     ],
+     "link": {
+      "route": "geography"
+     }
+    },
+    {
+     "id": "redcliffe-name",
+     "title": {
+      "en": "Redcliffe was named from the sea in 1799",
+      "pt": "Redcliffe ganhou nome visto do mar, em 1799"
+     },
+     "text": {
+      "en": "Explorer Matthew Flinders, charting the coast in July 1799, noticed reddish cliffs near today’s Woody Point and called the spot Red Cliff Point. John Oxley reused the name in 1823 when he recommended the area for a settlement, and over time it was shortened to Redcliffe.",
+      "pt": "O explorador Matthew Flinders, mapeando a costa em julho de 1799, reparou nas falésias avermelhadas perto da atual Woody Point e chamou o lugar de Red Cliff Point. John Oxley retomou o nome em 1823, ao recomendar a área para um povoado, e com o tempo ele encurtou para Redcliffe."
+     },
+     "sources": [
+      {
+       "t": "Redcliffe, Queensland — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Redcliffe,_Queensland"
+      },
+      {
+       "t": "Redcliffe history — City of Moreton Bay",
+       "u": "https://www.moretonbay.qld.gov.au/libraries/Discover/History-and-Heritage/Moreton-Bay-History/Redcliffe-District-History/Redcliffe-Regions/Redcliffe-History"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "city_and_buildings",
+   "h": {
+    "en": "City and buildings",
+    "pt": "Cidade e construções"
+   },
+   "items": [
+    {
+     "id": "old-windmill",
+     "title": {
+      "en": "Queensland’s oldest building is a convict windmill",
+      "pt": "O prédio mais antigo de Queensland é um moinho feito por presos"
+     },
+     "text": {
+      "en": "The stone tower on Wickham Terrace, built by convicts in 1828 to grind grain for the penal settlement, is regarded as the oldest surviving building in Queensland. Its sails never worked well, so a treadmill was added and convicts — around 16 at a time, by most accounts — powered it by trudging as if climbing stairs. The treadmill doubled as a punishment.",
+      "pt": "A torre de pedra da Wickham Terrace, construída por presos em 1828 para moer grãos da colônia penal, é considerada o prédio mais antigo ainda de pé em Queensland. As velas nunca funcionaram bem, então foi instalada uma roda de andar movida pelos presos — cerca de 16 por vez, segundo a maioria dos relatos —, que caminhavam como quem sobe escada. A roda também servia de castigo."
+     },
+     "sources": [
+      {
+       "t": "Tower Mill: an archaeological investigation of Queensland’s oldest surviving building — Queensland Museum",
+       "u": "https://blog.qm.qld.gov.au/2021/05/18/tower-mill-an-archaeological-investigation-of-queenslands-oldest-surviving-building/"
+      },
+      {
+       "t": "The Old Windmill, Brisbane — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/The_Old_Windmill,_Brisbane"
+      },
+      {
+       "t": "MoB Sunday Stories: The Old Windmill — Museum of Brisbane",
+       "u": "https://www.museumofbrisbane.com.au/mob-sunday-stories-the-old-windmill"
+      }
+     ],
+     "link": {
+      "place": "old-windmill"
+     }
+    },
+    {
+     "id": "windmill-tv-1934",
+     "title": {
+      "en": "Queensland’s first TV broadcast came from a windmill",
+      "pt": "A primeira transmissão de TV de Queensland saiu de um moinho"
+     },
+     "text": {
+      "en": "The Old Windmill had a remarkably busy retirement: signal station for ships, fire lookout, first home of the Queensland Museum in the 1860s and a radio lab. In 1934 a television signal was sent from the tower to a handful of Brisbane viewers — billed as Queensland’s first television broadcast, and possibly Australia’s first.",
+      "pt": "O velho moinho teve uma aposentadoria agitada: estação de sinais para navios, posto de vigia de incêndios, primeira sede do Queensland Museum nos anos 1860 e laboratório de rádio. Em 1934, um sinal de televisão saiu da torre para um punhado de espectadores em Brisbane — anunciado como a primeira transmissão de TV de Queensland, e talvez da Austrália."
+     },
+     "sources": [
+      {
+       "t": "Tower Mill: an archaeological investigation of Queensland’s oldest surviving building — Queensland Museum",
+       "u": "https://blog.qm.qld.gov.au/2021/05/18/tower-mill-an-archaeological-investigation-of-queenslands-oldest-surviving-building/"
+      },
+      {
+       "t": "MoB Sunday Stories: The Old Windmill — Museum of Brisbane",
+       "u": "https://www.museumofbrisbane.com.au/mob-sunday-stories-the-old-windmill"
+      },
+      {
+       "t": "The Old Windmill, Brisbane — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/The_Old_Windmill,_Brisbane"
+      }
+     ],
+     "link": {
+      "place": "old-windmill"
+     }
+    },
+    {
+     "id": "city-hall-tower",
+     "title": {
+      "en": "City Hall once ruled the skyline",
+      "pt": "A prefeitura já foi dona do horizonte"
+     },
+     "text": {
+      "en": "Brisbane City Hall took about a decade to build, cost close to a million pounds and was officially opened in 1930. Its clock tower, roughly 90 metres to the top, was the tallest structure in the city for about 30 years, until height limits were relaxed in the late 1960s. Visitors still ride a heritage open-cage lift past the giant clock faces to the viewing platform.",
+      "pt": "A prefeitura de Brisbane levou cerca de dez anos para ficar pronta, custou quase um milhão de libras e foi inaugurada oficialmente em 1930. A torre do relógio, com uns 90 metros até o topo, foi a estrutura mais alta da cidade por cerca de 30 anos, até que os limites de altura foram afrouxados no fim dos anos 1960. Os visitantes ainda sobem num elevador antigo de grade aberta, passando ao lado dos enormes mostradores do relógio, até o mirante."
+     },
+     "sources": [
+      {
+       "t": "Tall and proud: Brisbane City Hall clock tower — State Library of Queensland",
+       "u": "https://www.slq.qld.gov.au/blog/tall-and-proud-brisbane-city-hall-clock-tower"
+      },
+      {
+       "t": "About City Hall — Museum of Brisbane",
+       "u": "https://www.museumofbrisbane.com.au/visit-us/about-city-hall/"
+      },
+      {
+       "t": "Brisbane City Hall — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Brisbane_City_Hall"
+      }
+     ],
+     "link": {
+      "place": "brisbane-city-hall"
+     }
+    },
+    {
+     "id": "story-bridge",
+     "title": {
+      "en": "The Story Bridge has a famous Sydney cousin",
+      "pt": "A Story Bridge tem uma prima famosa em Sydney"
+     },
+     "text": {
+      "en": "The Story Bridge was designed by John Bradfield, the engineer behind the Sydney Harbour Bridge, and opened on 6 July 1940. It is Australia’s longest cantilever bridge and was partly a Depression-era job-creation project, employing around 400 workers at its peak. It is named after John Douglas Story, a senior public servant who championed it.",
+      "pt": "A Story Bridge foi projetada por John Bradfield, o engenheiro da Sydney Harbour Bridge, e inaugurada em 6 de julho de 1940. É a ponte cantiléver mais longa da Austrália e nasceu, em parte, como obra para gerar empregos na Grande Depressão, chegando a ter cerca de 400 operários. O nome homenageia John Douglas Story, alto funcionário público que defendeu o projeto."
+     },
+     "sources": [
+      {
+       "t": "Story Bridge — State Library of Queensland (Hornibrook exhibition)",
+       "u": "https://www.slq.qld.gov.au/discover/exhibitions/hornibrook/story-bridge/story-bridge-essay-julie-hornibrook"
+      },
+      {
+       "t": "Story Bridge — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Story_Bridge"
+      },
+      {
+       "t": "Story Bridge, Brisbane River, 1940– — Engineers Australia",
+       "u": "https://portal.engineersaustralia.org.au/heritage/story-bridge-brisbane-river-1940"
+      }
+     ],
+     "link": {
+      "place": "story-bridge"
+     }
+    },
+    {
+     "id": "kangaroo-point-cliffs",
+     "title": {
+      "en": "Cliffs carved by convicts",
+      "pt": "Falésias esculpidas por presos"
+     },
+     "text": {
+      "en": "The Kangaroo Point Cliffs look natural, but much of their face is the result of quarrying that began in the 1820s, when convicts cut stone for the penal settlement’s buildings. The rock is Brisbane tuff, formed from volcanic ash more than 220 million years ago and used in many of the city’s earliest public buildings. Today the cliffs are heritage-listed and a favourite spot for climbing and abseiling.",
+      "pt": "As falésias de Kangaroo Point parecem naturais, mas boa parte da parede é resultado de uma pedreira aberta nos anos 1820, quando presos cortavam pedra para as construções da colônia penal. A rocha é o tufo de Brisbane, formado por cinzas vulcânicas há mais de 220 milhões de anos e usado em muitos dos primeiros prédios públicos da cidade. Hoje as falésias são patrimônio tombado e um ponto preferido para escalada e rapel."
+     },
+     "sources": [
+      {
+       "t": "Brisbane River Heritage Trail — Brisbane City Council",
+       "u": "https://www.brisbane.qld.gov.au/events-arts-and-culture/art-and-culture/heritage-trails/brisbane-river-heritage-trail"
+      },
+      {
+       "t": "Kangaroo Point Cliffs (QHR) — Brisbane Heritage Register",
+       "u": "https://heritage.brisbane.qld.gov.au/heritage-places/953"
+      },
+      {
+       "t": "Kangaroo Point Cliffs — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Kangaroo_Point_Cliffs"
+      }
+     ],
+     "link": {
+      "place": "kangaroo-point-cliffs"
+     }
+    },
+    {
+     "id": "lang-park-cemetery",
+     "title": {
+      "en": "The stadium on top of a cemetery",
+      "pt": "O estádio construído sobre um cemitério"
+     },
+     "text": {
+      "en": "Suncorp Stadium, Brisbane’s big rugby league and football venue, stands on the site of the old Paddington cemetery, used from 1844 until Toowong Cemetery replaced it in 1875. When the land was turned into a park in the 1910s, the remains of only 186 people were moved at families’ request; most graves were left where they were. Archaeologists excavated 394 graves when the stadium was rebuilt in the early 2000s.",
+      "pt": "O Suncorp Stadium, principal palco de rúgbi e futebol de Brisbane, fica onde era o antigo cemitério de Paddington, usado de 1844 até ser substituído pelo de Toowong, em 1875. Quando o terreno virou parque, na década de 1910, só os restos de 186 pessoas foram transferidos a pedido das famílias; a maioria dos túmulos ficou onde estava. Arqueólogos escavaram 394 sepulturas quando o estádio foi reconstruído, no início dos anos 2000."
+     },
+     "sources": [
+      {
+       "t": "Graveyard Games – Lang Park Cemetery — Queensland State Archives",
+       "u": "https://blogs.archives.qld.gov.au/2021/11/24/graveyard-games-lang-park-cemetery"
+      },
+      {
+       "t": "Paddington Cemetery — Brisbane City Council",
+       "u": "https://www.brisbane.qld.gov.au/community-and-safety/community-support/cemeteries/historic-cemeteries/paddington-cemetery"
+      }
+     ],
+     "link": {
+      "place": "suncorp-stadium"
+     }
+    },
+    {
+     "id": "toowong-cemetery",
+     "title": {
+      "en": "A 44-hectare history book",
+      "pt": "Um livro de história de 44 hectares"
+     },
+     "text": {
+      "en": "Toowong Cemetery opened officially in 1875 and is Brisbane’s largest cemetery, covering about 44 hectares of hilly ground at the foot of Mount Coot-tha. It is on the Queensland Heritage Register and is the resting place of many figures from the colony’s early days.",
+      "pt": "O cemitério de Toowong foi aberto oficialmente em 1875 e é o maior de Brisbane, com cerca de 44 hectares de terreno acidentado ao pé do Mount Coot-tha. Ele é tombado como patrimônio de Queensland e abriga os túmulos de muitas figuras dos primeiros tempos da colônia."
+     },
+     "sources": [
+      {
+       "t": "Toowong Cemetery — Brisbane City Council",
+       "u": "https://www.brisbane.qld.gov.au/community-and-safety/community-support/cemeteries/toowong-cemetery"
+      },
+      {
+       "t": "Toowong Cemetery — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Toowong_Cemetery"
+      }
+     ],
+     "link": {
+      "place": "toowong-cemetery"
+     }
+    },
+    {
+     "id": "skyneedle",
+     "title": {
+      "en": "The Expo tower that almost went to Tokyo",
+      "pt": "A torre da Expo que quase foi para Tóquio"
+     },
+     "text": {
+      "en": "The 88-metre Skyneedle was the symbol tower of World Expo 88 and was earmarked to move to Tokyo Disneyland once the fair ended. Instead a local businessman bought it and re-erected it in South Brisbane, where it still lights up the skyline. It is now a locally heritage-listed place.",
+      "pt": "A Skyneedle, de 88 metros, era a torre-símbolo da World Expo 88 e estava prometida para a Tokyo Disneyland quando a feira acabasse. Em vez disso, um empresário local a comprou e a remontou em South Brisbane, onde ela ainda ilumina o horizonte. Hoje é um bem tombado no patrimônio local."
+     },
+     "sources": [
+      {
+       "t": "When the world comes to town: Expo 88 — Queensland State Archives",
+       "u": "https://blogs.archives.qld.gov.au/2021/10/29/when-the-world-comes-to-town-expo-88/"
+      },
+      {
+       "t": "Expo 88 Skyneedle sculpture — Brisbane Heritage Register citation",
+       "u": "https://heritage.brisbane.qld.gov.au/sites/default/files/citation/expo-88-skyneedle-sculpture_1496.pdf"
+      },
+      {
+       "t": "The Skyneedle, Brisbane — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/The_Skyneedle,_Brisbane"
+      }
+     ]
+    },
+    {
+     "id": "south-bank-expo",
+     "title": {
+      "en": "South Bank is Expo 88’s leftover party",
+      "pt": "South Bank é a festa que sobrou da Expo 88"
+     },
+     "text": {
+      "en": "World Expo 88, opened by Queen Elizabeth II on 30 April 1988, drew more than 18 million visits in six months. After it closed, public lobbying stopped the riverside site from being sold to developers, and it reopened as South Bank Parklands on 20 June 1992, complete with a city-side artificial beach. The Nepalese Peace Pagoda is the last international pavilion still on site, and the Wheel of Brisbane went up for Expo’s 20th anniversary in 2008.",
+      "pt": "A World Expo 88, aberta pela rainha Elizabeth II em 30 de abril de 1988, recebeu mais de 18 milhões de visitas em seis meses. Depois do fim, a pressão popular impediu que o terreno à beira-rio fosse vendido a incorporadoras, e ele reabriu como South Bank Parklands em 20 de junho de 1992, com direito a praia artificial de frente para o centro. O Pagode da Paz do Nepal é o último pavilhão internacional que continua no local, e a roda-gigante Wheel of Brisbane foi montada nos 20 anos da Expo, em 2008."
+     },
+     "sources": [
+      {
+       "t": "When the world comes to town: Expo 88 — Queensland State Archives",
+       "u": "https://blogs.archives.qld.gov.au/2021/10/29/when-the-world-comes-to-town-expo-88/"
+      },
+      {
+       "t": "Opening of South Bank Parklands, 1992 — State Library of Queensland",
+       "u": "https://www.slq.qld.gov.au/blog/opening-south-bank-parklands-1992"
+      },
+      {
+       "t": "World Expo 88 — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/World_Expo_88"
+      },
+      {
+       "t": "Nepalese Peace Pagoda — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Nepalese_Peace_Pagoda"
+      }
+     ],
+     "link": {
+      "place": "south-bank-parklands"
+     }
+    },
+    {
+     "id": "shorncliffe-pier",
+     "title": {
+      "en": "Brisbane’s grand old seaside pier",
+      "pt": "O velho e charmoso píer de Brisbane"
+     },
+     "text": {
+      "en": "Shorncliffe Pier stretches about 350 metres into Bramble Bay, part of Moreton Bay, and is the largest timber pier in Brisbane. The original dated from the 1880s; after marine borers damaged it beyond saving it was closed in 2012, rebuilt with a heritage look and reopened in March 2016.",
+      "pt": "O píer de Shorncliffe avança cerca de 350 metros na Bramble Bay, parte da baía de Moreton, e é o maior píer de madeira de Brisbane. O original era dos anos 1880; depois que moluscos perfuradores o danificaram sem conserto, ele foi fechado em 2012, reconstruído com visual histórico e reaberto em março de 2016."
+     },
+     "sources": [
+      {
+       "t": "New Shorncliffe pier — State Library of Queensland",
+       "u": "https://www.slq.qld.gov.au/blog/new-shorncliffe-pier"
+      },
+      {
+       "t": "Shorncliffe pier — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Shorncliffe_pier"
+      },
+      {
+       "t": "Shorncliffe Pier — Brisbane Heritage Register",
+       "u": "https://heritage.brisbane.qld.gov.au/heritage-places/1437"
+      }
+     ],
+     "link": {
+      "place": "shorncliffe-pier"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nature_and_wildlife",
+   "h": {
+    "en": "Nature and wildlife",
+    "pt": "Natureza e vida selvagem"
+   },
+   "items": [
+    {
+     "id": "sand-islands",
+     "title": {
+      "en": "Two of the world’s biggest sand islands guard the bay",
+      "pt": "Duas das maiores ilhas de areia do mundo protegem a baía"
+     },
+     "text": {
+      "en": "Moreton Bay is sheltered by two giants made almost entirely of sand. North Stradbroke Island (Minjerribah) is usually ranked the second-largest sand island in the world and Moreton Island (Mulgumpin) the third, behind K’gari (Fraser Island) further north. Both are Quandamooka Country.",
+      "pt": "A baía de Moreton é protegida por dois gigantes feitos quase só de areia. North Stradbroke Island (Minjerribah) costuma ser apontada como a segunda maior ilha de areia do mundo e Moreton Island (Mulgumpin) como a terceira, atrás de K’gari (Fraser Island), mais ao norte. As duas são território do povo Quandamooka."
+     },
+     "sources": [
+      {
+       "t": "North Stradbroke Island — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/North_Stradbroke_Island"
+      },
+      {
+       "t": "Gheebulum Kunungai (Moreton Island) National Park — Queensland Parks",
+       "u": "https://parks.qld.gov.au/parks/gheebulum-kunungai-moreton-island/about"
+      },
+      {
+       "t": "North Stradbroke Island (Minjerribah) — Redland City Council",
+       "u": "https://www.redland.qld.gov.au/info/20125/our_suburbs_and_islands/205/north_stradbroke"
+      }
+     ],
+     "link": {
+      "place": "north-stradbroke-island"
+     }
+    },
+    {
+     "id": "moreton-bay-dugongs",
+     "title": {
+      "en": "Dugongs within sight of the city",
+      "pt": "Dugongos à vista da cidade"
+     },
+     "text": {
+      "en": "Moreton Bay is home to several hundred dugongs, a remarkable thing to find on the doorstep of a city of almost three million people. Queensland Parks estimates roughly 600 to 800 animals, the southernmost population on Australia’s east coast. They graze on seagrass, mostly over the bay’s eastern banks, and parts of the marine park are ‘go slow’ zones to protect them from boat strikes.",
+      "pt": "A baía de Moreton abriga várias centenas de dugongos, algo notável na porta de uma cidade de quase três milhões de habitantes. O serviço de parques de Queensland estima entre 600 e 800 animais, a população mais ao sul da costa leste da Austrália. Eles pastam ervas marinhas, sobretudo nos bancos do lado leste da baía, e partes do parque marinho são zonas de velocidade reduzida para evitar colisões com barcos."
+     },
+     "sources": [
+      {
+       "t": "Managing threatened species — Moreton Bay Marine Park, Queensland Parks",
+       "u": "https://parks.des.qld.gov.au/parks/moreton-bay/zoning/information-sheets/managing_threatened_species.html"
+      },
+      {
+       "t": "Distribution and abundance of dugongs in Moreton Bay, Queensland — CSIRO Publishing (Wildlife Research)",
+       "u": "https://www.publish.csiro.au/wr/WR98082"
+      },
+      {
+       "t": "Moreton Bay and Pumicestone Passage — Key Biodiversity Areas",
+       "u": "https://www.keybiodiversityareas.org/site/factsheet/23545"
+      }
+     ],
+     "link": {
+      "route": "wildlife"
+     }
+    },
+    {
+     "id": "migratory-shorebirds",
+     "title": {
+      "en": "Long-haul flyers on the mudflats",
+      "pt": "Viajantes de longa distância nos lamaçais"
+     },
+     "text": {
+      "en": "Each year tens of thousands of migratory shorebirds fly in from breeding grounds in the Northern Hemisphere to feed on Moreton Bay’s tidal flats through the southern summer. The bay regularly hosts more than 40,000 waders and is a Ramsar-listed wetland of international importance, also used by green, loggerhead and hawksbill turtles.",
+      "pt": "Todo ano, dezenas de milhares de aves limícolas migratórias chegam de áreas de reprodução no Hemisfério Norte para se alimentar nas planícies de maré da baía de Moreton durante o verão austral. A baía recebe regularmente mais de 40.000 dessas aves e é uma área úmida de importância internacional reconhecida pela Convenção de Ramsar, usada também por tartarugas-verdes, cabeçudas e de-pente."
+     },
+     "sources": [
+      {
+       "t": "Moreton Bay and Pumicestone Passage — Key Biodiversity Areas",
+       "u": "https://www.keybiodiversityareas.org/site/factsheet/23545"
+      },
+      {
+       "t": "Nature, culture and history — Moreton Bay Marine Park, Queensland Parks",
+       "u": "https://parks.qld.gov.au/parks/moreton-bay/about/culture"
+      },
+      {
+       "t": "Moreton Bay Ramsar Information Sheet — Australian Government",
+       "u": "https://www.agriculture.gov.au/sites/default/files/documents/41-ris.pdf"
+      }
+     ],
+     "link": {
+      "route": "wildlife"
+     }
+    },
+    {
+     "id": "bull-sharks",
+     "title": {
+      "en": "Sharks that like fresh water",
+      "pt": "Tubarões que gostam de água doce"
+     },
+     "text": {
+      "en": "Bull sharks are among the very few sharks that can live in fresh water, and the Brisbane River is one of their nurseries. Females travel upriver to give birth, and young sharks can spend several years in rivers and estuaries before heading out to sea. Researchers have tagged and studied them in the Brisbane River for decades, and are still working out how far upstream they go and how long they stay.",
+      "pt": "O tubarão-cabeça-chata (bull shark) é um dos raríssimos tubarões capazes de viver em água doce, e o rio Brisbane é um dos seus berçários. As fêmeas sobem o rio para dar à luz, e os filhotes podem passar anos em rios e estuários antes de seguir para o mar. Pesquisadores marcam e estudam esses tubarões no rio Brisbane há décadas e ainda tentam descobrir até onde eles sobem e por quanto tempo ficam."
+     },
+     "sources": [
+      {
+       "t": "Brisbane River sharks net international interest — University of Queensland",
+       "u": "https://news.uq.edu.au/2002-02-20-brisbane-river-sharks-net-international-interest"
+      },
+      {
+       "t": "South East Queensland bull shark program — University of the Sunshine Coast",
+       "u": "https://www.unisc.edu.au/about/structure/schools/school-of-science-technology-and-engineering/south-east-queensland-bull-shark-program"
+      },
+      {
+       "t": "Brisbane River — Important Shark and Ray Areas factsheet",
+       "u": "https://sharkrayareas.org/wp-content/uploads/isra-factsheets/8Australia-Southeast-Indian-Ocean/Brisbane-River-8Australia-Southeast-Indian-Ocean.pdf"
+      }
+     ],
+     "link": {
+      "route": "wildlife"
+     }
+    },
+    {
+     "id": "redlands-koalas",
+     "title": {
+      "en": "Koalas still live in the suburbs",
+      "pt": "Coalas ainda vivem nos subúrbios"
+     },
+     "text": {
+      "en": "Wild koalas still live among the suburbs of the Redlands Coast, which Redland City Council describes as one of the most significant urban koala populations in Australia. Times are tough for them, though: a Queensland Government study found koala densities on the ‘Koala Coast’ — mainland Redlands plus parts of Logan and Brisbane — fell by about 80% between 1996 and 2014, with habitat loss, traffic, dogs and disease among the main threats.",
+      "pt": "Coalas selvagens ainda vivem entre as casas do litoral de Redlands, que a prefeitura local descreve como uma das populações urbanas de coalas mais importantes da Austrália. Mas a vida deles anda difícil: um estudo do governo de Queensland concluiu que a densidade de coalas na chamada Koala Coast — o continente de Redlands e partes de Logan e Brisbane — caiu cerca de 80% entre 1996 e 2014, com perda de habitat, trânsito, cães e doenças entre as principais ameaças."
+     },
+     "sources": [
+      {
+       "t": "Koala — Redland City Council",
+       "u": "https://www.redland.qld.gov.au/koala"
+      },
+      {
+       "t": "South East Queensland Koala Population Modelling Study — Queensland Government",
+       "u": "https://cabinet.qld.gov.au/documents/2016/Apr/Koala/Attachments/Study.PDF"
+      },
+      {
+       "t": "Threats to koalas — Redland City Council",
+       "u": "https://redland.qld.gov.au/info/20301/koala_conservation/1042/threats_to_koalas"
+      }
+     ],
+     "link": {
+      "route": "wildlife"
+     }
+    },
+    {
+     "id": "flying-foxes",
+     "title": {
+      "en": "The night-shift gardeners",
+      "pt": "Os jardineiros do turno da noite"
+     },
+     "text": {
+      "en": "Brisbane’s flying-foxes are big fruit bats that roost by day in noisy camps and feed at night. Three species live in the region — black, grey-headed and little red — and they are vital long-distance pollinators of eucalypts and other native trees. All are protected under Queensland law, and the grey-headed flying-fox is nationally listed as vulnerable.",
+      "pt": "As raposas-voadoras de Brisbane são grandes morcegos frugívoros que passam o dia em colônias barulhentas e se alimentam à noite. Três espécies vivem na região — a preta, a de cabeça cinza e a pequena vermelha — e elas são polinizadoras essenciais, de longa distância, de eucaliptos e outras árvores nativas. Todas são protegidas pela lei de Queensland, e a de cabeça cinza é listada nacionalmente como vulnerável."
+     },
+     "sources": [
+      {
+       "t": "Flying foxes — City of Moreton Bay",
+       "u": "https://www.moretonbay.qld.gov.au/Services/Environment/Local-Wildlife/Flying-Foxes"
+      },
+      {
+       "t": "Statement of management intent: flying-foxes in Brisbane — Brisbane City Council",
+       "u": "https://brisbane.qld.gov.au/content/dam/brisbanecitycouncil/corpwebsite/environment-and-water/documents/statement-management-intent-flying-fox-brisbane.pdf.coredownload.pdf"
+      }
+     ],
+     "link": {
+      "route": "wildlife"
+     }
+    },
+    {
+     "id": "brush-turkeys",
+     "title": {
+      "en": "The backyard bird who builds his own incubator",
+      "pt": "A ave de quintal que constrói a própria chocadeira"
+     },
+     "text": {
+      "en": "The Australian brush-turkey is a familiar sight in Brisbane gardens, and from late winter into early summer the male gets busy raking leaves and soil into a mound up to about 4 m across and 1 m high. The rotting compost keeps the eggs warm; he tests the temperature with heat-sensitive spots in his bill and adds or removes material to hold it around 33°C. The chicks dig themselves out and are independent from day one. Both birds and mounds are protected.",
+      "pt": "O peru-do-mato australiano (brush-turkey) é figura conhecida nos quintais de Brisbane, e do fim do inverno ao início do verão o macho trabalha sem parar, juntando folhas e terra num monte de até uns 4 m de largura e 1 m de altura. O composto em decomposição aquece os ovos; ele mede a temperatura com sensores de calor no bico e tira ou põe material para mantê-la perto de 33 °C. Os filhotes cavam para sair e já nascem independentes. As aves e os montes são protegidos por lei."
+     },
+     "sources": [
+      {
+       "t": "Brush turkeys — Queensland Government",
+       "u": "https://qld.gov.au/environment/plants-animals/animals/living-with/brush-turkeys"
+      },
+      {
+       "t": "Australian brushturkey — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Australian_brushturkey"
+      },
+      {
+       "t": "Brush turkey — Brisbane City Council",
+       "u": "https://brisbane.qld.gov.au/environment-waste/natural-environment/protecting-wildlife-brisbane/living-wildlife/brush-turkey"
+      }
+     ],
+     "link": {
+      "route": "wildlife"
+     }
+    },
+    {
+     "id": "bin-chickens",
+     "title": {
+      "en": "Bin chickens are seasoned travellers",
+      "pt": "Os ‘frangos de lixeira’ são viajantes experientes"
+     },
+     "text": {
+      "en": "The Australian white ibis — fondly or not so fondly called the ‘bin chicken’ — moved into coastal cities in large numbers from the late 1970s, as drought and degraded inland wetlands pushed the birds east. They are a protected native species. A tracking study in the Moreton Bay region tagged 169 ibis and later spotted them as far afield as Mackay and Byron Bay, so many local birds are long-distance commuters.",
+      "pt": "O íbis-branco-australiano — chamado, com ou sem carinho, de ‘bin chicken’ (algo como ‘frango de lixeira’) — passou a ocupar em grande número as cidades do litoral a partir do fim dos anos 1970, quando secas e a degradação das áreas úmidas do interior empurraram as aves para o leste. É uma espécie nativa protegida. Um estudo de rastreamento na região de Moreton Bay marcou 169 íbis e depois os avistou até em Mackay e Byron Bay: muitos são viajantes de longa distância."
+     },
+     "sources": [
+      {
+       "t": "Study reveals wild places Moreton Bay ibises have ‘bin chicken out’ — City of Moreton Bay",
+       "u": "https://www.moretonbay.qld.gov.au/News/Media/Study-reveals-wild-places-Moreton-Bay-ibises-have-%E2%80%98bin-chicken-out%E2%80%99"
+      },
+      {
+       "t": "Ibis tracking finds Moreton Bay birds are spreading their wings far and wide — Inside Local Government",
+       "u": "https://insidelocalgovernment.com.au/ibis-tracking-finds-moreton-bay-birds-are-spreading-their-wings-far-and-wide/"
+      },
+      {
+       "t": "Australian white ibis — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Australian_white_ibis"
+      },
+      {
+       "t": "How the urban bird gets the worm — Australian Museum",
+       "u": "https://australian.museum/learn/news/blog/how-the-urban-bird-gets-the-worm/"
+      }
+     ],
+     "link": {
+      "route": "wildlife"
+     }
+    }
+   ]
+  },
+  {
+   "id": "weather_and_river",
+   "h": {
+    "en": "Weather and the river",
+    "pt": "Clima e o rio"
+   },
+   "items": [
+    {
+     "id": "flood-history",
+     "title": {
+      "en": "The river has flooded big, and more than once",
+      "pt": "O rio já transbordou feio, e mais de uma vez"
+     },
+     "text": {
+      "en": "The Brisbane River’s highest recorded floods came in the 1800s: about 8.4 m at the city gauge in 1841 and 8.35 m in February 1893. The biggest of the 20th century, in January 1974, peaked at 5.45 m, followed by 4.46 m in January 2011 and 3.85 m in February 2022. A lower river peak doesn’t always mean less damage: in 2022, creeks and flash flooding caused much of the harm.",
+      "pt": "As maiores cheias registradas do rio Brisbane aconteceram no século 19: cerca de 8,4 m na régua do centro em 1841 e 8,35 m em fevereiro de 1893. A maior do século 20, em janeiro de 1974, chegou a 5,45 m, seguida por 4,46 m em janeiro de 2011 e 3,85 m em fevereiro de 2022. Pico menor no rio nem sempre significa menos estrago: em 2022, córregos e enxurradas repentinas causaram boa parte dos danos."
+     },
+     "sources": [
+      {
+       "t": "Flood warning system for the lower Brisbane River — Bureau of Meteorology",
+       "u": "https://www.bom.gov.au/qld/flood/brochures/brisbane_lower/brisbane_lower.shtml"
+      },
+      {
+       "t": "Why was Brisbane’s 2022 flood different? — Griffith University",
+       "u": "https://news.griffith.edu.au/2023/05/23/why-was-brisbanes-2022-flood-different"
+      },
+      {
+       "t": "Overview of Brisbane River floods — State Library of Queensland",
+       "u": "https://www.slq.qld.gov.au/blog/overview-brisbane-river-floods"
+      }
+     ],
+     "link": {
+      "route": "climate"
+     }
+    },
+    {
+     "id": "wivenhoe-dam",
+     "title": {
+      "en": "A dam with two jobs",
+      "pt": "Uma barragem com dois empregos"
+     },
+     "text": {
+      "en": "After the 1974 flood, Queensland built Wivenhoe Dam about 80 km upstream of Brisbane, completed in 1984. It stores around half of South East Queensland’s drinking water and has a separate flood compartment that can hold back close to two million megalitres more during big rains.",
+      "pt": "Depois da enchente de 1974, Queensland construiu a barragem de Wivenhoe, uns 80 km rio acima de Brisbane, concluída em 1984. Ela guarda cerca de metade da água potável do sudeste de Queensland e tem um compartimento separado para cheias, capaz de segurar quase dois milhões de megalitros a mais nas grandes chuvas."
+     },
+     "sources": [
+      {
+       "t": "40 years of Wivenhoe Dam: a milestone in Queensland’s water history — Seqwater",
+       "u": "https://www.seqwater.com.au/news/40-years-wivenhoe-dam-milestone-queenslands-water-history"
+      },
+      {
+       "t": "Brisbane floods: did the dams work? — Australian Geographic",
+       "u": "https://www.australiangeographic.com.au/?p=56826"
+      },
+      {
+       "t": "Wivenhoe Dam — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Wivenhoe_Dam"
+      }
+     ],
+     "link": {
+      "place": "lake-wivenhoe"
+     }
+    },
+    {
+     "id": "heatwave-1940",
+     "title": {
+      "en": "Brisbane’s hottest day was Australia Day 1940",
+      "pt": "O dia mais quente de Brisbane foi o Australia Day de 1940"
+     },
+     "text": {
+      "en": "Brisbane’s official record high is 43.2°C, set on 26 January 1940 — Australia Day — at the end of a nine-day heatwave. On that day 43 people collapsed in the heat in Brisbane, and demand for ice, soft drinks and beer roughly doubled.",
+      "pt": "A temperatura máxima oficial de Brisbane é de 43,2 °C, registrada em 26 de janeiro de 1940 — o Australia Day, feriado nacional — no fim de uma onda de calor de nove dias. Naquele dia, 43 pessoas desmaiaram de calor em Brisbane, e o consumo de gelo, refrigerante e cerveja praticamente dobrou."
+     },
+     "sources": [
+      {
+       "t": "Summer when it sizzles: the 1940 Queensland heatwave — State Library of Queensland",
+       "u": "https://www.slq.qld.gov.au/blog/summer-when-it-sizzles-1940-queensland-heatwave"
+      },
+      {
+       "t": "Climate of Brisbane — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Climate_of_Brisbane"
+      }
+     ],
+     "link": {
+      "route": "climate"
+     }
+    },
+    {
+     "id": "riverwalk-rebuilt",
+     "title": {
+      "en": "The walkway that floated away",
+      "pt": "A passarela que saiu boiando"
+     },
+     "text": {
+      "en": "The original floating Riverwalk between New Farm and the CBD broke loose in the January 2011 flood and was swept downstream. Its replacement, finished in September 2014, is an 870-metre fixed walkway anchored by 37 concrete piles and designed to withstand a one-in-2,000-year flood.",
+      "pt": "A antiga passarela flutuante Riverwalk, entre New Farm e o centro, se soltou na enchente de janeiro de 2011 e foi levada rio abaixo. A substituta, concluída em setembro de 2014, é uma passarela fixa de 870 metros, presa por 37 estacas de concreto e projetada para aguentar uma cheia que só acontece uma vez a cada 2.000 anos."
+     },
+     "sources": [
+      {
+       "t": "Brisbane ferry terminals and Riverwalk rebuilt — Queensland Reconstruction Authority",
+       "u": "https://www.qra.qld.gov.au/key-projects/brisbane-ferry-terminals-and-riverwalk"
+      },
+      {
+       "t": "The Brisbane Riverwalk — Tourism and Events Queensland",
+       "u": "https://www.queensland.com/au/en/things-to-do/attractions/p-5b8726e16604ff1949e73bfb-the-brisbane-riverwalk"
+      }
+     ],
+     "link": {
+      "place": "new-farm-riverwalk"
+     }
+    },
+    {
+     "id": "target-140",
+     "title": {
+      "en": "When Brisbane cut its water use by more than half",
+      "pt": "Quando Brisbane cortou o consumo de água pela metade"
+     },
+     "text": {
+      "en": "During the Millennium Drought, the worst the region had seen in a century, South East Queensland residents were asked to stay under 140 litres of water per person per day — the ‘Target 140’ campaign. They did better than that: from about 300 litres a day before the drought, average use fell to as low as 120 litres, and in one week of 2008 hit a record low of 112. The scare also led to a desalination plant on the Gold Coast.",
+      "pt": "Na chamada Seca do Milênio, a pior da região em cem anos, os moradores do sudeste de Queensland foram convidados a gastar no máximo 140 litros de água por pessoa por dia — a campanha Target 140. Fizeram melhor: de cerca de 300 litros diários antes da seca, o consumo médio caiu para até 120 litros, e numa semana de 2008 bateu o recorde de 112. O susto também levou à construção de uma usina de dessalinização na Gold Coast."
+     },
+     "sources": [
+      {
+       "t": "Lessons from the Millennium Drought — Seqwater",
+       "u": "https://www.seqwater.com.au/news/lessons-millennium-drought"
+      },
+      {
+       "t": "Target 140 media statement, 16 July 2008 — Queensland Government",
+       "u": "https://statements.qld.gov.au/statements/52724"
+      }
+     ]
+    },
+    {
+     "id": "citycats",
+     "title": {
+      "en": "Commuting by catamaran",
+      "pt": "Indo ao trabalho de catamarã"
+     },
+     "text": {
+      "en": "Since November 1996, the CityCat — a fast, low-wash catamaran ferry — has been part of everyday public transport on the Brisbane River. The service started with a handful of boats and the fleet has grown many times over since, making a river commute one of the city’s small daily pleasures.",
+      "pt": "Desde novembro de 1996, o CityCat — uma balsa catamarã rápida e que faz pouca marola — faz parte do transporte público do dia a dia no rio Brisbane. O serviço começou com poucos barcos e a frota cresceu muitas vezes desde então, transformando a ida ao trabalho pelo rio num dos pequenos prazeres da cidade."
+     },
+     "sources": [
+      {
+       "t": "Brisbane River ferries — State Library of Queensland",
+       "u": "https://www.slq.qld.gov.au/blog/brisbane-river-ferries"
+      },
+      {
+       "t": "RiverCity Ferries — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/RiverCity_Ferries"
+      },
+      {
+       "t": "CityCat and ferry services — Brisbane City Council",
+       "u": "https://www.brisbane.qld.gov.au/traffic-transport/public-transport/citycat-ferry-services"
+      }
+     ],
+     "link": {
+      "route": "transport"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sport_and_culture",
+   "h": {
+    "en": "Sport and culture",
+    "pt": "Esporte e cultura"
+   },
+   "items": [
+    {
+     "id": "state-of-origin-1980",
+     "title": {
+      "en": "State of Origin was born at Lang Park",
+      "pt": "O State of Origin nasceu em Lang Park"
+     },
+     "text": {
+      "en": "The first State of Origin rugby league match was played at Lang Park in Brisbane on 8 July 1980, in front of 33,210 fans. Queensland beat New South Wales 20–10 in what was then an experimental game in which players lined up for the state where they began their careers. The concept became one of Australia’s biggest annual sporting events.",
+      "pt": "A primeira partida de rúgbi league do State of Origin foi disputada em Lang Park, Brisbane, em 8 de julho de 1980, diante de 33.210 torcedores. Queensland venceu New South Wales por 20 a 10 num jogo então experimental, em que os atletas defendiam o estado onde tinham começado a carreira. O formato virou um dos maiores eventos esportivos anuais da Austrália."
+     },
+     "sources": [
+      {
+       "t": "1980 State of Origin game — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/1980_State_of_Origin_game"
+      },
+      {
+       "t": "First State of Origin, 1980 — National Film and Sound Archive",
+       "u": "https://www.nfsa.gov.au/collection/curated/first-state-origin-1980"
+      },
+      {
+       "t": "July 8, 1980: the night Artie’s Maroons changed footy forever — Queensland Rugby League",
+       "u": "https://www.qrl.com.au/news/2022/07/08/july-8-1980-the-night-arties-maroons-changed-footy-forever"
+      }
+     ],
+     "link": {
+      "place": "suncorp-stadium"
+     }
+    },
+    {
+     "id": "lions-merger",
+     "title": {
+      "en": "The Lions were born from a merger",
+      "pt": "O Brisbane Lions nasceu de uma fusão"
+     },
+     "text": {
+      "en": "The Brisbane Lions were created in 1996 by merging the Brisbane Bears with Fitzroy, a Melbourne club founded in 1883 — the first union of two clubs in VFL/AFL history. The new club wasted little time, winning three premierships in a row in 2001, 2002 and 2003.",
+      "pt": "O Brisbane Lions foi criado em 1996 pela fusão do Brisbane Bears com o Fitzroy, clube de Melbourne fundado em 1883 — a primeira fusão de dois clubes na história da VFL/AFL, a liga de futebol australiano. O novo time não perdeu tempo e foi campeão três vezes seguidas, em 2001, 2002 e 2003."
+     },
+     "sources": [
+      {
+       "t": "The Brisbane Lions: an overview — AFL",
+       "u": "https://www.afl.com.au/news/118403/the-brisbane-lions-an-overview"
+      },
+      {
+       "t": "Brisbane Lions — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Brisbane_Lions"
+      }
+     ]
+    },
+    {
+     "id": "gabba-bradman",
+     "title": {
+      "en": "Bradman’s fastest duck",
+      "pt": "O ‘pato’ mais rápido de Bradman"
+     },
+     "text": {
+      "en": "Cricket has been played at the Gabba since 1896, and the ground hosted its first Test, against South Africa, in late 1931. A few weeks earlier, on 6 November 1931, Aboriginal fast bowler Eddie Gilbert, playing for Queensland, dismissed the great Don Bradman there for a duck. Bradman later said those few deliveries were the fastest he ever faced.",
+      "pt": "Joga-se críquete no Gabba desde 1896, e o estádio recebeu seu primeiro Test (partida internacional), contra a África do Sul, no fim de 1931. Poucas semanas antes, em 6 de novembro de 1931, o arremessador aborígene Eddie Gilbert, jogando por Queensland, eliminou ali o lendário Don Bradman sem que ele marcasse nenhuma corrida — o famoso ‘duck’. Bradman diria depois que aquelas poucas bolas foram as mais rápidas que enfrentou na carreira."
+     },
+     "sources": [
+      {
+       "t": "The Gabba — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/The_Gabba"
+      },
+      {
+       "t": "Woolloongabba — Queensland Places",
+       "u": "https://queenslandplaces.com.au/node/914"
+      },
+      {
+       "t": "Eddie Gilbert (cricketer) — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Eddie_Gilbert_(cricketer)"
+      },
+      {
+       "t": "Indigenous quick puts Don on his backside — cricket.com.au",
+       "u": "https://www.cricket.com.au/news/3240234"
+      }
+     ],
+     "link": {
+      "place": "the-gabba"
+     }
+    },
+    {
+     "id": "saints-stranded",
+     "title": {
+      "en": "A Brisbane band beat the Sex Pistols to vinyl",
+      "pt": "Uma banda de Brisbane gravou antes dos Sex Pistols"
+     },
+     "text": {
+      "en": "In September 1976 the Brisbane band The Saints released their single (I’m) Stranded on their own label, in a pressing of just 500 copies — months before the Sex Pistols or The Clash had a record out. With police shutting down their gigs, they had turned their Petrie Terrace share house into a venue. The single is widely regarded as the first punk record released outside the United States.",
+      "pt": "Em setembro de 1976, a banda de Brisbane The Saints lançou o single (I’m) Stranded pelo próprio selo, numa tiragem de apenas 500 cópias — meses antes de os Sex Pistols ou o The Clash terem disco na praça. Com a polícia acabando com os shows, eles transformaram a casa que dividiam em Petrie Terrace numa casa de shows. O single é amplamente considerado o primeiro disco punk lançado fora dos Estados Unidos."
+     },
+     "sources": [
+      {
+       "t": "(I’m) Stranded / No Time, The Saints 1976: treasure of the John Oxley Library — State Library of Queensland",
+       "u": "https://www.slq.qld.gov.au/blog/im-stranded-no-time-saints-1976-treasure-collection-john-oxley-library"
+      },
+      {
+       "t": "(I’m) Stranded (song) — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/(I%27m)_Stranded_(song)"
+      }
+     ]
+    },
+    {
+     "id": "go-between-bridge",
+     "title": {
+      "en": "A bridge named after an indie band",
+      "pt": "Uma ponte com nome de banda indie"
+     },
+     "text": {
+      "en": "In 2009 Brisbane City Council let the public vote on a name for its new river crossing, and the winner honoured The Go-Betweens, the much-loved indie band formed in Brisbane by Robert Forster and Grant McLennan. The Go Between Bridge opened to traffic on 5 July 2010, after a concert to celebrate.",
+      "pt": "Em 2009, a prefeitura de Brisbane abriu uma votação popular para batizar a nova travessia do rio, e o nome vencedor homenageou The Go-Betweens, a querida banda indie criada em Brisbane por Robert Forster e Grant McLennan. A Go Between Bridge foi aberta ao trânsito em 5 de julho de 2010, depois de um show de comemoração."
+     },
+     "sources": [
+      {
+       "t": "Go Between Bridge — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Go_Between_Bridge"
+      },
+      {
+       "t": "Rockers old and new open Go Between Bridge — ABC News",
+       "u": "https://www.abc.net.au/news/2010-06-25/rockers-old-and-new-open-go-between-bridge/882352"
+      },
+      {
+       "t": "First cars cross Brisbane’s new Go Between bridge — ABC News",
+       "u": "https://www.abc.net.au/news/2010-07-05/first-cars-cross-brisbanes-new-go-between-bridge/892132"
+      }
+     ],
+     "link": {
+      "place": "go-between-bridge"
+     }
+    },
+    {
+     "id": "bee-gees-redcliffe",
+     "title": {
+      "en": "The Bee Gees grew up by the bay",
+      "pt": "Os Bee Gees cresceram à beira da baía"
+     },
+     "text": {
+      "en": "The Gibb brothers — Barry, Robin and Maurice — arrived in Redcliffe with their family in 1958 and grew up there. Their first public performances were at the Redcliffe Speedway, singing from the back of a truck between races. Today Bee Gees Way, a laneway on the Redcliffe foreshore opened in 2013, celebrates them with statues, photos and music.",
+      "pt": "Os irmãos Gibb — Barry, Robin e Maurice — chegaram a Redcliffe com a família em 1958 e cresceram por lá. As primeiras apresentações públicas foram no Redcliffe Speedway, cantando na carroceria de um caminhão nos intervalos das corridas. Hoje a Bee Gees Way, uma viela na orla de Redcliffe inaugurada em 2013, homenageia o trio com estátuas, fotos e música."
+     },
+     "sources": [
+      {
+       "t": "Bee Gees Way — City of Moreton Bay",
+       "u": "https://www.moretonbay.qld.gov.au/Services/Arts-Culture-Heritage/Creative-Festivals-And-Experiences/Bee-Gees-Way"
+      },
+      {
+       "t": "Redcliffe, Queensland — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Redcliffe,_Queensland"
+      },
+      {
+       "t": "Bee Gees Way — Monument Australia",
+       "u": "https://monumentaustralia.org.au/themes/people/arts/display/99418-the-bee-gees"
+      }
+     ]
+    },
+    {
+     "id": "bluey-brisbane",
+     "title": {
+      "en": "Bluey is a Brisbane kid",
+      "pt": "A Bluey é de Brisbane"
+     },
+     "text": {
+      "en": "Bluey, the cartoon about a Blue Heeler puppy and her family, is made in Brisbane by Ludo Studio and set in a lightly fictionalised version of the city. Real places such as South Bank and New Farm Park turn up in episodes, and the family’s Queenslander-style house is widely thought to be inspired by inner-west suburbs such as Paddington. The show has become a global hit.",
+      "pt": "Bluey, o desenho sobre uma cachorrinha da raça Blue Heeler e sua família, é produzido em Brisbane pelo Ludo Studio e se passa numa versão levemente ficcional da cidade. Lugares reais como South Bank e New Farm Park aparecem nos episódios, e a casa da família, no estilo Queenslander, provavelmente se inspira em bairros como Paddington. O desenho virou sucesso mundial."
+     },
+     "sources": [
+      {
+       "t": "Bluey (2018 TV series) — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Bluey_(2018_TV_series)"
+      },
+      {
+       "t": "Your eyes aren’t playing tricks: the Bluey house is really for sale — Domain",
+       "u": "https://www.domain.com.au/news/your-eyes-arent-playing-tricks-the-bluey-house-from-the-hit-aussie-cartoon-is-really-for-sale/"
+      },
+      {
+       "t": "How to explore Bluey’s hometown of Brisbane and beyond — Tourism and Events Queensland",
+       "u": "https://queensland.com/nz/en/blueys-world/bluey-brisbane-locations-itinerary"
+      }
+     ]
+    },
+    {
+     "id": "olympics-2032",
+     "title": {
+      "en": "Brisbane 2032: the Games without a rival",
+      "pt": "Brisbane 2032: os Jogos sem adversário"
+     },
+     "text": {
+      "en": "Brisbane will host the 2032 Olympic and Paralympic Games, awarded by the IOC on 21 July 2021 in Tokyo by 72 votes to 5. It was the first host picked under the IOC’s new ‘targeted dialogue’ process, with no rival bid, and makes Brisbane the third Australian city to host the Summer Games, after Melbourne in 1956 and Sydney in 2000.",
+      "pt": "Brisbane vai sediar os Jogos Olímpicos e Paralímpicos de 2032, escolhida pelo COI em 21 de julho de 2021, em Tóquio, por 72 votos a 5. Foi a primeira sede definida pelo novo processo de ‘diálogo direcionado’ do COI, sem candidatura rival, e Brisbane será a terceira cidade australiana a receber os Jogos de Verão, depois de Melbourne em 1956 e Sydney em 2000."
+     },
+     "sources": [
+      {
+       "t": "Brisbane picked to host 2032 Olympics without a rival bid — PBS NewsHour",
+       "u": "https://www.pbs.org/newshour/world/brisbane-picked-to-host-2032-olympics-without-a-rival-bid"
+      },
+      {
+       "t": "IOC elects Brisbane 2032 as Olympic and Paralympic host — International Olympic Committee",
+       "u": "https://olympics.com/ioc/news/ioc-elects-brisbane-2032-as-olympic-and-paralympic-host"
+      }
+     ],
+     "link": {
+      "route": "events"
+     }
+    },
+    {
+     "id": "xxxx-four-x",
+     "title": {
+      "en": "Why XXXX has four Xs",
+      "pt": "Por que a XXXX tem quatro X"
+     },
+     "text": {
+      "en": "Brisbane’s XXXX beer is brewed at the Castlemaine Perkins brewery in Milton, which opened in 1878 on the site of an old rum distillery. The Xs come from an old brewing custom in which X marks signalled a beer’s strength or quality; the brewery says a fourth X was earned in 1893, although the XXXX brand itself came into use later.",
+      "pt": "A cerveja XXXX, de Brisbane, é produzida na cervejaria Castlemaine Perkins, em Milton, aberta em 1878 no lugar de uma antiga destilaria de rum. Os X vêm de um velho costume cervejeiro em que as marcas indicavam a força ou a qualidade da bebida; a cervejaria diz que o quarto X foi conquistado em 1893, embora a marca XXXX só tenha passado a ser usada depois."
+     },
+     "sources": [
+      {
+       "t": "Beer in Queensland: tastes of history – XXXX and Castlemaine Perkins brewery — State Library of Queensland",
+       "u": "https://www.slq.qld.gov.au/blog/beer-queensland-tastes-history-xxxx-and-castlemaine-perkins-brewery"
+      },
+      {
+       "t": "Our story — XXXX",
+       "u": "https://www.xxxx.com.au/our-story/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "everyday_life",
+   "h": {
+    "en": "Everyday life and quirks",
+    "pt": "Dia a dia e curiosidades"
+   },
+   "items": [
+    {
+     "id": "no-daylight-saving",
+     "title": {
+      "en": "No daylight saving, thanks",
+      "pt": "Horário de verão? Não, obrigado"
+     },
+     "text": {
+      "en": "Queensland doesn’t use daylight saving, so in summer Brisbane runs an hour behind Sydney and Melbourne. The state trialled it for three summers from 1989 and then held a referendum in February 1992, where 54.5% voted no. Support was actually strongest in the south-east around Brisbane; the ‘no’ vote came mainly from the north and west.",
+      "pt": "Queensland não adota horário de verão, então no verão Brisbane fica uma hora atrás de Sydney e Melbourne. O estado testou a mudança por três verões a partir de 1989 e depois fez um plebiscito em fevereiro de 1992, em que 54,5% votaram não. O apoio era maior justamente no sudeste, em volta de Brisbane; o ‘não’ veio sobretudo do norte e do oeste."
+     },
+     "sources": [
+      {
+       "t": "1992 Queensland daylight saving referendum — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/1992_Queensland_daylight_saving_referendum"
+      },
+      {
+       "t": "Declared district results, Referendum 1992 — Electoral Commission of Queensland",
+       "u": "https://www.ecq.qld.gov.au/__data/assets/pdf_file/0019/2674/Declared-District-Results_Referendum_1992_Summary.pdf"
+      }
+     ]
+    },
+    {
+     "id": "port-bag",
+     "title": {
+      "en": "In Queensland, a bag is a ‘port’",
+      "pt": "Em Queensland, mochila é ‘port’"
+     },
+     "text": {
+      "en": "Tell a Queensland kid to grab their school port and they’ll pick up a school bag. ‘Port’ is short for portmanteau, an old word for a travelling bag, and it survives in Queensland and parts of regional New South Wales — while elsewhere people may think you’re talking about the fortified wine.",
+      "pt": "Peça a uma criança de Queensland para pegar o ‘school port’ e ela vai buscar a mochila da escola. ‘Port’ é a abreviação de portmanteau, palavra antiga para mala de viagem, e sobrevive em Queensland e em partes do interior de New South Wales — no resto do país, há quem pense que você está falando do vinho do Porto."
+     },
+     "sources": [
+      {
+       "t": "Cossies or togs? A guide to how Australian slang words differ across the states — Traveller",
+       "u": "https://www.traveller.com.au/cossies-or-togs-a-guide-to-how-australian-slang-words-differ-across-the-states-h1bffg"
+      },
+      {
+       "t": "Preserve your dialect: tell us about the unusual Australian words you use — The Guardian (via PressReader)",
+       "u": "https://www.pressreader.com/australia/the-guardian-australia/20171130/281848643921109"
+      },
+      {
+       "t": "port — Green’s Dictionary of Slang",
+       "u": "https://greensdictofslang.com/entry/w5pnlaq"
+      }
+     ]
+    },
+    {
+     "id": "jacaranda-exams",
+     "title": {
+      "en": "Purple trees, exam nerves",
+      "pt": "Árvores roxas, nervos à flor da pele"
+     },
+     "text": {
+      "en": "Jacarandas, native to South America, turn Brisbane purple every spring, and the University of Queensland’s St Lucia campus is famous for them: its gardener Ernest Bick planted more than 130 from 1940. Students have long warned each other that if you haven’t started studying when the jacarandas bloom, you’ll fail your exams. It’s campus folklore rather than science, though the October flowering used to land about a month before end-of-year exams.",
+      "pt": "O jacarandá-mimoso, nativo da América do Sul, deixa Brisbane roxa toda primavera, e o campus de St Lucia da University of Queensland é famoso por eles: o jardineiro Ernest Bick plantou mais de 130 a partir de 1940. Os estudantes repetem há gerações que, se você não começou a estudar quando os jacarandás florescem, vai ser reprovado. É folclore de campus, não ciência, mas a florada de outubro costumava chegar cerca de um mês antes das provas de fim de ano."
+     },
+     "sources": [
+      {
+       "t": "UQ’s purple heart: the man who planted 130 jacarandas at UQ — University of Queensland (Contact magazine)",
+       "u": "https://stories.uq.edu.au/contact-magazine/2023/ernest-walter-bick-the-man-who-planted-130-jacarandas-at-uq/index.html"
+      },
+      {
+       "t": "Sandstone traditions and Nobel minds: the UQ story — University of Queensland",
+       "u": "https://study.uq.edu.au/stories/sandstone-traditions-nobel-minds-uq-story"
+      }
+     ]
+    },
+    {
+     "id": "population-growth",
+     "title": {
+      "en": "A city that keeps growing — Ripley fastest of all",
+      "pt": "Uma cidade que não para de crescer — e Ripley lidera"
+     },
+     "text": {
+      "en": "Greater Brisbane had about 2.83 million people in mid-2025 after adding roughly 58,000 residents in a single year, a growth rate of 2.1%, second only to Perth among Australia’s capitals. The fastest-growing area was Ripley, a new suburb in Ipswich, which grew by about 15% (3,100 people) in that year alone.",
+      "pt": "A Grande Brisbane tinha cerca de 2,83 milhões de habitantes em meados de 2025, depois de ganhar uns 58.000 moradores em um único ano — crescimento de 2,1%, atrás apenas de Perth entre as capitais australianas. A área que mais cresceu foi Ripley, um bairro novo em Ipswich, que aumentou cerca de 15% (3.100 pessoas) só naquele ano."
+     },
+     "sources": [
+      {
+       "t": "Regional population, 2024–25 — Australian Bureau of Statistics",
+       "u": "https://www.abs.gov.au/statistics/people/population/regional-population/latest-release"
+      },
+      {
+       "t": "Regional Population, 2024–25 — Centre for Population (Australian Government)",
+       "u": "https://population.gov.au/data-and-forecasts/key-data-releases/regional-population-2024-25"
+      }
+     ],
+     "link": {
+      "route": "geography"
+     }
+    },
+    {
+     "id": "queenslander-houses",
+     "title": {
+      "en": "Houses on stilts, for good reasons",
+      "pt": "Casas sobre palafitas, com bons motivos"
+     },
+     "text": {
+      "en": "The classic Queenslander is a timber house with a tin roof and deep verandahs, raised on stumps. Lifting it off the ground lets breezes cool the house from below, keeps termites away from the timber, copes with sloping blocks and lets floodwater pass underneath. Brisbane City Council protects many houses built before 1947 for their traditional character, which is why whole streets of them survive in older suburbs.",
+      "pt": "O clássico Queenslander é uma casa de madeira com telhado de zinco e varandas largas, erguida sobre estacas. Tirá-la do chão deixa a brisa refrescar a casa por baixo, afasta os cupins da madeira, facilita construir em terreno inclinado e deixa a água das cheias passar por baixo. A prefeitura de Brisbane protege muitas casas construídas antes de 1947 pelo seu caráter tradicional, e por isso ruas inteiras delas sobrevivem nos bairros mais antigos."
+     },
+     "sources": [
+      {
+       "t": "Sublime design: the Queenslander — The Conversation",
+       "u": "https://theconversation.com/sublime-design-the-queenslander-27225"
+      },
+      {
+       "t": "Queenslander (architecture) — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Queenslander_(architecture)"
+      },
+      {
+       "t": "Heritage and character buildings — Brisbane City Council",
+       "u": "https://www.brisbane.qld.gov.au/planning-and-building/planning-guidelines-and-tools/brisbane-city-plan-2014/fact-sheets/heritage-and-character-buildings"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "checked": "2026-12-04"
+}

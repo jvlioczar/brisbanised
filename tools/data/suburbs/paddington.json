@@ -1,0 +1,53 @@
+{
+ "slug": "paddington",
+ "name": "Paddington",
+ "checked": "2026-11-30",
+ "intro": {
+  "en": "Paddington is a hilly inner-west suburb of steep streets, workers' cottages and Queenslanders. Its two main roads, Given Terrace and Latrobe Terrace, follow the high ground, and along them shops, cafés, galleries and antique dealers have moved into old shopfronts and the fronts of houses.\n\nLarge semi-rural lots were first sold in 1859, creating gentlemen's estates such as Fernberg, built in 1865 and bought by the state in 1910 as the residence of Queensland's governors. By the 1890s the best-placed high sites held the grander homes, while the cottages of tradespeople and workers filled the slopes and valleys. Shops gathered along the terraces, and the electric tram that reached Paddington in the late 1890s set off a building boom. The suburb belonged to the local government of Ithaca before it became part of Brisbane.\n\nFrom the late twentieth century its old houses drew younger residents, and the terraces became a destination for browsing. The Plaza cinema of 1929 on Latrobe Terrace, which closed as a cinema in 1961, now houses the Paddington Antique Centre, and a 1927 water tower stands on the suburb's highest point.",
+  "pt": "Paddington é um bairro montanhoso a oeste do centro, de ruas íngremes, casinhas de operários e Queenslanders, as tradicionais casas de madeira do estado. Suas duas vias principais, a Given Terrace e a Latrobe Terrace, seguem pelo alto, e ao longo delas lojas, cafés, galerias e antiquários ocupam antigas fachadas comerciais e a frente de casas.\n\nOs primeiros lotes grandes, semirrurais, foram vendidos em 1859 e deram origem a propriedades de cavalheiros como Fernberg, construída em 1865 e comprada pelo governo estadual em 1910 para ser a residência dos governadores de Queensland. Na década de 1890, os terrenos mais altos e valorizados tinham as casas mais imponentes, enquanto as casinhas de artesãos e operários ocupavam encostas e vales. O comércio se concentrou nas terraces, e o bonde elétrico, que chegou a Paddington no fim da década de 1890, provocou um surto de construções. O bairro pertenceu ao governo local de Ithaca antes de passar a fazer parte de Brisbane.\n\nA partir do fim do século XX, as casas antigas atraíram moradores mais jovens, e as terraces viraram programa para passear e garimpar. O cinema Plaza, de 1929, na Latrobe Terrace, que deixou de exibir filmes em 1961, hoje abriga o Paddington Antique Centre, e uma caixa-d'água de 1927 se ergue no ponto mais alto do bairro."
+ },
+ "known_for": [
+  {
+   "en": "Given Terrace and Latrobe Terrace, shopping strips along the high ground",
+   "pt": "Given Terrace e Latrobe Terrace, ruas de comércio pelo alto dos morros"
+  },
+  {
+   "en": "Workers' cottages and Queenslanders on steep, hilly streets",
+   "pt": "Casinhas de operários e Queenslanders em ruas íngremes"
+  },
+  {
+   "en": "Paddington Antique Centre in the former Plaza cinema (1929)",
+   "pt": "O Paddington Antique Centre, no antigo cinema Plaza (1929)"
+  },
+  {
+   "en": "Fernberg, residence of Queensland's governors since 1910",
+   "pt": "Fernberg, residência dos governadores de Queensland desde 1910"
+  },
+  {
+   "en": "The 1927 water tower on the suburb's highest point",
+   "pt": "A caixa-d'água de 1927 no ponto mais alto do bairro"
+  }
+ ],
+ "name_origin": {
+  "en": "Named after an early farm, which in turn took its name from Paddington in London.",
+  "pt": "O nome vem de uma antiga fazenda, que por sua vez foi batizada em homenagem a Paddington, em Londres."
+ },
+ "sources": [
+  {
+   "t": "Paddington — Queensland Places",
+   "u": "https://queenslandplaces.com.au/paddington"
+  },
+  {
+   "t": "Paddington — State Library of Queensland",
+   "u": "https://www.slq.qld.gov.au/blog/paddington"
+  },
+  {
+   "t": "223 Given Terrace, Paddington — Brisbane Heritage Register",
+   "u": "https://heritage.brisbane.qld.gov.au/heritage-places/1342"
+  },
+  {
+   "t": "Paddington, Queensland — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Paddington,_Queensland"
+  }
+ ]
+}

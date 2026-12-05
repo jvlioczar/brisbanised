@@ -1,0 +1,1560 @@
+{
+ "group": "culture",
+ "checked": "2026-11-30",
+ "people": [
+  {
+   "name": "Barry Gibb",
+   "slug": "barry-gibb",
+   "cat": "music",
+   "born": 1946,
+   "role": {
+    "en": "Singer, songwriter and Bee Gees co-founder",
+    "pt": "Cantor, compositor e cofundador dos Bee Gees"
+   },
+   "desc": {
+    "en": "With his younger brothers Robin and Maurice he formed the Bee Gees, one of the best-selling groups in pop history, and he wrote or co-wrote hits for them and for other artists. He was knighted in 2018 for services to music and charity.",
+    "pt": "Com os irmãos mais novos Robin e Maurice formou os Bee Gees, um dos grupos que mais venderam discos na história do pop, e compôs sucessos para a banda e para outros artistas. Recebeu o título de cavaleiro em 2018 por serviços à música e à caridade."
+   },
+   "tie": {
+    "en": "Grew up in Redcliffe, on Moreton Bay, in the 1950s and 1960s",
+    "pt": "Cresceu em Redcliffe, na baía de Moreton, nos anos 1950 e 1960"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Barry_Gibb"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Barry Gibb — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Barry_Gibb"
+    },
+    {
+     "t": "Bee Gees Way — City of Moreton Bay",
+     "u": "https://www.moretonbay.qld.gov.au/Services/Arts-Culture-Heritage/Creative-Festivals-And-Experiences/Bee-Gees-Way"
+    },
+    {
+     "t": "Bee Gees star Gibb receives knighthood — SBS News",
+     "u": "https://www.sbs.com.au/news/article/bees-gees-star-gibb-receives-knighthood/axury3t90"
+    }
+   ]
+  },
+  {
+   "name": "Robert Forster",
+   "slug": "robert-forster",
+   "cat": "music",
+   "born": 1957,
+   "role": {
+    "en": "Singer-songwriter, Go-Betweens co-founder",
+    "pt": "Cantor e compositor, cofundador dos Go-Betweens"
+   },
+   "desc": {
+    "en": "He started the Go-Betweens with Grant McLennan in Brisbane in December 1977 and co-wrote \"Streets of Your Town\", the band's biggest hit. He has since released solo albums and wrote the memoir Grant & I (2016) about their partnership.",
+    "pt": "Criou os Go-Betweens com Grant McLennan em Brisbane, em dezembro de 1977, e é coautor de \"Streets of Your Town\", o maior sucesso da banda. Depois lançou discos solo e escreveu o livro de memórias Grant & I (2016), sobre a parceria dos dois."
+   },
+   "tie": {
+    "en": "Grew up in Brisbane; went to Brisbane Grammar School and the University of Queensland",
+    "pt": "Cresceu em Brisbane; estudou na Brisbane Grammar School e na University of Queensland"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Robert_Forster_(musician)"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Robert Forster (musician) — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Robert_Forster_(musician)"
+    },
+    {
+     "t": "Grant & I — Penguin Books Australia",
+     "u": "https://www.penguin.com.au/books/grant-and-i-9780670078226"
+    }
+   ]
+  },
+  {
+   "name": "Grant McLennan",
+   "slug": "grant-mclennan",
+   "cat": "music",
+   "born": 1958,
+   "died": 2006,
+   "role": {
+    "en": "Singer-songwriter, Go-Betweens co-founder",
+    "pt": "Cantor e compositor, cofundador dos Go-Betweens"
+   },
+   "desc": {
+    "en": "He co-founded the Go-Betweens and wrote \"Cattle and Cane\" (1983), which APRA named in 2001 among the top 30 Australian songs of all time. He also released four solo albums before the band's reunion in 2000.",
+    "pt": "Cofundou os Go-Betweens e escreveu \"Cattle and Cane\" (1983), que a APRA incluiu em 2001 entre as 30 maiores canções australianas de todos os tempos. Também lançou quatro álbuns solo antes da volta da banda, em 2000."
+   },
+   "tie": {
+    "en": "Boarded at Churchie, studied at the University of Queensland and lived in Brisbane until his death",
+    "pt": "Estudou como interno na Churchie e na University of Queensland e viveu em Brisbane até morrer"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Grant_McLennan"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Grant McLennan — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Grant_McLennan"
+    },
+    {
+     "t": "The Go-Betweens' McLennan Dies at 48 — Rolling Stone",
+     "u": "https://www.rollingstone.com/music/music-news/the-go-betweens-mclennan-dies-at-48-76653/"
+    }
+   ]
+  },
+  {
+   "name": "Chris Bailey",
+   "slug": "chris-bailey",
+   "cat": "music",
+   "born": 1956,
+   "died": 2022,
+   "role": {
+    "en": "Singer and co-founder of The Saints",
+    "pt": "Cantor e cofundador do The Saints"
+   },
+   "desc": {
+    "en": "He fronted The Saints, formed in Brisbane in 1973, whose 1976 single \"(I'm) Stranded\" is counted as the first punk record released outside the United States.",
+    "pt": "Foi o vocalista do The Saints, formado em Brisbane em 1973, cujo single \"(I'm) Stranded\", de 1976, é considerado o primeiro disco punk lançado fora dos Estados Unidos."
+   },
+   "tie": {
+    "en": "Born in Kenya; his family settled in Inala, Brisbane, when he was seven",
+    "pt": "Nasceu no Quênia; a família se fixou em Inala, Brisbane, quando ele tinha sete anos"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Chris_Bailey_(musician,_born_1956)"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Chris Bailey (musician, born 1956) — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Chris_Bailey_(musician,_born_1956)"
+    },
+    {
+     "t": "Tributes for The Saints lead singer Chris Bailey after his death — SBS News",
+     "u": "https://www.sbs.com.au/news/article/one-of-our-greatest-global-tributes-for-australian-lead-singer-chris-bailey-of-the-saints/mvx08nsuh"
+    },
+    {
+     "t": "Chris Bailey, Frontman and Founder of Pioneering Punk Band the Saints, Dead at 65 — Rolling Stone",
+     "u": "https://www.rollingstone.com/music/music-news/chris-bailey-the-saints-dead-obituary-1335779/"
+    }
+   ]
+  },
+  {
+   "name": "Darren Hayes",
+   "slug": "darren-hayes",
+   "cat": "music",
+   "born": 1972,
+   "role": {
+    "en": "Singer-songwriter, voice of Savage Garden",
+    "pt": "Cantor e compositor, a voz do Savage Garden"
+   },
+   "desc": {
+    "en": "As the singer of Savage Garden he co-wrote \"Truly Madly Deeply\", a number one in Australia and the United States, and the duo's 1997 debut album won ten ARIA Awards in one night. He has released solo albums since 2002.",
+    "pt": "Como vocalista do Savage Garden, foi coautor de \"Truly Madly Deeply\", número um na Austrália e nos Estados Unidos, e o álbum de estreia da dupla, de 1997, ganhou dez prêmios ARIA numa só noite. Lança discos solo desde 2002."
+   },
+   "tie": {
+    "en": "Born in Brisbane; studied at the Queensland University of Technology",
+    "pt": "Nasceu em Brisbane; estudou na Queensland University of Technology"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Darren_Hayes"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Darren Hayes — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Darren_Hayes"
+    },
+    {
+     "t": "Darren Hayes facts: Savage Garden singer's age and career explained — Smooth Radio",
+     "u": "https://www.smoothradio.com/news/music/darren-hayes-age-singer-wife-husband/"
+    },
+    {
+     "t": "ARIA Music Awards of 1997 — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/ARIA_Music_Awards_of_1997"
+    }
+   ]
+  },
+  {
+   "name": "Bernard Fanning",
+   "slug": "bernard-fanning",
+   "cat": "music",
+   "born": 1969,
+   "role": {
+    "en": "Powderfinger singer and solo artist",
+    "pt": "Vocalista do Powderfinger e artista solo"
+   },
+   "desc": {
+    "en": "He is the lead singer of Powderfinger, the Brisbane band behind five straight number-one albums. His first solo album, Tea & Sympathy (2005), debuted at number one on the ARIA chart and won three ARIA Awards in 2006.",
+    "pt": "É o vocalista do Powderfinger, a banda de Brisbane que emplacou cinco álbuns seguidos em primeiro lugar. Seu primeiro álbum solo, Tea & Sympathy (2005), estreou em primeiro lugar na parada da ARIA e ganhou três prêmios ARIA em 2006."
+   },
+   "tie": {
+    "en": "Born in Brisbane and raised in Toowong",
+    "pt": "Nasceu em Brisbane e cresceu em Toowong"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Bernard_Fanning"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Bernard Fanning — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Bernard_Fanning"
+    },
+    {
+     "t": "Bernard Fanning — National Portrait Gallery",
+     "u": "https://www.portrait.gov.au/people/bernard-fanning-1969"
+    },
+    {
+     "t": "Tea & Sympathy (Bernard Fanning album) — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Tea_%26_Sympathy_(Bernard_Fanning_album)"
+    },
+    {
+     "t": "Bernard Fanning interview — Australian Times",
+     "u": "https://www.australiantimes.co.uk/?p=2372068"
+    }
+   ]
+  },
+  {
+   "name": "Keith Urban",
+   "slug": "keith-urban",
+   "cat": "music",
+   "born": 1967,
+   "role": {
+    "en": "Country singer, songwriter and guitarist",
+    "pt": "Cantor, compositor e guitarrista country"
+   },
+   "desc": {
+    "en": "After winning a Golden Guitar at Tamworth he moved to Nashville in 1992 and built his career in American country music, winning four Grammy Awards, 13 CMA Awards and six ARIA Awards.",
+    "pt": "Depois de ganhar um Golden Guitar em Tamworth, mudou-se para Nashville em 1992 e construiu a carreira na música country americana, com quatro prêmios Grammy, 13 prêmios CMA e seis prêmios ARIA."
+   },
+   "tie": {
+    "en": "Born in New Zealand; grew up in Caboolture from the age of two",
+    "pt": "Nasceu na Nova Zelândia; cresceu em Caboolture a partir dos dois anos"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Keith_Urban"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Keith Urban — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Keith_Urban"
+    },
+    {
+     "t": "Keith Urban rocks out in Maroons jersey — Queensland Rugby League",
+     "u": "https://www.qrl.com.au/news/2019/02/06/keith-urban-rocks-out-in-maroons-jersey/"
+    },
+    {
+     "t": "Keith Urban — Caboolture State High School",
+     "u": "https://cabooltureshs.eq.edu.au/our-community/past-students/2014-keith-urban"
+    },
+    {
+     "t": "Keith Urban — Britannica",
+     "u": "https://www.britannica.com/biography/Keith-Urban"
+    }
+   ]
+  },
+  {
+   "name": "Thelma Plum",
+   "slug": "thelma-plum",
+   "cat": "music",
+   "born": 1994,
+   "role": {
+    "en": "Gamilaraay singer-songwriter",
+    "pt": "Cantora e compositora Gamilaraay"
+   },
+   "desc": {
+    "en": "She won triple j's first National Indigenous Unearthed competition in 2012. Her debut album Better in Blak (2019) reached number four on the ARIA chart, and her EP Meanjin (2022), named with an Aboriginal name for Brisbane, won Album of the Year at the National Indigenous Music Awards.",
+    "pt": "Venceu em 2012 a primeira edição do National Indigenous Unearthed, da rádio triple j. O álbum de estreia, Better in Blak (2019), chegou ao quarto lugar na parada da ARIA, e o EP Meanjin (2022), que leva um nome aborígene de Brisbane, ganhou o prêmio de Álbum do Ano no National Indigenous Music Awards."
+   },
+   "tie": {
+    "en": "Born in Brisbane and spent most of her early life in the city",
+    "pt": "Nasceu em Brisbane e passou a maior parte da infância e juventude na cidade"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Thelma_Plum"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Thelma Plum — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Thelma_Plum"
+    },
+    {
+     "t": "Thelma Plum paints loving tribute of her river city — The Canberra Times",
+     "u": "https://www.canberratimes.com.au/story/7863464/thelma-plum-paints-loving-tribute-of-her-river-city/"
+    },
+    {
+     "t": "Thelma Plum on her new EP 'Meanjin' — NME",
+     "u": "https://www.nme.com/en_au/features/music-features/thelma-plum-meanjin-ep-interview-3282061"
+    }
+   ]
+  },
+  {
+   "name": "Lisa Gasteen",
+   "slug": "lisa-gasteen",
+   "cat": "music",
+   "role": {
+    "en": "Operatic soprano and opera teacher",
+    "pt": "Soprano lírica e professora de ópera"
+   },
+   "desc": {
+    "en": "In 1991 she became the only Australian to win BBC Cardiff Singer of the World, then sang leading Wagner and Verdi roles internationally, including at the Metropolitan Opera from 1997. She was made an Officer of the Order of Australia in 2006 and founded a national opera school in 2011.",
+    "pt": "Em 1991 tornou-se a única australiana a vencer o concurso Cardiff Singer of the World, da BBC, e depois cantou grandes papéis de Wagner e Verdi pelo mundo, inclusive no Metropolitan Opera a partir de 1997. Recebeu a Ordem da Austrália (AO) em 2006 e fundou uma escola nacional de ópera em 2011."
+   },
+   "tie": {
+    "en": "Born in Brisbane; trained and now teaches at the Queensland Conservatorium",
+    "pt": "Nasceu em Brisbane; estudou e hoje dá aulas no Queensland Conservatorium"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Lisa_Gasteen"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Lisa Gasteen — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Lisa_Gasteen"
+    },
+    {
+     "t": "Lisa Gasteen AO — Melba Recordings",
+     "u": "https://www.melbarecordings.com.au/artist/lisa-gasteen-ao"
+    }
+   ]
+  },
+  {
+   "name": "Harold Blair",
+   "slug": "harold-blair",
+   "cat": "music",
+   "born": 1924,
+   "died": 1976,
+   "role": {
+    "en": "Wulli Wulli tenor and Aboriginal activist",
+    "pt": "Tenor Wulli Wulli e ativista aborígene"
+   },
+   "desc": {
+    "en": "A radio talent quest in Brisbane in 1945 made his name; he earned a music diploma in Melbourne, studied at Juilliard in New York and became one of the first Aboriginal opera and concert singers. He later served on the Aborigines Advancement League.",
+    "pt": "Um concurso de talentos de uma rádio de Brisbane, em 1945, o tornou conhecido; ele se formou em música em Melbourne, estudou na Juilliard, em Nova York, e foi um dos primeiros cantores aborígenes de ópera e de concerto. Depois integrou a Aborigines Advancement League."
+   },
+   "tie": {
+    "en": "Raised at the Purga Mission, near Ipswich",
+    "pt": "Foi criado na Missão Purga, perto de Ipswich"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Harold_Blair"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Harold Blair — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Harold_Blair"
+    },
+    {
+     "t": "Blair, Harold (1924–1976) — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/blair-harold-9520"
+    },
+    {
+     "t": "A short black history of Indigenous opera singers — SBS NITV",
+     "u": "https://www.sbs.com.au/nitv/article/a-short-black-history-of-indigenous-opera-singers/r3l7cnuxa"
+    }
+   ]
+  },
+  {
+   "name": "Lindy Morrison",
+   "slug": "lindy-morrison",
+   "cat": "music",
+   "born": 1951,
+   "role": {
+    "en": "Go-Betweens drummer and music advocate",
+    "pt": "Baterista dos Go-Betweens e defensora dos músicos"
+   },
+   "desc": {
+    "en": "She played drums in the Go-Betweens from 1980 to 1989, later became national welfare coordinator for Support Act, the musicians' charity, and received the Medal of the Order of Australia in 2013 for services as a performer and advocate.",
+    "pt": "Tocou bateria nos Go-Betweens de 1980 a 1989, depois coordenou a assistência social da Support Act, entidade beneficente dos músicos, e recebeu a Medalha da Ordem da Austrália em 2013 por serviços como artista e defensora da classe."
+   },
+   "tie": {
+    "en": "Went to Somerville House and the University of Queensland, then worked for the Aboriginal Legal Service in Queensland",
+    "pt": "Estudou na Somerville House e na University of Queensland e depois trabalhou no Aboriginal Legal Service de Queensland"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Lindy_Morrison"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Lindy Morrison — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Lindy_Morrison"
+    },
+    {
+     "t": "Lindy Morrison Awarded Order Of Australia Honor — Noise11",
+     "u": "https://www.noise11.com/news/lindy-morrison-awarded-order-of-australia-honor-20130128"
+    }
+   ]
+  },
+  {
+   "name": "Geoffrey Rush",
+   "slug": "geoffrey-rush",
+   "cat": "screen",
+   "born": 1951,
+   "role": {
+    "en": "Actor",
+    "pt": "Ator"
+   },
+   "desc": {
+    "en": "He is the only Australian to have won the Academy Award, Primetime Emmy and Tony Award for acting, was the founding president of the Australian Academy of Cinema and Television Arts and was named Australian of the Year for 2012.",
+    "pt": "É o único australiano a ter ganhado o Oscar, o Emmy e o Tony como ator, foi o primeiro presidente da Australian Academy of Cinema and Television Arts e recebeu o título de Australiano do Ano de 2012."
+   },
+   "tie": {
+    "en": "Born in Toowoomba; raised in suburban Brisbane, he studied at the University of Queensland and began acting with the Queensland Theatre Company in 1971",
+    "pt": "Nasceu em Toowoomba; criado nos subúrbios de Brisbane, estudou na University of Queensland e estreou na Queensland Theatre Company em 1971"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Geoffrey_Rush"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Geoffrey Rush — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Geoffrey_Rush"
+    },
+    {
+     "t": "Geoffrey Rush announced UQ Alumnus of the Year — The University of Queensland",
+     "u": "https://news.uq.edu.au/1998-07-09-geoffrey-rush-announced-uq-alumnus-year"
+    },
+    {
+     "t": "Queensland Greats winners and recipients — Queensland Government",
+     "u": "https://www.qld.gov.au/government/events-awards-sponsorship/awards/qld-day-awards/queensland-greats-winners-and-recipients"
+    }
+   ]
+  },
+  {
+   "name": "Ray Barrett",
+   "slug": "ray-barrett",
+   "cat": "screen",
+   "born": 1927,
+   "died": 2009,
+   "role": {
+    "en": "Actor",
+    "pt": "Ator"
+   },
+   "desc": {
+    "en": "He became a leading man on British television in the 1960s, best known for The Troubleshooters (1965–1971), and voiced characters in Thunderbirds before returning to lead and character roles in Australian film and TV.",
+    "pt": "Virou galã da televisão britânica nos anos 1960, mais conhecido por The Troubleshooters (1965–1971), e dublou personagens de Thunderbirds antes de voltar a papéis principais e coadjuvantes no cinema e na TV da Austrália."
+   },
+   "tie": {
+    "en": "Born in Brisbane; started out in Brisbane radio and theatre",
+    "pt": "Nasceu em Brisbane; começou no rádio e no teatro da cidade"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Ray_Barrett"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Ray Barrett — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Ray_Barrett"
+    },
+    {
+     "t": "Ray Barrett: exit of a tough guy — SBS",
+     "u": "https://www.sbs.com.au/whats-on/article/ray-barrett-exit-of-a-tough-guy/1p487jdm3"
+    }
+   ]
+  },
+  {
+   "name": "Joe Brumm",
+   "slug": "joe-brumm",
+   "cat": "screen",
+   "role": {
+    "en": "Animator, creator of Bluey",
+    "pt": "Animador, criador de Bluey"
+   },
+   "desc": {
+    "en": "He created, wrote and ran Bluey, the Peabody Award-winning animated series made by Brisbane's Ludo Studio and set in the city. He was named a Queensland Great in 2023.",
+    "pt": "Criou, escreveu e comandou Bluey, a série animada vencedora do Peabody Award, produzida pelo Ludo Studio, de Brisbane, e ambientada na cidade. Foi nomeado Queensland Great em 2023."
+   },
+   "tie": {
+    "en": "Born in Winton; his family settled in Brisbane when he was 12, and he returned to the city in 2009",
+    "pt": "Nasceu em Winton; a família se mudou para Brisbane quando ele tinha 12 anos, e ele voltou à cidade em 2009"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Joe_Brumm"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Joe Brumm — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Joe_Brumm"
+    },
+    {
+     "t": "Queensland Greats winners and recipients — Queensland Government",
+     "u": "https://www.qld.gov.au/government/events-awards-sponsorship/awards/qld-day-awards/queensland-greats-winners-and-recipients"
+    },
+    {
+     "t": "The rise and rise of Bluey — The University of Queensland",
+     "u": "https://stories.uq.edu.au/contact-magazine/2023/the-rise-and-rise-of-bluey/index.html"
+    }
+   ]
+  },
+  {
+   "name": "Josh Thomas",
+   "slug": "josh-thomas",
+   "cat": "screen",
+   "born": 1987,
+   "role": {
+    "en": "Comedian, actor and writer",
+    "pt": "Comediante, ator e roteirista"
+   },
+   "desc": {
+    "en": "He won the Melbourne International Comedy Festival's Raw Comedy competition in 2005, then created, co-wrote and starred in the ABC series Please Like Me (from 2013) and the US series Everything's Gonna Be Okay.",
+    "pt": "Venceu o concurso Raw Comedy, do Melbourne International Comedy Festival, em 2005, e depois criou, coescreveu e protagonizou a série Please Like Me (a partir de 2013), da ABC, e a americana Everything's Gonna Be Okay."
+   },
+   "tie": {
+    "en": "Born in Blackwater; grew up in Brisbane's western suburbs and went to Kenmore State High School",
+    "pt": "Nasceu em Blackwater; cresceu nos subúrbios do oeste de Brisbane e estudou na Kenmore State High School"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Josh_Thomas_(comedian)"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Josh Thomas (comedian) — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Josh_Thomas_(comedian)"
+    },
+    {
+     "t": "Josh Thomas: From Please Like Me to Taskmaster Australia — Star Observer",
+     "u": "https://www.starobserver.com.au/news/josh-thomas-from-please-like-me-to-taskmaster-australia/231029"
+    },
+    {
+     "t": "Australian comic finds humor in humiliation for his sitcom 'Please Like Me' — NPR",
+     "u": "https://www.npr.org/transcripts/348717151"
+    }
+   ]
+  },
+  {
+   "name": "Mel Buttle",
+   "slug": "mel-buttle",
+   "cat": "screen",
+   "born": 1982,
+   "role": {
+    "en": "Comedian, TV and radio presenter",
+    "pt": "Comediante e apresentadora de TV e rádio"
+   },
+   "desc": {
+    "en": "Her show How Embarrassment won the Directors' Choice Award at the 2013 Melbourne International Comedy Festival, and she co-hosted The Great Australian Bake Off with Claire Hooper.",
+    "pt": "Seu espetáculo How Embarrassment ganhou o Directors' Choice Award no Melbourne International Comedy Festival de 2013, e ela apresentou The Great Australian Bake Off ao lado de Claire Hooper."
+   },
+   "tie": {
+    "en": "Raised in Samford, north-west of Brisbane, and based in the city",
+    "pt": "Foi criada em Samford, a noroeste de Brisbane, e mora na cidade"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Mel_Buttle"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Mel Buttle — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Mel_Buttle"
+    },
+    {
+     "t": "Melinda Buttle — Wheeler Centre",
+     "u": "https://www.wheelercentre.com/people/melinda-buttle/"
+    }
+   ]
+  },
+  {
+   "name": "Kerri-Anne Kennerley",
+   "slug": "kerri-anne-kennerley",
+   "cat": "screen",
+   "born": 1953,
+   "role": {
+    "en": "Television and radio presenter",
+    "pt": "Apresentadora de televisão e rádio"
+   },
+   "desc": {
+    "en": "She co-hosted Good Morning Australia for 11 years and then hosted Midday, and in 2017 she became the third woman inducted into the Logie Hall of Fame, 50 years after her first TV appearance.",
+    "pt": "Apresentou o Good Morning Australia por 11 anos e depois o Midday, e em 2017 tornou-se a terceira mulher a entrar no Hall da Fama do Logie, 50 anos depois de sua primeira aparição na TV."
+   },
+   "tie": {
+    "en": "Grew up in the bayside suburb of Sandgate and started on Brisbane children's TV in 1967",
+    "pt": "Cresceu em Sandgate, subúrbio à beira da baía, e estreou na TV infantil de Brisbane em 1967"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Kerri-Anne_Kennerley"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Kerri-Anne Kennerley — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Kerri-Anne_Kennerley"
+    },
+    {
+     "t": "Kerri-Anne Kennerley inducted into TV WEEK Hall of Fame — Now To Love",
+     "u": "https://www.nowtolove.com.au/entertainment/tv/kerri-anne-kennerley-inducted-into-tv-week-hall-of-fame-36931/"
+    },
+    {
+     "t": "Kerri-Anne Kennerley on Julia Zemiro's Home Delivery — TV Blackbox",
+     "u": "https://tvblackbox.com.au/page/2016/04/05/2016-4-6-kerri-anne-kennerley-tonights-guest-on-julia-zemiros-home-delivery-abctv/"
+    }
+   ]
+  },
+  {
+   "name": "Wesley Enoch",
+   "slug": "wesley-enoch",
+   "cat": "screen",
+   "born": 1969,
+   "role": {
+    "en": "Playwright and theatre director",
+    "pt": "Dramaturgo e diretor de teatro"
+   },
+   "desc": {
+    "en": "A Noonuccal Nuugi man, he co-wrote The 7 Stages of Grieving with Deborah Mailman, led Queensland Theatre from 2010 to 2015 and directed the Sydney Festival from 2017 to 2021. He now holds an Indigenous chair in creative industries at QUT.",
+    "pt": "Homem Noonuccal Nuugi, escreveu The 7 Stages of Grieving com Deborah Mailman, dirigiu a Queensland Theatre de 2010 a 2015 e o Sydney Festival de 2017 a 2021. Hoje ocupa uma cátedra indígena de indústrias criativas na QUT."
+   },
+   "tie": {
+    "en": "Born on Minjerribah (North Stradbroke Island) and grew up in Brisbane",
+    "pt": "Nasceu em Minjerribah (North Stradbroke Island) e cresceu em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Wesley_Enoch"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Wesley Enoch — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Wesley_Enoch"
+    },
+    {
+     "t": "Professor Wesley Enoch — Queensland University of Technology",
+     "u": "https://www.qut.edu.au/about/our-people/academic-profiles/wesley.enoch"
+    }
+   ]
+  },
+  {
+   "name": "Stephen Page",
+   "slug": "stephen-page",
+   "cat": "screen",
+   "born": 1965,
+   "role": {
+    "en": "Choreographer and film director",
+    "pt": "Coreógrafo e diretor de cinema"
+   },
+   "desc": {
+    "en": "Of Nunukul and Munaldjali (Yugambeh) descent, he was artistic director of Bangarra Dance Theatre from 1991 to 2022, creating dozens of works, choreographed parts of the Sydney 2000 Olympic ceremonies and has also worked in theatre and film.",
+    "pt": "De ascendência Nunukul e Munaldjali (Yugambeh), foi diretor artístico do Bangarra Dance Theatre de 1991 a 2022, criando dezenas de obras, coreografou partes das cerimônias da Olimpíada de Sydney 2000 e também trabalha com teatro e cinema."
+   },
+   "tie": {
+    "en": "Born in Brisbane and raised in Mount Gravatt",
+    "pt": "Nasceu em Brisbane e cresceu em Mount Gravatt"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Stephen_Page"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Stephen Page — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Stephen_Page"
+    },
+    {
+     "t": "Stephen Page — Bangarra Dance Theatre",
+     "u": "https://www.bangarra.com.au/about/people/stephen-page/"
+    },
+    {
+     "t": "Farewell Stephen Page — Bangarra Dance Theatre",
+     "u": "https://www.bangarra.com.au/news/farewell-stephen-page/"
+    }
+   ]
+  },
+  {
+   "name": "David Malouf",
+   "slug": "david-malouf",
+   "cat": "letters",
+   "born": 1934,
+   "died": 2026,
+   "role": {
+    "en": "Novelist and poet",
+    "pt": "Romancista e poeta"
+   },
+   "desc": {
+    "en": "His first novel, Johnno (1975), follows a young man growing up in wartime Brisbane. Remembering Babylon was shortlisted for the Booker Prize in 1993, and his awards include the Miles Franklin and the International IMPAC Dublin Literary Award.",
+    "pt": "Seu primeiro romance, Johnno (1975), acompanha um jovem crescendo na Brisbane da Segunda Guerra. Remembering Babylon foi finalista do Booker Prize em 1993, e entre seus prêmios estão o Miles Franklin e o International IMPAC Dublin Literary Award."
+   },
+   "tie": {
+    "en": "Born in Brisbane; went to Brisbane Grammar School and the University of Queensland",
+    "pt": "Nasceu em Brisbane; estudou na Brisbane Grammar School e na University of Queensland"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/David_Malouf"
+    }
+   ],
+   "sources": [
+    {
+     "t": "David Malouf — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/David_Malouf"
+    },
+    {
+     "t": "Australian literary giant David Malouf died on 22 April 2026 — Penguin Books Australia",
+     "u": "https://www.penguin.com.au/news/5268-australian-literary-giant-david-malouf-died-on-22-april-2026"
+    },
+    {
+     "t": "A lyrical life: remembering David Malouf — The University of Queensland",
+     "u": "https://stories.uq.edu.au/contact-magazine/remembering-david-malouf/index.html"
+    }
+   ]
+  },
+  {
+   "name": "Trent Dalton",
+   "slug": "trent-dalton",
+   "cat": "letters",
+   "role": {
+    "en": "Novelist and journalist",
+    "pt": "Romancista e jornalista"
+   },
+   "desc": {
+    "en": "His debut novel Boy Swallows Universe (2018), set in 1980s Brisbane, won a record four Australian Book Industry Awards including Book of the Year and became a Netflix series. As a journalist he has won two Walkley Awards.",
+    "pt": "Seu romance de estreia, Boy Swallows Universe (2018), ambientado na Brisbane dos anos 1980, ganhou um recorde de quatro Australian Book Industry Awards, incluindo Livro do Ano, e virou série da Netflix. Como jornalista, ganhou dois prêmios Walkley."
+   },
+   "tie": {
+    "en": "Born in Ipswich and raised in Bracken Ridge, on Brisbane's northern edge",
+    "pt": "Nasceu em Ipswich e cresceu em Bracken Ridge, no limite norte de Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Trent_Dalton"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Trent Dalton — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Trent_Dalton"
+    },
+    {
+     "t": "Boy Swallows Universe wins Book of the Year at ABIAs — Books+Publishing",
+     "u": "https://www.booksandpublishing.com.au/articles/2019/05/07/132606/boy-swallows-universe-wins-book-of-the-year-at-abias/"
+    },
+    {
+     "t": "Trent Dalton's Gravity Let Me Go: Jubilee, a real suburb — State Library of Queensland",
+     "u": "https://www.slq.qld.gov.au/blog/trent-daltons-gravity-let-me-go-jubilee-real-suburb"
+    }
+   ]
+  },
+  {
+   "name": "Nick Earls",
+   "slug": "nick-earls",
+   "cat": "letters",
+   "born": 1963,
+   "role": {
+    "en": "Novelist",
+    "pt": "Romancista"
+   },
+   "desc": {
+    "en": "A former doctor, he writes humorous fiction about everyday life, mostly set in Brisbane, from Zigzag Street (1996), which won a Betty Trask Award in the UK, to Bachelor Kisses and Perfect Skin.",
+    "pt": "Ex-médico, escreve ficção bem-humorada sobre a vida cotidiana, quase sempre ambientada em Brisbane, de Zigzag Street (1996), que ganhou um Betty Trask Award no Reino Unido, a Bachelor Kisses e Perfect Skin."
+   },
+   "tie": {
+    "en": "Born in Northern Ireland; moved to Brisbane as a child and has been based there since",
+    "pt": "Nasceu na Irlanda do Norte; mudou-se para Brisbane ainda criança e vive lá desde então"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Nick_Earls"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Nick Earls — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Nick_Earls"
+    },
+    {
+     "t": "Earls, Nick 1963– — Encyclopedia.com",
+     "u": "https://www.encyclopedia.com/arts/educational-magazines/earls-nick-1963"
+    },
+    {
+     "t": "Zig Zag Street — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Zig_Zag_Street"
+    }
+   ]
+  },
+  {
+   "name": "Oodgeroo Noonuccal",
+   "slug": "oodgeroo-noonuccal",
+   "cat": "letters",
+   "born": 1920,
+   "died": 1993,
+   "role": {
+    "en": "Poet, activist and educator",
+    "pt": "Poeta, ativista e educadora"
+   },
+   "desc": {
+    "en": "Known earlier as Kath Walker, she was the first Aboriginal Australian to publish a book of verse, We Are Going (1964), and campaigned for Aboriginal rights. In 1987 she took the name Oodgeroo and returned her MBE in protest at the bicentenary celebrations.",
+    "pt": "Conhecida antes como Kath Walker, foi a primeira pessoa aborígene a publicar um livro de poemas, We Are Going (1964), e lutou pelos direitos aborígenes. Em 1987 adotou o nome Oodgeroo e devolveu sua condecoração MBE em protesto contra as comemorações do bicentenário."
+   },
+   "tie": {
+    "en": "A Noonuccal woman who grew up on Minjerribah (North Stradbroke Island)",
+    "pt": "Mulher Noonuccal que cresceu em Minjerribah (North Stradbroke Island)"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Oodgeroo_Noonuccal"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Oodgeroo Noonuccal — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Oodgeroo_Noonuccal"
+    },
+    {
+     "t": "Noonuccal, Oodgeroo (1920–1993) — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/noonuccal-oodgeroo-18057"
+    },
+    {
+     "t": "Oodgeroo Noonuccal — Britannica",
+     "u": "https://www.britannica.com/biography/Oodgeroo-Noonuccal"
+    }
+   ]
+  },
+  {
+   "name": "Thea Astley",
+   "slug": "thea-astley",
+   "cat": "letters",
+   "born": 1925,
+   "died": 2004,
+   "role": {
+    "en": "Novelist and short story writer",
+    "pt": "Romancista e contista"
+   },
+   "desc": {
+    "en": "Her novels won the Miles Franklin Award four times, more than any other writer at the time of her death, and she received the Patrick White Award in 1989. Much of her fiction is set in Queensland.",
+    "pt": "Seus romances ganharam o Miles Franklin Award quatro vezes, mais do que qualquer outro escritor até a sua morte, e ela recebeu o Patrick White Award em 1989. Boa parte de sua ficção se passa em Queensland."
+   },
+   "tie": {
+    "en": "Born in Brisbane; went to All Hallows' School and the University of Queensland",
+    "pt": "Nasceu em Brisbane; estudou na All Hallows' School e na University of Queensland"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Thea_Astley"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Thea Astley — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Thea_Astley"
+    },
+    {
+     "t": "Thea Astley — Britannica",
+     "u": "https://www.britannica.com/biography/Thea-Astley"
+    },
+    {
+     "t": "Thea Astley — Reading Australia",
+     "u": "https://www.readingaustralia.com.au/authors/thea-astley"
+    }
+   ]
+  },
+  {
+   "name": "Melissa Lucashenko",
+   "slug": "melissa-lucashenko",
+   "cat": "letters",
+   "born": 1967,
+   "role": {
+    "en": "Goorie novelist and essayist",
+    "pt": "Romancista e ensaísta Goorie"
+   },
+   "desc": {
+    "en": "Of Bundjalung and Ukrainian heritage, she won the 2019 Miles Franklin Award for Too Much Lip and a 2013 Walkley Award for an essay on poverty in Brisbane and Logan. Her novel Edenglassie (2023) won the Victorian Premier's Prize for Fiction.",
+    "pt": "De herança Bundjalung e ucraniana, ganhou o Miles Franklin Award de 2019 por Too Much Lip e um prêmio Walkley em 2013 por um ensaio sobre a pobreza em Brisbane e Logan. O romance Edenglassie (2023) ganhou o Victorian Premier's Prize for Fiction."
+   },
+   "tie": {
+    "en": "Born in Brisbane",
+    "pt": "Nasceu em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Melissa_Lucashenko"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Melissa Lucashenko — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Melissa_Lucashenko"
+    },
+    {
+     "t": "UQP author wins Miles Franklin — The University of Queensland",
+     "u": "https://news.uq.edu.au/2019-07-31-uqp-author-wins-miles-franklin"
+    },
+    {
+     "t": "Melissa Lucashenko wins the 2019 Miles Franklin award — RMIT University",
+     "u": "https://www.rmit.edu.au/about/schools-colleges/media-and-communication/news/featured-stories/melissa-lucashenko-too-much-lip"
+    }
+   ]
+  },
+  {
+   "name": "Gwen Harwood",
+   "slug": "gwen-harwood",
+   "cat": "letters",
+   "born": 1920,
+   "died": 1995,
+   "role": {
+    "en": "Poet and librettist",
+    "pt": "Poeta e libretista"
+   },
+   "desc": {
+    "en": "She published more than 420 works, including 386 poems and 13 opera librettos, and the Gwen Harwood Poetry Prize is named after her.",
+    "pt": "Publicou mais de 420 obras, entre elas 386 poemas e 13 libretos de ópera, e o Gwen Harwood Poetry Prize leva o seu nome."
+   },
+   "tie": {
+    "en": "Born in Taringa, Brisbane; went to Brisbane Girls Grammar School",
+    "pt": "Nasceu em Taringa, Brisbane; estudou na Brisbane Girls Grammar School"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Gwen_Harwood"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Gwen Harwood — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Gwen_Harwood"
+    },
+    {
+     "t": "Harwood, Gwendoline Nessie (Gwen) (1920–1995) — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/harwood-gwendoline-nessie-gwen-22407"
+    }
+   ]
+  },
+  {
+   "name": "Ian Fairweather",
+   "slug": "ian-fairweather",
+   "cat": "letters",
+   "born": 1891,
+   "died": 1974,
+   "role": {
+    "en": "Painter",
+    "pt": "Pintor"
+   },
+   "desc": {
+    "en": "Scottish-born, he combined Western and Asian influences and produced his best-known late works in a hut he built on Bribie Island. The Queensland Art Gallery holds the largest single collection of his paintings.",
+    "pt": "Nascido na Escócia, combinou influências ocidentais e asiáticas e produziu suas obras tardias mais conhecidas numa cabana que construiu em Bribie Island. A Queensland Art Gallery tem a maior coleção de suas pinturas."
+   },
+   "tie": {
+    "en": "Lived on Bribie Island, in Moreton Bay, from 1953 until his death",
+    "pt": "Viveu em Bribie Island, na baía de Moreton, de 1953 até a morte"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Ian_Fairweather"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Ian Fairweather — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Ian_Fairweather"
+    },
+    {
+     "t": "Ian Fairweather: Late works — Queensland Art Gallery | Gallery of Modern Art",
+     "u": "https://www.qagoma.qld.gov.au/stories/ian-fairweather-late-works"
+    }
+   ]
+  },
+  {
+   "name": "Margaret Olley",
+   "slug": "margaret-olley",
+   "cat": "letters",
+   "born": 1923,
+   "died": 2011,
+   "role": {
+    "en": "Painter",
+    "pt": "Pintora"
+   },
+   "desc": {
+    "en": "Known for still lifes and interiors, she held more than 90 solo exhibitions and gave many works and funds to Australian public galleries.",
+    "pt": "Conhecida por naturezas-mortas e interiores, fez mais de 90 exposições individuais e doou muitas obras e recursos a museus públicos da Austrália."
+   },
+   "tie": {
+    "en": "Went to school at Somerville House and studied at Brisbane Central Technical College",
+    "pt": "Estudou na Somerville House e na Brisbane Central Technical College"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Margaret_Olley"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Margaret Olley — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Margaret_Olley"
+    },
+    {
+     "t": "Margaret Olley's generous life in art — Queensland Art Gallery | Gallery of Modern Art",
+     "u": "https://collection.qagoma.qld.gov.au/page/margaret-olleys-generous-life-art"
+    },
+    {
+     "t": "Margaret Olley 1923–2011 — State Library of Queensland",
+     "u": "https://www.slq.qld.gov.au/blog/margaret-olley-1923-2011"
+    }
+   ]
+  },
+  {
+   "name": "Daphne Mayo",
+   "slug": "daphne-mayo",
+   "cat": "letters",
+   "born": 1895,
+   "died": 1982,
+   "role": {
+    "en": "Sculptor",
+    "pt": "Escultora"
+   },
+   "desc": {
+    "en": "She carved the tympanum of Brisbane City Hall (1927–30) and the Queensland Women's War Memorial in Anzac Square (1929–32), and with Vida Lahey founded the Queensland Art Fund in 1929.",
+    "pt": "Esculpiu o tímpano da Prefeitura de Brisbane (1927–30) e o Memorial de Guerra das Mulheres de Queensland, na Anzac Square (1929–32), e com Vida Lahey fundou o Queensland Art Fund em 1929."
+   },
+   "tie": {
+    "en": "Born in Sydney; educated in Brisbane and worked there for most of her life",
+    "pt": "Nasceu em Sydney; estudou em Brisbane e trabalhou lá durante a maior parte da vida"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Daphne_Mayo"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Daphne Mayo — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Daphne_Mayo"
+    },
+    {
+     "t": "Daphne Mayo: Queensland legacy — Queensland Art Gallery | Gallery of Modern Art",
+     "u": "https://www.qagoma.qld.gov.au/stories/daphne-mayo-queensland-legacy"
+    },
+    {
+     "t": "Mayo, Lilian Daphne — The Australian Women's Register",
+     "u": "https://www.womenaustralia.info/entries/mayo-lilian-daphne/"
+    }
+   ]
+  },
+  {
+   "name": "Gordon Bennett",
+   "slug": "gordon-bennett",
+   "cat": "letters",
+   "born": 1955,
+   "died": 2014,
+   "role": {
+    "en": "Painter and multimedia artist",
+    "pt": "Pintor e artista multimídia"
+   },
+   "desc": {
+    "en": "Of Aboriginal and Anglo-Celtic descent, he made paintings, prints and installations about race, identity and colonial history. His work is in most major Australian public collections, and GOMA held a retrospective in 2020–21.",
+    "pt": "De ascendência aborígene e anglo-celta, fez pinturas, gravuras e instalações sobre raça, identidade e história colonial. Suas obras estão na maioria das grandes coleções públicas da Austrália, e a GOMA fez uma retrospectiva em 2020–21."
+   },
+   "tie": {
+    "en": "Studied at the Queensland College of Art and lived and worked in Brisbane",
+    "pt": "Estudou no Queensland College of Art e viveu e trabalhou em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Gordon_Bennett_(artist)"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Gordon Bennett (artist) — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Gordon_Bennett_(artist)"
+    },
+    {
+     "t": "Queensland artist Gordon Bennett celebrated in major GOMA exhibition — Queensland Art Gallery | Gallery of Modern Art",
+     "u": "https://www.qagoma.qld.gov.au/media-release/queensland-artist-gordon-bennett-celebrated-in-major-goma-exhibition-2020-09-17/"
+    }
+   ]
+  },
+  {
+   "name": "Judy Watson",
+   "slug": "judy-watson",
+   "cat": "letters",
+   "born": 1959,
+   "role": {
+    "en": "Waanyi artist",
+    "pt": "Artista Waanyi"
+   },
+   "desc": {
+    "en": "She works in printmaking, painting, video and installation on Indigenous histories, represented Australia at the 1997 Venice Biennale and has made many public art commissions.",
+    "pt": "Trabalha com gravura, pintura, vídeo e instalação sobre as histórias indígenas, representou a Austrália na Bienal de Veneza de 1997 e criou muitas obras de arte pública sob encomenda."
+   },
+   "tie": {
+    "en": "Based in Brisbane",
+    "pt": "Vive e trabalha em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Judy_Watson"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Judy Watson — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Judy_Watson"
+    },
+    {
+     "t": "Judy Watson — Queensland Art Gallery | Gallery of Modern Art",
+     "u": "https://collection.qagoma.qld.gov.au/page/judy-watson-0"
+    }
+   ]
+  },
+  {
+   "name": "William Robinson",
+   "slug": "william-robinson",
+   "cat": "letters",
+   "born": 1936,
+   "died": 2025,
+   "role": {
+    "en": "Painter",
+    "pt": "Pintor"
+   },
+   "desc": {
+    "en": "He won the Archibald Prize twice (1987, 1995) and the Wynne Prize twice (1990, 1996), known for landscapes and self-portraits. QUT opened the William Robinson Gallery at Old Government House in 2009.",
+    "pt": "Ganhou o Archibald Prize duas vezes (1987 e 1995) e o Wynne Prize duas vezes (1990 e 1996), conhecido por paisagens e autorretratos. A QUT abriu a William Robinson Gallery na Old Government House em 2009."
+   },
+   "tie": {
+    "en": "Born in Brisbane, where he taught art and lived for most of his life",
+    "pt": "Nasceu em Brisbane, onde deu aulas de arte e viveu a maior parte da vida"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/William_Robinson_(Australian_painter)"
+    }
+   ],
+   "sources": [
+    {
+     "t": "William Robinson (Australian painter) — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/William_Robinson_(Australian_painter)"
+    },
+    {
+     "t": "Vale William Robinson — Queensland Art Gallery | Gallery of Modern Art",
+     "u": "https://www.qagoma.qld.gov.au/stories/vale-william-robinson"
+    }
+   ]
+  },
+  {
+   "name": "Li Cunxin",
+   "slug": "li-cunxin",
+   "cat": "letters",
+   "born": 1961,
+   "role": {
+    "en": "Dancer, author and ballet director",
+    "pt": "Bailarino, escritor e diretor de balé"
+   },
+   "desc": {
+    "en": "Born in rural China, he danced with leading companies abroad and told his story in the memoir Mao's Last Dancer (2003), later a feature film. He was artistic director of Queensland Ballet from 2012 to 2023.",
+    "pt": "Nascido na China rural, dançou em grandes companhias no exterior e contou sua história no livro de memórias Mao's Last Dancer (2003), depois adaptado para o cinema. Foi diretor artístico do Queensland Ballet de 2012 a 2023."
+   },
+   "tie": {
+    "en": "Based in Brisbane, where he led Queensland Ballet",
+    "pt": "Mora em Brisbane, onde dirigiu o Queensland Ballet"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Li_Cunxin"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Li Cunxin — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Li_Cunxin"
+    },
+    {
+     "t": "Celebrating Li Cunxin AO — Queensland Ballet",
+     "u": "https://www.queenslandballet.com.au/news/celebrating-li"
+    },
+    {
+     "t": "Mao's Last Dancer Li Cunxin retiring from Qld Ballet — AAP",
+     "u": "https://aapnews.aap.com.au/news/mao-s-last-dancer-li-cunxin-retiring-from-qld-ballet"
+    }
+   ]
+  },
+  {
+   "name": "Kerry O'Brien",
+   "slug": "kerry-obrien",
+   "cat": "media",
+   "born": 1945,
+   "role": {
+    "en": "Journalist and television presenter",
+    "pt": "Jornalista e apresentador de TV"
+   },
+   "desc": {
+    "en": "He edited and hosted the ABC's 7.30 Report for 15 years and later Four Corners, won six Walkley Awards and was named a Queensland Great in 2011.",
+    "pt": "Editou e apresentou o 7.30 Report, da ABC, por 15 anos e depois o Four Corners, ganhou seis prêmios Walkley e foi nomeado Queensland Great em 2011."
+   },
+   "tie": {
+    "en": "Born in Brisbane; began his career as a cadet in Channel Nine's Brisbane newsroom",
+    "pt": "Nasceu em Brisbane; começou a carreira como estagiário na redação do Channel Nine em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Kerry_O%27Brien_(journalist)"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Kerry O'Brien (journalist) — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Kerry_O%27Brien_(journalist)"
+    },
+    {
+     "t": "Queensland Greats winners and recipients — Queensland Government",
+     "u": "https://www.qld.gov.au/government/events-awards-sponsorship/awards/qld-day-awards/queensland-greats-winners-and-recipients"
+    },
+    {
+     "t": "Citation: Mr Kerry O'Brien — The University of Queensland",
+     "u": "https://news.uq.edu.au/2011-12-05-citation-mr-kerry-obrien"
+    }
+   ]
+  },
+  {
+   "name": "Leigh Sales",
+   "slug": "leigh-sales",
+   "cat": "media",
+   "born": 1973,
+   "role": {
+    "en": "ABC journalist and presenter",
+    "pt": "Jornalista e apresentadora da ABC"
+   },
+   "desc": {
+    "en": "She hosted the ABC's current affairs program 7.30 from 2011 to 2022 and then Australian Story, has won three Walkley Awards and has written several books.",
+    "pt": "Apresentou o programa jornalístico 7.30, da ABC, de 2011 a 2022 e depois o Australian Story, ganhou três prêmios Walkley e escreveu vários livros."
+   },
+   "tie": {
+    "en": "Born in Brisbane; went to Aspley State High School and QUT, and joined the ABC in Brisbane in 1995",
+    "pt": "Nasceu em Brisbane; estudou na Aspley State High School e na QUT e entrou na ABC em Brisbane em 1995"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Leigh_Sales"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Leigh Sales — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Leigh_Sales"
+    },
+    {
+     "t": "Leigh Sales — Griffith University",
+     "u": "https://news.griffith.edu.au/2022/07/14/leigh-sales/"
+    }
+   ]
+  },
+  {
+   "name": "George Negus",
+   "slug": "george-negus",
+   "cat": "media",
+   "born": 1942,
+   "died": 2024,
+   "role": {
+    "en": "Journalist and television presenter",
+    "pt": "Jornalista e apresentador de TV"
+   },
+   "desc": {
+    "en": "He reported for the ABC's This Day Tonight, was a founding presenter of Nine's 60 Minutes (1979–1986) and later hosted Foreign Correspondent and other programs on international affairs.",
+    "pt": "Foi repórter do This Day Tonight, da ABC, um dos apresentadores fundadores do 60 Minutes, do Nine (1979–1986), e depois comandou o Foreign Correspondent e outros programas sobre assuntos internacionais."
+   },
+   "tie": {
+    "en": "Born in Brisbane; went to school in Inala and Indooroopilly and studied journalism at UQ",
+    "pt": "Nasceu em Brisbane; estudou em Inala e Indooroopilly e fez jornalismo na UQ"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/George_Negus"
+    }
+   ],
+   "sources": [
+    {
+     "t": "George Negus — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/George_Negus"
+    },
+    {
+     "t": "Journalist and presenter George Negus dies at 82 — SBS News",
+     "u": "https://www.sbs.com.au/news/article/journalist-and-presenter-george-negus-dies-at-82/qzl9rkivz"
+    }
+   ]
+  },
+  {
+   "name": "Phil Dickie",
+   "slug": "phil-dickie",
+   "cat": "media",
+   "born": 1955,
+   "role": {
+    "en": "Investigative journalist",
+    "pt": "Jornalista investigativo"
+   },
+   "desc": {
+    "en": "His 1987 Courier-Mail reports on police and illegal brothels helped trigger the Fitzgerald Inquiry into corruption in Queensland. He won the Gold Walkley that year and was named a Queensland Great in 2017.",
+    "pt": "Suas reportagens de 1987 no Courier-Mail sobre a polícia e bordéis ilegais ajudaram a desencadear o Fitzgerald Inquiry, a investigação sobre corrupção em Queensland. Ganhou o Gold Walkley naquele ano e foi nomeado Queensland Great em 2017."
+   },
+   "tie": {
+    "en": "Born in bayside Brisbane; reported for The Courier-Mail from 1982 to 1990",
+    "pt": "Nasceu na região da baía de Brisbane; foi repórter do The Courier-Mail de 1982 a 1990"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Phil_Dickie"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Phil Dickie — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Phil_Dickie"
+    },
+    {
+     "t": "Queensland Greats winners and recipients — Queensland Government",
+     "u": "https://www.qld.gov.au/government/events-awards-sponsorship/awards/qld-day-awards/queensland-greats-winners-and-recipients"
+    },
+    {
+     "t": "Fitzgerald Inquiry — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Fitzgerald_Inquiry"
+    }
+   ]
+  },
+  {
+   "name": "Madonna King",
+   "slug": "madonna-king",
+   "cat": "media",
+   "role": {
+    "en": "Journalist, broadcaster and author",
+    "pt": "Jornalista, radialista e escritora"
+   },
+   "desc": {
+    "en": "She presented Mornings on ABC Radio Brisbane from 2006 to 2011 and has written books including Being 14 (2017) and biographies of scientist Ian Frazer and others.",
+    "pt": "Apresentou o Mornings da ABC Radio Brisbane de 2006 a 2011 e escreveu livros como Being 14 (2017) e biografias do cientista Ian Frazer, entre outros."
+   },
+   "tie": {
+    "en": "Brisbane-based journalist",
+    "pt": "Jornalista radicada em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Madonna_King"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Madonna King — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Madonna_King"
+    },
+    {
+     "t": "Madonna King — Hachette Australia",
+     "u": "https://www.hachette.com.au/madonna-king/"
+    },
+    {
+     "t": "Madonna King — University of Queensland Press",
+     "u": "https://www.uqp.com.au/authors/madonna-king"
+    }
+   ]
+  },
+  {
+   "name": "Catherine McNeil",
+   "slug": "catherine-mcneil",
+   "cat": "fashion",
+   "born": 1989,
+   "role": {
+    "en": "Fashion model",
+    "pt": "Modelo"
+   },
+   "desc": {
+    "en": "She won Girlfriend magazine's model search at 14 and rose to international prominence in 2007, appearing in campaigns for houses such as Versace and Dolce & Gabbana. Vogue Paris named her among the top 30 models of the 2000s.",
+    "pt": "Venceu o concurso de modelos da revista Girlfriend aos 14 anos e ganhou projeção internacional em 2007, em campanhas de grifes como Versace e Dolce & Gabbana. A Vogue Paris a incluiu entre as 30 principais modelos dos anos 2000."
+   },
+   "tie": {
+    "en": "From Brisbane's southern suburbs",
+    "pt": "Vem dos subúrbios do sul de Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Catherine_McNeil"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Catherine McNeil — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Catherine_McNeil"
+    },
+    {
+     "t": "Icons: Catherine McNeil — models.com",
+     "u": "https://models.com/mdx/icons-catherine-mcneil"
+    }
+   ]
+  },
+  {
+   "name": "Elaine George",
+   "slug": "elaine-george",
+   "cat": "fashion",
+   "role": {
+    "en": "Model",
+    "pt": "Modelo"
+   },
+   "desc": {
+    "en": "In September 1993 she became the first Aboriginal model on the cover of Vogue Australia, in her first modelling job, and in 2022 she became the first Aboriginal woman to cover the magazine twice.",
+    "pt": "Em setembro de 1993 tornou-se a primeira modelo aborígene na capa da Vogue Australia, em seu primeiro trabalho como modelo, e em 2022 a primeira mulher aborígene a estampar a capa da revista duas vezes."
+   },
+   "tie": {
+    "en": "Grew up in Inala, in Brisbane's south-west",
+    "pt": "Cresceu em Inala, no sudoeste de Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Elaine_George"
+    },
+    {
+     "t": "Instagram",
+     "u": "https://www.instagram.com/theelainegeorge"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Elaine George — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Elaine_George"
+    },
+    {
+     "t": "First Aboriginal Vogue cover model back on the catwalk after 20 years — SBS NITV",
+     "u": "https://www.sbs.com.au/nitv/article/first-aboriginal-vogue-cover-model-back-on-the-catwalk-after-20-years/bzuhrow79"
+    },
+    {
+     "t": "Elaine George ahead of Brisbane Fashion Festival finale — National Indigenous Times",
+     "u": "https://nit.com.au/24-08-2023/7351/take-the-past-and-the-present-and-make-a-future-for-yourself-elaine-george-reveals-all-ahead-of-brisbane-fashion-festival-finale"
+    }
+   ]
+  },
+  {
+   "name": "Percy Savage",
+   "slug": "percy-savage",
+   "cat": "fashion",
+   "born": 1926,
+   "died": 2008,
+   "role": {
+    "en": "Fashion publicist and designer",
+    "pt": "Assessor de imprensa de moda e estilista"
+   },
+   "desc": {
+    "en": "In 1951 he became Lanvin's head of publicity in Paris, the first public relations post in haute couture, and in 1954 he dressed Elizabeth Taylor in Lanvin and told the press, a move seen as the start of celebrity fashion publicity.",
+    "pt": "Em 1951 tornou-se chefe de publicidade da Lanvin, em Paris, o primeiro cargo de relações públicas da alta-costura, e em 1954 vestiu Elizabeth Taylor de Lanvin e avisou a imprensa, gesto visto como o início da publicidade de moda com celebridades."
+   },
+   "tie": {
+    "en": "Born in Brisbane and grew up on a fruit farm in Brookfield",
+    "pt": "Nasceu em Brisbane e cresceu num sítio de frutas em Brookfield"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Percy_Savage"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Percy Savage — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Percy_Savage"
+    },
+    {
+     "t": "The life and times of Percy Savage: A Savage Life in Fashion — Female.com.au",
+     "u": "https://female.com.au/percy-savage-a-savage-life-in-fashion.htm"
+    }
+   ]
+  },
+  {
+   "name": "Keri Craig-Lee",
+   "slug": "keri-craig-lee",
+   "cat": "fashion",
+   "born": 1958,
+   "role": {
+    "en": "Fashion designer and retailer",
+    "pt": "Estilista e empresária do varejo de moda"
+   },
+   "desc": {
+    "en": "She launched the Keri Craig label in 1977, became the first inductee into the Queensland retailers' hall of fame in 1987 and runs the Keri Craig Emporium in the Brisbane Arcade. She was named a Queensland Great in 2024.",
+    "pt": "Lançou a marca Keri Craig em 1977, foi a primeira a entrar no hall da fama dos varejistas de Queensland, em 1987, e comanda o Keri Craig Emporium na Brisbane Arcade. Foi nomeada Queensland Great em 2024."
+   },
+   "tie": {
+    "en": "Grew up in Ascot, Brisbane",
+    "pt": "Cresceu em Ascot, Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Keri_Craig-Lee"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Keri Craig-Lee — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Keri_Craig-Lee"
+    },
+    {
+     "t": "Queensland Greats winners and recipients — Queensland Government",
+     "u": "https://www.qld.gov.au/government/events-awards-sponsorship/awards/qld-day-awards/queensland-greats-winners-and-recipients"
+    },
+    {
+     "t": "Keri Craig-Lee OAM — St Margaret's Anglican Girls School",
+     "u": "https://www.stmargarets.qld.edu.au/125/125-notables/keri-craig-lee"
+    }
+   ]
+  }
+ ]
+}

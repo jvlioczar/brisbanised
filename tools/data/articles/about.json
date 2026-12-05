@@ -1,0 +1,92 @@
+{
+ "lede": {
+  "en": "An encyclopedia and a guide to Brisbane in one place, made with far too much enthusiasm and exactly the right number of sources.",
+  "pt": "Uma enciclopédia e um guia de Brisbane em um só lugar, feito com entusiasmo demais e com o número certinho de fontes."
+ },
+ "sections": [
+  {
+   "id": "name",
+   "h": {
+    "en": "Why \"Brisbanised\"",
+    "pt": "Por que \"Brisbanised\""
+   },
+   "p": {
+    "en": "<em>Brisbanised</em> is a made-up, informal word for what happens to people who spend long enough here: they adapt to, or adopt, the lifestyle, culture and quirks of Brisbane. Thongs in winter, an umbrella for the afternoon storm, a CityCat instead of the car, a respectful nod to the ibis at the bin. It is spelled with an <em>s</em>, the Australian way.\n\nThis site was made by a Brisbanerd: someone who got thoroughly Brisbanised by getting to know the city and living in it, and then could not stop collecting facts about it. The symptoms are mild but permanent: checking the radar before leaving home, having opinions about bridges, and calling it Brissie without irony.\n\nThat is the idea of this site: to help anyone, visitor or local, get a little more Brisbanised, by knowing the city, doing what it offers and living in it well.",
+    "pt": "<em>Brisbanised</em> é uma palavra inventada e informal para o que acontece com quem passa tempo suficiente aqui: a pessoa se adapta ao estilo de vida, à cultura e às manias de Brisbane, ou os adota. Chinelo no inverno, guarda-chuva para a tempestade da tarde, CityCat no lugar do carro, um aceno respeitoso para o íbis na lixeira. Escreve-se com <em>s</em>, do jeito australiano.\n\nEste site foi criado por um Brisbanerd: alguém que ficou completamente brisbanizado ao conhecer a cidade e viver nela, e depois não conseguiu mais parar de colecionar fatos sobre ela. Os sintomas são leves, mas permanentes: olhar o radar antes de sair de casa, ter opinião sobre pontes e chamar a cidade de Brissie sem ironia nenhuma.\n\nEssa é a ideia do site: ajudar qualquer pessoa, visitante ou morador, a ficar um pouco mais Brisbanised, conhecendo a cidade, fazendo o que ela oferece e vivendo bem nela."
+   }
+  },
+  {
+   "id": "what",
+   "h": {
+    "en": "What this is",
+    "pt": "O que é isto"
+   },
+   "p": {
+    "en": "Brisbane is a city people arrive in by accident and stay in on purpose. This site is for both: the visitor with three days and the resident with thirty years. It has three faces, and the slogan says them: <strong>to know</strong> (the encyclopedia: history, climate, how the city works), <strong>to do</strong> (the guide: places, parks, beaches, museums, events and the bucket list) and <strong>to live</strong> (the practical side, starting with transport).\n\nEverything sits on one base of data. Each place has its own page, its coordinates, what to know before you go and the sources behind every line. The map and the bucket list are built from that same base, so when a place is added or corrected, it changes everywhere at once.",
+    "pt": "Brisbane é uma cidade em que as pessoas chegam por acaso e ficam de propósito. Este site é para os dois casos: o visitante com três dias e o morador com trinta anos. Ele tem três faces, e o slogan as diz: <strong>para conhecer</strong> (a enciclopédia: história, clima, como a cidade funciona), <strong>para fazer</strong> (o guia: lugares, parques, praias, museus, eventos e a bucket list) e <strong>para viver</strong> (o lado prático, começando pelo transporte).\n\nTudo se apoia em uma só base de dados. Cada lugar tem a própria página, as coordenadas, o que saber antes de ir e as fontes por trás de cada linha. O mapa e a bucket list nascem dessa mesma base, então quando um lugar é acrescentado ou corrigido, muda em todo canto de uma vez."
+   }
+  },
+  {
+   "id": "why",
+   "h": {
+    "en": "Why now",
+    "pt": "Por que agora"
+   },
+   "p": {
+    "en": "Brisbane is about to have the whole world looking its way. The city will host the <a href=\"events/brisbane-2032.html\">2032 Olympic and Paralympic Games</a>, and in the years leading up to them millions of people will search for it: future visitors, athletes and their families, journalists, students and people thinking of moving here.\n\nWhat they find online is often thin, scattered or out of date. This site was made to fill that gap with good content about Brisbane: thorough, accurate and checked against its sources, in one place, and enjoyable to read. If the world is going to look, the city deserves to be well explained.",
+    "pt": "Brisbane está prestes a ter o mundo inteiro olhando para ela. A cidade vai sediar os <a href=\"eventos/brisbane-2032.html\">Jogos Olímpicos e Paralímpicos de 2032</a>, e nos anos até lá milhões de pessoas vão procurar informações sobre ela: futuros visitantes, atletas e suas famílias, jornalistas, estudantes e quem pensa em se mudar para cá.\n\nO que se encontra na internet muitas vezes é pouco, espalhado ou desatualizado. Este site nasceu para preencher essa lacuna com bom conteúdo sobre Brisbane: completo, correto, conferido nas fontes, reunido em um só lugar e gostoso de ler. Se o mundo vai olhar, a cidade merece ser bem explicada."
+   }
+  },
+  {
+   "id": "az",
+   "h": {
+    "en": "A to Z index",
+    "pt": "Índice de A a Z"
+   },
+   "p": {
+    "en": "Looking for something specific? The A to Z index lists every place, event and topic in this guide in alphabetical order. Jump straight to a letter or type in the search box.",
+    "pt": "Procurando algo específico? O índice de A a Z lista todos os lugares, eventos e temas deste guia em ordem alfabética. Pule direto para uma letra ou digite na busca."
+   },
+   "link": {
+    "route": "az",
+    "label": {
+     "en": "Open the A to Z index",
+     "pt": "Abrir o índice de A a Z"
+    }
+   }
+  },
+  {
+   "id": "scope",
+   "h": {
+    "en": "Where Brisbane ends",
+    "pt": "Onde Brisbane termina"
+   },
+   "p": {
+    "en": "We use Greater Brisbane, the way the Australian Bureau of Statistics does: the City of Brisbane plus Logan, Ipswich, Moreton Bay and Redland. That brings in the bayside beaches, the sand islands and the mountains, which are part of life here even when they sit outside the council boundary. Each entry says which region it belongs to. The Gold Coast and the Sunshine Coast are their own places and stay out.",
+    "pt": "Usamos a Grande Brisbane, como faz o Australian Bureau of Statistics: a City of Brisbane mais Logan, Ipswich, Moreton Bay e Redland. Isso traz as praias da baía, as ilhas de areia e as montanhas, que fazem parte da vida daqui mesmo ficando fora do limite da prefeitura. Cada entrada diz a que região pertence. Gold Coast e Sunshine Coast são lugares próprios e ficam de fora."
+   }
+  },
+  {
+   "id": "language",
+   "h": {
+    "en": "Two languages",
+    "pt": "Duas línguas"
+   },
+   "p": {
+    "en": "The site is written in English, with a full Portuguese version at /pt/ for the Brazilian community that calls Brisbane home. Both versions are written, not machine-translated, and both are updated together.",
+    "pt": "O site é escrito em inglês, com uma versão completa em português em /pt/ para a comunidade brasileira que chama Brisbane de casa. As duas versões são escritas, não traduzidas por máquina, e são atualizadas juntas."
+   }
+  },
+  {
+   "id": "animals",
+   "h": {
+    "en": "Animals",
+    "pt": "Animais"
+   },
+   "p": {
+    "en": "This guide does not list events or venues built on using animals. That means horse and greyhound racing, rodeos, livestock shows and competitions, zoos, aquariums, animal rides and circuses with animals, even when they are famous and even when every other guide lists them. Where it matters for context, we may mention that such an event exists, but we do not recommend it or link to it.\n\nWild animals seen in their own habitat, such as the birds of the wetlands or the koalas of the bushland reserves, are part of Brisbane and are celebrated here. Genuine rescue sanctuaries that do not breed, trade or perform with animals may be included.",
+    "pt": "Este guia não lista eventos ou locais baseados no uso de animais. Isso inclui corridas de cavalos e de galgos, rodeios, exposições e competições de animais de criação, zoológicos, aquários, passeios montados em animais e circos com animais, mesmo quando são famosos e mesmo quando todos os outros guias os listam. Quando importa para o contexto, podemos mencionar que tal evento existe, mas não o recomendamos nem linkamos.\n\nAnimais selvagens vistos no próprio habitat, como as aves das áreas úmidas ou os coalas das reservas de mata, fazem parte de Brisbane e são celebrados aqui. Santuários de resgate genuínos, que não criam, não comercializam e não fazem espetáculo com animais, podem ser incluídos."
+   }
+  }
+ ]
+}

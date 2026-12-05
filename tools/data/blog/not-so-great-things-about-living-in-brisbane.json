@@ -1,0 +1,474 @@
+{
+ "slug": "not-so-great-things-about-living-in-brisbane",
+ "order": 26,
+ "date": "2026-11-30",
+ "title": {
+  "en": "The not-so-great things about living in Brisbane",
+  "pt": "As partes não tão boas de morar em Brisbane"
+ },
+ "dek": {
+  "en": "Rent, mortgages, traffic, storms, the sun and the mosquitoes: an honest and still affectionate list of what is hard about life in the river city, with the numbers, the context and what helps.",
+  "pt": "Aluguel, financiamento, trânsito, temporais, o sol e os mosquitos: uma lista sincera, e ainda assim carinhosa, do que é difícil na vida na cidade do rio, com os números, o contexto e o que ajuda."
+ },
+ "image": "File:Storm over the Brisbane city centre.jpg",
+ "intro": {
+  "en": "Every city has its small print, and Brisbane's is written in humidity. This blog is openly fond of the river city, but a guide that only sang its praises would not be much of a guide, and anyone about to sign a lease here deserves the full picture. So this is the honest companion to our post on the great things about living in Brisbane: the parts that cost money, patience or sunscreen.\n\nEach item comes with numbers from named sources and their dates, a comparison with other Australian capitals where that is fair, and, where possible, something that helps. Several of these are not Brisbane problems at all but Australian or Queensland ones, and some are getting better; the text says so when they are. None of it is a reason to stay away. All of it is worth knowing.",
+  "pt": "Toda cidade tem suas letras miúdas, e as de Brisbane vêm escritas em umidade. Este blog não esconde o carinho pela cidade do rio, mas um guia que só fizesse elogios não serviria muito como guia, e quem está prestes a assinar um contrato de aluguel aqui merece ver o quadro inteiro. Por isso, este é o parceiro sincero do nosso post sobre as coisas boas de morar em Brisbane: as partes que custam dinheiro, paciência ou protetor solar.\n\nCada item traz números de fontes identificadas, com data, uma comparação com as outras capitais australianas quando ela é justa e, sempre que possível, algo que ajuda. Vários destes pontos nem são problemas de Brisbane, e sim da Austrália ou de Queensland, e alguns estão melhorando; o texto avisa quando é o caso. Nada disso é motivo para fugir. Tudo isso vale a pena saber."
+ },
+ "items": [
+  {
+   "title": {
+    "en": "Rent takes a big bite",
+    "pt": "O aluguel morde forte"
+   },
+   "text": {
+    "en": "Housing is the biggest bill in most Brisbane budgets, and renters feel it first. According to the Residential Tenancies Authority (RTA), the median weekly rent on new bonds across Queensland was $650 at 30 June 2026, up from $370 in 2020: a rise of about three quarters in six years. Advertised rents in Brisbane run higher still. SQM Research put the city's combined asking rent at about $754 a week in September 2026, 7.2% more than a year earlier; bonds and listings measure different things, hence the gap. Empty rentals are scarce too: SQM counted a vacancy rate of 0.9% in September and 1.0% in October 2026, while the Real Estate Institute of Queensland calls 2.6% to 3.5% a healthy market, so expect company at inspections. The fairer news: since 6 June 2024, Queensland law lets the rent on a property rise only once in any 12 months, even when the tenant or the owner changes, and SQM's national vacancy rate edged up during 2026. Tip: compare any asking rent with the RTA's median rents quick finder for that postcode, and make sure your bond is lodged with the RTA.",
+    "pt": "A moradia é a maior conta no orçamento de quase todo mundo em Brisbane, e quem aluga sente primeiro. Segundo a Residential Tenancies Authority (RTA), o órgão estadual de locação, o aluguel semanal mediano dos novos contratos em Queensland era de 650 dólares em 30 de junho de 2026, contra 370 em 2020: uma alta de cerca de três quartos em seis anos. Nos anúncios de Brisbane o valor é ainda maior. A SQM Research calculou o aluguel pedido na cidade, somando casas e apartamentos, em cerca de 754 dólares por semana em setembro de 2026, 7,2% a mais que um ano antes; contratos registrados e anúncios medem coisas diferentes, daí a diferença. Imóvel vago também é raridade: a SQM contou uma taxa de vacância de 0,9% em setembro e de 1,0% em outubro de 2026, enquanto o Real Estate Institute of Queensland considera saudável um mercado entre 2,6% e 3,5%, então não estranhe a fila na visita. A notícia mais justa: desde 6 de junho de 2024, a lei de Queensland só permite reajustar o aluguel de um imóvel uma vez a cada 12 meses, mesmo que mude o inquilino ou o dono, e a vacância nacional medida pela SQM subiu um pouco ao longo de 2026. Dica: compare qualquer aluguel pedido com o median rents quick finder da RTA para aquele código postal e confirme que a sua caução (bond) foi depositada na RTA."
+   },
+   "image": "File:Queenslander style house in Sherwood, Queensland, 2022, 01.jpg",
+   "sources": [
+    {
+     "t": "RTA Annual Report 2025–26 — Residential Tenancies Authority",
+     "u": "https://www.rta.qld.gov.au/sites/default/files/2026-09/RTA-Annual-Report-2025-26.pdf"
+    },
+    {
+     "t": "Median rents quick finder — Residential Tenancies Authority",
+     "u": "https://www.rta.qld.gov.au/forms-resources/rta-data-releases/median-rents-quick-finder"
+    },
+    {
+     "t": "New rental laws commenced 6 June 2024 — Residential Tenancies Authority",
+     "u": "https://www.rta.qld.gov.au/news/2024/06/17/new-rental-laws-commenced-6-june-2024"
+    },
+    {
+     "t": "Sydney leads easing rental conditions while smaller capitals stay tight — Australian Broker News",
+     "u": "https://www.brokernews.com.au/news/breaking-news/sydney-leads-easing-rental-conditions-while-smaller-capitals-stay-tight-290136.aspx"
+    },
+    {
+     "t": "Rental vacancy rate rises to 1.5% as Sydney and Melbourne ease — Australian Broker News",
+     "u": "https://www.brokernews.com.au/news/breaking-news/rental-vacancy-rate-rises-to-1-5-as-sydney-and-melbourne-ease-290337.aspx"
+    },
+    {
+     "t": "Rental vacancy rates — PropertyUpdate",
+     "u": "https://propertyupdate.com.au/rental-vacancy-rates/"
+    },
+    {
+     "t": "Low vacancy rates are the new normal, says REIQ — Real Estate Institute of Queensland",
+     "u": "https://www.reiq.com/resources/media-releases/low-vacancy-rates-are-the-new-normal-says-reiq"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Buying a home is a long climb",
+    "pt": "Comprar a casa própria é uma escalada longa"
+   },
+   "text": {
+    "en": "If renting bites, buying asks for a long run-up. Domain's House Price Report put Brisbane's median house price at about $1.15 million in the September quarter of 2026, and that was after a fall of 5.4% in three months, the city's first quarterly drop in almost four years; Cotality's index showed values still sliding in October, down 2.0% in the month. The falls start from a very high base, though. Cotality's Housing Affordability Report, produced with the Australian National University, found that the typical Brisbane dwelling was worth 8.8 times the median household income in September 2025, up from 5.5 five years earlier, and that saving a 20% deposit from 15% of income took 11.7 years, or 12.9 years for a house. Sydney remains the least affordable capital on these measures, but the same report ranked Brisbane third-least affordable and named it, with Adelaide and Perth, among the markets where affordability had worsened most. Units are the gentler way in, at 6.9 times income. This guide describes the market and gives no financial advice; for the transfer duty concessions on a first home, see the Queensland Revenue Office or our taxes page.",
+    "pt": "Se alugar já dói, comprar exige fôlego de maratonista. O House Price Report do Domain colocou a mediana das casas de Brisbane em cerca de 1,15 milhão de dólares no trimestre de setembro de 2026, e isso depois de uma queda de 5,4% em três meses, a primeira queda trimestral da cidade em quase quatro anos; o índice da Cotality mostrava os valores ainda escorregando em outubro, 2,0% a menos no mês. Só que a queda parte de um patamar altíssimo. O Housing Affordability Report da Cotality, feito com a Australian National University, calculou que o imóvel típico de Brisbane valia 8,8 vezes a renda familiar mediana em setembro de 2025, contra 5,5 cinco anos antes, e que juntar uma entrada de 20% guardando 15% da renda levava 11,7 anos, ou 12,9 anos no caso de uma casa. Sydney continua sendo a capital menos acessível por essas medidas, mas o mesmo relatório pôs Brisbane em terceiro lugar entre as menos acessíveis e a citou, junto com Adelaide e Perth, entre os mercados onde a situação mais piorou. Os apartamentos são a porta de entrada mais suave, a 6,9 vezes a renda. Este guia descreve o mercado e não dá conselho financeiro; para as isenções do imposto de transmissão (transfer duty) na compra do primeiro imóvel, veja o Queensland Revenue Office ou a nossa página de impostos."
+   },
+   "image": "File:House in Red Hill, Queensland 01.jpg",
+   "sources": [
+    {
+     "t": "Housing Affordability Report, November 2025 — Cotality",
+     "u": "https://discover.cotality.com/hubfs/Article-Reports/2511-Cotality-Housing-Affordability-Report-November-FINAL.pdf"
+    },
+    {
+     "t": "Brisbane's housing boom impoverishes buyers, tenants — MacroBusiness",
+     "u": "https://www.macrobusiness.com.au/2025/11/brisbanes-housing-boom-impoverishes-buyers-tenants"
+    },
+    {
+     "t": "Capital city house prices fall together for first time in 15 years — Mortgage Professional Australia",
+     "u": "https://www.mpamag.com/au/news/general/capital-city-house-prices-fall-together-for-first-time-in-15-years/594486"
+    },
+    {
+     "t": "House prices suffer record fall as all capital cities slide — The Urban Developer",
+     "u": "https://www.theurbandeveloper.com/articles/domain-home-prices-q3-2026-record-decline-all-capitals"
+    },
+    {
+     "t": "Downturn broadens as Brisbane and Perth lead the decline — Cotality",
+     "u": "https://www.cotality.com/au/insights/articles/housing-downturn-broadens-as-brisbane-and-perth-lead-the-decline"
+    },
+    {
+     "t": "First home concession — Queensland Revenue Office",
+     "u": "https://qro.qld.gov.au/duties/transfer-duty/concessions/homes/first-home/"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Everyday prices keep climbing",
+    "pt": "O custo de vida não dá trégua"
+   },
+   "text": {
+    "en": "Prices climbed fast across Australia in 2026, and Brisbane did not escape. The Australian Bureau of Statistics (ABS) measured annual inflation of 4.7% in Brisbane in the 12 months to October 2026, against 4.9% for the eight capital cities combined. Reading the same release, the Queensland Government Statistician's Office notes that transport made the biggest contribution in Brisbane, with automotive fuel up 30.2% over the year; nationally, the ABS says electricity rose 25.2%, mainly because federal electricity rebates ended. So Brisbane is not the dearest capital on this measure (in October it had the second-lowest inflation of the eight), just not a cheap one. The everyday consolation is real: a Translink trip still costs 50 cents, whatever the distance.",
+    "pt": "Os preços subiram rápido na Austrália inteira em 2026, e Brisbane não escapou. O Australian Bureau of Statistics (ABS), o IBGE de lá, mediu uma inflação anual de 4,7% em Brisbane nos 12 meses até outubro de 2026, contra 4,9% no conjunto das oito capitais. Lendo os mesmos dados, o Queensland Government Statistician's Office aponta que o transporte foi o grupo que mais pesou em Brisbane, com o combustível 30,2% mais caro em um ano; no país todo, segundo o ABS, a eletricidade subiu 25,2%, principalmente porque acabaram os descontos federais na conta de luz. Ou seja, Brisbane não é a capital mais cara por essa medida (em outubro teve a segunda menor inflação das oito), só não é barata. O consolo do dia a dia existe: qualquer viagem da Translink continua custando 50 centavos, seja qual for a distância."
+   },
+   "sources": [
+    {
+     "t": "Consumer Price Index, Australia, October 2026 — Australian Bureau of Statistics",
+     "u": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/oct-2026"
+    },
+    {
+     "t": "Consumer Price Index, October 2026 — Queensland Government Statistician's Office",
+     "u": "https://www.qgso.qld.gov.au/issues/3441/consumer-price-index-202610.pdf"
+    },
+    {
+     "t": "50 cent fares — Translink",
+     "u": "https://translink.com.au/tickets-and-fares/50-cent-fares"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Traffic: not the worst, far from the best",
+    "pt": "Trânsito: não é o pior, mas está longe de ser o melhor"
+   },
+   "text": {
+    "en": "Brisbane's peak hour is real, especially on the river crossings and the motorways into the city. The TomTom Traffic Index for 2025 gave Brisbane an average congestion level of 40.5%, which means trips took about 40% longer than they would in free-flowing traffic, and placed the city 222nd in its world ranking. A 10 km drive took 19 minutes 40 seconds on average, and TomTom estimates that someone driving in the rush hour lost about 77 hours to traffic over the year. Now the fair part: that was one percentage point better than in 2024, with five fewer hours lost, and TomTom rated Adelaide (55.1%), Melbourne (52.9%), the Gold Coast (48.6%) and Sydney (43.7%) as more congested. Other trackers measure differently, so treat any single figure as a guide rather than a verdict. Tip: travel outside the peaks when you can; when you can't, the Translink app's real-time departures show what the traffic is doing to your bus.",
+    "pt": "O horário de pico de Brisbane existe, e como, sobretudo nas travessias do rio e nas vias expressas que chegam ao centro. O TomTom Traffic Index de 2025 deu a Brisbane um nível médio de congestionamento de 40,5%, ou seja, as viagens levaram cerca de 40% mais tempo do que levariam com o trânsito livre, e colocou a cidade em 222º lugar no ranking mundial. Rodar 10 km levava em média 19 minutos e 40 segundos, e a TomTom estima que quem dirigia no pico perdeu cerca de 77 horas no trânsito ao longo do ano. Agora a parte justa: isso é um ponto percentual melhor que em 2024, com cinco horas a menos perdidas, e a TomTom classificou Adelaide (55,1%), Melbourne (52,9%), a Gold Coast (48,6%) e Sydney (43,7%) como mais congestionadas. Outros medidores usam métodos diferentes, então nenhum número isolado é sentença final. Dica: fuja dos horários de pico quando der; quando não der, os horários em tempo real do app da Translink mostram o que o trânsito está fazendo com o seu ônibus."
+   },
+   "image": "File:Traffic congestion at Riverside Expressway, Brisbane, Queensland, 2021, 01.jpg",
+   "sources": [
+    {
+     "t": "Brisbane traffic report — TomTom Traffic Index",
+     "u": "https://www.tomtom.com/traffic-index/brisbane-traffic/"
+    },
+    {
+     "t": "About the Traffic Index — TomTom",
+     "u": "https://www.tomtom.com/traffic-index/about/"
+    },
+    {
+     "t": "Australia's most traffic-congested city in 2025 has been named — 4X4 Australia",
+     "u": "https://www.4x4australia.com.au/news/australias-most-traffic-congested-city-in-2025"
+    },
+    {
+     "t": "Adelaide has Australia's worst traffic gridlock — Starts at 60",
+     "u": "https://startsat60.com/media/adelaide-has-australias-worst-traffic-gridlock"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Off the main lines, the car still rules",
+    "pt": "Longe das linhas principais, o carro ainda manda"
+   },
+   "text": {
+    "en": "Greater Brisbane spreads across five councils and a great many low-rise suburbs, and away from the busways and rail lines a lot of daily life is organised around the car. At the 2021 Census, the most recent with published results, 55.1% of employed people in Greater Brisbane drove themselves to work on Census day, against 2.0% who took the train and 2.5% the bus; 17.4% worked from home, in a count taken during the pandemic. Households averaged 1.9 registered vehicles, and only 6.3% had none. The picture is moving: in figures released in February 2026, the Queensland Government said public transport use in Brisbane was 22% higher than before the 50-cent fares, and the Brisbane Metro and Cross River Rail add capacity. Tip: before you choose a suburb, plan the weekday commute in the Translink app at peak hour, not on a quiet Sunday.",
+    "pt": "A Grande Brisbane se espalha por cinco prefeituras e um sem-fim de bairros de casas baixas, e, longe dos corredores de ônibus e das linhas de trem, boa parte da rotina gira em torno do carro. No Censo de 2021, o mais recente com resultados publicados, 55,1% das pessoas empregadas na Grande Brisbane foram trabalhar dirigindo o próprio carro no dia do censo, contra 2,0% de trem e 2,5% de ônibus; 17,4% trabalharam de casa, numa contagem feita em plena pandemia. Os domicílios tinham em média 1,9 veículo registrado, e só 6,3% não tinham nenhum. O quadro está mudando: em números divulgados em fevereiro de 2026, o governo de Queensland informou que o uso do transporte público em Brisbane estava 22% acima do período anterior às tarifas de 50 centavos, e o Brisbane Metro e o Cross River Rail aumentam a capacidade. Dica: antes de escolher o bairro, simule no app da Translink o trajeto de um dia útil em horário de pico, e não num domingo tranquilo."
+   },
+   "sources": [
+    {
+     "t": "2021 Census QuickStats: Greater Brisbane — Australian Bureau of Statistics",
+     "u": "https://abs.gov.au/census/find-census-data/quickstats/2021/3GBRI"
+    },
+    {
+     "t": "LNP's Permanent 50 Cent Fares delivers savings and drives up patronage — Queensland Government",
+     "u": "https://statements.qld.gov.au/statements/104473"
+    },
+    {
+     "t": "Brisbane Metro — Brisbane City Council",
+     "u": "https://metro.brisbane.qld.gov.au/"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Pardon the dust: a city under construction",
+    "pt": "Desculpe o transtorno: cidade em obras"
+   },
+   "text": {
+    "en": "Brisbane is building for the 2032 Olympic and Paralympic Games and for the decades after them, and in the meantime there are fences, detours and closures. Cross River Rail, the new line in twin tunnels under the river and the CBD, is expected to open in 2029; until then its delivery authority keeps announcing disruptions, such as major track closures on the Beenleigh and Gold Coast lines, evenings without trains between Northgate and Shorncliffe, and stations closed for works. Since 1 June 2026, the Games Independent Infrastructure Coordination Authority (GIICA) has held Victoria Park in Herston to build the new 63,000-seat Brisbane Stadium; the state says about two thirds of the park will be green and public space once it is finished, and Concrete Playground expects the site to stay fenced for about five years. The reward, if the timetables hold, is a faster and better-connected city. Tip: check Cross River Rail's disruptions page and Translink's service updates before weekend trips.",
+    "pt": "Brisbane está se construindo para os Jogos Olímpicos e Paralímpicos de 2032 e para as décadas seguintes, e enquanto isso o que não falta é tapume, desvio e interdição. O Cross River Rail, a nova linha de trem em túneis duplos sob o rio e o centro, deve abrir em 2029; até lá, a autoridade responsável pela obra vive anunciando interrupções, como grandes fechamentos de via nas linhas de Beenleigh e da Gold Coast, noites sem trem entre Northgate e Shorncliffe e estações fechadas para obras. Desde 1º de junho de 2026, a Games Independent Infrastructure Coordination Authority (GIICA) ocupa o Victoria Park, em Herston, para construir o novo Brisbane Stadium, de 63 mil lugares; o governo estadual diz que cerca de dois terços do parque serão área verde e pública quando tudo ficar pronto, e o Concrete Playground calcula uns cinco anos de tapume. A recompensa, se os prazos se cumprirem, é uma cidade mais rápida e mais bem conectada. Dica: antes de sair no fim de semana, confira a página de interrupções do Cross River Rail e os avisos da Translink."
+   },
+   "image": "File:Cross River Rail worksite Albert St and Charlotte St Brisbane L1010084.jpg",
+   "sources": [
+    {
+     "t": "Cross River Rail — Cross River Rail Delivery Authority",
+     "u": "https://crossriverrail.qld.gov.au/"
+    },
+    {
+     "t": "Cross River Rail — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Cross_River_Rail"
+    },
+    {
+     "t": "New era for Victoria Park begins for 2032 and beyond — Queensland Government",
+     "u": "https://statements.qld.gov.au/statements/105194"
+    },
+    {
+     "t": "Victoria Park Stadium: construction begins on Brisbane 2032 site — Concrete Playground",
+     "u": "https://concreteplayground.com/brisbane/travel-leisure/leisure/the-fences-are-up-at-victoria-park-construction-on-brisbanes-2032-olympic-stadium-has-officially-begun/amp"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Summer is sticky",
+    "pt": "O verão é grudento"
+   },
+   "text": {
+    "en": "Brisbane's summer is not the dry, scorching heat of the inland; it is warm and damp, day and night. At the Bureau of Meteorology's city station, with records from 1999, January averages a maximum of 30.4 °C and a minimum of 21.7 °C, so the nights barely cool off, and relative humidity at 9 am averages 63% to 66% from January to March. That moisture is why a 30 °C day here feels heavier than the same number in a drier city. Locals cope with early starts, ceiling fans, air conditioning and a swim. The fair part: the same climate gives Brisbane mild, sunny winters, with July averaging 22.0 °C by day. Tip: the Queensland Government's health advice is to drink water regularly through the day, before you feel thirsty, and, if home has no air conditioning, to spend the hottest hours somewhere that does, such as a library or a shopping centre.",
+    "pt": "O verão de Brisbane não é o calor seco e escaldante do interior: é quente e úmido, de dia e de noite. Na estação do Bureau of Meteorology no centro, com registros desde 1999, janeiro tem máxima média de 30,4 °C e mínima de 21,7 °C, ou seja, a noite quase não refresca, e a umidade relativa às 9 da manhã fica em média entre 63% e 66% de janeiro a março. É essa umidade que faz um dia de 30 °C pesar mais aqui do que numa cidade de clima seco. Quem mora aqui se vira acordando cedo, com ventilador de teto, ar-condicionado e um mergulho. A parte justa: o mesmo clima dá a Brisbane invernos amenos e ensolarados, com máxima média de 22,0 °C em julho. Dica: as orientações de saúde do governo de Queensland mandam beber água ao longo do dia, antes de sentir sede, e, se a casa não tiver ar-condicionado, passar as horas mais quentes num lugar que tenha, como uma biblioteca ou um shopping."
+   },
+   "image": "File:Streets Beach at South Bank Parklands, Brisbane 03.jpg",
+   "place_slug": "streets-beach",
+   "sources": [
+    {
+     "t": "Climate statistics for Australian locations: Brisbane (040913) — Bureau of Meteorology",
+     "u": "https://www.bom.gov.au/climate/averages/tables/cw_040913.shtml"
+    },
+    {
+     "t": "Climate of Brisbane — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Climate_of_Brisbane"
+    },
+    {
+     "t": "How to keep cool and stay hydrated — Queensland Government",
+     "u": "https://www.qld.gov.au/health/staying-healthy/environmental/heatsafe/how-to-keep-cool"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Storm season has a flair for drama",
+    "pt": "A temporada de temporais adora um drama"
+   },
+   "text": {
+    "en": "From October, when, in the Queensland Government's words, the state enters its high-risk weather season, and right through summer, a hot, humid afternoon can turn into a thunderstorm with lightning, hail, damaging wind and flash flooding, and be gone within the hour. The storm Brisbane measures the others against struck on 27 November 2014: in about half an hour of afternoon peak traffic, a supercell dropped giant hail on the city, flipped light aircraft at Archerfield and cut power to as many as 108,000 homes and businesses. The Insurance Council of Australia counted about 100,000 claims, nearly two thirds of them for vehicles, and losses of more than a billion dollars. Most storms are far smaller, and they come and go so fast that locals simply plan the afternoon around them. Tip: register for the council's free Brisbane Severe Weather Alert, learn to read the Bureau's Mt Stapylton radar loop, and get the car under cover when a severe thunderstorm warning names your suburb.",
+    "pt": "A partir de outubro, quando, nas palavras do governo de Queensland, o estado entra na sua temporada de clima de alto risco, e pelo verão afora, uma tarde quente e abafada pode virar tempestade, com raios, granizo, vento destruidor e alagamento repentino, e sumir em menos de uma hora. O temporal que serve de régua para todos os outros caiu em 27 de novembro de 2014: em cerca de meia hora, bem no horário de pico da tarde, uma supercélula despejou granizo gigante sobre a cidade, virou aviões pequenos em Archerfield e deixou até 108 mil casas e empresas sem luz. O Insurance Council of Australia contou cerca de 100 mil pedidos de indenização, quase dois terços deles de veículos, e prejuízos acima de um bilhão de dólares. A maioria das tempestades é bem menor, e elas chegam e vão embora tão rápido que quem mora aqui simplesmente planeja a tarde em volta delas. Dica: cadastre-se no Brisbane Severe Weather Alert, o alerta gratuito da prefeitura, aprenda a ler a animação do radar de Mt Stapylton do Bureau e guarde o carro na garagem quando um alerta de tempestade severa citar o seu bairro."
+   },
+   "image": "File:Queen Street Mall water feature during thunderstorm Queen St Brisbane P1050627.jpg",
+   "sources": [
+    {
+     "t": "Storm: Brisbane 2014 — Australian Institute for Disaster Resilience",
+     "u": "https://knowledge.aidr.org.au/resources/storm-brisbane-2014/"
+    },
+    {
+     "t": "2014 Brisbane hailstorm — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/2014_Brisbane_hailstorm"
+    },
+    {
+     "t": "Get Queensland Ready for severe weather — Queensland Government",
+     "u": "https://www.qld.gov.au/government/news-and-publications/newsroom/get-queensland-ready-for-severe-weather"
+    },
+    {
+     "t": "Brisbane Severe Weather Alert Service — Brisbane City Council",
+     "u": "https://bswa.brisbane.qld.gov.au/"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "A river city floods, too",
+    "pt": "Cidade de rio também enche"
+   },
+   "text": {
+    "en": "The Brisbane River gives the city its shape and its best views, and now and then it borrows the ground floor. The Bureau of Meteorology's flood records show the river at the city gauge reaching 5.45 m in January 1974 and 4.46 m in January 2011, the highest peak since 1974. In February 2022 it peaked lower, at 3.85 m, yet record rain sent creeks and overland flow through the suburbs, especially on the northside, and Brisbane City Council counted more than 20,000 properties affected across 179 suburbs. Not every street is exposed, and the council maps the likelihood of flooding address by address. Tip: look up any address on the council's Flood Awareness Map, ideally before you sign a lease or a contract, and keep the state's rule in mind: if it's flooded, forget it.",
+    "pt": "O rio Brisbane dá forma à cidade e rende as melhores vistas, mas de vez em quando pega o térreo emprestado. Os registros de cheias do Bureau of Meteorology mostram o rio chegando a 5,45 m na régua do centro em janeiro de 1974 e a 4,46 m em janeiro de 2011, o pico mais alto desde 1974. Em fevereiro de 2022 ele subiu menos, até 3,85 m, mas uma chuva recorde fez córregos e enxurradas invadirem os bairros, sobretudo na zona norte, e a prefeitura contou mais de 20 mil imóveis atingidos em 179 bairros. Nem toda rua corre risco, e a prefeitura mapeia a probabilidade de alagamento endereço por endereço. Dica: consulte qualquer endereço no Flood Awareness Map da prefeitura, de preferência antes de assinar o aluguel ou a compra, e guarde a regra do estado: if it's flooded, forget it (se está alagado, esqueça)."
+   },
+   "image": "File:1974 Flood level marker at City Botanic Gardens, Brisbane.jpg",
+   "place_slug": "city-botanic-gardens",
+   "sources": [
+    {
+     "t": "Flood warning system for the Brisbane River below Wivenhoe Dam — Bureau of Meteorology",
+     "u": "https://www.bom.gov.au/qld/flood/brochures/brisbane_lower/brisbane_lower.shtml"
+    },
+    {
+     "t": "Known floods in the Brisbane and Bremer River basin — Bureau of Meteorology",
+     "u": "https://www.bom.gov.au/qld/flood/fld_history/brisbane_history.shtml"
+    },
+    {
+     "t": "Brisbane's FloodSmart Future Strategy: 2023 update — Brisbane City Council",
+     "u": "https://www.brisbane.qld.gov.au/content/dam/brisbanecitycouncil/corpwebsite/about-council/documents/brisbanes-floodsmart-future-update-2023.pdf.coredownload.pdf"
+    },
+    {
+     "t": "Flood maps and property reports — Brisbane City Council",
+     "u": "https://www.brisbane.qld.gov.au/community-support-and-safety/natural-disasters-and-emergencies/flooding-in-brisbane/flood-maps-and-reports"
+    },
+    {
+     "t": "If it's flooded, forget it — Get Ready Queensland",
+     "u": "https://www.getready.qld.gov.au/prepare/floodedforgetit"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "The sun means business",
+    "pt": "O sol não está de brincadeira"
+   },
+   "text": {
+    "en": "The Queensland Government puts it plainly: Australia has the highest rate of skin cancer in the world, and Queensland the highest in Australia. The Australian Institute of Health and Welfare's figures point the same way: in 2021, Queensland recorded 79 new melanoma cases per 100,000 people, against 60 nationally (age-standardised rates), and Cancer Council Australia notes that Australia had the world's highest age-standardised melanoma rate in 2020. These are state and national figures, not Brisbane's alone, and they reflect a lifetime of sun. The practical consequence is that sun protection here is a daily habit, not a beach accessory: the radiation agency ARPANSA says Queensland's UV index stays at 3 or above, the level at which protection is recommended, right through winter. Tip: check the daily sun-protection times in the free SunSmart app or the Bureau's forecast, then slip, slop, slap, seek and slide.",
+    "pt": "O governo de Queensland diz sem rodeios: a Austrália tem a maior taxa de câncer de pele do mundo, e Queensland, a maior da Austrália. Os números do Australian Institute of Health and Welfare (AIHW) vão na mesma linha: em 2021, Queensland registrou 79 casos novos de melanoma por 100 mil habitantes, contra 60 na média nacional (taxas padronizadas por idade), e o Cancer Council Australia lembra que a Austrália teve a maior taxa padronizada de melanoma do mundo em 2020. São números do estado e do país, não só de Brisbane, e refletem uma vida inteira de sol. Na prática, protetor solar aqui é hábito diário, não acessório de praia: a agência de radiação ARPANSA informa que o índice UV em Queensland fica em 3 ou mais, o nível a partir do qual a proteção é recomendada, durante todo o inverno. Dica: confira o horário de proteção do dia no app gratuito SunSmart ou na previsão do Bureau e siga o mantra local, slip, slop, slap, seek, slide: camisa, protetor, chapéu, sombra e óculos escuros."
+   },
+   "sources": [
+    {
+     "t": "Skin cancer explained — Queensland Government",
+     "u": "https://www.qld.gov.au/health/staying-healthy/preventing-skin-cancer/skin-cancer-explained"
+    },
+    {
+     "t": "Melanoma of the skin in Australia — Australian Institute of Health and Welfare",
+     "u": "https://www.aihw.gov.au/reports/cancer/cancer-data-in-australia/contents/cancer-data-commentaries/melanoma-of-the-skin-in-australia"
+    },
+    {
+     "t": "Skin cancer incidence and mortality — Cancer Council Australia",
+     "u": "https://www.cancer.org.au/about-us/policy-and-advocacy/prevention/uv-radiation/related-resources/skin-cancer-incidence-and-mortality"
+    },
+    {
+     "t": "Do you still need to check the UV index in winter? — ARPANSA",
+     "u": "https://www.arpansa.gov.au/do-you-still-need-check-uv-index-winter"
+    },
+    {
+     "t": "SunSmart app — SunSmart",
+     "u": "https://www.sunsmart.com.au/resources/sunsmart-app"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "The mosquitoes have a busy calendar",
+    "pt": "Os mosquitos têm agenda cheia"
+   },
+   "text": {
+    "en": "Warm water, coastal saltmarsh and summer rain make south-east Queensland a very comfortable place to be a mosquito. Brisbane City Council says saltmarsh mosquitoes can travel at least 10 km from the wetlands to feed, the females looking for the blood meal they need for their eggs, and that in the warmer months an egg can become an adult in five to six days. The Queensland Government's health advice names three mosquito species, among them the saltmarsh mosquito Aedes vigilax, as the main carriers of Ross River virus, which can cause fever, a rash and joint pain that usually lasts two to six weeks; most Queensland cases occur between February and May. The council runs one of the largest mosquito control programs in Australia, treating the larvae across more than 20,000 hectares of saltmarsh. Tip: around dusk, wear repellent and loose, light-coloured clothes that cover the skin, screen the windows, and tip out any standing water in the backyard.",
+    "pt": "Água morna, brejos salgados na costa e chuva de verão fazem do sudeste de Queensland um lugar muito confortável para ser mosquito. A prefeitura de Brisbane conta que os mosquitos do saltmarsh, esses brejos salgados, voam pelo menos 10 km a partir dos alagados para se alimentar, com as fêmeas atrás do sangue de que precisam para os ovos, e que nos meses quentes um ovo vira mosquito adulto em cinco a seis dias. As orientações de saúde do governo de Queensland apontam três espécies, entre elas o mosquito do saltmarsh Aedes vigilax, como as principais transmissoras do vírus Ross River, que pode causar febre, manchas na pele e dores nas articulações que costumam durar de duas a seis semanas; a maioria dos casos no estado acontece entre fevereiro e maio. A prefeitura mantém um dos maiores programas de controle de mosquitos da Austrália, tratando as larvas em mais de 20 mil hectares de brejos costeiros. Dica: no fim da tarde, repelente e roupa leve, clara e comprida, tela nas janelas e nada de água parada no quintal."
+   },
+   "image": "File:Aedes vigilax.jpg",
+   "sources": [
+    {
+     "t": "Ross River virus — Queensland Government",
+     "u": "https://www.qld.gov.au/health/condition/infections-and-parasites/viral-infections/ross-river-virus"
+    },
+    {
+     "t": "Mosquitoes in Brisbane — Brisbane City Council",
+     "u": "https://brisbane.qld.gov.au/content/dam/brisbanecitycouncil/corpwebsite/environment-and-water/documents/mosquitoes-in-brisbane.pdf.coredownload.pdf"
+    },
+    {
+     "t": "Mosquitoes — Brisbane City Council",
+     "u": "https://brisbane.qld.gov.au/environment-waste/natural-environment/protecting-biodiversity-brisbane/wildlife-brisbane/pest-animals-invasive-species/mosquitoes"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Last drinks come before sunrise",
+    "pt": "A saideira chega antes do sol"
+   },
+   "text": {
+    "en": "Brisbane goes out, but it goes home by the clock. Under Queensland's liquor rules, venues in the safe night precincts (the CBD, Fortitude Valley and the inner west around Caxton Street) can be approved to serve alcohol until 3 am at the latest, and venues elsewhere must stop by 2 am, with 30 minutes' grace to finish the last drink. Each venue's licence sets its actual hours, and plenty close well before that. A bill introduced in 2026 proposes declared extended hours around significant public events. Tip: on weekend nights, NightLink buses leave Fortitude Valley through the small hours, and the Metro runs all night from Friday evening to Sunday evening.",
+    "pt": "Brisbane sai à noite, mas volta para casa no horário. Pelas regras de bebidas alcoólicas de Queensland, bares e casas noturnas das safe night precincts (o centro, Fortitude Valley e a região oeste próxima ao centro, incluindo a Caxton Street) podem ser autorizados a servir álcool até as 3 da manhã, no máximo, e os demais param até as 2, com 30 minutos de tolerância para terminar a saideira. Cada licença define o horário de verdade, e muitos fecham bem antes. Um projeto de lei apresentado em 2026 propõe horários estendidos declarados para grandes eventos públicos. Dica: nas noites de fim de semana, os ônibus NightLink saem de Fortitude Valley de madrugada, e o Metro roda a noite toda de sexta à noite até domingo à noite."
+   },
+   "image": "File:Brunswick Street Mall, Brisbane.jpg",
+   "place_slug": "fortitude-valley",
+   "sources": [
+    {
+     "t": "Drinking safely in Queensland venues — Queensland Government",
+     "u": "https://www.qld.gov.au/health/staying-healthy/alcohol-and-other-drugs/your-rights-and-support/alcohol-and-drug-laws/alcohol-and-the-law"
+    },
+    {
+     "t": "Safe night precincts — Business Queensland",
+     "u": "https://business.qld.gov.au/industries/hospitality-tourism-sport/liquor-gaming/liquor/safe-night-precincts"
+    },
+    {
+     "t": "Liquor and Other Legislation Amendment Bill 2026 — Queensland Legislation",
+     "u": "https://www.legislation.qld.gov.au/view/whole/html/bill.first/bill-2026-033"
+    },
+    {
+     "t": "N555 NightLink timetable — Translink",
+     "u": "https://mobile.translink.com.au/sites/default/files/acquiadam-assets/timetables/260622-555-N555.pdf"
+    },
+    {
+     "t": "Brisbane Metro — Brisbane City Council",
+     "u": "https://metro.brisbane.qld.gov.au/"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Everywhere else is a long way off",
+    "pt": "Todo o resto fica longe"
+   },
+   "text": {
+    "en": "Australia is huge and Brisbane sits towards its eastern edge, so almost everywhere else is a long way off. The nearest other state capital, Sydney, is more than 900 km away by road. Brisbane Airport, a hub for both Qantas and Virgin Australia, flies non-stop to Asia, the Pacific, North America and the Gulf, but, as of November 2026, to no city in South America, Europe or Africa, so those trips need at least one connection. The fair part: the 50-cent trains reach the Gold Coast and the Sunshine Coast hinterland, so the weekend escapes are close even when the big trips are not.",
+    "pt": "A Austrália é enorme e Brisbane fica perto da beirada leste, então quase todo o resto fica longe. A capital estadual mais próxima, Sydney, está a mais de 900 km de estrada. O aeroporto de Brisbane, base tanto da Qantas quanto da Virgin Australia, tem voos sem escala para a Ásia, o Pacífico, a América do Norte e o Golfo Pérsico, mas, em novembro de 2026, para nenhuma cidade da América do Sul, da Europa ou da África, e essas viagens pedem pelo menos uma conexão. A parte justa: os trens de 50 centavos chegam à Gold Coast e ao interior da Sunshine Coast, então as escapadas de fim de semana estão pertinho, mesmo quando as grandes viagens não estão."
+   },
+   "image": "File:Brisbane Airport International Terminal, 2022.jpg",
+   "sources": [
+    {
+     "t": "Brisbane — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Brisbane"
+    },
+    {
+     "t": "Sydney to Brisbane — Lonely Planet",
+     "u": "https://media.lonelyplanet.com/ebookmaps/Australia/sydney-to-brisbane.pdf"
+    },
+    {
+     "t": "Brisbane Airport — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Brisbane_Airport"
+    },
+    {
+     "t": "Non-stop flights from Brisbane (BNE) — FlightConnections",
+     "u": "https://www.flightconnections.com/flights-from-brisbane-bne"
+    },
+    {
+     "t": "Transport in Brisbane — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Transport_in_Brisbane"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Home can be 13 hours away",
+    "pt": "A família pode estar a 13 horas de distância"
+   },
+   "text": {
+    "en": "Brisbane is a city of arrivals: at the 2021 Census, a third of Greater Brisbane's residents had both parents born overseas, according to the Australian Bureau of Statistics. For many of them, family lives on the far side of the clock. Queensland keeps UTC+10 all year, so 8 pm in Brisbane is 7 am in Brasília, which sits at UTC−3 and has not used daylight saving since 2019: a family video call means someone is having breakfast while someone else is heading to bed. Even within Australia, Queensland's lack of daylight saving puts Brisbane an hour behind Sydney and Melbourne from October to April. Distance makes birthdays, weddings and hard news harder, and no statistic fixes that. Tip: the book clubs, events and workshops at the council libraries, the community associations and the city's cultural festivals are where many newcomers start building a second family.",
+    "pt": "Brisbane é uma cidade de chegadas: no Censo de 2021, um terço dos moradores da Grande Brisbane tinha pai e mãe nascidos no exterior, segundo o ABS. Para muitos deles, a família mora do outro lado do relógio. Queensland fica em UTC+10 o ano inteiro, então as 8 da noite em Brisbane são 7 da manhã em Brasília, que está em UTC−3 e não tem horário de verão desde 2019: chamada de vídeo com a família quer dizer que alguém está tomando café da manhã enquanto o outro se prepara para dormir. Até dentro da Austrália, a falta de horário de verão em Queensland deixa Brisbane uma hora atrás de Sydney e Melbourne de outubro a abril. A distância deixa aniversários, casamentos e notícias difíceis ainda mais difíceis, e nenhuma estatística resolve isso. Dica: os clubes do livro, eventos e oficinas das bibliotecas da prefeitura, as associações comunitárias e os festivais culturais da cidade são onde muita gente recém-chegada começa a montar uma segunda família."
+   },
+   "sources": [
+    {
+     "t": "2021 Census QuickStats: Greater Brisbane — Australian Bureau of Statistics",
+     "u": "https://abs.gov.au/census/find-census-data/quickstats/2021/3GBRI"
+    },
+    {
+     "t": "Time in Australia — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Time_in_Australia"
+    },
+    {
+     "t": "Time in Brazil — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Time_in_Brazil"
+    },
+    {
+     "t": "Brisbane libraries — Brisbane City Council",
+     "u": "https://www.brisbane.qld.gov.au/libraries-venues-and-facilities/libraries/brisbane-libraries"
+    }
+   ]
+  }
+ ],
+ "outro": {
+  "en": "That is the small print, and it is worth reading twice. It has not stopped about 2.8 million people from calling Greater Brisbane home, and on a clear winter morning by the river it is easy to see why. For the other side of the ledger, read our post on the <a href=\"great-things-about-living-in-brisbane.html\">great things about living in Brisbane</a>. Then pack sunscreen, repellent and a little patience; the city supplies the rest.",
+  "pt": "Essas são as letras miúdas, e vale a pena lê-las duas vezes. Nada disso impediu cerca de 2,8 milhões de pessoas de chamar a Grande Brisbane de casa, e numa manhã limpa de inverno à beira do rio dá para entender o porquê. Para o outro prato da balança, leia o nosso post sobre as <a href=\"great-things-about-living-in-brisbane.html\">coisas incríveis de morar em Brisbane</a>. Depois é só levar protetor solar, repelente e um pouco de paciência; o resto a cidade providencia."
+ },
+ "cta": {
+  "route": "live",
+  "label": {
+   "en": "Read the practical guide to living here",
+   "pt": "Leia o guia prático para morar aqui"
+  }
+ },
+ "sources": [
+  {
+   "t": "Regional population 2024-25 — Australian Bureau of Statistics",
+   "u": "https://www.abs.gov.au/statistics/people/population/regional-population/2024-25"
+  },
+  {
+   "t": "Housing Affordability Report, November 2025 — Cotality",
+   "u": "https://discover.cotality.com/hubfs/Article-Reports/2511-Cotality-Housing-Affordability-Report-November-FINAL.pdf"
+  },
+  {
+   "t": "Brisbane traffic report — TomTom Traffic Index",
+   "u": "https://www.tomtom.com/traffic-index/brisbane-traffic/"
+  },
+  {
+   "t": "RTA Annual Report 2025–26 — Residential Tenancies Authority",
+   "u": "https://www.rta.qld.gov.au/sites/default/files/2026-09/RTA-Annual-Report-2025-26.pdf"
+  }
+ ]
+}

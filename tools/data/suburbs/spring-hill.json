@@ -1,0 +1,53 @@
+{
+ "slug": "spring-hill",
+ "name": "Spring Hill",
+ "checked": "2026-11-30",
+ "intro": {
+  "en": "Spring Hill rises just north of the CBD, a compact suburb of ridges and hollows where hospitals, schools, offices and apartments share the streets with nineteenth-century cottages. Wickham Terrace, along the ridge facing the city, was once a prime residential address and later became a medical and hospital precinct, and Gregory Terrace is home to Brisbane Grammar School, Brisbane Girls Grammar School and St Joseph's College.\n\nIts best-known landmark is older than the suburb itself: the Old Windmill, built in 1828 for the convict settlement, which Brisbane City Council describes as the oldest surviving European structure in Queensland. Land sales began in 1856. Better-off residents built on the ridges for the views and breezes, while the lower ground was divided into small lots for working families who could walk to jobs in the city and Fortitude Valley. By the late 1890s almost all of Spring Hill was subdivided, and the reservoirs beside the windmill, built in 1871 and 1882, supplied the city with water until 1962.\n\nThe Spring Hill Baths, built in 1886, are still a council pool, described by Brisbane City Council as the oldest surviving swimming bath in the southern hemisphere. Rows of small cottages and terraces survive on the side streets, a reminder of the suburb's working-class past.",
+  "pt": "Spring Hill se ergue logo ao norte do centro, um bairro compacto de cristas e baixadas onde hospitais, escolas, escritórios e apartamentos dividem as ruas com casinhas do século XIX. A Wickham Terrace, no alto do espigão voltado para a cidade, já foi endereço nobre e depois virou um polo médico e hospitalar, e na Gregory Terrace ficam a Brisbane Grammar School, a Brisbane Girls Grammar School e o St Joseph's College.\n\nSeu marco mais famoso é mais antigo que o próprio bairro: o Old Windmill, moinho construído em 1828 para o assentamento de condenados, que a prefeitura de Brisbane descreve como a construção europeia mais antiga preservada em Queensland. A venda de terras começou em 1856. Moradores mais ricos construíram nas cristas por causa da vista e da brisa, enquanto as partes baixas foram divididas em lotes pequenos para famílias operárias que iam a pé trabalhar no centro e em Fortitude Valley. No fim da década de 1890, quase todo o bairro estava loteado, e os reservatórios ao lado do moinho, de 1871 e 1882, abasteceram a cidade até 1962.\n\nO Spring Hill Baths, construído em 1886, continua funcionando como piscina municipal, e a prefeitura o descreve como o mais antigo balneário de natação preservado do hemisfério sul. Fileiras de casinhas e casas geminadas sobrevivem nas ruas laterais, lembrança do passado operário do bairro."
+ },
+ "known_for": [
+  {
+   "en": "The Old Windmill (1828), built for the convict settlement",
+   "pt": "O Old Windmill (1828), construído para o assentamento penal"
+  },
+  {
+   "en": "Spring Hill Baths (1886), still open as a council pool",
+   "pt": "O Spring Hill Baths (1886), ainda aberto como piscina municipal"
+  },
+  {
+   "en": "Wickham Terrace's heritage buildings and medical precinct",
+   "pt": "Os prédios históricos e o polo médico da Wickham Terrace"
+  },
+  {
+   "en": "Brisbane Grammar, Girls Grammar and St Joseph's College on Gregory Terrace",
+   "pt": "Brisbane Grammar, Girls Grammar e St Joseph's College na Gregory Terrace"
+  },
+  {
+   "en": "Nineteenth-century workers' cottages and terraces on small lots",
+   "pt": "Casinhas operárias e casas geminadas do século XIX em lotes pequenos"
+  }
+ ],
+ "name_origin": {
+  "en": "The valley where Water Street now runs was first called Spring Hollow, after natural springs that helped supply the early town; the name Spring Hill took over as the ridges were settled.",
+  "pt": "O vale por onde hoje passa a Water Street se chamava Spring Hollow, por causa das nascentes que ajudavam a abastecer a cidade nascente; o nome Spring Hill se firmou à medida que as cristas foram ocupadas."
+ },
+ "sources": [
+  {
+   "t": "Spring Hill — Queensland Places",
+   "u": "https://queenslandplaces.com.au/spring-hill"
+  },
+  {
+   "t": "Spring Hill heritage trail — Brisbane City Council",
+   "u": "https://www.brisbane.qld.gov.au/things-to-see-and-do/outdoor-activities/walking/walking-trails/heritage-trails/spring-hill-heritage-trail"
+  },
+  {
+   "t": "Spring Hill Baths — Brisbane City Council",
+   "u": "https://www.brisbane.qld.gov.au/things-to-see-and-do/outdoor-activities/council-pools/spring-hill-baths"
+  },
+  {
+   "t": "Spring Hill, Queensland — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Spring_Hill,_Queensland"
+  }
+ ]
+}

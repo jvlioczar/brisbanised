@@ -1,0 +1,95 @@
+{
+ "slug": "markets-of-brisbane",
+ "order": 13,
+ "date": "2026-11-30",
+ "title": {
+  "en": "Brisbane's weekend markets",
+  "pt": "As feiras de fim de semana de Brisbane"
+ },
+ "dek": {
+  "en": "Fresh produce by the river at dawn, crafts under the South Bank trees and a container night market reached by CityCat. Bring a bag, and an appetite.",
+  "pt": "Hortifrúti à beira do rio de manhã cedo, artesanato sob as árvores de South Bank e uma feira noturna em contêineres onde se chega de CityCat. Leve uma sacola, e fome."
+ },
+ "image": "File:West End Market, Davies Park, West End, Brisbane.jpeg",
+ "intro": {
+  "en": "Brisbane's markets have the climate all worked out: early on Saturday mornings before the heat, or in the evening once it breaks. Most are free to enter, sit close to the river and are easy to reach by ferry or bus, so the hardest part is getting out of bed.\n\nThe site lists four, and each has its own rhythm. Hours below are as of November 2026, and several markets take a summer break around Christmas (everyone deserves a holiday), so check before you go.",
+  "pt": "As feiras de Brisbane já entenderam o clima: bem cedo no sábado, antes do calor, ou à noite, quando ele dá uma trégua. A maioria tem entrada gratuita, fica perto do rio e é fácil de alcançar de barco ou ônibus, então a parte mais difícil é sair da cama.\n\nO site lista quatro, e cada uma tem o seu ritmo. Os horários abaixo são de novembro de 2026, e várias fazem uma pausa de verão perto do Natal (todo mundo merece férias); confira antes de ir."
+ },
+ "items": [
+  {
+   "title": {
+    "en": "West End Markets at Davies Park",
+    "pt": "West End Markets, no Davies Park"
+   },
+   "text": {
+    "en": "Every Saturday from 6am to 2pm, more than 150 stalls of fresh produce, street food and crafts fill Davies Park under the trees by the river. Long known as the Davies Park Market, it now trades as the West End Markets and is free to enter. It works as much as a neighbourhood gathering as a place to shop.",
+    "pt": "Todo sábado, das 6h às 14h, mais de 150 barracas de hortifrúti, comida de rua e artesanato ocupam o Davies Park, sob as árvores à beira do rio. Por muito tempo chamada de Davies Park Market, hoje se apresenta como West End Markets, com entrada gratuita. Funciona tanto como ponto de encontro do bairro quanto como lugar de compras."
+   },
+   "place_slug": "davies-park-market"
+  },
+  {
+   "title": {
+    "en": "Jan Powers Farmers Markets at the Powerhouse",
+    "pt": "Jan Powers Farmers Markets, no Powerhouse"
+   },
+   "text": {
+    "en": "The best-known farmers' market in town sets up beside the Brisbane Powerhouse at New Farm on Saturdays from 6am to midday, with fresh produce and food stalls on the riverfront. It is a short walk from the New Farm Park CityCat terminal. According to the organisers, the last markets of 2026 are on 19 and 20 December, and they return on 16 and 17 January 2027.",
+    "pt": "A feira de produtores mais conhecida da cidade se instala ao lado do Brisbane Powerhouse, em New Farm, aos sábados, das 6h ao meio-dia, com hortifrúti fresco e barracas de comida à beira do rio. Fica a uma caminhada curta do terminal New Farm Park do CityCat. Segundo os organizadores, as últimas feiras de 2026 são em 19 e 20 de dezembro, e elas voltam em 16 e 17 de janeiro de 2027."
+   },
+   "place_slug": "jan-powers-farmers-markets"
+  },
+  {
+   "title": {
+    "en": "Collective Markets, South Bank",
+    "pt": "Collective Markets, em South Bank"
+   },
+   "text": {
+    "en": "Art, design, fashion and food stalls line Little Stanley Street and Stanley Street Plaza in the middle of South Bank Parklands from Friday evening to Sunday afternoon, with free entry. The market pauses on the busiest event nights, such as Riverfire and New Year's Eve. The organisers also run a daily gift market from 12 to 23 December 2026.",
+    "pt": "Barracas de arte, design, moda e comida ocupam a Little Stanley Street e a Stanley Street Plaza, no meio do South Bank Parklands, de sexta à noite até domingo à tarde, com entrada gratuita. A feira para nas noites de grandes eventos, como o Riverfire e o Réveillon. Os organizadores também fazem uma feira de presentes diária de 12 a 23 de dezembro de 2026."
+   },
+   "place_slug": "collective-markets-south-bank"
+  },
+  {
+   "title": {
+    "en": "Eat Street Northshore",
+    "pt": "Eat Street Northshore"
+   },
+   "text": {
+    "en": "Since 2013 this night market of shipping containers on the river at Hamilton has gathered more than 60 small kitchens and bars, according to the operator. As of November 2026 it opens Friday to Sunday from 4pm, with a $6 entry fee (under-13s free) and card payments only. The Northshore Hamilton CityCat terminal is two minutes from the east gate.",
+    "pt": "Desde 2013, esta feira noturna de contêineres à beira do rio, em Hamilton, reúne mais de 60 pequenas cozinhas e bares, segundo a administração. Em novembro de 2026, abria de sexta a domingo a partir das 16h, com entrada de 6 dólares (menores de 13 anos não pagam) e só aceitava cartão. O terminal Northshore Hamilton do CityCat fica a dois minutos do portão leste."
+   },
+   "image": "File:Eat street northshore.jpg",
+   "place_slug": "eat-street-northshore"
+  }
+ ],
+ "outro": {
+  "en": "The CityCat stops at New Farm Park, South Bank and Northshore Hamilton, so a 50-cent river trip can link three of these markets. A market crawl by boat: now that is a weekend plan.",
+  "pt": "O CityCat para em New Farm Park, South Bank e Northshore Hamilton, então uma viagem de 50 centavos pelo rio liga três destas feiras. Um roteiro de feiras de barco: taí um plano de fim de semana."
+ },
+ "cta": {
+  "route": "shopping",
+  "hash": "market",
+  "label": {
+   "en": "See every market and shopping spot",
+   "pt": "Veja todas as feiras e lugares de compras"
+  }
+ },
+ "sources": [
+  {
+   "t": "West End Markets — Time Out",
+   "u": "https://www.timeout.com/brisbane/things-to-do/west-end-markets"
+  },
+  {
+   "t": "Jan Powers Farmers Markets",
+   "u": "https://www.janpowersfarmersmarkets.com.au"
+  },
+  {
+   "t": "Collective Markets",
+   "u": "https://www.collectivemarkets.com.au"
+  },
+  {
+   "t": "Eat Street Northshore",
+   "u": "https://www.eatstreetnorthshore.com.au"
+  }
+ ]
+}
