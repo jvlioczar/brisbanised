@@ -491,7 +491,15 @@
     /* strip: the next thing on (today counts), holidays and events, not kerbside weeks */
     if (next) {
       var t1 = bneToday(), nx1 = ALL.filter(function (it) { return it.c !== 'kerb' && it.c !== 'school' && it.e >= t1; })[0];
-      if (nx1) next.innerHTML = '<span class="hs-d">' + esc(range(nx1.s, nx1.e)) + '</span>' + (nx1.u ? '<a href="' + nx1.u + '">' + esc(nx1.t) + '</a>' : '<span>' + esc(nx1.t) + '</span>');
+      /* short range: "4–24 Dec", "28 Nov – 3 Dec" */
+      var dm = function (s) { return [+s.slice(8, 10), fmtDate(s, {month: 'short', timeZone: 'UTC'})]; };
+      var shortRange = function (s, e) {
+        var a = dm(s), b = dm(e);
+        if (s === e) return a[0] + ' ' + a[1];
+        return s.slice(0, 7) === e.slice(0, 7) ? a[0] + '–' + b[0] + ' ' + b[1] : a[0] + ' ' + a[1] + ' – ' + b[0] + ' ' + b[1];
+      };
+      if (nx1) next.title = range(nx1.s, nx1.e) + ' · ' + nx1.t;
+      if (nx1) next.innerHTML = '<span class="hs-d">' + esc(shortRange(nx1.s, nx1.e)) + '</span>' + (nx1.u ? '<a href="' + nx1.u + '">' + esc(nx1.t) + '</a>' : '<span>' + esc(nx1.t) + '</span>');
       else next.closest('.hs').hidden = true;
     }
 

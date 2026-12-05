@@ -863,7 +863,7 @@ table.edu-t td small,.her-list li small{text-transform:none;font-family:inherit;
 /* "Brisbane now" strip: time, weather, the Australian dollar, what is coming up */
 .hstrip{background:#13204a;color:#fff;font-size:.84rem;height:var(--strip)}
 :root[data-theme=dark] .hstrip{background:#060b20}
-.hs-in{display:flex;align-items:center;height:100%;gap:0;overflow-x:auto;scrollbar-width:none;white-space:nowrap}
+.hs-in{max-width:1480px;display:flex;align-items:center;height:100%;gap:0;overflow-x:auto;scrollbar-width:none;white-space:nowrap}
 .hs-in::-webkit-scrollbar{display:none}
 .hs{display:flex;align-items:baseline;gap:7px;padding:0 16px;border-left:1px solid rgba(255,255,255,.16);color:#fff;flex:none;line-height:var(--strip)}
 .hs:first-child{padding-left:0;border-left:0}
@@ -885,5 +885,7 @@ a.hs-k{color:#a9b4d8}
 .hs-d{color:#cdd5f0}
 .foot-bv{margin:10px 0 0;font-size:.9rem;color:#a9b4d8}
 .foot-bv a{color:var(--sun)}
-@media (max-width:700px){.hs-sub,.hs-wx .hs-k,.hs-time .hs-k{display:none}.hs{padding:0 12px}}
+@media (max-width:1280px){.hs-sub{display:none}}
+@media (max-width:1100px){.hs-next{flex:none}.hs-next .hs-v{overflow:visible}}
+@media (max-width:700px){.hs-wx .hs-k,.hs-time .hs-k{display:none}.hs{padding:0 12px}}
 @media print{.hstrip{display:none}}
