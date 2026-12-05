@@ -1102,9 +1102,9 @@ def history_page(lang):
         src = ''.join(f'<a href="{esc(s["u"])}" rel="noopener nofollow" target="_blank">{esc(s["t"])}</a>' for s in t.get('sources', []))
         eras.append(f'<li class="tl" id="y{t["year"]}"><div class="tl-y">{esc(str(t.get("label") or t["year"]))}</div><div class="tl-b"><h3>{esc(T(t["title"], lang))}</h3>{paras(t["text"], lang)}'
                     f'<details class="src-d"><summary>{esc(L("sources", lang))} <small>{len(t.get("sources", []))}</small></summary><p class="src">{src}</p></details></div></li>')
-    intro = paras(ARTICLES.get('history', {}).get('intro'), lang)
+    intro = paras(ARTICLES['history']['intro'], lang)
     toc = [(f"y{t['year']}", f"<b>{esc(str(t.get('label') or t['year']))}</b> {esc(T(t['title'], lang))}", 'toc-tl') for t in TIMELINE]
-    main = intro + f'<ol class="timeline">{"".join(eras)}</ol>' + sources_block(ARTICLES.get('history', {}).get('sources'), lang)
+    main = intro + f'<ol class="timeline">{"".join(eras)}</ol>' + sources_block(ARTICLES['history']['sources'], lang)
     ld = {'@context': 'https://schema.org', '@type': 'Article', 'headline': title, 'url': BASE + path, 'about': {'@type': 'City', 'name': 'Brisbane'}, 'inLanguage': HTML_LANG[lang]}
     page(lang, path, key, title, desc, page_head(lang, path, key, esc(nav_label(key, lang)), esc(desc)) + doc_layout(lang, path, toc, main), ld)
 

@@ -1,6 +1,5 @@
-# -*- coding: utf-8 -*-
 """Scan the generated site: broken internal links, leftover placeholders, empty titles, wrong lang.
-Usage: python tools/check_site.py   (run from the brisbane folder, after build.py)"""
+Usage: python tools/check_site.py   (after build.py)"""
 import glob, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -14,8 +13,8 @@ for p in pages:
         if not h or h.startswith(('http', 'mailto:', 'data:')):
             continue
         t = h.lstrip('/') if h.startswith('/') else os.path.normpath(os.path.join(base, h)).replace(os.sep, '/')
-        if t in ('', '.') or h.endswith('/'):
-            t = (t.rstrip('/') + '/index.html').lstrip('/') if t not in ('', '.') else 'index.html'
+        if t in ('', '.') or h.endswith('/'):  # a folder is served by its index.html
+            t = 'index.html' if t in ('', '.') else t.rstrip('/') + '/index.html'
         if not os.path.exists(t):
             bad_links.add((p, h))
     body = re.sub(r'<script.*?</script>', '', s.split('</head>', 1)[-1], flags=re.S)

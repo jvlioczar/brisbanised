@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 """Validate one data file for the Brisbane site. Usage: python tools/check_data.py <file.json>
 Detects the shape (places array, events array, article object) and prints problems."""
 import json, os, sys, re
@@ -7,9 +6,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 UI = json.load(open(os.path.join(HERE, 'data', 'ui.json'), encoding='utf-8'))
 TYPES = set(UI['types']); REGIONS = set(UI['regions']); SECTIONS = {'places', 'parks', 'beaches', 'lookouts', 'museums', 'art', 'entertainment', 'dining', 'shopping', 'sport'}
 
-def bil(v, where, probs, required=True):
+def bil(v, where, probs):
     if v is None:
-        if required: probs.append(f'{where}: missing')
+        probs.append(f'{where}: missing')
         return
     if not isinstance(v, dict) or not v.get('en') or not v.get('pt'):
         probs.append(f'{where}: needs {{"en","pt"}} both non-empty')
@@ -58,12 +57,15 @@ def check_event(e, probs):
     if e.get('animal_use') is True: probs.append(f'{w}: animal_use entries must be excluded')
     sources(e.get('sources'), w, probs)
 
-def check_article(a, probs):
-    for k in ('title', 'lede'): bil(a.get(k), k, probs)
+def check_sections(a, probs):
     if not isinstance(a.get('sections'), list) or len(a['sections']) < 3: probs.append('needs 3+ sections')
     for i, s in enumerate(a.get('sections') or []):
         bil(s.get('h'), f'sections[{i}].h', probs); bil(s.get('p'), f'sections[{i}].p', probs)
         for j, x in enumerate(s.get('list') or []): bil(x, f'sections[{i}].list[{j}]', probs)
+
+def check_article(a, probs):
+    for k in ('title', 'lede'): bil(a.get(k), k, probs)
+    check_sections(a, probs)
     if 'table' in a:
         rows = (a['table'] or {}).get('rows')
         if not isinstance(rows, list) or len(rows) != 12: probs.append('table.rows must have 12 rows')
@@ -74,8 +76,7 @@ def check_article(a, probs):
         bil((a['table'] or {}).get('caption'), 'table.caption', probs)
     sources(a.get('sources'), 'article', probs)
 
-ROUTE_KEYS = {'visit', 'places', 'parks', 'beaches', 'lookouts', 'museums', 'entertainment', 'shopping', 'sport', 'people', 'flora', 'art', 'dining', 'education', 'heritage', 'buildings', 'waste', 'events', 'bucket', 'map', 'history', 'geography', 'climate',
-              'wildlife', 'sites', 'az', 'blog', 'live', 'transport', 'driving', 'weather', 'work', 'taxes', 'documents', 'news'}
+ROUTE_KEYS = set(UI['nav'])  # every route build.py generates, except the credits page
 
 def place_slugs():
     out = set()
@@ -110,7 +111,8 @@ def check_blog(d, probs):
         c = d['cta']
         if c.get('route') not in ROUTE_KEYS: probs.append(f'cta.route must be one of {sorted(ROUTE_KEYS)}')
         bil(c.get('label'), 'cta.label', probs)
-    sources(d.get('sources'), 'post', probs)
+    if d.get('sources') or not all(it.get('sources') for it in items):  # a post whose every item cites its own sources needs no list of its own
+        sources(d.get('sources'), 'post', probs)
 
 def check_animals(d, probs):
     bil(d.get('intro'), 'intro', probs)
@@ -135,13 +137,28 @@ def check_neighbours(d, probs):
         bil(n.get('desc'), w + '.desc', probs); bil(n.get('direction'), w + '.direction', probs)
     sources(d.get('sources'), 'neighbours', probs)
 
+# Data files this script has no checks for. Telling the shapes apart by their keys would misread them
+# (facts.json has "groups" like animals.json), so they are named here instead.
+UNCHECKED = {'timeline.json', 'sites.json', 'buildings.json', 'calendar.json', 'facts.json', 'education.json', 'ui.json', 'home.json',
+             'images.json', 'media.json', 'suburb_images.json', 'geography.json', 'heritage.json', 'kerbside.json', 'major_events.json',
+             'mayors.json', 'people_social.json'}
+BUILD_CHECKED = {'people', 'suburbs'}  # build.py checks these folders every time it runs (check_people, check_subtxt)
+
 def main(path):
+    folder, name = os.path.basename(os.path.dirname(os.path.abspath(path))), os.path.basename(path)
+    if name in UNCHECKED or folder in BUILD_CHECKED:
+        print(f'{name}: no checks here' + (' (build.py checks this folder when it runs)' if folder in BUILD_CHECKED else ''))
+        sys.exit(0)
     try:
         data = json.load(open(path, encoding='utf-8'))
     except Exception as e:
         print('INVALID JSON:', e); sys.exit(1)
     probs = []
-    if isinstance(data, dict) and 'items' in data and 'dek' in data:
+    if name == 'history.json':  # intro and sources of the history timeline (the entries are in timeline.json)
+        bil(data.get('intro'), 'intro', probs); sources(data.get('sources'), 'history', probs)
+    elif name == 'about.json':  # the About page: its title comes from the menu and it cites no sources
+        bil(data.get('lede'), 'lede', probs); check_sections(data, probs)
+    elif isinstance(data, dict) and 'items' in data and 'dek' in data:
         check_blog(data, probs)
     elif isinstance(data, dict) and 'groups' in data:
         check_animals(data, probs)
