@@ -453,7 +453,7 @@ body:has(.doc) .page-head>*{grid-column:2}
   .doc-toc li a{border:0;margin:0;padding:5px 11px;border-radius:var(--blob);background:var(--bg);font-size:.85rem}
   .doc-toc:has(.toc-tl){display:none}
 }
-.tbl-wrap{overflow:auto;margin:10px 0 20px}
+.tbl-wrap{overflow:auto;margin:10px auto 20px}
 /* sticky table headers only work when the wrapper does not scroll: let wide screens overflow visibly,
    and on narrow screens (where the wrapper scrolls sideways) keep the header in place instead */
 @media (min-width:900px){.tbl-wrap{overflow:visible}}
