@@ -3,7 +3,7 @@
    sortable tables, bucket list, maps, events, contents index, live widgets (time, weather, idea of the day). */
 (function () {
   'use strict';
-  var D = document, lang = (D.documentElement.lang || 'en').slice(0, 2), B = window.BNE || {items: [], events: [], bucket: [], ui: {}, search: {}};
+  var D = document, lang = (D.documentElement.lang || 'en').slice(0, 2), B = window.BNE || {items: [], events: [], ui: {}, search: {}};
   var $ = function (s, r) { return (r || D).querySelector(s); }, $$ = function (s, r) { return Array.prototype.slice.call((r || D).querySelectorAll(s)); };
   var T = function (o) { return o ? (typeof o === 'string' ? o : (o[lang] || o.en || '')) : ''; };
   var L = function (k) { return T(((B.ui || {}).labels || {})[k]); };
@@ -22,7 +22,7 @@
   if (curtain) setTimeout(function () { curtain.hidden = true; }, D.documentElement.classList.contains('seen') || reduce ? 0 : 1700);
 
   /* reveal on scroll (decoration only: content shows anyway after 3 s) */
-  $$('.card, .tl, .art-sec, .site-group, .bk-group, .month, .pillar, .num, .tile, .dyk, .type-tile, .wg, .pi, .live-tile').forEach(function (el) { if (!el.closest('table')) el.classList.add('rv'); });
+  $$('.card, .tl, .art-sec, .site-group, .month, .pillar, .num, .tile, .dyk, .type-tile, .wg, .pi, .live-tile').forEach(function (el) { if (!el.closest('table')) el.classList.add('rv'); });
   var rvs = $$('.rv');
   var showAll = function () { rvs.forEach(function (e) { e.classList.add('in'); }); };
   if (reduce) showAll();
@@ -304,7 +304,6 @@
       };
       if (D.fonts && D.fonts.load) Promise.all([D.fonts.load('700 40px "Basteleur"'), D.fonts.load('400 20px "Questrial"')]).then(go, go); else go();
     });
-    window.BNE_blDraw = blDraw;
   }
 
   /* maps */
@@ -662,7 +661,7 @@
     var synth = window.speechSynthesis, listen = $('[data-listen]', bar), stop = $('[data-stop]', bar);
     if (!synth || !listen || typeof SpeechSynthesisUtterance === 'undefined') return;
     var SEL = '.page-head h1, .page-head .lede, .detail-main .body p, .detail-main .facts h2, .detail-main .facts li, .post-intro p, .pi h2, .pi p, ' +
-              '.art-sec h2, .art-sec p, .art-sec li, .sub-about p, .tl-b h3, .tl-b p, .wrap.article p, .post-outro p';
+              '.art-sec h2, .art-sec p, .art-sec li, .sub-about p, .tl-b h3, .tl-b p, .wrap.article p';
     var textOf = function () {
       var seen = [], out = [];
       $$(SEL).forEach(function (el) {

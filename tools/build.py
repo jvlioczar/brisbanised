@@ -552,7 +552,7 @@ def page_tools(lang):
     sp = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4z"/></svg>'
     sh = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 16a3 3 0 0 0-2.4 1.2l-6.7-3.4a3 3 0 0 0 0-1.6l6.7-3.4A3 3 0 1 0 15 7l-6.7 3.4a3 3 0 1 0 0 3.2L15 17a3 3 0 1 0 3-1z"/></svg>'
     return (f'<div class="page-tools" data-tools data-l-listen="{esc(L("listen", lang))}" data-l-pause="{esc(L("pause", lang))}" data-l-resume="{esc(L("resume", lang))}"'
-            f' data-l-stop="{esc(L("stop", lang))}" data-l-copied="{esc(L("copied", lang))}" data-l-novoice="{esc(L("no_voice", lang))}">'
+            f' data-l-copied="{esc(L("copied", lang))}" data-l-novoice="{esc(L("no_voice", lang))}">'
             f'<button type="button" class="tool" data-listen hidden>{sp}<span>{esc(L("listen", lang))}</span></button>'
             f'<button type="button" class="tool" data-stop hidden><span>{esc(L("stop", lang))}</span></button>'
             f'<button type="button" class="tool" data-share>{sh}<span>{esc(L("share_page", lang))}</span></button></div>')
@@ -942,16 +942,14 @@ def cal_data():
     for e in CAL.get('entries', []):
         ev = EVENT_BY_SLUG.get(e.get('event_slug', ''))
         mj = next((m for m in MAJOR_LIST if m['slug'] == e.get('major_slug')), None)
-        ent.append({'id': e['id'], 'c': e['cat'], 's': e['start'], 'e': e.get('end') or e['start'], 't': e['title'], 'n': e.get('note'),
+        ent.append({'c': e['cat'], 's': e['start'], 'e': e.get('end') or e['start'], 't': e['title'], 'n': e.get('note'),
                     'x': e.get('status') == 'expected', 'u': {lg: path_of('event', ev, lg) for lg in LANGS} if ev else ({lg: path_of('major', mj, lg) for lg in LANGS} if mj else None)})
-    kerb = []
     wk = {}
     for r in KERB['rows']:
         w = wk.setdefault(r['week'], {'w': r['week'], 'o': r['items_out'], 'c': r['collection'], 'subs': []})
         w['subs'].append(re.sub(r"\bMc(\w)", lambda m: 'Mc' + m.group(1).upper(), r['suburb'].title().replace("'S", "'s")))
     kerb = sorted(wk.values(), key=lambda w: w['o'])
-    return {'entries': ent, 'kerb': kerb, 'kerb_u': {lg: ROUTES['waste'][lg] + '#kerbside' for lg in LANGS},
-            'u': {lg: ROUTES['calendar'][lg] for lg in LANGS}}
+    return {'entries': ent, 'kerb': kerb, 'kerb_u': {lg: ROUTES['waste'][lg] + '#kerbside' for lg in LANGS}}
 
 
 def events_page(lang):
@@ -2291,13 +2289,13 @@ def search_index(lang):
 
 
 def data_js():
-    items = [{'slug': p['slug'], 's': p['section'], **({'a': list(p['also'])} if p.get('also') else {}), 't': p['type'], 'n': p['name'], 'sub': p.get('suburb', ''), 'r': p.get('region', 'brisbane'),
+    items = [{'slug': p['slug'], 's': p['section'], **({'a': list(p['also'])} if p.get('also') else {}), 't': p['type'], 'n': p['name'], 'sub': p.get('suburb', ''),
               'lat': p['lat'], 'lng': p['lng'], 'u': {lg: path_of('place', p, lg) for lg in LANGS}, 'b': p.get('bucket'), 'sum': p.get('summary'),
               'img': (place_img(p['slug']) or {}).get('src')} for p in PLACES if 'lat' in p]
     events = [{'slug': e['slug'], 'n': e['name'], 'm': e.get('months', []), 'w': e.get('when'), 'k': e.get('kind'), 'sum': e.get('summary'),
                'u': {lg: path_of('event', e, lg) for lg in LANGS}} for e in EVENTS]
-    ui = {'types': UI['types'], 'regions': UI['regions'], 'nav': UI['nav'], 'labels': UI['labels'], 'months': UI['months']}
-    data = {'built': TODAY, 'base': BASE, 'items': items, 'events': events, 'cal': cal_data(), 'bucket': [p['slug'] for p in bucket_items()], 'ui': ui,
+    ui = {'types': UI['types'], 'labels': UI['labels'], 'months': UI['months']}
+    data = {'items': items, 'events': events, 'cal': cal_data(), 'ui': ui,
             'search': {lg: search_index(lg) for lg in LANGS}}
     write('data.js', 'window.BNE=' + json.dumps(data, ensure_ascii=False, separators=(',', ':')) + ';\n')
 
