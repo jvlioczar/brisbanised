@@ -1,30 +1,38 @@
-# -*- coding: utf-8 -*-
 """Brisbanised · site generator.
 
-Everything the visitor sees is generated from tools/data. Never edit the HTML by hand.
+Everything the visitor sees is generated from tools/data. Never edit the HTML by hand
+(styles.css and script.js at the root are the only hand-written files).
 
     python tools/build.py            build the whole site
     python tools/check_site.py       scan the result (links, leftovers)
+    python tools/check_data.py FILE  check a data file before building
 
 English pages at the root, Portuguese under pt/. Data (tools/data/):
-  ui.json            interface strings, menu, page titles, labels
-  places/*.json      places (section: places = landmarks, parks, beaches, museums)
-  events.json        recurring events, each with a First Nations perspective
-  timeline.json      history timeline
-  articles/*.json    long articles: history, climate, transport, driving, living, weather, work, taxes, documents, about
-  geography.json     the five councils and every locality of Greater Brisbane
-  neighbours.json    cities and regions around Greater Brisbane (outside it)
-  animals.json       wildlife page
-  blog/*.json        blog posts
-  sites.json         websites directory (the "news" group feeds the News page)
-  home.json          home page numbers, featured places
-  images.json        place photos (tools/images.py, Wikimedia Commons, free licences)
-  media.json         other photos used by posts and wildlife (tools/media.py)
-Pages whose data file does not exist yet are simply skipped.
+  ui.json              interface strings, menu, page titles, labels
+  places/*.json        places, by section (landmarks, parks, beaches, museums...)
+  events.json          recurring events, each with a First Nations perspective
+  major_events.json    one-off events (World Expo 88, the 2032 Games...)
+  timeline.json        history timeline
+  articles/*.json      long articles: history, climate, transport, driving, living, weather, work, taxes, documents, waste, about
+  geography.json       the five councils and every locality of Greater Brisbane
+  suburbs/*.json       texts for the localities that have one
+  neighbours.json      cities and regions around Greater Brisbane (outside it)
+  animals.json         wildlife page          plants.json   flora page
+  people/*.json        people of Brisbane     mayors.json   every mayor and lord mayor
+  heritage.json        Queensland Heritage Register entries    buildings.json   tallest buildings
+  education.json       universities, TAFE, colleges and schools
+  facts.json           facts and curiosities
+  calendar.json        city calendar          kerbside.json  kerbside collection (tools/kerbside.py)
+  blog/*.json          blog posts
+  sites.json           websites directory (the "news" group feeds the News page)
+  home.json            home page numbers, featured places
+  images.json, suburb_images.json, media.json   photos with their credits (tools/images.py,
+                       tools/suburb_images.py, tools/media.py; free licences only)
 """
 import glob
 import html as H
 import json
+import math
 import os
 import re
 import shutil
@@ -1269,7 +1277,6 @@ DIRS8 = {'en': ['north', 'north-east', 'east', 'south-east', 'south', 'south-wes
 
 
 def geo_km(a, b_):
-    import math
     r = 6371.0
     p1, p2 = math.radians(a['lat']), math.radians(b_['lat'])
     dp, dl = p2 - p1, math.radians(b_['lng'] - a['lng'])
@@ -1279,7 +1286,6 @@ def geo_km(a, b_):
 
 def geo_dir(a, b_, lang):
     """Eight-point direction of b_ seen from a."""
-    import math
     y = math.sin(math.radians(b_['lng'] - a['lng'])) * math.cos(math.radians(b_['lat']))
     x = (math.cos(math.radians(a['lat'])) * math.sin(math.radians(b_['lat']))
          - math.sin(math.radians(a['lat'])) * math.cos(math.radians(b_['lat'])) * math.cos(math.radians(b_['lng'] - a['lng'])))
@@ -1395,7 +1401,6 @@ def council_page(g, lang):
     info += f'<div><dt>{esc(L("localities", lang)).capitalize()}</dt><dd>{len(locs)}</dd></div>'
     if g.get('website'):
         info += f'<div><dt>{esc(L("website", lang))}</dt><dd><a href="{esc(g["website"])}" rel="noopener" target="_blank">{esc(host_of(g["website"]))} ↗</a></dd></div>'
-    # localities table with its own filters
     kinds = [k for k in UI['kinds'] if any(x.get('kind') == k for x in locs)]
     groups = [chips(lang, 'type', [(k, T(UI['kinds'][k], lang)) for k in kinds], L('kind', lang))]
     rows = ''
@@ -1413,7 +1418,6 @@ def council_page(g, lang):
                  + filter_bar(lang, groups)
                  + f'<section class="wrap tbl-wrap"><table class="geo sortable"><thead><tr>{th}</tr></thead><tbody data-cards>{rows}</tbody></table></section>'
                  f'<p class="wrap empty" data-empty hidden>{esc(L("no_results", lang))}</p></div>')
-    # places to visit in this council area
     here = [q for q in PLACES if q.get('region') == g['key']]
     here.sort(key=lambda q: (0 if q.get('bucket') else 1, 0 if place_img(q['slug']) else 1, T(q['name'], 'en')))
     pl = ''
@@ -1463,7 +1467,6 @@ def suburb_page(x, lang):
         info += f'<div><dt>{esc(L("postcode", lang))}</dt><dd>{esc(x["postcode"])}</dd></div>'
     if x.get('population_2021'):
         info += f'<div><dt>{esc(L("population", lang))}</dt><dd>{fmt_int(x["population_2021"], lang)}</dd></div>'
-    # places to visit here, or the nearest ones
     here = [q for q in PLACES if x in place_locs(q)]
     if here:
         places_h = f'{L("places_in", lang)} {name}'
@@ -1474,7 +1477,6 @@ def suburb_page(x, lang):
     places_html = ''.join(place_card(q, lang, path) for q in places)
     events_here = [e for e in EVENTS if e.get('venue_slug') in {q['slug'] for q in here}]
     ev_html = ''.join(f'<li><a href="{rel}{path_of('event', e, lang)}"><b>{esc(T(e["name"], lang))}</b><small>{esc(T(e.get("when"), lang))}</small></a></li>' for e in events_here)
-    # neighbouring localities and the same postcode
     near = sorted([y for y in LOCS if y is not x and y.get('lat')], key=lambda y: geo_km(x, y))[:10] if x.get('lat') else []
     near_html = ''.join(f'<a href="{rel}{path_of('suburb', y, lang)}">{esc(y["name"])} <small>{km_txt(geo_km(x, y), lang)}</small></a>' for y in near)
     same_pc = [y for y in LOCS if y is not x and x.get('postcode') and y.get('postcode') == x.get('postcode')]
