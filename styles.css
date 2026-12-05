@@ -233,8 +233,8 @@ html.seen .curtain{display:none}
   .hero-art{position:absolute;margin:0;top:0;right:0;bottom:0;left:max(50%,calc(100% - 760px))}
   .hero-text{text-shadow:0 1px 18px rgba(18,40,150,.45)}
   .hero-art img{width:100%;height:100%;object-fit:cover;object-position:center 62%;
-    -webkit-mask-image:linear-gradient(to right,transparent 0,transparent 10%,rgba(0,0,0,.4) 24%,#000 46%);
-    mask-image:linear-gradient(to right,transparent 0,transparent 10%,rgba(0,0,0,.4) 24%,#000 46%)}
+    -webkit-mask-image:linear-gradient(to right,transparent 0,rgba(0,0,0,.55) 9%,#000 24%);
+    mask-image:linear-gradient(to right,transparent 0,rgba(0,0,0,.55) 9%,#000 24%)}
 }
 @media (prefers-reduced-motion:no-preference){
   .hero-art img{animation:art-in 1.4s ease-out both .2s}
@@ -245,7 +245,7 @@ html.seen .curtain{display:none}
 /* one line: "Brisbane: to know, to do, to live." */
 .hero h1{font-size:clamp(2rem,8.4vw,2.6rem);line-height:1.12;text-wrap:balance}
 .hero h1 span{display:inline}
-@media (min-width:900px){.hero h1{font-size:clamp(1.8rem,2.35vw,2.4rem)}}
+@media (min-width:900px){.hero h1{font-size:clamp(1.75rem,2.15vw,2.15rem)}}
 @media (min-width:1200px){.hero h1{white-space:nowrap}}
 .hero h1 em{font-style:normal;color:var(--sun)}
 .hero .lede{color:rgba(255,255,255,.9);max-width:48ch;font-size:1.2rem;margin-top:18px}
