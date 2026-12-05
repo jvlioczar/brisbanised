@@ -44,6 +44,10 @@
     }
   },
   "nav": {
+    "privacy": {
+      "en": "Privacy",
+      "pt": "Privacidade"
+    },
     "home": {
       "en": "Home",
       "pt": "Início"
@@ -491,7 +495,7 @@
     },
     "arcade": {
       "en": "Arcade",
-      "pt": "Galeria"
+      "pt": "Galeria comercial"
     },
     "shopping-street": {
       "en": "Shopping street",
@@ -840,6 +844,26 @@
     "featured": {
       "en": "Start here",
       "pt": "Comece por aqui"
+    },
+    "hs_now": {
+      "en": "Brisbane now",
+      "pt": "Brisbane agora"
+    },
+    "fx_short": {
+      "en": "A$1 in US$",
+      "pt": "A$ 1 em US$"
+    },
+    "fx_name": {
+      "en": "Australian dollar in US dollars",
+      "pt": "Dólar australiano em dólar americano"
+    },
+    "fx_src": {
+      "en": "European Central Bank reference rate",
+      "pt": "taxa de referência do Banco Central Europeu"
+    },
+    "bv_project": {
+      "en": "A project by",
+      "pt": "Um projeto da"
     },
     "coming_up": {
       "en": "Coming up",

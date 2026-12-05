@@ -45,6 +45,7 @@ BASE = 'https://brisbanised.com/'
 LANGS = ['en', 'pt']
 HTML_LANG = {'en': 'en-AU', 'pt': 'pt-BR'}
 TODAY = date.today().isoformat()
+BIBLIOVERSE = {'@type': 'Organization', 'name': 'BiblioVerse', 'url': 'https://biblioverse.org', 'sameAs': ['https://www.linkedin.com/company/biblioverse.org']}
 VERSION = datetime.now().strftime('%Y%m%d%H%M')
 
 
@@ -170,6 +171,7 @@ ROUTES = {
     'blog':      {'en': 'blog.html',         'pt': 'pt/blog.html'},
     'about':     {'en': 'about.html',        'pt': 'pt/sobre.html'},
     'credits':   {'en': 'credits.html',      'pt': 'pt/creditos.html'},
+    'privacy':   {'en': 'privacy.html',      'pt': 'pt/privacidade.html'},
 }
 # Item pages: kind -> folder per language. ITEMS gives each kind's items, in the order the sitemap lists them.
 DIRS = {'place': {'en': 'places', 'pt': 'pt/lugares'}, 'event': {'en': 'events', 'pt': 'pt/eventos'}, 'post': {'en': 'blog', 'pt': 'pt/blog'},
@@ -412,7 +414,6 @@ try{{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.ad
 <link rel="preload" href="{rel}fonts/Basteleur-Bold.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
 <link rel="preload" href="{rel}fonts/Questrial-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
 <link href="{rel}styles.css?v={VERSION}" rel="stylesheet"/>
-<script src="https://biblioverse.org/superbar_specials.js" defer></script>
 {extra}
 {ld_tags}
 </head>
@@ -441,15 +442,26 @@ def nav_links(lang, path, current):
     return ''.join(out)
 
 
+def now_strip(lang, path):
+    """The strip above the logo: Brisbane time, weather, the Australian dollar and what is coming up (filled in by script.js)."""
+    rel = rel_prefix(path)
+    wx = f'{rel}{ROUTES["weather"][lang]}'
+    return (f'<div class="hstrip" role="region" aria-label="{esc(L("hs_now", lang))}"><div class="wrap hs-in">'
+            f'<a class="hs hs-time" href="{wx}"><span class="hs-k">{esc(L("time_now", lang))}</span><b data-clock>--:--</b><span class="hs-sub" data-clock-day></span></a>'
+            f'<a class="hs hs-wx" href="{wx}"><span class="hs-k">{esc(L("weather_now", lang))}</span><span class="hs-v" data-wx="head">…</span></a>'
+            f'<span class="hs hs-fx" data-fx hidden><span class="hs-k">{esc(L("fx_short", lang))}</span><b data-fx-v></b><i data-fx-c></i></span>'
+            f'<span class="hs hs-next"><a class="hs-k" href="{rel}{ROUTES["calendar"][lang]}">{esc(L("coming_up", lang))}</a><span class="hs-v" data-next>…</span></span>'
+            '</div></div>')
+
+
 def header(lang, path, current):
     rel = rel_prefix(path)
     alt = alt_path(path, lang, other(lang))
     pil = PILLAR_OF.get(current, '')
     return f'''<body data-page="{current}"{f' data-pillar="{pil}"' if pil else ''} data-lang="{lang}" data-rel="{rel}">
 <div class="curtain" aria-hidden="true">{RIVER}</div>
-<!-- BiblioVerse Superbar -->
-<nav id="bvbar" class="bvbar" data-current="brisbane" data-offset="none" aria-label="BiblioVerse" style="position:absolute;top:0;left:0;right:0;height:36px;z-index:9000;background:#13204a"><a href="https://biblioverse.org" style="color:#fff;line-height:36px;padding:0 14px;font-weight:700;text-decoration:none;font-family:sans-serif">BiblioVerse</a></nav>
 <header class="top" id="top">
+{now_strip(lang, path)}
   <div class="wrap top-in">
     <a class="logo" href="{href(path, ROUTES['home'][lang])}">{LOGO_SVG}<b>Brisban<span class="az">ised</span></b></a>
     <nav class="nav" id="nav" aria-label="Site">{nav_links(lang, path, current)}</nav>
@@ -491,12 +503,14 @@ def footer(lang, path):
       <a class="foot-logo" href="{href(path, ROUTES['home'][lang])}" aria-label="{esc(T(UI['site'], lang))}">{LOGO_SVG}<span class="foot-name">Brisban<span class="az">ised</span></span></a>
       <p class="foot-tag">{esc(T(UI['footer']['tag'], lang))}</p>
       <p class="foot-slogan">{esc(T(UI['tagline'], lang))}</p>
+      <p class="foot-bv">{esc(L('bv_project', lang))} <a href="https://biblioverse.org" rel="noopener" target="_blank">BiblioVerse</a></p>
     </div>
     {''.join(cols)}
   </div>
   <div class="wrap foot-base">
     <p class="ack">{T(UI['footer']['ack'], lang)}</p>
     <p class="principle">{T(UI['footer']['principle'], lang)}</p>
+    <p class="copy">© {TODAY[:4]} BiblioVerse · <a href="{rel}{ROUTES['privacy'][lang]}">{esc(nav_label('privacy', lang))}</a></p>
 
   </div>
 </footer>
@@ -520,7 +534,7 @@ def crumbs(lang, path, key, last=None):
     pillar = PILLAR_OF.get(key)
     if pillar:
         trail.append((T(UI['pillars'][pillar], lang), None))
-    if key == 'az':
+    if key in ('az', 'privacy'):
         trail.append((nav_label('about', lang), ROUTES['about'][lang]))
     if key in ROUTES and key != 'home':
         trail.append((nav_label(key, lang), ROUTES[key][lang]))
@@ -1181,7 +1195,7 @@ def kerbside_block(lang, path):
     return (f'<div class="kerb" data-kerb>'
             f'<div class="kerb-top"><div class="kerb-now"><p class="kn-k" data-kn="k">…</p><p class="kn-t" data-kn="t">{esc(K["loading"])}</p>'
             f'<p class="kn-d" data-kn="d"></p><div class="kn-subs" data-kn="s"></div><p class="kn-n" data-kn="n"></p></div>'
-            f'<div class="kerb-search"><h3>{esc(K["search_t"])}</h3><input type="search" list="kerb-list" placeholder="{esc(K["search_ph"])}" autocomplete="off" data-kerb-q>'
+            f'<div class="kerb-search"><h3>{esc(K["search_t"])}</h3><input type="search" list="kerb-list" placeholder="{esc(K["search_ph"])}" aria-label="{esc(K["search_t"])}" autocomplete="off" data-kerb-q>'
             f'<datalist id="kerb-list"></datalist><div class="kerb-res" data-kerb-res hidden></div><p class="kerb-badge" data-kerb-badge><i></i><span></span></p></div></div>'
             f'<h3 class="kerb-h">{esc(K["map_t"])}</h3><p class="small">{esc(K["map_d"])}</p>'
             f'<div class="kerb-map" data-kerb-map role="application" aria-label="{esc(K["map_t"])}"></div>'
@@ -2125,11 +2139,11 @@ def post_page(po, lang):
     nxt = (others[idx:] + others[:idx])[:3]
     main = (figure(cover, t, rel, lang, 'fig hero-fig', True) + f'<div class="post-intro">{paras(po.get("intro"), lang)}</div>'
             + f'<ol class="post-items">{"".join(items)}</ol>' + paras(po.get('outro'), lang) + cta + sources_block(srcs, lang))
-    meta = ''
-    body = (page_head(lang, path, 'blog', esc(t), esc(dek), meta, t) + doc_layout(lang, path, toc, main)
+    body = (page_head(lang, path, 'blog', esc(t), esc(dek), post_date(po, lang), t) + doc_layout(lang, path, toc, main)
             + f'<section class="wrap block"><h2 class="line-h">{esc(L("related", lang))}</h2><div class="grid cards">{"".join(post_card(x, lang, path) for x in nxt)}</div></section>')
     ld = {'@context': 'https://schema.org', '@type': 'BlogPosting', 'headline': t, 'description': dek, 'url': BASE + path,
-          'inLanguage': HTML_LANG[lang], 'publisher': {'@type': 'Organization', 'name': 'BiblioVerse', 'url': 'https://biblioverse.org'}}
+          'inLanguage': HTML_LANG[lang], 'datePublished': po['date'], 'dateModified': po['date'],
+          'author': BIBLIOVERSE, 'publisher': BIBLIOVERSE}
     cv = post_cover(po)
     if cv:
         ld['image'] = BASE + cv['src']
@@ -2162,7 +2176,7 @@ def home_page(lang):
             f'<div class="grid cards four-up">{"".join(post_card(po, lang, path) for po in latest_posts(4))}</div></section></div>')
     ld = {'@context': 'https://schema.org', '@graph': [
         {'@type': 'WebSite', '@id': BASE + '#website', 'url': BASE, 'name': 'Brisbanised', 'alternateName': ['Brisbanised: the encyclopedia and guide to Brisbane'], 'inLanguage': ['en-AU', 'pt-BR'],
-         'publisher': {'@type': 'Organization', 'name': 'BiblioVerse', 'url': 'https://biblioverse.org'},
+         'publisher': BIBLIOVERSE,
          'potentialAction': {'@type': 'SearchAction', 'target': BASE + ROUTES['az']['en'] + '?q={search_term_string}', 'query-input': 'required name=search_term_string'}},
         {'@type': 'WebPage', '@id': BASE + served(path) + '#page', 'url': BASE + served(path), 'name': title, 'description': desc, 'inLanguage': HTML_LANG[lang],
          'isPartOf': {'@id': BASE + '#website'}, 'about': {'@type': 'City', 'name': 'Brisbane', 'sameAs': 'https://en.wikipedia.org/wiki/Brisbane'}, 'dateModified': TODAY}]}
@@ -2189,13 +2203,13 @@ def home_page(lang):
     page(lang, path, key, title, desc, body, ld)
 
 
-def about_page(lang):
-    key = 'about'
+def plain_page(key, lang):
+    """A page of text sections with no sources: About and Privacy."""
     path = ROUTES[key][lang]
-    a = ARTICLES['about']
+    a = ARTICLES[key]
     title, desc = page_title(key, lang), T(a.get('lede'), lang)
     secs, toc = article_sections(a, lang)
-    main = ''.join(secs)
+    main = ''.join(secs) + (checked_line(a['checked'], lang) if a.get('checked') else '')
     page(lang, path, key, title, desc, page_head(lang, path, key, esc(nav_label(key, lang)), esc(desc)) + doc_layout(lang, path, toc, main))
 
 
@@ -2236,7 +2250,10 @@ def credits_page(lang):
 
 def not_found():
     body = '<section class="page-head wrap"><h1>404</h1><p class="lede">This page does not exist. · Esta página não existe.</p><p><a class="btn" href="/">Brisbanised (English)</a> <a class="btn ghost" href="/pt/">Brisbanised (Português)</a></p></section>'
-    write('404.html', head('en', '404.html', '404 · Brisbanised', 'Page not found') + header('en', '404.html', '404') + body + footer('en', '404.html'))
+    html = head('en', '404.html', '404 · Brisbanised', 'Page not found') + header('en', '404.html', '404') + body + footer('en', '404.html')
+    # GitHub Pages serves this file at any missing address, so its links must start from the root, not from the page
+    html = re.sub(r'\b((?:href|src)=")(?![a-z]+:|/|#)', r'\1/', html).replace('="/./"', '="/"').replace('data-rel=""', 'data-rel="/"')
+    write('404.html', html.replace('<head>', '<head>\n<meta name="robots" content="noindex"/>', 1))
 
 
 # ================================================================ assets ======
@@ -2355,7 +2372,7 @@ def llms():
         full.append(f"\n## {nav_label('history', lg)}\n")
         full += [f"- {t.get('label') or t['year']}: {T(t['title'], lg)}. {strip_tags(T(t['text'], lg))}" for t in TIMELINE]
         for k, a in sorted(ARTICLES.items()):
-            if k in ('history', 'about'):
+            if k in ('history', 'about', 'privacy'):
                 continue
             full.append(f"\n## {T(a['title'], lg)}\n\n{T(a.get('lede'), lg)}\n")
             for s in a.get('sections', []):
@@ -2482,7 +2499,8 @@ def main():
         blog_page(lg)
         for po in POSTS:
             post_page(po, lg)
-        about_page(lg)
+        plain_page('about', lg)
+        plain_page('privacy', lg)
         credits_page(lg)
     not_found()
     data_js()

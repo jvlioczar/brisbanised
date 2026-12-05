@@ -4,7 +4,8 @@ import glob, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
-pages = [p.replace(os.sep, '/') for p in glob.glob('**/*.html', recursive=True) if not p.startswith('tools')]
+# skip the generator and the Google Search Console ownership file (googleXXXX.html is not a page)
+pages = [p.replace(os.sep, '/') for p in glob.glob('**/*.html', recursive=True) if not p.startswith('tools') and not re.fullmatch(r'google[0-9a-f]+\.html', p)]
 bad_links, flags = set(), []
 for p in pages:
     s = open(p, encoding='utf-8').read()

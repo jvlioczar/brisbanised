@@ -468,8 +468,8 @@
   (function () {
     var C = B.cal;
     if (!C) return;
-    var page = $('[data-cal]'), mini = $$('[data-cal-mini]');
-    if (!page && !mini.length) return;
+    var page = $('[data-cal]'), mini = $$('[data-cal-mini]'), next = $('[data-next]');
+    if (!page && !mini.length && !next) return;
     var iso = function (d) { return d.toISOString().slice(0, 10); };
     var fmt = function (s, o) { return fmtDate(s, o || {weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC'}); };
     var range = function (a, b) { return a === b ? fmt(a) : fmt(a, {day: 'numeric', month: 'short', timeZone: 'UTC'}) + ' – ' + fmt(b, {day: 'numeric', month: 'short', timeZone: 'UTC'}); };
@@ -487,6 +487,13 @@
       return '<li class="ci c-' + it.c + '"><i class="cal-dot c-' + it.c + '"></i><div>' + (withDate ? '<span class="ci-d">' + esc(range(it.s, it.e)) + '</span>' : '')
         + (it.u ? '<a href="' + it.u + '">' + t + '</a>' : '<b>' + t + '</b>') + (it.n ? '<span class="ci-n">' + esc(it.n) + '</span>' : '') + '</div></li>';
     };
+
+    /* strip: the next thing on (today counts), holidays and events, not kerbside weeks */
+    if (next) {
+      var t1 = bneToday(), nx1 = ALL.filter(function (it) { return it.c !== 'kerb' && it.c !== 'school' && it.e >= t1; })[0];
+      if (nx1) next.innerHTML = '<span class="hs-d">' + esc(range(nx1.s, nx1.e)) + '</span>' + (nx1.u ? '<a href="' + nx1.u + '">' + esc(nx1.t) + '</a>' : '<span>' + esc(nx1.t) + '</span>');
+      else next.closest('.hs').hidden = true;
+    }
 
     /* widget: what is on today and the next few things */
     mini.forEach(function (ul) {
@@ -587,7 +594,7 @@
   }
 
   /* widgets: Brisbane time */
-  var clocks = $$('[data-clock]'), clockDates = $$('[data-clock-date]');
+  var clocks = $$('[data-clock]'), clockDates = $$('[data-clock-date]'), clockDays = $$('[data-clock-day]');
   if (clocks.length) {
     var paintClock = function () {
       var d = new Date();
@@ -595,6 +602,8 @@
       var dt = d.toLocaleDateString(LOC, {timeZone: 'Australia/Brisbane', weekday: 'long', day: 'numeric', month: 'long'});
       clocks.forEach(function (c) { c.textContent = t; });
       clockDates.forEach(function (c) { c.textContent = dt + ' · AEST (UTC+10)'; });
+      var dd = d.toLocaleDateString(LOC, {timeZone: 'Australia/Brisbane', weekday: 'short', day: 'numeric', month: 'short'});
+      clockDays.forEach(function (c) { c.textContent = dd; });
     };
     paintClock(); setInterval(paintClock, 15000);
   }
@@ -634,6 +643,10 @@
       wxEls.forEach(function (el) {
         if (el.getAttribute('data-wx') === 'full') {
           el.innerHTML = '<div class="wx-full-now"><p class="wg-h">' + esc(L('weather_now')) + '</p>' + miniHtml + '<p class="wg-sub">' + esc(L('humidity')) + ' ' + c.relative_humidity_2m + '% · ' + esc(L('wind')) + ' ' + Math.round(c.wind_speed_10m) + ' km/h</p></div><div class="wx-week"><p class="wg-h">' + esc(L('forecast')) + '</p><ol>' + days + '</ol></div>';
+        } else if (el.getAttribute('data-wx') === 'head') {
+          el.title = w.t;
+          el.innerHTML = '<span class="wx-i" aria-hidden="true">' + w.i + '</span><b>' + Math.round(c.temperature_2m) + '°</b>'
+            + (dd.temperature_2m_max ? '<span class="hs-mx">↑' + Math.round(dd.temperature_2m_max[0]) + '°</span><span class="hs-mn">↓' + Math.round(dd.temperature_2m_min[0]) + '°</span>' : '');
         } else el.innerHTML = miniHtml;
       });
     };
@@ -641,7 +654,27 @@
     try { cached = JSON.parse(sessionStorage.getItem('bne-wx') || 'null'); } catch (e) {}
     if (cached && Date.now() - cached.t < 15 * 60e3) paintWx(cached.d);
     else fetch(URL_WX).then(function (r) { return r.json(); }).then(function (d) { try { sessionStorage.setItem('bne-wx', JSON.stringify({t: Date.now(), d: d})); } catch (e) {} paintWx(d); })
-      .catch(function () { wxEls.forEach(function (el) { el.innerHTML = '<p class="wg-sub">' + esc(L('weather_off')) + '</p>'; }); });
+      .catch(function () { wxEls.forEach(function (el) { el.innerHTML = el.getAttribute('data-wx') === 'head' ? '–' : '<p class="wg-sub">' + esc(L('weather_off')) + '</p>'; }); });
+  }
+
+  /* strip: Australian dollar in US dollars (ECB reference rate via Frankfurter, working days only), kept for an hour */
+  var fx = $('[data-fx]');
+  if (fx) {
+    var paintFx = function (j) {
+      var ds = Object.keys(j.rates || {}).sort();
+      if (!ds.length) return;
+      var a = j.rates[ds[ds.length - 1]].USD, b = ds.length > 1 ? j.rates[ds[ds.length - 2]].USD : a, ch = $('[data-fx-c]', fx);
+      $('[data-fx-v]', fx).textContent = 'US$ ' + a.toLocaleString(LOC, {minimumFractionDigits: 4, maximumFractionDigits: 4});
+      ch.textContent = a > b ? '▲' : a < b ? '▼' : '';
+      ch.className = a > b ? 'up' : a < b ? 'down' : '';
+      fx.title = L('fx_name') + ' · ' + L('fx_src') + ', ' + fmtDate(ds[ds.length - 1], {day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC'});
+      fx.hidden = false;
+    };
+    var fxc = null;
+    try { fxc = JSON.parse(sessionStorage.getItem('bne-fx') || 'null'); } catch (e) {}
+    if (fxc && Date.now() - fxc.t < 60 * 60e3) paintFx(fxc.d);
+    else fetch('https://api.frankfurter.dev/v1/' + addDays(bneToday(), -10) + '..?base=AUD&symbols=USD').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (d) { try { sessionStorage.setItem('bne-fx', JSON.stringify({t: Date.now(), d: d})); } catch (e) {} paintFx(d); }).catch(function () {});
   }
 
   /* ---------- page tools: listen (speech synthesis) and share ---------- */

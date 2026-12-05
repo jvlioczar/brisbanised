@@ -156,7 +156,7 @@ def main(path):
     probs = []
     if name == 'history.json':  # intro and sources of the history timeline (the entries are in timeline.json)
         bil(data.get('intro'), 'intro', probs); sources(data.get('sources'), 'history', probs)
-    elif name == 'about.json':  # the About page: its title comes from the menu and it cites no sources
+    elif name in ('about.json', 'privacy.json'):  # About and Privacy: titles come from the menu and they cite no sources
         bil(data.get('lede'), 'lede', probs); check_sections(data, probs)
     elif isinstance(data, dict) and 'items' in data and 'dek' in data:
         check_blog(data, probs)

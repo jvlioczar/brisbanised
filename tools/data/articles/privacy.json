@@ -1,0 +1,64 @@
+{
+ "lede": {
+  "en": "Brisbanised has no accounts, no ads, no tracking and no cookies. Here is everything this site keeps, and every other service your browser talks to while you read it.",
+  "pt": "O Brisbanised não tem cadastro, anúncios, rastreamento nem cookies. Aqui está tudo o que o site guarda e todos os outros serviços com que o seu navegador conversa enquanto você lê."
+ },
+ "checked": "2026-12-06",
+ "sections": [
+  {
+   "id": "short",
+   "h": {"en": "In short", "pt": "Em resumo"},
+   "p": {
+    "en": "We do not ask for your name, email or anything else about you, and there is no form that sends what you type to us. There is no analytics script, no advertising and no social media tracker. The search box works entirely inside your browser: what you type in it is never sent anywhere.",
+    "pt": "Não pedimos seu nome, e-mail nem nada sobre você, e nenhum formulário nos envia o que você digita. Não há script de estatísticas, publicidade nem rastreador de redes sociais. A caixa de busca funciona inteiramente dentro do seu navegador: o que você digita nela não é enviado a lugar nenhum."
+   }
+  },
+  {
+   "id": "browser",
+   "h": {"en": "What stays in your browser", "pt": "O que fica no seu navegador"},
+   "p": {
+    "en": "A few small settings are saved in your own browser (local storage), so the site remembers them on your next visit. They never leave your device, and you can delete them at any time by clearing this site's data in your browser settings.",
+    "pt": "Algumas preferências pequenas ficam salvas no seu próprio navegador (armazenamento local), para o site se lembrar delas na próxima visita. Elas nunca saem do seu aparelho, e você pode apagá-las a qualquer momento limpando os dados deste site nas configurações do navegador."
+   },
+   "list": [
+    {"en": "The light or dark theme you chose.", "pt": "O tema claro ou escuro que você escolheu."},
+    {"en": "The language you chose, English or Portuguese.", "pt": "O idioma que você escolheu, inglês ou português."},
+    {"en": "How you sorted the blog.", "pt": "Como você ordenou o blog."},
+    {"en": "The weather (for 15 minutes) and the dollar rate (for an hour), only until you close the tab, so they are not downloaded again on every page.", "pt": "O tempo (por 15 minutos) e a cotação do dólar (por uma hora), só até você fechar a aba, para não serem baixados de novo a cada página."},
+    {"en": "Whether you have already seen the opening animation in this tab.", "pt": "Se você já viu a animação de abertura nesta aba."},
+    {"en": "Copies of the pages you visit, kept by the browser's offline cache so the site still opens without a connection.", "pt": "Cópias das páginas que você visita, guardadas pelo cache offline do navegador para o site abrir mesmo sem conexão."}
+   ]
+  },
+  {
+   "id": "services",
+   "h": {"en": "Other services your browser talks to", "pt": "Outros serviços com que o seu navegador conversa"},
+   "p": {
+    "en": "Some parts of the site load data from other services. When they do, your browser connects to them directly, so they receive the technical details every web request carries, such as your IP address and browser type. We receive nothing from them.",
+    "pt": "Algumas partes do site carregam dados de outros serviços. Quando isso acontece, o seu navegador se conecta diretamente a eles, que recebem os dados técnicos de qualquer acesso à web, como o seu endereço IP e o tipo de navegador. Nós não recebemos nada deles."
+   },
+   "list": [
+    {"en": "<strong>GitHub Pages</strong> hosts the site. GitHub may log visits for security, as its <a href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\" rel=\"noopener\" target=\"_blank\">privacy statement</a> explains.", "pt": "<strong>GitHub Pages</strong> hospeda o site. O GitHub pode registrar acessos por segurança, como explica a sua <a href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\" rel=\"noopener\" target=\"_blank\">declaração de privacidade</a>."},
+    {"en": "<strong>Open-Meteo</strong> supplies the weather at the top of every page and the forecast on the weather page.", "pt": "<strong>Open-Meteo</strong> fornece o tempo no topo de todas as páginas e a previsão da página do tempo."},
+    {"en": "<strong>Frankfurter</strong> supplies the Australian dollar rate at the top of every page (the European Central Bank's reference rate).", "pt": "<strong>Frankfurter</strong> fornece a cotação do dólar australiano no topo de todas as páginas (a taxa de referência do Banco Central Europeu)."},
+    {"en": "<strong>OpenStreetMap</strong> supplies the map tiles, and <strong>cdnjs</strong> (Cloudflare) the map software, on pages with a map.", "pt": "<strong>OpenStreetMap</strong> fornece as imagens dos mapas, e o <strong>cdnjs</strong> (Cloudflare), o programa dos mapas, nas páginas que têm mapa."},
+    {"en": "<strong>Brisbane City Council open data</strong> answers the kerbside collection search, only when you use it.", "pt": "<strong>Dados abertos da Prefeitura de Brisbane</strong> respondem à busca da coleta de volumosos, só quando você a usa."}
+   ]
+  },
+  {
+   "id": "links",
+   "h": {"en": "Links to other sites", "pt": "Links para outros sites"},
+   "p": {
+    "en": "Sources, photo credits and recommendations link to other websites. Once you follow one, that site's own privacy policy applies.",
+    "pt": "Fontes, créditos das fotos e recomendações levam a outros sites. Ao seguir um desses links, vale a política de privacidade daquele site."
+   }
+  },
+  {
+   "id": "contact",
+   "h": {"en": "Changes and questions", "pt": "Mudanças e dúvidas"},
+   "p": {
+    "en": "If anything here changes, this page will say so, with a new date at the bottom. Questions about privacy can be sent to BiblioVerse through its <a href=\"https://www.linkedin.com/company/biblioverse.org\" rel=\"noopener noreferrer\" target=\"_blank\">LinkedIn page</a>.",
+    "pt": "Se algo aqui mudar, esta página vai dizer, com uma nova data no fim. Dúvidas sobre privacidade podem ser enviadas à BiblioVerse pela sua <a href=\"https://www.linkedin.com/company/biblioverse.org\" rel=\"noopener noreferrer\" target=\"_blank\">página no LinkedIn</a>."
+   }
+  }
+ ]
+}

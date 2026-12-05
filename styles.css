@@ -16,7 +16,7 @@
   --hover-a:#ffefb8; --hover-b:#d4ebfc; --hover-c:#ffdccb; --hover-d:#d3f8da;
   --know:#74C2FC; --do:#FFD85B; --live:#8FFF9D; --blog:#FF8841;
   --foot-bg:#13204a;
-  --head:76px;
+  --head:88px; --strip:40px;
   --display:'Basteleur',Georgia,'Times New Roman',serif; --mono:'Questrial',system-ui,sans-serif; --body:'Questrial',system-ui,-apple-system,'Segoe UI',sans-serif;
   --r:14px; --r-s:9px;
   --blob:1.45em 1.05em 1.35em 1.15em / 1.15em 1.4em 1.05em 1.35em;
@@ -37,7 +37,7 @@
 
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-padding-top:calc(var(--head) + 18px)}
-body{margin:0;padding-top:36px;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.5;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.5;overflow-x:clip}
 a{color:var(--link);text-decoration:none}
 a:hover{text-decoration:underline}
 img,svg{max-width:100%}
@@ -54,7 +54,6 @@ p{margin:0 0 1em}
 .sec-h{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 20px}
 .note{color:var(--ink-2);font-size:.95rem;border-left:3px solid var(--sun);padding-left:14px;margin:20px auto 40px}
 .note.small{font-size:.82rem;margin:12px 0 0}
-#bvbar{position:absolute!important}
 
 /* buttons and chips: organic corners */
 .btn{display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:var(--bg);border:2px solid var(--ink);border-radius:var(--blob);padding:12px 22px;font:inherit;cursor:var(--hand,pointer);line-height:1.1;text-decoration:none;transition:transform .18s,background .15s,border-radius .4s}
@@ -84,15 +83,16 @@ html.seen .curtain{display:none}
 @media (prefers-reduced-motion:reduce){.curtain{display:none}.rv{opacity:1;transform:none;transition:none}.line-h::after{transform:none;transition:none}}
 
 /* header */
-.top{position:sticky;top:0;z-index:800;background:var(--bg)}
+/* the "Brisbane now" strip scrolls away; the logo row stays */
+.top{position:sticky;top:calc(-1 * var(--strip));z-index:800;background:var(--bg)}
 /* same wavy edge as the title bands, under the header */
 .top::after{content:'';position:absolute;left:0;right:0;bottom:-17px;height:18px;background:var(--bg);pointer-events:none;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 18' preserveAspectRatio='none'%3E%3Cpath d='M0,0 L1440,0 L1440,6 C1250,18 1100,2 900,9 C700,16 520,2 330,9 C190,14 90,6 0,10 Z'/%3E%3C/svg%3E") center/100% 100%;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 18' preserveAspectRatio='none'%3E%3Cpath d='M0,0 L1440,0 L1440,6 C1250,18 1100,2 900,9 C700,16 520,2 330,9 C190,14 90,6 0,10 Z'/%3E%3C/svg%3E") center/100% 100%}
 .top-in{display:flex;align-items:center;gap:14px;min-height:var(--head);padding-top:12px}
 .logo{display:flex;align-items:center;gap:10px;color:var(--ink);flex:none}
 .logo:hover{text-decoration:none}
-.logo b{font-family:var(--display);font-weight:700;font-size:1.55rem;white-space:nowrap;text-transform:lowercase}
+.logo b{font-family:var(--display);font-weight:700;font-size:2.05rem;white-space:nowrap;text-transform:lowercase}
 .logo .az{font:inherit;color:var(--brand)}
-.logo-mark{height:32px;width:auto;flex:none;fill:var(--brand);stroke:var(--brand);transition:transform .3s}
+.logo-mark{height:44px;width:auto;flex:none;fill:var(--brand);stroke:var(--brand);transition:transform .3s}
 .logo:hover .logo-mark{transform:translateY(-2px) rotate(-4deg)}
 .nav{display:flex;align-items:center;gap:2px;margin-left:auto}
 .ng{position:relative;display:flex;align-items:center}
@@ -139,7 +139,7 @@ html.seen .curtain{display:none}
 
 @media (max-width:1100px){
   .menu-btn,.ss-btn{display:inline-flex}
-  .ss-form{display:none;position:fixed;left:12px;right:12px;top:calc(var(--head) + 4px);z-index:960}
+  .ss-form{display:none;position:fixed;left:12px;right:12px;top:calc(var(--head) + var(--strip) + 4px);z-index:960}
   .ss.open .ss-form{display:flex}
   .ss-form input,.ss.focus .ss-form input{width:100%;padding:14px 16px 14px 40px;font-size:1rem;background:var(--paper);outline:2px solid var(--blue)}
   .ss-res{left:0;right:0;width:auto}
@@ -158,7 +158,7 @@ html.seen .curtain{display:none}
   .ng-solo a{padding:9px 2px;font-size:1.15rem;font-family:var(--display);font-weight:700}
   .ng-solo a.on{background:none;color:var(--link)}
 }
-@media (max-width:480px){.logo b{font-size:1.2rem}.logo-mark{height:26px}.tools{gap:5px}.theme,.menu-btn,.ss-btn{width:34px;height:34px}.top-in{gap:8px}}
+@media (max-width:480px){:root{--head:72px}.logo b{font-size:1.32rem}.logo-mark{height:30px}.tools{gap:5px}.theme,.menu-btn,.ss-btn{width:34px;height:34px}.top-in{gap:8px}}
 
 /* page head: coloured band per category */
 :root{--head-bg:var(--tint);--head-fg:var(--ink)}
@@ -859,3 +859,31 @@ table.edu-t td small,.her-list li small{text-transform:none;font-family:inherit;
 ::-webkit-scrollbar-thumb{background:var(--blue);border-radius:10px;border:3px solid var(--tint)}
 ::-webkit-scrollbar-thumb:hover{background:var(--navy)}
 :root[data-theme=dark] ::-webkit-scrollbar-thumb:hover{background:var(--sky)}
+
+/* "Brisbane now" strip: time, weather, the Australian dollar, what is coming up */
+.hstrip{background:#13204a;color:#fff;font-size:.84rem;height:var(--strip)}
+:root[data-theme=dark] .hstrip{background:#060b20}
+.hs-in{display:flex;align-items:center;height:100%;gap:0;overflow-x:auto;scrollbar-width:none;white-space:nowrap}
+.hs-in::-webkit-scrollbar{display:none}
+.hs{display:flex;align-items:baseline;gap:7px;padding:0 16px;border-left:1px solid rgba(255,255,255,.16);color:#fff;flex:none;line-height:var(--strip)}
+.hs:first-child{padding-left:0;border-left:0}
+a.hs:hover,.hs a:hover{text-decoration:none;color:var(--sun)}
+.hs-k{font-family:var(--mono);text-transform:uppercase;letter-spacing:.1em;font-size:.7rem;color:#a9b4d8}
+a.hs-k{color:#a9b4d8}
+.hs b{font-size:1rem;font-weight:700}
+.hs-sub{color:#cdd5f0}
+.hs-v{display:flex;align-items:baseline;gap:6px}
+.hs-v a{color:#fff}
+.hs .wx-i{font-size:1rem}
+.hs-mx{color:#ffad9a}
+.hs-mn{color:#8fd0ff}
+.hs-fx i{font-style:normal;font-size:.75rem}
+.hs-fx i.up{color:#8FFF9D}
+.hs-fx i.down{color:#ffad9a}
+.hs-next{flex:1 1 auto;min-width:0}
+.hs-next .hs-v{min-width:0;overflow:hidden;text-overflow:ellipsis}
+.hs-d{color:#cdd5f0}
+.foot-bv{margin:10px 0 0;font-size:.9rem;color:#a9b4d8}
+.foot-bv a{color:var(--sun)}
+@media (max-width:700px){.hs-sub,.hs-wx .hs-k,.hs-time .hs-k{display:none}.hs{padding:0 12px}}
+@media print{.hstrip{display:none}}
