@@ -20,7 +20,7 @@
   var norm = function (s) { return String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); };
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return {'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]; }); };
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var COLORS = {places: '#2A5AEA', parks: '#8FFF9D', beaches: '#74C2FC', lookouts: '#7c5ce6', museums: '#FF8841', art: '#c2410c', entertainment: '#13204a', dining: '#e05a1f', shopping: '#FFD85B', sport: '#0a8f6a'};
+  var COLORS = {places: '#2A5AEA', parks: '#8FFF9D', beaches: '#74C2FC', lookouts: '#7c5ce6', museums: '#FF8841', art: '#c2410c', entertainment: '#1b2e6a', dining: '#e05a1f', shopping: '#FFD85B', sport: '#0a8f6a'};
 
   /* entrance: the river curtain plays once per visit */
   var curtain = $('.curtain');
@@ -232,7 +232,7 @@
 
     var blDraw = function (sheet) {
       var W = 1240, M = 76, cols = +sheet.getAttribute('data-cols') || 3, gap = 40, cw = (W - 2 * M - gap * (cols - 1)) / cols;
-      var NAVY = '#13204a', BLUE = '#2A5AEA', MUTED = '#5b6685', LINE = '#d5dbea';
+      var NAVY = '#1b2e6a', BLUE = '#2A5AEA', MUTED = '#5b6685', LINE = '#d5dbea';
       var FT = '"Basteleur", Georgia, serif', FB = '"Questrial", Arial, sans-serif';
       var c = D.createElement('canvas'), x = c.getContext('2d');
       var wrap = function (text, font, max) {
@@ -433,7 +433,7 @@
         var t = bneToday(), order = {past: 0, later: 1, soon: 2, now: 3};
         ROWS.filter(function (r) { return r.lat; }).sort(function (a, b) { return order[status(a, t)] - order[status(b, t)]; }).forEach(function (r) {
           var st = status(r, t);
-          window.L.circleMarker([r.lat, r.lng], {radius: st === 'now' ? 10 : st === 'soon' ? 8 : 6, color: '#13204a', weight: 1, fillColor: KC[st], fillOpacity: .95})
+          window.L.circleMarker([r.lat, r.lng], {radius: st === 'now' ? 10 : st === 'soon' ? 8 : 6, color: '#1b2e6a', weight: 1, fillColor: KC[st], fillOpacity: .95})
             .bindPopup('<span class="pop-t">' + esc(KL['st_' + st]) + ' · ' + esc(KL.week) + ' ' + r.week + '</span>'
               + (K.subs[r.suburb] ? '<a class="pop-n" href="' + K.subs[r.suburb] + '">' + esc(title(r.suburb)) + '</a>' : '<b class="pop-n">' + esc(title(r.suburb)) + '</b>')
               + '<p class="pop-s">' + esc(KL.out) + ': ' + esc(fmt(r.items_out)) + '<br>' + esc(KL.col) + ': ' + esc(fmt(r.collection)) + '</p>')

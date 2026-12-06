@@ -474,7 +474,7 @@ def header(lang, path, current):
 <header class="top" id="top">
 {now_strip(lang, path)}
   <div class="wrap top-in">
-    <a class="logo" href="{href(path, ROUTES['home'][lang])}">{LOGO_SVG}<b>Brisban<span class="az">ised</span></b></a>
+    <a class="logo" href="{href(path, ROUTES['home'][lang])}">{LOGO_SVG}<b>Brisbanised</b></a>
     <nav class="nav" id="nav" aria-label="Site">{nav_links(lang, path, current)}</nav>
     <div class="tools">
       <div class="ss" data-ss>
@@ -511,7 +511,7 @@ def footer(lang, path):
   <svg class="foot-wave" viewBox="0 0 1440 30" preserveAspectRatio="none" aria-hidden="true"><path d="M0,30 L1440,30 L1440,20 C1250,0 1100,27 900,15 C700,3 520,27 330,15 C190,7 90,20 0,13 Z"/></svg>
   <div class="wrap foot-grid">
     <div class="foot-brand">
-      <a class="foot-logo" href="{href(path, ROUTES['home'][lang])}" aria-label="{esc(T(UI['site'], lang))}">{LOGO_SVG}<span class="foot-name">Brisban<span class="az">ised</span></span></a>
+      <a class="foot-logo" href="{href(path, ROUTES['home'][lang])}" aria-label="{esc(T(UI['site'], lang))}">{LOGO_SVG}<span class="foot-name">Brisbanised</span></a>
       <p class="foot-tag">{esc(T(UI['footer']['tag'], lang))}</p>
       <p class="foot-slogan">{esc(T(UI['tagline'], lang))}</p>
       <p class="foot-bv">{esc(L('bv_project', lang))} <a href="https://biblioverse.org" rel="noopener" target="_blank">BiblioVerse</a></p>
@@ -890,7 +890,7 @@ def bucket_page(lang):
                      + ''.join(f'<li><i class="bl-box"></i><span><b>{esc(t)}</b>{f"<small>{esc(sub)}</small>" if sub else ""}</span></li>' for t, sub in its)
                      + '</ul></section>' for h, its in groups)
         sheets.append(f'<article class="bl-sheet" data-bl-sheet="{k}" data-cols="{cols}"{"" if i == 0 else " hidden"}>'
-                      f'<header class="bl-head"><p class="bl-brand">{LOGO_SVG}<b>Brisban<span class="az">ised</span></b></p>'
+                      f'<header class="bl-head"><p class="bl-brand">{LOGO_SVG}<b>Brisbanised</b></p>'
                       f'<p class="bl-kicker">{esc(L("bl_title", lang))}</p><h3>{esc(name)}</h3>'
                       f'<p class="bl-count">{esc(L("bl_items", lang).replace("{n}", str(n)))}</p>'
                       f'<p class="bl-fill"><span>{esc(L("bl_name", lang))}</span><i></i><span>{esc(L("bl_start", lang))}</span><i class="short"></i></p></header>'
