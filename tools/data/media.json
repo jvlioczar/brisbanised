@@ -4166,5 +4166,41 @@
   "license": "CC0",
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
   "source": "https://commons.wikimedia.org/wiki/File:Eucalyptus_tindaliae_stringybark.jpg"
+ },
+ "File:Centenery Pool Gregory Tce Spring Hill IMG 2146.jpg": {
+  "src": "images/media/centenery-pool-gregory-tce-spring-hill-img-2146.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "John Robert McPherson",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Centenery_Pool_Gregory_Tce_Spring_Hill_IMG_2146.jpg"
+ },
+ "File:RNA Showground main arena from Exhibition Station Bowen Hills P1170698.jpg": {
+  "src": "images/media/rna-showground-main-arena-from-exhibition-station-bowen-hills-p1170698.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "John Robert McPherson",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:RNA_Showground_main_arena_from_Exhibition_Station_Bowen_Hills_P1170698.jpg"
+ },
+ "File:Skylines of Brisbane from Victoria Park Golf Course, Herston, Queensland.jpg": {
+  "src": "images/media/skylines-of-brisbane-from-victoria-park-golf-course-herston-queensland.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Kgbo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Skylines_of_Brisbane_from_Victoria_Park_Golf_Course,_Herston,_Queensland.jpg"
+ },
+ "File:Tennyson Tennis Centre's Pat Rafter Arena.jpg": {
+  "src": "images/media/tennyson-tennis-centre-s-pat-rafter-arena.webp",
+  "w": 1000,
+  "h": 666,
+  "author": "tripletrouble",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Tennyson_Tennis_Centre%27s_Pat_Rafter_Arena.jpg"
  }
 }

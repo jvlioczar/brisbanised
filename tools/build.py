@@ -2098,7 +2098,7 @@ def post_card(po, lang, path, cls='', n=None):
     t = T(po['title'], lang)
     data = f' data-n="{n}"' if n is not None else ''
     return (f'<article class="card post{(" " + cls) if cls else ""}"{data}><a href="{rel}{path_of('post', po, lang)}">{card_media(post_cover(po), t, rel)}<div class="card-body">'
-            f'{post_date(po, lang) if n is not None else ""}<h3>{esc(t)}</h3><p class="sum">{esc(T(po.get("dek"), lang))}</p></div></a></article>')
+            f'<h3>{esc(t)}</h3><p class="sum">{esc(T(po.get("dek"), lang))}</p></div></a></article>')
 
 
 def blog_page(lang):

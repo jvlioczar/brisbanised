@@ -20,6 +20,17 @@
    }
   },
   {
+   "id": "plates",
+   "h": {
+    "en": "L and P plates",
+    "pt": "Placas L e P"
+   },
+   "p": {
+    "en": "The yellow L and the red or green P plates on Brisbane cars show who is still learning. In Queensland you can get a learner licence at 16. A learner shows a black L on a yellow plate at the front and rear, drives with a supervisor beside them who has held an open licence for at least a year, keeps the learner licence for at least a year and, if under 25, logs 100 hours of supervised driving, 10 of them at night. Passing the driving test before 25 gives a P1 licence with red P plates, kept for at least a year; passing at 25 or older, or finishing a year on P1 after turning 18, gives a P2 licence with green plates. An open licence is possible from the age of 20.\n\nLearners and P plate drivers must have zero alcohol. Learners and P1 drivers under 25 cannot use a phone at all, not even hands-free; between 11pm and 5am, P1 drivers under 25 may carry only one passenger under 21 who is not immediate family; and P drivers under 25 cannot drive high-powered cars. Forgetting the plates costs $276 and two demerit points. On the road, the plates are a cue for a little extra patience.",
+    "pt": "As placas amarelas com L e as vermelhas ou verdes com P nos carros de Brisbane mostram quem ainda está aprendendo. Em Queensland, a licença de aprendiz sai aos 16 anos. O aprendiz exibe um L preto em placa amarela na frente e atrás do carro, dirige com um supervisor ao lado que tenha carteira definitiva há pelo menos um ano, fica com a licença de aprendiz por no mínimo um ano e, se tiver menos de 25 anos, registra 100 horas de direção supervisionada, 10 delas à noite. Quem passa no exame prático antes dos 25 recebe a licença P1, com placas P vermelhas, mantida por pelo menos um ano; quem passa com 25 anos ou mais, ou completa um ano de P1 depois dos 18, recebe a licença P2, com placas verdes. A carteira definitiva (open licence) pode sair a partir dos 20 anos.\n\nAprendizes e motoristas de placa P têm limite zero de álcool. Aprendizes e motoristas P1 com menos de 25 anos não podem usar o celular de jeito nenhum, nem no viva-voz; entre 23h e 5h, motoristas P1 com menos de 25 só podem levar um passageiro com menos de 21 anos que não seja da família imediata; e motoristas de placa P com menos de 25 não podem dirigir carros de alta potência. Esquecer as placas custa A$ 276 e dois pontos na carteira. Na rua, as placas são um sinal para ter um pouco mais de paciência."
+   }
+  },
+  {
    "id": "left",
    "h": {
     "en": "Keeping left",
@@ -438,6 +449,34 @@
   {
    "t": "QLDTraffic — Queensland Government",
    "u": "https://qldtraffic.qld.gov.au/"
+  },
+  {
+   "t": "Learner licence rules — Queensland Government",
+   "u": "https://www.qld.gov.au/transport/licensing/getting/rules"
+  },
+  {
+   "t": "Steps from a learner to a provisional licence — Queensland Government",
+   "u": "https://www.qld.gov.au/transport/licensing/getting/steps"
+  },
+  {
+   "t": "P1 provisional licence — Queensland Government",
+   "u": "https://www.qld.gov.au/transport/licensing/driver-licensing/applying/provisional/p1"
+  },
+  {
+   "t": "P2 provisional licence — Queensland Government",
+   "u": "https://www.qld.gov.au/transport/licensing/driver-licensing/applying/provisional/p2"
+  },
+  {
+   "t": "Provisional licence restrictions — Queensland Government",
+   "u": "https://www.qld.gov.au/transport/licensing/driver-licensing/applying/provisional/restrictions"
+  },
+  {
+   "t": "P plates — Queensland Government",
+   "u": "https://www.qld.gov.au/transport/licensing/driver-licensing/applying/provisional/p-plates"
+  },
+  {
+   "t": "Open licence — Queensland Government",
+   "u": "https://www.qld.gov.au/transport/licensing/driver-licensing/applying/open"
   }
  ],
  "checked": "2026-12-05"
