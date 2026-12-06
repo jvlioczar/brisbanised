@@ -199,6 +199,7 @@ LOGO_SVG = f'<svg class="logo-mark" viewBox="{LOGO_VB}" aria-hidden="true" focus
 
 EXTRA = {  # labels used only by the generator
     'more': {'en': 'More', 'pt': 'Mais'},
+    'chapter': {'en': 'Chapter', 'pt': 'Capítulo'},
     'related': {'en': 'You might also like', 'pt': 'Veja também'},
     'all_posts': {'en': 'All posts', 'pt': 'Todos os posts'},
     'month_of': {'en': 'Also in', 'pt': 'Também em'},
@@ -446,9 +447,12 @@ try{{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.ad
 
 CHEVRON = '<svg class="chev" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>'
 LENS = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>'
-RIVER = ('<svg class="curtain-river" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">'
-         '<path class="rv-bank" pathLength="1" d="M-60,540 C160,470 250,250 470,280 C690,310 700,600 930,580 C1150,560 1180,300 1500,330"/>'
-         '<path class="rv-line" pathLength="1" d="M-60,540 C160,470 250,250 470,280 C690,310 700,600 930,580 C1150,560 1180,300 1500,330"/></svg>')
+_RIVER_D = 'M-60,540 C160,470 250,250 470,280 C690,310 700,600 930,580 C1150,560 1180,300 1500,330'
+# Two drawings of the same river: on wide screens it fills the screen (slice); on tall phone screens it is shown whole (meet),
+# smaller, so every bend of the river is still on screen.
+RIVER = ''.join(f'<svg class="curtain-river {cls}" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid {fit}" aria-hidden="true">'
+                f'<path class="rv-bank" pathLength="1" d="{_RIVER_D}"/><path class="rv-line" pathLength="1" d="{_RIVER_D}"/></svg>'
+                for cls, fit in (('rv-wide', 'slice'), ('rv-tall', 'meet')))
 
 
 def nav_links(lang, path, current):
@@ -1132,17 +1136,30 @@ def event_page(e, lang):
 # ================================================================ To Know =====
 
 def history_page(lang):
+    """The history of Brisbane as a story in chapters (history.json "chapters", each starting at a year), each chapter a run of timeline entries."""
     key = 'history'
     path = ROUTES[key][lang]
     title, desc = page_title(key, lang), T(UI['section_lede'][key], lang)
-    eras = []
-    for t in TIMELINE:
+    H_ = ARTICLES['history']
+    chapters = sorted(H_.get('chapters') or [{'id': 'all', 'from': -99999, 'title': {'en': '', 'pt': ''}}], key=lambda c: c['from'])
+
+    def entry(t):
         src = ''.join(f'<a href="{esc(s["u"])}" rel="noopener nofollow" target="_blank">{esc(s["t"])}</a>' for s in t.get('sources', []))
-        eras.append(f'<li class="tl" id="y{t["year"]}"><div class="tl-y">{esc(str(t.get("label") or t["year"]))}</div><div class="tl-b"><h3>{esc(T(t["title"], lang))}</h3>{paras(t["text"], lang)}'
-                    f'<details class="src-d"><summary>{esc(L("sources", lang))} <small>{len(t.get("sources", []))}</small></summary><p class="src">{src}</p></details></div></li>')
-    intro = paras(ARTICLES['history']['intro'], lang)
-    toc = [(f"y{t['year']}", f"<b>{esc(str(t.get('label') or t['year']))}</b> {esc(T(t['title'], lang))}", 'toc-tl') for t in TIMELINE]
-    main = intro + f'<ol class="timeline">{"".join(eras)}</ol>' + sources_block(ARTICLES['history']['sources'], lang)
+        return (f'<li class="tl" id="y{t["year"]}"><div class="tl-y">{esc(str(t.get("label") or t["year"]))}</div><div class="tl-b"><h3>{esc(T(t["title"], lang))}</h3>{paras(t["text"], lang)}'
+                f'<details class="src-d"><summary>{esc(L("sources", lang))} <small>{len(t.get("sources", []))}</small></summary><p class="src">{src}</p></details></div></li>')
+    body, toc = '', []
+    for i, c in enumerate(chapters):
+        end = chapters[i + 1]['from'] if i + 1 < len(chapters) else 10 ** 6
+        items = [t for t in TIMELINE if c['from'] <= t['year'] < end]
+        if not items:
+            continue
+        span = (f"{items[0].get('label') or items[0]['year']}" if items[0]['year'] < 0 else str(items[0]['year'])) + (f"–{items[-1]['year']}" if len(items) > 1 else '')
+        if T(c['title'], lang):
+            body += (f'<section class="tl-ch" id="ch-{c["id"]}"><p class="tl-ch-n">{esc(L("chapter", lang))} {i + 1} · {esc(span)}</p>'
+                     f'<h2>{esc(T(c["title"], lang))}</h2>{paras(c.get("lede"), lang)}</section>')
+            toc.append((f'ch-{c["id"]}', f'<b>{i + 1}</b> {esc(T(c["title"], lang))}', 'toc-tl'))
+        body += f'<ol class="timeline">{"".join(entry(t) for t in items)}</ol>'
+    main = paras(H_['intro'], lang) + body + sources_block(H_['sources'], lang)
     ld = {'@context': 'https://schema.org', '@type': 'Article', 'headline': title, 'url': BASE + path, 'about': {'@type': 'City', 'name': 'Brisbane'}, 'inLanguage': HTML_LANG[lang]}
     page(lang, path, key, title, desc, page_head(lang, path, key, esc(nav_label(key, lang)), esc(desc)) + doc_layout(lang, path, toc, main), ld)
 

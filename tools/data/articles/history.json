@@ -1,7 +1,7 @@
 {
  "intro": {
-  "en": "Brisbane is a young city with an old story. People have lived along this river for thousands of years; the European chapter began with three lost convicts in 1823, a penal outpost in 1824 and a move to the present site in 1825, which is the year the city counts as its birthday. It took 17 years to open to free settlers, 34 to become a capital, and a century to grow into the single council that runs it today, the largest local government in Australia.\n\nMuch of that century is a story of services. The first council, elected in 1859, had nine aldermen and very little money, and gas lamps, piped water, bridges and sewers arrived slowly, often after long tussles between the council, the colonial government and a crowd of smaller councils and boards. The 1925 amalgamation folded them into one City of Brisbane, which went on to build City Hall, run the trams and buses and, in the end, sewer the suburbs.\n\nThe river is the thread. It gave the city its site, its name and its worst days, in 1893, 1974, 2011 and 2022, and it is where Brisbane celebrates, from Expo 88 to Riverfire. The next chapter already has a date: the Olympic and Paralympic Games of 2032.\n\nEvery entry below names its sources. Where accounts disagree, as they do about the exact day the <em>Amity</em> landed at Redcliffe or how many people came to Expo, we say so.",
-  "pt": "Brisbane é uma cidade jovem com uma história antiga. Há milhares de anos vive gente ao longo deste rio; o capítulo europeu começou com três condenados perdidos em 1823, um posto penal em 1824 e a mudança para o local atual em 1825, o ano que a cidade conta como aniversário. Foram 17 anos até abrir aos colonos livres, 34 até virar capital e um século até se tornar o conselho único que a administra hoje, o maior governo local da Austrália.\n\nBoa parte desse século é uma história de serviços públicos. O primeiro conselho, eleito em 1859, tinha nove vereadores e pouquíssimo dinheiro, e lampiões a gás, água encanada, pontes e esgoto chegaram devagar, muitas vezes depois de longas disputas entre o conselho, o governo colonial e um monte de conselhos e juntas menores. A fusão de 1925 reuniu todos numa só City of Brisbane, que depois construiu a City Hall, assumiu bondes e ônibus e, por fim, levou o esgoto aos subúrbios.\n\nO rio é o fio. Ele deu à cidade o lugar, o nome e os piores dias, em 1893, 1974, 2011 e 2022, e é onde Brisbane celebra, da Expo 88 ao Riverfire. O próximo capítulo já tem data: os Jogos Olímpicos e Paralímpicos de 2032.\n\nCada entrada abaixo nomeia suas fontes. Onde os relatos divergem, como sobre o dia exato em que o <em>Amity</em> desembarcou em Redcliffe ou quantas pessoas foram à Expo, dizemos."
+  "en": "Brisbane is a young city with an old story. For thousands of years, people lived along this river before any ship came near it. The European chapter starts small and a little lost: three convicts adrift in 1823, a penal outpost in 1824, and a move to the present site in 1825, the year the city still counts as its birthday. From there it took 17 years to let free settlers in, 34 to become a capital, and a century to grow into the single council that runs it today, the largest local government in Australia.\n\nA lot of that century is a story about the things we now take for granted. The first council, elected in 1859, had nine aldermen and very little money, so gas lamps, piped water, bridges and sewers arrived slowly, often after long tussles between the council, the colonial government and a crowd of smaller councils and boards. The 1925 amalgamation folded them into one City of Brisbane, which went on to build City Hall, run the trams and buses and, in the end, sewer the suburbs.\n\nAnd through all of it runs the river. It gave the city its site, its name and its worst days, in 1893, 1974, 2011 and 2022, and it is where Brisbane throws its parties, from Expo 88 to Riverfire. The next chapter already has a date: the Olympic and Paralympic Games of 2032.\n\nThe story is told below in nine chapters. Every entry names its sources, and where accounts disagree, as they do about the exact day the <em>Amity</em> landed at Redcliffe or how many people came to Expo, we say so.",
+  "pt": "Brisbane é uma cidade jovem com uma história antiga. Durante milhares de anos, houve gente vivendo ao longo deste rio antes que qualquer navio chegasse perto. O capítulo europeu começa pequeno e meio perdido: três condenados à deriva em 1823, um posto penal em 1824 e a mudança para o local atual em 1825, o ano que a cidade ainda conta como aniversário. Dali foram 17 anos até abrir as portas aos colonos livres, 34 até virar capital e um século até se tornar o conselho único que a administra hoje, o maior governo local da Austrália.\n\nBoa parte desse século é a história de coisas que hoje parecem óbvias. O primeiro conselho, eleito em 1859, tinha nove vereadores e pouquíssimo dinheiro, então lampiões a gás, água encanada, pontes e esgoto chegaram devagar, muitas vezes depois de longas brigas entre o conselho, o governo colonial e um monte de conselhos e juntas menores. A fusão de 1925 reuniu todos numa só City of Brisbane, que depois construiu a City Hall, assumiu bondes e ônibus e, por fim, levou o esgoto aos subúrbios.\n\nE por tudo isso corre o rio. Ele deu à cidade o lugar, o nome e os piores dias, em 1893, 1974, 2011 e 2022, e é nele que Brisbane faz suas festas, da Expo 88 ao Riverfire. O próximo capítulo já tem data: os Jogos Olímpicos e Paralímpicos de 2032.\n\nA história vem contada abaixo em nove capítulos. Cada entrada nomeia suas fontes e, onde os relatos divergem, como sobre o dia exato em que o <em>Amity</em> desembarcou em Redcliffe ou quantas pessoas foram à Expo, a gente avisa."
  },
  "sources": [
   {
@@ -55,6 +55,116 @@
   {
    "t": "Brisbane 1859–1959: A History of Local Government — Council of the City of Brisbane (1959), via QUT Digital Collections",
    "u": "https://digitalcollections.qut.edu.au/6335"
+  }
+ ],
+ "chapters": [
+  {
+   "id": "before",
+   "from": -9999,
+   "title": {
+    "en": "Before Brisbane",
+    "pt": "Antes de Brisbane"
+   },
+   "lede": {
+    "en": "The river had names, owners and stories long before it had a European one. This chapter starts with the Turrbal and Yuggera peoples, then watches the ships arrive: Cook sailing past, Flinders sailing in, and Oxley finding the river with help from three castaways.",
+    "pt": "O rio já tinha nomes, donos e histórias muito antes de ganhar um nome europeu. Este capítulo começa com os povos Turrbal e Yuggera e depois acompanha a chegada dos navios: Cook passando ao largo, Flinders entrando na baía e Oxley encontrando o rio com a ajuda de três náufragos."
+   }
+  },
+  {
+   "id": "convicts",
+   "from": 1824,
+   "title": {
+    "en": "A prison by the river",
+    "pt": "Uma prisão à beira do rio"
+   },
+   "lede": {
+    "en": "Brisbane began as a place of punishment. A penal settlement at Redcliffe in 1824 moved to the river a year later, and for almost two decades this was a convict outpost that free settlers could not simply move to. That changed in 1842.",
+    "pt": "Brisbane começou como lugar de castigo. Um assentamento penal em Redcliffe, em 1824, mudou-se para o rio um ano depois, e por quase duas décadas aquilo foi um posto de condenados onde colonos livres não podiam simplesmente se instalar. Isso mudou em 1842."
+   }
+  },
+  {
+   "id": "capital",
+   "from": 1843,
+   "title": {
+    "en": "From frontier town to capital",
+    "pt": "De cidade de fronteira a capital"
+   },
+   "lede": {
+    "en": "With the gates open, the town grew fast and not peacefully: these were also years of frontier war. Then, in a single year, 1859, Brisbane became a municipality and the capital of the new colony of Queensland, and the long work of building a real town began, with a bridge, gas lamps and piped water.",
+    "pt": "Com as portas abertas, a cidade cresceu rápido e nada pacificamente: foram também anos de guerra de fronteira. Então, num só ano, 1859, Brisbane virou município e capital da nova colônia de Queensland, e começou o longo trabalho de construir uma cidade de verdade, com ponte, lampiões a gás e água encanada."
+   }
+  },
+  {
+   "id": "wires",
+   "from": 1876,
+   "title": {
+    "en": "Rails, wires and a patchwork town",
+    "pt": "Trilhos, fios e uma colcha de retalhos"
+   },
+   "lede": {
+    "en": "Trains, electric light and trams arrived, and so did floods and plague. Brisbane officially became a city, opened its first university and finally got sewers, all while being run by a confusing patchwork of councils and boards.",
+    "pt": "Chegaram os trens, a luz elétrica e os bondes, e chegaram também as enchentes e a peste. Brisbane virou oficialmente cidade, abriu sua primeira universidade e enfim ganhou esgoto, tudo isso administrada por uma confusa colcha de retalhos de conselhos e juntas."
+   }
+  },
+  {
+   "id": "onecity",
+   "from": 1925,
+   "title": {
+    "en": "One city, one council",
+    "pt": "Uma cidade, uma prefeitura"
+   },
+   "lede": {
+    "en": "In 1925 the patchwork was swept away and Greater Brisbane was born, run by one council. The new city thought big: a powerhouse, a finished City Hall, a memorial square and new bridges, ending with the Story Bridge in 1940.",
+    "pt": "Em 1925 a colcha de retalhos foi desfeita e nasceu a Grande Brisbane, com uma só prefeitura. A nova cidade pensou grande: uma usina, a City Hall enfim pronta, uma praça memorial e novas pontes, até a Story Bridge, em 1940."
+   }
+  },
+  {
+   "id": "war",
+   "from": 1941,
+   "title": {
+    "en": "War and the modern city",
+    "pt": "A guerra e a cidade moderna"
+   },
+   "lede": {
+    "en": "The Second World War put Brisbane at the centre of the Pacific war, with MacArthur's headquarters in the city. Peace brought a different kind of change: buses, drive-in shopping, sewers for the suburbs, a new institute of technology and, in 1969, the end of the trams.",
+    "pt": "A Segunda Guerra Mundial pôs Brisbane no centro da guerra no Pacífico, com o quartel-general de MacArthur na cidade. A paz trouxe outro tipo de mudança: ônibus, compras de carro, esgoto nos subúrbios, um novo instituto de tecnologia e, em 1969, o fim dos bondes."
+   }
+  },
+  {
+   "id": "turbulent",
+   "from": 1970,
+   "title": {
+    "en": "Turbulent decades",
+    "pt": "Décadas turbulentas"
+   },
+   "lede": {
+    "en": "The 1970s and 80s were Brisbane's loud years: a state of emergency, a deadly nightclub fire, a great flood, landmarks torn down overnight and a corruption inquiry that ended with a premier resigning and former ministers in jail. They were also the years of a new university, the Commonwealth Games, the Cultural Centre and the Gateway Bridge.",
+    "pt": "Os anos 1970 e 80 foram os anos barulhentos de Brisbane: estado de emergência, um incêndio mortal numa boate, uma grande enchente, marcos derrubados de madrugada e uma investigação de corrupção que terminou com um premiê renunciando e ex-ministros na prisão. Foram também os anos de uma nova universidade, dos Jogos da Commonwealth, do Cultural Centre e da Gateway Bridge."
+   }
+  },
+  {
+   "id": "expo",
+   "from": 1988,
+   "title": {
+    "en": "Expo and the river city reinvented",
+    "pt": "A Expo e a cidade-rio reinventada"
+   },
+   "lede": {
+    "en": "Expo 88 is credited with changing how Brisbane saw itself. What followed turned the city back towards its river: parklands where the Expo stood, CityCats, busways, a modern art gallery and tunnels under the city, with the 2011 flood as a hard reminder of who is in charge.",
+    "pt": "A Expo 88 é apontada como o evento que mudou o jeito como Brisbane se via. O que veio depois devolveu a cidade ao seu rio: parques onde ficava a Expo, os CityCats, os corredores de ônibus, um museu de arte moderna e túneis sob a cidade, com a enchente de 2011 como um lembrete duro de quem manda."
+   }
+  },
+  {
+   "id": "2032",
+   "from": 2015,
+   "title": {
+    "en": "The road to 2032",
+    "pt": "Rumo a 2032"
+   },
+   "lede": {
+    "en": "The latest chapter is still being written: a new rail line under the river, the 2032 Games won, another flood, bridges built without cars, the Metro and a centenary. And a date circled on the calendar.",
+    "pt": "O capítulo mais recente ainda está sendo escrito: uma nova linha de trem sob o rio, os Jogos de 2032 conquistados, mais uma enchente, pontes sem carros, o Metro e um centenário. E uma data marcada no calendário."
+   }
   }
  ]
 }
