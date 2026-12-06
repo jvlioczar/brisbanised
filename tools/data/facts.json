@@ -779,6 +779,31 @@
    },
    "items": [
     {
+     "id": "leafiest-capital",
+     "title": {
+      "en": "Australia's leafiest capital",
+      "pt": "A capital mais arborizada da Austrália"
+     },
+     "text": {
+      "en": "An analysis of aerial imagery by the mapping company Nearmap, taken between October 2020 and March 2021, found that 79% of Greater Brisbane's residents live in suburbs with more than 20% tree cover. That was the highest share of any Australian capital, ahead of Hobart (71%) and Darwin (66%). The study used AI to pick out trees of about 2 metres or taller across some 5,000 suburbs.",
+      "pt": "Uma análise de imagens aéreas da empresa de mapeamento Nearmap, feitas entre outubro de 2020 e março de 2021, concluiu que 79% dos moradores da Grande Brisbane vivem em bairros com mais de 20% de cobertura de árvores. Foi a maior proporção entre as capitais australianas, à frente de Hobart (71%) e Darwin (66%). O estudo usou inteligência artificial para identificar árvores de cerca de 2 metros ou mais em uns 5.000 bairros."
+     },
+     "sources": [
+      {
+       "t": "Brisbane tops ranking of Australia's leafiest cities — Nearmap",
+       "u": "https://www.nearmap.com/au/newsroom/brisbane-tops-ranking-of-australias-leafiest-cities"
+      },
+      {
+       "t": "Greater Brisbane claims top place as Australia's leafiest capital city — The Fifth Estate",
+       "u": "https://thefifthestate.com.au/environment/greater-brisbane-claims-top-place-as-australias-leafiest-capital-city/"
+      },
+      {
+       "t": "Brisbane is Australia's leafiest capital — The Property Tribune",
+       "u": "https://thepropertytribune.com.au/media/brisbane-is-australias-leafiest-capital/"
+      }
+     ]
+    },
+    {
      "id": "sand-islands",
      "title": {
       "en": "Two of the world’s biggest sand islands guard the bay",
@@ -1522,9 +1547,50 @@
        "u": "https://www.brisbane.qld.gov.au/planning-and-building/planning-guidelines-and-tools/brisbane-city-plan-2014/fact-sheets/heritage-and-character-buildings"
       }
      ]
+    },
+    {
+     "id": "world-ranked-universities",
+     "title": {
+      "en": "A world top-40 university",
+      "pt": "Uma universidade entre as 40 melhores do mundo"
+     },
+     "text": {
+      "en": "The University of Queensland is ranked equal 40th in the QS World University Rankings 2027 and equal 73rd in the Times Higher Education World University Rankings 2027. Brisbane's other two big universities also sit high in both tables: QUT is 240th in QS and equal 222nd in THE, and Griffith is 230th in QS and 266th in THE.",
+      "pt": "A University of Queensland está empatada em 40º lugar no QS World University Rankings 2027 e empatada em 73º no ranking mundial da Times Higher Education 2027. As outras duas grandes universidades de Brisbane também aparecem bem nas duas tabelas: a QUT é a 240ª no QS e empatada em 222º no THE, e a Griffith é a 230ª no QS e a 266ª no THE."
+     },
+     "sources": [
+      {
+       "t": "UQ ranked global top 40 — The University of Queensland",
+       "u": "https://news.uq.edu.au/2026-06-uq-ranked-global-top-40"
+      },
+      {
+       "t": "Nine Australian universities rank among the world's top 100 for 2027 — Time Out",
+       "u": "https://www.timeout.com/australia/news/nine-australian-universities-rank-among-the-worlds-top-100-for-2027-as-a-new-no-1-emerges-062426"
+      },
+      {
+       "t": "Griffith leaps 38 places in QS World University Rankings — Griffith University",
+       "u": "https://news.griffith.edu.au/2026/06/18/griffith-leaps-38-places-in-qs-world-university-rankings/"
+      },
+      {
+       "t": "The University of Queensland — Times Higher Education World University Rankings",
+       "u": "https://www.timeshighereducation.com/world-university-rankings/university-queensland"
+      },
+      {
+       "t": "Queensland University of Technology — Times Higher Education World University Rankings",
+       "u": "https://www.timeshighereducation.com/world-university-rankings/queensland-university-technology"
+      },
+      {
+       "t": "Griffith University — Times Higher Education World University Rankings",
+       "u": "https://www.timeshighereducation.com/world-university-rankings/griffith-university"
+      },
+      {
+       "t": "Best universities in Australia 2027 — Times Higher Education",
+       "u": "https://www.timeshighereducation.com/student/best-universities-australia"
+      }
+     ]
     }
    ]
   }
  ],
- "checked": "2026-12-04"
+ "checked": "2026-12-06"
 }

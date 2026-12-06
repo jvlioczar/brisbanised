@@ -4,70 +4,480 @@
   "pt": "Uma cidade, vários nomes; um rio, cinco prefeituras; dois séculos de história e quase três milhões de pessoas. Esta é Brisbane num relance: cada número aqui vem de uma fonte oficial ou de um fato já checado em duas fontes em outra parte do site, e os links levam à história completa."
  },
  "names": [
-  {"name": "Brisbane", "fact": "thomas-brisbane",
-   "kind": {"en": "Official name", "pt": "Nome oficial"},
-   "text": {"en": "After Sir Thomas Brisbane, Governor of New South Wales from 1821 to 1825. The river got his name first; the settlement followed.",
-            "pt": "Homenagem a Sir Thomas Brisbane, governador de New South Wales de 1821 a 1825. Primeiro o rio ganhou o nome dele; depois, o povoado."}},
-  {"name": "Meanjin", "also": "Meeanjin · Magandjin", "fact": "meanjin",
-   "kind": {"en": "Turrbal and Yuggera place name", "pt": "Nome Turrbal e Yuggera"},
-   "text": {"en": "The name of the river peninsula where the city centre stands. Widely used today alongside Brisbane, though the city has not been officially renamed.",
-            "pt": "O nome da península do rio onde fica o centro. Hoje é muito usado ao lado de Brisbane, mas a cidade não foi renomeada oficialmente."}},
-  {"name": "Maiwar", "history": "y-1",
-   "kind": {"en": "The river", "pt": "O rio"},
-   "text": {"en": "The river already had this name long before any ship arrived.",
-            "pt": "O rio já tinha esse nome muito antes da chegada de qualquer navio."}},
-  {"name": "Brisvegas", "also": "Brissie · River City", "fact": "brisvegas",
-   "kind": {"en": "Nicknames", "pt": "Apelidos"},
-   "text": {"en": "Brisbane plus Las Vegas: an ironic jab, says the Macquarie Dictionary, at a city with very little Vegas-style glitz.",
-            "pt": "Brisbane mais Las Vegas: uma ironia, segundo o dicionário Macquarie, com uma cidade sem quase nada do brilho de Las Vegas."}}
+  {
+   "name": "Brisbane",
+   "fact": "thomas-brisbane",
+   "kind": {
+    "en": "Official name",
+    "pt": "Nome oficial"
+   },
+   "text": {
+    "en": "After Sir Thomas Brisbane, Governor of New South Wales from 1821 to 1825. The river got his name first; the settlement followed.",
+    "pt": "Homenagem a Sir Thomas Brisbane, governador de New South Wales de 1821 a 1825. Primeiro o rio ganhou o nome dele; depois, o povoado."
+   }
+  },
+  {
+   "name": "Meanjin",
+   "also": "Meeanjin · Magandjin",
+   "fact": "meanjin",
+   "kind": {
+    "en": "Turrbal and Yuggera place name",
+    "pt": "Nome Turrbal e Yuggera"
+   },
+   "text": {
+    "en": "The name of the river peninsula where the city centre stands. Widely used today alongside Brisbane, though the city has not been officially renamed.",
+    "pt": "O nome da península do rio onde fica o centro. Hoje é muito usado ao lado de Brisbane, mas a cidade não foi renomeada oficialmente."
+   }
+  },
+  {
+   "name": "Maiwar",
+   "history": "y-1",
+   "kind": {
+    "en": "The river",
+    "pt": "O rio"
+   },
+   "text": {
+    "en": "The river already had this name long before any ship arrived.",
+    "pt": "O rio já tinha esse nome muito antes da chegada de qualquer navio."
+   }
+  },
+  {
+   "name": "Brisvegas",
+   "also": "Brissie · River City",
+   "fact": "brisvegas",
+   "kind": {
+    "en": "Nicknames",
+    "pt": "Apelidos"
+   },
+   "text": {
+    "en": "Brisbane plus Las Vegas: an ironic jab, says the Macquarie Dictionary, at a city with very little Vegas-style glitz.",
+    "pt": "Brisbane mais Las Vegas: uma ironia, segundo o dicionário Macquarie, com uma cidade sem quase nada do brilho de Las Vegas."
+   }
+  }
  ],
- "founded": {"year": 1825, "month": 5},
+ "founded": {
+  "year": 1825,
+  "month": 5
+ },
  "milestones": [
-  {"year": 1824, "anchor": "y1824", "label": {"en": "Convict outpost at Redcliffe", "pt": "Posto de presos em Redcliffe"}},
-  {"year": 1825, "anchor": "y1825", "main": true, "label": {"en": "Moves to the river: the founding year", "pt": "Muda para o rio: o ano da fundação"}},
-  {"year": 1842, "anchor": "y1842", "label": {"en": "Opens to free settlers", "pt": "Abre para colonos livres"}},
-  {"year": 1859, "anchor": "y1859", "label": {"en": "Capital of the new colony of Queensland", "pt": "Capital da nova colônia de Queensland"}},
-  {"year": 1902, "anchor": "y1902", "label": {"en": "Becomes a city", "pt": "Vira cidade"}},
-  {"year": 1925, "anchor": "y1925", "label": {"en": "Twenty councils become one", "pt": "Vinte prefeituras viram uma"}},
-  {"year": 2032, "anchor": "y2032", "future": true, "label": {"en": "Olympic and Paralympic Games", "pt": "Jogos Olímpicos e Paralímpicos"}}
+  {
+   "year": 1824,
+   "anchor": "y1824",
+   "label": {
+    "en": "Convict outpost at Redcliffe",
+    "pt": "Posto de presos em Redcliffe"
+   }
+  },
+  {
+   "year": 1825,
+   "anchor": "y1825",
+   "main": true,
+   "label": {
+    "en": "Moves to the river: the founding year",
+    "pt": "Muda para o rio: o ano da fundação"
+   }
+  },
+  {
+   "year": 1842,
+   "anchor": "y1842",
+   "label": {
+    "en": "Opens to free settlers",
+    "pt": "Abre para colonos livres"
+   }
+  },
+  {
+   "year": 1859,
+   "anchor": "y1859",
+   "label": {
+    "en": "Capital of the new colony of Queensland",
+    "pt": "Capital da nova colônia de Queensland"
+   }
+  },
+  {
+   "year": 1902,
+   "anchor": "y1902",
+   "label": {
+    "en": "Becomes a city",
+    "pt": "Vira cidade"
+   }
+  },
+  {
+   "year": 1925,
+   "anchor": "y1925",
+   "label": {
+    "en": "Twenty councils become one",
+    "pt": "Vinte prefeituras viram uma"
+   }
+  },
+  {
+   "year": 2032,
+   "anchor": "y2032",
+   "future": true,
+   "label": {
+    "en": "Olympic and Paralympic Games",
+    "pt": "Jogos Olímpicos e Paralímpicos"
+   }
+  }
  ],
  "population": {
-  "greater": 2833524, "greater_growth": 58223, "greater_growth_pct": 2.1, "queensland": 5669764, "date": {"en": "30 June 2025", "pt": "30 de junho de 2025"}
+  "greater": 2833524,
+  "greater_growth": 58223,
+  "greater_growth_pct": 2.1,
+  "queensland": 5669764,
+  "date": {
+   "en": "30 June 2025",
+   "pt": "30 de junho de 2025"
+  }
  },
  "councils": [
-  {"key": "brisbane", "name": "City of Brisbane", "centre": "Brisbane CBD", "lat": -27.4698, "lng": 153.0251, "pop": 1375301, "label": "r"},
-  {"key": "moreton-bay", "name": "City of Moreton Bay", "centre": "Strathpine", "lat": -27.3046, "lng": 152.9895, "pop": 532445, "label": "l"},
-  {"key": "logan", "name": "City of Logan", "centre": "Logan Central", "lat": -27.6431, "lng": 153.107, "pop": 403515, "label": "r"},
-  {"key": "ipswich", "name": "City of Ipswich", "centre": "Ipswich", "lat": -27.6145, "lng": 152.76, "pop": 268272, "label": "b"},
-  {"key": "redlands", "name": "Redland City", "centre": "Cleveland", "lat": -27.5266, "lng": 153.2653, "pop": 172831, "label": "r"}
+  {
+   "key": "brisbane",
+   "name": "City of Brisbane",
+   "centre": "Brisbane CBD",
+   "lat": -27.4698,
+   "lng": 153.0251,
+   "pop": 1375301,
+   "label": "r"
+  },
+  {
+   "key": "moreton-bay",
+   "name": "City of Moreton Bay",
+   "centre": "Strathpine",
+   "lat": -27.3046,
+   "lng": 152.9895,
+   "pop": 532445,
+   "label": "l"
+  },
+  {
+   "key": "logan",
+   "name": "City of Logan",
+   "centre": "Logan Central",
+   "lat": -27.6431,
+   "lng": 153.107,
+   "pop": 403515,
+   "label": "r"
+  },
+  {
+   "key": "ipswich",
+   "name": "City of Ipswich",
+   "centre": "Ipswich",
+   "lat": -27.6145,
+   "lng": 152.76,
+   "pop": 268272,
+   "label": "b"
+  },
+  {
+   "key": "redlands",
+   "name": "Redland City",
+   "centre": "Cleveland",
+   "lat": -27.5266,
+   "lng": 153.2653,
+   "pop": 172831,
+   "label": "r"
+  }
  ],
- "also_in": ["Somerset", "Scenic Rim", "Lockyer Valley"],
- "labels": {"Somerset": "l", "Scenic Rim": "r", "Lockyer Valley": "b", "Gold Coast": "r", "Sunshine Coast": "r", "Noosa": "r", "Toowoomba": "l", "Tweed": "r"},
+ "also_in": [
+  "Somerset",
+  "Scenic Rim",
+  "Lockyer Valley"
+ ],
+ "labels": {
+  "Somerset": "l",
+  "Scenic Rim": "r",
+  "Lockyer Valley": "b",
+  "Gold Coast": "r",
+  "Sunshine Coast": "r",
+  "Noosa": "r",
+  "Toowoomba": "l",
+  "Tweed": "r"
+ },
  "tiles": [
-  {"n": {"en": "1 in 2", "pt": "1 em 2"}, "t": {"en": "Queenslanders live in Greater Brisbane: {greater} of {queensland} in June 2025.", "pt": "moradores de Queensland vivem na Grande Brisbane: {greater} de {queensland} em junho de 2025."}, "page": "geography"},
-  {"n": {"en": "+58,000", "pt": "+58 mil"}, "t": {"en": "new residents in a single year (2.1%), a pace beaten only by Perth among Australia's capitals.", "pt": "novos moradores em um só ano (2,1%), ritmo que só Perth superou entre as capitais australianas."}, "fact": "population-growth"},
-  {"n": {"en": "26", "pt": "26"}, "t": {"en": "wards, plus a Lord Mayor elected city-wide, run the City of Brisbane: Australia's largest local government by population.", "pt": "distritos, mais um Lord Mayor eleito por toda a cidade, governam a City of Brisbane, o maior governo local da Austrália em população."}, "page": "geography"},
-  {"n": {"en": "1,342.7 km²", "pt": "1.342,7 km²"}, "t": {"en": "is the area of the City of Brisbane alone.", "pt": "é a área só da City of Brisbane."}, "page": "geography"},
-  {"n": {"en": "20", "pt": "20"}, "t": {"en": "local authorities and joint boards merged on 1 October 1925 to make one Brisbane council.", "pt": "governos locais e conselhos se fundiram em 1º de outubro de 1925 numa só prefeitura de Brisbane."}, "fact": "greater-brisbane-1925"},
-  {"n": {"en": "1828", "pt": "1828"}, "t": {"en": "is when convicts built the Old Windmill on Wickham Terrace, regarded as Queensland's oldest surviving building.", "pt": "é o ano em que presos construíram o Old Windmill, na Wickham Terrace, considerado o prédio mais antigo de pé em Queensland."}, "fact": "old-windmill"},
-  {"n": {"en": "1940", "pt": "1940"}, "t": {"en": "The Story Bridge opens on 6 July: Australia's longest cantilever bridge.", "pt": "A Story Bridge é inaugurada em 6 de julho: a ponte cantiléver mais longa da Austrália."}, "fact": "story-bridge"},
-  {"n": {"en": "1996", "pt": "1996"}, "t": {"en": "The first CityCats join the river's public transport, in November.", "pt": "Os primeiros CityCats entram no transporte público do rio, em novembro."}, "fact": "citycats"},
-  {"n": {"en": "43.2 °C", "pt": "43,2 °C"}, "t": {"en": "Brisbane's official record high, on Australia Day, 26 January 1940.", "pt": "A máxima oficial de Brisbane, no Australia Day, 26 de janeiro de 1940."}, "fact": "heatwave-1940"},
-  {"n": {"en": "about 1,070 mm", "pt": "cerca de 1.070 mm"}, "t": {"en": "of rain a year in the city, on about 84 rainy days (Bureau of Meteorology means, city station).", "pt": "de chuva por ano no centro, em cerca de 84 dias chuvosos (médias do Bureau of Meteorology, estação da cidade)."}, "page": "climate"},
-  {"n": {"en": "1 hour", "pt": "1 hora"}, "t": {"en": "behind Sydney and Melbourne in summer: Queensland has no daylight saving.", "pt": "atrás de Sydney e Melbourne no verão: Queensland não tem horário de verão."}, "fact": "no-daylight-saving"},
-  {"n": {"en": "600–800", "pt": "600–800"}, "t": {"en": "dugongs graze in Moreton Bay, the southernmost population on Australia's east coast.", "pt": "dugongos pastam na baía de Moreton, a população mais ao sul da costa leste da Austrália."}, "fact": "moreton-bay-dugongs"},
-  {"n": {"en": "2nd and 3rd", "pt": "2ª e 3ª"}, "t": {"en": "largest sand islands in the world, as usually ranked: North Stradbroke (Minjerribah) and Moreton (Mulgumpin).", "pt": "maiores ilhas de areia do mundo, na classificação mais comum: North Stradbroke (Minjerribah) e Moreton (Mulgumpin)."}, "fact": "sand-islands"},
-  {"n": {"en": "18 million", "pt": "18 milhões"}, "t": {"en": "visits to World Expo 88 in six months; the site became South Bank Parklands.", "pt": "de visitas à World Expo 88 em seis meses; o terreno virou o South Bank Parklands."}, "fact": "south-bank-expo"},
-  {"n": {"en": "72 to 5", "pt": "72 a 5"}, "t": {"en": "IOC votes that gave Brisbane the 2032 Olympic and Paralympic Games, in Tokyo on 21 July 2021.", "pt": "votos do COI que deram a Brisbane os Jogos Olímpicos e Paralímpicos de 2032, em Tóquio, em 21 de julho de 2021."}, "fact": "olympics-2032"},
-  {"n": {"en": "7,385", "pt": "7.385"}, "t": {"en": "southern stars in the catalogue that bears Thomas Brisbane's name: the governor the city is named after was an astronomer.", "pt": "estrelas do sul no catálogo que leva o nome de Thomas Brisbane: o governador que deu nome à cidade era astrônomo."}, "fact": "thomas-brisbane"}
+  {
+   "n": {
+    "en": "1 in 2",
+    "pt": "1 em 2"
+   },
+   "t": {
+    "en": "Queenslanders live in Greater Brisbane: {greater} of {queensland} in June 2025.",
+    "pt": "moradores de Queensland vivem na Grande Brisbane: {greater} de {queensland} em junho de 2025."
+   },
+   "page": "geography",
+   "cat": "people"
+  },
+  {
+   "n": {
+    "en": "+58,000",
+    "pt": "+58 mil"
+   },
+   "t": {
+    "en": "new residents in a single year (2.1%), a pace beaten only by Perth among Australia's capitals.",
+    "pt": "novos moradores em um só ano (2,1%), ritmo que só Perth superou entre as capitais australianas."
+   },
+   "fact": "population-growth",
+   "cat": "people"
+  },
+  {
+   "n": {
+    "en": "$1,500",
+    "pt": "A$ 1.500"
+   },
+   "t": {
+    "en": "a week: median earnings of Brisbane employees in August 2025, tied with Sydney and Perth for the highest among state capitals.",
+    "pt": "por semana: a mediana do salário dos empregados de Brisbane em agosto de 2025, empatada com Sydney e Perth como a mais alta entre as capitais estaduais."
+   },
+   "cat": "money",
+   "page": "work"
+  },
+  {
+   "n": {
+    "en": "$1.11 million",
+    "pt": "A$ 1,11 milhão"
+   },
+   "t": {
+    "en": "median house value in Brisbane in October 2026, by Cotality's index; values were falling, and dwellings lost another 3.0% in November.",
+    "pt": "valor mediano das casas em Brisbane em outubro de 2026, pelo índice da Cotality; os preços estavam em queda, e os imóveis perderam mais 3,0% em novembro."
+   },
+   "cat": "money",
+   "page": "live"
+  },
+  {
+   "n": {
+    "en": "26",
+    "pt": "26"
+   },
+   "t": {
+    "en": "wards, plus a Lord Mayor elected city-wide, run the City of Brisbane: Australia's largest local government by population.",
+    "pt": "distritos, mais um Lord Mayor eleito por toda a cidade, governam a City of Brisbane, o maior governo local da Austrália em população."
+   },
+   "page": "geography",
+   "cat": "city"
+  },
+  {
+   "n": {
+    "en": "1,342.7 km²",
+    "pt": "1.342,7 km²"
+   },
+   "t": {
+    "en": "is the area of the City of Brisbane alone.",
+    "pt": "é a área só da City of Brisbane."
+   },
+   "page": "geography",
+   "cat": "city"
+  },
+  {
+   "n": {
+    "en": "=40",
+    "pt": "=40"
+   },
+   "t": {
+    "en": "The University of Queensland's place in the QS World University Rankings 2027; QUT and Griffith are in the world top 250 too.",
+    "pt": "é a posição da University of Queensland no QS World University Rankings 2027; QUT e Griffith também estão entre as 250 melhores do mundo."
+   },
+   "cat": "study",
+   "fact": "world-ranked-universities"
+  },
+  {
+   "n": {
+    "en": "20",
+    "pt": "20"
+   },
+   "t": {
+    "en": "local authorities and joint boards merged on 1 October 1925 to make one Brisbane council.",
+    "pt": "governos locais e conselhos se fundiram em 1º de outubro de 1925 numa só prefeitura de Brisbane."
+   },
+   "fact": "greater-brisbane-1925",
+   "cat": "history"
+  },
+  {
+   "n": {
+    "en": "1828",
+    "pt": "1828"
+   },
+   "t": {
+    "en": "is when convicts built the Old Windmill on Wickham Terrace, regarded as Queensland's oldest surviving building.",
+    "pt": "é o ano em que presos construíram o Old Windmill, na Wickham Terrace, considerado o prédio mais antigo de pé em Queensland."
+   },
+   "fact": "old-windmill",
+   "cat": "history"
+  },
+  {
+   "n": {
+    "en": "1940",
+    "pt": "1940"
+   },
+   "t": {
+    "en": "The Story Bridge opens on 6 July: Australia's longest cantilever bridge.",
+    "pt": "A Story Bridge é inaugurada em 6 de julho: a ponte cantiléver mais longa da Austrália."
+   },
+   "fact": "story-bridge",
+   "cat": "city"
+  },
+  {
+   "n": {
+    "en": "1996",
+    "pt": "1996"
+   },
+   "t": {
+    "en": "The first CityCats join the river's public transport, in November.",
+    "pt": "Os primeiros CityCats entram no transporte público do rio, em novembro."
+   },
+   "fact": "citycats",
+   "cat": "city"
+  },
+  {
+   "n": {
+    "en": "43.2 °C",
+    "pt": "43,2 °C"
+   },
+   "t": {
+    "en": "Brisbane's official record high, on Australia Day, 26 January 1940.",
+    "pt": "A máxima oficial de Brisbane, no Australia Day, 26 de janeiro de 1940."
+   },
+   "fact": "heatwave-1940",
+   "cat": "weather"
+  },
+  {
+   "n": {
+    "en": "about 1,070 mm",
+    "pt": "cerca de 1.070 mm"
+   },
+   "t": {
+    "en": "of rain a year in the city, on about 84 rainy days (Bureau of Meteorology means, city station).",
+    "pt": "de chuva por ano no centro, em cerca de 84 dias chuvosos (médias do Bureau of Meteorology, estação da cidade)."
+   },
+   "page": "climate",
+   "cat": "weather"
+  },
+  {
+   "n": {
+    "en": "1 hour",
+    "pt": "1 hora"
+   },
+   "t": {
+    "en": "behind Sydney and Melbourne in summer: Queensland has no daylight saving.",
+    "pt": "atrás de Sydney e Melbourne no verão: Queensland não tem horário de verão."
+   },
+   "fact": "no-daylight-saving",
+   "cat": "weather"
+  },
+  {
+   "n": {
+    "en": "79%",
+    "pt": "79%"
+   },
+   "t": {
+    "en": "of Greater Brisbane residents live in leafy suburbs, with over 20% tree cover: the highest share of any Australian capital, by Nearmap's study of aerial imagery.",
+    "pt": "dos moradores da Grande Brisbane vivem em bairros arborizados, com mais de 20% de cobertura de árvores: a maior proporção entre as capitais australianas, pelo estudo de imagens aéreas da Nearmap."
+   },
+   "cat": "nature",
+   "fact": "leafiest-capital"
+  },
+  {
+   "n": {
+    "en": "600–800",
+    "pt": "600–800"
+   },
+   "t": {
+    "en": "dugongs graze in Moreton Bay, the southernmost population on Australia's east coast.",
+    "pt": "dugongos pastam na baía de Moreton, a população mais ao sul da costa leste da Austrália."
+   },
+   "fact": "moreton-bay-dugongs",
+   "cat": "nature"
+  },
+  {
+   "n": {
+    "en": "2nd and 3rd",
+    "pt": "2ª e 3ª"
+   },
+   "t": {
+    "en": "largest sand islands in the world, as usually ranked: North Stradbroke (Minjerribah) and Moreton (Mulgumpin).",
+    "pt": "maiores ilhas de areia do mundo, na classificação mais comum: North Stradbroke (Minjerribah) e Moreton (Mulgumpin)."
+   },
+   "fact": "sand-islands",
+   "cat": "nature"
+  },
+  {
+   "n": {
+    "en": "18 million",
+    "pt": "18 milhões"
+   },
+   "t": {
+    "en": "visits to World Expo 88 in six months; the site became South Bank Parklands.",
+    "pt": "de visitas à World Expo 88 em seis meses; o terreno virou o South Bank Parklands."
+   },
+   "fact": "south-bank-expo",
+   "cat": "history"
+  },
+  {
+   "n": {
+    "en": "72 to 5",
+    "pt": "72 a 5"
+   },
+   "t": {
+    "en": "IOC votes that gave Brisbane the 2032 Olympic and Paralympic Games, in Tokyo on 21 July 2021.",
+    "pt": "votos do COI que deram a Brisbane os Jogos Olímpicos e Paralímpicos de 2032, em Tóquio, em 21 de julho de 2021."
+   },
+   "fact": "olympics-2032",
+   "cat": "sport"
+  },
+  {
+   "n": {
+    "en": "7,385",
+    "pt": "7.385"
+   },
+   "t": {
+    "en": "southern stars in the catalogue that bears Thomas Brisbane's name: the governor the city is named after was an astronomer.",
+    "pt": "estrelas do sul no catálogo que leva o nome de Thomas Brisbane: o governador que deu nome à cidade era astrônomo."
+   },
+   "fact": "thomas-brisbane",
+   "cat": "history"
+  }
  ],
  "sources": [
-  {"t": "Regional population, 2024-25 — Australian Bureau of Statistics", "u": "https://www.abs.gov.au/statistics/people/population/regional-population/2024-25"},
-  {"t": "Estimated resident population, local government areas, Queensland, 2001 to 2025p — Queensland Government Statistician's Office", "u": "https://www.qgso.qld.gov.au/issues/5496/estimated-resident-population-local-government-area-qld-2001-2025p.csv"},
-  {"t": "Brisbane — Wikipedia", "u": "https://en.wikipedia.org/wiki/Brisbane"},
-  {"t": "List of Brisbane suburbs — Wikipedia", "u": "https://en.wikipedia.org/wiki/List_of_Brisbane_suburbs"},
-  {"t": "Councillors and wards — Brisbane City Council", "u": "https://www.brisbane.qld.gov.au/about-council/councillors-and-wards"},
-  {"t": "Climate statistics for Australian locations: Brisbane (040913) — Bureau of Meteorology", "u": "https://www.bom.gov.au/climate/averages/tables/cw_040913.shtml"}
+  {
+   "t": "Regional population, 2024-25 — Australian Bureau of Statistics",
+   "u": "https://www.abs.gov.au/statistics/people/population/regional-population/2024-25"
+  },
+  {
+   "t": "Estimated resident population, local government areas, Queensland, 2001 to 2025p — Queensland Government Statistician's Office",
+   "u": "https://www.qgso.qld.gov.au/issues/5496/estimated-resident-population-local-government-area-qld-2001-2025p.csv"
+  },
+  {
+   "t": "Brisbane — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Brisbane"
+  },
+  {
+   "t": "List of Brisbane suburbs — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/List_of_Brisbane_suburbs"
+  },
+  {
+   "t": "Councillors and wards — Brisbane City Council",
+   "u": "https://www.brisbane.qld.gov.au/about-council/councillors-and-wards"
+  },
+  {
+   "t": "Climate statistics for Australian locations: Brisbane (040913) — Bureau of Meteorology",
+   "u": "https://www.bom.gov.au/climate/averages/tables/cw_040913.shtml"
+  },
+  {
+   "t": "Employee earnings, August 2025 — Australian Bureau of Statistics",
+   "u": "https://www.abs.gov.au/statistics/labour/earnings-and-working-conditions/employee-earnings/aug-2025"
+  },
+  {
+   "t": "Brisbane property market slides as investor demand falls 44 per cent — API Magazine",
+   "u": "https://www.apimagazine.com.au/news/article/brisbane-property-market-slides-as-investor-demand-falls-44-per-cent"
+  },
+  {
+   "t": "Brisbane property market update, October 2026 — Smart Property Investment",
+   "u": "https://www.smartpropertyinvestment.com.au/hotspots/28309-brisbane-property-market-update-october-2026"
+  },
+  {
+   "t": "Australian home values post largest decline in at least 40 years — Cotality",
+   "u": "https://www.cotality.com/au/insights/articles/australian-home-values-post-largest-decline-in-at-least-40-years"
+  },
+  {
+   "t": "It's official: biggest housing crash in modern era — Savings.com.au",
+   "u": "https://www.savings.com.au/news/it-s-official-biggest-housing-crash-in-modern-era"
+  }
  ],
  "checked": "2026-12-06"
 }

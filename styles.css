@@ -962,11 +962,13 @@ a.hs-k{color:#a9b4d8}
 .nx-kinds li{background:var(--chip);border-radius:var(--blob);padding:6px 14px}
 .nx-kinds b{font-family:var(--display);color:var(--brand)}
 .nx-tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
-.nx-tile{display:flex;flex-direction:column;gap:8px;padding:20px;border-radius:var(--r);background:var(--tint);color:var(--ink);border-top:6px solid var(--sky);transition:transform .2s}
-.nx-tile:hover{text-decoration:none;transform:translateY(-3px)}
+.nx-tile{display:flex;flex-direction:column;gap:8px;padding:20px;border-radius:var(--r);background:var(--tint);color:var(--ink);transition:transform .2s,background .2s}
+.nx-tile:hover{text-decoration:none;transform:translateY(-3px);background:var(--paper-2)}
 .nx-tile b{font-family:var(--display);font-size:clamp(1.7rem,3vw,2.3rem);line-height:1.05;color:var(--brand)}
-.nx-tile span{font-size:.93rem;color:var(--ink-2);line-height:1.4}
-.nx-tile.c1{border-top-color:var(--sun)}.nx-tile.c2{border-top-color:var(--mint)}.nx-tile.c3{border-top-color:var(--orange)}
+.nx-tile .nx-tt{font-size:.93rem;color:var(--ink-2);line-height:1.4}
+.nx-cat{font-family:var(--mono);text-transform:uppercase;letter-spacing:.12em;font-size:.68rem;color:var(--muted);display:flex;align-items:center;gap:7px}
+.nx-cat::before{content:'';width:9px;height:9px;border-radius:50%;background:var(--sky);flex:none}
+.nx-cat.k-people::before{background:var(--sky)}.nx-cat.k-city::before{background:var(--brand)}.nx-cat.k-history::before{background:var(--sun)}.nx-cat.k-weather::before{background:var(--orange)}.nx-cat.k-nature::before{background:var(--mint)}.nx-cat.k-sport::before{background:#ff6fa0}.nx-cat.k-money::before{background:#b98cff}.nx-cat.k-study::before{background:#5fd4c4}
 @media (max-width:1000px){.nx-hero,.nx-names,.nx-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.nx-geo{grid-template-columns:1fr}
   .nx-steps{grid-template-columns:1fr;margin-left:8px}.nx-steps::before{left:6px;right:auto;top:0;bottom:0;width:4px;height:auto;background:linear-gradient(180deg,var(--sky),var(--brand) 85%,var(--sun))}
   .nx-steps li{padding:0 0 16px 34px}.nx-steps li::before{top:6px}.nx-steps b{display:inline;margin-right:8px}.nx-steps span{display:inline}}
