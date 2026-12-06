@@ -4736,6 +4736,39 @@
     301,
     302
    ]
+  },
+  {
+   "slug": "krave",
+   "name": "Krave",
+   "formed": 2019,
+   "ended": null,
+   "g": [
+    "metal"
+   ],
+   "style": {
+    "en": "Alternative metal",
+    "pt": "Metal alternativo"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "A female-fronted Brisbane alternative metal band started in 2019; their debut single was Running, and their first EP, Self Exposure, came out in April 2021.",
+    "pt": "Banda de metal alternativo de Brisbane com vocal feminino, criada em 2019; o primeiro single foi Running, e o primeiro EP, Self Exposure, saiu em abril de 2021."
+   },
+   "type": "band",
+   "notable": {
+    "t": "Self Exposure",
+    "y": 2021,
+    "k": "ep"
+   },
+   "src": [
+    303,
+    304,
+    305
+   ]
   }
  ],
  "sources": [
@@ -5950,6 +5983,18 @@
   {
    "t": "The Amity Affliction — Sonicbids",
    "u": "https://www.sonicbids.com/band/theamityaffliction/"
+  },
+  {
+   "t": "Krave are ready for self exposure as they release their debut EP — Scenestr",
+   "u": "https://scenestr.com.au/music/krave-are-ready-for-self-exposure-as-they-release-their-debut-ep-20210408"
+  },
+  {
+   "t": "Young promising new band Krave won't disappoint with debut banger Running — The Point Music News",
+   "u": "https://thepointmusicnews.com.au/news/2019/9/10/young-promising-new-band-krave-wont-disappoint-with-debut-banger-running"
+  },
+  {
+   "t": "Changing faces of music with Krave — Heavy Magazine",
+   "u": "https://heavymag.com.au/changing-faces-of-music-with-krave/"
   }
  ],
  "checked": "2026-12-06"
