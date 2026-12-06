@@ -44,6 +44,7 @@ from PIL import Image
 import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from music_page import music_page, music_index, music_llms, check_music, MUSIC  # noqa: E402
+from numbers_page import numbers_page, numbers_llms, check_numbers  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, 'tools', 'data')
@@ -140,6 +141,7 @@ def sec_items(s):
 ROUTES = {
     'home':      {'en': 'index.html',        'pt': 'pt/index.html'},
     'az':        {'en': 'a-to-z.html',       'pt': 'pt/de-a-a-z.html'},
+    'numbers':   {'en': 'brisbane-in-numbers.html', 'pt': 'pt/brisbane-em-numeros.html'},
     'history':   {'en': 'history.html',      'pt': 'pt/historia.html'},
     'geography': {'en': 'suburbs.html',      'pt': 'pt/bairros.html'},
     'climate':   {'en': 'climate.html',      'pt': 'pt/clima.html'},
@@ -187,7 +189,7 @@ DIRS = {'place': {'en': 'places', 'pt': 'pt/lugares'}, 'event': {'en': 'events',
         'beyond': {'en': 'beyond', 'pt': 'pt/arredores'}, 'council': {'en': 'councils', 'pt': 'pt/prefeituras'}, 'major': {'en': 'major-events', 'pt': 'pt/grandes-eventos'}}
 ITEMS = {'place': PLACES, 'event': EVENTS, 'post': POSTS, 'wildlife': ANIMAL_LIST, 'flora': PLANT_LIST, 'suburb': LOCS, 'beyond': NBS, 'council': GEO['lgas'], 'major': MAJOR_LIST}
 NAV_GROUPS = {
-    'know': ['history', 'facts', 'heritage', 'geography', 'buildings', 'people', 'music', 'climate', 'wildlife', 'flora', 'sites'],
+    'know': ['numbers', 'history', 'facts', 'heritage', 'geography', 'buildings', 'people', 'music', 'climate', 'wildlife', 'flora', 'sites'],
     'do': ['visit', 'places', 'parks', 'beaches', 'lookouts', 'museums', 'art', 'entertainment', 'dining', 'shopping', 'sport', 'dogs', 'events', 'bucket', 'map'],
     'live': ['live', 'calendar', 'transport', 'driving', 'weather', 'work', 'education', 'taxes', 'documents', 'waste', 'news'],
 }
@@ -2431,6 +2433,7 @@ def llms():
         out.append(f"\n## {nav_label(s, 'en')} ({BASE}{ROUTES[s]['en']})\n")
         out += [f"- [{T(p['name'], 'en')}]({BASE}{path_of('place', p, 'en')}): {T(p.get('summary'), 'en')}" for p in PLACES if p['section'] == s]
     out += music_llms()
+    out += numbers_llms()
     out.append(f"\n## {nav_label('dogs', 'en')} ({BASE}{ROUTES['dogs']['en']})\n")
     out += [f"- {T(x['name'], 'en')} ({'dog beach' if x['kind'] == 'beach' else 'dog park'}, {x.get('suburb', '')}): {T(x.get('note'), 'en')}" for x in DOGS['rows']]
     out.append(f"\n## {nav_label('events', 'en')} ({BASE}{ROUTES['events']['en']})\n")
@@ -2537,7 +2540,7 @@ def check_people():
 
 
 def main():
-    probs = check() + check_subtxt() + check_people() + check_music()
+    probs = check() + check_subtxt() + check_people() + check_music() + check_numbers()
     for p in probs:
         print('WARN', p)
     clean()
@@ -2571,6 +2574,7 @@ def main():
         sites_page(lg)
         people_page(lg)
         music_page(lg)
+        numbers_page(lg)
         education_page(lg)
         dogs_page(lg)
         heritage_page(lg)

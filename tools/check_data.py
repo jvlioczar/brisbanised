@@ -174,7 +174,13 @@ def main(path):
         print(f'{name}: valid JSON, no other checks here' + (' (build.py checks this folder when it runs)' if folder in BUILD_CHECKED else ''))
         sys.exit(0)
     probs = []
-    if name == 'history.json':  # intro and sources of the history timeline (the entries are in timeline.json)
+    if name == 'numbers.json':  # Brisbane in numbers: links to facts, History and neighbours are checked by build.py (check_numbers)
+        bil(data.get('intro'), 'intro', probs); sources(data.get('sources'), 'numbers', probs)
+        for x in data.get('names', []) + data.get('tiles', []):
+            for k in ('kind', 'text', 't', 'n'):
+                if k in x:
+                    bil(x[k], k, probs)
+    elif name == 'history.json':  # intro and sources of the history timeline (the entries are in timeline.json)
         bil(data.get('intro'), 'intro', probs); sources(data.get('sources'), 'history', probs)
     elif name in ('about.json', 'privacy.json'):  # About and Privacy: titles come from the menu and they cite no sources
         bil(data.get('lede'), 'lede', probs); check_sections(data, probs)
