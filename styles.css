@@ -115,7 +115,7 @@ html.seen .curtain{display:none}
 .theme,.menu-btn,.ss-btn{position:relative;width:38px;height:38px;border:0;border-radius:var(--blob);background:var(--tint);cursor:var(--hand,pointer);color:var(--ink);display:inline-flex;align-items:center;justify-content:center;padding:0}
 .theme .sun,.theme .moon{position:absolute;inset:0;margin:auto;width:14px;height:14px;border-radius:50%}
 .theme .sun{background:var(--sun)}
-.theme .moon{display:none;background:var(--ink);box-shadow:inset -4px -3px 0 0 var(--tint)}
+.theme .moon{display:none;background:var(--ink);box-shadow:inset -4px 3px 0 0 var(--tint)}
 [data-theme=dark] .theme .sun{display:none}[data-theme=dark] .theme .moon{display:block}
 .menu-btn{display:none;flex-direction:column;gap:5px}
 .menu-btn span{display:block;width:18px;height:2px;background:var(--ink);border-radius:2px}
@@ -880,6 +880,7 @@ a.hs-k{color:#a9b4d8}
 .foot-bv a{color:var(--sun)}
 @media (max-width:1280px){.hs-sub{display:none}}
 @media (max-width:1100px){.hs-next{flex:none}.hs-next .hs-v{overflow:visible}}
+@media (min-width:1101px){.hs-next{display:none}}
 @media (max-width:700px){.hs-wx .hs-k,.hs-time .hs-k{display:none}.hs{padding:0 12px}}
 @media print{.hstrip{display:none}}
 .dog-t td small.src-n{display:inline;margin:0 0 0 .3em}.dog-t td small.src-n a{font-size:.85em}
