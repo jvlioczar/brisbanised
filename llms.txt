@@ -576,6 +576,7 @@ English at the root, Portuguese under /pt/. Every entry cites its sources.
 - [Veloway 1 (V1)](https://brisbanised.com/places/veloway-1.html): A dedicated 20 km cycleway beside the Pacific Motorway from South Brisbane towards Slacks Creek, built for bikes and e-scooters rather than walkers.
 - [Brisbane Valley Rail Trail](https://brisbanised.com/places/brisbane-valley-rail-trail.html): Australia's longest rail trail, 161 km from Wulkuraka in Ipswich to Yarraman, following the old Brisbane Valley railway through farmland and small towns.
 - [Moreton Bay Cycleway](https://brisbanised.com/places/moreton-bay-cycleway.html): A bayside route of about 150 km around Moreton Bay, still being joined up, that crosses to the Redcliffe Peninsula on the Ted Smout Memorial Bridge.
+- [Sunset Park BMX Track](https://brisbanised.com/places/sunset-park-bmx-track.html): Free dirt jumps for BMX riders in Sunset Park, on the Ashgrove–Bardon border, one of the council's park BMX facilities.
 - [Bracken Ridge BMX Facility and Skate Plaza](https://brisbanised.com/places/bracken-ridge-bmx-skate-plaza.html): A free, floodlit skate plaza and a 640 m asphalt BMX track side by side at Fitzgibbon, one of the largest BMX facilities of its kind in Australia.
 - [Redland Youth Plaza (Capalaba skate park)](https://brisbanised.com/places/redland-youth-plaza.html): One of Queensland's biggest skate and BMX parks, with a clover-shaped bowl, a 100 m street run and stair sets, next to the sports fields at Capalaba.
 - [Riverlife at the Naval Stores](https://brisbanised.com/places/riverlife-naval-stores.html): Kayak hire and guided paddles on the Brisbane River from a heritage-listed 1880s naval depot at the foot of the Kangaroo Point Cliffs.
@@ -603,6 +604,7 @@ English at the root, Portuguese under /pt/. Every entry cites its sources.
 - [Carbrook Golf Club](https://brisbanised.com/places/carbrook-golf-club.html): A members-owned 18-hole course between the Logan and Albert rivers, rebuilt to cope with floods and open to visitors at set times through the week.
 - [The Gap Bowls (Walton Bridge Reserve)](https://brisbanised.com/places/the-gap-bowls.html): Two free concrete skate bowls under Walton Bridge at The Gap, beside Enoggera Creek and its bikeway, in a reserve with playgrounds and picnic spots.
 - [Paddington Skate Park](https://brisbanised.com/places/paddington-skate-park.html): One of Brisbane's first street-style skate parks, rebuilt by 2017 with a square bowl and lit at night, inside heritage-listed Neal Macrossan Park near Suncorp Stadium.
+- [Coorparoo Skate Park](https://brisbanised.com/places/coorparoo-skate-park.html): A free street-style skate park in The Common Park, with banks, rails, ledges, a funbox, a small steel mini ramp and a wide metal half-pipe, beside a concrete scooter and pump track.
 - [Sutton Park Skate Park](https://brisbanised.com/places/sutton-park-skate-park.html): Ipswich's rebuilt skate park at Brassall: 750 m² of street and bowl features opened in 2022, aimed at beginner and intermediate skaters, scooter riders and BMX riders.
 - [Lake Kurwongbah](https://brisbanised.com/places/lake-kurwongbah.html): A small Seqwater lake near Petrie where the public can kayak, canoe and paddleboard in a marked zone, sharing the water with a rowing course and a water-ski area.
 - [Bayview Conservation Area](https://brisbanised.com/places/bayview-conservation-area.html): Nearly 1,000 hectares of bush between Redland Bay and Mount Cotton with about 60 km of mountain-bike and walking trails, from gentle fire roads to rocky singletrack.
@@ -829,12 +831,14 @@ English at the root, Portuguese under /pt/. Every entry cites its sources.
 - Booker Place Park Dog Off-Leash Area (Birkin Road) (dog park, Bellbowrie): One of the largest fenced areas in council's dataset, about 1.3 ha, with lights and agility equipment but no separate small-dog pen.
 - Tuckeroo Park Dog Off-Leash Area (dog park, Nudgee Beach): A fenced park with lights, agility gear and a small-dog area, right next to the Kedron Brook strip where dogs can swim.
 - Anzac Park Dog Off-Leash Area (dog park, Toowong): A fenced inner-west area with lights, agility equipment and a small-dog section.
-- Victoria Park Dog Off-Leash Area (Gregory Terrace) (dog park, Herston): A fenced area on the Gregory Terrace side of Victoria Park, near the city centre, with lights, agility gear and a small-dog section.
+- Victoria Park / Barrambin Dog Off-Leash Area (Gregory Terrace) (dog park, Herston): A fenced area on the Gregory Terrace side of Victoria Park, near the city centre, with lights, agility gear and a small-dog section.
 - Powerhouse Park Dog Off-Leash Area (dog park, New Farm): A fenced riverside area beside the Brisbane Powerhouse, with lights and a small-dog section.
 - Curlew Park Dog Off-Leash Area (dog park, Sandgate): A fenced area near the Sandgate foreshore off-leash strip, with lights, agility equipment and a small-dog section.
 - Faulkner Park Dog Off-Leash Area (Waratah Avenue) (dog park, Graceville): A fenced area with lights, agility gear and its own small-dog enclosure.
 - Bill Lamond Park Dog Off-Leash Area (Don Randall Park) (dog park, Lota): A bayside fenced area with lights, agility equipment and a small-dog section, a short drive from the Manly dog beach.
 - Paten Park Dog Off-Leash Area (dog park, The Gap): A fenced area in the leafy west with lights, agility gear and a small-dog section.
+- Wittonga Park Dog Off-Leash Area (Alutha Road) (dog park, The Gap): A fully fenced area of about 0.4 ha off Alutha Road, with lights and a separate section for small dogs; there is no agility gear.
+- Corramulling Park Dog Off-Leash Area (dog park, The Gap): An unfenced, unlit area of about 0.8 ha in Corramulling Park, off Yoorala Street, beside Enoggera Creek, where dogs can paddle, so good recall matters.
 - Yeronga Memorial Park Dog Off-Leash Area (Honour Avenue) (dog park, Yeronga): A fenced area on the Honour Avenue side of Yeronga Memorial Park, with lights, agility equipment and a small-dog section.
 - Green Hill Reservoir Dog Off-Leash Area (dog park, Chapel Hill): A big unfenced hilltop area of about 1.7 ha with lights; good for dogs with reliable recall.
 - Waterfront Park Dog Off-Leash Area (Waterloo Street) (dog park, Newstead): A small fenced area with lights beside the river in Newstead.

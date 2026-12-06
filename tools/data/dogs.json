@@ -570,8 +570,8 @@
    "slug": "victoria-park-dog-park",
    "kind": "park",
    "name": {
-    "en": "Victoria Park Dog Off-Leash Area (Gregory Terrace)",
-    "pt": "Victoria Park Dog Off-Leash Area (Gregory Terrace)"
+    "en": "Victoria Park / Barrambin Dog Off-Leash Area (Gregory Terrace)",
+    "pt": "Victoria Park / Barrambin Dog Off-Leash Area (Gregory Terrace)"
    },
    "suburb": "Herston",
    "region": "brisbane",
@@ -591,7 +591,8 @@
     0,
     1,
     57,
-    21
+    21,
+    88
    ]
   },
   {
@@ -726,6 +727,56 @@
     0,
     1,
     62
+   ]
+  },
+  {
+   "slug": "wittonga-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Wittonga Park Dog Off-Leash Area (Alutha Road)",
+    "pt": "Wittonga Park Dog Off-Leash Area (Alutha Road)"
+   },
+   "suburb": "The Gap",
+   "region": "brisbane",
+   "lat": -27.43965,
+   "lng": 152.93226,
+   "fenced": "yes",
+   "features": [
+    "small-dogs",
+    "lights"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 0.4 ha off Alutha Road, with lights and a separate section for small dogs; there is no agility gear.",
+    "pt": "Área toda cercada de cerca de 0,4 ha na Alutha Road, com iluminação e um setor separado para cães pequenos; não há equipamentos de agility."
+   },
+   "src": [
+    0,
+    1,
+    85
+   ]
+  },
+  {
+   "slug": "corramulling-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Corramulling Park Dog Off-Leash Area",
+    "pt": "Corramulling Park Dog Off-Leash Area"
+   },
+   "suburb": "The Gap",
+   "region": "brisbane",
+   "lat": -27.45103,
+   "lng": 152.93843,
+   "fenced": "no",
+   "features": [],
+   "note": {
+    "en": "An unfenced, unlit area of about 0.8 ha in Corramulling Park, off Yoorala Street, beside Enoggera Creek, where dogs can paddle, so good recall matters.",
+    "pt": "Área sem cerca e sem iluminação, de cerca de 0,8 ha, no Corramulling Park, na Yoorala Street, ao lado do Enoggera Creek, onde os cães podem se molhar; por isso, o cão precisa atender bem ao chamado."
+   },
+   "src": [
+    0,
+    1,
+    86,
+    87
    ]
   },
   {
@@ -1685,6 +1736,22 @@
   {
    "t": "Goodna Off Leash Dog Park (relation 16142827) — OpenStreetMap",
    "u": "https://www.openstreetmap.org/relation/16142827"
+  },
+  {
+   "t": "Wittonga Park Fenced Dog Park — Find a Dog Park",
+   "u": "https://findadogpark.com.au/queensland/the-gap/wittonga-park-fenced-dog-park"
+  },
+  {
+   "t": "Corramulling Park Dog Off Leash Area — Find a Dog Park",
+   "u": "https://findadogpark.com.au/queensland/the-gap/corramulling-park-dog-off-leash-area"
+  },
+  {
+   "t": "Enoggera Creek (way 425549187) — OpenStreetMap",
+   "u": "https://www.openstreetmap.org/way/425549187"
+  },
+  {
+   "t": "Victoria Park / Barrambin — Brisbane City Council",
+   "u": "https://www.brisbane.qld.gov.au/parks-and-recreation/parks-and-greenspaces/find-park-facilities-and-locations/victoria-park-barrambin"
   }
  ],
  "checked": "2026-12-06"

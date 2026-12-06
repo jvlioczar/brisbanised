@@ -1318,6 +1318,73 @@
   "checked": "2026-11-30"
  },
  {
+  "slug": "sunset-park-bmx-track",
+  "section": "sport",
+  "type": "cycling",
+  "name": {
+   "en": "Sunset Park BMX Track",
+   "pt": "Sunset Park BMX Track"
+  },
+  "suburb": "Bardon",
+  "region": "brisbane",
+  "lat": -27.45144,
+  "lng": 152.97331,
+  "tags": [
+   "free",
+   "cycling"
+  ],
+  "summary": {
+   "en": "Free dirt jumps for BMX riders in Sunset Park, on the Ashgrove–Bardon border, one of the council's park BMX facilities.",
+   "pt": "Saltos de terra gratuitos para BMX no Sunset Park, na divisa entre Ashgrove e Bardon, uma das áreas de BMX dos parques da prefeitura."
+  },
+  "desc": {
+   "en": "Brisbane City Council lists Sunset Park, at 105 Barnett Road in Bardon, among the more than 25 parks across the city with BMX facilities, which it describes as dirt tracks and jumps for beginners and experienced riders alike. At Sunset Park that means dirt jumps: OpenStreetMap maps them as the Ashgrove Dirt Jumps, with a small jump line and a bigger set called The Big Sisters.\n\nThe park straddles the Ashgrove–Bardon border and doubles as a dog park, with a fenced off-leash area on Monoplane Street. The jumps are mapped as unlit, so plan to ride in daylight.",
+   "pt": "O Brisbane City Council lista o Sunset Park, na Barnett Road, 105, em Bardon, entre os mais de 25 parques da cidade com áreas de BMX, que ele descreve como pistas e saltos de terra para iniciantes e experientes. No Sunset Park, isso quer dizer saltos de terra: no OpenStreetMap eles aparecem como Ashgrove Dirt Jumps, com uma linha de saltos pequenos e um conjunto maior chamado The Big Sisters.\n\nO parque fica na divisa entre Ashgrove e Bardon e também serve aos cachorros, com uma área cercada para cães soltos na Monoplane Street. Os saltos aparecem no mapa como sem iluminação, então o melhor é andar de dia."
+  },
+  "facts": [
+   {
+    "en": "Brisbane City Council lists Sunset Park, 105 Barnett Road, Bardon, among its parks with BMX facilities.",
+    "pt": "O Brisbane City Council lista o Sunset Park, Barnett Road, 105, Bardon, entre os parques com áreas de BMX."
+   },
+   {
+    "en": "The council says more than 25 of its parks have BMX facilities, including dirt tracks and jumps.",
+    "pt": "Segundo a prefeitura, mais de 25 parques dela têm áreas de BMX, com pistas e saltos de terra."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Open public park; no lighting at the jumps.",
+    "pt": "Parque público aberto; os saltos não têm iluminação."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Grátis."
+   },
+   "access": {
+    "en": "In Sunset Park, between Barnett Road, Bardon, and Monoplane Street, Ashgrove.",
+    "pt": "No Sunset Park, entre a Barnett Road, em Bardon, e a Monoplane Street, em Ashgrove."
+   },
+   "address": "Sunset Park, 105 Barnett Road, Bardon",
+   "website": "https://www.brisbane.qld.gov.au/parks-and-recreation/sports-and-leisure/riding-and-bmx-tracks"
+  },
+  "sources": [
+   {
+    "t": "Riding and BMX tracks — Brisbane City Council",
+    "u": "https://www.brisbane.qld.gov.au/parks-and-recreation/sports-and-leisure/riding-and-bmx-tracks"
+   },
+   {
+    "t": "Find park facilities and locations — Brisbane City Council",
+    "u": "https://www.brisbane.qld.gov.au/parks-and-recreation/parks-and-greenspaces/find-park-facilities-and-locations"
+   },
+   {
+    "t": "Ashgrove Dirt Jumps (way 785285377) — OpenStreetMap",
+    "u": "https://www.openstreetmap.org/way/785285377"
+   }
+  ],
+  "checked": "2026-12-06",
+  "no_photo": true
+ },
+ {
   "slug": "bracken-ridge-bmx-skate-plaza",
   "section": "sport",
   "type": "skate-park",
@@ -3557,6 +3624,83 @@
   ],
   "checked": "2026-11-30",
   "photo": "Paddington Skate Park Caxton St Petrie Terrace P1430041.jpg"
+ },
+ {
+  "slug": "coorparoo-skate-park",
+  "section": "sport",
+  "type": "skate-park",
+  "name": {
+   "en": "Coorparoo Skate Park",
+   "pt": "Coorparoo Skate Park"
+  },
+  "suburb": "East Brisbane",
+  "region": "brisbane",
+  "lat": -27.48947,
+  "lng": 153.05227,
+  "tags": [
+   "free",
+   "kids",
+   "family",
+   "sport"
+  ],
+  "summary": {
+   "en": "A free street-style skate park in The Common Park, with banks, rails, ledges, a funbox, a small steel mini ramp and a wide metal half-pipe, beside a concrete scooter and pump track.",
+   "pt": "Pista de skate gratuita de estilo street no The Common Park, com rampas inclinadas, corrimãos, bordas, funbox, um mini ramp de aço e um half-pipe largo de metal, ao lado de uma pista de concreto para patinete e pump track."
+  },
+  "desc": {
+   "en": "The council calls it Coorparoo Skate Park, although its home, The Common Park at 99 Cambridge Street, sits on the East Brisbane side of the Coorparoo border. It is a street-style park: banks, rails, blocks and ledges, a funbox, a small steel mini ramp and a wide metal half-pipe with two heights, enough to keep beginners and regulars busy on the same concrete.\n\nYounger riders get their own loop. A smooth concrete scooter and pump track, with banked turns and rollers, circles the nature play area, and the rest of the park fills out the afternoon: a playground with shade sails, a park gym, a basketball half-court, picnic tables and accessible toilets.",
+   "pt": "A prefeitura chama de Coorparoo Skate Park, mas o endereço, o The Common Park, na Cambridge Street, 99, fica do lado de East Brisbane da divisa com Coorparoo. É uma pista de estilo street: rampas inclinadas, corrimãos, blocos e bordas, um funbox, um mini ramp de aço e um half-pipe largo de metal com duas alturas, o bastante para ocupar iniciantes e veteranos no mesmo concreto.\n\nOs menores ganham um circuito só deles. Uma pista lisa de concreto para patinete e pump track, com curvas inclinadas e ondulações, contorna a área de brincadeira na natureza, e o resto do parque completa a tarde: parquinho com toldos, academia ao ar livre, meia quadra de basquete, mesas de piquenique e banheiros acessíveis."
+  },
+  "facts": [
+   {
+    "en": "Brisbane City Council lists Coorparoo Skate Park in The Common Park, 99 Cambridge Street, East Brisbane.",
+    "pt": "O Brisbane City Council lista o Coorparoo Skate Park no The Common Park, Cambridge Street, 99, East Brisbane."
+   },
+   {
+    "en": "Its street-style features include banks, rails, ledges, a funbox, a small steel mini ramp and a wide metal half-pipe.",
+    "pt": "Os obstáculos de street incluem rampas inclinadas, corrimãos, bordas, funbox, mini ramp de aço e half-pipe largo de metal."
+   },
+   {
+    "en": "A concrete scooter and pump track with banked turns and rollers circles the park's nature play area.",
+    "pt": "Uma pista de concreto para patinete e pump track, com curvas inclinadas e ondulações, contorna a área de brincadeira na natureza do parque."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Open public park.",
+    "pt": "Parque público aberto."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Grátis."
+   },
+   "access": {
+    "en": "In The Common Park, off Cambridge Street, on the border of East Brisbane and Coorparoo; the park has a small car park.",
+    "pt": "No The Common Park, na Cambridge Street, na divisa entre East Brisbane e Coorparoo; o parque tem um pequeno estacionamento."
+   },
+   "address": "The Common Park, 99 Cambridge Street, East Brisbane",
+   "website": "https://www.brisbane.qld.gov.au/parks-and-recreation/parks-and-greenspaces/find-park-facilities-and-locations"
+  },
+  "sources": [
+   {
+    "t": "Find park facilities and locations — Brisbane City Council",
+    "u": "https://www.brisbane.qld.gov.au/parks-and-recreation/parks-and-greenspaces/find-park-facilities-and-locations"
+   },
+   {
+    "t": "Coorparoo Skatepark and The Common Park — Brisbane Kids",
+    "u": "https://brisbanekids.com.au/coorparoo-skatepark-and-the-common-park/"
+   },
+   {
+    "t": "Coorparoo Skatepark — Skater Maps",
+    "u": "https://skatermaps.com/coorparoo-skatepark/"
+   },
+   {
+    "t": "Skate park, The Common Park (way 314081499) — OpenStreetMap",
+    "u": "https://www.openstreetmap.org/way/314081499"
+   }
+  ],
+  "checked": "2026-12-06",
+  "no_photo": true
  },
  {
   "slug": "sutton-park-skate-park",
