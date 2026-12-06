@@ -60,14 +60,6 @@ LB = {
     'more': {'en': 'More', 'pt': 'Mais'},
     'history': {'en': 'The whole story', 'pt': 'A história completa'},
     'million': {'en': 'million', 'pt': 'milhões'},
-    'c_people': {'en': 'People', 'pt': 'Pessoas'},
-    'c_city': {'en': 'City', 'pt': 'Cidade'},
-    'c_history': {'en': 'History', 'pt': 'História'},
-    'c_weather': {'en': 'Weather and time', 'pt': 'Clima e hora'},
-    'c_nature': {'en': 'Nature', 'pt': 'Natureza'},
-    'c_sport': {'en': 'Sport', 'pt': 'Esporte'},
-    'c_money': {'en': 'Money and homes', 'pt': 'Dinheiro e moradia'},
-    'c_study': {'en': 'Study', 'pt': 'Estudo'},
 }
 
 
@@ -248,7 +240,7 @@ def numbers_page(lang):
         src_of(t.get('fact'))
         link = fact_link(B, lang, path, t['fact']) if t.get('fact') else f"{rel}{B.ROUTES[t['page']][lang]}"
         cat = t.get('cat', 'city')
-        tiles += (f'<a class="nx-tile" href="{link}"><span class="nx-cat k-{cat}">{esc(lb("c_" + cat, lang))}</span><b>{esc(T(t["n"], lang))}</b>'
+        tiles += (f'<a class="nx-tile w-{cat}" href="{link}"><b>{esc(T(t["n"], lang))}</b>'
                   f'<span class="nx-tt">{esc(T(t["t"], lang).format(**fill))}</span></a>')
     moresec = f'<section class="wrap block nx-sec" id="more"><h2 class="line-h">{esc(lb("j_more", lang))}</h2><div class="nx-tiles">{tiles}</div></section>'
 
