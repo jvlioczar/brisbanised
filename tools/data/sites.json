@@ -204,6 +204,17 @@
       },
       {
         "name": {
+          "en": "Brisbane Guide",
+          "pt": "Brisbane Guide"
+        },
+        "url": "https://www.brisbane.guide",
+        "desc": {
+          "en": "A local directory of businesses, events and articles on where to eat, drink and go around the city.",
+          "pt": "Um diretório local de negócios, eventos e artigos sobre onde comer, beber e passear pela cidade."
+        }
+      },
+      {
+        "name": {
           "en": "Time Out Brisbane",
           "pt": "Time Out Brisbane"
         },
@@ -477,6 +488,17 @@
         "desc": {
           "en": "Network 10's Queensland newsroom, with Brisbane stories through the day.",
           "pt": "A redação de Queensland da Network 10, com notícias de Brisbane ao longo do dia."
+        }
+      },
+      {
+        "name": {
+          "en": "Lady Brisbane on Instagram",
+          "pt": "Lady Brisbane no Instagram"
+        },
+        "url": "https://www.instagram.com/lady_brisbane/",
+        "desc": {
+          "en": "A popular independent account on what's on and new things to do around Brisbane: @lady_brisbane.",
+          "pt": "Uma conta independente e popular sobre a agenda e as novidades para fazer em Brisbane: @lady_brisbane."
         }
       },
       {
