@@ -137,6 +137,26 @@ def check_neighbours(d, probs):
         bil(n.get('desc'), w + '.desc', probs); bil(n.get('direction'), w + '.direction', probs)
     sources(d.get('sources'), 'neighbours', probs)
 
+def check_dogs(d, probs):
+    """Off-leash dog beaches and parks (dogs.json): one table row each, citing the shared source list by index."""
+    bil(d.get('intro'), 'intro', probs)
+    sources(d.get('sources'), 'dogs', probs)
+    n, slugs = len(d.get('sources') or []), set()
+    feats = {'agility', 'small-dogs', 'water', 'lights', 'shade', 'toilets', 'parking', 'swimming'}
+    for i, r in enumerate(d.get('rows') or []):
+        w = f'rows[{i}] {r.get("slug")}'
+        if r.get('slug') in slugs: probs.append(f'{w}: duplicate slug')
+        slugs.add(r.get('slug'))
+        if r.get('kind') not in ('beach', 'park'): probs.append(f'{w}: kind must be beach or park')
+        if r.get('region') not in REGIONS: probs.append(f'{w}: unknown region {r.get("region")}')
+        if r.get('fenced') not in ('yes', 'no', 'partly'): probs.append(f'{w}: fenced must be yes, no or partly')
+        if not (-29 < float(r.get('lat', 0)) < -26 and 151.5 < float(r.get('lng', 0)) < 154): probs.append(f'{w}: coordinates outside the region')
+        if set(r.get('features') or []) - feats: probs.append(f'{w}: unknown features {set(r["features"]) - feats}')
+        bil(r.get('name'), w + '.name', probs); bil(r.get('note'), w + '.note', probs)
+        if not r.get('src') or any(not isinstance(k, int) or not 0 <= k < n for k in r['src']): probs.append(f'{w}: src must list valid source indices')
+    print(f'{len(d.get("rows") or [])} rows')
+
+
 # Data files this script has no checks for. Telling the shapes apart by their keys would misread them
 # (facts.json has "groups" like animals.json), so they are named here instead.
 UNCHECKED = {'timeline.json', 'sites.json', 'buildings.json', 'calendar.json', 'facts.json', 'education.json', 'ui.json', 'home.json',
@@ -162,6 +182,8 @@ def main(path):
         check_blog(data, probs)
     elif isinstance(data, dict) and 'groups' in data:
         check_animals(data, probs)
+    elif name == 'dogs.json':
+        check_dogs(data, probs)
     elif isinstance(data, dict) and 'neighbours' in data:
         check_neighbours(data, probs)
     elif isinstance(data, list):

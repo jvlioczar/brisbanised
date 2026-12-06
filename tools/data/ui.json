@@ -164,6 +164,10 @@
       "en": "Sport and fitness",
       "pt": "Esporte e atividade física"
     },
+    "dogs": {
+      "en": "Dog parks and beaches",
+      "pt": "Parques e praias para cães"
+    },
     "flora": {
       "en": "Flora",
       "pt": "Flora"
@@ -231,6 +235,7 @@
     "entertainment": "do",
     "shopping": "do",
     "sport": "do",
+    "dogs": "do",
     "flora": "know",
     "art": "do",
     "education": "live",
@@ -326,6 +331,10 @@
     "sport": {
       "en": "A warm city that loves to move: public pools, sports centres, courts, golf courses, climbing cliffs and skate parks, most of them open to anyone.",
       "pt": "Uma cidade quente que adora se mexer: piscinas públicas, centros esportivos, quadras, campos de golfe, paredões de escalada e pistas de skate, a maioria aberta a qualquer pessoa."
+    },
+    "dogs": {
+      "en": "Where dogs can run free: off-leash beaches and dog parks across Greater Brisbane, with fences, agility gear and rules in one table.",
+      "pt": "Onde os cães podem correr soltos: praias e parques sem guia em toda a Grande Brisbane, com cercas, equipamentos de agility e regras numa só tabela."
     },
     "flora": {
       "en": "Purple jacarandas, giant figs, gum trees and mangroves: the plants that give Brisbane its colours, and where to see them.",
@@ -628,6 +637,14 @@
     "canopy-walk": {
       "en": "Canopy walk",
       "pt": "Passarela na copa das árvores"
+    },
+    "dog-park": {
+      "en": "Dog park",
+      "pt": "Parque para cães"
+    },
+    "dog-beach": {
+      "en": "Dog beach",
+      "pt": "Praia para cães"
     }
   },
   "regions": {
@@ -1542,6 +1559,74 @@
     "official_site": {
       "en": "Official site",
       "pt": "Site oficial"
+    },
+    "dog-beaches": {
+      "en": "Off-leash beaches and swimming spots",
+      "pt": "Praias e áreas de nado para cães soltos"
+    },
+    "dog-parks": {
+      "en": "Off-leash dog parks",
+      "pt": "Parques para cães soltos"
+    },
+    "dog_fenced": {
+      "en": "Fenced",
+      "pt": "Cercado"
+    },
+    "dog_fenced_yes": {
+      "en": "Yes",
+      "pt": "Sim"
+    },
+    "dog_fenced_no": {
+      "en": "No",
+      "pt": "Não"
+    },
+    "dog_fenced_partly": {
+      "en": "Partly",
+      "pt": "Em parte"
+    },
+    "dog_features": {
+      "en": "Features",
+      "pt": "Estrutura"
+    },
+    "dog_links": {
+      "en": "Map · sources",
+      "pt": "Mapa · fontes"
+    },
+    "dog_map_link": {
+      "en": "Map",
+      "pt": "Mapa"
+    },
+    "dog_f_agility": {
+      "en": "agility gear",
+      "pt": "agility"
+    },
+    "dog_f_small-dogs": {
+      "en": "small-dog area",
+      "pt": "área para cães pequenos"
+    },
+    "dog_f_water": {
+      "en": "water",
+      "pt": "água"
+    },
+    "dog_f_lights": {
+      "en": "lights",
+      "pt": "iluminação"
+    },
+    "dog_f_shade": {
+      "en": "shade",
+      "pt": "sombra"
+    },
+    "dog_f_toilets": {
+      "en": "toilets",
+      "pt": "banheiros"
+    },
+    "dog_f_parking": {
+      "en": "parking",
+      "pt": "estacionamento"
+    },
+    "dog_f_swimming": {
+      "en": "swimming",
+      "pt": "nado"
     }
   },
   "footer": {
@@ -1696,6 +1781,10 @@
     "sport": {
       "en": "Sport and fitness in Brisbane: pools, sports centres, courts and more",
       "pt": "Esporte em Brisbane: piscinas, centros esportivos, quadras e mais"
+    },
+    "dogs": {
+      "en": "Off-leash dog parks and dog beaches in Brisbane",
+      "pt": "Parques e praias para cães soltos em Brisbane"
     },
     "flora": {
       "en": "Brisbane flora: trees, flowers and native plants",

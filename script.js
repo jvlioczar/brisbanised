@@ -20,7 +20,7 @@
   var norm = function (s) { return String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); };
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return {'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]; }); };
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var COLORS = {places: '#2A5AEA', parks: '#8FFF9D', beaches: '#74C2FC', lookouts: '#7c5ce6', museums: '#FF8841', art: '#c2410c', entertainment: '#1b2e6a', dining: '#e05a1f', shopping: '#FFD85B', sport: '#0a8f6a'};
+  var COLORS = {places: '#2A5AEA', parks: '#8FFF9D', beaches: '#74C2FC', lookouts: '#7c5ce6', museums: '#FF8841', art: '#c2410c', entertainment: '#1b2e6a', dining: '#e05a1f', shopping: '#FFD85B', sport: '#0a8f6a', dogs: '#d6336c'};
 
   /* entrance: the river curtain plays once per visit */
   var curtain = $('.curtain');
@@ -336,7 +336,7 @@
   var big = $('#map');
   if (big) whenLeaflet(function () {
     var map = window.L.map(big).setView([-27.47, 153.03], 11); tiles(map);
-    var on = {places: true, parks: true, beaches: true, lookouts: true, museums: true, art: true, entertainment: true, dining: true, shopping: true, sport: true}, groupsM = {}, markers = {};
+    var on = {places: true, parks: true, beaches: true, lookouts: true, museums: true, art: true, entertainment: true, dining: true, shopping: true, sport: true, dogs: true}, groupsM = {}, markers = {};
     var cluster = window.L.markerClusterGroup ? window.L.markerClusterGroup({maxClusterRadius: 40, iconCreateFunction: function (c) { return window.L.divIcon({html: '<div class="cluster" style="width:34px;height:34px">' + c.getChildCount() + '</div>', className: '', iconSize: [34, 34]}); }}) : window.L.layerGroup();
     B.items.forEach(function (it) { var mk = window.L.marker([it.lat, it.lng], {icon: pin(it.s)}).bindPopup(popup(it)); (groupsM[it.s] = groupsM[it.s] || []).push(mk); markers[it.slug] = mk; });
     var refresh = function () { cluster.clearLayers(); Object.keys(groupsM).forEach(function (s) { if (on[s]) groupsM[s].forEach(function (mk) { cluster.addLayer(mk); }); }); };

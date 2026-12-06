@@ -2874,7 +2874,10 @@
     "u": "https://web.archive.org/web/20250621225443/https://apps.des.qld.gov.au/heritage-register/detail/?id=600313"
    }
   ],
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "also": {
+   "sport": "pool"
+  }
  },
  {
   "slug": "queen-street-mall",

@@ -213,6 +213,11 @@ English at the root, Portuguese under /pt/. Every entry cites its sources.
 - [Kholo Gardens](https://brisbanised.com/places/kholo-gardens.html): Quiet riverside gardens at Muirlea on the site of Ipswich's 1878 water pumping station, with towering hoop and kauri pines, a lily pond and two short bush walks.
 - [Denmark Hill Conservation Reserve](https://brisbanised.com/places/denmark-hill-conservation-reserve.html): Eleven hectares of bushland in the middle of Ipswich, with short walking loops, a nature playground, koalas in the gum trees and an internationally known bed of Triassic insect fossils.
 - [Purga Nature Reserve](https://brisbanised.com/places/purga-nature-reserve.html): A 140-hectare reserve south of Ipswich protecting one of the last stands of critically endangered swamp tea-tree, crossed by a short all-abilities boardwalk.
+- [Gap Creek Reserve](https://brisbanised.com/places/gap-creek-reserve.html): The quiet western side of Mount Coot-tha's forest, with a creekside picnic area off Gap Creek Road and fire trails shared by walkers, riders and horses.
+- [Birkdale Community Precinct](https://brisbanised.com/places/birkdale-community-precinct.html): Sixty-two hectares of protected bushland, a restored colonial dairy farm and a Second World War radio station beside Tingalpa Creek, open for booked heritage tours.
+- [Seven Hills Bushland Reserve](https://brisbanised.com/places/seven-hills-bushland-reserve.html): About 50 hectares of eucalypt forest in the inner south-east, with Perrin Creek, grass trees and a 3-kilometre circuit of easy bush tracks.
+- [Pooh Corner Bushland Reserve](https://brisbanised.com/places/pooh-corner-bushland-reserve.html): Former army land in Wacol saved from industrial sale in 2005, now a bushland reserve where koalas have been reintroduced since 2022.
+- [Sandy Camp Road Wetlands](https://brisbanised.com/places/sandy-camp-road-wetlands.html): A string of ponds and lagoons on Brisbane's bayside, squeezed between warehouses and a motorway, where birdwatchers come for shy crakes and bitterns.
 
 ## Beaches and islands (https://brisbanised.com/beaches.html)
 
@@ -588,6 +593,14 @@ English at the root, Portuguese under /pt/. Every entry cites its sources.
 - [Wynnum Golf Club](https://brisbanised.com/places/wynnum-golf-club.html): One of Brisbane's oldest golf clubs, with a heritage-listed 18-hole parkland course in Wynnum and a Queenslander-style clubhouse, where visitors can book a round any day.
 - [Redland Bay Golf Club](https://brisbanised.com/places/redland-bay-golf-club.html): An 18-hole course on the Moreton Bay foreshore at Redland Bay, with water views from the fairways and a clubhouse deck, open to social golfers who book online.
 - [North Stradbroke Island Golf Club](https://brisbanised.com/places/north-stradbroke-island-golf-club.html): A public nine-hole course with two tees on every hole, set in bushland above Dunwich on Minjerribah (North Stradbroke Island), with views over Brown Lake and Moreton Bay.
+- [Ashgrove Golf Club](https://brisbanised.com/places/ashgrove-golf-club.html): An 18-hole club in The Gap that opened on old dairy-farm land in 1939 and welcomes visitors every day, about 8 km from the CBD.
+- [Howeston Golf Course](https://brisbanised.com/places/howeston-golf-course.html): A family-owned, 27-hole public course at Birkdale on the bayside, open since 1972, with no members, no bookings and one fee for 9 or 18 holes.
+- [Royal Queensland Golf Club](https://brisbanised.com/places/royal-queensland-golf-club.html): A private riverside club at Eagle Farm, founded in 1920, host of three Australian Opens and lined up for golf at the Brisbane 2032 Games.
+- [The Brisbane Golf Club](https://brisbanised.com/places/brisbane-golf-club.html): The city's first golf club, formed in 1896 and at Yeerongpilly since 1904, a private club that takes interstate and overseas visitors by arrangement.
+- [Virginia Golf Club](https://brisbanised.com/places/virginia-golf-club.html): A 27-hole northside club dating from 1928 and open to the public, where Greg Norman and Wayne Grady were club champions in the 1970s.
+- [McLeod Country Golf Club](https://brisbanised.com/places/mcleod-country-golf-club.html): An 18-hole club in Mount Ommaney, founded in 1968 as a golf club run by women, that takes visitor bookings seven days a week.
+- [Oxley Golf Club](https://brisbanised.com/places/oxley-golf-club.html): An 18-hole club beside Oxley Creek in Brisbane's south-west, formed in 1928, that takes social players most days and has a mini golf course too.
+- [Carbrook Golf Club](https://brisbanised.com/places/carbrook-golf-club.html): A members-owned 18-hole course between the Logan and Albert rivers, rebuilt to cope with floods and open to visitors at set times through the week.
 - [The Gap Bowls (Walton Bridge Reserve)](https://brisbanised.com/places/the-gap-bowls.html): Two free concrete skate bowls under Walton Bridge at The Gap, beside Enoggera Creek and its bikeway, in a reserve with playgrounds and picnic spots.
 - [Paddington Skate Park](https://brisbanised.com/places/paddington-skate-park.html): One of Brisbane's first street-style skate parks, rebuilt by 2017 with a square bowl and lit at night, inside heritage-listed Neal Macrossan Park near Suncorp Stadium.
 - [Sutton Park Skate Park](https://brisbanised.com/places/sutton-park-skate-park.html): Ipswich's rebuilt skate park at Brassall: 750 m² of street and bowl features opened in 2022, aimed at beginner and intermediate skaters, scooter riders and BMX riders.
@@ -607,6 +620,13 @@ English at the root, Portuguese under /pt/. Every entry cites its sources.
 - [Bundamba Swim Centre](https://brisbanised.com/places/bundamba-swim-centre.html): One of Ipswich's most popular public pools, with a 50 m pool on Brisbane Road that stays heated through winter and a busy learn-to-swim program.
 - [Redcliffe War Memorial Pool](https://brisbanised.com/places/redcliffe-war-memorial-pool.html): Redcliffe's public pool since 1971, a war memorial with a heated indoor 50 m pool, a 1,000-seat grandstand and a shaded wading pool for small children.
 - [Cleveland Aquatic Centre](https://brisbanised.com/places/cleveland-aquatic-centre.html): The main public pool on Redlands Coast, with a heated 50 m outdoor pool and grandstand, a 25 m ramp-access pool, an indoor teaching pool and a play pool.
+- [Centenary Pool](https://brisbanised.com/places/centenary-pool.html): James Birrell's heritage-listed 1959 Olympic pool in Victoria Park, closed since the end of August 2026 while it becomes part of the National Aquatic Centre.
+- [Manly Pool](https://brisbanised.com/places/manly-pool.html): A neighbourhood pool a few streets from the Manly boat harbour, with a heated 25 m outdoor pool, a splash pool and a summer waterslide.
+- [Dunlop Park Memorial Swimming Pool](https://brisbanised.com/places/dunlop-park-pool.html): Corinda's Second World War memorial pool, with a heated 50 m outdoor pool, an attached leisure pool and a warm enclosed pool for lessons.
+- [Jindalee Pool](https://brisbanised.com/places/jindalee-pool.html): A western-suburbs pool with a heated 50 m outdoor pool, a heated indoor program pool and a colourful splash pad for small children.
+- [Bellbowrie Pool](https://brisbanised.com/places/bellbowrie-pool.html): An eight-lane 50 m outdoor pool and a heated covered 25 m pool in the far west, rebuilt after the 2011 flood behind a prize-winning brick facade.
+- [Hibiscus Sports Complex Pool](https://brisbanised.com/places/hibiscus-sports-complex-pool.html): A southside complex with a 50 m outdoor pool, two heated indoor pools, a water play area and a 20 m twisting waterslide in summer.
+- [Runcorn Pool](https://brisbanised.com/places/runcorn-pool.html): A southside pool with a heated 25 m outdoor pool open all year, a 20 m indoor program pool and a shaded kids' water park with slides.
 - [Kangaroo Point Cliffs rock climbing](https://brisbanised.com/places/kangaroo-point-cliffs-climbing.html): Brisbane's outdoor climbing gym: a 20 m wall of quarried volcanic rock beside the river, with anchor bollards on top, floodlights at night and no entry fee.
 - [Urban Climb West End](https://brisbanised.com/places/urban-climb-west-end.html): An indoor climbing gym on Montague Road with roped walls for all ages, a separate boulder hall for ages 13 and up, and the annual Boulderfest competition.
 - [Brisbane River Loop](https://brisbanised.com/places/brisbane-river-loop.html): Brisbane's best-known road ride, a circuit of roughly 35 to 40 km that follows the river through the inner suburbs on a mix of bikeways and streets.
@@ -622,6 +642,59 @@ English at the root, Portuguese under /pt/. Every entry cites its sources.
 - [Albany Creek Skate Park](https://brisbanised.com/places/albany-creek-skate-park.html): A rebuilt skate park beside Lemke Park, reopened in August 2024 after a $1.7 million upgrade, with an open spine bowl and street obstacles for all levels.
 - [Beenleigh Skate and BMX Park](https://brisbanised.com/places/beenleigh-skate-bmx-park.html): A $3.1 million skate and BMX freestyle park beside Doug Larsen Park, shaped with input from Olympic champion Logan Martin and floodlit until 10pm.
 - [New Farm parkrun](https://brisbanised.com/places/new-farm-parkrun.html): A free, timed 5 km run or walk on the paths of New Farm Park every Saturday at 7am, organised by volunteers and open to every pace.
+
+## Dog parks and beaches (https://brisbanised.com/dog-parks-and-beaches.html)
+
+- Manly Foreshore Dog Off-Leash Area (dog beach, Manly): A short sandy strip at the end of Davenport Drive, between two rock walls; it began as a 2019 trial and is now permanent, and dogs go back on the leash elsewhere on the foreshore.
+- Sandgate Foreshore Dog Off-Leash Area (dog beach, Sandgate): A long stretch of foreshore running from the stairs near Flinders Parade and Second Avenue, Sandgate, to Park Parade and Zeehan Street, Shorncliffe; outside it, dogs stay on the leash to protect shorebirds.
+- Kedron Brook Dog Off-Leash and Swimming Area (Tuckeroo Park) (dog beach, Nudgee Beach): An unfenced strip on Kedron Brook where dogs can swim; it replaced the old Nudgee Beach off-leash zone, which went back to on-leash because shorebirds were being disturbed.
+- Queens Beach North Dog Off-Leash Beach Area (dog beach, Scarborough): Off-leash around the clock on the sand and in the water between the beach stairs and the northern rock groyne; leash up on the grass, paths, car park and the beach south of the stairs.
+- Woorim Beach (South) Dog Off-Leash Beach Area (dog beach, Woorim, Bribie Island): About 4.2 km of off-leash sand and surf running south from beach access 19 at Lowry Street; dunes are off limits, and the Red Beach end (700 m from Tully Street) is on-leash only.
+- Deception Bay Foreshore Dog Beach Area (dog beach, Deception Bay): A council trial: dogs may be off-leash on the beach between Wallin Avenue and Joseph Crescent, and on the foreshore footpath there only before 8 am and after 4 pm.
+- Beachmere Dog Off-Leash Area (dog beach, Beachmere): Signed parkland and beach off-leash all year from the southern end of Biggs Avenue (about 13 ha at low tide); since 1 December 2025 the Bayside Drive foreshore is off-leash only from 1 May to 31 July.
+- G.J. Walter Park Off-Leash Beach (dog beach, Cleveland): A partly fenced bayside park in Cleveland with a beach where dogs can go into the water, plus a shelter, seating and a water bowl.
+- Raby Bay Foreshore Park Off-Leash Beach (dog beach, Cleveland): Dogs may run on the beach in front of Raby Bay Foreshore Park, between the two groynes off Masthead Drive; the rest of the Raby Bay foreshore is closed to dogs.
+- Main Beach, Coochiemudlo Island (Shared Hours) (dog beach, Coochiemudlo Island): Seasonal, for migratory shorebirds: off-leash any time May–August, 5 pm to 9 am in November–February, and on-leash in March–April and September–October, only between the boundary signs west of the boat ramp.
+- Lions Boulevarde Park Beach, Russell Island (Shared Hours) (dog beach, Russell Island): Same seasonal calendar as Coochiemudlo: off-leash any time May–August, 5 pm to 9 am in November–February, on-leash in March–April and September–October.
+- Home Beach Off-Leash Area (dog beach, Point Lookout, North Stradbroke Island): An unfenced off-leash stretch of Home Beach at Point Lookout with no water or shelter; nearby Flinders Beach is on-leash and Cylinder Beach is closed to dogs.
+- Elanora Park Dog Off-Leash Area (dog park, Wynnum): By council's own figures the biggest fenced off-leash area in Brisbane, at about 2.2 ha, with lights, agility gear and a small-dog section.
+- Nathan Road Park Dog Off-Leash Area (dog park, Runcorn): A large fenced area of about 1.2 ha in the south, with lights, agility equipment and a separate space for small dogs.
+- Sunset Park Dog Off-Leash Area (Monoplane Street) (dog park, Ashgrove): About 1.1 ha of fenced space off Monoplane Street, with lights, agility gear and a small-dog and puppy section.
+- 7th Brigade Park Dog Off-Leash Area (Reinhold Crescent) (dog park, Chermside): A big fenced area of about 1 ha on the north side, with lights, agility equipment and a small-dog enclosure.
+- Whites Hill Reserve Dog Off-Leash Area (Boundary Road) (dog park, Camp Hill): A fenced area of about 1 ha on the edge of Whites Hill bushland reserve, with lights, agility gear and a small-dog section.
+- Arbor Street Park Dog Off-Leash Area (Tramway Street) (dog park, Ferny Grove): A roomy fenced area of about 0.9 ha in the north-west, with lights, agility equipment and a small-dog section.
+- Booker Place Park Dog Off-Leash Area (Birkin Road) (dog park, Bellbowrie): One of the largest fenced areas in council's dataset, about 1.3 ha, with lights and agility equipment but no separate small-dog pen.
+- Tuckeroo Park Dog Off-Leash Area (dog park, Nudgee Beach): A fenced park with lights, agility gear and a small-dog area, right next to the Kedron Brook strip where dogs can swim.
+- Anzac Park Dog Off-Leash Area (dog park, Toowong): A fenced inner-west area with lights, agility equipment and a small-dog section.
+- Victoria Park Dog Off-Leash Area (Gregory Terrace) (dog park, Herston): A fenced area on the Gregory Terrace side of Victoria Park, near the city centre, with lights, agility gear and a small-dog section.
+- Powerhouse Park Dog Off-Leash Area (dog park, New Farm): A fenced riverside area beside the Brisbane Powerhouse, with lights and a small-dog section.
+- Curlew Park Dog Off-Leash Area (dog park, Sandgate): A fenced area near the Sandgate foreshore off-leash strip, with lights, agility equipment and a small-dog section.
+- Faulkner Park Dog Off-Leash Area (Waratah Avenue) (dog park, Graceville): A fenced area with lights, agility gear and its own small-dog enclosure.
+- Bill Lamond Park Dog Off-Leash Area (Don Randall Park) (dog park, Lota): A bayside fenced area with lights, agility equipment and a small-dog section, a short drive from the Manly dog beach.
+- Paten Park Dog Off-Leash Area (dog park, The Gap): A fenced area in the leafy west with lights, agility gear and a small-dog section.
+- Yeronga Memorial Park Dog Off-Leash Area (Honour Avenue) (dog park, Yeronga): A fenced area on the Honour Avenue side of Yeronga Memorial Park, with lights, agility equipment and a small-dog section.
+- Green Hill Reservoir Dog Off-Leash Area (dog park, Chapel Hill): A big unfenced hilltop area of about 1.7 ha with lights; good for dogs with reliable recall.
+- Waterfront Park Dog Off-Leash Area (Waterloo Street) (dog park, Newstead): A small fenced area with lights beside the river in Newstead.
+- Bunya Dog Off-Leash Area (dog park, Bunya): A fully fenced area with plenty of room, a shady tree and its own car park, with a water fountain nearby.
+- Kroll Gardens Dog Park (dog park, Clontarf): A large leafy park on the Redcliffe Peninsula (council puts it at almost 20 acres) with an agility course on the Duffield Road side and a fenced section for small dogs.
+- Samford Parklands Dog Off-Leash Area (dog park, Samford Valley): Separate enclosures for small and large dogs and an agility course, inside the wider Samford Parklands.
+- Apex Park Dog Off-Leash Area (dog park, Eatons Hill): A fenced off-leash area in a neighbourhood park with a car park, shelter and seating.
+- Valantine Park Dog Off-Leash Area (dog park, Alexandra Hills): A fully fenced area with separate small and large dog sections, an airlock gate, shelter, shade and a water bowl.
+- Windemere Road Park Dog Off-Leash Area (dog park, Alexandra Hills): Fully fenced, with small and large dog areas, agility equipment, an airlock gate and a water bowl.
+- Mount Cotton Community Park Dog Off-Leash Area (dog park, Mount Cotton): A fully fenced area off Valley Way with agility equipment, an airlock gate, shelter and a water bowl.
+- Robert Mackie Park Dog Off-Leash Area (dog park, Thornlands): Fully fenced, with separate small and large dog areas, agility equipment, shelter and a water bowl.
+- Sturgeon Street Off-Leash Area (dog park, Ormiston): Next to Redlands Softball Park: fully fenced, with small and large dog areas, an airlock gate, shelter and a water bowl.
+- Three Paddocks Park Dog Off-Leash Area (dog park, Birkdale): A fully fenced area with small and large dog sections, an airlock gate, shelter and a water bowl.
+- Logan Gardens Off-Leash Area (dog park, Logan Central): Large and small dog off-leash areas inside Logan's civic parkland on Civic Parade, which also has toilets and a car park.
+- Underwood Park Off-Leash Area (dog park, Priestdale): A large off-leash area plus a small-dog section in a big park on Underwood Road that also has toilets, a BMX track and a car park.
+- Logan River Parklands Off-Leash Area (dog park, Beenleigh): Large and small dog off-leash areas in riverside parkland at Beenleigh, with toilets and a car park.
+- Flagstone Regional Park Off-Leash Area (dog park, Flagstone): A fenced dog park in the regional park on Flagstonian Drive; council lists a large off-leash area, and two dog-park guides also describe a separate space for small dogs.
+- Springwood Park Off-Leash Area (dog park, Springwood): A fenced area added in the first stage of the park's upgrade on Cinderella Drive; council lists large and small areas, while one guide describes a single shared space.
+- Grande Park Dog Off-Leash Area (dog park, Springfield Lakes): The off-leash area sits across the road from Grande Park, at 57 Grande Avenue; toilets and parking are in the main park.
+- Cribb Park Dog Off-Leash Area (dog park, North Ipswich): In 2025 council moved the fence so the off-leash area now takes in a shaded shelter and seating; the riverside park has toilets and parking.
+- Jack Barkley Park Dog Off-Leash Area (dog park, North Booval): Council lists dog agility equipment and drinking water at this fenced off-leash area on Gledson Street.
+- Harmony Crescent Dog Off-Leash Area (Providence) (dog park, South Ripley): Opened in November 2019 in the Providence estate: about 2,500 m² with separate small and large dog areas and agility equipment.
+- Goodna Off-Leash Dog Park (dog park, Goodna): A dedicated dog park on Brisbane Terrace with drinking water, a shelter and picnic seating.
 
 ## Major events (https://brisbanised.com/events.html)
 
@@ -726,6 +799,7 @@ English at the root, Portuguese under /pt/. Every entry cites its sources.
 - [Cafés and restaurants](https://brisbanised.com/cafes-and-restaurants.html)
 - [Shopping](https://brisbanised.com/shopping.html)
 - [Sport and fitness](https://brisbanised.com/sport.html)
+- [Dog parks and beaches](https://brisbanised.com/dog-parks-and-beaches.html)
 - [Major events](https://brisbanised.com/events.html)
 - [Bucket list](https://brisbanised.com/bucket-list.html)
 - [Map](https://brisbanised.com/map.html)

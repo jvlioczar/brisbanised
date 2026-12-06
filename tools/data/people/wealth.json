@@ -413,6 +413,9 @@
    "name": "John Beals Chandler",
    "slug": "john-beals-chandler",
    "cat": "business",
+   "also_cats": [
+    "politics"
+   ],
    "born": 1887,
    "died": 1962,
    "role": {

@@ -2749,6 +2749,658 @@
   "checked": "2026-11-30"
  },
  {
+  "slug": "ashgrove-golf-club",
+  "section": "sport",
+  "type": "golf",
+  "name": {
+   "en": "Ashgrove Golf Club",
+   "pt": "Ashgrove Golf Club"
+  },
+  "suburb": "The Gap",
+  "region": "brisbane",
+  "lat": -27.4431,
+  "lng": 152.95923,
+  "year": 1939,
+  "tags": [
+   "golf",
+   "sport",
+   "history"
+  ],
+  "summary": {
+   "en": "An 18-hole club in The Gap that opened on old dairy-farm land in 1939 and welcomes visitors every day, about 8 km from the CBD.",
+   "pt": "Clube de 18 buracos em The Gap, aberto em 1939 num antigo sítio leiteiro, que recebe visitantes todos os dias a cerca de 8 km do centro."
+  },
+  "desc": {
+   "en": "Ashgrove's course was carved out of dairy and market-garden land belonging to the Winstone family, and it was officially opened on 22 April 1939 with just nine holes. By the club's account, growth was slow: 11 holes in the 1950s, 15 by the early 1980s, and a full 18 only from July 1986, after the council made a former quarry and rifle range across Bennetts Road available for three new holes. The club also says the granite boulders blasted out during construction explain the big rock still sitting on the 18th fairway.\n\nVisitors are welcome every day, and the club calls itself the closest 18-hole course to the city. Book a public tee time online, where it is a little cheaper than walking in, and report to the Pro Shop before you start. The par-68 layout is short at just under 5 km from the back tees, carts, clubs and shoes can be hired, and the clubhouse has a bistro. Saturday competitions are for members only.",
+   "pt": "O campo de Ashgrove foi aberto num antigo sítio de leite e horta da família Winstone e inaugurado oficialmente em 22 de abril de 1939, com apenas nove buracos. Pela história contada pelo clube, o crescimento foi lento: 11 buracos nos anos 1950, 15 no começo dos anos 1980 e os 18 completos só a partir de julho de 1986, quando a prefeitura cedeu uma antiga pedreira e estande de tiro do outro lado da Bennetts Road para três buracos novos. O clube conta ainda que as pedras de granito dinamitadas na obra explicam a enorme rocha que continua no fairway do 18.\n\nVisitantes são bem-vindos todos os dias, e o clube se apresenta como o campo de 18 buracos mais perto do centro. Reserve um horário público on-line, que sai um pouco mais barato do que chegar na hora, e passe na Pro Shop antes de começar. O percurso par 68 é curto, com pouco menos de 5 km a partir dos tees de trás; dá para alugar carrinho, tacos e sapatos, e a sede tem bistrô. As competições de sábado são só para sócios."
+  },
+  "facts": [
+   {
+    "en": "The course was officially opened on 22 April 1939 with nine holes.",
+    "pt": "O campo foi inaugurado oficialmente em 22 de abril de 1939, com nove buracos."
+   },
+   {
+    "en": "The land came from Mark Winstone, whose family had farmed it.",
+    "pt": "O terreno veio de Mark Winstone, cuja família o usava como sítio."
+   },
+   {
+    "en": "By the club's account, the full 18 holes have only been in play since July 1986.",
+    "pt": "Segundo o clube, os 18 buracos completos só estão em jogo desde julho de 1986."
+   },
+   {
+    "en": "From the blue tees the course is par 68 and 4,946 m long.",
+    "pt": "Dos tees azuis, o campo é par 68 e tem 4.946 m."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Visitors can play any day; book a tee time through the club's public bookings page and check in at the Pro Shop first.",
+    "pt": "Visitantes podem jogar qualquer dia; reserve pelo sistema público do clube e passe na Pro Shop antes de jogar."
+   },
+   "price": {
+    "en": "As of December 2026, visitors pay $57 for 18 holes booked online Monday to Thursday and $67 Friday to Sunday ($5 more in person); 9 holes cost $42 to $49, and weekday twilight golf after 4pm is $30 online. Check the club website for current rates.",
+    "pt": "Em dezembro de 2026, visitantes pagavam 57 dólares por 18 buracos reservados on-line de segunda a quinta e 67 de sexta a domingo (5 dólares a mais no balcão); 9 buracos custavam de 42 a 49 dólares, e o golfe de fim de tarde nos dias úteis, depois das 16h, saía por 30 on-line. Confira os valores atuais no site do clube."
+   },
+   "access": {
+    "en": "Buses from the city stop right outside the clubhouse on Waterworks Road; the club lists routes 381 to 385.",
+    "pt": "Ônibus vindos do centro param na frente da sede, na Waterworks Road; o clube indica as linhas 381 a 385."
+   },
+   "address": "863 Waterworks Road, The Gap QLD 4061",
+   "website": "https://www.ashgrovegolf.com.au"
+  },
+  "sources": [
+   {
+    "t": "Club History — Ashgrove Golf Club",
+    "u": "https://www.ashgrovegolf.com.au/our-club/club-history"
+   },
+   {
+    "t": "Visitor Information — Ashgrove Golf Club",
+    "u": "https://www.ashgrovegolf.com.au/our-club/visitor-information"
+   },
+   {
+    "t": "Course — Ashgrove Golf Club",
+    "u": "https://www.ashgrovegolf.com.au/our-club/course"
+   },
+   {
+    "t": "Ashgrove Golf Club — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Ashgrove_Golf_Club"
+   }
+  ],
+  "checked": "2026-12-06",
+  "photo": "Ashgrove Golf Course 10th Hole.jpg"
+ },
+ {
+  "slug": "howeston-golf-course",
+  "section": "sport",
+  "type": "golf",
+  "name": {
+   "en": "Howeston Golf Course",
+   "pt": "Howeston Golf Course"
+  },
+  "suburb": "Birkdale",
+  "region": "redlands",
+  "lat": -27.5013,
+  "lng": 153.2013,
+  "year": 1972,
+  "tags": [
+   "golf",
+   "sport",
+   "family"
+  ],
+  "summary": {
+   "en": "A family-owned, 27-hole public course at Birkdale on the bayside, open since 1972, with no members, no bookings and one fee for 9 or 18 holes.",
+   "pt": "Campo público de 27 buracos em Birkdale, perto da baía, da mesma família desde 1972, sem sócios, sem reserva e com o mesmo preço para 9 ou 18 buracos."
+  },
+  "desc": {
+   "en": "The Howard and Weston families started Howeston in 1972, building a nine-hole course on their own farmland with their own money. More than 50 years on it is still family-run and has grown to 27 holes, set out as three separate nines. Two of them form the main 18-hole course each week, so regulars get a different combination as the weeks roll by. The owners describe the site as hemmed in by bushland and mudflats on three sides, a quiet pocket among the suburbs.\n\nThis is golf with no strings: there are no memberships and no tee times. Turn up during daylight, pay at the golf shop and play 9 or 18 holes for the same fee; with 27 holes there is usually a free tee. The shop sells balls, gloves, food and drinks (no alcohol), there is a barbecue shed for before or after, and you can hire electric carts, pull buggies and left- or right-handed clubs. There is no water out on the course, so bring your own.",
+   "pt": "As famílias Howard e Weston criaram o Howeston em 1972, abrindo um campo de nove buracos nas próprias terras, com dinheiro do próprio bolso. Mais de 50 anos depois, o campo continua nas mãos da família e chegou a 27 buracos, divididos em três trechos de nove. Dois deles formam o percurso principal de 18 a cada semana, então quem joga sempre encontra uma combinação diferente. Os donos contam que o terreno é cercado por mato e lodaçais em três lados, um cantinho tranquilo no meio dos bairros.\n\nAqui o golfe é sem burocracia: não há sócios nem horário marcado. É só chegar com a luz do dia, pagar na lojinha e jogar 9 ou 18 buracos pelo mesmo preço; com 27 buracos, quase sempre há um tee livre. A loja vende bolas, luvas, comida e bebida (sem álcool), tem um quiosque de churrasco para antes ou depois, e dá para alugar carrinho elétrico, carrinho de puxar e tacos para destros ou canhotos. Não há água no percurso, então leve a sua."
+  },
+  "facts": [
+   {
+    "en": "Founded in 1972 by the Howard and Weston families on former farmland.",
+    "pt": "Fundado em 1972 pelas famílias Howard e Weston, em antigas terras de fazenda."
+   },
+   {
+    "en": "The 27 holes form three nines; two of them make up the main 18 each week.",
+    "pt": "Os 27 buracos formam três trechos de nove; dois deles compõem o percurso principal de 18 a cada semana."
+   },
+   {
+    "en": "There is no membership and no booking: you pay and play, at the same price for 9 or 18 holes.",
+    "pt": "Não há sócios nem reserva: paga-se e joga-se, pelo mesmo preço para 9 ou 18 buracos."
+   },
+   {
+    "en": "Groups of 12 or more can book social-club rounds by phone.",
+    "pt": "Grupos de 12 pessoas ou mais podem reservar partidas por telefone."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Daylight hours every day of the year except Christmas Day and New Year's Day, weather permitting.",
+    "pt": "Aberto com a luz do dia o ano todo, exceto no Natal e no Ano-Novo, se o tempo deixar."
+   },
+   "price": {
+    "en": "As of December 2026, a round costs $35 on weekdays and $40 on weekends and public holidays, the same for 9 or 18 holes; electric carts are $45 for 18 holes or $30 for 9, clubs $10 to $15 and pull buggies $5. Check the course website or call (07) 3207 2452 for current rates.",
+    "pt": "Em dezembro de 2026, a partida custava 35 dólares nos dias úteis e 40 nos fins de semana e feriados, o mesmo para 9 ou 18 buracos; o carrinho elétrico saía por 45 dólares (18 buracos) ou 30 (9), os tacos de 10 a 15 e o carrinho de puxar 5. Confira os valores atuais no site ou pelo telefone (07) 3207 2452."
+   },
+   "access": {
+    "en": "The entrance is at the end of Creek Road; Birkdale and Thorneside stations on the Cleveland line are each about 2 km away.",
+    "pt": "A entrada fica no fim da Creek Road; as estações Birkdale e Thorneside, da linha Cleveland, ficam a cerca de 2 km cada."
+   },
+   "address": "100A Creek Road, Birkdale QLD 4159",
+   "website": "https://www.howestongolfcourse.com.au"
+  },
+  "sources": [
+   {
+    "t": "Howeston | golf course | Brisbane, QLD — Howeston Golf Course",
+    "u": "https://www.howestongolfcourse.com.au/"
+   },
+   {
+    "t": "Price/Cost — Howeston Golf Course",
+    "u": "https://www.howestongolfcourse.com.au/services"
+   },
+   {
+    "t": "About Howeston Golf Course — Playsport",
+    "u": "https://playsport.com/HowestonGolfCourse_Birkdale/about"
+   },
+   {
+    "t": "Howeston Golf Course — Hole19",
+    "u": "https://www.hole19golf.com/courses/howeston-golf-course"
+   }
+  ],
+  "checked": "2026-12-06",
+  "no_photo": true
+ },
+ {
+  "slug": "royal-queensland-golf-club",
+  "section": "sport",
+  "type": "golf",
+  "name": {
+   "en": "Royal Queensland Golf Club",
+   "pt": "Royal Queensland Golf Club"
+  },
+  "suburb": "Eagle Farm",
+  "region": "brisbane",
+  "lat": -27.4393,
+  "lng": 153.0897,
+  "year": 1920,
+  "tags": [
+   "golf",
+   "sport",
+   "history"
+  ],
+  "summary": {
+   "en": "A private riverside club at Eagle Farm, founded in 1920, host of three Australian Opens and lined up for golf at the Brisbane 2032 Games.",
+   "pt": "Clube particular à beira do rio em Eagle Farm, fundado em 1920, que já recebeu três Australian Opens e deve sediar o golfe dos Jogos de Brisbane 2032."
+  },
+  "desc": {
+   "en": "The club began in 1920 as the Queensland Golf Club, on flat land beside the Brisbane River. King George V granted it a Royal Charter in 1921, in a notification letter signed by Winston Churchill, and the first course, laid out by the Australian Open champion Carnegie Clark, was opened by Governor-General Lord Forster that same year. The club has since hosted three Australian Opens. When the State Government decided in 2005 to build a second Gateway Bridge over the course, Mike Clayton designed a new championship layout, finished in December 2007; it plays to par 72 and runs to about 6.4 km from the back tees.\n\nThis is a private club, but visiting golfers can play on Mondays, Thursdays and Fridays when there is room. You need a Golf Link number or membership of a recognised overseas club, plus a letter of introduction from your home club, and you book through the Golf Shop. In 2025 the Queensland Government approved a master plan that adds a nine-hole course and upgrades the main one ahead of the 2032 Olympic and Paralympic Games.",
+   "pt": "O clube nasceu em 1920 como Queensland Golf Club, num terreno plano à beira do Rio Brisbane. O rei George V lhe deu o título de Royal em 1921, numa carta de notificação assinada por Winston Churchill, e o primeiro campo, traçado pelo campeão do Australian Open Carnegie Clark, foi inaugurado pelo governador-geral Lord Forster no mesmo ano. Desde então o clube recebeu três edições do Australian Open. Quando o governo estadual decidiu, em 2005, construir uma segunda Gateway Bridge por cima do campo, Mike Clayton desenhou um novo percurso de campeonato, concluído em dezembro de 2007; ele é par 72 e tem cerca de 6,4 km a partir dos tees de trás.\n\nÉ um clube particular, mas golfistas visitantes podem jogar às segundas, quintas e sextas, quando há vaga. É preciso ter número Golf Link ou ser sócio de um clube reconhecido no exterior, além de levar uma carta de apresentação do seu clube, e a reserva é feita pela Golf Shop. Em 2025, o governo de Queensland aprovou um plano diretor que acrescenta um campo de nove buracos e reforma o principal para os Jogos Olímpicos e Paralímpicos de 2032."
+  },
+  "facts": [
+   {
+    "en": "Founded in 1920 as the Queensland Golf Club; it received its Royal Charter in 1921.",
+    "pt": "Fundado em 1920 como Queensland Golf Club; recebeu o título de Royal em 1921."
+   },
+   {
+    "en": "The club has hosted the Australian Open three times.",
+    "pt": "O clube já sediou o Australian Open três vezes."
+   },
+   {
+    "en": "The current course, by Mike Clayton, was finished in December 2007 after the second Gateway Bridge was built across the old one.",
+    "pt": "O campo atual, de Mike Clayton, ficou pronto em dezembro de 2007, depois que a segunda Gateway Bridge passou por cima do antigo."
+   },
+   {
+    "en": "By the club's account, the Scottish architect Alister MacKenzie advised on the course during a 1926 visit.",
+    "pt": "Segundo o clube, o arquiteto escocês Alister MacKenzie deu palpites no campo durante uma visita em 1926."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Visitors may play on Mondays, Thursdays and Fridays, subject to availability; book ahead through the Golf Shop on (07) 3633 6526.",
+    "pt": "Visitantes podem jogar às segundas, quintas e sextas, conforme a disponibilidade; reserve com antecedência pela Golf Shop, no (07) 3633 6526."
+   },
+   "price": {
+    "en": "As of December 2026, the visitor green fee is $650. A Golf Link number or overseas club membership and a letter of introduction are required. Check with the club for current rates.",
+    "pt": "Em dezembro de 2026, a taxa para visitantes era de 650 dólares. É preciso ter número Golf Link ou ser sócio de clube no exterior, além de uma carta de apresentação. Confira os valores atuais com o clube."
+   },
+   "access": {
+    "en": "Best reached by car at the end of Curtin Avenue West; Doomben station is about 1.5 km away in a straight line.",
+    "pt": "O melhor é ir de carro até o fim da Curtin Avenue West; a estação Doomben fica a cerca de 1,5 km em linha reta."
+   },
+   "address": "431 Curtin Avenue West, Eagle Farm QLD 4009",
+   "website": "https://www.rqgolf.com.au"
+  },
+  "sources": [
+   {
+    "t": "About Us — Royal Queensland Golf Club",
+    "u": "https://www.rqgolf.com.au/web/pages/about-us"
+   },
+   {
+    "t": "Course — Royal Queensland Golf Club",
+    "u": "https://www.rqgolf.com.au/web/pages/course"
+   },
+   {
+    "t": "Golf Bookings — Royal Queensland Golf Club",
+    "u": "https://www.rqgolf.com.au/golf-bookings-2"
+   },
+   {
+    "t": "Royal Queensland Golf Club — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Royal_Queensland_Golf_Club"
+   },
+   {
+    "t": "Crisafulli Government approves new Royal Queensland Golf Club — Queensland Government Media Statements",
+    "u": "https://statements.qld.gov.au/statements/103569"
+   }
+  ],
+  "checked": "2026-12-06",
+  "no_photo": true
+ },
+ {
+  "slug": "brisbane-golf-club",
+  "section": "sport",
+  "type": "golf",
+  "name": {
+   "en": "The Brisbane Golf Club",
+   "pt": "The Brisbane Golf Club"
+  },
+  "suburb": "Yeerongpilly",
+  "region": "brisbane",
+  "lat": -27.52887,
+  "lng": 153.00814,
+  "year": 1896,
+  "tags": [
+   "golf",
+   "sport",
+   "history",
+   "heritage"
+  ],
+  "summary": {
+   "en": "The city's first golf club, formed in 1896 and at Yeerongpilly since 1904, a private club that takes interstate and overseas visitors by arrangement.",
+   "pt": "O primeiro clube de golfe da cidade, criado em 1896 e em Yeerongpilly desde 1904, um clube particular que recebe visitantes de outros estados e do exterior com reserva."
+  },
+  "desc": {
+   "en": "Brisbane's first golf club was formed at a meeting on 4 November 1896, and the Governor of Queensland, Lord Lamington, opened its first course at Chelmer on 12 December that year. The little clubhouse built at Chelmer in 1897 still stands as a private home. With no secure tenure there, the club bought about 110 acres at Yeerongpilly in 1903 and moved play across in 1904. Its first clubhouse there burned down in 1909; the Arts and Crafts building that replaced it in 1910 is still in use and is on Brisbane's local heritage register.\n\nThis is a private club, so you cannot simply book a round online. Members of its reciprocal clubs are welcome, and interstate and international visitors can play by arrangement: bookings are essential through the Director of Golf, and you will need a letter of introduction from your home club. The par-71 course runs to about 6.6 km from the back tees, and the dress code applies everywhere at the club. Yeerongpilly station is a short walk away.",
+   "pt": "O primeiro clube de golfe de Brisbane foi criado numa reunião em 4 de novembro de 1896, e o governador de Queensland, Lord Lamington, inaugurou o primeiro campo, em Chelmer, em 12 de dezembro do mesmo ano. A pequena sede erguida em Chelmer em 1897 continua de pé, hoje como casa particular. Sem garantia de permanência no terreno, o clube comprou cerca de 110 acres em Yeerongpilly em 1903 e passou a jogar lá em 1904. A primeira sede no novo endereço pegou fogo em 1909; o prédio em estilo Arts and Crafts que a substituiu em 1910 ainda está em uso e faz parte da lista de patrimônio local de Brisbane.\n\nÉ um clube particular, então não dá para simplesmente reservar uma partida on-line. Sócios de clubes conveniados são bem-vindos, e visitantes de outros estados e do exterior podem jogar com combinação prévia: a reserva é obrigatória, feita com o diretor de golfe, e é preciso uma carta de apresentação do seu clube. O campo par 71 tem cerca de 6,6 km a partir dos tees de trás, e o código de vestimenta vale em todo o clube. A estação Yeerongpilly fica a uma curta caminhada."
+  },
+  "facts": [
+   {
+    "en": "Lord Lamington opened the first course, at Chelmer, on 12 December 1896.",
+    "pt": "Lord Lamington inaugurou o primeiro campo, em Chelmer, em 12 de dezembro de 1896."
+   },
+   {
+    "en": "Sources differ on the founding meeting: the club says eleven people attended, while the council heritage listing says eight.",
+    "pt": "As fontes divergem sobre a reunião de fundação: o clube fala em onze pessoas, e a ficha de patrimônio da prefeitura, em oito."
+   },
+   {
+    "en": "The 1910 clubhouse, which replaced one lost to fire in 1909, has been on the local heritage register since 2005.",
+    "pt": "A sede de 1910, que substituiu outra destruída por um incêndio em 1909, está na lista de patrimônio local desde 2005."
+   },
+   {
+    "en": "By the club's account, it hosted the first Queensland Open in 1925.",
+    "pt": "Segundo o clube, ele sediou o primeiro Queensland Open, em 1925."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Private club; visitors play by prior booking through the Director of Golf on (07) 3848 1008.",
+    "pt": "Clube particular; visitantes jogam com reserva prévia feita com o diretor de golfe, no (07) 3848 1008."
+   },
+   "price": {
+    "en": "Visitor green fees are listed in the club's schedule of fees; a letter of introduction is required when booking.",
+    "pt": "As taxas para visitantes estão na tabela do clube; é preciso apresentar carta de apresentação ao reservar."
+   },
+   "access": {
+    "en": "Yeerongpilly station (Beenleigh line) is under 1 km away.",
+    "pt": "A estação Yeerongpilly (linha Beenleigh) fica a menos de 1 km."
+   },
+   "address": "70 Tennyson Memorial Avenue, Yeerongpilly QLD 4105",
+   "website": "https://brisbanegolfclub.com.au"
+  },
+  "sources": [
+   {
+    "t": "History — The Brisbane Golf Club",
+    "u": "https://brisbanegolfclub.com.au/history/"
+   },
+   {
+    "t": "Course Tour — The Brisbane Golf Club",
+    "u": "https://brisbanegolfclub.com.au/play-golf/course-tour/"
+   },
+   {
+    "t": "Play Golf — The Brisbane Golf Club",
+    "u": "https://brisbanegolfclub.com.au/play-golf/"
+   },
+   {
+    "t": "Brisbane Golf Club Clubhouse — Brisbane City Council Heritage Register",
+    "u": "https://heritage.brisbane.qld.gov.au/heritage-places/1921"
+   },
+   {
+    "t": "Brisbane Golf Club — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Brisbane_Golf_Club"
+   }
+  ],
+  "checked": "2026-12-06",
+  "photo": "StateLibQld 2 71643 Club house of the Brisbane Golf Club, Yeerongpilly, 1910.jpg"
+ },
+ {
+  "slug": "virginia-golf-club",
+  "section": "sport",
+  "type": "golf",
+  "name": {
+   "en": "Virginia Golf Club",
+   "pt": "Virginia Golf Club"
+  },
+  "suburb": "Banyo",
+  "region": "brisbane",
+  "lat": -27.37281,
+  "lng": 153.06746,
+  "year": 1928,
+  "tags": [
+   "golf",
+   "sport",
+   "history"
+  ],
+  "summary": {
+   "en": "A 27-hole northside club dating from 1928 and open to the public, where Greg Norman and Wayne Grady were club champions in the 1970s.",
+   "pt": "Clube de 27 buracos na zona norte, de 1928 e aberto ao público, onde Greg Norman e Wayne Grady foram campeões do clube nos anos 1970."
+  },
+  "desc": {
+   "en": "Golf at Virginia began in 1928, when D. A. Crawford, an engineer with the Main Roads Commission, drew up a nine-hole course. Sources differ on the opening: the club credits Lieutenant-Governor Sir James Blair with opening it in 1929, while Wikipedia says it was playable by late 1929 and formally opened by Lord Mayor William Jolly in December 1930. A second nine followed in September 1933, the club bought more land in the late 1950s, and Lord Mayor Clem Jones opened the present clubhouse in September 1969, with the course growing to 27 holes around then.\n\nVirginia likes to call itself the course of champions: Greg Norman won the club championship in 1972 and 1973, and Wayne Grady in 1976 and 1977, before both went on to win majors. You do not need to be a member to play. Register on the online visitor booking page, then pick a tee time, add a cart or equipment and pay online, or simply call the club.",
+   "pt": "O golfe em Virginia começou em 1928, quando D. A. Crawford, engenheiro da Main Roads Commission, desenhou um campo de nove buracos. As fontes divergem sobre a inauguração: o clube diz que o vice-governador Sir James Blair abriu o campo em 1929, enquanto a Wikipedia afirma que ele estava jogável no fim de 1929 e foi inaugurado formalmente pelo prefeito William Jolly em dezembro de 1930. Um segundo trecho de nove veio em setembro de 1933, o clube comprou mais terra no fim dos anos 1950, e o prefeito Clem Jones inaugurou a sede atual em setembro de 1969, quando o campo chegou a 27 buracos.\n\nVirginia gosta de se chamar de \"campo dos campeões\": Greg Norman venceu o campeonato do clube em 1972 e 1973, e Wayne Grady em 1976 e 1977, antes de os dois ganharem torneios major. Não é preciso ser sócio para jogar. Faça o cadastro na página de reservas para visitantes, escolha o horário, acrescente carrinho ou equipamento e pague on-line, ou simplesmente ligue para o clube."
+  },
+  "facts": [
+   {
+    "en": "The first nine holes were designed in 1928 by D. A. Crawford of the Main Roads Commission.",
+    "pt": "Os primeiros nove buracos foram desenhados em 1928 por D. A. Crawford, da Main Roads Commission."
+   },
+   {
+    "en": "The second nine opened in September 1933; the club and Wikipedia give different days (17 and 2 September).",
+    "pt": "O segundo trecho de nove abriu em setembro de 1933; o clube e a Wikipedia indicam dias diferentes (17 e 2 de setembro)."
+   },
+   {
+    "en": "Greg Norman (1972, 1973) and Wayne Grady (1976, 1977) were both Virginia club champions.",
+    "pt": "Greg Norman (1972 e 1973) e Wayne Grady (1976 e 1977) foram campeões do clube de Virginia."
+   },
+   {
+    "en": "Wikipedia credits Al Howard and Norman Von Nida with the 27-hole layout.",
+    "pt": "A Wikipedia atribui o percurso de 27 buracos a Al Howard e Norman Von Nida."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Visitors book tee times online after a one-off registration, or by phone on (07) 3267 6333.",
+    "pt": "Visitantes reservam horários on-line depois de um cadastro único, ou pelo telefone (07) 3267 6333."
+   },
+   "price": {
+    "en": "Green fees, carts and equipment hire are priced and paid in the online booking system; check there for current rates.",
+    "pt": "Taxas, carrinhos e aluguel de equipamento aparecem e são pagos no sistema de reservas on-line; confira lá os valores atuais."
+   },
+   "access": {
+    "en": "Banyo and Virginia stations (Shorncliffe line) are each about 1 km away.",
+    "pt": "As estações Banyo e Virginia (linha Shorncliffe) ficam a cerca de 1 km cada."
+   },
+   "address": "Elliott Road, Banyo QLD 4014",
+   "website": "https://www.virginiagolf.com.au"
+  },
+  "sources": [
+   {
+    "t": "History — Virginia Golf Club",
+    "u": "https://www.virginiagolf.com.au/cms/?p=156"
+   },
+   {
+    "t": "Golf — Virginia Golf Club",
+    "u": "https://www.virginiagolf.com.au/cms/golf/"
+   },
+   {
+    "t": "Online Visitor Bookings — Virginia Golf Club",
+    "u": "https://www.virginiagolf.com.au/cms/?p=4824"
+   },
+   {
+    "t": "Virginia Golf Club — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Virginia_Golf_Club"
+   }
+  ],
+  "checked": "2026-12-06",
+  "photo": "StateLibQld 2 151143 Virginia Golf Club, Brisbane, 1932.jpg"
+ },
+ {
+  "slug": "mcleod-country-golf-club",
+  "section": "sport",
+  "type": "golf",
+  "name": {
+   "en": "McLeod Country Golf Club",
+   "pt": "McLeod Country Golf Club"
+  },
+  "suburb": "Mount Ommaney",
+  "region": "brisbane",
+  "lat": -27.54956,
+  "lng": 152.92393,
+  "year": 1968,
+  "tags": [
+   "golf",
+   "sport",
+   "history"
+  ],
+  "summary": {
+   "en": "An 18-hole club in Mount Ommaney, founded in 1968 as a golf club run by women, that takes visitor bookings seven days a week.",
+   "pt": "Clube de 18 buracos em Mount Ommaney, fundado em 1968 como um clube de golfe administrado por mulheres, que aceita reservas de visitantes todos os dias."
+  },
+  "desc": {
+   "en": "McLeod was set up in 1968 as a club administered by women, a rare thing in Australian golf at the time. It is named after Gertrude McLeod, a long-time leader of women's golf in Queensland. The developer of the surrounding estate handed over the land for just $1, on the understanding that the club would build the course, and that dollar note is still on display in the clubhouse. By Wikipedia's account, the voting members, all women until then, agreed in December 2020 to let men vote too.\n\nToday the 18-hole course winds along Mount Ommaney Creek, and an old silo near Tekapo Street marks one of the dairy farms that once covered the area. Anyone can book a round online, seven days a week, with a small surcharge for phone bookings and a cheaper weekday rate for residents of the 4073 and 4074 postcodes. There is a driving range, chipping and bunker practice areas, a putting green and a bistro.",
+   "pt": "O McLeod foi criado em 1968 como um clube administrado por mulheres, algo raro no golfe australiano da época. O nome homenageia Gertrude McLeod, dirigente histórica do golfe feminino em Queensland. A incorporadora do loteamento vizinho entregou o terreno por apenas 1 dólar, com o compromisso de que o clube construísse o campo, e essa nota continua exposta na sede. Segundo a Wikipedia, em dezembro de 2020 as sócias com direito a voto, até então só mulheres, aprovaram estender o voto também aos homens.\n\nHoje o percurso de 18 buracos acompanha o Mount Ommaney Creek, e um velho silo perto da Tekapo Street marca uma das fazendas de leite que ocupavam a região. Qualquer pessoa pode reservar uma partida on-line, todos os dias, com uma pequena taxa extra para reservas por telefone e um preço menor nos dias úteis para moradores dos códigos postais 4073 e 4074. Há área de treino de tacadas longas, de chip e de bunker, putting green e bistrô."
+  },
+  "facts": [
+   {
+    "en": "The club was founded in 1968 and named after Gertrude McLeod (1891–1971), who spent her life promoting women's golf.",
+    "pt": "O clube foi fundado em 1968 e leva o nome de Gertrude McLeod (1891–1971), que dedicou a vida a promover o golfe feminino."
+   },
+   {
+    "en": "The land was bought for $1, and the note is on display in the clubhouse.",
+    "pt": "O terreno foi comprado por 1 dólar, e a nota está exposta na sede."
+   },
+   {
+    "en": "The course is par 71 for men and par 74 for women, by the club's account.",
+    "pt": "O campo é par 71 para homens e par 74 para mulheres, segundo o clube."
+   },
+   {
+    "en": "By Wikipedia's account, two of the founders, Hilda Reid and Kathleen Atherton, were members of Ashgrove Golf Club.",
+    "pt": "Segundo a Wikipedia, duas das fundadoras, Hilda Reid e Kathleen Atherton, eram sócias do Ashgrove Golf Club."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Open every day except Christmas Day; in summer the course runs from 6am to 6pm.",
+    "pt": "Aberto todos os dias, exceto no Natal; no verão, o campo funciona das 6h às 18h."
+   },
+   "price": {
+    "en": "As of December 2026, online green fees are $39 for 9 holes and $60 for 18 Monday to Thursday, $49 and $60 on Fridays, and $80 for 18 holes on weekends; public holidays add 15% and phone bookings $5.50. Check the club website for current rates.",
+    "pt": "Em dezembro de 2026, as taxas on-line eram de 39 dólares por 9 buracos e 60 por 18 de segunda a quinta, 49 e 60 na sexta, e 80 por 18 buracos nos fins de semana; feriados têm acréscimo de 15% e reservas por telefone, de 5,50 dólares. Confira os valores atuais no site do clube."
+   },
+   "access": {
+    "en": "Best reached by car, about 20 minutes from the city by the club's account; Darra station is about 3.5 km away.",
+    "pt": "O melhor é ir de carro, a cerca de 20 minutos do centro segundo o clube; a estação Darra fica a uns 3,5 km."
+   },
+   "address": "61 Gertrude McLeod Crescent, Mount Ommaney QLD 4074",
+   "website": "https://mcleodgolf.com.au"
+  },
+  "sources": [
+   {
+    "t": "The Club — McLeod Country Golf Club",
+    "u": "https://mcleodgolf.com.au/the-club/"
+   },
+   {
+    "t": "Golf — McLeod Country Golf Club",
+    "u": "https://mcleodgolf.com.au/golf/"
+   },
+   {
+    "t": "McLeod Country Golf Club — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/McLeod_Country_Golf_Club"
+   }
+  ],
+  "checked": "2026-12-06",
+  "photo": "McLeod Golf Course 18th hole.jpg"
+ },
+ {
+  "slug": "oxley-golf-club",
+  "section": "sport",
+  "type": "golf",
+  "name": {
+   "en": "Oxley Golf Club",
+   "pt": "Oxley Golf Club"
+  },
+  "suburb": "Oxley",
+  "region": "brisbane",
+  "lat": -27.57542,
+  "lng": 152.9777,
+  "year": 1928,
+  "tags": [
+   "golf",
+   "sport",
+   "family"
+  ],
+  "summary": {
+   "en": "An 18-hole club beside Oxley Creek in Brisbane's south-west, formed in 1928, that takes social players most days and has a mini golf course too.",
+   "pt": "Clube de 18 buracos à beira do Oxley Creek, no sudoeste de Brisbane, criado em 1928, que recebe jogadores avulsos quase todos os dias e também tem minigolfe."
+  },
+  "desc": {
+   "en": "The Oxley Golf Club was formed in 1928, and its first nine holes opened for play on 23 March 1929. By the club's account, local volunteers cleared old farmland for a course with sand greens, it reached 18 holes in February 1937, and it had to redraw the layout in 1941 when the police reclaimed land it had been renting. The club also says it was a Queensland pioneer in course care, with the state's first fairway sprinkler system in 1965.\n\nVisitors can book social play online on most days: Tuesdays, Thursdays, Fridays and Sundays are open all day, Mondays from noon, and Saturdays only for 9 holes late in the afternoon. Check in at the Pro Shop 15 minutes before you tee off. There is a practice range, carts and clubs for hire, a bistro, and a mini golf course for anyone not ready for the full 18.",
+   "pt": "O Oxley Golf Club foi criado em 1928, e os primeiros nove buracos abriram em 23 de março de 1929. Segundo o clube, voluntários limparam antigas terras de fazenda para um campo com greens de areia, que chegou a 18 buracos em fevereiro de 1937 e precisou ser redesenhado em 1941, quando a polícia retomou um terreno que o clube alugava. O clube diz também que foi pioneiro em Queensland no cuidado com o gramado, com o primeiro sistema de irrigação de fairways do estado, em 1965.\n\nVisitantes podem reservar partidas avulsas on-line na maioria dos dias: terças, quintas, sextas e domingos ficam abertos o dia todo, segundas a partir do meio-dia, e aos sábados só há 9 buracos no fim da tarde. Apresente-se na Pro Shop 15 minutos antes de sair. Há área de treino, aluguel de carrinho e tacos, bistrô e um minigolfe para quem ainda não está pronto para os 18 buracos."
+  },
+  "facts": [
+   {
+    "en": "The club was formed in 1928, and the course opened for play on 23 March 1929.",
+    "pt": "O clube foi criado em 1928, e o campo abriu para o jogo em 23 de março de 1929."
+   },
+   {
+    "en": "The early greens were sand; by the club's account grass greens came in 1935.",
+    "pt": "Os primeiros greens eram de areia; segundo o clube, os de grama chegaram em 1935."
+   },
+   {
+    "en": "By the club's account, it became Brisbane's tenth 18-hole course in February 1937.",
+    "pt": "Segundo o clube, ele se tornou o décimo campo de 18 buracos de Brisbane em fevereiro de 1937."
+   },
+   {
+    "en": "The course sits along Oxley Creek, on Boundary Road.",
+    "pt": "O campo fica à beira do Oxley Creek, na Boundary Road."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Open 7 days, 6am to 6pm. Social play: Monday from 12pm; Tuesday, Thursday, Friday and Sunday all day; Wednesday varies; Saturday 9 holes from 3:30pm.",
+    "pt": "Aberto todos os dias, das 6h às 18h. Partidas avulsas: segunda a partir das 12h; terça, quinta, sexta e domingo o dia todo; quarta varia; sábado só 9 buracos a partir das 15h30."
+   },
+   "price": {
+    "en": "Visitor green fees are shown and paid when you book online; range balls cost $10 for 35. Check the club website for current rates.",
+    "pt": "As taxas para visitantes aparecem e são pagas na reserva on-line; 35 bolas para a área de treino custam 10 dólares. Confira os valores atuais no site do clube."
+   },
+   "access": {
+    "en": "Free on-site parking; Oxley and Darra stations are each about 3 km away.",
+    "pt": "Estacionamento gratuito no local; as estações Oxley e Darra ficam a cerca de 3 km cada."
+   },
+   "address": "290 Boundary Road, Oxley QLD 4075",
+   "website": "https://www.oxleygolfclub.com.au"
+  },
+  "sources": [
+   {
+    "t": "Our History — Oxley Golf Club",
+    "u": "https://www.oxleygolfclub.com.au/history/"
+   },
+   {
+    "t": "FAQ — Oxley Golf Club",
+    "u": "https://www.oxleygolfclub.com.au/faq/"
+   },
+   {
+    "t": "Oxley Golf Club – The Friendly Golf Club — Oxley Golf Club",
+    "u": "https://www.oxleygolfclub.com.au/"
+   },
+   {
+    "t": "Oxley, Queensland — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Oxley,_Queensland"
+   }
+  ],
+  "checked": "2026-12-06",
+  "photo": "Oxley Golf course, bunkers at the 9th hole, 2014.JPG"
+ },
+ {
+  "slug": "carbrook-golf-club",
+  "section": "sport",
+  "type": "golf",
+  "name": {
+   "en": "Carbrook Golf Club",
+   "pt": "Carbrook Golf Club"
+  },
+  "suburb": "Carbrook",
+  "region": "logan",
+  "lat": -27.68462,
+  "lng": 153.24703,
+  "year": 1978,
+  "tags": [
+   "golf",
+   "sport"
+  ],
+  "summary": {
+   "en": "A members-owned 18-hole course between the Logan and Albert rivers, rebuilt to cope with floods and open to visitors at set times through the week.",
+   "pt": "Campo de 18 buracos de propriedade dos sócios, entre os rios Logan e Albert, reconstruído para aguentar enchentes e aberto a visitantes em horários definidos ao longo da semana."
+  },
+  "desc": {
+   "en": "Carbrook's story starts with a retired wool buyer, Tom Smith, who bought an old dairy farm on the Logan River in 1972 and opened a rough course to the public in 1976; the club itself was formed in 1978. Sand mining next door reshaped the holes almost every year in the early 1980s, and floods hit hard in 1988. In 1992 the members bought the land in a deal that traded mining rights for a new, raised course, built hole by hole and finished in 2006. The club now owns its riverside land outright.\n\nThe river still tests it. By Golf Industry Central's account, floods in February 2022 shut the course for a month, while after ex-Tropical Cyclone Alfred in 2025 it reopened within about ten days. State and federal disaster recovery funding paid for repairs, including about 4 km of concrete cart paths. Visitors can play at various times through the week. Rates change by day and time, so check availability online or call; social clubs wanting a Sunday morning booking should email the club.",
+   "pt": "A história do Carbrook começa com Tom Smith, um comprador de lã aposentado que comprou um antigo sítio leiteiro à beira do Rio Logan em 1972 e abriu um campo rústico ao público em 1976; o clube em si foi criado em 1978. A extração de areia no terreno vizinho mudava os buracos quase todo ano no começo dos anos 1980, e as enchentes castigaram em 1988. Em 1992 os sócios compraram a terra num acordo que trocou direitos de mineração por um campo novo e mais alto, construído buraco a buraco e concluído em 2006. Hoje o clube é dono do terreno à beira-rio.\n\nO rio continua pondo o campo à prova. Segundo a Golf Industry Central, as enchentes de fevereiro de 2022 fecharam tudo por um mês, enquanto depois do ex-ciclone tropical Alfred, em 2025, o campo reabriu em uns dez dias. Verbas estaduais e federais para desastres pagaram os reparos, incluindo cerca de 4 km de caminhos de concreto para os carrinhos. Visitantes podem jogar em vários horários ao longo da semana. Os preços mudam conforme o dia e a hora, então veja a disponibilidade on-line ou ligue; grupos que queiram reservar domingo de manhã devem mandar e-mail ao clube."
+  },
+  "facts": [
+   {
+    "en": "Tom Smith bought the dairy farm in 1972, the first course opened in 1976 and the club was formed in 1978.",
+    "pt": "Tom Smith comprou o sítio em 1972, o primeiro campo abriu em 1976 e o clube foi criado em 1978."
+   },
+   {
+    "en": "The members own the land, which sits between the Logan and Albert rivers.",
+    "pt": "Os sócios são donos do terreno, que fica entre os rios Logan e Albert."
+   },
+   {
+    "en": "The rebuilt course was completed when the new 9th hole opened on 31 May 2006.",
+    "pt": "O campo reconstruído ficou completo com a abertura do novo buraco 9, em 31 de maio de 2006."
+   },
+   {
+    "en": "By the club's account, the property covers about 93 hectares, roughly half of it golf course.",
+    "pt": "Segundo o clube, a propriedade tem cerca de 93 hectares, metade deles ocupada pelo campo."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Open 364 days a year; course times run from 6am to 6:30pm in summer, 6pm in spring and autumn and 5:30pm in winter.",
+    "pt": "Aberto 364 dias por ano; o campo funciona das 6h às 18h30 no verão, até as 18h na primavera e no outono e até as 17h30 no inverno."
+   },
+   "price": {
+    "en": "Rates change by day and time of day; see the online booking page or call (07) 3287 6499 for current prices.",
+    "pt": "Os preços mudam conforme o dia e a hora; veja a página de reservas on-line ou ligue para (07) 3287 6499."
+   },
+   "access": {
+    "en": "By car, take the Beenleigh–Redland Bay Road east from the Pacific Motorway for about 10 minutes; there is no nearby train station.",
+    "pt": "De carro, pegue a Beenleigh–Redland Bay Road para o leste a partir da Pacific Motorway, por cerca de 10 minutos; não há estação de trem por perto."
+   },
+   "address": "653 Beenleigh-Redland Bay Road, Carbrook QLD 4130",
+   "website": "https://carbrookgolfclub.com.au"
+  },
+  "sources": [
+   {
+    "t": "Our Story — Carbrook Golf Club",
+    "u": "https://carbrookgolfclub.com.au/ourstory/"
+   },
+   {
+    "t": "Book a Game — Carbrook Golf Club",
+    "u": "https://carbrookgolfclub.com.au/book-a-game/"
+   },
+   {
+    "t": "Carbrook Golf Club Bounces Back Stronger After Devastating 2022 Floods — Golf Industry Central",
+    "u": "https://www.golfindustrycentral.com.au/golf-industry-news/carbrook-golf-club-bounces-back-stronger-after-devastating-2022-floods/"
+   },
+   {
+    "t": "Carbrook Golf Club — Planet Golf",
+    "u": "https://www.planetgolf.com/courses/australia/carbrook-golf-club"
+   }
+  ],
+  "checked": "2026-12-06",
+  "no_photo": true
+ },
+ {
   "slug": "the-gap-bowls",
   "section": "sport",
   "type": "skate-park",
@@ -4218,6 +4870,558 @@
    }
   ],
   "checked": "2026-12-04"
+ },
+ {
+  "slug": "centenary-pool",
+  "section": "sport",
+  "type": "pool",
+  "name": {
+   "en": "Centenary Pool",
+   "pt": "Centenary Pool"
+  },
+  "suburb": "Spring Hill",
+  "region": "brisbane",
+  "lat": -27.45491,
+  "lng": 153.02608,
+  "year": 1959,
+  "tags": [
+   "swimming",
+   "heritage",
+   "architecture",
+   "closed"
+  ],
+  "summary": {
+   "en": "James Birrell's heritage-listed 1959 Olympic pool in Victoria Park, closed since the end of August 2026 while it becomes part of the National Aquatic Centre.",
+   "pt": "A piscina olímpica de 1959 projetada por James Birrell no Victoria Park, tombada e fechada desde o fim de agosto de 2026 para virar parte do National Aquatic Centre."
+  },
+  "desc": {
+   "en": "The council opened Centenary Pool in 1959 to mark Brisbane's centenary, riding the swimming boom that followed the 1956 Melbourne Olympics. City architect James Birrell gave it a free-form modernist layout on the slope of Victoria Park: a 50 m pool with a stepped grandstand, a separate diving pool with a tall tower, a round wading pool and a curving glass restaurant raised above the water. It was Brisbane's first Olympic-standard pool and diving complex and its main aquatic venue until Chandler opened in 1980, and it joined the Queensland Heritage Register in 1996.\n\nThe pool is not open to swimmers. It closed to the public at the end of August 2026, and on 1 September the council handed the site to the Games Independent Infrastructure and Coordination Authority (GIICA), which is building the National Aquatic Centre beside it for 2032. The plans keep and refurbish the heritage outdoor pools and pavilion, with main construction due to start in 2027.",
+   "pt": "A prefeitura inaugurou a Centenary Pool em 1959 para celebrar o centenário de Brisbane, embalada pela febre da natação que veio depois das Olimpíadas de Melbourne de 1956. O arquiteto municipal James Birrell desenhou um conjunto modernista de formas livres na encosta do Victoria Park: piscina de 50 m com arquibancada em degraus, uma piscina de saltos separada com torre alta, uma piscina infantil redonda e um restaurante de vidro curvo suspenso sobre a água. Foi o primeiro complexo de natação e saltos de padrão olímpico de Brisbane e seu principal palco aquático até a abertura de Chandler, em 1980, e entrou no Queensland Heritage Register em 1996.\n\nA piscina não está aberta para nadar. Fechou ao público no fim de agosto de 2026 e, em 1º de setembro, a prefeitura entregou o terreno à Games Independent Infrastructure and Coordination Authority (GIICA), que vai erguer ao lado o National Aquatic Centre para 2032. O projeto prevê manter e restaurar as piscinas externas e o pavilhão tombados, com a obra principal marcada para começar em 2027."
+  },
+  "facts": [
+   {
+    "en": "GIICA says the pool closed the day before the 1 September 2026 handover; Australasian Leisure Management gave 30 August as the final day of operation.",
+    "pt": "A GIICA diz que a piscina fechou na véspera da entrega, em 1º de setembro de 2026; a Australasian Leisure Management indicou 30 de agosto como último dia de funcionamento."
+   },
+   {
+    "en": "It was entered on the Queensland Heritage Register on 5 November 1996.",
+    "pt": "Entrou no Queensland Heritage Register em 5 de novembro de 1996."
+   },
+   {
+    "en": "The new centre adds three covered pools; GIICA gives its long-term capacity as 8,000 seats, while Australasian Leisure Management reported about 8,800.",
+    "pt": "O novo centro acrescenta três piscinas cobertas; a GIICA fala em capacidade permanente de 8.000 lugares, e a Australasian Leisure Management noticiou cerca de 8.800."
+   },
+   {
+    "en": "The National Aquatic Centre is planned to host swimming, diving, water polo and artistic swimming at the 2032 Olympic and Paralympic Games.",
+    "pt": "O National Aquatic Centre deve receber natação, saltos ornamentais, polo aquático e nado artístico nos Jogos Olímpicos e Paralímpicos de 2032."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Closed to the public since the end of August 2026 for the National Aquatic Centre project; no reopening date had been announced as of December 2026.",
+    "pt": "Fechada ao público desde o fim de agosto de 2026 por causa do projeto do National Aquatic Centre; até dezembro de 2026 não havia data de reabertura."
+   },
+   "price": {
+    "en": "Not applicable while closed. The nearest council pools are Spring Hill Baths and Valley Pool.",
+    "pt": "Não se aplica enquanto estiver fechada. As piscinas municipais mais próximas são a Spring Hill Baths e a Valley Pool."
+   },
+   "access": {
+    "en": "The pool site is fenced off. Part of Victoria Park on the Spring Hill side stayed open after the handover, though GIICA says this may change as works progress.",
+    "pt": "O terreno da piscina está cercado. Parte do Victoria Park do lado de Spring Hill continuou aberta depois da entrega, mas a GIICA avisa que isso pode mudar com o andamento da obra."
+   },
+   "address": "400 Gregory Terrace, Spring Hill QLD 4000",
+   "website": "https://giica.au/venues/national-aquatic-centre"
+  },
+  "sources": [
+   {
+    "t": "History beckons as Centenary Pool begins transformation — GIICA",
+    "u": "https://giica.au/news/history-beckons-as-centenary-pool-begins-transformation"
+   },
+   {
+    "t": "Brisbane's Centenary Pool set to close ahead of National Aquatic Centre development — Australasian Leisure Management",
+    "u": "https://www.ausleisure.com.au/news/brisbanes-centenary-pool-set-to-close-ahead-of-national-aquatic-centre-development"
+   },
+   {
+    "t": "Centenary Pool Complex — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Centenary_Pool_Complex"
+   },
+   {
+    "t": "National Aquatic Centre — GIICA",
+    "u": "https://giica.au/venues/national-aquatic-centre"
+   },
+   {
+    "t": "Find pools and water parks — Brisbane City Council",
+    "u": "https://www.brisbane.qld.gov.au/parks-and-recreation/sports-and-leisure/find-pools-and-water-parks"
+   }
+  ],
+  "checked": "2026-12-06",
+  "photo": "Centenery Pool Gregory Tce Spring Hill IMG 2146.jpg"
+ },
+ {
+  "slug": "manly-pool",
+  "section": "sport",
+  "type": "pool",
+  "name": {
+   "en": "Manly Pool",
+   "pt": "Manly Pool"
+  },
+  "suburb": "Manly",
+  "region": "brisbane",
+  "lat": -27.45354,
+  "lng": 153.18743,
+  "tags": [
+   "swimming",
+   "family",
+   "kids",
+   "bayside"
+  ],
+  "summary": {
+   "en": "A neighbourhood pool a few streets from the Manly boat harbour, with a heated 25 m outdoor pool, a splash pool and a summer waterslide.",
+   "pt": "Piscina de bairro a poucas ruas da marina de Manly, com piscina externa aquecida de 25 m, piscina de brincar e tobogã no verão."
+  },
+  "desc": {
+   "en": "Swimming has a long history on this part of the bayside: Brisbane City Archives hold a programme for a Manly Pool opening carnival on The Esplanade in September 1926. Today's council pool sits on Fairlead Crescent, a few streets from the boat harbour, and is run by a private operator.\n\nThe main pool is a 25 m outdoor pool, heated in winter to about 27–28 degrees, so lap swimmers keep coming all year. Around it are a fenced splash pool, a wading pool and a waterslide for children (the slide closes in winter), plus a gym, a kiosk and an outdoor café that also takes functions. The program covers learn-to-swim, squads, group fitness and triathlon training. It is a relaxed local spot rather than a big aquatic centre, and it pairs well with a walk along the Manly foreshore.",
+   "pt": "A natação tem história nesta parte da baía: o Brisbane City Archives guarda o programa de um festival de inauguração da Manly Pool na The Esplanade, em setembro de 1926. A piscina municipal atual fica na Fairlead Crescent, a poucas ruas da marina, e é administrada por uma empresa privada.\n\nA principal é uma piscina externa de 25 m, aquecida no inverno a cerca de 27–28 graus, então quem nada em raia frequenta o ano todo. Em volta há uma piscina de brincar cercada, uma piscina rasa e um tobogã para as crianças (o tobogã fecha no inverno), além de academia, lanchonete e um café ao ar livre que também recebe eventos. A programação inclui aulas de natação, equipes, ginástica em grupo e treino de triatlo. É mais um cantinho tranquilo de bairro do que um grande centro aquático, e combina bem com uma caminhada pela orla de Manly."
+  },
+  "facts": [
+   {
+    "en": "The operator says the 25 m pool is heated to 27–28 degrees in winter.",
+    "pt": "A operadora diz que a piscina de 25 m é aquecida a 27–28 graus no inverno."
+   },
+   {
+    "en": "Brisbane City Archives record a two-day Manly Pool opening carnival on 24 and 25 September 1926.",
+    "pt": "O Brisbane City Archives registra um festival de inauguração da Manly Pool em dois dias, 24 e 25 de setembro de 1926."
+   },
+   {
+    "en": "The waterslide closes in winter.",
+    "pt": "O tobogã fecha no inverno."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "As of December 2026: Monday to Thursday 5.30am–7pm, Friday 5.30am–6pm, Saturday 6am–6pm, Sunday 8am–6pm; public holidays 9am–5pm; closed Christmas Day and Good Friday.",
+    "pt": "Em dezembro de 2026: segunda a quinta, das 5h30 às 19h; sexta, das 5h30 às 18h; sábado, das 6h às 18h; domingo, das 8h às 18h; feriados, das 9h às 17h; fecha no Natal e na Sexta-feira Santa."
+   },
+   "price": {
+    "en": "As of December 2026: adult $7.25, child (2–14) $5.40, concession $5.95, under-2s free; $2 general entry from 1 December 2026 to 28 February 2027 under the council's $2 Summer Dips. Check the venue for current rates.",
+    "pt": "Em dezembro de 2026: adulto 7,25 dólares, criança (2 a 14 anos) 5,40, concessão 5,95, menores de 2 anos grátis; entrada geral a 2 dólares de 1º de dezembro de 2026 a 28 de fevereiro de 2027, pelo programa $2 Summer Dips da prefeitura. Confira os valores atuais com a piscina."
+   },
+   "access": {
+    "en": "Under 1 km from Manly station; parking on surrounding streets.",
+    "pt": "A menos de 1 km da estação Manly; estacionamento nas ruas do entorno."
+   },
+   "address": "1 Fairlead Crescent, Manly QLD 4179",
+   "website": "https://manlypool.com.au/"
+  },
+  "sources": [
+   {
+    "t": "Manly Pool — Brisbane City Council",
+    "u": "https://www.brisbane.qld.gov.au/parks-and-recreation/sports-and-leisure/find-pools-and-water-parks/manly-pool"
+   },
+   {
+    "t": "Manly Pool — Manly Pool",
+    "u": "https://manlypool.com.au/"
+   },
+   {
+    "t": "Manly Pool Opening Carnival - 1926 — Brisbane City Archives",
+    "u": "https://brisbane.recollectcms.com/nodes/view/298600"
+   },
+   {
+    "t": "Find pools and water parks — Brisbane City Council",
+    "u": "https://www.brisbane.qld.gov.au/parks-and-recreation/sports-and-leisure/find-pools-and-water-parks"
+   }
+  ],
+  "checked": "2026-12-06",
+  "photo": "Manly Swimming Pool The Esplanade Manly P1380997.jpg"
+ },
+ {
+  "slug": "dunlop-park-pool",
+  "section": "sport",
+  "type": "pool",
+  "name": {
+   "en": "Dunlop Park Memorial Swimming Pool",
+   "pt": "Dunlop Park Memorial Swimming Pool"
+  },
+  "suburb": "Corinda",
+  "region": "brisbane",
+  "lat": -27.54684,
+  "lng": 152.98075,
+  "year": 1961,
+  "tags": [
+   "swimming",
+   "family",
+   "kids",
+   "history"
+  ],
+  "summary": {
+   "en": "Corinda's Second World War memorial pool, with a heated 50 m outdoor pool, an attached leisure pool and a warm enclosed pool for lessons.",
+   "pt": "A piscina memorial da Segunda Guerra em Corinda, com piscina externa aquecida de 50 m, piscina de lazer acoplada e uma piscina coberta e quentinha para aulas."
+  },
+  "desc": {
+   "en": "Dunlop Park pool was built as a memorial to the Second World War and opened in December 1961. Locals who grew up nearby remember it as the weekend meeting place for young people from Corinda and the surrounding western suburbs, and many of them learnt to swim there.\n\nThe main 50 m outdoor pool is heated to 26 degrees and has a shallow leisure pool attached, and an enclosed learn-to-swim pool is kept at 32 degrees. In summer a wading pool and waterslide open for children, and there are barbecues, a kiosk and shady lawns for a lazy afternoon. The council closed the pool from May 2026 for new filtration, pool hydraulics and a refreshed water play area; the 50 m, leisure and learn-to-swim pools have reopened, and work on the new water play area and a retaining wall is due to finish in late 2026.",
+   "pt": "A piscina de Dunlop Park foi construída como memorial da Segunda Guerra Mundial e abriu em dezembro de 1961. Quem cresceu na região lembra dela como o ponto de encontro de fim de semana da juventude de Corinda e dos bairros vizinhos da zona oeste, e muita gente aprendeu a nadar ali.\n\nA piscina externa principal, de 50 m, é aquecida a 26 graus e tem uma piscina rasa de lazer acoplada, e uma piscina coberta para aulas fica a 32 graus. No verão abrem uma piscina infantil e um tobogã, e há churrasqueiras, lanchonete e gramados com sombra para uma tarde sem pressa. A prefeitura fechou a piscina em maio de 2026 para trocar a filtragem e a parte hidráulica e renovar a área de brincadeiras aquáticas; as piscinas de 50 m, de lazer e de aulas já reabriram, e a obra da nova área infantil e de um muro de contenção deve terminar no fim de 2026."
+  },
+  "facts": [
+   {
+    "en": "The Australian War Memorial's Places of Pride register lists the pool as a Second World War memorial.",
+    "pt": "O registro Places of Pride, do Australian War Memorial, lista a piscina como memorial da Segunda Guerra Mundial."
+   },
+   {
+    "en": "Monument Australia records that Lord Mayor Clem Jones opened the pool on 22 December 1961.",
+    "pt": "O Monument Australia registra que o prefeito Clem Jones inaugurou a piscina em 22 de dezembro de 1961."
+   },
+   {
+    "en": "The 50 m pool is kept at 26 degrees and the learn-to-swim pool at 32 degrees.",
+    "pt": "A piscina de 50 m fica a 26 graus, e a de aulas, a 32 graus."
+   },
+   {
+    "en": "The waterslide runs only in summer: 2.30–5.30pm on weekdays and 10am–5pm on weekends and public holidays (December 2026).",
+    "pt": "O tobogã só funciona no verão: das 14h30 às 17h30 nos dias de semana e das 10h às 17h nos fins de semana e feriados (dezembro de 2026)."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "As of December 2026: Monday to Thursday 5am–7.30pm, Friday 5am–6pm, Saturday 5.30am–6pm, Sunday 7am–6pm; public holidays 9am–5pm; closed Christmas Day, Good Friday and Anzac Day. Winter weekend hours are shorter.",
+    "pt": "Em dezembro de 2026: segunda a quinta, das 5h às 19h30; sexta, das 5h às 18h; sábado, das 5h30 às 18h; domingo, das 7h às 18h; feriados, das 9h às 17h; fecha no Natal, na Sexta-feira Santa e no Anzac Day. No inverno o horário de fim de semana é mais curto."
+   },
+   "price": {
+    "en": "As of December 2026: adult $7.25, child (2–14) $5.40, concession $5.95, under-2s free; $2 general entry from 1 December 2026 to 28 February 2027 under the council's $2 Summer Dips. Check the venue for current rates.",
+    "pt": "Em dezembro de 2026: adulto 7,25 dólares, criança (2 a 14 anos) 5,40, concessão 5,95, menores de 2 anos grátis; entrada geral a 2 dólares de 1º de dezembro de 2026 a 28 de fevereiro de 2027, pelo programa $2 Summer Dips da prefeitura. Confira os valores atuais com a piscina."
+   },
+   "access": {
+    "en": "About 1 km from Corinda station.",
+    "pt": "A cerca de 1 km da estação Corinda."
+   },
+   "address": "794 Oxley Road, Corinda QLD 4075",
+   "website": "https://dunloppark.com.au/"
+  },
+  "sources": [
+   {
+    "t": "Dunlop Park Memorial Swimming Pool — Brisbane City Council",
+    "u": "https://www.brisbane.qld.gov.au/parks-and-recreation/sports-and-leisure/find-pools-and-water-parks/dunlop-park-memorial-swimming-pool"
+   },
+   {
+    "t": "Dunlop Park Memorial Pool upgrades – Corinda — Brisbane City Council",
+    "u": "https://www.brisbane.qld.gov.au/about-council/council-projects/dunlop-park-memorial-pool-upgrades-corinda"
+   },
+   {
+    "t": "Dunlop Park Swimming Complex — Dunlop Park Pool",
+    "u": "https://dunloppark.com.au/"
+   },
+   {
+    "t": "Dunlop Park Memorial Pool — Places of Pride",
+    "u": "https://placesofpride.awm.gov.au/memorials/239711"
+   },
+   {
+    "t": "Dunlop Park Memorial Pool — Monument Australia",
+    "u": "https://monumentaustralia.org.au/themes/conflict/ww2/display/99831-dunlop-park-memorial-pool"
+   }
+  ],
+  "checked": "2026-12-06",
+  "photo": "Dunlop Park Swimming Pool Oxley Rd Corinda P1410569.jpg"
+ },
+ {
+  "slug": "jindalee-pool",
+  "section": "sport",
+  "type": "pool",
+  "name": {
+   "en": "Jindalee Pool",
+   "pt": "Jindalee Pool"
+  },
+  "suburb": "Jindalee",
+  "region": "brisbane",
+  "lat": -27.53272,
+  "lng": 152.94269,
+  "tags": [
+   "swimming",
+   "family",
+   "kids"
+  ],
+  "summary": {
+   "en": "A western-suburbs pool with a heated 50 m outdoor pool, a heated indoor program pool and a colourful splash pad for small children.",
+   "pt": "Piscina da zona oeste com piscina externa aquecida de 50 m, piscina coberta aquecida para aulas e uma área de jatos colorida para os pequenos."
+  },
+  "desc": {
+   "en": "Jindalee Pool sits close to the Brisbane River in the Centenary suburbs, and the river has not always been kind to it: the council reopened the pool in December 2022 after the February flood that year badly damaged its plant, electrics, pool basin and buildings.\n\nThe centrepiece is a heated 50 m outdoor pool used for laps and squads. A heated indoor pool takes lessons, aqua aerobics and some lane swimming, and the operator publishes lane availability online. Younger children get a colourful splash pad, which the council singles out as a gentle start for kids new to the water. There is a café, shade around the pools and accessible facilities, and with 5am starts on weekdays it works well for an early swim.",
+   "pt": "A Jindalee Pool fica perto do rio Brisbane, nos bairros de Centenary, e o rio nem sempre foi gentil com ela: a prefeitura a reabriu em dezembro de 2022 depois que a enchente de fevereiro daquele ano danificou seriamente as máquinas, a parte elétrica, o tanque e os prédios.\n\nO destaque é a piscina externa aquecida de 50 m, usada para nado em raia e equipes. Uma piscina coberta aquecida recebe aulas, hidroginástica e parte do nado livre, e a operadora publica online a disponibilidade de raias. Para os menores há uma área de jatos colorida, que a prefeitura recomenda como primeiro contato com a água. Tem café, sombra em volta das piscinas e estrutura acessível, e como abre às 5h nos dias de semana é ótima para nadar cedinho."
+  },
+  "facts": [
+   {
+    "en": "The council's page gives the indoor pool as 18 m but also refers to an 'indoor 25m pool' in its closure notices; check with the venue.",
+    "pt": "A página da prefeitura dá 18 m para a piscina coberta, mas fala em 'piscina coberta de 25 m' nos avisos de fechamento; confirme com a piscina."
+   },
+   {
+    "en": "The council reopened the pool in December 2022 after damage in the February 2022 flood.",
+    "pt": "A prefeitura reabriu a piscina em dezembro de 2022, depois dos danos da enchente de fevereiro de 2022."
+   },
+   {
+    "en": "School carnivals close the 50 m pool on some weekdays in summer; the council lists these closures on its page.",
+    "pt": "Festivais escolares fecham a piscina de 50 m em alguns dias de semana no verão; a prefeitura lista esses fechamentos na sua página."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "As of December 2026: Monday to Friday 5am–7pm, Saturday 6am–6pm, Sunday 7am–6pm; public holidays 9am–5pm (Anzac Day 1–5pm); closed Christmas Day and Good Friday.",
+    "pt": "Em dezembro de 2026: segunda a sexta, das 5h às 19h; sábado, das 6h às 18h; domingo, das 7h às 18h; feriados, das 9h às 17h (Anzac Day, das 13h às 17h); fecha no Natal e na Sexta-feira Santa."
+   },
+   "price": {
+    "en": "As of December 2026: adult $7.25, child (2–14) $5.40, concession $5.95, under-2s free; spectators $2.50; $2 general entry from 1 December 2026 to 28 February 2027 under the council's $2 Summer Dips. Check the venue for current rates.",
+    "pt": "Em dezembro de 2026: adulto 7,25 dólares, criança (2 a 14 anos) 5,40, concessão 5,95, menores de 2 anos grátis; espectadores 2,50; entrada geral a 2 dólares de 1º de dezembro de 2026 a 28 de fevereiro de 2027, pelo programa $2 Summer Dips da prefeitura. Confira os valores atuais com a piscina."
+   },
+   "access": {
+    "en": "Parking on surrounding streets; there is no train line in the area.",
+    "pt": "Estacionamento nas ruas do entorno; não há trem na região."
+   },
+   "address": "11 Yallambee Road, Jindalee QLD 4074",
+   "website": "https://jindaleepool.com/"
+  },
+  "sources": [
+   {
+    "t": "Jindalee Pool — Brisbane City Council",
+    "u": "https://www.brisbane.qld.gov.au/parks-and-recreation/sports-and-leisure/find-pools-and-water-parks/jindalee-pool"
+   },
+   {
+    "t": "Jindalee Pool — Jindalee Pool",
+    "u": "https://jindaleepool.com/"
+   },
+   {
+    "t": "Flood-damaged Brisbane pool reopens — Inside Local Government",
+    "u": "https://insidelocalgovernment.com.au/flood-damaged-brisbane-pool-reopens/"
+   },
+   {
+    "t": "Make a splash with the ultimate guide to Brisbane public pools — Brisbane City Council",
+    "u": "https://www.brisbane.qld.gov.au/about-council/your-brisbane/things-to-do-and-see/lifestyle/make-a-splash-with-the-ultimate-guide-to-brisbane-public-pools-"
+   }
+  ],
+  "checked": "2026-12-06",
+  "photo": "Jindalee Swimming Pool Jindalee P1420219.jpg"
+ },
+ {
+  "slug": "bellbowrie-pool",
+  "section": "sport",
+  "type": "pool",
+  "name": {
+   "en": "Bellbowrie Pool",
+   "pt": "Bellbowrie Pool"
+  },
+  "suburb": "Bellbowrie",
+  "region": "brisbane",
+  "lat": -27.5635,
+  "lng": 152.89002,
+  "tags": [
+   "swimming",
+   "family",
+   "kids",
+   "architecture"
+  ],
+  "summary": {
+   "en": "An eight-lane 50 m outdoor pool and a heated covered 25 m pool in the far west, rebuilt after the 2011 flood behind a prize-winning brick facade.",
+   "pt": "Piscina externa de 50 m com oito raias e piscina coberta aquecida de 25 m no extremo oeste, reconstruída após a enchente de 2011 atrás de uma fachada de tijolos premiada."
+  },
+  "desc": {
+   "en": "The 2011 flood destroyed the pool buildings in this riverside suburb, and the council asked architects Bureau Proberts for a flood-resistant replacement. Their answer was two pavilions around a community verandah, with a large flowering-gum pattern laid into the street walls in two colours of brick, a nod to the suburb's name, which the architects translate as 'place of the flowering gum'. The building won the commercial category of the 2013 Horbury Hunt award for clay brick architecture.\n\nInside, an eight-lane 50 m outdoor pool handles laps and group fitness, and a heated, covered 25 m pool keeps lessons and squads going through winter. Children have a shaded wading pool and a water play area with a tipping bucket and water cannons. There is a gym and a café, and the council recommends it as its best pool for lazing in the sun with a book.",
+   "pt": "A enchente de 2011 destruiu os prédios da piscina neste bairro à beira do rio, e a prefeitura encomendou ao escritório Bureau Proberts uma substituta resistente a enchentes. A resposta foram dois pavilhões em torno de uma varanda comunitária, com um grande desenho de flores de eucalipto feito em tijolos de duas cores nos muros da rua, uma homenagem ao nome do bairro, que os arquitetos traduzem como 'lugar do eucalipto florido'. O prédio venceu a categoria comercial do prêmio Horbury Hunt de 2013, dedicado à arquitetura em tijolo cerâmico.\n\nLá dentro, uma piscina externa de 50 m com oito raias atende o nado livre e a ginástica em grupo, e uma piscina coberta e aquecida de 25 m mantém aulas e equipes no inverno. As crianças têm uma piscina rasa com sombra e uma área de brincadeiras aquáticas com balde gigante e canhões de água. Há academia e café, e a prefeitura a indica como sua melhor piscina para pegar sol com um livro."
+  },
+  "facts": [
+   {
+    "en": "The rebuilt pool won the commercial category of the 2013 Horbury Hunt award for clay brick buildings.",
+    "pt": "A piscina reconstruída venceu a categoria comercial do prêmio Horbury Hunt de 2013, para prédios de tijolo cerâmico."
+   },
+   {
+    "en": "The brick pattern on the street walls depicts flowering gums, a reference to the meaning of the suburb's name.",
+    "pt": "O desenho de tijolos nos muros da rua mostra flores de eucalipto, referência ao significado do nome do bairro."
+   },
+   {
+    "en": "The 50 m pool is outdoors and the 25 m pool is the heated, covered one.",
+    "pt": "A piscina de 50 m é ao ar livre, e a de 25 m é a coberta e aquecida."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "As of December 2026: Monday to Thursday 5.30am–7pm, Friday 5.30am–6pm, Saturday and Sunday 8am–6pm; public holidays 9am–5pm (Anzac Day 1–6pm); closed Christmas Day and Good Friday. School carnivals close some pools on certain weekdays.",
+    "pt": "Em dezembro de 2026: segunda a quinta, das 5h30 às 19h; sexta, das 5h30 às 18h; sábado e domingo, das 8h às 18h; feriados, das 9h às 17h (Anzac Day, das 13h às 18h); fecha no Natal e na Sexta-feira Santa. Festivais escolares fecham algumas piscinas em certos dias de semana."
+   },
+   "price": {
+    "en": "As of December 2026: adult $7.25, child (2–14) $5.40, concession $5.95, under-2s free; spectators $3; $2 general entry from 1 December 2026 to 28 February 2027 under the council's $2 Summer Dips. Check the venue for current rates.",
+    "pt": "Em dezembro de 2026: adulto 7,25 dólares, criança (2 a 14 anos) 5,40, concessão 5,95, menores de 2 anos grátis; espectadores 3 dólares; entrada geral a 2 dólares de 1º de dezembro de 2026 a 28 de fevereiro de 2027, pelo programa $2 Summer Dips da prefeitura. Confira os valores atuais com a piscina."
+   },
+   "access": {
+    "en": "Free on-site car park; there is no train line in the area.",
+    "pt": "Estacionamento gratuito no local; não há trem na região."
+   },
+   "address": "47 Birkin Road, Bellbowrie QLD 4070",
+   "website": "https://www.justlifestyle.com.au/swim/bellbowrie/"
+  },
+  "sources": [
+   {
+    "t": "Bellbowrie Pool — Brisbane City Council",
+    "u": "https://www.brisbane.qld.gov.au/parks-and-recreation/sports-and-leisure/find-pools-and-water-parks/bellbowrie-pool"
+   },
+   {
+    "t": "Bellbowrie Swimming Pool gets a PGH makeover — Indesign Live",
+    "u": "https://www.indesignlive.com/projects/bellbowrie-swimming-pool-gets-a-pgh-makeover"
+   },
+   {
+    "t": "Bellbowrie, Queensland — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Bellbowrie,_Queensland"
+   },
+   {
+    "t": "Make a splash with the ultimate guide to Brisbane public pools — Brisbane City Council",
+    "u": "https://www.brisbane.qld.gov.au/about-council/your-brisbane/things-to-do-and-see/lifestyle/make-a-splash-with-the-ultimate-guide-to-brisbane-public-pools-"
+   }
+  ],
+  "checked": "2026-12-06",
+  "photo": "Bellbowrie swimming pool, main pool with lanes, 2025.jpg"
+ },
+ {
+  "slug": "hibiscus-sports-complex-pool",
+  "section": "sport",
+  "type": "pool",
+  "name": {
+   "en": "Hibiscus Sports Complex Pool",
+   "pt": "Hibiscus Sports Complex Pool"
+  },
+  "suburb": "Upper Mount Gravatt",
+  "region": "brisbane",
+  "lat": -27.5523,
+  "lng": 153.0723,
+  "tags": [
+   "swimming",
+   "family",
+   "kids",
+   "indoor"
+  ],
+  "summary": {
+   "en": "A southside complex with a 50 m outdoor pool, two heated indoor pools, a water play area and a 20 m twisting waterslide in summer.",
+   "pt": "Complexo na zona sul com piscina externa de 50 m, duas piscinas cobertas aquecidas, área de brincadeiras aquáticas e um tobogã sinuoso de 20 m no verão."
+  },
+  "desc": {
+   "en": "The pools are part of the council's Hibiscus Sports Complex on Klumpp Road, which also has a health club, indoor courts and a squash centre, so it suits families who want several activities in one stop. A private operator runs the aquatic side under the name Hibiscus Leisure Centre.\n\nOutdoors there is a 50 m pool with shade over the shallow end, a water play area and a 20 m twisting tube slide that opens in summer. Indoors, two heated pools cover the cooler months: a 25 m pool for recreation and fitness and a 12 m pool for swimming lessons. Squads, swim school and group fitness run through the week, and the pool stays open until 8pm Monday to Thursday, later than most council pools. A kiosk, picnic tables on the lawn and a free car park round it out.",
+   "pt": "As piscinas fazem parte do Hibiscus Sports Complex da prefeitura, na Klumpp Road, que também tem academia, quadras cobertas e um centro de squash, então é uma boa para famílias que querem várias atividades no mesmo lugar. Uma empresa privada administra a parte aquática com o nome Hibiscus Leisure Centre.\n\nAo ar livre há uma piscina de 50 m com sombra sobre a parte rasa, uma área de brincadeiras aquáticas e um tobogã de tubo sinuoso de 20 m que abre no verão. Na parte coberta, duas piscinas aquecidas seguram os meses frios: uma de 25 m para lazer e condicionamento e outra de 12 m para aulas de natação. Equipes, escolinha e ginástica em grupo funcionam a semana toda, e a piscina fica aberta até as 20h de segunda a quinta, mais tarde que a maioria das piscinas municipais. Lanchonete, mesas de piquenique no gramado e estacionamento gratuito completam o pacote."
+  },
+  "facts": [
+   {
+    "en": "The operator lists the 50 m pool as heated, while the council describes only the two indoor pools as heated; check before a winter swim outdoors.",
+    "pt": "A operadora lista a piscina de 50 m como aquecida, mas a prefeitura só descreve como aquecidas as duas piscinas cobertas; confirme antes de nadar ao ar livre no inverno."
+   },
+   {
+    "en": "The 20 m waterslide opens only in summer, and the toddler pool closes for winter.",
+    "pt": "O tobogã de 20 m só abre no verão, e a piscina infantil fecha no inverno."
+   },
+   {
+    "en": "The council recommends it for older children because of the twisting slide.",
+    "pt": "A prefeitura a recomenda para crianças maiores por causa do tobogã sinuoso."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "As of December 2026: Monday to Thursday 5.30am–8pm, Friday 5.30am–7pm, Saturday 5.30am–6pm, Sunday 7am–6pm; public holidays 9am–5pm (Anzac Day 1–5pm); closed Christmas Day and Good Friday.",
+    "pt": "Em dezembro de 2026: segunda a quinta, das 5h30 às 20h; sexta, das 5h30 às 19h; sábado, das 5h30 às 18h; domingo, das 7h às 18h; feriados, das 9h às 17h (Anzac Day, das 13h às 17h); fecha no Natal e na Sexta-feira Santa."
+   },
+   "price": {
+    "en": "As of December 2026: adult $7.25, child (2–14) $5.40, concession $5.95, under-2s free; spectators $2.50; $2 general entry from 1 December 2026 to 28 February 2027 under the council's $2 Summer Dips. Check the venue for current rates.",
+    "pt": "Em dezembro de 2026: adulto 7,25 dólares, criança (2 a 14 anos) 5,40, concessão 5,95, menores de 2 anos grátis; espectadores 2,50; entrada geral a 2 dólares de 1º de dezembro de 2026 a 28 de fevereiro de 2027, pelo programa $2 Summer Dips da prefeitura. Confira os valores atuais com a piscina."
+   },
+   "access": {
+    "en": "Free on-site car park.",
+    "pt": "Estacionamento gratuito no local."
+   },
+   "address": "90 Klumpp Road, Upper Mount Gravatt QLD 4122",
+   "website": "https://hibiscusaquaticcentre.com.au/"
+  },
+  "sources": [
+   {
+    "t": "Hibiscus Sports Complex Pool — Brisbane City Council",
+    "u": "https://www.brisbane.qld.gov.au/parks-and-recreation/sports-and-leisure/find-pools-and-water-parks/hibiscus-sports-complex-pool"
+   },
+   {
+    "t": "Hibiscus Leisure Centre — Hibiscus Leisure Centre",
+    "u": "https://hibiscusaquaticcentre.com.au/"
+   },
+   {
+    "t": "Hibiscus Sports Complex Pool – year round swimming on the southside! — Families Magazine",
+    "u": "https://www.familiesmagazine.com.au/hibiscus-sports-complex-pool/"
+   },
+   {
+    "t": "Make a splash with the ultimate guide to Brisbane public pools — Brisbane City Council",
+    "u": "https://www.brisbane.qld.gov.au/about-council/your-brisbane/things-to-do-and-see/lifestyle/make-a-splash-with-the-ultimate-guide-to-brisbane-public-pools-"
+   }
+  ],
+  "checked": "2026-12-06",
+  "photo": "Hibiscus Sports Complex outdoor 50 metre pool (7445932058).jpg"
+ },
+ {
+  "slug": "runcorn-pool",
+  "section": "sport",
+  "type": "pool",
+  "name": {
+   "en": "Runcorn Pool",
+   "pt": "Runcorn Pool"
+  },
+  "suburb": "Runcorn",
+  "region": "brisbane",
+  "lat": -27.59157,
+  "lng": 153.07559,
+  "tags": [
+   "swimming",
+   "family",
+   "kids",
+   "parties"
+  ],
+  "summary": {
+   "en": "A southside pool with a heated 25 m outdoor pool open all year, a 20 m indoor program pool and a shaded kids' water park with slides.",
+   "pt": "Piscina da zona sul com piscina externa aquecida de 25 m aberta o ano todo, piscina coberta de 20 m para aulas e um parquinho aquático infantil com escorregadores e sombra."
+  },
+  "desc": {
+   "en": "Runcorn Pool is a mid-sized council pool on Bonemill Road, run by a private operator, with a strong family focus. The heated 25 m outdoor pool stays open all year for laps, squads and fitness classes, and a 20 m indoor pool is used for learn-to-swim and group fitness.\n\nFor small children there is a water play area with slides and sprays under a shade sail, plus a toddlers' pool that closes in winter. The council names it as one of its top picks for children's birthday parties, with packages that can include supervision, catering and games, and there is a café and barbecues for the adults. Weekday hours run from 5am to 7.30pm, so it also suits people in the southern suburbs who want a swim before or after work.",
+   "pt": "A Runcorn Pool é uma piscina municipal de porte médio na Bonemill Road, administrada por uma empresa privada, com perfil bem familiar. A piscina externa aquecida de 25 m fica aberta o ano inteiro para nado em raia, equipes e aulas de ginástica, e uma piscina coberta de 20 m é usada para aulas de natação e ginástica em grupo.\n\nPara as crianças pequenas há uma área de brincadeiras aquáticas com escorregadores e jatos sob um toldo, além de uma piscina infantil que fecha no inverno. A prefeitura a aponta como uma das melhores para festas de aniversário infantis, com pacotes que podem incluir monitoria, comida e brincadeiras, e há café e churrasqueiras para os adultos. Nos dias de semana abre das 5h às 19h30, então também atende quem mora na zona sul e quer nadar antes ou depois do trabalho."
+  },
+  "facts": [
+   {
+    "en": "The 25 m outdoor pool is heated and open all year.",
+    "pt": "A piscina externa de 25 m é aquecida e funciona o ano todo."
+   },
+   {
+    "en": "The toddlers' pool closes for winter.",
+    "pt": "A piscina infantil fecha no inverno."
+   },
+   {
+    "en": "Birthday party packages can be booked in advance.",
+    "pt": "Pacotes de festa de aniversário podem ser reservados com antecedência."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "As of December 2026: Monday to Friday 5am–7.30pm, Saturday 6am–6pm, Sunday 7.30am–6pm; public holidays 9am–5pm (Anzac Day 1–5pm); closed Christmas Day and Good Friday.",
+    "pt": "Em dezembro de 2026: segunda a sexta, das 5h às 19h30; sábado, das 6h às 18h; domingo, das 7h30 às 18h; feriados, das 9h às 17h (Anzac Day, das 13h às 17h); fecha no Natal e na Sexta-feira Santa."
+   },
+   "price": {
+    "en": "As of December 2026: adult $7.25, child (2–14) $5.40, concession $5.95, under-2s free; spectators $2.50; $2 general entry from 1 December 2026 to 28 February 2027 under the council's $2 Summer Dips. Check the venue for current rates.",
+    "pt": "Em dezembro de 2026: adulto 7,25 dólares, criança (2 a 14 anos) 5,40, concessão 5,95, menores de 2 anos grátis; espectadores 2,50; entrada geral a 2 dólares de 1º de dezembro de 2026 a 28 de fevereiro de 2027, pelo programa $2 Summer Dips da prefeitura. Confira os valores atuais com a piscina."
+   },
+   "access": {
+    "en": "Under 1 km from Runcorn station; on-site car park.",
+    "pt": "A menos de 1 km da estação Runcorn; estacionamento no local."
+   },
+   "address": "37 Bonemill Road, Runcorn QLD 4113",
+   "website": "https://runcornaquaticcentre.com.au/"
+  },
+  "sources": [
+   {
+    "t": "Runcorn Pool — Brisbane City Council",
+    "u": "https://www.brisbane.qld.gov.au/parks-and-recreation/sports-and-leisure/find-pools-and-water-parks/runcorn-pool"
+   },
+   {
+    "t": "Runcorn Aquatic Centre — Runcorn Aquatic Centre",
+    "u": "https://runcornaquaticcentre.com.au/"
+   },
+   {
+    "t": "Make a splash with the ultimate guide to Brisbane public pools — Brisbane City Council",
+    "u": "https://www.brisbane.qld.gov.au/about-council/your-brisbane/things-to-do-and-see/lifestyle/make-a-splash-with-the-ultimate-guide-to-brisbane-public-pools-"
+   }
+  ],
+  "checked": "2026-12-06",
+  "no_photo": true
  },
  {
   "slug": "kangaroo-point-cliffs-climbing",

@@ -715,6 +715,9 @@
    "name": "Sam Watson",
    "slug": "sam-watson",
    "cat": "community",
+   "also_cats": [
+    "letters"
+   ],
    "born": 1952,
    "died": 2019,
    "role": {
@@ -750,6 +753,9 @@
    "name": "Lilla Watson",
    "slug": "lilla-watson",
    "cat": "community",
+   "also_cats": [
+    "letters"
+   ],
    "role": {
     "en": "Murri artist, academic and activist",
     "pt": "Artista, acadêmica e ativista murri"

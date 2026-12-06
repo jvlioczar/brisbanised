@@ -830,8 +830,8 @@
    "pt": "O maior parque da região central e lugar de encontro turrbal, campo de golfe até 2021 e, em novembro de 2026, o terreno disputado do estádio olímpico de 2032."
   },
   "desc": {
-   "en": "Barrambin, the Turrbal name for this valley, is usually translated as 'the windy place'; early settlers called it York's Hollow. The reserve once covered about 130 hectares north of Spring Hill, and surrounding roads, hospitals and schools have cut it down to about 64. It is on the Queensland Heritage Register.\n\nFor 90 years much of it was a golf course, opened in November 1931. The course closed in June 2021 and the fairways were returned to the public. The council released its Victoria Park Vision in December 2020, drawing more than 2,000 submissions, and consulted on a draft master plan in 2022, which drew more than 51,000. On the Gregory Terrace corner, the Centenary Pool complex of 1959, designed by city architect James Birrell, is a landmark of Queensland modernism.\n\nThe park's future changed with the 2032 Olympic and Paralympic Games. A 2024 review chaired by Graham Quirk had recommended a stadium here, which the government of the day rejected; after a new government's 100-day review, Premier David Crisafulli announced on 25 March 2025 a 63,000-seat stadium for Victoria Park, estimated at about $3.785 billion, with a national aquatic centre planned on the same site. The practical details of the works, and of the opposition to them, appear in the facts below.",
-   "pt": "Barrambin, nome turrbal deste vale, costuma ser traduzido como 'o lugar dos ventos'; os primeiros colonos o chamavam de York's Hollow. A reserva já teve cerca de 130 hectares ao norte de Spring Hill, e estradas, hospitais e escolas em volta a reduziram a uns 64. Está no Queensland Heritage Register.\n\nDurante 90 anos boa parte dela foi campo de golfe, aberto em novembro de 1931. O campo fechou em junho de 2021 e o gramado voltou ao uso público. A prefeitura lançou o Victoria Park Vision em dezembro de 2020, que recebeu mais de 2 mil contribuições, e consultou a população sobre um plano diretor preliminar em 2022, que recebeu mais de 51 mil. Na esquina da Gregory Terrace, o complexo de piscinas Centenary Pool, de 1959, projetado pelo arquiteto municipal James Birrell, é um marco do modernismo em Queensland.\n\nO futuro do parque mudou com os Jogos Olímpicos e Paralímpicos de 2032. Uma revisão de 2024 presidida por Graham Quirk recomendou um estádio aqui, o que o governo da época rejeitou; após a revisão de 100 dias de um novo governo, o premiê David Crisafulli anunciou em 25 de março de 2025 um estádio de 63 mil lugares em Victoria Park, estimado em cerca de 3,785 bilhões de dólares australianos, com um centro aquático nacional previsto no mesmo terreno. Os detalhes práticos das obras, e da oposição a elas, estão nos fatos abaixo."
+   "en": "Barrambin, the Turrbal name for this valley, is usually translated as 'the windy place'; early settlers called it York's Hollow. The reserve once covered about 130 hectares north of Spring Hill, and surrounding roads, hospitals and schools have cut it down to about 64. It is on the Queensland Heritage Register.\n\nFor 90 years much of it was a golf course, opened in November 1931. The course closed in June 2021 and the fairways were returned to the public. The council released its Victoria Park Vision in December 2020, drawing more than 2,000 submissions, and consulted on a draft master plan in 2022, which drew more than 51,000. On the Gregory Terrace corner, the Centenary Pool complex of 1959, designed by city architect James Birrell, is a landmark of Queensland modernism. It closed to swimmers at the end of August 2026 and is being folded into the National Aquatic Centre for the 2032 Games, keeping its heritage pools and pavilion.\n\nThe park's future changed with the 2032 Olympic and Paralympic Games. A 2024 review chaired by Graham Quirk had recommended a stadium here, which the government of the day rejected; after a new government's 100-day review, Premier David Crisafulli announced on 25 March 2025 a 63,000-seat stadium for Victoria Park, estimated at about $3.785 billion, with a national aquatic centre planned on the same site. The practical details of the works, and of the opposition to them, appear in the facts below.",
+   "pt": "Barrambin, nome turrbal deste vale, costuma ser traduzido como 'o lugar dos ventos'; os primeiros colonos o chamavam de York's Hollow. A reserva já teve cerca de 130 hectares ao norte de Spring Hill, e estradas, hospitais e escolas em volta a reduziram a uns 64. Está no Queensland Heritage Register.\n\nDurante 90 anos boa parte dela foi campo de golfe, aberto em novembro de 1931. O campo fechou em junho de 2021 e o gramado voltou ao uso público. A prefeitura lançou o Victoria Park Vision em dezembro de 2020, que recebeu mais de 2 mil contribuições, e consultou a população sobre um plano diretor preliminar em 2022, que recebeu mais de 51 mil. Na esquina da Gregory Terrace, o complexo de piscinas Centenary Pool, de 1959, projetado pelo arquiteto municipal James Birrell, é um marco do modernismo em Queensland. Ele fechou para o público no fim de agosto de 2026 e está sendo incorporado ao National Aquatic Centre dos Jogos de 2032, que vai manter as piscinas e o pavilhão tombados.\n\nO futuro do parque mudou com os Jogos Olímpicos e Paralímpicos de 2032. Uma revisão de 2024 presidida por Graham Quirk recomendou um estádio aqui, o que o governo da época rejeitou; após a revisão de 100 dias de um novo governo, o premiê David Crisafulli anunciou em 25 de março de 2025 um estádio de 63 mil lugares em Victoria Park, estimado em cerca de 3,785 bilhões de dólares australianos, com um centro aquático nacional previsto no mesmo terreno. Os detalhes práticos das obras, e da oposição a elas, estão nos fatos abaixo."
   },
   "facts": [
    {
@@ -906,9 +906,13 @@
    {
     "t": "Victoria Park stadium construction and heritage challenges — ABC News",
     "u": "https://www.abc.net.au/news/2026-05-29/victoria-park-stadium-construction-heritage-challenges/106729382"
+   },
+   {
+    "t": "History beckons as Centenary Pool begins transformation — GIICA",
+    "u": "https://giica.au/news/history-beckons-as-centenary-pool-begins-transformation"
    }
   ],
-  "checked": "2026-11-30"
+  "checked": "2026-12-06"
  },
  {
   "slug": "mount-coot-tha",
@@ -5440,5 +5444,429 @@
    }
   ],
   "checked": "2026-12-04"
+ },
+ {
+  "slug": "gap-creek-reserve",
+  "section": "parks",
+  "type": "reserve",
+  "name": {
+   "en": "Gap Creek Reserve",
+   "pt": "Gap Creek Reserve"
+  },
+  "suburb": "Mount Coot-tha",
+  "region": "brisbane",
+  "lat": -27.47836,
+  "lng": 152.92919,
+  "tags": [
+   "free",
+   "bushwalking",
+   "picnic",
+   "horse-riding",
+   "mountain-biking",
+   "dogs"
+  ],
+  "summary": {
+   "en": "The quiet western side of Mount Coot-tha's forest, with a creekside picnic area off Gap Creek Road and fire trails shared by walkers, riders and horses.",
+   "pt": "O lado oeste e tranquilo da floresta do Mount Coot-tha, com área de piquenique junto à Gap Creek Road e trilhas de bombeiros divididas entre pedestres, ciclistas e cavalos."
+  },
+  "desc": {
+   "en": "Gap Creek Reserve is the back door to Mount Coot-tha: the western end of the council's Mt Coot-tha Reserve, facing The Gap, Brookfield and Kenmore Hills rather than the city. The forest here belongs to the reserve that was set aside as a public park in 1880 and entered on the Queensland Heritage Register in 2007, and the way in is Gap Creek Road, rather than Sir Samuel Griffith Drive, which serves the summit on the eastern side.\n\nThe picnic area at the reserve's entrance is the base, with accessible toilets and, according to walking guides, picnic tables, barbecues and a water tap. From there, wide multi-use trails climb into the eucalypt forest. Walkers, horse riders and cyclists share them, and riders must give way to the other two and walk their bikes through the picnic area; dogs are welcome on a lead. Bushwalking guides describe long routes that cross the mountain from here towards Chapel Hill and the Brisbane Botanic Gardens. The reserve is also the hub of Brisbane's best-known mountain-bike network, which has its own entry.",
+   "pt": "A Gap Creek Reserve é a porta dos fundos do Mount Coot-tha: a ponta oeste da Mt Coot-tha Reserve, da prefeitura, voltada para The Gap, Brookfield e Kenmore Hills, e não para a cidade. A mata ali faz parte da reserva criada como parque público em 1880 e incluída no Queensland Heritage Register em 2007, e o acesso é pela Gap Creek Road, e não pela Sir Samuel Griffith Drive, que leva ao cume pelo lado leste.\n\nA área de piquenique na entrada da reserva é o ponto de partida, com banheiros acessíveis e, segundo guias de trilhas, mesas, churrasqueiras e uma torneira. Dali, trilhas largas de uso compartilhado sobem pela floresta de eucaliptos. Pedestres, cavaleiros e ciclistas dividem o caminho; os ciclistas dão a preferência aos outros dois e atravessam a área de piquenique empurrando a bicicleta, e cães são bem-vindos na guia. Guias de caminhada descrevem rotas longas que cruzam a montanha dali até Chapel Hill e o Brisbane Botanic Gardens. A reserva é também o centro da rede de mountain bike mais conhecida de Brisbane, que tem verbete próprio."
+  },
+  "facts": [
+   {
+    "en": "Part of Mt Coot-tha Reserve, set aside as a public park in 1880 and on the Queensland Heritage Register since 2007.",
+    "pt": "Faz parte da Mt Coot-tha Reserve, criada como parque público em 1880 e no Queensland Heritage Register desde 2007."
+   },
+   {
+    "en": "Reached by Gap Creek Road on the mountain's western side, between The Gap, Brookfield and Kenmore Hills.",
+    "pt": "Acesso pela Gap Creek Road, no lado oeste da montanha, entre The Gap, Brookfield e Kenmore Hills."
+   },
+   {
+    "en": "Multi-use trails are shared by walkers, cyclists and horse riders; cyclists give way to both and dismount in picnic areas.",
+    "pt": "As trilhas de uso compartilhado servem a pedestres, ciclistas e cavaleiros; os ciclistas dão a preferência e desmontam nas áreas de piquenique."
+   },
+   {
+    "en": "Gap Creek and neighbouring Gold Creek reserves hold the council's Mount Coot-tha mountain-bike trails.",
+    "pt": "A Gap Creek e a vizinha Gold Creek concentram as trilhas de mountain bike da prefeitura no Mount Coot-tha."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "As of December 2026, the council publishes no gate hours for the reserve; bike trails close during and straight after rain.",
+    "pt": "Em dezembro de 2026, a prefeitura não divulga horário de portão para a reserva; as trilhas de bike fecham durante a chuva e logo depois dela."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Gratuito."
+   },
+   "access": {
+    "en": "By car along Gap Creek Road, which links Kenmore Hills and The Gap; parking at the picnic area.",
+    "pt": "De carro pela Gap Creek Road, que liga Kenmore Hills a The Gap; estacionamento na área de piquenique."
+   },
+   "address": "275 Gap Creek Road, Mount Coot-tha QLD 4066",
+   "website": "https://www.brisbane.qld.gov.au/libraries-venues-and-facilities/malls-and-precincts/mt-coot-tha-precinct/mt-coot-tha-walking-tracks-and-bike-trails"
+  },
+  "sources": [
+   {
+    "t": "Mt Coot-tha walking tracks and bike trails — Brisbane City Council",
+    "u": "https://www.brisbane.qld.gov.au/libraries-venues-and-facilities/malls-and-precincts/mt-coot-tha-precinct/mt-coot-tha-walking-tracks-and-bike-trails"
+   },
+   {
+    "t": "Mt Coot-tha Forest mountain bike trails map, July 2026 — Brisbane City Council",
+    "u": "https://www.brisbane.qld.gov.au/content/dam/brisbanecitycouncil/corpwebsite/libraries,-venues-and-facilities-/documents/mt-coot-tha-forest-mountain-bike-trails-map-july-2026.pdf"
+   },
+   {
+    "t": "Mount Coot-tha Forest — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Mount_Coot-tha_Forest"
+   },
+   {
+    "t": "Mount Coot-tha Reserve — Brisbane Heritage Register",
+    "u": "https://heritage.brisbane.qld.gov.au/heritage-places/1061"
+   },
+   {
+    "t": "Gap Creek to Mt Coot-tha Botanic Gardens — Aussie Bushwalking",
+    "u": "https://www.aussiebushwalking.com/qld/se-qld/brisbane-forest-park-d-aguilar-np/mt-coot-tha/gap-creek-to-mt-coot-tha-botanic-gardens"
+   }
+  ],
+  "checked": "2026-12-06",
+  "no_photo": true
+ },
+ {
+  "slug": "birkdale-community-precinct",
+  "section": "parks",
+  "type": "reserve",
+  "name": {
+   "en": "Birkdale Community Precinct",
+   "pt": "Birkdale Community Precinct"
+  },
+  "suburb": "Birkdale",
+  "region": "redlands",
+  "lat": -27.5126,
+  "lng": 153.20457,
+  "tags": [
+   "history",
+   "heritage",
+   "bushland",
+   "tours"
+  ],
+  "summary": {
+   "en": "Sixty-two hectares of protected bushland, a restored colonial dairy farm and a Second World War radio station beside Tingalpa Creek, open for booked heritage tours.",
+   "pt": "Sessenta e dois hectares de mata protegida, uma fazenda leiteira colonial restaurada e uma estação de rádio da Segunda Guerra ao lado do Tingalpa Creek, abertos em visitas agendadas."
+  },
+  "desc": {
+   "en": "The Birkdale Community Precinct is 62 hectares beside Tingalpa Creek that Redland City Council has pieced together since 2016. It joins two very different pieces of history. Willards Farm, by the council's account, was worked by the Willard family from the 1860s, with timber milling, maize and a dairy herd. Next door, the US Army Signal Corps set up a radio receiving station in 1942–43 whose antennas carried Washington's messages to General MacArthur's Brisbane headquarters; the Postmaster-General's Department used it after the war. The council bought the farm in 2016 and the Commonwealth land in December 2019, when it faced subdivision. About 62 per cent of the site, nearly 39 hectares, is permanently protected as conservation land, and the precinct is also the planned home of the Redland Whitewater Centre for the 2032 Games.\n\nFor now the way in is a booked tour of Willards Farm: a short guided walk around the restored farmhouse, milking shed and creamery, then a seated talk inside the house. The bushland itself is not yet open for casual walks.",
+   "pt": "O Birkdale Community Precinct reúne 62 hectares à beira do Tingalpa Creek que a Redland City Council foi juntando desde 2016. Ali se encontram dois capítulos bem diferentes da história. A Willards Farm, segundo a prefeitura, foi tocada pela família Willard a partir da década de 1860, com serraria, milho e gado leiteiro. Ao lado, o Signal Corps do exército americano montou em 1942–43 uma estação receptora de rádio cujas antenas traziam as mensagens de Washington para o quartel-general do general MacArthur em Brisbane; depois da guerra, o Postmaster-General's Department passou a usá-la. A prefeitura comprou a fazenda em 2016 e o terreno federal em dezembro de 2019, quando ele estava ameaçado de loteamento. Cerca de 62% da área, quase 39 hectares, é protegida para sempre como área de conservação, e o local deve receber também o Redland Whitewater Centre para os Jogos de 2032.\n\nPor enquanto, a forma de entrar é uma visita agendada à Willards Farm: uma caminhada guiada curta pela casa restaurada, pelo estábulo de ordenha e pela leiteria, seguida de uma palestra dentro da casa. A mata ainda não está aberta para passeios livres."
+  },
+  "facts": [
+   {
+    "en": "62 hectares on Tingalpa Creek; about 62 per cent, nearly 39 hectares, is permanently protected conservation land.",
+    "pt": "62 hectares no Tingalpa Creek; cerca de 62%, quase 39 hectares, são área de conservação protegida para sempre."
+   },
+   {
+    "en": "The former US Army radio receiving station, set up in 1942–43, is on the Queensland Heritage Register.",
+    "pt": "A antiga estação receptora de rádio do exército americano, montada em 1942–43, está no Queensland Heritage Register."
+   },
+   {
+    "en": "Willards Farm, bought by the council in 2016 and restored, opened for booked heritage tours in May 2026.",
+    "pt": "A Willards Farm, comprada pela prefeitura em 2016 e restaurada, passou a receber visitas agendadas em maio de 2026."
+   },
+   {
+    "en": "Planned site of the Redland Whitewater Centre, the canoe slalom venue for the Brisbane 2032 Games.",
+    "pt": "Local previsto do Redland Whitewater Centre, sede da canoagem slalom nos Jogos de Brisbane 2032."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "As of December 2026, open only for booked Willards Farm tours on set Wednesdays; tours pause over summer and resume on 20 January 2027.",
+    "pt": "Em dezembro de 2026, abre só para visitas agendadas à Willards Farm em quartas-feiras definidas; as visitas param no verão e voltam em 20 de janeiro de 2027."
+   },
+   "price": {
+    "en": "As of December 2026, tours cost $10 per person plus a $2.50 booking fee. Check the council for current rates.",
+    "pt": "Em dezembro de 2026, a visita custa 10 dólares por pessoa mais 2,50 de taxa de reserva. Confira os valores atuais com a prefeitura."
+   },
+   "access": {
+    "en": "Entry off Old Cleveland Road East, just past the Baptist church; book online or through the Redland Performing Arts Centre box office.",
+    "pt": "Entrada pela Old Cleveland Road East, logo depois da igreja batista; reserva online ou na bilheteria do Redland Performing Arts Centre."
+   },
+   "address": "302 Old Cleveland Road East, Birkdale QLD 4159",
+   "website": "https://www.redland.qld.gov.au/Project-updates/Birkdale-Community-Precinct/Willards-Farm"
+  },
+  "sources": [
+   {
+    "t": "About Birkdale Community Precinct — Redland City Council",
+    "u": "https://www.redland.qld.gov.au/Project-updates/Birkdale-Community-Precinct/About-Birkdale-Community-Precinct"
+   },
+   {
+    "t": "Willards Farm — Redland City Council",
+    "u": "https://www.redland.qld.gov.au/Project-updates/Birkdale-Community-Precinct/Willards-Farm"
+   },
+   {
+    "t": "WWII Radio Receiving Station — Redland City Council",
+    "u": "https://www.redland.qld.gov.au/Project-updates/Birkdale-Community-Precinct/WWII-Radio-Receiving-Station"
+   },
+   {
+    "t": "US Radio Receiving Station — Queensland WWII Historic Places (Anzac Square)",
+    "u": "https://www.anzacsquare.qld.gov.au/historic-places/queensland-wwii-history-map/us-radio-receiving-station"
+   },
+   {
+    "t": "Willards Farm opens for bookable historical walking tours — Redlands Coast Today",
+    "u": "https://www.redlandscoasttoday.com.au/2026/04/willards-farm-opens-for-bookable-historical-walking-tours/"
+   },
+   {
+    "t": "Willards Farm finally opens to the public with tours — Redland City Bayside News",
+    "u": "https://redlandbaysidenews.com.au/willards-farm-finally-opens-to-the-public-with-tours-after-6-8m-restoration/"
+   },
+   {
+    "t": "Birkdale, Queensland — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Birkdale,_Queensland"
+   }
+  ],
+  "checked": "2026-12-06",
+  "no_photo": true
+ },
+ {
+  "slug": "seven-hills-bushland-reserve",
+  "section": "parks",
+  "type": "reserve",
+  "name": {
+   "en": "Seven Hills Bushland Reserve",
+   "pt": "Seven Hills Bushland Reserve"
+  },
+  "suburb": "Seven Hills",
+  "region": "brisbane",
+  "lat": -27.48282,
+  "lng": 153.08077,
+  "tags": [
+   "free",
+   "bushwalking",
+   "creek",
+   "birds"
+  ],
+  "summary": {
+   "en": "About 50 hectares of eucalypt forest in the inner south-east, with Perrin Creek, grass trees and a 3-kilometre circuit of easy bush tracks.",
+   "pt": "Cerca de 50 hectares de floresta de eucaliptos no sudeste próximo ao centro, com o Perrin Creek, árvores-capim e um circuito de 3 quilômetros de trilhas fáceis."
+  },
+  "desc": {
+   "en": "Seven Hills Bushland Reserve is a surprisingly large piece of forest for the inner south-east: about 50 hectares (Wikipedia gives 52) of open eucalypt woodland on the hills of Seven Hills, next to Cannon Hill. Perrin Creek runs through the middle in a shaded gully, where paperbarks grow along the banks, and grass trees and wildflowers fill the understorey on the drier slopes.\n\nA signed network of walking and fire-access tracks loops through the reserve. The usual circuit is about 3 kilometres of compacted dirt with a few short climbs, easy enough without bushwalking experience; common starting points are the entrances on Latina Avenue and at the corner of Nurstead Street and D'arcy Road. There are no toilets or taps, so bring water. The reserve has its own Heart Foundation walking group, and environmental groups run guided walks that point out the plants and wildlife.",
+   "pt": "A Seven Hills Bushland Reserve é um pedaço de floresta surpreendentemente grande para a zona sudeste próxima ao centro: cerca de 50 hectares (a Wikipedia fala em 52) de mata aberta de eucaliptos sobre as colinas de Seven Hills, ao lado de Cannon Hill. O Perrin Creek corre pelo meio, numa grota sombreada onde crescem melaleucas nas margens, e árvores-capim e flores silvestres cobrem o sub-bosque nas encostas mais secas.\n\nUma rede sinalizada de trilhas de caminhada e de acesso de bombeiros dá voltas pela reserva. O circuito mais comum tem cerca de 3 quilômetros de terra batida com algumas subidas curtas, fácil mesmo para quem não tem experiência; as entradas mais usadas ficam na Latina Avenue e na esquina da Nurstead Street com a D'arcy Road. Não há banheiros nem torneiras, então leve água. A reserva tem seu próprio grupo de caminhada da Heart Foundation, e grupos ambientais organizam passeios guiados que apresentam as plantas e os bichos."
+  },
+  "facts": [
+   {
+    "en": "About 50 hectares of bushland; Wikipedia puts it at 52 hectares.",
+    "pt": "Cerca de 50 hectares de mata; a Wikipedia fala em 52 hectares."
+   },
+   {
+    "en": "Perrin Creek runs through the reserve, with paperbarks along its gully.",
+    "pt": "O Perrin Creek atravessa a reserva, com melaleucas ao longo da grota."
+   },
+   {
+    "en": "The main walking circuit is about 3 km of compacted dirt with some uphill sections.",
+    "pt": "O circuito principal tem cerca de 3 km de terra batida, com alguns trechos de subida."
+   },
+   {
+    "en": "No toilets or drinking water on site.",
+    "pt": "Não há banheiros nem água potável no local."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "As of December 2026, no gate hours are published; the reserve is open bushland.",
+    "pt": "Em dezembro de 2026, não há horário de portão divulgado; a reserva é mata aberta."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Gratuito."
+   },
+   "access": {
+    "en": "Track entrance on Latina Avenue, Seven Hills, with street parking; other entrances from surrounding streets. Bring water.",
+    "pt": "Entrada da trilha na Latina Avenue, em Seven Hills, com estacionamento na rua; há outras entradas pelas ruas em volta. Leve água."
+   },
+   "address": "Latina Avenue, Seven Hills QLD 4170",
+   "website": "https://www.brisbane.qld.gov.au/clean-and-green/natural-environment-and-water/bushland-reserves"
+  },
+  "sources": [
+   {
+    "t": "Seven Hills, Queensland — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Seven_Hills,_Queensland"
+   },
+   {
+    "t": "Seven Hills Bushland Reserve — Time Out Brisbane",
+    "u": "https://www.timeout.com/brisbane/things-to-do/seven-hills-bushland-reserve"
+   },
+   {
+    "t": "Guided bushwalk, Seven Hills Bushland Reserve — Humanitix",
+    "u": "https://events.humanitix.com/guided-bushwalk-seven-hills-bushland-reserve"
+   },
+   {
+    "t": "Seven Hills Bushland Reserve Walkers Group — Heart Foundation Walking",
+    "u": "https://www.heartfoundationwalking.org.au/fundraiser/id-9alvev/seven-hills-bushland-reserve-walkers-group"
+   }
+  ],
+  "checked": "2026-12-06",
+  "photo": "Seven Hills Bushland Reserve (6971608638).jpg"
+ },
+ {
+  "slug": "pooh-corner-bushland-reserve",
+  "section": "parks",
+  "type": "reserve",
+  "name": {
+   "en": "Pooh Corner Bushland Reserve",
+   "pt": "Pooh Corner Bushland Reserve"
+  },
+  "suburb": "Wacol",
+  "region": "brisbane",
+  "lat": -27.57072,
+  "lng": 152.93315,
+  "tags": [
+   "free",
+   "bushwalking",
+   "koalas",
+   "history",
+   "picnic"
+  ],
+  "summary": {
+   "en": "Former army land in Wacol saved from industrial sale in 2005, now a bushland reserve where koalas have been reintroduced since 2022.",
+   "pt": "Antiga área do exército em Wacol, salva de uma venda para uso industrial em 2005 e hoje uma reserva de mata onde coalas são reintroduzidos desde 2022."
+  },
+  "desc": {
+   "en": "Pooh Corner Bushland Reserve, in Wacol on Brisbane's south-western edge, has had an unusual life for a patch of bush. In the Second World War it was almost surrounded by Camp Columbia, the US Army staging camp, and in the early 1950s the Australian Army trained national servicemen on the site. It then sat unused as Defence land until 2005, when it was put up for sale for industry; a short, intense community campaign saved it, and Brisbane City Council took it over (local historians date the handover to 2005, the council to 2006).\n\nToday the reserve is best known for koalas. Since late 2022 the council and the University of Queensland have released koalas here to rebuild a local population, and joeys have since been born in the reserve. The Pooh Corner Environment Centre on Wolston Road, run by the volunteer group Wolston and Centenary Catchments since 2015, sits beside a picnic area with toilets and hosts guided bird and koala-spotting walks. Keep to the marked tracks: this was once a military training ground.",
+   "pt": "A Pooh Corner Bushland Reserve, em Wacol, no limite sudoeste de Brisbane, teve uma vida incomum para um pedaço de mata. Na Segunda Guerra Mundial ela ficava quase cercada pelo Camp Columbia, acampamento de trânsito do exército americano, e no começo dos anos 1950 o exército australiano treinou recrutas do serviço militar no local. Depois, a área ficou parada como terreno da Defesa até 2005, quando foi posta à venda para uso industrial; uma campanha curta e intensa da comunidade a salvou, e a prefeitura de Brisbane assumiu o terreno (historiadores locais datam a transferência de 2005; a prefeitura, de 2006).\n\nHoje a reserva é conhecida pelos coalas. Desde o fim de 2022, a prefeitura e a University of Queensland soltam coalas ali para refazer uma população local, e filhotes já nasceram na reserva. O Pooh Corner Environment Centre, na Wolston Road, administrado desde 2015 pelo grupo voluntário Wolston and Centenary Catchments, fica ao lado de uma área de piquenique com banheiros e promove caminhadas guiadas para ver aves e coalas. Fique nas trilhas marcadas: o lugar já foi campo de treinamento militar."
+  },
+  "facts": [
+   {
+    "en": "About 138 hectares of bushland, by the Camp Columbia Heritage Association's count.",
+    "pt": "Cerca de 138 hectares de mata, pela conta da Camp Columbia Heritage Association."
+   },
+   {
+    "en": "By local historians' account, the Australian Army trained national servicemen here from 1952, with a grenade-training bunker.",
+    "pt": "Segundo historiadores locais, o exército australiano treinou recrutas ali a partir de 1952, com um abrigo para treino com granadas."
+   },
+   {
+    "en": "Koalas have been released here since late 2022 in a Brisbane City Council and University of Queensland program.",
+    "pt": "Coalas são soltos ali desde o fim de 2022, num programa da prefeitura de Brisbane com a University of Queensland."
+   },
+   {
+    "en": "The Pooh Corner Environment Centre has been run by Wolston and Centenary Catchments since it opened in 2015.",
+    "pt": "O Pooh Corner Environment Centre é administrado pela Wolston and Centenary Catchments desde a inauguração, em 2015."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "As of December 2026, no gate hours are published for the bushland; the Environment Centre opens for events and bookings, so check WaCC.",
+    "pt": "Em dezembro de 2026, não há horário de portão divulgado para a mata; o Environment Centre abre para eventos e reservas, então confira com a WaCC."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Gratuito."
+   },
+   "access": {
+    "en": "Picnic area, toilets and the Environment Centre on Wolston Road, Wacol; mainly by car.",
+    "pt": "Área de piquenique, banheiros e o Environment Centre ficam na Wolston Road, em Wacol; acesso principalmente de carro."
+   },
+   "address": "100 Wolston Road, Wacol QLD 4076",
+   "website": "https://wacc.org.au/pooh-corner-environment-centre"
+  },
+  "sources": [
+   {
+    "t": "Pooh Corner: timeline from the 1940s — Camp Columbia Heritage Association",
+    "u": "https://campcolumbia.com.au/wp-content/uploads/2023/04/Pooh-Corner-poster-Camp-Columbia-and-timeline-from-1940s-_v2023-04-15ep-FIRST-DRAFT-1.pdf"
+   },
+   {
+    "t": "Pooh Corner Environment Centre — Wolston and Centenary Catchments",
+    "u": "https://wacc.org.au/pooh-corner-environment-centre"
+   },
+   {
+    "t": "Koala relocation project — Wolston and Centenary Catchments",
+    "u": "https://wacc.org.au/koala-relocation-project"
+   },
+   {
+    "t": "Koalas to bushland reserve — Westender",
+    "u": "https://westendmagazine.com/koalas-to-bushland-reserve/"
+   },
+   {
+    "t": "New koala climbs aboard in Brisbane — Inside Local Government",
+    "u": "https://insidelocalgovernment.com.au/new-koala-climbs-aboard-in-brisbane/"
+   }
+  ],
+  "checked": "2026-12-06",
+  "no_photo": true
+ },
+ {
+  "slug": "sandy-camp-road-wetlands",
+  "section": "parks",
+  "type": "wetland",
+  "name": {
+   "en": "Sandy Camp Road Wetlands",
+   "pt": "Sandy Camp Road Wetlands"
+  },
+  "suburb": "Wynnum West",
+  "region": "brisbane",
+  "lat": -27.43571,
+  "lng": 153.14954,
+  "tags": [
+   "free",
+   "birds",
+   "wetland",
+   "walking"
+  ],
+  "summary": {
+   "en": "A string of ponds and lagoons on Brisbane's bayside, squeezed between warehouses and a motorway, where birdwatchers come for shy crakes and bitterns.",
+   "pt": "Uma sequência de lagoas no lado da baía de Brisbane, espremida entre galpões e uma rodovia, onde observadores de aves procuram saracuras e socós tímidos."
+  },
+  "desc": {
+   "en": "Sandy Camp Road Wetlands is one of Brisbane's better-kept birding secrets. It sits in an unlikely spot, hemmed in by logistics warehouses, a railway line, a motorway and school playing fields, across the road from Iona College. Inside, a chain of ponds and lagoons edged with reeds, grassland and stands of trees is linked by flat tracks, and the mix of water and bush draws both waterbirds and bush birds.\n\nIts reputation rests on species that are hard to see elsewhere: Spotless and Baillon's crakes and Black and Black-backed bitterns are regularly reported, and Birds Queensland notes a pair of Ospreys nesting on a platform in the open field on the eastern side. A loop of 3 to 4 kilometres takes about an hour, longer with binoculars. Start from the car park beside the playing field, or use the small gate a little further west, which leads straight to an observation platform over one of the ponds.",
+   "pt": "A Sandy Camp Road Wetlands é um dos segredos mais bem guardados da observação de aves em Brisbane. Fica num lugar improvável, cercada por galpões de logística, uma linha de trem, uma rodovia e campos esportivos de escola, do outro lado da rua do Iona College. Lá dentro, uma sequência de lagoas cercadas de juncos, campo aberto e grupos de árvores é ligada por trilhas planas, e essa mistura de água e mata atrai tanto aves aquáticas quanto aves de mato.\n\nA fama vem de espécies difíceis de ver em outros lugares: a Spotless Crake e a Baillon's Crake, duas saracuras pequenas, e os socós Black Bittern e Black-backed Bittern aparecem com frequência nos registros, e a Birds Queensland cita um casal de águias-pescadoras que faz ninho numa plataforma no campo aberto do lado leste. Uma volta de 3 a 4 quilômetros leva cerca de uma hora, mais se for de binóculo. Comece pelo estacionamento ao lado do campo esportivo ou pelo portãozinho um pouco mais a oeste, que leva direto a uma plataforma de observação sobre uma das lagoas."
+  },
+  "facts": [
+   {
+    "en": "Spotless and Baillon's crakes and Black and Black-backed bitterns are regularly reported.",
+    "pt": "Spotless Crake, Baillon's Crake, Black Bittern e Black-backed Bittern aparecem com frequência nos registros."
+   },
+   {
+    "en": "An observation platform looks over one of the ponds, reached by a small gate west of the main car park.",
+    "pt": "Uma plataforma de observação dá vista para uma das lagoas, com acesso por um portãozinho a oeste do estacionamento principal."
+   },
+   {
+    "en": "Flat tracks make a loop of about 3 to 4 km.",
+    "pt": "Trilhas planas formam uma volta de cerca de 3 a 4 km."
+   },
+   {
+    "en": "Birds Queensland notes a pair of Ospreys nesting on a platform in the eastern field.",
+    "pt": "A Birds Queensland cita um casal de águias-pescadoras que faz ninho numa plataforma no campo do lado leste."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "As of December 2026, no gate hours are published.",
+    "pt": "Em dezembro de 2026, não há horário de portão divulgado."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Gratuito."
+   },
+   "access": {
+    "en": "Car park beside the playing field on Sandy Camp Road, opposite Iona College; mainly by car.",
+    "pt": "Estacionamento ao lado do campo esportivo na Sandy Camp Road, em frente ao Iona College; acesso principalmente de carro."
+   },
+   "address": "Sandy Camp Road, Wynnum West QLD 4178",
+   "website": "https://birdsqueensland.org.au/place/sandy-camp-road-wetlands-reserve/"
+  },
+  "sources": [
+   {
+    "t": "Sandy Camp Road Wetlands Reserve — Birds Queensland",
+    "u": "https://birdsqueensland.org.au/place/sandy-camp-road-wetlands-reserve/"
+   },
+   {
+    "t": "Sandy Camp Wetland — Birdingplaces",
+    "u": "https://birdingplaces.eu/birdingplaces/australia/sandy-camp-wetland"
+   },
+   {
+    "t": "Sandy Camp Rd Wetlands — Aussie Bushwalking",
+    "u": "https://www.aussiebushwalking.com/qld/se-qld/brisbane-city-council/sandy-camp-rd-wetlands"
+   }
+  ],
+  "checked": "2026-12-06",
+  "no_photo": true
  }
 ]

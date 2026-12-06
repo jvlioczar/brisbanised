@@ -77,6 +77,7 @@ KERB = load('kerbside.json')
 CAL = load('calendar.json')
 BUILDINGS = load('buildings.json')
 MAJOR = load('major_events.json')
+DOGS = load('dogs.json') if os.path.exists(os.path.join(DATA, 'dogs.json')) else {'rows': [], 'sources': []}
 MAJOR_LIST = sorted(MAJOR['events'], key=lambda x: x.get('year', 0))
 
 
@@ -159,6 +160,7 @@ ROUTES = {
     'waste':     {'en': 'bins-and-recycling.html', 'pt': 'pt/lixo-e-reciclagem.html'},
     'shopping':  {'en': 'shopping.html',     'pt': 'pt/compras.html'},
     'sport':     {'en': 'sport.html',        'pt': 'pt/esporte.html'},
+    'dogs':      {'en': 'dog-parks-and-beaches.html', 'pt': 'pt/parques-e-praias-para-caes.html'},
     'events':    {'en': 'events.html',       'pt': 'pt/eventos.html'},
     'bucket':    {'en': 'bucket-list.html',  'pt': 'pt/bucket-list.html'},
     'map':       {'en': 'map.html',          'pt': 'pt/mapa.html'},
@@ -182,7 +184,7 @@ DIRS = {'place': {'en': 'places', 'pt': 'pt/lugares'}, 'event': {'en': 'events',
 ITEMS = {'place': PLACES, 'event': EVENTS, 'post': POSTS, 'wildlife': ANIMAL_LIST, 'flora': PLANT_LIST, 'suburb': LOCS, 'beyond': NBS, 'council': GEO['lgas'], 'major': MAJOR_LIST}
 NAV_GROUPS = {
     'know': ['history', 'facts', 'heritage', 'geography', 'buildings', 'people', 'climate', 'wildlife', 'flora', 'sites'],
-    'do': ['visit', 'places', 'parks', 'beaches', 'lookouts', 'museums', 'art', 'entertainment', 'dining', 'shopping', 'sport', 'events', 'bucket', 'map'],
+    'do': ['visit', 'places', 'parks', 'beaches', 'lookouts', 'museums', 'art', 'entertainment', 'dining', 'shopping', 'sport', 'dogs', 'events', 'bucket', 'map'],
     'live': ['live', 'calendar', 'transport', 'driving', 'weather', 'work', 'education', 'taxes', 'documents', 'waste', 'news'],
 }
 PILLAR_OF = {k: p for p, ks in NAV_GROUPS.items() for k in ks}
@@ -376,9 +378,16 @@ LEAFLET_CLUSTER = (LEAFLET +
 
 
 @lru_cache(maxsize=None)
+def share_version(lang):
+    """Short content hash of the default share image, so social networks fetch it again when it changes."""
+    import hashlib
+    return hashlib.md5(open(os.path.join(ROOT, 'images', f'share-{lang}.png'), 'rb').read()).hexdigest()[:8]
+
+
+@lru_cache(maxsize=None)
 def og_image_meta(url):
     """Size and type of a share image: Facebook needs them to show the picture the first time a page is shared."""
-    local = os.path.join(ROOT, url[len(BASE):]) if url.startswith(BASE) else ''
+    local = os.path.join(ROOT, url[len(BASE):].split('?')[0]) if url.startswith(BASE) else ''
     if not os.path.exists(local):
         return ''
     with Image.open(local) as im:
@@ -391,7 +400,7 @@ def head(lang, path, title, desc, ld=None, image=None, extra=''):
     rel = rel_prefix(path)
     url = BASE + served(path)
     alt = {lg: alt_path(path, lang, lg) for lg in LANGS}
-    img = image or f'{BASE}images/share-{lang}.png'
+    img = image or f'{BASE}images/share-{lang}.png?v={share_version(lang)}'
     lds = ld if isinstance(ld, list) else ([ld] if ld else [])
     ld_tags = ''.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False, separators=(",", ":"))}</script>' for x in lds)
     return f'''<!DOCTYPE html>
@@ -700,8 +709,8 @@ def visit_page(lang):
     best.sort(key=lambda p: (0 if place_img(p['slug']) else 1, p.get('bucket_order', 99)))
     start = ''.join(place_card(p, lang, path, 'feature' if i == 0 else '') for i, p in enumerate(best[:7]))
     tiles = []
-    for s in SECTIONS + ['events', 'bucket', 'map']:
-        n = len(sec_items(s)) if s in SECTIONS else (len(EVENTS) if s == 'events' else (len(bucket_items()) if s == 'bucket' else len(PLACES)))
+    for s in SECTIONS + ['dogs', 'events', 'bucket', 'map']:
+        n = len(sec_items(s)) if s in SECTIONS else {'events': len(EVENTS), 'bucket': len(bucket_items()), 'dogs': len(DOGS['rows'])}.get(s, len(PLACES))
         cover = section_cover(s) if s in SECTIONS else None
         bg = f' style="--tile-img:url({rel}{cover["src"]})"' if cover else ''
         tiles.append(f'<a class="tile {s}{" has-img" if cover else ""}" href="{rel}{ROUTES[s][lang]}"{bg}><b>{n}</b><span>{esc(nav_label(s, lang))}</span></a>')
@@ -848,7 +857,7 @@ def map_page(lang):
     key = 'map'
     path = ROUTES[key][lang]
     title, desc = page_title(key, lang), T(UI['section_lede'][key], lang)
-    sec_chips = ''.join(f'<button type="button" class="on" data-section="{s}"><i class="dot {s}"></i>{esc(nav_label(s, lang))}</button>' for s in SECTIONS)
+    sec_chips = ''.join(f'<button type="button" class="on" data-section="{s}"><i class="dot {s}"></i>{esc(nav_label(s, lang))}</button>' for s in SECTIONS + ['dogs'])
     body = (page_head(lang, path, key, esc(nav_label(key, lang)), esc(desc), f'<div class="chips map-chips" role="group">{sec_chips}</div>')
             + '<section class="wrap map-wrap"><div id="map" class="bigmap" role="application" aria-label="Map"></div></section>')
     page(lang, path, key, title, desc, body, None, LEAFLET_CLUSTER)
@@ -1671,18 +1680,27 @@ def people_sorted():
     return sorted(PEOPLE, key=lambda x: (order.index(x['cat']) if x['cat'] in order else 99, x['name']))
 
 
+def person_cats(x):
+    """A person's categories: the main one first, then any others they are just as known for ("also_cats")."""
+    return list(dict.fromkeys([x['cat']] + list(x.get('also_cats') or [])))
+
+
+def person_cat_label(x, lang):
+    return ' · '.join(T(UI['people_cats'].get(c, {'en': c}), lang) for c in person_cats(x))
+
+
 def person_card(x, lang):
-    cat = T(UI['people_cats'].get(x['cat'], {'en': x['cat']}), lang)
+    cat = person_cat_label(x, lang)
     have = {l['u'] for l in x.get('links', [])}
     allk = list(x.get('links', [])) + [s for s in SOCIAL.get(x['slug'], []) if s['u'] not in have]
     links = ''.join(f'<a href="{esc(l["u"])}" rel="noopener nofollow me" target="_blank">{esc(l["t"])} ↗</a>' for l in allk)
     search = ' '.join([x['name'], T(x.get('role'), lang), T(x.get('tie'), lang), cat]).lower()
     yv = x.get('born') or x.get('died') or 0
     sid = esc(x['slug'])
-    return (f'<tbody class="card person" id="{sid}" data-type="{esc(x["cat"])}" data-name="{esc(search)}">'
+    return (f'<tbody class="card person" id="{sid}" data-type="{esc(" ".join(person_cats(x)))}" data-name="{esc(search)}">'
             f'<tr class="p-row"><td data-v="{esc(x["name"])}"><button type="button" class="p-name" aria-expanded="false" aria-controls="d-{sid}">{esc(x["name"])}</button></td>'
             f'<td class="p-role" data-v="{esc(T(x.get("role"), lang))}">{esc(T(x.get("role"), lang))}</td>'
-            f'<td class="p-cat" data-v="{esc(cat)}"><span>{esc(cat)}</span></td>'
+            f'<td class="p-cat" data-v="{esc(cat)}">{"".join(f"<span>{esc(T(UI['people_cats'].get(c, {'en': c}), lang))}</span>" for c in person_cats(x))}</td>'
             f'<td class="p-yr" data-v="{yv}">{esc(person_years(x, lang))}</td><td class="p-tog" aria-hidden="true"></td></tr>'
             f'<tr class="p-detail" id="d-{sid}" hidden><td colspan="5"><div class="p-more">'
             f'<p class="sum">{esc(T(x.get("desc"), lang))}</p>'
@@ -1704,14 +1722,11 @@ def mayors_block(lang):
             nm = esc(m['name'])
         title = T(UI['mayor_titles'].get(m.get('title', 'mayor'), {'en': ''}), lang)
         note = T(m.get('note'), lang) if m.get('note') else ''
-        rows += (f'<tr class="card" data-title="{esc(m.get("title", "mayor"))}" data-party="{esc(m.get("party", "") or "none")}" data-name="{esc(m["name"].lower())}"><td data-v="{m["from"]:04d}">{esc(yrs)}</td><td data-v="{esc(m["name"])}">{nm}</td>'
-                 f'<td data-v="{esc(title)}">{esc(title)}</td><td data-v="{esc(m.get("party", ""))}">{esc(m.get("party", ""))}</td><td>{esc(note)}</td></tr>')
-    heads = [L('mayor_years', lang), L('mayor_name', lang), L('mayor_title', lang), L('mayor_party', lang)]
+        rows += (f'<tr class="card" data-title="{esc(m.get("title", "mayor"))}" data-name="{esc(m["name"].lower())}"><td data-v="{m["from"]:04d}">{esc(yrs)}</td><td data-v="{esc(m["name"])}">{nm}</td>'
+                 f'<td data-v="{esc(title)}">{esc(title)}</td><td>{esc(note)}</td></tr>')
+    heads = [L('mayor_years', lang), L('mayor_name', lang), L('mayor_title', lang)]
     th = sort_heads(heads) + f'<th>{esc(L("mayor_note", lang))}</th>'
-    parties = sorted({m['party'] for m in MAYORS['mayors'] if m.get('party')})
     groups = [chips(lang, 'title', [(k, T(UI['mayor_titles'][k], lang)) for k in ('mayor', 'lord_mayor') if any(m.get('title') == k for m in MAYORS['mayors'])], L('mayor_title', lang))]
-    if parties:
-        groups.append(chips(lang, 'party', [(p_, p_) for p_ in parties], L('mayor_party', lang)))
     return (f'<div data-fscope><section class="wrap block mayors" id="mayors"><h2 class="line-h">{esc(L("mayors_h", lang))}</h2>'
             f'{paras(MAYORS.get("intro"), lang)}<p class="count"><b data-count>{len(MAYORS["mayors"])}</b> {esc(L("mayor_terms", lang))}</p></section>'
             + filter_bar(lang, groups)
@@ -1725,7 +1740,7 @@ def people_page(lang):
     path = ROUTES[key][lang]
     title, desc = page_title(key, lang), T(UI['section_lede'][key], lang)
     ppl = people_sorted()
-    cats = [c for c in UI['people_cats'] if any(x['cat'] == c for x in ppl)]
+    cats = [c for c in UI['people_cats'] if any(c in person_cats(x) for x in ppl)]
     groups = [chips(lang, 'type', [(c, T(UI['people_cats'][c], lang)) for c in cats], L('kind', lang))]
     cards = ''.join(person_card(x, lang) for x in ppl)
     stats = (f'<p class="stats"><span><b>{len(ppl)}</b>{esc(L("people_n", lang))}</span>'
@@ -1809,6 +1824,70 @@ def education_page(lang):
           'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'item': {'@type': 'EducationalOrganization', 'name': x['name'],
                                **({'url': x['website']} if x.get('website') else {})}} for i, (g, x) in enumerate(edu_items())]}
     page(lang, path, key, title, desc, body, ld)
+
+
+DOG_FEATURES = ('agility', 'small-dogs', 'water', 'lights', 'shade', 'toilets', 'parking', 'swimming')
+
+
+def dogs_page(lang):
+    """Off-leash dog beaches and dog parks: one filterable, sortable table per kind, plus a map of every row."""
+    key = 'dogs'
+    path = ROUTES[key][lang]
+    rel = rel_prefix(path)
+    title, desc = page_title(key, lang), T(UI['section_lede'][key], lang)
+    rows_all, src = DOGS['rows'], DOGS.get('sources', [])
+    fenced_l = {v: L('dog_fenced_' + v, lang) for v in ('yes', 'no', 'partly')}
+    secs, toc = '', ''
+    for kind in ('beach', 'park'):
+        items = sorted([x for x in rows_all if x['kind'] == kind], key=lambda x: (UI_REGION_ORDER.get(x.get('region'), 9), T(x['name'], lang)))
+        if not items:
+            continue
+        gid = {'beach': 'dog-beaches', 'park': 'dog-parks'}[kind]
+        toc += f'<a href="#{gid}">{esc(L(gid, lang))}</a>'
+        rows = ''
+        for x in items:
+            feats = [f for f in DOG_FEATURES if f in (x.get('features') or [])]
+            links = ' '.join(f'<a href="{esc(src[i]["u"])}" rel="noopener nofollow" target="_blank" title="{esc(src[i]["t"])}">[{i + 1}]</a>' for i in x.get('src', []) if i < len(src))
+            osm = f'https://www.openstreetmap.org/?mlat={x["lat"]}&amp;mlon={x["lng"]}#map=17/{x["lat"]}/{x["lng"]}'
+            rows += (f'<tr class="card" id="{esc(x["slug"])}" data-region="{esc(x.get("region", "brisbane"))}" data-fenced="{esc(x.get("fenced", ""))}"'
+                     f' data-feat="{esc(" ".join(feats))}" data-name="{esc((T(x["name"], lang) + " " + x.get("suburb", "")).lower())}">'
+                     f'<td data-v="{esc(T(x["name"], lang))}"><b>{esc(T(x["name"], lang))}</b><small>{esc(T(x.get("note"), lang))}</small></td>'
+                     f'<td data-v="{esc(x.get("suburb", ""))}">{suburb_link(x.get("suburb", ""), lang, rel)}<small>{esc(region_label(x.get("region", "brisbane"), lang))}</small></td>'
+                     f'<td data-v="{esc(fenced_l.get(x.get("fenced"), ""))}">{esc(fenced_l.get(x.get("fenced"), "–"))}</td>'
+                     f'<td data-v="{len(feats)}">{esc(", ".join(L("dog_f_" + f, lang) for f in feats)) or "–"}</td>'
+                     f'<td><a href="{osm}" rel="noopener nofollow" target="_blank">{esc(L("dog_map_link", lang))} ↗</a> <small class="src-n">{links}</small></td></tr>')
+        groups = []
+        regions = [r for r in UI['regions'] if any(x.get('region') == r for x in items)]
+        if len(regions) > 1:
+            groups.append(chips(lang, 'region', [(r, region_label(r, lang)) for r in regions], L('region', lang)))
+        fv = [v for v in ('yes', 'partly', 'no') if any(x.get('fenced') == v for x in items)]
+        if len(fv) > 1:
+            groups.append(chips(lang, 'fenced', [(v, fenced_l[v]) for v in fv], L('dog_fenced', lang)))
+        fs = [f for f in DOG_FEATURES if sum(f in (x.get('features') or []) for x in items) >= 2]
+        if fs:
+            groups.append(chips(lang, 'feat', [(f, L('dog_f_' + f, lang)) for f in fs], L('dog_features', lang)))
+        th = sort_heads([L('mayor_name', lang), L('edu_where', lang), L('dog_fenced', lang), L('dog_features', lang)], {3}) + f'<th>{esc(L("dog_links", lang))}</th>'
+        secs += ('<div data-fscope>'
+                 f'<div class="wrap sec-h" id="{gid}"><h2>{esc(L(gid, lang))}</h2>'
+                 f'<p class="count"><b data-count>{len(items)}</b> {esc(L("places_n", lang))} · {esc(L("sort_hint", lang))}</p></div>'
+                 + (filter_bar(lang, groups) if len(items) > 8 else '')
+                 + f'<section class="wrap tbl-wrap"><table class="geo edu-t dog-t sortable"><thead><tr>{th}</tr></thead><tbody data-cards>{rows}</tbody></table></section>'
+                 f'<p class="wrap empty" data-empty hidden>{esc(L("no_results", lang))}</p></div>')
+    nb, npk = len([x for x in rows_all if x['kind'] == 'beach']), len([x for x in rows_all if x['kind'] == 'park'])
+    stats = (f'<p class="stats"><span><b>{nb}</b> {esc(L("dog-beaches", lang).lower())}</span><span><b>{npk}</b> {esc(L("dog-parks", lang).lower())}</span>'
+             f'<a href="{rel}{ROUTES["map"][lang]}#dogs">{esc(L("open_map", lang))} →</a></p>')
+    body = (page_head(lang, path, key, esc(nav_label(key, lang)), esc(desc), stats + f'<nav class="jump">{toc}</nav>')
+            + f'<section class="wrap article">{paras(DOGS.get("intro"), lang)}</section>'
+            + f'<section class="wrap block"><h2 class="line-h">{esc(L("on_the_map", lang))}</h2><div class="secmap" data-map-section="dogs" role="application" aria-label="Map"></div></section>'
+            + secs
+            + f'<section class="wrap article">{sources_block(src, lang)}{checked_line(DOGS.get("checked", TODAY), lang)}</section>')
+    ld = {'@context': 'https://schema.org', '@type': 'ItemList', 'name': title, 'url': BASE + path, 'numberOfItems': len(rows_all),
+          'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'item': {'@type': 'Park' if x['kind'] == 'park' else 'Beach', 'name': T(x['name'], lang),
+                               'geo': {'@type': 'GeoCoordinates', 'latitude': x['lat'], 'longitude': x['lng']}}} for i, x in enumerate(rows_all)]}
+    page(lang, path, key, title, desc, body, ld, LEAFLET)
+
+
+UI_REGION_ORDER = {r: i for i, r in enumerate(UI['regions'])}
 
 
 QHR_URL = 'https://apps.des.qld.gov.au/heritage-register/detail/?id='
@@ -1988,7 +2067,7 @@ def sites_page(lang):
 
 
 def az_entries(lang):
-    out = [(n, k, p) for g, n, k, p, x in index_entries(lang) if g not in ('section', 'school', 'building') and p != ROUTES['az'][lang]]
+    out = [(n, k, p) for g, n, k, p, x in index_entries(lang) if g not in ('section', 'school', 'building', 'dogs') and p != ROUTES['az'][lang]]
 
     def skey(n):
         n = re.sub(r'^(the|a|o|os|as)\s+', '', n.strip(), flags=re.I)
@@ -2265,9 +2344,11 @@ def index_entries(lang):
     for g in GEO['lgas']:
         add('council', council_name(g, lang), L('lga', lang), path_of('council', g, lang), g.get('seat', ''))
     for x in PEOPLE:
-        add('person', x['name'], T(UI['people_cats'].get(x['cat'], {'en': ''}), lang), f"{ROUTES['people'][lang]}#{x['slug']}", T(x.get('role'), lang))
+        add('person', x['name'], person_cat_label(x, lang), f"{ROUTES['people'][lang]}#{x['slug']}", T(x.get('role'), lang))
     for m in MAJOR_LIST:
         add('major', T(m['name'], lang), L('major_h', lang), path_of('major', m, lang), str(m.get('year', '')))
+    for x in DOGS['rows']:
+        add('dogs', T(x['name'], lang), type_label('dog-' + x['kind'], lang), f"{ROUTES['dogs'][lang]}#{x['slug']}", x.get('suburb', ''))
     for g, x in edu_items():
         add('school', x['name'], T(UI['edu_types'].get(x.get('type'), {'en': ''}), lang), f"{ROUTES['education'][lang]}#{x['slug']}", x.get('suburb', ''))
     for x in BUILDINGS['items']:
@@ -2285,6 +2366,8 @@ def data_js():
     items = [{'slug': p['slug'], 's': p['section'], **({'a': list(p['also'])} if p.get('also') else {}), 't': p['type'], 'n': p['name'], 'sub': p.get('suburb', ''),
               'lat': p['lat'], 'lng': p['lng'], 'u': {lg: path_of('place', p, lg) for lg in LANGS}, 'b': p.get('bucket'), 'sum': p.get('summary'),
               'img': (place_img(p['slug']) or {}).get('src')} for p in PLACES if 'lat' in p]
+    items += [{'slug': x['slug'], 's': 'dogs', 't': 'dog-' + x['kind'], 'n': x['name'], 'sub': x.get('suburb', ''), 'lat': x['lat'], 'lng': x['lng'],
+               'u': {lg: f"{ROUTES['dogs'][lg]}#{x['slug']}" for lg in LANGS}, 'sum': x.get('note')} for x in DOGS['rows']]
     events = [{'slug': e['slug'], 'n': e['name'], 'm': e.get('months', []), 'w': e.get('when'), 'k': e.get('kind'), 'sum': e.get('summary'),
                'u': {lg: path_of('event', e, lg) for lg in LANGS}} for e in EVENTS]
     ui = {'types': UI['types'], 'labels': UI['labels'], 'months': UI['months']}
@@ -2325,6 +2408,8 @@ def llms():
     for s in SECTIONS:
         out.append(f"\n## {nav_label(s, 'en')} ({BASE}{ROUTES[s]['en']})\n")
         out += [f"- [{T(p['name'], 'en')}]({BASE}{path_of('place', p, 'en')}): {T(p.get('summary'), 'en')}" for p in PLACES if p['section'] == s]
+    out.append(f"\n## {nav_label('dogs', 'en')} ({BASE}{ROUTES['dogs']['en']})\n")
+    out += [f"- {T(x['name'], 'en')} ({'dog beach' if x['kind'] == 'beach' else 'dog park'}, {x.get('suburb', '')}): {T(x.get('note'), 'en')}" for x in DOGS['rows']]
     out.append(f"\n## {nav_label('events', 'en')} ({BASE}{ROUTES['events']['en']})\n")
     out += [f"- [{T(e['name'], 'en')}]({BASE}{path_of('event', e, 'en')}): {T(e.get('when'), 'en')}. {T(e.get('summary'), 'en')}" for e in EVENTS]
     out.append(f"\n## Blog ({BASE}{ROUTES['blog']['en']})\n")
@@ -2417,8 +2502,9 @@ def check_people():
         if not s or s in seen:
             out.append(f'people: missing or duplicate slug {s} ({x.get("name")})')
         seen.add(s)
-        if x.get('cat') not in UI['people_cats']:
-            out.append(f'people/{s}: unknown category {x.get("cat")}')
+        for c in [x.get('cat')] + list(x.get('also_cats') or []):
+            if c not in UI['people_cats']:
+                out.append(f'people/{s}: unknown category {c}')
         for k in ('role', 'desc'):
             if not all((x.get(k) or {}).get(lg) for lg in LANGS):
                 out.append(f'people/{s}: {k} missing a language')
@@ -2462,6 +2548,7 @@ def main():
         sites_page(lg)
         people_page(lg)
         education_page(lg)
+        dogs_page(lg)
         heritage_page(lg)
         facts_page(lg)
         buildings_page(lg)

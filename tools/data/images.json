@@ -4079,5 +4079,125 @@
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
   "source": "https://commons.wikimedia.org/wiki/File:Dialogue_Sculpture,_Brisbane_01.jpg",
   "article": "https://en.wikipedia.org/wiki/List_of_public_art_in_Brisbane"
+ },
+ "seven-hills-bushland-reserve": {
+  "src": "images/places/seven-hills-bushland-reserve.webp",
+  "w": 1000,
+  "h": 490,
+  "author": "Lyle Radford http://www.lyleradford.com.au",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Seven_Hills_Bushland_Reserve_(6971608638).jpg",
+  "article": "https://en.wikipedia.org/wiki/Seven_Hills%2C_Queensland"
+ },
+ "ashgrove-golf-club": {
+  "src": "images/places/ashgrove-golf-club.webp",
+  "w": 1000,
+  "h": 665,
+  "author": "Ashgrove DJM",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Ashgrove_Golf_Course_10th_Hole.jpg",
+  "article": "https://en.wikipedia.org/wiki/Ashgrove_Golf_Club"
+ },
+ "brisbane-golf-club": {
+  "src": "images/places/brisbane-golf-club.webp",
+  "w": 960,
+  "h": 444,
+  "author": "Contributor(s): Queenslander (Brisbane, Qld.: 1866-1939)",
+  "license": "Public domain",
+  "license_url": "",
+  "source": "https://commons.wikimedia.org/wiki/File:StateLibQld_2_71643_Club_house_of_the_Brisbane_Golf_Club,_Yeerongpilly,_1910.jpg",
+  "article": "https://en.wikipedia.org/wiki/Brisbane_Golf_Club"
+ },
+ "virginia-golf-club": {
+  "src": "images/places/virginia-golf-club.webp",
+  "w": 960,
+  "h": 761,
+  "author": "Contributor(s): Queensland Newspapers Pty Ltd",
+  "license": "Public domain",
+  "license_url": "",
+  "source": "https://commons.wikimedia.org/wiki/File:StateLibQld_2_151143_Virginia_Golf_Club,_Brisbane,_1932.jpg",
+  "article": "https://en.wikipedia.org/wiki/Virginia_Golf_Club"
+ },
+ "mcleod-country-golf-club": {
+  "src": "images/places/mcleod-country-golf-club.webp",
+  "w": 1000,
+  "h": 369,
+  "author": "Tekapo55",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:McLeod_Golf_Course_18th_hole.jpg",
+  "article": "https://en.wikipedia.org/wiki/McLeod_Country_Golf_Club"
+ },
+ "oxley-golf-club": {
+  "src": "images/places/oxley-golf-club.webp",
+  "w": 1000,
+  "h": 562,
+  "author": "WMAU KR",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Oxley_Golf_course,_bunkers_at_the_9th_hole,_2014.JPG",
+  "article": "https://en.wikipedia.org/wiki/Oxley%2C_Queensland"
+ },
+ "centenary-pool": {
+  "src": "images/places/centenary-pool.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "John Robert McPherson",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Centenery_Pool_Gregory_Tce_Spring_Hill_IMG_2146.jpg",
+  "article": "https://en.wikipedia.org/wiki/Centenary_Pool_Complex"
+ },
+ "manly-pool": {
+  "src": "images/places/manly-pool.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "John Robert McPherson",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Manly_Swimming_Pool_The_Esplanade_Manly_P1380997.jpg",
+  "article": "https://en.wikipedia.org/wiki/Manly%2C_Queensland"
+ },
+ "dunlop-park-pool": {
+  "src": "images/places/dunlop-park-pool.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "John Robert McPherson",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Dunlop_Park_Swimming_Pool_Oxley_Rd_Corinda_P1410569.jpg",
+  "article": "https://en.wikipedia.org/wiki/Dunlop_Park_Memorial_Swimming_Pool"
+ },
+ "jindalee-pool": {
+  "src": "images/places/jindalee-pool.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "John Robert McPherson",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Jindalee_Swimming_Pool_Jindalee_P1420219.jpg",
+  "article": "https://en.wikipedia.org/wiki/Jindalee%2C_Queensland"
+ },
+ "bellbowrie-pool": {
+  "src": "images/places/bellbowrie-pool.webp",
+  "w": 1000,
+  "h": 750,
+  "author": "Kerry Raymond",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bellbowrie_swimming_pool,_main_pool_with_lanes,_2025.jpg",
+  "article": "https://en.wikipedia.org/wiki/Bellbowrie%2C_Queensland"
+ },
+ "hibiscus-sports-complex-pool": {
+  "src": "images/places/hibiscus-sports-complex-pool.webp",
+  "w": 960,
+  "h": 640,
+  "author": "Brisbane City Council",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Hibiscus_Sports_Complex_outdoor_50_metre_pool_(7445932058).jpg",
+  "article": "https://en.wikipedia.org/wiki/Hibiscus_Sports_Complex_Pool"
  }
 }

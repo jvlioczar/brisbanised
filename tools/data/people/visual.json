@@ -6,6 +6,9 @@
    "name": "Tracey Moffatt",
    "slug": "tracey-moffatt",
    "cat": "letters",
+   "also_cats": [
+    "screen"
+   ],
    "born": 1960,
    "role": {
     "en": "Photographer and filmmaker",
@@ -74,6 +77,9 @@
    "name": "Tim Page",
    "slug": "tim-page",
    "cat": "letters",
+   "also_cats": [
+    "media"
+   ],
    "born": 1944,
    "died": 2022,
    "role": {

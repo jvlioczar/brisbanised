@@ -681,7 +681,7 @@ table.people-t tbody.card{background:none;border-radius:0}
 .people-t .p-name{all:unset;cursor:var(--hand,pointer);font-weight:700;color:var(--ink)}
 .people-t .p-name:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:4px}
 .people-t .p-role{color:var(--ink-2)}
-.people-t .p-cat span{display:inline-block;font-size:.76rem;background:var(--chip);border-radius:var(--blob);padding:3px 10px;white-space:nowrap}
+.people-t .p-cat span{display:inline-block;font-size:.76rem;background:var(--chip);border-radius:var(--blob);padding:3px 10px;white-space:nowrap}.people-t .p-cat span+span{margin-left:4px}
 .people-t .p-yr{white-space:nowrap;color:var(--muted);font-size:.86rem}
 .people-t .p-tog::after{content:'+';display:inline-block;font-weight:700;color:var(--link);transition:transform .2s}
 .people-t tbody.open .p-tog::after{transform:rotate(45deg)}
@@ -706,9 +706,9 @@ table.people-t tbody.card{background:none;border-radius:0}
 }
 
 /* new To Do sections */
-.tile.entertainment{background-color:var(--navy);color:var(--mint)}.tile.shopping{background-color:var(--sun);color:var(--navy)}.tile.sport{background-color:#0a8f6a;color:#fff}
-.tile.has-img.entertainment,.tile.has-img.shopping,.tile.has-img.sport{color:#fff}
-.dot.entertainment{background:#1b2e6a}.dot.shopping{background:var(--sun)}.dot.sport{background:#0a8f6a}
+.tile.entertainment{background-color:var(--navy);color:var(--mint)}.tile.shopping{background-color:var(--sun);color:var(--navy)}.tile.sport{background-color:#0a8f6a;color:#fff}.tile.dogs{background-color:#d6336c;color:#fff}
+.tile.has-img.entertainment,.tile.has-img.shopping,.tile.has-img.sport,.tile.has-img.dogs{color:#fff}
+.dot.entertainment{background:#1b2e6a}.dot.shopping{background:var(--sun)}.dot.sport{background:#0a8f6a}.dot.dogs{background:#d6336c}
 
 /* public art section + education tables */
 .tile.lookouts{background-color:#7c5ce6;color:#fff}.dot.lookouts{background:#7c5ce6}
@@ -883,3 +883,4 @@ a.hs-k{color:#a9b4d8}
 @media (max-width:1100px){.hs-next{flex:none}.hs-next .hs-v{overflow:visible}}
 @media (max-width:700px){.hs-wx .hs-k,.hs-time .hs-k{display:none}.hs{padding:0 12px}}
 @media print{.hstrip{display:none}}
+.dog-t td small.src-n{display:inline;margin:0 0 0 .3em}.dog-t td small.src-n a{font-size:.85em}

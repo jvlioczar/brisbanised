@@ -331,6 +331,9 @@
    "name": "John Petrie",
    "slug": "john-petrie",
    "cat": "history",
+   "also_cats": [
+    "politics"
+   ],
    "born": 1822,
    "died": 1892,
    "role": {
@@ -405,6 +408,9 @@
    "name": "William Jolly",
    "slug": "william-jolly",
    "cat": "history",
+   "also_cats": [
+    "politics"
+   ],
    "born": 1881,
    "died": 1955,
    "role": {

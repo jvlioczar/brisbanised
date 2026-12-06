@@ -11,8 +11,8 @@
     "pt": "Por que \"Brisbanised\""
    },
    "p": {
-    "en": "<em>Brisbanised</em> is a made-up, informal word for what happens to people who spend long enough here: they adapt to, or adopt, the lifestyle, culture and quirks of Brisbane. Thongs in winter, an umbrella for the afternoon storm, a CityCat instead of the car, a respectful nod to the ibis at the bin. It is spelled with an <em>s</em>, the Australian way.\n\nThis site was made by a Brisbanerd: someone who got thoroughly Brisbanised by getting to know the city and living in it, and then could not stop collecting facts about it. The symptoms are mild but permanent: checking the radar before leaving home, having opinions about bridges, and calling it Brissie without irony.\n\nThat is the idea of this site: to help anyone, visitor or local, get a little more Brisbanised, by knowing the city, doing what it offers and living in it well.",
-    "pt": "<em>Brisbanised</em> é uma palavra inventada e informal para o que acontece com quem passa tempo suficiente aqui: a pessoa se adapta ao estilo de vida, à cultura e às manias de Brisbane, ou os adota. Chinelo no inverno, guarda-chuva para a tempestade da tarde, CityCat no lugar do carro, um aceno respeitoso para o íbis na lixeira. Escreve-se com <em>s</em>, do jeito australiano.\n\nEste site foi criado por um Brisbanerd: alguém que ficou completamente brisbanizado ao conhecer a cidade e viver nela, e depois não conseguiu mais parar de colecionar fatos sobre ela. Os sintomas são leves, mas permanentes: olhar o radar antes de sair de casa, ter opinião sobre pontes e chamar a cidade de Brissie sem ironia nenhuma.\n\nEssa é a ideia do site: ajudar qualquer pessoa, visitante ou morador, a ficar um pouco mais Brisbanised, conhecendo a cidade, fazendo o que ela oferece e vivendo bem nela."
+    "en": "<em>Brisbanised</em> is a made-up, informal word for what happens to people who spend long enough here: they adapt to, or adopt, the lifestyle, culture and quirks of Brisbane. Thongs in winter, an umbrella for the afternoon storm, a CityCat instead of the car, a respectful nod to the ibis at the bin. It is spelled with an <em>s</em>, the Australian way.\n\nThis site was made by Julio Cesar Prava, an international student in Brisbane and a proud Brisbanerd: someone who got thoroughly Brisbanised by getting to know the city and living in it, and then could not stop collecting facts about it. The symptoms are mild but permanent: checking the radar before leaving home, having opinions about bridges, and calling it Brissie without irony.\n\nThat is the idea of this site: to help anyone, visitor or local, get a little more Brisbanised, by knowing the city, doing what it offers and living in it well.",
+    "pt": "<em>Brisbanised</em> é uma palavra inventada e informal para o que acontece com quem passa tempo suficiente aqui: a pessoa se adapta ao estilo de vida, à cultura e às manias de Brisbane, ou os adota. Chinelo no inverno, guarda-chuva para a tempestade da tarde, CityCat no lugar do carro, um aceno respeitoso para o íbis na lixeira. Escreve-se com <em>s</em>, do jeito australiano.\n\nEste site foi criado por Julio Cesar Prava, estudante intercambista em Brisbane e Brisbanerd assumido: alguém que ficou completamente brisbanizado ao conhecer a cidade e viver nela, e depois não conseguiu mais parar de colecionar fatos sobre ela. Os sintomas são leves, mas permanentes: olhar o radar antes de sair de casa, ter opinião sobre pontes e chamar a cidade de Brissie sem ironia nenhuma.\n\nEssa é a ideia do site: ajudar qualquer pessoa, visitante ou morador, a ficar um pouco mais Brisbanised, conhecendo a cidade, fazendo o que ela oferece e vivendo bem nela."
    }
   },
   {
@@ -53,6 +53,17 @@
      "en": "Open the A to Z index",
      "pt": "Abrir o índice de A a Z"
     }
+   }
+  },
+  {
+   "id": "suggestions",
+   "h": {
+    "en": "Suggestions and corrections",
+    "pt": "Sugestões e correções"
+   },
+   "p": {
+    "en": "Suggestions for new content and corrections are very welcome. If a place is missing, a fact has gone out of date or something is simply wrong, say so and it will be checked against the sources and fixed in both languages. Each entry shows the date it was last checked.\n\nThe easiest way is to send a message to <a href=\"https://www.linkedin.com/company/biblioverse.org\" rel=\"noopener\" target=\"_blank\">BiblioVerse on LinkedIn</a>, the library hub this site belongs to. If you use GitHub, you can also open a note on the site's <a href=\"https://github.com/jvlioczar/brisbanised/issues\" rel=\"noopener\" target=\"_blank\">public suggestion board</a>.",
+    "pt": "Sugestões de conteúdo e correções são muito bem-vindas. Se faltar um lugar, se um dado ficou desatualizado ou se algo estiver simplesmente errado, avise: a informação será conferida nas fontes e corrigida nas duas línguas. Cada verbete mostra a data em que foi checado pela última vez.\n\nO jeito mais fácil é mandar uma mensagem para a <a href=\"https://www.linkedin.com/company/biblioverse.org\" rel=\"noopener\" target=\"_blank\">BiblioVerse no LinkedIn</a>, a rede de bibliotecas da qual este site faz parte. Quem usa o GitHub também pode deixar um recado no <a href=\"https://github.com/jvlioczar/brisbanised/issues\" rel=\"noopener\" target=\"_blank\">quadro público de sugestões</a> do site."
    }
   },
   {

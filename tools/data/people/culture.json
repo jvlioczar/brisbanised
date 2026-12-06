@@ -566,6 +566,9 @@
    "name": "Mel Buttle",
    "slug": "mel-buttle",
    "cat": "screen",
+   "also_cats": [
+    "media"
+   ],
    "born": 1982,
    "role": {
     "en": "Comedian, TV and radio presenter",
@@ -600,6 +603,9 @@
    "name": "Kerri-Anne Kennerley",
    "slug": "kerri-anne-kennerley",
    "cat": "screen",
+   "also_cats": [
+    "media"
+   ],
    "born": 1953,
    "role": {
     "en": "Television and radio presenter",
@@ -749,6 +755,9 @@
    "name": "Trent Dalton",
    "slug": "trent-dalton",
    "cat": "letters",
+   "also_cats": [
+    "media"
+   ],
    "role": {
     "en": "Novelist and journalist",
     "pt": "Romancista e jornalista"
@@ -1192,6 +1201,9 @@
    "name": "Li Cunxin",
    "slug": "li-cunxin",
    "cat": "letters",
+   "also_cats": [
+    "screen"
+   ],
    "born": 1961,
    "role": {
     "en": "Dancer, author and ballet director",
@@ -1375,6 +1387,9 @@
    "name": "Madonna King",
    "slug": "madonna-king",
    "cat": "media",
+   "also_cats": [
+    "letters"
+   ],
    "role": {
     "en": "Journalist, broadcaster and author",
     "pt": "Jornalista, radialista e escritora"

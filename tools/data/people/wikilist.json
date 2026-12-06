@@ -324,6 +324,9 @@
    "name": "Courtney Act",
    "slug": "courtney-act",
    "cat": "screen",
+   "also_cats": [
+    "music"
+   ],
    "born": 1982,
    "role": {
     "en": "Drag performer, singer and TV personality",
@@ -1095,6 +1098,9 @@
    "name": "Hugh Lunn",
    "slug": "hugh-lunn",
    "cat": "letters",
+   "also_cats": [
+    "media"
+   ],
    "born": 1941,
    "role": {
     "en": "Journalist and memoirist",

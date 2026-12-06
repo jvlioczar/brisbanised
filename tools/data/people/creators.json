@@ -6,6 +6,9 @@
    "name": "Sonia Kruger",
    "slug": "sonia-kruger",
    "cat": "screen",
+   "also_cats": [
+    "media"
+   ],
    "born": 1965,
    "role": {
     "en": "Television presenter",
@@ -203,6 +206,9 @@
    "name": "Matt Okine",
    "slug": "matt-okine",
    "cat": "screen",
+   "also_cats": [
+    "media"
+   ],
    "born": 1985,
    "role": {
     "en": "Comedian, actor and broadcaster",

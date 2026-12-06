@@ -1,0 +1,1691 @@
+{
+ "intro": {
+  "en": "Across Greater Brisbane the ground rules are much the same. Dogs must be registered with their council (Brisbane from three months of age, Ipswich from 12 weeks) and kept under effective control at all times, including in off-leash areas. Outside designated, signed off-leash areas they must be on a leash, and owners must pick up after them. Most beaches and foreshores are on-leash or closed to dogs; the zones below are the exceptions, and some follow time-of-day or shorebird-season rules, so check the signs at each entry.",
+  "pt": "Na Grande Brisbane, as regras básicas são praticamente as mesmas. O cachorro precisa estar registrado na prefeitura (em Brisbane a partir dos três meses de idade, em Ipswich a partir de 12 semanas) e sob controle efetivo o tempo todo, inclusive nas áreas sem guia. Fora das áreas livres designadas e sinalizadas, a guia é obrigatória, e o dono precisa recolher as fezes. A maioria das praias e orlas exige guia ou proíbe cães; as áreas abaixo são as exceções, e algumas seguem horários ou a temporada das aves costeiras, então leia as placas em cada entrada.",
+  "src": [
+   2,
+   0,
+   38,
+   8,
+   27,
+   24,
+   25,
+   3
+  ]
+ },
+ "rows": [
+  {
+   "slug": "manly-foreshore-dog-off-leash-area",
+   "kind": "beach",
+   "name": {
+    "en": "Manly Foreshore Dog Off-Leash Area",
+    "pt": "Manly Foreshore Dog Off-Leash Area"
+   },
+   "suburb": "Manly",
+   "region": "brisbane",
+   "lat": -27.45815,
+   "lng": 153.19445,
+   "fenced": "no",
+   "features": [],
+   "note": {
+    "en": "A short sandy strip at the end of Davenport Drive, between two rock walls; it began as a 2019 trial and is now permanent, and dogs go back on the leash elsewhere on the foreshore.",
+    "pt": "Uma faixa curta de areia no fim da Davenport Drive, entre dois muros de pedra; começou como teste em 2019 e virou permanente. No resto da orla, o cachorro volta para a guia."
+   },
+   "src": [
+    0,
+    1,
+    3,
+    4,
+    7
+   ]
+  },
+  {
+   "slug": "sandgate-foreshore-dog-off-leash-area",
+   "kind": "beach",
+   "name": {
+    "en": "Sandgate Foreshore Dog Off-Leash Area",
+    "pt": "Sandgate Foreshore Dog Off-Leash Area"
+   },
+   "suburb": "Sandgate",
+   "region": "brisbane",
+   "lat": -27.32079,
+   "lng": 153.07629,
+   "fenced": "no",
+   "features": [],
+   "note": {
+    "en": "A long stretch of foreshore running from the stairs near Flinders Parade and Second Avenue, Sandgate, to Park Parade and Zeehan Street, Shorncliffe; outside it, dogs stay on the leash to protect shorebirds.",
+    "pt": "Um trecho longo de orla, das escadas perto da Flinders Parade com a Second Avenue, em Sandgate, até a Park Parade com a Zeehan Street, em Shorncliffe. Fora dele, guia obrigatória para proteger as aves costeiras."
+   },
+   "src": [
+    0,
+    1,
+    3,
+    5,
+    7
+   ]
+  },
+  {
+   "slug": "kedron-brook-dog-swimming-area",
+   "kind": "beach",
+   "name": {
+    "en": "Kedron Brook Dog Off-Leash and Swimming Area (Tuckeroo Park)",
+    "pt": "Kedron Brook Dog Off-Leash and Swimming Area (Tuckeroo Park)"
+   },
+   "suburb": "Nudgee Beach",
+   "region": "brisbane",
+   "lat": -27.34968,
+   "lng": 153.10744,
+   "fenced": "no",
+   "features": [
+    "swimming"
+   ],
+   "note": {
+    "en": "An unfenced strip on Kedron Brook where dogs can swim; it replaced the old Nudgee Beach off-leash zone, which went back to on-leash because shorebirds were being disturbed.",
+    "pt": "Uma faixa sem cerca às margens do Kedron Brook onde os cachorros podem nadar. Ela substituiu a antiga área livre de Nudgee Beach, que voltou a exigir guia porque as aves costeiras estavam sendo perturbadas."
+   },
+   "src": [
+    0,
+    1,
+    3,
+    6,
+    7
+   ]
+  },
+  {
+   "slug": "queens-beach-north-dog-beach",
+   "kind": "beach",
+   "name": {
+    "en": "Queens Beach North Dog Off-Leash Beach Area",
+    "pt": "Queens Beach North Dog Off-Leash Beach Area"
+   },
+   "suburb": "Scarborough",
+   "region": "moreton-bay",
+   "lat": -27.20818,
+   "lng": 153.11627,
+   "fenced": "no",
+   "features": [
+    "swimming"
+   ],
+   "note": {
+    "en": "Off-leash around the clock on the sand and in the water between the beach stairs and the northern rock groyne; leash up on the grass, paths, car park and the beach south of the stairs.",
+    "pt": "Liberado 24 horas na areia e na água entre a escada de acesso e o quebra-mar de pedra do lado norte. Na grama, nas calçadas, no estacionamento e na praia ao sul da escada, só com guia."
+   },
+   "src": [
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "slug": "woorim-beach-south-dog-beach",
+   "kind": "beach",
+   "name": {
+    "en": "Woorim Beach (South) Dog Off-Leash Beach Area",
+    "pt": "Woorim Beach (South) Dog Off-Leash Beach Area"
+   },
+   "suburb": "Woorim, Bribie Island",
+   "region": "moreton-bay",
+   "lat": -27.07941,
+   "lng": 153.20716,
+   "fenced": "no",
+   "features": [
+    "swimming"
+   ],
+   "note": {
+    "en": "About 4.2 km of off-leash sand and surf running south from beach access 19 at Lowry Street; dunes are off limits, and the Red Beach end (700 m from Tully Street) is on-leash only.",
+    "pt": "Cerca de 4,2 km de areia e mar liberados, seguindo para o sul a partir do acesso 19, na Lowry Street. As dunas são proibidas, e o trecho de Red Beach (700 m a partir da Tully Street) é só com guia."
+   },
+   "src": [
+    8,
+    11,
+    12,
+    15,
+    7
+   ]
+  },
+  {
+   "slug": "deception-bay-foreshore-dog-beach",
+   "kind": "beach",
+   "name": {
+    "en": "Deception Bay Foreshore Dog Beach Area",
+    "pt": "Deception Bay Foreshore Dog Beach Area"
+   },
+   "suburb": "Deception Bay",
+   "region": "moreton-bay",
+   "lat": -27.18106,
+   "lng": 153.02951,
+   "fenced": "no",
+   "features": [],
+   "note": {
+    "en": "A council trial: dogs may be off-leash on the beach between Wallin Avenue and Joseph Crescent, and on the foreshore footpath there only before 8 am and after 4 pm.",
+    "pt": "Em fase de teste pela prefeitura: o cachorro pode ficar solto na praia entre a Wallin Avenue e a Joseph Crescent, e na calçada da orla desse trecho só antes das 8h e depois das 16h."
+   },
+   "src": [
+    8,
+    13,
+    15,
+    7
+   ]
+  },
+  {
+   "slug": "beachmere-dog-off-leash-area",
+   "kind": "beach",
+   "name": {
+    "en": "Beachmere Dog Off-Leash Area",
+    "pt": "Beachmere Dog Off-Leash Area"
+   },
+   "suburb": "Beachmere",
+   "region": "moreton-bay",
+   "lat": -27.14172,
+   "lng": 153.049,
+   "fenced": "no",
+   "features": [
+    "parking"
+   ],
+   "note": {
+    "en": "Signed parkland and beach off-leash all year from the southern end of Biggs Avenue (about 13 ha at low tide); since 1 December 2025 the Bayside Drive foreshore is off-leash only from 1 May to 31 July.",
+    "pt": "Parque e praia sinalizados, liberados o ano todo a partir do fim sul da Biggs Avenue (cerca de 13 ha na maré baixa). Desde 1º de dezembro de 2025, a orla da Bayside Drive só fica liberada de 1º de maio a 31 de julho."
+   },
+   "src": [
+    8,
+    14,
+    15
+   ]
+  },
+  {
+   "slug": "gj-walter-park-dog-beach",
+   "kind": "beach",
+   "name": {
+    "en": "G.J. Walter Park Off-Leash Beach",
+    "pt": "G.J. Walter Park Off-Leash Beach"
+   },
+   "suburb": "Cleveland",
+   "region": "redlands",
+   "lat": -27.52533,
+   "lng": 153.28529,
+   "fenced": "partly",
+   "features": [
+    "swimming",
+    "water",
+    "shade"
+   ],
+   "note": {
+    "en": "A partly fenced bayside park in Cleveland with a beach where dogs can go into the water, plus a shelter, seating and a water bowl.",
+    "pt": "Parque à beira da baía em Cleveland, com cerca parcial e uma praia onde o cachorro pode entrar na água, além de abrigo, bancos e bebedouro."
+   },
+   "src": [
+    22,
+    7,
+    47
+   ]
+  },
+  {
+   "slug": "raby-bay-foreshore-park-dog-beach",
+   "kind": "beach",
+   "name": {
+    "en": "Raby Bay Foreshore Park Off-Leash Beach",
+    "pt": "Raby Bay Foreshore Park Off-Leash Beach"
+   },
+   "suburb": "Cleveland",
+   "region": "redlands",
+   "lat": -27.51619,
+   "lng": 153.27365,
+   "fenced": "no",
+   "features": [
+    "swimming"
+   ],
+   "note": {
+    "en": "Dogs may run on the beach in front of Raby Bay Foreshore Park, between the two groynes off Masthead Drive; the rest of the Raby Bay foreshore is closed to dogs.",
+    "pt": "O cachorro pode correr na praia em frente ao Raby Bay Foreshore Park, entre os dois quebra-mares da Masthead Drive. O resto da orla de Raby Bay é proibido para cães."
+   },
+   "src": [
+    22,
+    25,
+    7
+   ]
+  },
+  {
+   "slug": "coochiemudlo-main-beach-dog-beach",
+   "kind": "beach",
+   "name": {
+    "en": "Main Beach, Coochiemudlo Island (Shared Hours)",
+    "pt": "Main Beach, Coochiemudlo Island (horários compartilhados)"
+   },
+   "suburb": "Coochiemudlo Island",
+   "region": "redlands",
+   "lat": -27.5694,
+   "lng": 153.32846,
+   "fenced": "no",
+   "features": [
+    "swimming"
+   ],
+   "note": {
+    "en": "Seasonal, for migratory shorebirds: off-leash any time May–August, 5 pm to 9 am in November–February, and on-leash in March–April and September–October, only between the boundary signs west of the boat ramp.",
+    "pt": "Regras sazonais por causa das aves migratórias: liberado a qualquer hora de maio a agosto, das 17h às 9h de novembro a fevereiro, e só com guia em março–abril e setembro–outubro, sempre entre as placas a oeste da rampa de barcos."
+   },
+   "src": [
+    22,
+    23,
+    24,
+    7
+   ]
+  },
+  {
+   "slug": "russell-island-lions-boulevarde-dog-beach",
+   "kind": "beach",
+   "name": {
+    "en": "Lions Boulevarde Park Beach, Russell Island (Shared Hours)",
+    "pt": "Praia do Lions Boulevarde Park, Russell Island (horários compartilhados)"
+   },
+   "suburb": "Russell Island",
+   "region": "redlands",
+   "lat": -27.70423,
+   "lng": 153.39021,
+   "fenced": "no",
+   "features": [
+    "swimming",
+    "water",
+    "shade"
+   ],
+   "note": {
+    "en": "Same seasonal calendar as Coochiemudlo: off-leash any time May–August, 5 pm to 9 am in November–February, on-leash in March–April and September–October.",
+    "pt": "Mesmo calendário sazonal de Coochiemudlo: liberado a qualquer hora de maio a agosto, das 17h às 9h de novembro a fevereiro, e só com guia em março–abril e setembro–outubro."
+   },
+   "src": [
+    22,
+    23,
+    24,
+    7
+   ]
+  },
+  {
+   "slug": "home-beach-point-lookout-dog-beach",
+   "kind": "beach",
+   "name": {
+    "en": "Home Beach Off-Leash Area",
+    "pt": "Home Beach Off-Leash Area"
+   },
+   "suburb": "Point Lookout, North Stradbroke Island",
+   "region": "redlands",
+   "lat": -27.42623,
+   "lng": 153.52502,
+   "fenced": "no",
+   "features": [
+    "swimming"
+   ],
+   "note": {
+    "en": "An unfenced off-leash stretch of Home Beach at Point Lookout with no water or shelter; nearby Flinders Beach is on-leash and Cylinder Beach is closed to dogs.",
+    "pt": "Um trecho sem cerca de Home Beach, em Point Lookout, sem água nem abrigo. A vizinha Flinders Beach exige guia, e Cylinder Beach é proibida para cães."
+   },
+   "src": [
+    22,
+    25,
+    26
+   ]
+  },
+  {
+   "slug": "elanora-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Elanora Park Dog Off-Leash Area",
+    "pt": "Elanora Park Dog Off-Leash Area"
+   },
+   "suburb": "Wynnum",
+   "region": "brisbane",
+   "lat": -27.4268,
+   "lng": 153.16793,
+   "fenced": "yes",
+   "features": [
+    "agility",
+    "small-dogs",
+    "lights"
+   ],
+   "note": {
+    "en": "By council's own figures the biggest fenced off-leash area in Brisbane, at about 2.2 ha, with lights, agility gear and a small-dog section.",
+    "pt": "Pelos números da própria prefeitura, a maior área cercada para cães de Brisbane, com cerca de 2,2 ha, iluminação, equipamentos de agility e espaço para cães pequenos."
+   },
+   "src": [
+    0,
+    1,
+    48
+   ]
+  },
+  {
+   "slug": "nathan-road-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Nathan Road Park Dog Off-Leash Area",
+    "pt": "Nathan Road Park Dog Off-Leash Area"
+   },
+   "suburb": "Runcorn",
+   "region": "brisbane",
+   "lat": -27.58691,
+   "lng": 153.07018,
+   "fenced": "yes",
+   "features": [
+    "agility",
+    "small-dogs",
+    "lights"
+   ],
+   "note": {
+    "en": "A large fenced area of about 1.2 ha in the south, with lights, agility equipment and a separate space for small dogs.",
+    "pt": "Área cercada grande, de cerca de 1,2 ha, na zona sul, com iluminação, agility e espaço separado para cães pequenos."
+   },
+   "src": [
+    0,
+    1,
+    49
+   ]
+  },
+  {
+   "slug": "sunset-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Sunset Park Dog Off-Leash Area (Monoplane Street)",
+    "pt": "Sunset Park Dog Off-Leash Area (Monoplane Street)"
+   },
+   "suburb": "Ashgrove",
+   "region": "brisbane",
+   "lat": -27.45167,
+   "lng": 152.97422,
+   "fenced": "yes",
+   "features": [
+    "agility",
+    "small-dogs",
+    "lights"
+   ],
+   "note": {
+    "en": "About 1.1 ha of fenced space off Monoplane Street, with lights, agility gear and a small-dog and puppy section.",
+    "pt": "Cerca de 1,1 ha de área cercada na Monoplane Street, com iluminação, agility e um setor para cães pequenos e filhotes."
+   },
+   "src": [
+    0,
+    1,
+    50
+   ]
+  },
+  {
+   "slug": "7th-brigade-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "7th Brigade Park Dog Off-Leash Area (Reinhold Crescent)",
+    "pt": "7th Brigade Park Dog Off-Leash Area (Reinhold Crescent)"
+   },
+   "suburb": "Chermside",
+   "region": "brisbane",
+   "lat": -27.38108,
+   "lng": 153.04324,
+   "fenced": "yes",
+   "features": [
+    "agility",
+    "small-dogs",
+    "lights"
+   ],
+   "note": {
+    "en": "A big fenced area of about 1 ha on the north side, with lights, agility equipment and a small-dog enclosure.",
+    "pt": "Área cercada grande, de cerca de 1 ha, na zona norte, com iluminação, agility e cercado para cães pequenos."
+   },
+   "src": [
+    0,
+    1,
+    51
+   ]
+  },
+  {
+   "slug": "whites-hill-reserve-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Whites Hill Reserve Dog Off-Leash Area (Boundary Road)",
+    "pt": "Whites Hill Reserve Dog Off-Leash Area (Boundary Road)"
+   },
+   "suburb": "Camp Hill",
+   "region": "brisbane",
+   "lat": -27.51464,
+   "lng": 153.07424,
+   "fenced": "yes",
+   "features": [
+    "agility",
+    "small-dogs",
+    "lights"
+   ],
+   "note": {
+    "en": "A fenced area of about 1 ha on the edge of Whites Hill bushland reserve, with lights, agility gear and a small-dog section.",
+    "pt": "Área cercada de cerca de 1 ha na borda da reserva de mata de Whites Hill, com iluminação, agility e setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1,
+    52
+   ]
+  },
+  {
+   "slug": "arbor-street-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Arbor Street Park Dog Off-Leash Area (Tramway Street)",
+    "pt": "Arbor Street Park Dog Off-Leash Area (Tramway Street)"
+   },
+   "suburb": "Ferny Grove",
+   "region": "brisbane",
+   "lat": -27.40537,
+   "lng": 152.9393,
+   "fenced": "yes",
+   "features": [
+    "agility",
+    "small-dogs",
+    "lights"
+   ],
+   "note": {
+    "en": "A roomy fenced area of about 0.9 ha in the north-west, with lights, agility equipment and a small-dog section.",
+    "pt": "Área cercada espaçosa, de cerca de 0,9 ha, na zona noroeste, com iluminação, agility e setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1,
+    53
+   ]
+  },
+  {
+   "slug": "booker-place-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Booker Place Park Dog Off-Leash Area (Birkin Road)",
+    "pt": "Booker Place Park Dog Off-Leash Area (Birkin Road)"
+   },
+   "suburb": "Bellbowrie",
+   "region": "brisbane",
+   "lat": -27.56377,
+   "lng": 152.89449,
+   "fenced": "yes",
+   "features": [
+    "agility",
+    "lights"
+   ],
+   "note": {
+    "en": "One of the largest fenced areas in council's dataset, about 1.3 ha, with lights and agility equipment but no separate small-dog pen.",
+    "pt": "Uma das maiores áreas cercadas nos dados da prefeitura, com cerca de 1,3 ha, iluminação e agility, mas sem cercado separado para cães pequenos."
+   },
+   "src": [
+    0,
+    1,
+    54
+   ]
+  },
+  {
+   "slug": "tuckeroo-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Tuckeroo Park Dog Off-Leash Area",
+    "pt": "Tuckeroo Park Dog Off-Leash Area"
+   },
+   "suburb": "Nudgee Beach",
+   "region": "brisbane",
+   "lat": -27.3505,
+   "lng": 153.106,
+   "fenced": "yes",
+   "features": [
+    "agility",
+    "small-dogs",
+    "lights"
+   ],
+   "note": {
+    "en": "A fenced park with lights, agility gear and a small-dog area, right next to the Kedron Brook strip where dogs can swim.",
+    "pt": "Área cercada com iluminação, agility e espaço para cães pequenos, colada à faixa do Kedron Brook onde os cachorros podem nadar."
+   },
+   "src": [
+    0,
+    1,
+    55,
+    21
+   ]
+  },
+  {
+   "slug": "anzac-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Anzac Park Dog Off-Leash Area",
+    "pt": "Anzac Park Dog Off-Leash Area"
+   },
+   "suburb": "Toowong",
+   "region": "brisbane",
+   "lat": -27.48021,
+   "lng": 152.97667,
+   "fenced": "yes",
+   "features": [
+    "agility",
+    "small-dogs",
+    "lights"
+   ],
+   "note": {
+    "en": "A fenced inner-west area with lights, agility equipment and a small-dog section.",
+    "pt": "Área cercada na zona oeste próxima ao centro, com iluminação, agility e setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1,
+    56
+   ]
+  },
+  {
+   "slug": "victoria-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Victoria Park Dog Off-Leash Area (Gregory Terrace)",
+    "pt": "Victoria Park Dog Off-Leash Area (Gregory Terrace)"
+   },
+   "suburb": "Herston",
+   "region": "brisbane",
+   "lat": -27.45425,
+   "lng": 153.02594,
+   "fenced": "yes",
+   "features": [
+    "agility",
+    "small-dogs",
+    "lights"
+   ],
+   "note": {
+    "en": "A fenced area on the Gregory Terrace side of Victoria Park, near the city centre, with lights, agility gear and a small-dog section.",
+    "pt": "Área cercada no lado da Gregory Terrace do Victoria Park, perto do centro, com iluminação, agility e setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1,
+    57,
+    21
+   ]
+  },
+  {
+   "slug": "powerhouse-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Powerhouse Park Dog Off-Leash Area",
+    "pt": "Powerhouse Park Dog Off-Leash Area"
+   },
+   "suburb": "New Farm",
+   "region": "brisbane",
+   "lat": -27.46737,
+   "lng": 153.05382,
+   "fenced": "yes",
+   "features": [
+    "small-dogs",
+    "lights"
+   ],
+   "note": {
+    "en": "A fenced riverside area beside the Brisbane Powerhouse, with lights and a small-dog section.",
+    "pt": "Área cercada à beira do rio, ao lado do Brisbane Powerhouse, com iluminação e setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1,
+    58
+   ]
+  },
+  {
+   "slug": "curlew-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Curlew Park Dog Off-Leash Area",
+    "pt": "Curlew Park Dog Off-Leash Area"
+   },
+   "suburb": "Sandgate",
+   "region": "brisbane",
+   "lat": -27.32646,
+   "lng": 153.07333,
+   "fenced": "yes",
+   "features": [
+    "agility",
+    "small-dogs",
+    "lights"
+   ],
+   "note": {
+    "en": "A fenced area near the Sandgate foreshore off-leash strip, with lights, agility equipment and a small-dog section.",
+    "pt": "Área cercada perto da faixa livre da orla de Sandgate, com iluminação, agility e setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1,
+    59
+   ]
+  },
+  {
+   "slug": "faulkner-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Faulkner Park Dog Off-Leash Area (Waratah Avenue)",
+    "pt": "Faulkner Park Dog Off-Leash Area (Waratah Avenue)"
+   },
+   "suburb": "Graceville",
+   "region": "brisbane",
+   "lat": -27.51886,
+   "lng": 152.98619,
+   "fenced": "yes",
+   "features": [
+    "agility",
+    "small-dogs",
+    "lights"
+   ],
+   "note": {
+    "en": "A fenced area with lights, agility gear and its own small-dog enclosure.",
+    "pt": "Área cercada com iluminação, agility e cercado próprio para cães pequenos."
+   },
+   "src": [
+    0,
+    1,
+    60
+   ]
+  },
+  {
+   "slug": "don-randall-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Bill Lamond Park Dog Off-Leash Area (Don Randall Park)",
+    "pt": "Bill Lamond Park Dog Off-Leash Area (Don Randall Park)"
+   },
+   "suburb": "Lota",
+   "region": "brisbane",
+   "lat": -27.47234,
+   "lng": 153.18532,
+   "fenced": "yes",
+   "features": [
+    "agility",
+    "small-dogs",
+    "lights"
+   ],
+   "note": {
+    "en": "A bayside fenced area with lights, agility equipment and a small-dog section, a short drive from the Manly dog beach.",
+    "pt": "Área cercada perto da baía, com iluminação, agility e setor para cães pequenos, a poucos minutos de carro da praia para cães de Manly."
+   },
+   "src": [
+    0,
+    1,
+    61
+   ]
+  },
+  {
+   "slug": "paten-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Paten Park Dog Off-Leash Area",
+    "pt": "Paten Park Dog Off-Leash Area"
+   },
+   "suburb": "The Gap",
+   "region": "brisbane",
+   "lat": -27.45174,
+   "lng": 152.9526,
+   "fenced": "yes",
+   "features": [
+    "agility",
+    "small-dogs",
+    "lights"
+   ],
+   "note": {
+    "en": "A fenced area in the leafy west with lights, agility gear and a small-dog section.",
+    "pt": "Área cercada na arborizada zona oeste, com iluminação, agility e setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1,
+    62
+   ]
+  },
+  {
+   "slug": "yeronga-memorial-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Yeronga Memorial Park Dog Off-Leash Area (Honour Avenue)",
+    "pt": "Yeronga Memorial Park Dog Off-Leash Area (Honour Avenue)"
+   },
+   "suburb": "Yeronga",
+   "region": "brisbane",
+   "lat": -27.51913,
+   "lng": 153.02233,
+   "fenced": "yes",
+   "features": [
+    "agility",
+    "small-dogs",
+    "lights"
+   ],
+   "note": {
+    "en": "A fenced area on the Honour Avenue side of Yeronga Memorial Park, with lights, agility equipment and a small-dog section.",
+    "pt": "Área cercada no lado da Honour Avenue do Yeronga Memorial Park, com iluminação, agility e setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1,
+    63
+   ]
+  },
+  {
+   "slug": "green-hill-reservoir-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Green Hill Reservoir Dog Off-Leash Area",
+    "pt": "Green Hill Reservoir Dog Off-Leash Area"
+   },
+   "suburb": "Chapel Hill",
+   "region": "brisbane",
+   "lat": -27.49574,
+   "lng": 152.95789,
+   "fenced": "no",
+   "features": [
+    "lights"
+   ],
+   "note": {
+    "en": "A big unfenced hilltop area of about 1.7 ha with lights; good for dogs with reliable recall.",
+    "pt": "Área grande sem cerca, de cerca de 1,7 ha, no alto de um morro e com iluminação; boa para cães que atendem bem ao chamado."
+   },
+   "src": [
+    0,
+    1,
+    64
+   ]
+  },
+  {
+   "slug": "waterfront-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Waterfront Park Dog Off-Leash Area (Waterloo Street)",
+    "pt": "Waterfront Park Dog Off-Leash Area (Waterloo Street)"
+   },
+   "suburb": "Newstead",
+   "region": "brisbane",
+   "lat": -27.44873,
+   "lng": 153.0451,
+   "fenced": "yes",
+   "features": [
+    "lights"
+   ],
+   "note": {
+    "en": "A small fenced area with lights beside the river in Newstead.",
+    "pt": "Área cercada pequena e iluminada à beira do rio, em Newstead."
+   },
+   "src": [
+    0,
+    1,
+    65
+   ]
+  },
+  {
+   "slug": "bunya-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Bunya Dog Off-Leash Area",
+    "pt": "Bunya Dog Off-Leash Area"
+   },
+   "suburb": "Bunya",
+   "region": "moreton-bay",
+   "lat": -27.38201,
+   "lng": 152.93841,
+   "fenced": "yes",
+   "features": [
+    "shade",
+    "parking"
+   ],
+   "note": {
+    "en": "A fully fenced area with plenty of room, a shady tree and its own car park, with a water fountain nearby.",
+    "pt": "Área totalmente cercada, com bastante espaço, uma árvore que dá sombra e estacionamento próprio, além de bebedouro por perto."
+   },
+   "src": [
+    8,
+    16,
+    15,
+    66
+   ]
+  },
+  {
+   "slug": "kroll-gardens-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Kroll Gardens Dog Park",
+    "pt": "Kroll Gardens Dog Park"
+   },
+   "suburb": "Clontarf",
+   "region": "moreton-bay",
+   "lat": -27.24341,
+   "lng": 153.08223,
+   "fenced": "yes",
+   "features": [
+    "agility",
+    "small-dogs",
+    "shade",
+    "toilets",
+    "parking"
+   ],
+   "note": {
+    "en": "A large leafy park on the Redcliffe Peninsula (council puts it at almost 20 acres) with an agility course on the Duffield Road side and a fenced section for small dogs.",
+    "pt": "Um parque grande e arborizado na península de Redcliffe (a prefeitura fala em quase 20 acres), com circuito de agility do lado da Duffield Road e um setor cercado para cães pequenos."
+   },
+   "src": [
+    8,
+    17,
+    18,
+    21,
+    15
+   ]
+  },
+  {
+   "slug": "samford-parklands-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Samford Parklands Dog Off-Leash Area",
+    "pt": "Samford Parklands Dog Off-Leash Area"
+   },
+   "suburb": "Samford Valley",
+   "region": "moreton-bay",
+   "lat": -27.36391,
+   "lng": 152.88472,
+   "fenced": "yes",
+   "features": [
+    "agility",
+    "small-dogs",
+    "toilets"
+   ],
+   "note": {
+    "en": "Separate enclosures for small and large dogs and an agility course, inside the wider Samford Parklands.",
+    "pt": "Cercados separados para cães pequenos e grandes e um circuito de agility, dentro do grande Samford Parklands."
+   },
+   "src": [
+    8,
+    19,
+    67
+   ]
+  },
+  {
+   "slug": "apex-park-eatons-hill-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Apex Park Dog Off-Leash Area",
+    "pt": "Apex Park Dog Off-Leash Area"
+   },
+   "suburb": "Eatons Hill",
+   "region": "moreton-bay",
+   "lat": -27.33732,
+   "lng": 152.96026,
+   "fenced": "yes",
+   "features": [
+    "parking"
+   ],
+   "note": {
+    "en": "A fenced off-leash area in a neighbourhood park with a car park, shelter and seating.",
+    "pt": "Área cercada num parque de bairro com estacionamento, abrigo e bancos."
+   },
+   "src": [
+    8,
+    20,
+    15,
+    68
+   ]
+  },
+  {
+   "slug": "valantine-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Valantine Park Dog Off-Leash Area",
+    "pt": "Valantine Park Dog Off-Leash Area"
+   },
+   "suburb": "Alexandra Hills",
+   "region": "redlands",
+   "lat": -27.51578,
+   "lng": 153.21072,
+   "fenced": "yes",
+   "features": [
+    "small-dogs",
+    "water",
+    "shade"
+   ],
+   "note": {
+    "en": "A fully fenced area with separate small and large dog sections, an airlock gate, shelter, shade and a water bowl.",
+    "pt": "Área totalmente cercada, com setores separados para cães pequenos e grandes, portão duplo, abrigo, sombra e bebedouro."
+   },
+   "src": [
+    22,
+    69
+   ]
+  },
+  {
+   "slug": "windemere-road-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Windemere Road Park Dog Off-Leash Area",
+    "pt": "Windemere Road Park Dog Off-Leash Area"
+   },
+   "suburb": "Alexandra Hills",
+   "region": "redlands",
+   "lat": -27.52966,
+   "lng": 153.21646,
+   "fenced": "yes",
+   "features": [
+    "agility",
+    "small-dogs",
+    "water"
+   ],
+   "note": {
+    "en": "Fully fenced, with small and large dog areas, agility equipment, an airlock gate and a water bowl.",
+    "pt": "Totalmente cercada, com áreas para cães pequenos e grandes, agility, portão duplo e bebedouro."
+   },
+   "src": [
+    22,
+    70
+   ]
+  },
+  {
+   "slug": "mount-cotton-community-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Mount Cotton Community Park Dog Off-Leash Area",
+    "pt": "Mount Cotton Community Park Dog Off-Leash Area"
+   },
+   "suburb": "Mount Cotton",
+   "region": "redlands",
+   "lat": -27.63641,
+   "lng": 153.24781,
+   "fenced": "yes",
+   "features": [
+    "agility",
+    "water"
+   ],
+   "note": {
+    "en": "A fully fenced area off Valley Way with agility equipment, an airlock gate, shelter and a water bowl.",
+    "pt": "Área totalmente cercada na Valley Way, com agility, portão duplo, abrigo e bebedouro."
+   },
+   "src": [
+    22,
+    71
+   ]
+  },
+  {
+   "slug": "robert-mackie-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Robert Mackie Park Dog Off-Leash Area",
+    "pt": "Robert Mackie Park Dog Off-Leash Area"
+   },
+   "suburb": "Thornlands",
+   "region": "redlands",
+   "lat": -27.55074,
+   "lng": 153.25928,
+   "fenced": "yes",
+   "features": [
+    "agility",
+    "small-dogs",
+    "water"
+   ],
+   "note": {
+    "en": "Fully fenced, with separate small and large dog areas, agility equipment, shelter and a water bowl.",
+    "pt": "Totalmente cercada, com áreas separadas para cães pequenos e grandes, agility, abrigo e bebedouro."
+   },
+   "src": [
+    22,
+    72
+   ]
+  },
+  {
+   "slug": "sturgeon-street-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Sturgeon Street Off-Leash Area",
+    "pt": "Sturgeon Street Off-Leash Area"
+   },
+   "suburb": "Ormiston",
+   "region": "redlands",
+   "lat": -27.51114,
+   "lng": 153.25492,
+   "fenced": "yes",
+   "features": [
+    "small-dogs",
+    "water"
+   ],
+   "note": {
+    "en": "Next to Redlands Softball Park: fully fenced, with small and large dog areas, an airlock gate, shelter and a water bowl.",
+    "pt": "Ao lado do Redlands Softball Park: totalmente cercada, com áreas para cães pequenos e grandes, portão duplo, abrigo e bebedouro."
+   },
+   "src": [
+    22,
+    73
+   ]
+  },
+  {
+   "slug": "three-paddocks-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Three Paddocks Park Dog Off-Leash Area",
+    "pt": "Three Paddocks Park Dog Off-Leash Area"
+   },
+   "suburb": "Birkdale",
+   "region": "redlands",
+   "lat": -27.48686,
+   "lng": 153.2288,
+   "fenced": "yes",
+   "features": [
+    "small-dogs",
+    "water"
+   ],
+   "note": {
+    "en": "A fully fenced area with small and large dog sections, an airlock gate, shelter and a water bowl.",
+    "pt": "Área totalmente cercada, com setores para cães pequenos e grandes, portão duplo, abrigo e bebedouro."
+   },
+   "src": [
+    22,
+    74
+   ]
+  },
+  {
+   "slug": "logan-gardens-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Logan Gardens Off-Leash Area",
+    "pt": "Logan Gardens Off-Leash Area"
+   },
+   "suburb": "Logan Central",
+   "region": "logan",
+   "lat": -27.64774,
+   "lng": 153.10254,
+   "fenced": "yes",
+   "features": [
+    "small-dogs",
+    "toilets",
+    "parking"
+   ],
+   "note": {
+    "en": "Large and small dog off-leash areas inside Logan's civic parkland on Civic Parade, which also has toilets and a car park.",
+    "pt": "Áreas livres para cães grandes e pequenos dentro do parque cívico de Logan, na Civic Parade, que também tem banheiros e estacionamento."
+   },
+   "src": [
+    27,
+    28,
+    33,
+    75
+   ]
+  },
+  {
+   "slug": "underwood-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Underwood Park Off-Leash Area",
+    "pt": "Underwood Park Off-Leash Area"
+   },
+   "suburb": "Priestdale",
+   "region": "logan",
+   "lat": -27.59907,
+   "lng": 153.1455,
+   "fenced": "yes",
+   "features": [
+    "small-dogs",
+    "toilets",
+    "parking"
+   ],
+   "note": {
+    "en": "A large off-leash area plus a small-dog section in a big park on Underwood Road that also has toilets, a BMX track and a car park.",
+    "pt": "Uma área livre grande e outra para cães pequenos, num parque amplo da Underwood Road que também tem banheiros, pista de BMX e estacionamento."
+   },
+   "src": [
+    27,
+    29,
+    34,
+    76
+   ]
+  },
+  {
+   "slug": "logan-river-parklands-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Logan River Parklands Off-Leash Area",
+    "pt": "Logan River Parklands Off-Leash Area"
+   },
+   "suburb": "Beenleigh",
+   "region": "logan",
+   "lat": -27.7004,
+   "lng": 153.19412,
+   "fenced": "yes",
+   "features": [
+    "small-dogs",
+    "toilets",
+    "parking"
+   ],
+   "note": {
+    "en": "Large and small dog off-leash areas in riverside parkland at Beenleigh, with toilets and a car park.",
+    "pt": "Áreas livres para cães grandes e pequenos num parque à beira do Logan River, em Beenleigh, com banheiros e estacionamento."
+   },
+   "src": [
+    27,
+    30,
+    35,
+    77
+   ]
+  },
+  {
+   "slug": "flagstone-regional-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Flagstone Regional Park Off-Leash Area",
+    "pt": "Flagstone Regional Park Off-Leash Area"
+   },
+   "suburb": "Flagstone",
+   "region": "logan",
+   "lat": -27.80318,
+   "lng": 152.94561,
+   "fenced": "yes",
+   "features": [
+    "small-dogs",
+    "toilets"
+   ],
+   "note": {
+    "en": "A fenced dog park in the regional park on Flagstonian Drive; council lists a large off-leash area, and two dog-park guides also describe a separate space for small dogs.",
+    "pt": "Parque cercado para cães dentro do parque regional da Flagstonian Drive. A prefeitura lista uma área grande, e dois guias de parques para cães descrevem também um espaço separado para os pequenos."
+   },
+   "src": [
+    27,
+    31,
+    36,
+    21,
+    78
+   ]
+  },
+  {
+   "slug": "springwood-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Springwood Park Off-Leash Area",
+    "pt": "Springwood Park Off-Leash Area"
+   },
+   "suburb": "Springwood",
+   "region": "logan",
+   "lat": -27.61405,
+   "lng": 153.13068,
+   "fenced": "yes",
+   "features": [
+    "toilets"
+   ],
+   "note": {
+    "en": "A fenced area added in the first stage of the park's upgrade on Cinderella Drive; council lists large and small areas, while one guide describes a single shared space.",
+    "pt": "Área cercada criada na primeira etapa da reforma do parque, na Cinderella Drive. A prefeitura lista áreas para cães grandes e pequenos, mas um guia descreve um único espaço compartilhado."
+   },
+   "src": [
+    27,
+    32,
+    37,
+    79
+   ]
+  },
+  {
+   "slug": "grande-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Grande Park Dog Off-Leash Area",
+    "pt": "Grande Park Dog Off-Leash Area"
+   },
+   "suburb": "Springfield Lakes",
+   "region": "ipswich",
+   "lat": -27.68921,
+   "lng": 152.91615,
+   "fenced": "yes",
+   "features": [
+    "water",
+    "toilets",
+    "parking"
+   ],
+   "note": {
+    "en": "The off-leash area sits across the road from Grande Park, at 57 Grande Avenue; toilets and parking are in the main park.",
+    "pt": "A área livre fica do outro lado da rua do Grande Park, no número 57 da Grande Avenue; banheiros e estacionamento ficam no parque principal."
+   },
+   "src": [
+    38,
+    39,
+    40,
+    80
+   ]
+  },
+  {
+   "slug": "cribb-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Cribb Park Dog Off-Leash Area",
+    "pt": "Cribb Park Dog Off-Leash Area"
+   },
+   "suburb": "North Ipswich",
+   "region": "ipswich",
+   "lat": -27.60309,
+   "lng": 152.76602,
+   "fenced": "yes",
+   "features": [
+    "shade",
+    "water",
+    "toilets",
+    "parking"
+   ],
+   "note": {
+    "en": "In 2025 council moved the fence so the off-leash area now takes in a shaded shelter and seating; the riverside park has toilets and parking.",
+    "pt": "Em 2025 a prefeitura mudou a cerca de lugar para que a área livre incluísse um abrigo com sombra e bancos; o parque, à beira do rio, tem banheiros e estacionamento."
+   },
+   "src": [
+    38,
+    41,
+    42,
+    81
+   ]
+  },
+  {
+   "slug": "jack-barkley-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Jack Barkley Park Dog Off-Leash Area",
+    "pt": "Jack Barkley Park Dog Off-Leash Area"
+   },
+   "suburb": "North Booval",
+   "region": "ipswich",
+   "lat": -27.60593,
+   "lng": 152.7975,
+   "fenced": "yes",
+   "features": [
+    "agility",
+    "water"
+   ],
+   "note": {
+    "en": "Council lists dog agility equipment and drinking water at this fenced off-leash area on Gledson Street.",
+    "pt": "A prefeitura lista equipamentos de agility e água potável nesta área cercada da Gledson Street."
+   },
+   "src": [
+    38,
+    44,
+    21,
+    82
+   ]
+  },
+  {
+   "slug": "harmony-crescent-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Harmony Crescent Dog Off-Leash Area (Providence)",
+    "pt": "Harmony Crescent Dog Off-Leash Area (Providence)"
+   },
+   "suburb": "South Ripley",
+   "region": "ipswich",
+   "lat": -27.68921,
+   "lng": 152.81003,
+   "fenced": "yes",
+   "features": [
+    "agility",
+    "small-dogs"
+   ],
+   "note": {
+    "en": "Opened in November 2019 in the Providence estate: about 2,500 m² with separate small and large dog areas and agility equipment.",
+    "pt": "Inaugurada em novembro de 2019 no bairro planejado de Providence: cerca de 2.500 m², com áreas separadas para cães pequenos e grandes e equipamentos de agility."
+   },
+   "src": [
+    38,
+    45,
+    46,
+    83
+   ]
+  },
+  {
+   "slug": "goodna-off-leash-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Goodna Off-Leash Dog Park",
+    "pt": "Goodna Off-Leash Dog Park"
+   },
+   "suburb": "Goodna",
+   "region": "ipswich",
+   "lat": -27.60727,
+   "lng": 152.91105,
+   "fenced": "yes",
+   "features": [
+    "water",
+    "shade"
+   ],
+   "note": {
+    "en": "A dedicated dog park on Brisbane Terrace with drinking water, a shelter and picnic seating.",
+    "pt": "Um parque só para cães na Brisbane Terrace, com água potável, abrigo e bancos de piquenique."
+   },
+   "src": [
+    38,
+    43,
+    84
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "t": "Off-leash dog parks — Brisbane City Council",
+   "u": "https://brisbane.qld.gov.au/parks-and-recreation/parks-and-greenspaces/off-leash-dog-parks"
+  },
+  {
+   "t": "Park — Dog off-leash areas (open data) — Brisbane City Council",
+   "u": "https://data.brisbane.qld.gov.au/explore/dataset/park-dog-off-leash-areas/"
+  },
+  {
+   "t": "Owning a dog in Brisbane — Brisbane City Council",
+   "u": "https://brisbane.qld.gov.au/animals-and-pets/owning-a-pet-in-brisbane/owning-a-dog-in-brisbane"
+  },
+  {
+   "t": "Foreshore dog off-leash area — Brisbane City Council (Your City Your Say)",
+   "u": "https://yoursay.brisbane.qld.gov.au/FDOLA"
+  },
+  {
+   "t": "Manly Foreshore Dog Off-Leash Area (map) — Brisbane City Council",
+   "u": "https://brisbane.qld.gov.au/content/dam/brisbanecitycouncil/corpwebsite/parks-and-recreation/documents/manly-foreshore-dog-off-leash-area.pdf"
+  },
+  {
+   "t": "Sandgate foreshore dog off-leash area (map) — Brisbane City Council",
+   "u": "https://brisbane.qld.gov.au/content/dam/brisbanecitycouncil/corpwebsite/parks-and-recreation/documents/sandgate-foreshore-dog-off-leash-area.pdf"
+  },
+  {
+   "t": "Kedron Brook dog off-leash and swimming area, Tuckeroo Park (map) — Brisbane City Council",
+   "u": "https://brisbane.qld.gov.au/content/dam/brisbanecitycouncil/corpwebsite/parks-and-recreation/documents/kedron-brook-dog-off-leash-and-swimming-area-tuckeroo-park-nudgee-beach.pdf"
+  },
+  {
+   "t": "Best Off-Leash Dog Beaches in Brisbane — Brisbane Kids",
+   "u": "https://brisbanekids.com.au/off-leash-dog-beaches-brisbane/"
+  },
+  {
+   "t": "Dog parks and beaches — City of Moreton Bay",
+   "u": "https://www.moretonbay.qld.gov.au/Services/Sport-Recreation/Dog-Parks-and-Beaches"
+  },
+  {
+   "t": "Queens Beach North dog off-leash beach area — City of Moreton Bay",
+   "u": "https://www.moretonbay.qld.gov.au/Services/Sport-Recreation/Dog-Parks-and-Beaches/Queens-Beach-North-Off-Leash-Area"
+  },
+  {
+   "t": "Scarborough dog off-leash area now permanent — Moreton Daily",
+   "u": "https://www.moretondaily.com.au/news/scarborough-dog-off-leash-area-now-permanent"
+  },
+  {
+   "t": "Woorim Beach (south) dog off-leash beach area — City of Moreton Bay",
+   "u": "https://www.moretonbay.qld.gov.au/Services/Sport-Recreation/Dog-Parks-and-Beaches/Woorim-Beach-South-Dog-Off-Leash-Beach-Area"
+  },
+  {
+   "t": "Woorim (Red Beach) dog on-leash beach area — City of Moreton Bay",
+   "u": "https://www.moretonbay.qld.gov.au/Services/Sport-Recreation/Dog-Parks-and-Beaches/Woorim-Red-Beach-Dog-On-Leash-Beach-Area"
+  },
+  {
+   "t": "Deception Bay foreshore dog beach area — City of Moreton Bay",
+   "u": "https://www.moretonbay.qld.gov.au/Services/Sport-Recreation/Dog-Parks-and-Beaches/Deception-Bay-Foreshore"
+  },
+  {
+   "t": "Beachmere foreshore recreation areas — City of Moreton Bay",
+   "u": "https://www.moretonbay.qld.gov.au/Services/Sport-Recreation/Dog-Parks-and-Beaches/Beachmere-Foreshore-Recreation-Areas"
+  },
+  {
+   "t": "Dog Off Leash Parks and Dog Posts (map layer) — City of Moreton Bay",
+   "u": "https://services-ap1.arcgis.com/152ojN3Ts9H3cdtl/arcgis/rest/services/Dog_ParksandOffLeash/FeatureServer"
+  },
+  {
+   "t": "Bunya dog off-leash area — City of Moreton Bay",
+   "u": "https://www.moretonbay.qld.gov.au/Services/Sport-Recreation/Parks/Bunya-Dog-Park"
+  },
+  {
+   "t": "Kroll Gardens Dog Park — City of Moreton Bay",
+   "u": "https://www.moretonbay.qld.gov.au/Services/Sport-Recreation/Parks/Kroll-Gardens-Dog-Park"
+  },
+  {
+   "t": "Kroll Gardens Fenced Dog Park — findaDOGPARK",
+   "u": "https://findadogpark.com.au/queensland/clontarf/kroll-gardens-fenced-dog-park"
+  },
+  {
+   "t": "Samford Parklands — City of Moreton Bay",
+   "u": "https://www.moretonbay.qld.gov.au/Services/Sport-Recreation/Parks/Samford-Parklands"
+  },
+  {
+   "t": "Apex Park — City of Moreton Bay",
+   "u": "https://www.moretonbay.qld.gov.au/Services/Sport-Recreation/Parks/Apex-Park"
+  },
+  {
+   "t": "28 of the Best Fenced Dog Parks in Queensland — Travelnuity",
+   "u": "https://www.travelnuity.com/best-fenced-dog-parks-in-queensland/"
+  },
+  {
+   "t": "Find a dog park or off-leash area — Redland City Council",
+   "u": "https://www.redland.qld.gov.au/Parks-venues-and-sport/Parks-and-venues/Dog-off-leash-areas-and-prohibited-places/Find-a-dog-park-or-off-leash-area"
+  },
+  {
+   "t": "Seasonal dog off-leash area and shared hours — Redland City Council",
+   "u": "https://www.redland.qld.gov.au/Parks-venues-and-sport/Parks-and-venues/Dog-off-leash-areas-and-prohibited-places/Seasonal-dog-off-leash-area-and-shared-hours"
+  },
+  {
+   "t": "Using dog parks and off-leash areas — Redland City Council",
+   "u": "https://www.redland.qld.gov.au/Parks-venues-and-sport/Parks-and-venues/Dog-off-leash-areas-and-prohibited-places/Using-dog-parks-and-off-leash-areas"
+  },
+  {
+   "t": "Places prohibited to dogs — Redland City Council",
+   "u": "https://redland.qld.gov.au/info/20135/dog_off-leash_areas_and_prohibited_places/122/places_prohibited_to_dogs"
+  },
+  {
+   "t": "Home Beach Dog Off Leash Area — findaDOGPARK",
+   "u": "https://findadogpark.com.au/queensland/point-lookout/home-beach-dog-off-leash-area"
+  },
+  {
+   "t": "Dog off-leash parks — Logan City Council",
+   "u": "https://www.logan.qld.gov.au/community/parks-and-gardens/dog-off-leash-parks"
+  },
+  {
+   "t": "Logan Gardens — Logan City Council",
+   "u": "https://www.logan.qld.gov.au/community/parks-and-gardens/parks-directory/Logan-Gardens"
+  },
+  {
+   "t": "Underwood Park — Logan City Council",
+   "u": "https://www.logan.qld.gov.au/community/parks-and-gardens/parks-directory/Underwood-Park"
+  },
+  {
+   "t": "Logan River Parklands — Logan City Council",
+   "u": "https://www.logan.qld.gov.au/community/parks-and-gardens/parks-directory/Logan-River-Parklands"
+  },
+  {
+   "t": "Flagstone Regional Park — Logan City Council",
+   "u": "https://www.logan.qld.gov.au/community/parks-and-gardens/parks-directory/Flagstone-Regional-Park"
+  },
+  {
+   "t": "Springwood Park — Logan City Council",
+   "u": "https://www.logan.qld.gov.au/community/parks-and-gardens/parks-directory/Springwood-Park"
+  },
+  {
+   "t": "Logan Gardens Fenced Dog Park — findaDOGPARK",
+   "u": "https://www.findadogpark.com.au/queensland/logan-central/logan-gardens-fenced-dog-park"
+  },
+  {
+   "t": "Underwood Park Fenced Dog Park — findaDOGPARK",
+   "u": "https://www.findadogpark.com.au/queensland/priestdale/underwood-park-fenced-dog-park"
+  },
+  {
+   "t": "Logan River Parklands Fenced Dog Park — findaDOGPARK",
+   "u": "https://www.findadogpark.com.au/queensland/beenleigh/logan-river-parklands-fenced-dog-park"
+  },
+  {
+   "t": "Flagstone Regional Park Fenced Dog Park — findaDOGPARK",
+   "u": "https://www.findadogpark.com.au/queensland/flagstone/flagstone-regional-park-fenced-dog-park"
+  },
+  {
+   "t": "Springwood Park Fenced Dog Park — findaDOGPARK",
+   "u": "https://www.findadogpark.com.au/queensland/springwood/springwood-park-fenced-dog-park"
+  },
+  {
+   "t": "Dog Owner Obligations — Ipswich City Council",
+   "u": "https://www.ipswich.qld.gov.au/Live/Animals/Dogs-and-Cats/Dog-Owner-Obligations"
+  },
+  {
+   "t": "Grande Park — Ipswich City Council",
+   "u": "https://www.ipswich.qld.gov.au/Explore/Parks-and-Reserves/Parks-Search/Grande-Park"
+  },
+  {
+   "t": "Grande Park Fenced Dog Park — findaDOGPARK",
+   "u": "https://findadogpark.com.au/queensland/springfield-lakes/grande-park-fenced-dog-park"
+  },
+  {
+   "t": "Cribb Park — Ipswich City Council",
+   "u": "https://www.ipswich.qld.gov.au/Explore/Parks-and-Reserves/Parks-Search/Cribb-Park"
+  },
+  {
+   "t": "More shade delivered to Cribb Park dog off-leash area — Ipswich City Council",
+   "u": "https://www.ipswich.qld.gov.au/News-Articles-Folder/2025/More-shade-delivered-to-Cribb-Park-dog-off-leash-area"
+  },
+  {
+   "t": "Goodna Off-Leash Dog Park — Ipswich City Council",
+   "u": "https://www.ipswich.qld.gov.au/Explore/Parks-and-Reserves/Parks-Search/Goodna-Off-Leash-Dog-Park"
+  },
+  {
+   "t": "Jack Barkley Park — Ipswich City Council",
+   "u": "https://www.ipswich.qld.gov.au/Explore/Parks-and-Reserves/Parks-Search/Jack-Barkley-Park"
+  },
+  {
+   "t": "'Mega' celebration for opening of Ipswich's newest dog park — Ipswich First",
+   "u": "https://www.ipswichfirst.com.au/mega-celebration-for-opening-of-ipswichs-newest-dog-park/"
+  },
+  {
+   "t": "Harmony Crescent Park Fenced Dog Park — findaDOGPARK",
+   "u": "https://findadogpark.com.au/queensland/south-ripley/harmony-crescent-park-fenced-dog-park"
+  },
+  {
+   "t": "Dog park, Shore Street East (node 704371926) — OpenStreetMap",
+   "u": "https://www.openstreetmap.org/node/704371926"
+  },
+  {
+   "t": "Dog park, Elanora Park (way 490315696) — OpenStreetMap",
+   "u": "https://www.openstreetmap.org/way/490315696"
+  },
+  {
+   "t": "Runcorn Dog Park (way 278310474) — OpenStreetMap",
+   "u": "https://www.openstreetmap.org/way/278310474"
+  },
+  {
+   "t": "Sunset Park Dog Park (way 19792609) — OpenStreetMap",
+   "u": "https://www.openstreetmap.org/way/19792609"
+  },
+  {
+   "t": "Dog park, 7th Brigade Park (way 235924230) — OpenStreetMap",
+   "u": "https://www.openstreetmap.org/way/235924230"
+  },
+  {
+   "t": "Whites Hill Reserve Dog Off Leash Area (way 115086677) — OpenStreetMap",
+   "u": "https://www.openstreetmap.org/way/115086677"
+  },
+  {
+   "t": "Dog park, Arbor Street Park (way 1015988658) — OpenStreetMap",
+   "u": "https://www.openstreetmap.org/way/1015988658"
+  },
+  {
+   "t": "Dog park, Booker Place Park (way 39955579) — OpenStreetMap",
+   "u": "https://www.openstreetmap.org/way/39955579"
+  },
+  {
+   "t": "Dog park, Tuckeroo Park (way 350996585) — OpenStreetMap",
+   "u": "https://www.openstreetmap.org/way/350996585"
+  },
+  {
+   "t": "ANZAC Park Dog Park (way 37399827) — OpenStreetMap",
+   "u": "https://www.openstreetmap.org/way/37399827"
+  },
+  {
+   "t": "Dog park, Victoria Park (way 27150574) — OpenStreetMap",
+   "u": "https://www.openstreetmap.org/way/27150574"
+  },
+  {
+   "t": "Powerhouse Dog Park (way 28165529) — OpenStreetMap",
+   "u": "https://www.openstreetmap.org/way/28165529"
+  },
+  {
+   "t": "Dog park, Curlew Park (way 33299900) — OpenStreetMap",
+   "u": "https://www.openstreetmap.org/way/33299900"
+  },
+  {
+   "t": "Graceville Dog Park (way 24340280) — OpenStreetMap",
+   "u": "https://www.openstreetmap.org/way/24340280"
+  },
+  {
+   "t": "Dog park, Don Randall Park (way 410742117) — OpenStreetMap",
+   "u": "https://www.openstreetmap.org/way/410742117"
+  },
+  {
+   "t": "Dog park, Paten Park (way 28339434) — OpenStreetMap",
+   "u": "https://www.openstreetmap.org/way/28339434"
+  },
+  {
+   "t": "Dog park, Yeronga Memorial Park (way 31405586) — OpenStreetMap",
+   "u": "https://www.openstreetmap.org/way/31405586"
+  },
+  {
+   "t": "Green Hill Dog Off Leash Area (way 960905913) — OpenStreetMap",
+   "u": "https://www.openstreetmap.org/way/960905913"
+  },
+  {
+   "t": "Waterfront Dog Park (way 1384312067) — OpenStreetMap",
+   "u": "https://www.openstreetmap.org/way/1384312067"
+  },
+  {
+   "t": "Bunya Dog Park (way 1091748188) — OpenStreetMap",
+   "u": "https://www.openstreetmap.org/way/1091748188"
+  },
+  {
+   "t": "Samford Valley Dog Park (way 669157167) — OpenStreetMap",
+   "u": "https://www.openstreetmap.org/way/669157167"
+  },
+  {
+   "t": "Dog park, Apex Park (way 254292774) — OpenStreetMap",
+   "u": "https://www.openstreetmap.org/way/254292774"
+  },
+  {
+   "t": "Dog park, Valantine Park (way 118691278) — OpenStreetMap",
+   "u": "https://www.openstreetmap.org/way/118691278"
+  },
+  {
+   "t": "Dog park, Windemere Road Park (way 516382563) — OpenStreetMap",
+   "u": "https://www.openstreetmap.org/way/516382563"
+  },
+  {
+   "t": "Dog park, Mount Cotton Community Park (way 94865848) — OpenStreetMap",
+   "u": "https://www.openstreetmap.org/way/94865848"
+  },
+  {
+   "t": "Dog park, Robert Mackie Park (way 134868958) — OpenStreetMap",
+   "u": "https://www.openstreetmap.org/way/134868958"
+  },
+  {
+   "t": "Dog park, Sturgeon Street (way 338984767) — OpenStreetMap",
+   "u": "https://www.openstreetmap.org/way/338984767"
+  },
+  {
+   "t": "Dog park, Three Paddocks Park (way 339116949) — OpenStreetMap",
+   "u": "https://www.openstreetmap.org/way/339116949"
+  },
+  {
+   "t": "Dog park, Logan Gardens (way 769812036) — OpenStreetMap",
+   "u": "https://www.openstreetmap.org/way/769812036"
+  },
+  {
+   "t": "Dog park, Underwood Park (way 579398269) — OpenStreetMap",
+   "u": "https://www.openstreetmap.org/way/579398269"
+  },
+  {
+   "t": "Dog park, Logan River Parklands (way 619301398) — OpenStreetMap",
+   "u": "https://www.openstreetmap.org/way/619301398"
+  },
+  {
+   "t": "Flagstone Dog Park (way 1279233149) — OpenStreetMap",
+   "u": "https://www.openstreetmap.org/way/1279233149"
+  },
+  {
+   "t": "Springwood Park Dog Off Leash Area (way 1159803984) — OpenStreetMap",
+   "u": "https://www.openstreetmap.org/way/1159803984"
+  },
+  {
+   "t": "Springfield Lakes Dog Park (way 380881160) — OpenStreetMap",
+   "u": "https://www.openstreetmap.org/way/380881160"
+  },
+  {
+   "t": "Cribb Park Leash-Free Area (way 380557402) — OpenStreetMap",
+   "u": "https://www.openstreetmap.org/way/380557402"
+  },
+  {
+   "t": "Dog park, Jack Barkley Park (way 64369956) — OpenStreetMap",
+   "u": "https://www.openstreetmap.org/way/64369956"
+  },
+  {
+   "t": "Dog park, Harmony Crescent (way 896871896) — OpenStreetMap",
+   "u": "https://www.openstreetmap.org/way/896871896"
+  },
+  {
+   "t": "Goodna Off Leash Dog Park (relation 16142827) — OpenStreetMap",
+   "u": "https://www.openstreetmap.org/relation/16142827"
+  }
+ ],
+ "checked": "2026-12-06"
+}

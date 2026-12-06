@@ -284,6 +284,9 @@
    "name": "David McCormack",
    "slug": "david-mccormack",
    "cat": "screen",
+   "also_cats": [
+    "music"
+   ],
    "role": {
     "en": "Musician and voice of Bandit in Bluey",
     "pt": "Músico e voz de Bandit em Bluey"
@@ -359,6 +362,9 @@
    "name": "Alyssa Sutherland",
    "slug": "alyssa-sutherland",
    "cat": "screen",
+   "also_cats": [
+    "fashion"
+   ],
    "born": 1982,
    "role": {
     "en": "Actor and former model",
@@ -397,6 +403,9 @@
    "name": "David Page",
    "slug": "david-page",
    "cat": "screen",
+   "also_cats": [
+    "music"
+   ],
    "died": 2016,
    "role": {
     "en": "Composer and performer, Bangarra Dance Theatre",
@@ -757,6 +766,9 @@
    "name": "Miranda Kerr",
    "slug": "miranda-kerr",
    "cat": "fashion",
+   "also_cats": [
+    "business"
+   ],
    "born": 1983,
    "role": {
     "en": "Model and skincare entrepreneur",
