@@ -193,6 +193,17 @@
       },
       {
         "name": {
+          "en": "Brisbane Today",
+          "pt": "Brisbane Today"
+        },
+        "url": "https://brisbanetoday.com",
+        "desc": {
+          "en": "A local site that picks the city's best each day: what's on, new openings and places to eat.",
+          "pt": "Um site local que escolhe o melhor da cidade a cada dia: programação, novidades e lugares para comer."
+        }
+      },
+      {
+        "name": {
           "en": "Time Out Brisbane",
           "pt": "Time Out Brisbane"
         },
@@ -255,6 +266,17 @@
         "desc": {
           "en": "Curated cultural experiences, from galleries and theatres to behind-the-scenes tours.",
           "pt": "Experiências culturais com curadoria, de galerias e teatros a visitas de bastidores."
+        }
+      },
+      {
+        "name": {
+          "en": "Vacayit: Brisbane",
+          "pt": "Vacayit: Brisbane"
+        },
+        "url": "https://www.vacayit.com/brisbane",
+        "desc": {
+          "en": "Free audio guides to areas of Brisbane, with accessibility information for each place.",
+          "pt": "Audioguias gratuitos de regiões de Brisbane, com informações de acessibilidade de cada lugar."
         }
       },
       {
@@ -363,7 +385,7 @@
           "en": "The Courier-Mail",
           "pt": "The Courier-Mail"
         },
-        "url": "https://www.couriermail.com.au",
+        "url": "https://www.couriermail.com.au/news/queensland",
         "desc": {
           "en": "Brisbane's daily newspaper since 1933, from News Corp. Paywalled.",
           "pt": "O jornal diário de Brisbane desde 1933, do grupo News Corp. Conteúdo pago."
@@ -382,13 +404,46 @@
       },
       {
         "name": {
-          "en": "9News Queensland",
-          "pt": "9News Queensland"
+          "en": "9News Brisbane",
+          "pt": "9News Brisbane"
         },
-        "url": "https://www.nine.com.au/australia-news/qld",
+        "url": "https://www.nine.com.au/topic/brisbane-7hm",
         "desc": {
-          "en": "Nine's Queensland news, with Brisbane and Gold Coast headlines.",
-          "pt": "As notícias de Queensland da Nine, com as manchetes de Brisbane e da Gold Coast."
+          "en": "Nine's Brisbane news page, with the city's headlines from the newsroom behind the 6pm bulletin.",
+          "pt": "A página de notícias de Brisbane da Nine, com as manchetes da cidade, da redação do telejornal das 18h."
+        }
+      },
+      {
+        "name": {
+          "en": "news.com.au: Brisbane",
+          "pt": "news.com.au: Brisbane"
+        },
+        "url": "https://www.news.com.au/topics/brisbane",
+        "desc": {
+          "en": "News Corp's national news site, on its Brisbane page.",
+          "pt": "O site nacional de notícias do grupo News Corp, na página sobre Brisbane."
+        }
+      },
+      {
+        "name": {
+          "en": "SBS News: Brisbane",
+          "pt": "SBS News: Brisbane"
+        },
+        "url": "https://www.sbs.com.au/news/tag/geography/brisbane",
+        "desc": {
+          "en": "Brisbane stories from SBS, the multicultural public broadcaster.",
+          "pt": "As notícias de Brisbane da SBS, a emissora pública multicultural."
+        }
+      },
+      {
+        "name": {
+          "en": "The New Daily: Brisbane",
+          "pt": "The New Daily: Brisbane"
+        },
+        "url": "https://www.thenewdaily.com.au/news/state/qld/brisbane",
+        "desc": {
+          "en": "A free national news site, on its Brisbane page.",
+          "pt": "Um site nacional de notícias gratuito, na página sobre Brisbane."
         }
       },
       {
@@ -400,6 +455,28 @@
         "desc": {
           "en": "A community news site with local stories, events and people from around Brisbane.",
           "pt": "Um site de notícias comunitárias, com histórias locais, eventos e gente de toda Brisbane."
+        }
+      },
+      {
+        "name": {
+          "en": "Queensland Police News: Metropolitan Brisbane",
+          "pt": "Queensland Police News: Brisbane metropolitana"
+        },
+        "url": "https://mypolice.qld.gov.au/news/category/areas/metropolitan-brisbane",
+        "desc": {
+          "en": "Police news for the Brisbane districts: arrests, appeals for information, road safety and missing people.",
+          "pt": "Notícias da polícia para os distritos de Brisbane: prisões, pedidos de informação, segurança no trânsito e pessoas desaparecidas."
+        }
+      },
+      {
+        "name": {
+          "en": "10 News Queensland on Facebook",
+          "pt": "10 News Queensland no Facebook"
+        },
+        "url": "https://www.facebook.com/10NewsQLD",
+        "desc": {
+          "en": "Network 10's Queensland newsroom, with Brisbane stories through the day.",
+          "pt": "A redação de Queensland da Network 10, com notícias de Brisbane ao longo do dia."
         }
       },
       {

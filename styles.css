@@ -86,7 +86,7 @@ html.seen .curtain{display:none}
 /* the "Brisbane now" strip scrolls away; the logo row stays */
 .top{position:sticky;top:calc(-1 * var(--strip));z-index:800;background:var(--bg)}
 /* same wavy edge as the title bands, under the header */
-.top::after{content:'';position:absolute;left:0;right:0;bottom:-17px;height:18px;background:var(--bg);pointer-events:none;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 18' preserveAspectRatio='none'%3E%3Cpath d='M0,0 L1440,0 L1440,6 C1250,18 1100,2 900,9 C700,16 520,2 330,9 C190,14 90,6 0,10 Z'/%3E%3C/svg%3E") center/100% 100%;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 18' preserveAspectRatio='none'%3E%3Cpath d='M0,0 L1440,0 L1440,6 C1250,18 1100,2 900,9 C700,16 520,2 330,9 C190,14 90,6 0,10 Z'/%3E%3C/svg%3E") center/100% 100%}
+.top::after{content:'';position:absolute;left:0;right:0;bottom:-17px;height:18px;background:var(--bg);pointer-events:none;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 18' preserveAspectRatio='none'%3E%3Cpath d='M0,0 L1440,0 L1440,6 C1250,18 1100,2 900,9 C700,16 520,2 330,9 C190,14 90,6 0,10 Z'/%3E%3C/svg%3E") center/100% 100% no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 18' preserveAspectRatio='none'%3E%3Cpath d='M0,0 L1440,0 L1440,6 C1250,18 1100,2 900,9 C700,16 520,2 330,9 C190,14 90,6 0,10 Z'/%3E%3C/svg%3E") center/100% 100% no-repeat}
 .top-in{display:flex;align-items:center;gap:14px;min-height:var(--head);padding-top:12px}
 .logo{display:flex;align-items:center;gap:10px;color:var(--ink);flex:none}
 .logo:hover{text-decoration:none}
@@ -171,8 +171,8 @@ html.seen .curtain{display:none}
 .page-head{position:relative;isolation:isolate;color:var(--head-fg);padding-top:26px;padding-bottom:38px;margin-bottom:30px}
 .page-head::before{content:'';position:absolute;top:0;bottom:0;left:calc(50% - 50vw);right:calc(50% - 50vw);background:var(--head-bg);z-index:-1}
 .page-head::after{content:'';position:absolute;left:calc(50% - 50vw);right:calc(50% - 50vw);bottom:-17px;height:18px;z-index:-1;background:var(--head-bg);
-  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 18' preserveAspectRatio='none'%3E%3Cpath d='M0,0 L1440,0 L1440,6 C1250,18 1100,2 900,9 C700,16 520,2 330,9 C190,14 90,6 0,10 Z'/%3E%3C/svg%3E") center/100% 100%;
-  mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 18' preserveAspectRatio='none'%3E%3Cpath d='M0,0 L1440,0 L1440,6 C1250,18 1100,2 900,9 C700,16 520,2 330,9 C190,14 90,6 0,10 Z'/%3E%3C/svg%3E") center/100% 100%}
+  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 18' preserveAspectRatio='none'%3E%3Cpath d='M0,0 L1440,0 L1440,6 C1250,18 1100,2 900,9 C700,16 520,2 330,9 C190,14 90,6 0,10 Z'/%3E%3C/svg%3E") center/100% 100% no-repeat;
+  mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 18' preserveAspectRatio='none'%3E%3Cpath d='M0,0 L1440,0 L1440,6 C1250,18 1100,2 900,9 C700,16 520,2 330,9 C190,14 90,6 0,10 Z'/%3E%3C/svg%3E") center/100% 100% no-repeat}
 .page-head h1,.page-head .lede,.page-head .where,.page-head .count,.page-head .kind{color:inherit}
 .page-head .lede{font-size:1.2rem;max-width:62ch;opacity:.9}
 .page-head .where,.page-head .count{opacity:.85}
@@ -218,8 +218,8 @@ html.seen .curtain{display:none}
 /* hero (home) */
 .hero{position:relative;z-index:1;isolation:isolate;clip-path:inset(0 0 -40px 0);min-height:min(56vh,480px);display:flex;align-items:center;color:#fff;background:var(--blue)}
 .hero::after{content:'';position:absolute;left:0;right:0;bottom:-29px;height:30px;z-index:-1;background:inherit;
-  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 30' preserveAspectRatio='none'%3E%3Cpath d='M0,0 L1440,0 L1440,10 C1250,30 1100,3 900,15 C700,27 520,3 330,15 C190,23 90,10 0,17 Z'/%3E%3C/svg%3E") center/100% 100%;
-  mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 30' preserveAspectRatio='none'%3E%3Cpath d='M0,0 L1440,0 L1440,10 C1250,30 1100,3 900,15 C700,27 520,3 330,15 C190,23 90,10 0,17 Z'/%3E%3C/svg%3E") center/100% 100%}
+  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 30' preserveAspectRatio='none'%3E%3Cpath d='M0,0 L1440,0 L1440,10 C1250,30 1100,3 900,15 C700,27 520,3 330,15 C190,23 90,10 0,17 Z'/%3E%3C/svg%3E") center/100% 100% no-repeat;
+  mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 30' preserveAspectRatio='none'%3E%3Cpath d='M0,0 L1440,0 L1440,10 C1250,30 1100,3 900,15 C700,27 520,3 330,15 C190,23 90,10 0,17 Z'/%3E%3C/svg%3E") center/100% 100% no-repeat}
 [data-theme=dark] .hero{background:#1f46c2}
 .hero-in{position:relative;z-index:2;padding-top:56px;padding-bottom:28px;width:100%}
 /* the illustration is part of the hero background: it melts into the blue (top on phones, left on desktop) */
@@ -260,7 +260,7 @@ html.seen .curtain{display:none}
 .band.lime{background:var(--band-a)}
 /* the stats band under the hero ends with the same wave */
 .hero + .band{position:relative;z-index:1;padding-bottom:6px}
-.hero + .band::after{content:'';position:absolute;left:0;right:0;bottom:-17px;height:18px;background:inherit;pointer-events:none;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 18' preserveAspectRatio='none'%3E%3Cpath d='M0,0 L1440,0 L1440,6 C1250,18 1100,2 900,9 C700,16 520,2 330,9 C190,14 90,6 0,10 Z'/%3E%3C/svg%3E") center/100% 100%;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 18' preserveAspectRatio='none'%3E%3Cpath d='M0,0 L1440,0 L1440,6 C1250,18 1100,2 900,9 C700,16 520,2 330,9 C190,14 90,6 0,10 Z'/%3E%3C/svg%3E") center/100% 100%}
+.hero + .band::after{content:'';position:absolute;left:0;right:0;bottom:-17px;height:18px;background:inherit;pointer-events:none;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 18' preserveAspectRatio='none'%3E%3Cpath d='M0,0 L1440,0 L1440,6 C1250,18 1100,2 900,9 C700,16 520,2 330,9 C190,14 90,6 0,10 Z'/%3E%3C/svg%3E") center/100% 100% no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 18' preserveAspectRatio='none'%3E%3Cpath d='M0,0 L1440,0 L1440,6 C1250,18 1100,2 900,9 C700,16 520,2 330,9 C190,14 90,6 0,10 Z'/%3E%3C/svg%3E") center/100% 100% no-repeat}
 .band.cyan{background:var(--band-b)}
 .band.pink{background:var(--band-c)}
 .band h2{margin-bottom:18px}
@@ -742,8 +742,8 @@ table.edu-t td small,.her-list li small{text-transform:none;font-family:inherit;
 .band.lime,.band.cyan,.band.pink,.dyk-band{position:relative;z-index:1}
 .band.lime::before,.band.cyan::before,.band.pink::before,.dyk-band::before,
 .band.lime::after,.band.cyan::after,.band.pink::after,.dyk-band::after{content:'';position:absolute;left:0;right:0;height:18px;background:inherit;pointer-events:none}
-.band.lime::before,.band.cyan::before,.band.pink::before,.dyk-band::before{top:-17px;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 18' preserveAspectRatio='none'%3E%3Cpath d='M0,18 L1440,18 L1440,12 C1250,0 1100,16 900,9 C700,2 520,16 330,9 C190,4 90,12 0,8 Z'/%3E%3C/svg%3E") center/100% 100%;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 18' preserveAspectRatio='none'%3E%3Cpath d='M0,18 L1440,18 L1440,12 C1250,0 1100,16 900,9 C700,2 520,16 330,9 C190,4 90,12 0,8 Z'/%3E%3C/svg%3E") center/100% 100%}
-.band.lime::after,.band.cyan::after,.band.pink::after,.dyk-band::after{bottom:-17px;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 18' preserveAspectRatio='none'%3E%3Cpath d='M0,0 L1440,0 L1440,6 C1250,18 1100,2 900,9 C700,16 520,2 330,9 C190,14 90,6 0,10 Z'/%3E%3C/svg%3E") center/100% 100%;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 18' preserveAspectRatio='none'%3E%3Cpath d='M0,0 L1440,0 L1440,6 C1250,18 1100,2 900,9 C700,16 520,2 330,9 C190,14 90,6 0,10 Z'/%3E%3C/svg%3E") center/100% 100%}
+.band.lime::before,.band.cyan::before,.band.pink::before,.dyk-band::before{top:-17px;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 18' preserveAspectRatio='none'%3E%3Cpath d='M0,18 L1440,18 L1440,12 C1250,0 1100,16 900,9 C700,2 520,16 330,9 C190,4 90,12 0,8 Z'/%3E%3C/svg%3E") center/100% 100% no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 18' preserveAspectRatio='none'%3E%3Cpath d='M0,18 L1440,18 L1440,12 C1250,0 1100,16 900,9 C700,2 520,16 330,9 C190,4 90,12 0,8 Z'/%3E%3C/svg%3E") center/100% 100% no-repeat}
+.band.lime::after,.band.cyan::after,.band.pink::after,.dyk-band::after{bottom:-17px;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 18' preserveAspectRatio='none'%3E%3Cpath d='M0,0 L1440,0 L1440,6 C1250,18 1100,2 900,9 C700,16 520,2 330,9 C190,14 90,6 0,10 Z'/%3E%3C/svg%3E") center/100% 100% no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 18' preserveAspectRatio='none'%3E%3Cpath d='M0,0 L1440,0 L1440,6 C1250,18 1100,2 900,9 C700,16 520,2 330,9 C190,14 90,6 0,10 Z'/%3E%3C/svg%3E") center/100% 100% no-repeat}
 .hero + .band::before{top:-25px;height:26px}
 /* two coloured blocks in a row: a taller wave, so the curve still reads between two pale colours */
 :is(.band.lime,.band.cyan,.band.pink,.dyk-band) + :is(.band.lime,.band.cyan,.band.pink,.dyk-band)::before{top:-27px;height:28px}

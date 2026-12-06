@@ -38,6 +38,9 @@ import re
 import shutil
 import unicodedata
 from datetime import date, datetime
+from functools import lru_cache
+
+from PIL import Image
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, 'tools', 'data')
@@ -372,6 +375,18 @@ LEAFLET_CLUSTER = (LEAFLET +
                    '<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/leaflet.markercluster.min.js" defer></script>')
 
 
+@lru_cache(maxsize=None)
+def og_image_meta(url):
+    """Size and type of a share image: Facebook needs them to show the picture the first time a page is shared."""
+    local = os.path.join(ROOT, url[len(BASE):]) if url.startswith(BASE) else ''
+    if not os.path.exists(local):
+        return ''
+    with Image.open(local) as im:
+        (w, h), fmt = im.size, im.format.lower()
+    return (f'<meta property="og:image:width" content="{w}"/>\n<meta property="og:image:height" content="{h}"/>\n'
+            f'<meta property="og:image:type" content="image/{fmt}"/>\n')
+
+
 def head(lang, path, title, desc, ld=None, image=None, extra=''):
     rel = rel_prefix(path)
     url = BASE + served(path)
@@ -397,6 +412,7 @@ def head(lang, path, title, desc, ld=None, image=None, extra=''):
 <meta property="og:description" content="{esc(desc)}"/>
 <meta property="og:url" content="{url}"/>
 <meta property="og:image" content="{img}"/>
+{og_image_meta(img)}<meta property="og:image:alt" content="{esc(title)}"/>
 <meta property="og:site_name" content="{esc(T(UI['site'], lang))}"/>
 <meta property="og:locale" content="{'en_AU' if lang == 'en' else 'pt_BR'}"/>
 <meta name="twitter:card" content="summary_large_image"/>
