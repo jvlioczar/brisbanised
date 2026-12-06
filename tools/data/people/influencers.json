@@ -1,6 +1,6 @@
 {
  "group": "influencers",
- "checked": "2026-11-30",
+ "checked": "2026-12-06",
  "people": [
   {
    "name": "Macfarlane Bros (Lachlan and Austin Macfarlane)",
@@ -270,6 +270,47 @@
     {
      "t": "Chontel Duncan (@chontelduncan) — Instagram",
      "u": "https://www.instagram.com/chontelduncan"
+    }
+   ]
+  },
+  {
+   "name": "Katrina West",
+   "slug": "katrina-west",
+   "cat": "media",
+   "role": {
+    "en": "Presenter and content creator",
+    "pt": "Apresentadora e criadora de conteúdo"
+   },
+   "desc": {
+    "en": "A Brisbane-based presenter, actor and host, as she describes herself, best known on TikTok for acting duets and TV and film parodies; one of her 2022 Mean Girls duets passed a million likes. She also hosts the Hot Gal Walk Book Club. As of December 2026 she had close to 300,000 followers on TikTok and about 60,000 on Instagram.",
+    "pt": "Apresentadora, atriz e host baseada em Brisbane, como ela mesma se descreve, conhecida no TikTok por duetos de atuação e paródias de séries e filmes; um dueto de Meninas Malvadas, de 2022, passou de um milhão de curtidas. Também comanda o clube do livro Hot Gal Walk Book Club. Em dezembro de 2026 tinha perto de 300 mil seguidores no TikTok e cerca de 60 mil no Instagram."
+   },
+   "tie": {
+    "en": "Based in Brisbane, where she makes her videos",
+    "pt": "Mora em Brisbane, onde grava seus vídeos"
+   },
+   "links": [
+    {
+     "t": "Instagram",
+     "u": "https://www.instagram.com/katrinawest/"
+    },
+    {
+     "t": "TikTok",
+     "u": "https://www.tiktok.com/@katrina.west"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Top 20 TikTokers in Brisbane — Modash",
+     "u": "https://www.modash.io/find-influencers/tiktok/australia/brisbane"
+    },
+    {
+     "t": "Katrina West (@katrina.west) — TikTok",
+     "u": "https://www.tiktok.com/@katrina.west"
+    },
+    {
+     "t": "Katrina West (@katrinawest) — Instagram",
+     "u": "https://www.instagram.com/katrinawest/"
     }
    ]
   }
