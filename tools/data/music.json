@@ -4668,6 +4668,74 @@
     295,
     296
    ]
+  },
+  {
+   "slug": "headwreck",
+   "name": "Headwreck",
+   "formed": 2019,
+   "ended": null,
+   "g": [
+    "metal"
+   ],
+   "style": {
+    "en": "Metalcore, nu metal",
+    "pt": "Metalcore, nu metal"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "A Brisbane metalcore and nu-metal band formed around 2019; their 2025 EP Attitude Adjustment was their first release in the ARIA top 50, and in 2026 they signed with the label EMPIRE.",
+    "pt": "Banda de metalcore e nu metal de Brisbane formada por volta de 2019; o EP Attitude Adjustment, de 2025, foi o primeiro lançamento deles no top 50 da ARIA, e em 2026 assinaram com o selo EMPIRE."
+   },
+   "type": "band",
+   "notable": {
+    "t": "Attitude Adjustment",
+    "y": 2025,
+    "k": "ep"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Headwreck",
+   "src": [
+    297,
+    298,
+    299
+   ]
+  },
+  {
+   "slug": "the-amity-affliction",
+   "name": "The Amity Affliction",
+   "formed": 2003,
+   "ended": null,
+   "g": [
+    "metal"
+   ],
+   "style": {
+    "en": "Post-hardcore, metalcore",
+    "pt": "Post-hardcore, metalcore"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Formed by school friends in Gympie in 2003 and later described as a Brisbane-based band; four of their albums in a row went to number one on the ARIA chart.",
+    "pt": "Formada por amigos de escola em Gympie, em 2003, e depois descrita como uma banda baseada em Brisbane; quatro álbuns seguidos chegaram ao primeiro lugar da parada da ARIA."
+   },
+   "type": "band",
+   "notable": {
+    "t": "Let the Ocean Take Me",
+    "y": 2014,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/The_Amity_Affliction",
+   "src": [
+    300,
+    301,
+    302
+   ]
   }
  ],
  "sources": [
@@ -5858,6 +5926,30 @@
   {
    "t": "Continuing the family legacy, Jem Cassar-Daley is making her mark with music — NITV (SBS)",
    "u": "https://www.sbs.com.au/nitv/article/continuing-the-family-legacy-jem-cassar-daley-is-making-her-mark-with-music/oqbckpk7p"
+  },
+  {
+   "t": "Headwreck — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Headwreck"
+  },
+  {
+   "t": "Get to know Brisbane band Headwreck — The Music",
+   "u": "https://themusic.com.au/features/get-know-brisbane-band-headwreck-listen-their-ripper-let-it-feel/uO-gqq2sr64/24-11-22"
+  },
+  {
+   "t": "Brisbane nu-metal rising stars Headwreck join EMPIRE — The Music Network",
+   "u": "https://themusicnetwork.com/news/brisbane-nu-metal-rising-stars-headwreck-join-empire"
+  },
+  {
+   "t": "The Amity Affliction — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/The_Amity_Affliction"
+  },
+  {
+   "t": "The Amity Affliction biography — AllMusic",
+   "u": "https://www.allmusic.com/artist/the-amity-affliction-mn0000909931/biography"
+  },
+  {
+   "t": "The Amity Affliction — Sonicbids",
+   "u": "https://www.sonicbids.com/band/theamityaffliction/"
   }
  ],
  "checked": "2026-12-06"
