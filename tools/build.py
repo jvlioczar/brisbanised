@@ -41,6 +41,9 @@ from datetime import date, datetime
 from functools import lru_cache
 
 from PIL import Image
+import sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from music_page import music_page, music_index, music_llms, check_music, MUSIC  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, 'tools', 'data')
@@ -147,6 +150,7 @@ ROUTES = {
     'buildings': {'en': 'skyscrapers.html',   'pt': 'pt/arranha-ceus.html'},
     'sites':     {'en': 'websites.html',     'pt': 'pt/sites.html'},
     'people':    {'en': 'people.html',       'pt': 'pt/pessoas.html'},
+    'music':     {'en': 'music-artists.html', 'pt': 'pt/artistas-musicais.html'},
     'visit':     {'en': 'places.html',       'pt': 'pt/lugares.html'},
     'places':    {'en': 'landmarks.html',    'pt': 'pt/pontos-turisticos.html'},
     'parks':     {'en': 'parks.html',        'pt': 'pt/parques.html'},
@@ -183,7 +187,7 @@ DIRS = {'place': {'en': 'places', 'pt': 'pt/lugares'}, 'event': {'en': 'events',
         'beyond': {'en': 'beyond', 'pt': 'pt/arredores'}, 'council': {'en': 'councils', 'pt': 'pt/prefeituras'}, 'major': {'en': 'major-events', 'pt': 'pt/grandes-eventos'}}
 ITEMS = {'place': PLACES, 'event': EVENTS, 'post': POSTS, 'wildlife': ANIMAL_LIST, 'flora': PLANT_LIST, 'suburb': LOCS, 'beyond': NBS, 'council': GEO['lgas'], 'major': MAJOR_LIST}
 NAV_GROUPS = {
-    'know': ['history', 'facts', 'heritage', 'geography', 'buildings', 'people', 'climate', 'wildlife', 'flora', 'sites'],
+    'know': ['history', 'facts', 'heritage', 'geography', 'buildings', 'people', 'music', 'climate', 'wildlife', 'flora', 'sites'],
     'do': ['visit', 'places', 'parks', 'beaches', 'lookouts', 'museums', 'art', 'entertainment', 'dining', 'shopping', 'sport', 'dogs', 'events', 'bucket', 'map'],
     'live': ['live', 'calendar', 'transport', 'driving', 'weather', 'work', 'education', 'taxes', 'documents', 'waste', 'news'],
 }
@@ -456,7 +460,7 @@ def nav_links(lang, path, current):
         active = ' on' if current in keys else ''
         out.append(f'<div class="ng ng-{pillar}{active}" data-group>'
                    f'<button class="ngt" type="button" aria-expanded="false" aria-controls="ng-{pillar}">{esc(T(UI["pillars"][pillar], lang))}{CHEVRON}</button>'
-                   f'<div class="ng-menu" id="ng-{pillar}"><p class="ng-desc">{esc(T(UI["pillar_desc"][pillar], lang))}</p><div class="ng-links">{links}</div></div></div>')
+                   f'<div class="ng-menu" id="ng-{pillar}"><div class="ng-links">{links}</div></div></div>')
     for k in ('blog', 'about'):
         out.append(f'<div class="ng ng-solo ng-{k}"><a href="{rel}{ROUTES[k][lang]}"{" class=\"on\"" if k == current else ""}>{esc(nav_label(k, lang))}</a></div>')
     return ''.join(out)
@@ -2067,7 +2071,7 @@ def sites_page(lang):
 
 
 def az_entries(lang):
-    out = [(n, k, p) for g, n, k, p, x in index_entries(lang) if g not in ('section', 'school', 'building', 'dogs') and p != ROUTES['az'][lang]]
+    out = [(n, k, p) for g, n, k, p, x in index_entries(lang) if g not in ('section', 'school', 'building', 'dogs', 'music') and p != ROUTES['az'][lang]]
 
     def skey(n):
         n = re.sub(r'^(the|a|o|os|as)\s+', '', n.strip(), flags=re.I)
@@ -2345,6 +2349,7 @@ def index_entries(lang):
         add('council', council_name(g, lang), L('lga', lang), path_of('council', g, lang), g.get('seat', ''))
     for x in PEOPLE:
         add('person', x['name'], person_cat_label(x, lang), f"{ROUTES['people'][lang]}#{x['slug']}", T(x.get('role'), lang))
+    music_index(lang, add)
     for m in MAJOR_LIST:
         add('major', T(m['name'], lang), L('major_h', lang), path_of('major', m, lang), str(m.get('year', '')))
     for x in DOGS['rows']:
@@ -2408,6 +2413,7 @@ def llms():
     for s in SECTIONS:
         out.append(f"\n## {nav_label(s, 'en')} ({BASE}{ROUTES[s]['en']})\n")
         out += [f"- [{T(p['name'], 'en')}]({BASE}{path_of('place', p, 'en')}): {T(p.get('summary'), 'en')}" for p in PLACES if p['section'] == s]
+    out += music_llms()
     out.append(f"\n## {nav_label('dogs', 'en')} ({BASE}{ROUTES['dogs']['en']})\n")
     out += [f"- {T(x['name'], 'en')} ({'dog beach' if x['kind'] == 'beach' else 'dog park'}, {x.get('suburb', '')}): {T(x.get('note'), 'en')}" for x in DOGS['rows']]
     out.append(f"\n## {nav_label('events', 'en')} ({BASE}{ROUTES['events']['en']})\n")
@@ -2514,7 +2520,7 @@ def check_people():
 
 
 def main():
-    probs = check() + check_subtxt() + check_people()
+    probs = check() + check_subtxt() + check_people() + check_music()
     for p in probs:
         print('WARN', p)
     clean()
@@ -2547,6 +2553,7 @@ def main():
             animal_page(a, lg)
         sites_page(lg)
         people_page(lg)
+        music_page(lg)
         education_page(lg)
         dogs_page(lg)
         heritage_page(lg)

@@ -184,6 +184,12 @@ def main(path):
         check_animals(data, probs)
     elif name == 'dogs.json':
         check_dogs(data, probs)
+    elif name == 'music.json':  # Music artists page: the checks live next to the page (tools/music_page.py)
+        sys.path.insert(0, HERE)
+        from music_page import check_music
+        sources(data.get('sources'), 'music', probs)
+        probs += check_music(data)
+        print(f'{len(data.get("rows") or [])} rows')
     elif isinstance(data, dict) and 'neighbours' in data:
         check_neighbours(data, probs)
     elif isinstance(data, list):

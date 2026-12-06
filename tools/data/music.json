@@ -1,0 +1,5864 @@
+{
+ "intro": {
+  "en": "Brisbane has a habit of sending music out into the world. The Bee Gees found their harmonies in Redcliffe in the late 1950s, the Saints put out one of the earliest punk singles in 1976, and the Go-Betweens, Powderfinger, Savage Garden and Ball Park Music all started here, as did singers as different as Keith Urban, Kate Miller-Heidke, Thelma Plum and Sycco. Community radio 4ZZZ, the venues of Fortitude Valley and West End, and triple j's Unearthed keep new names coming.\n\nThis table brings together solo artists, musical groups and bands that started in Greater Brisbane or made their name while based here: singers, songwriters, producers and conductors, and also bands, duos, family acts, orchestras, choirs and ensembles. Solo artists who also have an entry on the People page link to it, and band members with an entry there are listed under their band. Every artist has at least two sources, numbered in the last column. A span that ends in a question mark means we found no recent news and no announcement that the act had stopped.",
+  "pt": "Brisbane tem o costume de exportar música. Os Bee Gees acharam suas harmonias em Redcliffe no fim dos anos 1950, os Saints lançaram em 1976 um dos primeiros singles de punk, e Go-Betweens, Powderfinger, Savage Garden e Ball Park Music começaram aqui, assim como cantores tão diferentes quanto Keith Urban, Kate Miller-Heidke, Thelma Plum e Sycco. A rádio comunitária 4ZZZ, as casas de show de Fortitude Valley e West End e o Unearthed, da rádio triple j, continuam revelando nomes novos.\n\nEsta tabela reúne artistas solo, grupos musicais e bandas que começaram na Grande Brisbane ou ficaram conhecidos enquanto moravam aqui: cantores, compositores, produtores e regentes, e também bandas, duplas, grupos de irmãos, orquestras, corais e conjuntos. Os artistas solo que também estão na página Pessoas levam até ela, e os integrantes de bandas que têm verbete lá aparecem embaixo da banda. Cada artista tem pelo menos duas fontes, numeradas na última coluna. Um período que termina em ponto de interrogação quer dizer que não achamos notícias recentes nem anúncio de fim."
+ },
+ "rows": [
+  {
+   "slug": "brisbane-municipal-concert-band",
+   "name": "Brisbane Municipal Concert Band",
+   "formed": 1903,
+   "ended": null,
+   "g": [
+    "classical"
+   ],
+   "style": {
+    "en": "Concert band",
+    "pt": "Banda de concerto"
+   },
+   "kind": {
+    "en": "Concert band",
+    "pt": "Banda de concerto"
+   },
+   "area": "Fortitude Valley",
+   "fact": {
+    "en": "Founded in 1903 as the Valley Concert Band; unlike most bands of its day it always had woodwinds as well as brass.",
+    "pt": "Fundada em 1903 como Valley Concert Band; diferente da maioria das bandas da época, sempre teve madeiras além dos metais."
+   },
+   "type": "group",
+   "wiki": "https://en.wikipedia.org/wiki/Brisbane_Municipal_Concert_Band",
+   "website": "http://bmcb.org.au",
+   "src": [
+    184,
+    185
+   ]
+  },
+  {
+   "slug": "billo-smith",
+   "name": "Billo Smith",
+   "type": "solo",
+   "person": "billo-smith",
+   "formed": 1927,
+   "ended": 1973,
+   "g": [
+    "jazz"
+   ],
+   "style": {
+    "en": "Dance band",
+    "pt": "Orquestra de baile"
+   },
+   "kind": {
+    "en": "Bandleader",
+    "pt": "Líder de banda"
+   },
+   "area": "Brisbane",
+   "wiki": "https://en.wikipedia.org/wiki/Billo_Smith",
+   "src": [
+    256,
+    257
+   ]
+  },
+  {
+   "slug": "harold-blair",
+   "name": "Harold Blair",
+   "type": "solo",
+   "person": "harold-blair",
+   "formed": 1945,
+   "ended": 1976,
+   "g": [
+    "classical"
+   ],
+   "style": {
+    "en": "Opera and concert song",
+    "pt": "Ópera e canto de concerto"
+   },
+   "kind": {
+    "en": "Tenor",
+    "pt": "Tenor"
+   },
+   "area": "Ipswich",
+   "wiki": "https://en.wikipedia.org/wiki/Harold_Blair",
+   "src": [
+    222,
+    223,
+    224
+   ]
+  },
+  {
+   "slug": "patrick-thomas-conductor",
+   "name": "Patrick Thomas",
+   "type": "solo",
+   "person": "patrick-thomas-conductor",
+   "formed": 1947,
+   "ended": 2017,
+   "g": [
+    "classical"
+   ],
+   "style": {
+    "en": "Orchestral",
+    "pt": "Orquestral"
+   },
+   "kind": {
+    "en": "Conductor",
+    "pt": "Regente"
+   },
+   "area": "Brisbane",
+   "wiki": "https://en.wikipedia.org/wiki/Patrick_Thomas_(conductor)",
+   "src": [
+    258,
+    259
+   ]
+  },
+  {
+   "slug": "queensland-symphony-orchestra",
+   "name": "Queensland Symphony Orchestra",
+   "formed": 1947,
+   "ended": null,
+   "g": [
+    "classical"
+   ],
+   "style": {
+    "en": "Classical",
+    "pt": "Clássica"
+   },
+   "kind": {
+    "en": "Orchestra",
+    "pt": "Orquestra"
+   },
+   "area": "South Bank",
+   "fact": {
+    "en": "Its first public concert was on 26 March 1947 at Brisbane City Hall, for an audience of about 2,500.",
+    "pt": "O primeiro concerto público foi em 26 de março de 1947, na prefeitura de Brisbane, para cerca de 2.500 pessoas."
+   },
+   "type": "group",
+   "wiki": "https://en.wikipedia.org/wiki/Queensland_Symphony_Orchestra",
+   "website": "https://www.qso.com.au/",
+   "src": [
+    188,
+    189
+   ]
+  },
+  {
+   "slug": "billy-thorpe",
+   "name": "Billy Thorpe",
+   "type": "solo",
+   "person": "billy-thorpe",
+   "formed": 1956,
+   "ended": 2007,
+   "g": [
+    "rock"
+   ],
+   "style": {
+    "en": "Rock",
+    "pt": "Rock"
+   },
+   "kind": {
+    "en": "Singer and guitarist",
+    "pt": "Cantor e guitarrista"
+   },
+   "area": "Brisbane",
+   "notable": {
+    "t": "Most People I Know (Think That I'm Crazy)",
+    "k": "song"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Billy_Thorpe",
+   "src": [
+    239,
+    240,
+    241
+   ]
+  },
+  {
+   "slug": "bee-gees",
+   "name": "Bee Gees",
+   "formed": 1958,
+   "ended": 2012,
+   "g": [
+    "pop"
+   ],
+   "style": {
+    "en": "Pop and disco",
+    "pt": "Pop e disco"
+   },
+   "kind": {
+    "en": "Family group",
+    "pt": "Grupo de irmãos"
+   },
+   "area": "Redcliffe",
+   "fact": {
+    "en": "The Gibb brothers grew up in Redcliffe and started performing there; they had their first Australian hits before moving back to Britain in 1967.",
+    "pt": "Os irmãos Gibb cresceram em Redcliffe e começaram a se apresentar lá; tiveram os primeiros sucessos na Austrália antes de voltar à Grã-Bretanha em 1967."
+   },
+   "type": "group",
+   "members": [
+    "barry-gibb",
+    "robin-gibb",
+    "maurice-gibb"
+   ],
+   "notable": {
+    "t": "Saturday Night Fever",
+    "y": 1977,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Bee_Gees",
+   "website": "https://www.beegees.com",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "lobby-loyde",
+   "name": "Lobby Loyde",
+   "type": "solo",
+   "person": "lobby-loyde",
+   "formed": 1959,
+   "ended": 2006,
+   "g": [
+    "rock"
+   ],
+   "style": {
+    "en": "Hard rock",
+    "pt": "Hard rock"
+   },
+   "kind": {
+    "en": "Guitarist",
+    "pt": "Guitarrista"
+   },
+   "area": "Brisbane",
+   "wiki": "https://en.wikipedia.org/wiki/Lobby_Loyde",
+   "src": [
+    242,
+    243,
+    244,
+    241
+   ]
+  },
+  {
+   "slug": "donald-shanks",
+   "name": "Donald Shanks",
+   "type": "solo",
+   "person": "donald-shanks",
+   "formed": 1964,
+   "ended": 2004,
+   "g": [
+    "classical"
+   ],
+   "style": {
+    "en": "Opera",
+    "pt": "Ópera"
+   },
+   "kind": {
+    "en": "Bass",
+    "pt": "Baixo"
+   },
+   "area": "Brisbane",
+   "wiki": "https://en.wikipedia.org/wiki/Donald_Shanks_(bass-baritone)",
+   "src": [
+    260,
+    261
+   ]
+  },
+  {
+   "slug": "the-pleazers",
+   "name": "The Pleazers",
+   "formed": 1964,
+   "ended": 1967,
+   "g": [
+    "rock",
+    "soul"
+   ],
+   "style": {
+    "en": "Beat and R&B",
+    "pt": "Beat e R&B"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Started in Brisbane as a backing band, the G-Men, then moved to Sydney and on to New Zealand in 1965, where they made their name.",
+    "pt": "Começou em Brisbane como banda de apoio, os G-Men, depois foi para Sydney e em 1965 para a Nova Zelândia, onde ficou conhecida."
+   },
+   "type": "band",
+   "notable": {
+    "t": "Definitely Pleazers",
+    "y": 1966,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/The_Pleazers",
+   "src": [
+    4,
+    5
+   ]
+  },
+  {
+   "slug": "the-purple-hearts",
+   "name": "The Purple Hearts",
+   "formed": 1964,
+   "ended": 1967,
+   "g": [
+    "soul",
+    "rock"
+   ],
+   "style": {
+    "en": "R&B and rock",
+    "pt": "R&B e rock"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Formed in 1964 with Mick Hadley singing and Barry Lyde, later known as Lobby Loyde, on guitar; they moved to Melbourne in 1966.",
+    "pt": "Formada em 1964 com Mick Hadley no vocal e Barry Lyde, depois conhecido como Lobby Loyde, na guitarra; mudou-se para Melbourne em 1966."
+   },
+   "type": "band",
+   "members": [
+    "lobby-loyde"
+   ],
+   "notable": {
+    "t": "Early in the Morning",
+    "y": 1966,
+    "k": "song"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/The_Purple_Hearts_(Australian_band)",
+   "src": [
+    2,
+    3
+   ]
+  },
+  {
+   "slug": "railroad-gin",
+   "name": "Railroad Gin",
+   "formed": 1968,
+   "ended": 1977,
+   "g": [
+    "soul",
+    "rock"
+   ],
+   "style": {
+    "en": "Soul and R&B",
+    "pt": "Soul e R&B"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Their 1974 single \"A Matter of Time\", sung by Carol Lloyd, went to No. 1 in Brisbane.",
+    "pt": "O single \"A Matter of Time\", de 1974, cantado por Carol Lloyd, chegou ao 1º lugar em Brisbane."
+   },
+   "type": "band",
+   "notable": {
+    "t": "A Matter of Time",
+    "y": 1974,
+    "k": "song"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Railroad_Gin",
+   "src": [
+    6,
+    7
+   ]
+  },
+  {
+   "slug": "ed-kuepper",
+   "name": "Ed Kuepper",
+   "type": "solo",
+   "person": "ed-kuepper",
+   "formed": 1973,
+   "ended": null,
+   "g": [
+    "punk",
+    "rock"
+   ],
+   "style": {
+    "en": "Punk and rock",
+    "pt": "Punk e rock"
+   },
+   "kind": {
+    "en": "Guitarist and songwriter",
+    "pt": "Guitarrista e compositor"
+   },
+   "area": "Brisbane",
+   "wiki": "https://en.wikipedia.org/wiki/Ed_Kuepper",
+   "src": [
+    228,
+    229,
+    230
+   ]
+  },
+  {
+   "slug": "the-saints",
+   "name": "The Saints",
+   "formed": 1973,
+   "ended": 2022,
+   "g": [
+    "punk",
+    "rock"
+   ],
+   "style": {
+    "en": "Punk rock",
+    "pt": "Punk rock"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Oxley",
+   "fact": {
+    "en": "Pioneers of punk who, when no venue would book them, ran their own club in a Petrie Terrace sharehouse; \"(I'm) Stranded\" came out in 1976 on their own label.",
+    "pt": "Pioneiros do punk que, sem lugar para tocar, abriram o próprio clube numa casa compartilhada em Petrie Terrace; \"(I'm) Stranded\" saiu em 1976 pelo selo da própria banda."
+   },
+   "type": "band",
+   "members": [
+    "chris-bailey",
+    "ed-kuepper"
+   ],
+   "notable": {
+    "t": "(I'm) Stranded",
+    "y": 1976,
+    "k": "song"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/The_Saints_(Australian_band)",
+   "src": [
+    8,
+    9
+   ]
+  },
+  {
+   "slug": "chris-bailey",
+   "name": "Chris Bailey",
+   "type": "solo",
+   "person": "chris-bailey",
+   "formed": 1976,
+   "ended": 2022,
+   "g": [
+    "punk"
+   ],
+   "style": {
+    "en": "Punk rock",
+    "pt": "Punk rock"
+   },
+   "kind": {
+    "en": "Singer",
+    "pt": "Cantor"
+   },
+   "area": "Inala",
+   "notable": {
+    "t": "(I'm) Stranded",
+    "y": 1976,
+    "k": "song"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Chris_Bailey_(musician,_born_1956)",
+   "src": [
+    203,
+    204,
+    205
+   ]
+  },
+  {
+   "slug": "the-leftovers",
+   "name": "The Leftovers",
+   "formed": 1976,
+   "ended": 1979,
+   "g": [
+    "punk"
+   ],
+   "style": {
+    "en": "Punk rock",
+    "pt": "Punk rock"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Sandgate",
+   "fact": {
+    "en": "Five friends from Sandgate whose only record, a 1979 EP, is counted among the classics of Australian punk.",
+    "pt": "Cinco amigos de Sandgate cujo único disco, um EP de 1979, é considerado um clássico do punk australiano."
+   },
+   "type": "band",
+   "notable": {
+    "t": "Cigarettes and Alcohol",
+    "y": 1979,
+    "k": "ep"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/The_Leftovers_(Australian_band)",
+   "src": [
+    10,
+    11
+   ]
+  },
+  {
+   "slug": "the-survivors",
+   "name": "The Survivors",
+   "formed": 1976,
+   "ended": 1978,
+   "g": [
+    "punk",
+    "rock"
+   ],
+   "style": {
+    "en": "Punk and garage rock",
+    "pt": "Punk e garage rock"
+   },
+   "kind": {
+    "en": "Trio",
+    "pt": "Trio"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Began as a party band called Rat Salad and released \"Baby Come Back\" on their own label in 1977.",
+    "pt": "Começou como uma banda de festas chamada Rat Salad e lançou \"Baby Come Back\" pelo próprio selo em 1977."
+   },
+   "type": "band",
+   "notable": {
+    "t": "Baby Come Back",
+    "y": 1977,
+    "k": "song"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/The_Survivors_(Australian_band)",
+   "src": [
+    12,
+    13
+   ]
+  },
+  {
+   "slug": "grant-mclennan",
+   "name": "Grant McLennan",
+   "type": "solo",
+   "person": "grant-mclennan",
+   "formed": 1977,
+   "ended": 2006,
+   "g": [
+    "indie"
+   ],
+   "style": {
+    "en": "Indie rock",
+    "pt": "Rock indie"
+   },
+   "kind": {
+    "en": "Singer-songwriter",
+    "pt": "Cantor e compositor"
+   },
+   "area": "Brisbane",
+   "notable": {
+    "t": "Cattle and Cane",
+    "y": 1983,
+    "k": "song"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Grant_McLennan",
+   "src": [
+    201,
+    202
+   ]
+  },
+  {
+   "slug": "robert-forster",
+   "name": "Robert Forster",
+   "type": "solo",
+   "person": "robert-forster",
+   "formed": 1977,
+   "ended": null,
+   "g": [
+    "indie"
+   ],
+   "style": {
+    "en": "Indie rock",
+    "pt": "Rock indie"
+   },
+   "kind": {
+    "en": "Singer-songwriter",
+    "pt": "Cantor e compositor"
+   },
+   "area": "Brisbane",
+   "notable": {
+    "t": "Streets of Your Town",
+    "k": "song"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Robert_Forster_(musician)",
+   "src": [
+    199,
+    200
+   ]
+  },
+  {
+   "slug": "the-go-betweens",
+   "name": "The Go-Betweens",
+   "formed": 1977,
+   "ended": 2006,
+   "g": [
+    "indie",
+    "pop"
+   ],
+   "style": {
+    "en": "Indie pop",
+    "pt": "Pop indie"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Formed by Robert Forster and Grant McLennan; the Go Between Bridge over the Brisbane River, opened in 2010, is named after them.",
+    "pt": "Criada por Robert Forster e Grant McLennan; a ponte Go Between, sobre o rio Brisbane, aberta em 2010, leva o nome da banda."
+   },
+   "type": "band",
+   "members": [
+    "robert-forster",
+    "grant-mclennan",
+    "lindy-morrison",
+    "robert-vickers",
+    "john-willsteed"
+   ],
+   "notable": {
+    "t": "16 Lovers Lane",
+    "y": 1988,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/The_Go-Betweens",
+   "src": [
+    14,
+    15
+   ]
+  },
+  {
+   "slug": "the-riptides",
+   "name": "The Riptides",
+   "formed": 1977,
+   "ended": 1991,
+   "g": [
+    "pop",
+    "rock"
+   ],
+   "style": {
+    "en": "Power pop and new wave",
+    "pt": "Power pop e new wave"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Started as the Grudge, a band of University of Queensland architecture students, and became the Riptides in 1979.",
+    "pt": "Começou como the Grudge, uma banda de estudantes de arquitetura da Universidade de Queensland, e virou the Riptides em 1979."
+   },
+   "type": "band",
+   "notable": {
+    "t": "Tomorrow's Tears",
+    "y": 1980,
+    "k": "song"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/The_Riptides",
+   "src": [
+    16,
+    17
+   ]
+  },
+  {
+   "slug": "the-apartments",
+   "name": "The Apartments",
+   "formed": 1978,
+   "ended": null,
+   "g": [
+    "indie",
+    "pop"
+   ],
+   "style": {
+    "en": "Indie and chamber pop",
+    "pt": "Pop indie e de câmara"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "The project of songwriter Peter Milton Walsh, born in the Brisbane scene that followed the Saints; its tenth album came out in 2025.",
+    "pt": "O projeto do compositor Peter Milton Walsh, nascido na cena de Brisbane que veio depois dos Saints; o décimo disco saiu em 2025."
+   },
+   "type": "band",
+   "notable": {
+    "t": "The Evening Visits... and Stays for Years",
+    "y": 1985,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/The_Apartments",
+   "website": "http://www.theapartments-music.com/",
+   "src": [
+    18,
+    19
+   ]
+  },
+  {
+   "slug": "fun-things",
+   "name": "Fun Things",
+   "formed": 1979,
+   "ended": 1980,
+   "g": [
+    "punk"
+   ],
+   "style": {
+    "en": "Punk rock",
+    "pt": "Punk rock"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "High-school friends whose only EP, paid for with money borrowed from a parent, is now one of the most sought-after Australian punk records.",
+    "pt": "Amigos de escola cujo único EP, pago com dinheiro emprestado pelos pais de um deles, hoje é um dos discos de punk australiano mais procurados."
+   },
+   "type": "band",
+   "notable": {
+    "t": "Fun Things",
+    "y": 1980,
+    "k": "ep"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Fun_Things",
+   "src": [
+    20,
+    21
+   ]
+  },
+  {
+   "slug": "the-screaming-tribesmen",
+   "name": "The Screaming Tribesmen",
+   "formed": 1981,
+   "ended": 2012,
+   "g": [
+    "rock",
+    "punk"
+   ],
+   "style": {
+    "en": "Garage rock and power pop",
+    "pt": "Garage rock e power pop"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Their song \"I've Got a Feeling\" was played on MTV and on more than 200 American radio stations.",
+    "pt": "A música \"I've Got a Feeling\" tocou na MTV e em mais de 200 rádios americanas."
+   },
+   "type": "band",
+   "notable": {
+    "t": "I've Got a Feeling",
+    "y": 1987,
+    "k": "song"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/The_Screaming_Tribesmen",
+   "src": [
+    22,
+    23
+   ]
+  },
+  {
+   "slug": "tex-perkins",
+   "name": "Tex Perkins",
+   "type": "solo",
+   "person": "tex-perkins",
+   "formed": 1982,
+   "ended": null,
+   "g": [
+    "rock"
+   ],
+   "style": {
+    "en": "Rock and country",
+    "pt": "Rock e country"
+   },
+   "kind": {
+    "en": "Singer",
+    "pt": "Cantor"
+   },
+   "area": "Brisbane",
+   "wiki": "https://en.wikipedia.org/wiki/Tex_Perkins",
+   "src": [
+    245,
+    246,
+    247
+   ]
+  },
+  {
+   "slug": "diana-doherty",
+   "name": "Diana Doherty",
+   "type": "solo",
+   "person": "diana-doherty",
+   "formed": 1985,
+   "ended": null,
+   "g": [
+    "classical"
+   ],
+   "style": {
+    "en": "Classical",
+    "pt": "Clássica"
+   },
+   "kind": {
+    "en": "Oboist",
+    "pt": "Oboísta"
+   },
+   "area": "Brisbane",
+   "wiki": "https://en.wikipedia.org/wiki/Diana_Doherty",
+   "src": [
+    262,
+    263
+   ]
+  },
+  {
+   "slug": "lisa-gasteen",
+   "name": "Lisa Gasteen",
+   "type": "solo",
+   "person": "lisa-gasteen",
+   "formed": 1985,
+   "ended": null,
+   "g": [
+    "classical"
+   ],
+   "style": {
+    "en": "Opera",
+    "pt": "Ópera"
+   },
+   "kind": {
+    "en": "Soprano",
+    "pt": "Soprano"
+   },
+   "area": "Brisbane",
+   "unclear": 2011,
+   "wiki": "https://en.wikipedia.org/wiki/Lisa_Gasteen",
+   "src": [
+    220,
+    221
+   ]
+  },
+  {
+   "slug": "boxcar",
+   "name": "Boxcar",
+   "formed": 1986,
+   "ended": 1997,
+   "g": [
+    "electronic",
+    "pop"
+   ],
+   "style": {
+    "en": "Synth pop and techno",
+    "pt": "Synth pop e techno"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "An electronic group that played live wearing gas masks; three of its singles made the top 20 of the US dance chart.",
+    "pt": "Grupo eletrônico que tocava ao vivo com máscaras de gás; três de seus singles entraram no top 20 da parada de dance dos Estados Unidos."
+   },
+   "type": "band",
+   "notable": {
+    "t": "Freemason (You Broke the Promise)",
+    "y": 1988,
+    "k": "song"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Boxcar_(band)",
+   "src": [
+    24,
+    25
+   ]
+  },
+  {
+   "slug": "camerata",
+   "name": "Camerata – Queensland's Chamber Orchestra",
+   "formed": 1987,
+   "ended": null,
+   "g": [
+    "classical"
+   ],
+   "style": {
+    "en": "Chamber music",
+    "pt": "Música de câmara"
+   },
+   "kind": {
+    "en": "Orchestra",
+    "pt": "Orquestra"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Founded in 1987 as an ensemble for young musicians, it has been a professional string orchestra since 2005 and plays without a conductor.",
+    "pt": "Fundada em 1987 como conjunto de jovens músicos, é uma orquestra de cordas profissional desde 2005 e toca sem regente."
+   },
+   "type": "group",
+   "website": "https://camerata.net.au/",
+   "src": [
+    190,
+    191
+   ]
+  },
+  {
+   "slug": "indecent-obsession",
+   "name": "Indecent Obsession",
+   "formed": 1987,
+   "ended": 1995,
+   "g": [
+    "pop"
+   ],
+   "style": {
+    "en": "Pop rock",
+    "pt": "Pop rock"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Named after a Colleen McCullough novel; their first single, \"Say Goodbye\", reached No. 6 in Australia in 1989.",
+    "pt": "O nome vem de um romance de Colleen McCullough; o primeiro single, \"Say Goodbye\", chegou ao 6º lugar na Austrália em 1989."
+   },
+   "type": "band",
+   "notable": {
+    "t": "Say Goodbye",
+    "y": 1989,
+    "k": "song"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Indecent_Obsession",
+   "src": [
+    26,
+    27,
+    28
+   ]
+  },
+  {
+   "slug": "kev-carmody",
+   "name": "Kev Carmody",
+   "type": "solo",
+   "formed": 1987,
+   "ended": null,
+   "g": [
+    "folk"
+   ],
+   "style": {
+    "en": "Folk and country",
+    "pt": "Folk e country"
+   },
+   "kind": {
+    "en": "Singer-songwriter",
+    "pt": "Cantor e compositor"
+   },
+   "area": "St Lucia",
+   "fact": {
+    "en": "His protest songs first reached listeners on 4ZZZ while he was studying at the University of Queensland in the 1980s.",
+    "pt": "Suas canções de protesto chegaram ao público pela 4ZZZ quando ele estudava na Universidade de Queensland, nos anos 1980."
+   },
+   "notable": {
+    "t": "From Little Things Big Things Grow",
+    "y": 1991,
+    "k": "song"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Kev_Carmody",
+   "website": "https://kevcarmody.com.au",
+   "src": [
+    291,
+    292
+   ]
+  },
+  {
+   "slug": "bernard-fanning",
+   "name": "Bernard Fanning",
+   "type": "solo",
+   "person": "bernard-fanning",
+   "formed": 1989,
+   "ended": null,
+   "g": [
+    "rock",
+    "folk"
+   ],
+   "style": {
+    "en": "Rock and folk",
+    "pt": "Rock e folk"
+   },
+   "kind": {
+    "en": "Singer-songwriter",
+    "pt": "Cantor e compositor"
+   },
+   "area": "Toowong",
+   "notable": {
+    "t": "Tea & Sympathy",
+    "y": 2005,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Bernard_Fanning",
+   "src": [
+    209,
+    210,
+    211,
+    212
+   ]
+  },
+  {
+   "slug": "custard",
+   "name": "Custard",
+   "formed": 1989,
+   "ended": null,
+   "g": [
+    "indie",
+    "rock"
+   ],
+   "style": {
+    "en": "Indie rock",
+    "pt": "Rock indie"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Started as Custard Gun in 1989, fronted by David McCormack, later the voice of Bandit in Bluey; the clip for \"Girls Like That\" won an ARIA Award in 1999.",
+    "pt": "Começou como Custard Gun em 1989, com David McCormack no vocal, que depois virou a voz do Bandit em Bluey; o clipe de \"Girls Like That\" ganhou um prêmio ARIA em 1999."
+   },
+   "type": "band",
+   "members": [
+    "david-mccormack"
+   ],
+   "notable": {
+    "t": "Girls Like That (Don't Go for Guys Like Us)",
+    "y": 1998,
+    "k": "song"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Custard_(Australian_band)",
+   "website": "http://www.custardband.com/",
+   "src": [
+    29,
+    30,
+    31
+   ]
+  },
+  {
+   "slug": "darren-middleton",
+   "name": "Darren Middleton",
+   "type": "solo",
+   "person": "darren-middleton",
+   "formed": 1989,
+   "ended": null,
+   "g": [
+    "rock"
+   ],
+   "style": {
+    "en": "Alternative rock",
+    "pt": "Rock alternativo"
+   },
+   "kind": {
+    "en": "Guitarist and songwriter",
+    "pt": "Guitarrista e compositor"
+   },
+   "area": "Brisbane",
+   "notable": {
+    "t": "Translations",
+    "y": 2013,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Darren_Middleton",
+   "src": [
+    248,
+    249
+   ]
+  },
+  {
+   "slug": "keith-urban",
+   "name": "Keith Urban",
+   "type": "solo",
+   "person": "keith-urban",
+   "formed": 1989,
+   "ended": null,
+   "g": [
+    "folk"
+   ],
+   "style": {
+    "en": "Country",
+    "pt": "Country"
+   },
+   "kind": {
+    "en": "Singer and guitarist",
+    "pt": "Cantor e guitarrista"
+   },
+   "area": "Caboolture",
+   "wiki": "https://en.wikipedia.org/wiki/Keith_Urban",
+   "src": [
+    213,
+    214,
+    215,
+    216
+   ]
+  },
+  {
+   "slug": "powderfinger",
+   "name": "Powderfinger",
+   "formed": 1989,
+   "ended": null,
+   "g": [
+    "rock"
+   ],
+   "style": {
+    "en": "Alternative rock",
+    "pt": "Rock alternativo"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Collected 18 ARIA Awards over their career, which puts them among the most awarded bands in Australia.",
+    "pt": "Ganhou 18 prêmios ARIA ao longo da carreira, o que a coloca entre as bandas mais premiadas da Austrália."
+   },
+   "type": "band",
+   "members": [
+    "bernard-fanning",
+    "darren-middleton",
+    "ian-haug",
+    "john-collins",
+    "jon-coghill"
+   ],
+   "notable": {
+    "t": "Odyssey Number Five",
+    "y": 2000,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Powderfinger",
+   "website": "https://powderfinger.com",
+   "src": [
+    32,
+    33
+   ]
+  },
+  {
+   "slug": "gina-g",
+   "name": "Gina G",
+   "type": "solo",
+   "person": "gina-g",
+   "formed": 1990,
+   "ended": 2011,
+   "g": [
+    "pop",
+    "electronic"
+   ],
+   "style": {
+    "en": "Pop and Eurodance",
+    "pt": "Pop e eurodance"
+   },
+   "kind": {
+    "en": "Singer",
+    "pt": "Cantora"
+   },
+   "area": "Brisbane",
+   "notable": {
+    "t": "Ooh Aah... Just a Little Bit",
+    "y": 1996,
+    "k": "song"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Gina_G",
+   "src": [
+    252,
+    253
+   ]
+  },
+  {
+   "slug": "purple-avengers",
+   "name": "Purple Avengers",
+   "formed": 1990,
+   "ended": null,
+   "g": [
+    "rock",
+    "indie"
+   ],
+   "style": {
+    "en": "Psychedelic and indie rock",
+    "pt": "Rock psicodélico e indie"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "A 1990s Brisbane band that came back in 2016 with A Storm of Years, its first studio album in more than ten years.",
+    "pt": "Banda de Brisbane dos anos 1990 que voltou em 2016 com A Storm of Years, seu primeiro disco de estúdio em mais de dez anos."
+   },
+   "type": "band",
+   "unclear": 2016,
+   "notable": {
+    "t": "Starlights Journey Home",
+    "y": 1992,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Purple_Avengers",
+   "website": "http://purpleavengers.com/",
+   "src": [
+    34,
+    35
+   ]
+  },
+  {
+   "slug": "troy-cassar-daley",
+   "name": "Troy Cassar-Daley",
+   "type": "solo",
+   "formed": 1990,
+   "ended": null,
+   "g": [
+    "folk"
+   ],
+   "style": {
+    "en": "Country",
+    "pt": "Country"
+   },
+   "kind": {
+    "en": "Singer and guitarist",
+    "pt": "Cantor e guitarrista"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Raised in Grafton, New South Wales, he has long kept his family home in Brisbane.",
+    "pt": "Criado em Grafton, Nova Gales do Sul, mantém há muitos anos a casa da família em Brisbane."
+   },
+   "notable": {
+    "t": "Beyond the Dancing",
+    "y": 1995,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Troy_Cassar-Daley",
+   "website": "https://www.troycassardaley.com.au",
+   "src": [
+    293,
+    294
+   ]
+  },
+  {
+   "slug": "vision-four-5",
+   "name": "Vision Four 5",
+   "formed": 1990,
+   "ended": 1997,
+   "g": [
+    "electronic"
+   ],
+   "style": {
+    "en": "Techno and house",
+    "pt": "Techno e house"
+   },
+   "kind": {
+    "en": "Electronic group",
+    "pt": "Grupo de eletrônica"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Started by music technology students at the Queensland Conservatorium, it built its live shows around video that reacted to the performers.",
+    "pt": "Criado por alunos de tecnologia musical do Conservatório de Queensland, montava os shows em torno de vídeos que reagiam aos músicos no palco."
+   },
+   "type": "group",
+   "notable": {
+    "t": "Everything You Need",
+    "y": 1993,
+    "k": "song"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Vision_Four_5",
+   "src": [
+    36,
+    37
+   ]
+  },
+  {
+   "slug": "budd",
+   "name": "Budd",
+   "formed": 1991,
+   "ended": null,
+   "g": [
+    "rock"
+   ],
+   "style": {
+    "en": "Stoner rock and grunge",
+    "pt": "Stoner rock e grunge"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Started in Brisbane in the early 1990s; the line-up of later years is based in Melbourne.",
+    "pt": "Começou em Brisbane no início dos anos 1990; a formação dos anos seguintes mora em Melbourne."
+   },
+   "type": "band",
+   "notable": {
+    "t": "Ovit",
+    "y": 1996,
+    "k": "ep"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Budd_(band)",
+   "src": [
+    40,
+    41
+   ]
+  },
+  {
+   "slug": "isis",
+   "name": "Isis",
+   "formed": 1991,
+   "ended": 1998,
+   "g": [
+    "folk",
+    "electronic"
+   ],
+   "style": {
+    "en": "Folk, acoustic pop and trip hop",
+    "pt": "Folk, pop acústico e trip hop"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "A feminist and queer band of the 1990s whose sound went from acoustic folk to funk and electronica over three records.",
+    "pt": "Banda feminista e queer dos anos 1990 cujo som foi do folk acústico ao funk e à eletrônica ao longo de três discos."
+   },
+   "type": "band",
+   "notable": {
+    "t": "Missionary and Other Positions",
+    "y": 1996,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Isis_(Australian_band)",
+   "src": [
+    50,
+    51
+   ]
+  },
+  {
+   "slug": "misery",
+   "name": "Misery",
+   "formed": 1991,
+   "ended": 2005,
+   "g": [
+    "metal"
+   ],
+   "style": {
+    "en": "Death metal",
+    "pt": "Death metal"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "One of the first death metal bands in Australia, started in Brisbane in 1991; it split in 2005 and has come back for occasional reunions.",
+    "pt": "Uma das primeiras bandas de death metal da Austrália, criada em Brisbane em 1991; acabou em 2005 e volta de vez em quando para reencontros."
+   },
+   "type": "band",
+   "notable": {
+    "t": "A Necessary Evil",
+    "y": 1993,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Misery_(band)",
+   "src": [
+    42,
+    43
+   ]
+  },
+  {
+   "slug": "not-from-there",
+   "name": "Not from There",
+   "formed": 1991,
+   "ended": 2001,
+   "g": [
+    "indie",
+    "rock"
+   ],
+   "style": {
+    "en": "Indie rock",
+    "pt": "Rock indie"
+   },
+   "kind": {
+    "en": "Trio",
+    "pt": "Trio"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Started in London in 1991 and moved to Brisbane soon after; their debut album Sand on Seven won an ARIA Award in 1999.",
+    "pt": "Surgiu em Londres em 1991 e logo se mudou para Brisbane; o primeiro disco, Sand on Seven, ganhou um prêmio ARIA em 1999."
+   },
+   "type": "band",
+   "notable": {
+    "t": "Sand on Seven",
+    "y": 1998,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Not_from_There",
+   "src": [
+    48,
+    49
+   ]
+  },
+  {
+   "slug": "pangaea",
+   "name": "Pangaea",
+   "formed": 1991,
+   "ended": null,
+   "g": [
+    "punk",
+    "metal"
+   ],
+   "style": {
+    "en": "Punk and metal",
+    "pt": "Punk e metal"
+   },
+   "kind": {
+    "en": "Trio",
+    "pt": "Trio"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "The first trio had Ben Ely, later a founder of Regurgitator, and drummer Dave Atkins; it reunited for the Dead of Winter festival.",
+    "pt": "O primeiro trio tinha Ben Ely, depois um dos fundadores do Regurgitator, e o baterista Dave Atkins; a banda voltou a tocar no festival Dead of Winter."
+   },
+   "type": "band",
+   "members": [
+    "ben-ely"
+   ],
+   "unclear": 2018,
+   "notable": {
+    "t": "Freibentos",
+    "y": 1997,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Pangaea_(band)",
+   "src": [
+    44,
+    45
+   ]
+  },
+  {
+   "slug": "screamfeeder",
+   "name": "Screamfeeder",
+   "formed": 1991,
+   "ended": null,
+   "g": [
+    "indie",
+    "rock"
+   ],
+   "style": {
+    "en": "Indie rock",
+    "pt": "Rock indie"
+   },
+   "kind": {
+    "en": "Trio",
+    "pt": "Trio"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Formed in mid-1991; their first album, Flour, came out the following year and they were still releasing records in the 2020s.",
+    "pt": "Formada em meados de 1991; o primeiro disco, Flour, saiu no ano seguinte, e a banda ainda lançava discos nos anos 2020."
+   },
+   "type": "band",
+   "notable": {
+    "t": "Kitten Licks",
+    "y": 1996,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Screamfeeder",
+   "website": "https://screamfeeder.com/",
+   "src": [
+    38,
+    39
+   ]
+  },
+  {
+   "slug": "the-onyas",
+   "name": "The Onyas",
+   "formed": 1991,
+   "ended": null,
+   "g": [
+    "punk"
+   ],
+   "style": {
+    "en": "Punk rock",
+    "pt": "Punk rock"
+   },
+   "kind": {
+    "en": "Trio",
+    "pt": "Trio"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Three friends who grew up in Brisbane; their first gig was at the 1991 Queensland Rock Awards, and they later moved to Melbourne.",
+    "pt": "Três amigos que cresceram em Brisbane; o primeiro show foi no Queensland Rock Awards de 1991, e depois a banda se mudou para Melbourne."
+   },
+   "type": "band",
+   "notable": {
+    "t": "Get Shitfaced with The Onyas",
+    "y": 1997,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/The_Onyas",
+   "src": [
+    46,
+    47
+   ]
+  },
+  {
+   "slug": "darren-hayes",
+   "name": "Darren Hayes",
+   "type": "solo",
+   "person": "darren-hayes",
+   "formed": 1993,
+   "ended": null,
+   "g": [
+    "pop"
+   ],
+   "style": {
+    "en": "Pop",
+    "pt": "Pop"
+   },
+   "kind": {
+    "en": "Singer-songwriter",
+    "pt": "Cantor e compositor"
+   },
+   "area": "Brisbane",
+   "notable": {
+    "t": "Truly Madly Deeply",
+    "y": 1997,
+    "k": "song"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Darren_Hayes",
+   "src": [
+    206,
+    207,
+    208
+   ]
+  },
+  {
+   "slug": "minimum-chips",
+   "name": "Minimum Chips",
+   "formed": 1993,
+   "ended": 2007,
+   "g": [
+    "indie",
+    "pop"
+   ],
+   "style": {
+    "en": "Indie pop",
+    "pt": "Pop indie"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Began in Brisbane and moved to Melbourne after the 1998 EP Swish.",
+    "pt": "Começou em Brisbane e foi para Melbourne depois do EP Swish, de 1998."
+   },
+   "type": "band",
+   "notable": {
+    "t": "Kitchen Tea Thankyou",
+    "y": 2005,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Minimum_Chips",
+   "src": [
+    56,
+    57
+   ]
+  },
+  {
+   "slug": "regurgitator",
+   "name": "Regurgitator",
+   "formed": 1993,
+   "ended": null,
+   "g": [
+    "rock",
+    "electronic"
+   ],
+   "style": {
+    "en": "Alternative rock and electronica",
+    "pt": "Rock alternativo e eletrônica"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Their album Unit won five ARIA Awards in 1998, Album of the Year among them.",
+    "pt": "O disco Unit ganhou cinco prêmios ARIA em 1998, entre eles o de álbum do ano."
+   },
+   "type": "band",
+   "members": [
+    "quan-yeomans",
+    "ben-ely"
+   ],
+   "notable": {
+    "t": "Unit",
+    "y": 1997,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Regurgitator",
+   "website": "https://regurgitator.net/",
+   "src": [
+    52,
+    53
+   ]
+  },
+  {
+   "slug": "savage-garden",
+   "name": "Savage Garden",
+   "formed": 1993,
+   "ended": 2001,
+   "g": [
+    "pop"
+   ],
+   "style": {
+    "en": "Pop",
+    "pt": "Pop"
+   },
+   "kind": {
+    "en": "Duo",
+    "pt": "Dupla"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "The duo of Darren Hayes and Daniel Jones; \"Truly Madly Deeply\" went to No. 1 on the US Billboard chart.",
+    "pt": "A dupla de Darren Hayes e Daniel Jones; \"Truly Madly Deeply\" chegou ao 1º lugar da parada americana da Billboard."
+   },
+   "type": "group",
+   "members": [
+    "darren-hayes",
+    "daniel-jones"
+   ],
+   "notable": {
+    "t": "Truly Madly Deeply",
+    "y": 1997,
+    "k": "song"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Savage_Garden",
+   "website": "https://savagegarden.com",
+   "src": [
+    54,
+    55
+   ]
+  },
+  {
+   "slug": "the-australian-voices",
+   "name": "The Australian Voices",
+   "formed": 1993,
+   "ended": null,
+   "g": [
+    "classical"
+   ],
+   "style": {
+    "en": "Choral",
+    "pt": "Coral"
+   },
+   "kind": {
+    "en": "Choir",
+    "pt": "Coral"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "A choir founded in 1993 and resident at the Queensland Conservatorium; it set Julia Gillard's 2012 misogyny speech to music.",
+    "pt": "Coral fundado em 1993, residente no Conservatório de Queensland; musicou o discurso de Julia Gillard contra a misoginia, de 2012."
+   },
+   "type": "group",
+   "notable": {
+    "t": "Not Now, Not Ever!",
+    "y": 2012,
+    "k": "song"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/The_Australian_Voices",
+   "website": "https://www.theaustralianvoices.com",
+   "src": [
+    192,
+    193
+   ]
+  },
+  {
+   "slug": "native-ryme-syndicate",
+   "name": "Native Ryme Syndicate",
+   "formed": 1994,
+   "ended": null,
+   "g": [
+    "hiphop"
+   ],
+   "style": {
+    "en": "Hip hop",
+    "pt": "Hip-hop"
+   },
+   "kind": {
+    "en": "Hip hop group",
+    "pt": "Grupo de hip-hop"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "An Indigenous hip hop group that won Most Promising New Talent at the 1998 Deadly Awards, before moving to Sydney.",
+    "pt": "Grupo indígena de hip-hop que ganhou o prêmio de revelação no Deadly Awards de 1998, antes de se mudar para Sydney."
+   },
+   "type": "group",
+   "notable": {
+    "t": "The Debut Recordings Volume 1",
+    "y": 2012,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Native_Ryme_Syndicate",
+   "src": [
+    82,
+    83
+   ]
+  },
+  {
+   "slug": "portal",
+   "name": "Portal",
+   "formed": 1994,
+   "ended": null,
+   "g": [
+    "metal"
+   ],
+   "style": {
+    "en": "Experimental death metal",
+    "pt": "Death metal experimental"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Founded in 1994, the band plays a dense mix of death and black metal, with members who perform masked under stage names.",
+    "pt": "Fundada em 1994, mistura death e black metal num som denso, e os integrantes tocam mascarados, com nomes artísticos."
+   },
+   "type": "band",
+   "notable": {
+    "t": "Vexovoid",
+    "y": 2013,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Portal_(band)",
+   "src": [
+    58,
+    59
+   ]
+  },
+  {
+   "slug": "sixfthick",
+   "name": "Six Ft Hick",
+   "formed": 1995,
+   "ended": 2024,
+   "g": [
+    "rock",
+    "punk"
+   ],
+   "style": {
+    "en": "Swamp rock and punk",
+    "pt": "Swamp rock e punk"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Fronted by the brothers Ben and Geoff Corbett, it was part of the Brisbane scene for more than twenty years.",
+    "pt": "Liderada pelos irmãos Ben e Geoff Corbett, fez parte da cena de Brisbane por mais de vinte anos."
+   },
+   "type": "band",
+   "notable": {
+    "t": "Chicken",
+    "y": 2000,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Six_Ft_Hick",
+   "src": [
+    62,
+    63
+   ]
+  },
+  {
+   "slug": "speedstar",
+   "name": "Speedstar",
+   "formed": 1995,
+   "ended": 2006,
+   "g": [
+    "rock"
+   ],
+   "style": {
+    "en": "Alternative rock",
+    "pt": "Rock alternativo"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "A five-piece that put out two albums on EMI; the second, Forget the Sun, Just Hold On (2004), reached No. 59 in Australia.",
+    "pt": "Quinteto que lançou dois discos pela EMI; o segundo, Forget the Sun, Just Hold On (2004), chegou ao 59º lugar na Austrália."
+   },
+   "type": "band",
+   "notable": {
+    "t": "Bruises You Can Touch",
+    "y": 2002,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Speedstar",
+   "src": [
+    60,
+    61
+   ]
+  },
+  {
+   "slug": "broken-head",
+   "name": "Broken Head",
+   "formed": 1996,
+   "ended": null,
+   "g": [
+    "electronic",
+    "soul"
+   ],
+   "style": {
+    "en": "Dub",
+    "pt": "Dub"
+   },
+   "kind": {
+    "en": "Trio",
+    "pt": "Trio"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Grew out of a long jam session with Regurgitator bassist Ben Ely, and recorded for the Brisbane label Valve.",
+    "pt": "Nasceu de uma longa jam com o baixista do Regurgitator, Ben Ely, e gravou pela gravadora Valve, de Brisbane."
+   },
+   "type": "band",
+   "members": [
+    "ben-ely"
+   ],
+   "notable": {
+    "t": "Locarno",
+    "y": 2000,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Broken_Head",
+   "src": [
+    72,
+    73
+   ]
+  },
+  {
+   "slug": "katie-noonan",
+   "name": "Katie Noonan",
+   "type": "solo",
+   "formed": 1996,
+   "ended": null,
+   "g": [
+    "jazz",
+    "pop"
+   ],
+   "style": {
+    "en": "Jazz and pop",
+    "pt": "Jazz e pop"
+   },
+   "kind": {
+    "en": "Singer-songwriter",
+    "pt": "Cantora e compositora"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "She started out fronting George, the band she formed in Brisbane in 1996, before recording under her own name.",
+    "pt": "Começou como vocalista do George, banda que formou em Brisbane em 1996, antes de gravar com o próprio nome."
+   },
+   "notable": {
+    "t": "Skin",
+    "y": 2007,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Katie_Noonan",
+   "website": "https://www.katienoonan.com",
+   "src": [
+    268,
+    269
+   ]
+  },
+  {
+   "slug": "resin-dogs",
+   "name": "Resin Dogs",
+   "formed": 1996,
+   "ended": null,
+   "g": [
+    "hiphop",
+    "soul"
+   ],
+   "style": {
+    "en": "Hip hop and funk",
+    "pt": "Hip-hop e funk"
+   },
+   "kind": {
+    "en": "Hip hop group",
+    "pt": "Grupo de hip-hop"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Their records come out on Hydrofunk, a Brisbane hip hop label started by members of the group.",
+    "pt": "Os discos saem pela Hydrofunk, gravadora de hip-hop de Brisbane criada por integrantes do grupo."
+   },
+   "type": "group",
+   "notable": {
+    "t": "Grand Theft Audio",
+    "y": 2000,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Resin_Dogs",
+   "src": [
+    66,
+    67
+   ]
+  },
+  {
+   "slug": "rhubarb",
+   "name": "Rhubarb",
+   "formed": 1996,
+   "ended": 2006,
+   "g": [
+    "rock"
+   ],
+   "style": {
+    "en": "Alternative rock",
+    "pt": "Rock alternativo"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Made three albums between 1999 and 2005; \"Exerciser\" came in at No. 20 in triple j's Hottest 100 of 1999.",
+    "pt": "Gravou três discos entre 1999 e 2005; \"Exerciser\" ficou em 20º no Hottest 100 da rádio triple j em 1999."
+   },
+   "type": "band",
+   "notable": {
+    "t": "Exerciser",
+    "y": 1999,
+    "k": "song"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Rhubarb_(band)",
+   "website": "http://www.rhubarbmusic.com/",
+   "src": [
+    70,
+    71
+   ]
+  },
+  {
+   "slug": "stringmansassy",
+   "name": "Stringmansassy",
+   "formed": 1996,
+   "ended": null,
+   "g": [
+    "jazz",
+    "folk"
+   ],
+   "style": {
+    "en": "Jazz and folk",
+    "pt": "Jazz e folk"
+   },
+   "kind": {
+    "en": "Duo",
+    "pt": "Dupla"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "A duo that started out in the Brisbane music scene and, after a ten-year break, returned to the stage in 2026.",
+    "pt": "Dupla que começou na cena musical de Brisbane e, depois de dez anos parada, voltou aos palcos em 2026."
+   },
+   "type": "group",
+   "notable": {
+    "t": "Beautiful Day",
+    "y": 2003,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Stringmansassy",
+   "src": [
+    68,
+    69
+   ]
+  },
+  {
+   "slug": "george",
+   "name": "george",
+   "formed": 1996,
+   "ended": 2005,
+   "g": [
+    "rock",
+    "pop"
+   ],
+   "style": {
+    "en": "Rock",
+    "pt": "Rock"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Fronted by the siblings Katie and Tyrone Noonan; their first album, Polyserena, entered the Australian chart at No. 1.",
+    "pt": "Liderada pelos irmãos Katie e Tyrone Noonan; o primeiro disco, Polyserena, estreou em 1º lugar na parada australiana."
+   },
+   "type": "band",
+   "notable": {
+    "t": "Polyserena",
+    "y": 2002,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/George_(band)",
+   "src": [
+    64,
+    65
+   ]
+  },
+  {
+   "slug": "astriaal",
+   "name": "Astriaal",
+   "formed": 1997,
+   "ended": null,
+   "g": [
+    "metal"
+   ],
+   "style": {
+    "en": "Black metal",
+    "pt": "Black metal"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Formed as a three-piece in the winter of 1997, it became one of the best-known black metal bands in Australia.",
+    "pt": "Formada como trio no inverno de 1997, tornou-se uma das bandas de black metal mais conhecidas da Austrália."
+   },
+   "type": "band",
+   "notable": {
+    "t": "Renascent Misanthropy",
+    "y": 2003,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Astriaal",
+   "src": [
+    80,
+    81
+   ]
+  },
+  {
+   "slug": "elixir",
+   "name": "Elixir",
+   "formed": 1997,
+   "ended": null,
+   "g": [
+    "jazz"
+   ],
+   "style": {
+    "en": "Jazz",
+    "pt": "Jazz"
+   },
+   "kind": {
+    "en": "Trio",
+    "pt": "Trio"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "A jazz trio with singer Katie Noonan; First Seed Ripening won the ARIA Award for Best Jazz Album in 2011.",
+    "pt": "Trio de jazz com a cantora Katie Noonan; First Seed Ripening ganhou o prêmio ARIA de melhor disco de jazz em 2011."
+   },
+   "type": "band",
+   "notable": {
+    "t": "First Seed Ripening",
+    "y": 2011,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Elixir_(Australian_band)",
+   "src": [
+    74,
+    75
+   ]
+  },
+  {
+   "slug": "far-out-corporation",
+   "name": "Far Out Corporation",
+   "formed": 1997,
+   "ended": 2000,
+   "g": [
+    "rock",
+    "pop"
+   ],
+   "style": {
+    "en": "Rock",
+    "pt": "Rock"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Led by Grant McLennan of the Go-Betweens, with Ian Haug of Powderfinger; their only album was recorded in Brisbane in 1998.",
+    "pt": "Liderada por Grant McLennan, dos Go-Betweens, com Ian Haug, do Powderfinger; o único disco foi gravado em Brisbane em 1998."
+   },
+   "type": "band",
+   "members": [
+    "grant-mclennan",
+    "ian-haug"
+   ],
+   "notable": {
+    "t": "FOC",
+    "y": 1998,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Far_Out_Corporation",
+   "src": [
+    78,
+    79
+   ]
+  },
+  {
+   "slug": "small-mercies",
+   "name": "Small Mercies",
+   "formed": 1997,
+   "ended": 2010,
+   "g": [
+    "rock",
+    "pop"
+   ],
+   "style": {
+    "en": "Alternative and pop rock",
+    "pt": "Rock alternativo e pop rock"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Their single \"Innocent\" reached the Australian top 40 and was nominated for an ARIA Award in 2007.",
+    "pt": "O single \"Innocent\" entrou no top 40 australiano e concorreu a um prêmio ARIA em 2007."
+   },
+   "type": "band",
+   "notable": {
+    "t": "Innocent",
+    "y": 2007,
+    "k": "song"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Small_Mercies",
+   "src": [
+    76,
+    77
+   ]
+  },
+  {
+   "slug": "topology",
+   "name": "Topology",
+   "formed": 1997,
+   "ended": null,
+   "g": [
+    "classical"
+   ],
+   "style": {
+    "en": "Contemporary classical",
+    "pt": "Clássica contemporânea"
+   },
+   "kind": {
+    "en": "Ensemble",
+    "pt": "Conjunto"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "A Brisbane quintet between classical and pop; it won a national Classical Music Award in 2009.",
+    "pt": "Quinteto de Brisbane entre o erudito e o pop; ganhou um prêmio nacional de música clássica em 2009."
+   },
+   "type": "group",
+   "notable": {
+    "t": "Share House",
+    "y": 2014,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Topology_(musical_ensemble)",
+   "website": "http://topologymusic.com/",
+   "src": [
+    182,
+    183
+   ]
+  },
+  {
+   "slug": "kate-miller-heidke",
+   "name": "Kate Miller-Heidke",
+   "type": "solo",
+   "person": "kate-miller-heidke",
+   "formed": 1998,
+   "ended": null,
+   "g": [
+    "pop",
+    "folk",
+    "classical"
+   ],
+   "style": {
+    "en": "Pop, folk and opera",
+    "pt": "Pop, folk e ópera"
+   },
+   "kind": {
+    "en": "Singer-songwriter",
+    "pt": "Cantora e compositora"
+   },
+   "area": "Brisbane",
+   "notable": {
+    "t": "Zero Gravity",
+    "y": 2019,
+    "k": "song"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Kate_Miller-Heidke",
+   "src": [
+    196,
+    197,
+    198
+   ]
+  },
+  {
+   "slug": "sekiden",
+   "name": "Sekiden",
+   "formed": 1998,
+   "ended": 2007,
+   "g": [
+    "pop",
+    "electronic"
+   ],
+   "style": {
+    "en": "Synth pop",
+    "pt": "Synth pop"
+   },
+   "kind": {
+    "en": "Trio",
+    "pt": "Trio"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "A trio led by Seja Vogel on keyboards and vocals; their first album, Junior Fiction, came out in 2003.",
+    "pt": "Trio com Seja Vogel nos teclados e na voz; o primeiro disco, Junior Fiction, saiu em 2003."
+   },
+   "type": "band",
+   "notable": {
+    "t": "Junior Fiction",
+    "y": 2003,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Sekiden",
+   "src": [
+    84,
+    85
+   ]
+  },
+  {
+   "slug": "giants-of-science",
+   "name": "Giants of Science",
+   "formed": 1999,
+   "ended": null,
+   "g": [
+    "rock",
+    "indie"
+   ],
+   "style": {
+    "en": "Geek rock",
+    "pt": "Geek rock"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "A cult band that calls its music \"nerd-core\"; it celebrated twenty years with a show at the Crowbar in 2018.",
+    "pt": "Banda cult que chama o próprio som de \"nerd-core\"; comemorou vinte anos com um show no Crowbar em 2018."
+   },
+   "type": "band",
+   "notable": {
+    "t": "Here Is the Punishment",
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Giants_of_Science",
+   "src": [
+    86,
+    87
+   ]
+  },
+  {
+   "slug": "the-butterfly-effect",
+   "name": "The Butterfly Effect",
+   "formed": 1999,
+   "ended": null,
+   "g": [
+    "rock",
+    "metal"
+   ],
+   "style": {
+    "en": "Alternative rock and metal",
+    "pt": "Rock e metal alternativos"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Their second album, Imago, entered the Australian chart at No. 2 in 2006.",
+    "pt": "O segundo disco, Imago, estreou em 2º lugar na parada australiana em 2006."
+   },
+   "type": "band",
+   "notable": {
+    "t": "Imago",
+    "y": 2006,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/The_Butterfly_Effect_(band)",
+   "website": "https://thebutterflyeffectband.com.au",
+   "src": [
+    88,
+    89
+   ]
+  },
+  {
+   "slug": "halfway",
+   "name": "Halfway",
+   "formed": 2000,
+   "ended": null,
+   "g": [
+    "folk",
+    "indie"
+   ],
+   "style": {
+    "en": "Alt-country and indie rock",
+    "pt": "Alt-country e rock indie"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Its songwriters come from Rockhampton; the band won the Grant McLennan Fellowship, a Queensland songwriting award, in 2008.",
+    "pt": "Os compositores vêm de Rockhampton; a banda ganhou em 2008 a Grant McLennan Fellowship, bolsa de composição de Queensland."
+   },
+   "type": "band",
+   "members": [
+    "john-willsteed"
+   ],
+   "notable": {
+    "t": "Any Old Love",
+    "y": 2014,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Halfway_(band)",
+   "website": "https://halfway.com.au/",
+   "src": [
+    90,
+    91
+   ]
+  },
+  {
+   "slug": "the-boat-people",
+   "name": "The Boat People",
+   "formed": 2000,
+   "ended": null,
+   "g": [
+    "indie",
+    "pop"
+   ],
+   "style": {
+    "en": "Indie pop",
+    "pt": "Pop indie"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "A Brisbane quartet whose albums also came out in the United States; the last, Dear Darkly, was released in 2010.",
+    "pt": "Quarteto de Brisbane cujos discos também saíram nos Estados Unidos; o último, Dear Darkly, foi lançado em 2010."
+   },
+   "type": "band",
+   "unclear": 2010,
+   "notable": {
+    "t": "Chandeliers",
+    "y": 2008,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/The_Boat_People_(band)",
+   "website": "http://www.theboaties.com/",
+   "src": [
+    92,
+    93
+   ]
+  },
+  {
+   "slug": "butterfingers",
+   "name": "Butterfingers",
+   "formed": 2001,
+   "ended": null,
+   "g": [
+    "hiphop",
+    "rock"
+   ],
+   "style": {
+    "en": "Rap rock",
+    "pt": "Rap rock"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "A hip hop band put together for a gig at the Zoo in Fortitude Valley; Breakfast at Fatboys (2004) is their best-known record.",
+    "pt": "Banda de hip-hop montada para um show no Zoo, em Fortitude Valley; Breakfast at Fatboys (2004) é o disco mais conhecido."
+   },
+   "type": "band",
+   "notable": {
+    "t": "Breakfast at Fatboys",
+    "y": 2004,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Butterfingers_(Australian_band)",
+   "website": "http://www.butterfingers.info",
+   "src": [
+    94,
+    95
+   ]
+  },
+  {
+   "slug": "pete-murray",
+   "name": "Pete Murray",
+   "type": "solo",
+   "formed": 2001,
+   "ended": null,
+   "g": [
+    "folk",
+    "rock"
+   ],
+   "style": {
+    "en": "Folk rock",
+    "pt": "Folk rock"
+   },
+   "kind": {
+    "en": "Singer-songwriter",
+    "pt": "Cantor e compositor"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "He moved to Brisbane from Chinchilla at 16 and started out playing venues such as The Zoo.",
+    "pt": "Mudou-se de Chinchilla para Brisbane aos 16 anos e começou tocando em casas como o The Zoo."
+   },
+   "notable": {
+    "t": "Feeler",
+    "y": 2003,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Pete_Murray_(Australian_musician)",
+   "website": "https://petemurray.com",
+   "src": [
+    270,
+    271
+   ]
+  },
+  {
+   "slug": "statler-and-waldorf",
+   "name": "Statler & Waldorf",
+   "formed": 2001,
+   "ended": 2006,
+   "g": [
+    "electronic"
+   ],
+   "style": {
+    "en": "House and breaks",
+    "pt": "House e breaks"
+   },
+   "kind": {
+    "en": "Duo",
+    "pt": "Dupla"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "A Brisbane electronic duo; Paul Kelly sang as a guest on a track of their 2004 EP Collusions.",
+    "pt": "Dupla de música eletrônica de Brisbane; Paul Kelly cantou como convidado numa faixa do EP Collusions, de 2004."
+   },
+   "type": "group",
+   "notable": {
+    "t": "AndroNovaVirus",
+    "y": 2005,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Statler_%26_Waldorf_(musicians)",
+   "website": "http://statlerandwaldorf.com",
+   "src": [
+    96,
+    97
+   ]
+  },
+  {
+   "slug": "iron-on",
+   "name": "Iron On",
+   "formed": 2002,
+   "ended": 2009,
+   "g": [
+    "indie",
+    "rock"
+   ],
+   "style": {
+    "en": "Indie rock",
+    "pt": "Rock indie"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Started by Kate Cooper and Ross Hope, who met at university and named the band after a Superchunk song.",
+    "pt": "Criada por Kate Cooper e Ross Hope, que se conheceram na universidade e batizaram a banda com o nome de uma música do Superchunk."
+   },
+   "type": "band",
+   "notable": {
+    "t": "Oh the Romance",
+    "y": 2005,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Iron_On_(band)",
+   "src": [
+    100,
+    101
+   ]
+  },
+  {
+   "slug": "the-grates",
+   "name": "The Grates",
+   "formed": 2002,
+   "ended": 2020,
+   "g": [
+    "indie",
+    "pop"
+   ],
+   "style": {
+    "en": "Indie rock",
+    "pt": "Rock indie"
+   },
+   "kind": {
+    "en": "Trio",
+    "pt": "Trio"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Four songs from their first album made triple j's Hottest 100 of 2006.",
+    "pt": "Quatro músicas do primeiro disco entraram no Hottest 100 da triple j em 2006."
+   },
+   "type": "band",
+   "notable": {
+    "t": "Gravity Won't Get You High",
+    "y": 2006,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/The_Grates",
+   "website": "https://thegrates.com/",
+   "src": [
+    98,
+    99
+   ]
+  },
+  {
+   "slug": "banawurun",
+   "name": "Banawurun",
+   "formed": 2004,
+   "ended": null,
+   "g": [
+    "soul",
+    "pop"
+   ],
+   "style": {
+    "en": "Soul and pop",
+    "pt": "Soul e pop"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "An Indigenous band that, under its earlier name Troy n Trevelyn & The Tribe, was named Band of the Year at the 2006 Deadly Awards.",
+    "pt": "Banda indígena que, com o nome anterior Troy n Trevelyn & The Tribe, foi eleita a banda do ano no Deadly Awards de 2006."
+   },
+   "type": "band",
+   "notable": {
+    "t": "Power to the People",
+    "y": 2007,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Banawurun",
+   "src": [
+    110,
+    111
+   ]
+  },
+  {
+   "slug": "dead-letter-circus",
+   "name": "Dead Letter Circus",
+   "formed": 2004,
+   "ended": null,
+   "g": [
+    "rock"
+   ],
+   "style": {
+    "en": "Progressive and alternative rock",
+    "pt": "Rock progressivo e alternativo"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Grew out of an earlier Brisbane band, Ochre; their first album entered the Australian chart at No. 2 in 2010.",
+    "pt": "Nasceu de uma banda anterior de Brisbane, a Ochre; o primeiro disco estreou em 2º lugar na parada australiana em 2010."
+   },
+   "type": "band",
+   "unclear": 2021,
+   "notable": {
+    "t": "This Is the Warning",
+    "y": 2010,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Dead_Letter_Circus",
+   "website": "http://www.deadlettercircus.com",
+   "src": [
+    102,
+    103
+   ]
+  },
+  {
+   "slug": "the-gin-club",
+   "name": "The Gin Club",
+   "formed": 2004,
+   "ended": null,
+   "g": [
+    "folk",
+    "indie"
+   ],
+   "style": {
+    "en": "Folk rock and alt-country",
+    "pt": "Folk rock e alt-country"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Most members met at an open-mic night in a Brisbane pub; their double album Junk won Queensland Music Awards.",
+    "pt": "A maioria dos integrantes se conheceu numa noite de microfone aberto num pub de Brisbane; o álbum duplo Junk ganhou prêmios Queensland Music Awards."
+   },
+   "type": "band",
+   "notable": {
+    "t": "Junk",
+    "y": 2008,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/The_Gin_Club",
+   "src": [
+    108,
+    109
+   ]
+  },
+  {
+   "slug": "the-veronicas",
+   "name": "The Veronicas",
+   "formed": 2004,
+   "ended": null,
+   "g": [
+    "pop"
+   ],
+   "style": {
+    "en": "Pop and pop rock",
+    "pt": "Pop e pop rock"
+   },
+   "kind": {
+    "en": "Duo",
+    "pt": "Dupla"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "The identical twins Lisa and Jessica Origliasso, who split their time between Los Angeles and their home town, Brisbane.",
+    "pt": "As gêmeas idênticas Lisa e Jessica Origliasso, que dividem o tempo entre Los Angeles e a cidade natal, Brisbane."
+   },
+   "type": "group",
+   "members": [
+    "jessica-origliasso",
+    "lisa-origliasso"
+   ],
+   "notable": {
+    "t": "Hook Me Up",
+    "y": 2007,
+    "k": "song"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/The_Veronicas",
+   "website": "https://theveronicas.com",
+   "src": [
+    104,
+    105
+   ]
+  },
+  {
+   "slug": "violent-soho",
+   "name": "Violent Soho",
+   "formed": 2004,
+   "ended": null,
+   "g": [
+    "rock",
+    "punk"
+   ],
+   "style": {
+    "en": "Grunge and alternative rock",
+    "pt": "Grunge e rock alternativo"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Mansfield",
+   "fact": {
+    "en": "Formed at a school in Mansfield; Waco went straight to No. 1 in Australia in 2016, and the band returned from a four-year break in 2026.",
+    "pt": "Formada numa escola de Mansfield; Waco estreou em 1º lugar na Austrália em 2016, e a banda voltou de uma pausa de quatro anos em 2026."
+   },
+   "type": "band",
+   "notable": {
+    "t": "Waco",
+    "y": 2016,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Violent_Soho",
+   "website": "https://www.violentsoho.com/",
+   "src": [
+    106,
+    107
+   ]
+  },
+  {
+   "slug": "avalon-drive",
+   "name": "Avalon Drive",
+   "formed": 2005,
+   "ended": null,
+   "g": [
+    "rock"
+   ],
+   "style": {
+    "en": "Rock",
+    "pt": "Rock"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Split in November 2008 and came back for a single show at the Hi-Fi in Brisbane in 2011.",
+    "pt": "Acabou em novembro de 2008 e voltou para um único show no Hi-Fi, em Brisbane, em 2011."
+   },
+   "type": "band",
+   "unclear": 2021,
+   "notable": {
+    "t": "The City of Burnt Out Lights",
+    "y": 2006,
+    "k": "ep"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Avalon_Drive",
+   "src": [
+    112,
+    113
+   ]
+  },
+  {
+   "slug": "blank-realm",
+   "name": "Blank Realm",
+   "formed": 2005,
+   "ended": null,
+   "g": [
+    "indie",
+    "rock"
+   ],
+   "style": {
+    "en": "Psychedelic indie rock",
+    "pt": "Rock indie psicodélico"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Three Spencer siblings and guitarist Luke Walsh; Double J ranked Illegals in Heaven among the best albums of 2015.",
+    "pt": "Três irmãos Spencer e o guitarrista Luke Walsh; a rádio Double J pôs Illegals in Heaven entre os melhores discos de 2015."
+   },
+   "type": "band",
+   "notable": {
+    "t": "Illegals in Heaven",
+    "y": 2015,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Blank_Realm",
+   "src": [
+    114,
+    115
+   ]
+  },
+  {
+   "slug": "dami-im",
+   "name": "Dami Im",
+   "type": "solo",
+   "person": "dami-im",
+   "formed": 2005,
+   "ended": null,
+   "g": [
+    "pop"
+   ],
+   "style": {
+    "en": "Pop",
+    "pt": "Pop"
+   },
+   "kind": {
+    "en": "Singer",
+    "pt": "Cantora"
+   },
+   "area": "Logan",
+   "notable": {
+    "t": "Sound of Silence",
+    "y": 2016,
+    "k": "song"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Dami_Im",
+   "src": [
+    250,
+    251
+   ]
+  },
+  {
+   "slug": "the-blackwater-fever",
+   "name": "The Blackwater Fever",
+   "formed": 2005,
+   "ended": null,
+   "g": [
+    "soul",
+    "rock"
+   ],
+   "style": {
+    "en": "Blues rock",
+    "pt": "Blues rock"
+   },
+   "kind": {
+    "en": "Trio",
+    "pt": "Trio"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Began as a guitar and drums duo and grew into a trio; Temptator! is their sixth album.",
+    "pt": "Começou como dupla de guitarra e bateria e virou trio; Temptator! é o sexto disco."
+   },
+   "type": "band",
+   "notable": {
+    "t": "Temptator!",
+    "y": 2022,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/The_Blackwater_Fever",
+   "website": "https://www.theblackwaterfever.com/",
+   "src": [
+    116,
+    117
+   ]
+  },
+  {
+   "slug": "the-predators",
+   "name": "The Predators",
+   "formed": 2005,
+   "ended": null,
+   "g": [
+    "rock"
+   ],
+   "style": {
+    "en": "Rock",
+    "pt": "Rock"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Brings together three members of the first, high-school line-up of Powderfinger.",
+    "pt": "Reúne três integrantes da primeira formação do Powderfinger, a dos tempos de escola."
+   },
+   "type": "band",
+   "members": [
+    "ian-haug",
+    "john-collins"
+   ],
+   "notable": {
+    "t": "Everybody Loves",
+    "y": 2021,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/The_Predators_(Australian_band)",
+   "src": [
+    118,
+    119
+   ]
+  },
+  {
+   "slug": "tom-thum",
+   "name": "Tom Thum",
+   "type": "solo",
+   "person": "tom-thum",
+   "formed": 2005,
+   "ended": null,
+   "g": [
+    "hiphop"
+   ],
+   "style": {
+    "en": "Beatbox",
+    "pt": "Beatbox"
+   },
+   "kind": {
+    "en": "Beatboxer",
+    "pt": "Beatboxer"
+   },
+   "area": "Brisbane",
+   "wiki": "https://en.wikipedia.org/wiki/Tom_Thum",
+   "src": [
+    231,
+    232,
+    233,
+    234
+   ]
+  },
+  {
+   "slug": "yves-klein-blue",
+   "name": "Yves Klein Blue",
+   "formed": 2005,
+   "ended": 2010,
+   "g": [
+    "indie",
+    "rock"
+   ],
+   "style": {
+    "en": "Indie rock",
+    "pt": "Rock indie"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Named after the blue colour of the French artist Yves Klein; the band split in 2010 after five years.",
+    "pt": "O nome vem do azul do artista francês Yves Klein; a banda acabou em 2010, depois de cinco anos."
+   },
+   "type": "band",
+   "notable": {
+    "t": "Ragged & Ecstatic",
+    "y": 2009,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Yves_Klein_Blue",
+   "src": [
+    186,
+    187
+   ]
+  },
+  {
+   "slug": "arrows",
+   "name": "Arrows",
+   "formed": 2006,
+   "ended": 2015,
+   "g": [
+    "indie",
+    "rock"
+   ],
+   "style": {
+    "en": "Indie rock and emo",
+    "pt": "Rock indie e emo"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Their debut album, Modern Art & Politics, came out in November 2008.",
+    "pt": "O primeiro disco, Modern Art & Politics, saiu em novembro de 2008."
+   },
+   "type": "band",
+   "notable": {
+    "t": "Modern Art & Politics",
+    "y": 2008,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Arrows_(Australian_band)",
+   "src": [
+    122,
+    123
+   ]
+  },
+  {
+   "slug": "feathers",
+   "name": "Feathers",
+   "formed": 2006,
+   "ended": 2015,
+   "g": [
+    "indie",
+    "pop"
+   ],
+   "style": {
+    "en": "Dream pop",
+    "pt": "Dream pop"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Four women making lo-fi dream pop; Hunter's Moon was their best-known record.",
+    "pt": "Quatro mulheres fazendo dream pop lo-fi; Hunter's Moon é o disco mais conhecido."
+   },
+   "type": "band",
+   "notable": {
+    "t": "Hunter's Moon",
+    "y": 2011,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Feathers_(Australian_band)",
+   "src": [
+    120,
+    121
+   ]
+  },
+  {
+   "slug": "megan-washington",
+   "name": "Megan Washington",
+   "type": "solo",
+   "person": "megan-washington",
+   "formed": 2006,
+   "ended": null,
+   "g": [
+    "indie",
+    "pop"
+   ],
+   "style": {
+    "en": "Indie pop",
+    "pt": "Indie pop"
+   },
+   "kind": {
+    "en": "Singer-songwriter",
+    "pt": "Cantora e compositora"
+   },
+   "area": "Brisbane",
+   "notable": {
+    "t": "I Believe You Liar",
+    "y": 2010,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Megan_Washington",
+   "src": [
+    225,
+    226,
+    227
+   ]
+  },
+  {
+   "slug": "an-horse",
+   "name": "An Horse",
+   "formed": 2007,
+   "ended": null,
+   "g": [
+    "indie",
+    "rock"
+   ],
+   "style": {
+    "en": "Indie rock",
+    "pt": "Rock indie"
+   },
+   "kind": {
+    "en": "Duo",
+    "pt": "Dupla"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Kate Cooper and Damon Cox met while working at Skinny's, a Brisbane record shop.",
+    "pt": "Kate Cooper e Damon Cox se conheceram trabalhando na Skinny's, uma loja de discos de Brisbane."
+   },
+   "type": "group",
+   "notable": {
+    "t": "Rearrange Beds",
+    "y": 2009,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/An_Horse",
+   "website": "https://anhorse.com",
+   "src": [
+    124,
+    125
+   ]
+  },
+  {
+   "slug": "conrad-sewell",
+   "name": "Conrad Sewell",
+   "type": "solo",
+   "person": "conrad-sewell",
+   "formed": 2007,
+   "ended": null,
+   "g": [
+    "pop",
+    "soul"
+   ],
+   "style": {
+    "en": "Pop and soul",
+    "pt": "Pop e soul"
+   },
+   "kind": {
+    "en": "Singer-songwriter",
+    "pt": "Cantor e compositor"
+   },
+   "area": "Brisbane",
+   "notable": {
+    "t": "Start Again",
+    "y": 2015,
+    "k": "song"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Conrad_Sewell",
+   "src": [
+    254,
+    255
+   ]
+  },
+  {
+   "slug": "emma-louise",
+   "name": "Emma Louise",
+   "type": "solo",
+   "formed": 2007,
+   "ended": null,
+   "g": [
+    "indie",
+    "pop"
+   ],
+   "style": {
+    "en": "Indie pop",
+    "pt": "Indie pop"
+   },
+   "kind": {
+    "en": "Singer-songwriter",
+    "pt": "Cantora e compositora"
+   },
+   "area": "West End",
+   "fact": {
+    "en": "She came to Brisbane from Cairns and broke through with the song Jungle while living in West End.",
+    "pt": "Veio de Cairns para Brisbane e estourou com a música Jungle quando morava em West End."
+   },
+   "notable": {
+    "t": "Jungle",
+    "y": 2011,
+    "k": "song"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Emma_Louise",
+   "website": "https://emmalouise.net",
+   "src": [
+    272,
+    273
+   ]
+  },
+  {
+   "slug": "hungry-kids-of-hungary",
+   "name": "Hungry Kids of Hungary",
+   "formed": 2007,
+   "ended": 2013,
+   "g": [
+    "indie",
+    "pop"
+   ],
+   "style": {
+    "en": "Indie pop",
+    "pt": "Pop indie"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "A four-piece that made two albums in six years and announced its split in November 2013.",
+    "pt": "Quarteto que gravou dois discos em seis anos e anunciou o fim em novembro de 2013."
+   },
+   "type": "band",
+   "notable": {
+    "t": "Escapades",
+    "y": 2010,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Hungry_Kids_of_Hungary",
+   "src": [
+    126,
+    127
+   ]
+  },
+  {
+   "slug": "last-dinosaurs",
+   "name": "Last Dinosaurs",
+   "formed": 2007,
+   "ended": null,
+   "g": [
+    "indie",
+    "pop"
+   ],
+   "style": {
+    "en": "Indie rock",
+    "pt": "Rock indie"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Their first album, In a Million Years, came out in 2012 and reached No. 8 in Australia.",
+    "pt": "O primeiro disco, In a Million Years, saiu em 2012 e chegou ao 8º lugar na Austrália."
+   },
+   "type": "band",
+   "notable": {
+    "t": "In a Million Years",
+    "y": 2012,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Last_Dinosaurs",
+   "website": "https://www.lastdinosaurs.com/",
+   "src": [
+    130,
+    131
+   ]
+  },
+  {
+   "slug": "the-cairos",
+   "name": "The Cairos",
+   "formed": 2007,
+   "ended": null,
+   "g": [
+    "indie",
+    "pop"
+   ],
+   "style": {
+    "en": "Indie rock",
+    "pt": "Rock indie"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "A four-piece whose album Dream of Reason was recorded at Byron Bay with the producer Nick DiDia.",
+    "pt": "Quarteto cujo disco Dream of Reason foi gravado em Byron Bay com o produtor Nick DiDia."
+   },
+   "type": "band",
+   "notable": {
+    "t": "Dream of Reason",
+    "y": 2014,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/The_Cairos",
+   "src": [
+    144,
+    145
+   ]
+  },
+  {
+   "slug": "the-john-steel-singers",
+   "name": "The John Steel Singers",
+   "formed": 2007,
+   "ended": null,
+   "g": [
+    "indie",
+    "rock"
+   ],
+   "style": {
+    "en": "Psychedelic indie",
+    "pt": "Indie psicodélico"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Started as a six-piece in 2007; their first album was Tangalooma (2010), and they went on hiatus after the third.",
+    "pt": "Começou como sexteto em 2007; o primeiro disco foi Tangalooma (2010), e a banda entrou em pausa depois do terceiro."
+   },
+   "type": "band",
+   "unclear": 2016,
+   "notable": {
+    "t": "Tangalooma",
+    "y": 2010,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/The_John_Steel_Singers",
+   "src": [
+    128,
+    129
+   ]
+  },
+  {
+   "slug": "ball-park-music",
+   "name": "Ball Park Music",
+   "formed": 2008,
+   "ended": null,
+   "g": [
+    "indie",
+    "pop"
+   ],
+   "style": {
+    "en": "Indie rock and pop",
+    "pt": "Rock e pop indie"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "The five members were put together for a university assignment; their 2020 self-titled album went to No. 2 in Australia.",
+    "pt": "Os cinco integrantes se juntaram para um trabalho da universidade; o disco que leva o nome da banda, de 2020, chegou ao 2º lugar na Austrália."
+   },
+   "type": "band",
+   "notable": {
+    "t": "Ball Park Music",
+    "y": 2020,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Ball_Park_Music",
+   "website": "https://www.ballparkmusic.com/",
+   "src": [
+    132,
+    133
+   ]
+  },
+  {
+   "slug": "dz-deathrays",
+   "name": "DZ Deathrays",
+   "formed": 2008,
+   "ended": null,
+   "g": [
+    "punk",
+    "rock"
+   ],
+   "style": {
+    "en": "Dance-punk",
+    "pt": "Dance-punk"
+   },
+   "kind": {
+    "en": "Trio",
+    "pt": "Trio"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Started out playing Brisbane house parties; their first album, Bloodstreams, won the ARIA Award for Best Hard Rock or Heavy Metal Album in 2012.",
+    "pt": "Começou tocando em festas em casas de Brisbane; o primeiro disco, Bloodstreams, ganhou o prêmio ARIA de melhor disco de hard rock ou heavy metal em 2012."
+   },
+   "type": "band",
+   "notable": {
+    "t": "Bloodstreams",
+    "y": 2012,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/DZ_Deathrays",
+   "website": "https://dzdeathrays.com/",
+   "src": [
+    134,
+    135
+   ]
+  },
+  {
+   "slug": "numbers-radio",
+   "name": "Numbers Radio",
+   "formed": 2008,
+   "ended": null,
+   "g": [
+    "rock",
+    "punk"
+   ],
+   "style": {
+    "en": "Hard rock",
+    "pt": "Hard rock"
+   },
+   "kind": {
+    "en": "Trio",
+    "pt": "Trio"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Their song \"Come On\" won a triple j Unearthed contest, which put the trio on the Homebake festival bill.",
+    "pt": "A música \"Come On\" venceu um concurso do triple j Unearthed, o que levou o trio ao festival Homebake."
+   },
+   "type": "band",
+   "unclear": 2022,
+   "notable": {
+    "t": "Come On",
+    "y": 2008,
+    "k": "song"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Numbers_Radio",
+   "src": [
+    136,
+    137
+   ]
+  },
+  {
+   "slug": "velociraptor",
+   "name": "Velociraptor",
+   "formed": 2008,
+   "ended": null,
+   "g": [
+    "indie",
+    "rock"
+   ],
+   "style": {
+    "en": "Garage pop",
+    "pt": "Garage pop"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Started as a trio in late 2008 and had grown to twelve members a year later; its singer is Jeremy Neale.",
+    "pt": "Começou como trio no fim de 2008 e um ano depois já tinha doze integrantes; o vocalista é Jeremy Neale."
+   },
+   "type": "band",
+   "unclear": 2010,
+   "notable": {
+    "t": "Hey Suzanne",
+    "y": 2009,
+    "k": "song"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Jeremy_Neale",
+   "src": [
+    194,
+    195
+   ]
+  },
+  {
+   "slug": "aversions-crown",
+   "name": "Aversions Crown",
+   "formed": 2009,
+   "ended": null,
+   "g": [
+    "metal"
+   ],
+   "style": {
+    "en": "Deathcore",
+    "pt": "Deathcore"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Came out of Brisbane's metal underground with lyrics about alien invasions, and returned with new music in 2025.",
+    "pt": "Saiu do underground do metal de Brisbane com letras sobre invasões alienígenas, e voltou com músicas novas em 2025."
+   },
+   "type": "band",
+   "notable": {
+    "t": "Tyrant",
+    "y": 2014,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Aversions_Crown",
+   "src": [
+    140,
+    141
+   ]
+  },
+  {
+   "slug": "disentomb",
+   "name": "Disentomb",
+   "formed": 2009,
+   "ended": null,
+   "g": [
+    "metal"
+   ],
+   "style": {
+    "en": "Brutal death metal",
+    "pt": "Death metal brutal"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Started by three former members of another Brisbane death metal band, Cadaverine.",
+    "pt": "Criada por três ex-integrantes de outra banda de death metal de Brisbane, a Cadaverine."
+   },
+   "type": "band",
+   "notable": {
+    "t": "Misery",
+    "y": 2014,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Disentomb",
+   "src": [
+    142,
+    143
+   ]
+  },
+  {
+   "slug": "eves-karydas",
+   "name": "Eves Karydas",
+   "type": "solo",
+   "formed": 2009,
+   "ended": null,
+   "g": [
+    "pop",
+    "indie"
+   ],
+   "style": {
+    "en": "Indie pop",
+    "pt": "Indie pop"
+   },
+   "kind": {
+    "en": "Singer-songwriter",
+    "pt": "Cantora e compositora"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "She grew up in Brisbane from her teens and is best known for the song Further Than the Planes Fly.",
+    "pt": "Cresceu em Brisbane a partir da adolescência e é mais conhecida pela música Further Than the Planes Fly."
+   },
+   "notable": {
+    "t": "Further Than the Planes Fly",
+    "y": 2018,
+    "k": "song"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Eves_Karydas",
+   "website": "https://eveskarydas.com",
+   "src": [
+    280,
+    281
+   ]
+  },
+  {
+   "slug": "sahara-beck",
+   "name": "Sahara Beck",
+   "type": "solo",
+   "formed": 2009,
+   "ended": null,
+   "g": [
+    "indie",
+    "folk"
+   ],
+   "style": {
+    "en": "Indie pop and folk",
+    "pt": "Indie pop e folk"
+   },
+   "kind": {
+    "en": "Singer-songwriter",
+    "pt": "Cantora e compositora"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "She released her first album at 15 and won the Carol Lloyd Award in 2019.",
+    "pt": "Lançou o primeiro álbum aos 15 anos e ganhou o Carol Lloyd Award em 2019."
+   },
+   "notable": {
+    "t": "Here We Go Again",
+    "y": 2018,
+    "k": "song"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Sahara_Beck",
+   "website": "http://www.saharabeck.com.au/",
+   "src": [
+    278,
+    279
+   ]
+  },
+  {
+   "slug": "sheppard",
+   "name": "Sheppard",
+   "formed": 2009,
+   "ended": null,
+   "g": [
+    "pop"
+   ],
+   "style": {
+    "en": "Pop",
+    "pt": "Pop"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Began as a folk duo of siblings; \"Geronimo\" spent three weeks at No. 1 in Australia.",
+    "pt": "Começou como uma dupla folk de irmãos; \"Geronimo\" passou três semanas em 1º lugar na Austrália."
+   },
+   "type": "band",
+   "notable": {
+    "t": "Geronimo",
+    "y": 2014,
+    "k": "song"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Sheppard_(band)",
+   "website": "https://wearesheppard.com/",
+   "src": [
+    138,
+    139
+   ]
+  },
+  {
+   "slug": "a-breach-of-silence",
+   "name": "A Breach of Silence",
+   "formed": 2010,
+   "ended": null,
+   "g": [
+    "metal"
+   ],
+   "style": {
+    "en": "Metalcore",
+    "pt": "Metalcore"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Their song \"Dawn to Rise\" won the heavy category at the 2012 Queensland Music Awards.",
+    "pt": "A música \"Dawn to Rise\" venceu a categoria pesada do Queensland Music Awards de 2012."
+   },
+   "type": "band",
+   "unclear": 2017,
+   "notable": {
+    "t": "Dead or Alive",
+    "y": 2012,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/A_Breach_of_Silence",
+   "src": [
+    150,
+    151
+   ]
+  },
+  {
+   "slug": "cub-sport",
+   "name": "Cub Sport",
+   "formed": 2010,
+   "ended": null,
+   "g": [
+    "pop",
+    "indie"
+   ],
+   "style": {
+    "en": "Indie and synth pop",
+    "pt": "Pop indie e synth pop"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "First called Tim Nelson & the Cub Scouts, it took its current name in 2013 after a dispute with Scouts Australia.",
+    "pt": "Primeiro se chamou Tim Nelson & the Cub Scouts e adotou o nome atual em 2013, depois de uma disputa com os escoteiros australianos."
+   },
+   "type": "band",
+   "notable": {
+    "t": "Jesus at the Gay Bar",
+    "y": 2023,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Cub_Sport",
+   "website": "https://cubsport.com/",
+   "src": [
+    148,
+    149
+   ]
+  },
+  {
+   "slug": "dune-rats",
+   "name": "Dune Rats",
+   "formed": 2010,
+   "ended": null,
+   "g": [
+    "punk",
+    "rock"
+   ],
+   "style": {
+    "en": "Surf and garage punk",
+    "pt": "Surf punk e garage punk"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Began as a duo and grew into a trio; their second album went to No. 1 in Australia in 2017.",
+    "pt": "Começou como dupla e virou trio; o segundo disco chegou ao 1º lugar na Austrália em 2017."
+   },
+   "type": "band",
+   "notable": {
+    "t": "The Kids Will Know It's Bullshit",
+    "y": 2017,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Dune_Rats",
+   "website": "https://dunerats.tv/",
+   "src": [
+    146,
+    147
+   ]
+  },
+  {
+   "slug": "the-mouldy-lovers",
+   "name": "The Mouldy Lovers",
+   "formed": 2010,
+   "ended": null,
+   "g": [
+    "folk",
+    "punk"
+   ],
+   "style": {
+    "en": "Gypsy punk and ska",
+    "pt": "Gypsy punk e ska"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Began in 2010 as a folk trio and grew into a seven-piece mixing ska, punk and Romani music.",
+    "pt": "Começou em 2010 como trio de folk e virou um septeto que mistura ska, punk e música cigana."
+   },
+   "type": "band",
+   "unclear": 2015,
+   "notable": {
+    "t": "Mondegreen",
+    "y": 2015,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/The_Mouldy_Lovers",
+   "src": [
+    152,
+    153
+   ]
+  },
+  {
+   "slug": "babaganouj",
+   "name": "Babaganoüj",
+   "formed": 2011,
+   "ended": 2023,
+   "g": [
+    "indie",
+    "pop"
+   ],
+   "style": {
+    "en": "Indie rock",
+    "pt": "Rock indie"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Bassist Harriette Pilbeam later became known as Hatchie; the band's first album came out only in 2023.",
+    "pt": "A baixista Harriette Pilbeam depois ficou conhecida como Hatchie; o primeiro disco da banda só saiu em 2023."
+   },
+   "type": "band",
+   "notable": {
+    "t": "Jumbo Pets",
+    "y": 2023,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Babaganouj_(band)",
+   "src": [
+    154,
+    155
+   ]
+  },
+  {
+   "slug": "caligulas-horse",
+   "name": "Caligula's Horse",
+   "formed": 2011,
+   "ended": null,
+   "g": [
+    "metal",
+    "rock"
+   ],
+   "style": {
+    "en": "Progressive metal",
+    "pt": "Metal progressivo"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Formed by Sam Vallen and Jim Grey; the name refers to the horse of the Roman emperor Caligula.",
+    "pt": "Criada por Sam Vallen e Jim Grey; o nome é uma referência ao cavalo do imperador romano Calígula."
+   },
+   "type": "band",
+   "notable": {
+    "t": "Bloom",
+    "y": 2015,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Caligula's_Horse",
+   "website": "https://caligulashorse.com/",
+   "src": [
+    158,
+    159
+   ]
+  },
+  {
+   "slug": "hatchie",
+   "name": "Hatchie",
+   "type": "solo",
+   "person": "hatchie",
+   "formed": 2011,
+   "ended": null,
+   "g": [
+    "indie",
+    "pop"
+   ],
+   "style": {
+    "en": "Dream pop",
+    "pt": "Dream pop"
+   },
+   "kind": {
+    "en": "Singer-songwriter",
+    "pt": "Cantora e compositora"
+   },
+   "area": "Brisbane",
+   "notable": {
+    "t": "Keepsake",
+    "y": 2019,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Hatchie",
+   "src": [
+    264,
+    265
+   ]
+  },
+  {
+   "slug": "shag-rock",
+   "name": "Shag Rock",
+   "formed": 2011,
+   "ended": null,
+   "g": [
+    "indie",
+    "rock"
+   ],
+   "style": {
+    "en": "Indie and surf rock",
+    "pt": "Rock indie e surf rock"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Started in a high-school band room and named after a rock off North Stradbroke Island.",
+    "pt": "Começou na sala de música de uma escola e leva o nome de uma pedra perto da ilha North Stradbroke."
+   },
+   "type": "band",
+   "notable": {
+    "t": "Champagne",
+    "y": 2015,
+    "k": "song"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Shag_Rock_(band)",
+   "website": "https://www.shagrockmusic.com/",
+   "src": [
+    160,
+    161
+   ]
+  },
+  {
+   "slug": "the-jungle-giants",
+   "name": "The Jungle Giants",
+   "formed": 2011,
+   "ended": null,
+   "g": [
+    "indie",
+    "pop"
+   ],
+   "style": {
+    "en": "Indie rock and pop",
+    "pt": "Rock e pop indie"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Four school friends who uploaded their first songs to triple j Unearthed in 2011.",
+    "pt": "Quatro amigos de escola que subiram as primeiras músicas no triple j Unearthed em 2011."
+   },
+   "type": "band",
+   "notable": {
+    "t": "Heavy Hearted",
+    "y": 2019,
+    "k": "song"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/The_Jungle_Giants",
+   "website": "https://www.thejunglegiants.com/",
+   "src": [
+    156,
+    157
+   ]
+  },
+  {
+   "slug": "art-of-sleeping",
+   "name": "Art of Sleeping",
+   "formed": 2012,
+   "ended": null,
+   "g": [
+    "indie",
+    "rock"
+   ],
+   "style": {
+    "en": "Indie rock",
+    "pt": "Rock indie"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "A five-piece that uploaded its first song, \"Empty Hands\", to triple j Unearthed in 2012.",
+    "pt": "Quinteto que subiu a primeira música, \"Empty Hands\", no triple j Unearthed em 2012."
+   },
+   "type": "band",
+   "notable": {
+    "t": "Shake Shiver",
+    "y": 2015,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Art_of_Sleeping",
+   "src": [
+    162,
+    163
+   ]
+  },
+  {
+   "slug": "jaguar-jonze",
+   "name": "Jaguar Jonze",
+   "type": "solo",
+   "formed": 2012,
+   "ended": null,
+   "g": [
+    "rock",
+    "indie"
+   ],
+   "style": {
+    "en": "Indie rock",
+    "pt": "Rock indie"
+   },
+   "kind": {
+    "en": "Singer-songwriter",
+    "pt": "Cantora e compositora"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Deena Lynch moved to Australia from Japan at six and calls Brisbane home.",
+    "pt": "Deena Lynch veio do Japão para a Austrália aos seis anos e chama Brisbane de casa."
+   },
+   "notable": {
+    "t": "Bunny Mode",
+    "y": 2022,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Jaguar_Jonze",
+   "website": "https://jaguarjonze.com",
+   "src": [
+    282,
+    283
+   ]
+  },
+  {
+   "slug": "jarryd-james",
+   "name": "Jarryd James",
+   "type": "solo",
+   "formed": 2012,
+   "ended": null,
+   "g": [
+    "soul",
+    "hiphop"
+   ],
+   "style": {
+    "en": "Alternative R&B",
+    "pt": "R&B alternativo"
+   },
+   "kind": {
+    "en": "Singer-songwriter",
+    "pt": "Cantor e compositor"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "His first single, Do You Remember, reached No. 2 on the ARIA chart and went platinum.",
+    "pt": "Seu primeiro single, Do You Remember, chegou ao 2º lugar da parada ARIA e ganhou disco de platina."
+   },
+   "unclear": 2021,
+   "notable": {
+    "t": "Do You Remember",
+    "y": 2015,
+    "k": "song"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Jarryd_James",
+   "src": [
+    274,
+    275
+   ]
+  },
+  {
+   "slug": "jeremy-neale",
+   "name": "Jeremy Neale",
+   "type": "solo",
+   "formed": 2012,
+   "ended": null,
+   "g": [
+    "indie",
+    "pop"
+   ],
+   "style": {
+    "en": "Indie pop",
+    "pt": "Indie pop"
+   },
+   "kind": {
+    "en": "Singer-songwriter",
+    "pt": "Cantor e compositor"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Dancin' & Romancin' was named Song of the Year at the 2018 Queensland Music Awards.",
+    "pt": "Dancin' & Romancin' foi eleita a música do ano no Queensland Music Awards de 2018."
+   },
+   "notable": {
+    "t": "Dancin' & Romancin'",
+    "y": 2017,
+    "k": "song"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Jeremy_Neale",
+   "website": "https://www.jeremyneale.com",
+   "src": [
+    194,
+    290
+   ]
+  },
+  {
+   "slug": "the-kite-string-tangle",
+   "name": "The Kite String Tangle",
+   "type": "solo",
+   "formed": 2012,
+   "ended": null,
+   "g": [
+    "electronic",
+    "indie"
+   ],
+   "style": {
+    "en": "Indie electronic",
+    "pt": "Eletrônica indie"
+   },
+   "kind": {
+    "en": "One-person project",
+    "pt": "Projeto de uma pessoa só"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "The one-person project of producer Danny Harley, whose EP Vessel and first album were both nominated for ARIA Awards.",
+    "pt": "Projeto do produtor Danny Harley sozinho; o EP Vessel e o primeiro álbum foram indicados ao prêmio ARIA."
+   },
+   "notable": {
+    "t": "Given the Chance",
+    "y": 2013,
+    "k": "song"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/The_Kite_String_Tangle",
+   "website": "http://thekitestringtangle.com",
+   "src": [
+    276,
+    277
+   ]
+  },
+  {
+   "slug": "thelma-plum",
+   "name": "Thelma Plum",
+   "type": "solo",
+   "person": "thelma-plum",
+   "formed": 2012,
+   "ended": null,
+   "g": [
+    "folk",
+    "pop"
+   ],
+   "style": {
+    "en": "Folk and pop",
+    "pt": "Folk e pop"
+   },
+   "kind": {
+    "en": "Singer-songwriter",
+    "pt": "Cantora e compositora"
+   },
+   "area": "Brisbane",
+   "notable": {
+    "t": "Better in Blak",
+    "y": 2019,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Thelma_Plum",
+   "src": [
+    217,
+    218,
+    219
+   ]
+  },
+  {
+   "slug": "waax",
+   "name": "Waax",
+   "formed": 2012,
+   "ended": null,
+   "g": [
+    "punk",
+    "rock"
+   ],
+   "style": {
+    "en": "Alternative and punk rock",
+    "pt": "Rock alternativo e punk"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Went on hiatus in 2023 after ten years, with a farewell show at the Triffid; singer Maz DeVita kept the name going.",
+    "pt": "Entrou em pausa em 2023, depois de dez anos, com um show de despedida no Triffid; a cantora Maz DeVita seguiu com o nome."
+   },
+   "type": "band",
+   "notable": {
+    "t": "Labrador",
+    "y": 2018,
+    "k": "song"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Waax_(band)",
+   "website": "https://www.waaxband.com/",
+   "src": [
+    164,
+    165
+   ]
+  },
+  {
+   "slug": "mashd-n-kutcher",
+   "name": "Mashd N Kutcher",
+   "formed": 2013,
+   "ended": null,
+   "g": [
+    "electronic"
+   ],
+   "style": {
+    "en": "Dance",
+    "pt": "Dance"
+   },
+   "kind": {
+    "en": "DJ duo",
+    "pt": "Dupla de DJs"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Their remix of a lockdown press conference, \"Get on the Beers\", came 12th in triple j's Hottest 100 of 2020.",
+    "pt": "O remix de uma entrevista coletiva da quarentena, \"Get on the Beers\", ficou em 12º no Hottest 100 da triple j em 2020."
+   },
+   "type": "group",
+   "notable": {
+    "t": "Get on the Beers",
+    "y": 2020,
+    "k": "song"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Mashd_N_Kutcher",
+   "website": "https://mashdnkutcher.com",
+   "src": [
+    172,
+    173
+   ]
+  },
+  {
+   "slug": "the-brave",
+   "name": "The Brave",
+   "formed": 2013,
+   "ended": null,
+   "g": [
+    "metal"
+   ],
+   "style": {
+    "en": "Metalcore",
+    "pt": "Metalcore"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Signed to the heavy-music label UNFD and released their first album, Epoch, in 2016.",
+    "pt": "Assinou com a gravadora de música pesada UNFD e lançou o primeiro disco, Epoch, em 2016."
+   },
+   "type": "band",
+   "notable": {
+    "t": "Epoch",
+    "y": 2016,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/The_Brave_(band)",
+   "website": "https://thebraveofficial.com/",
+   "src": [
+    170,
+    171
+   ]
+  },
+  {
+   "slug": "the-creases",
+   "name": "The Creases",
+   "formed": 2013,
+   "ended": null,
+   "g": [
+    "indie",
+    "rock"
+   ],
+   "style": {
+    "en": "Indie rock",
+    "pt": "Rock indie"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Won a triple j Unearthed spot on the 2014 Laneway Festival bill only months after forming.",
+    "pt": "Ganhou uma vaga do triple j Unearthed no festival Laneway de 2014 poucos meses depois de surgir."
+   },
+   "type": "band",
+   "notable": {
+    "t": "Tremolow",
+    "y": 2017,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/The_Creases",
+   "src": [
+    168,
+    169
+   ]
+  },
+  {
+   "slug": "the-goon-sax",
+   "name": "The Goon Sax",
+   "formed": 2013,
+   "ended": 2022,
+   "g": [
+    "indie",
+    "pop"
+   ],
+   "style": {
+    "en": "Indie pop",
+    "pt": "Pop indie"
+   },
+   "kind": {
+    "en": "Trio",
+    "pt": "Trio"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Started by teenagers at school; Billboard's critics put their first album among the best of 2016. They split in 2022.",
+    "pt": "Criada por adolescentes na escola; os críticos da Billboard puseram o primeiro disco entre os melhores de 2016. Acabou em 2022."
+   },
+   "type": "band",
+   "notable": {
+    "t": "Up to Anything",
+    "y": 2016,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/The_Goon_Sax",
+   "src": [
+    166,
+    167
+   ]
+  },
+  {
+   "slug": "vancouver-sleep-clinic",
+   "name": "Vancouver Sleep Clinic",
+   "type": "solo",
+   "formed": 2013,
+   "ended": null,
+   "g": [
+    "indie",
+    "electronic"
+   ],
+   "style": {
+    "en": "Indie pop and shoegaze",
+    "pt": "Indie pop e shoegaze"
+   },
+   "kind": {
+    "en": "One-person project",
+    "pt": "Projeto de uma pessoa só"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "The one-person project of Tim Bettinson, which began with the 2013 EP Collapse.",
+    "pt": "Projeto de Tim Bettinson sozinho, que começou com o EP Collapse, de 2013."
+   },
+   "notable": {
+    "t": "Revival",
+    "y": 2017,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Vancouver_Sleep_Clinic",
+   "website": "https://vancouversleepclinic.org",
+   "src": [
+    288,
+    289
+   ]
+  },
+  {
+   "slug": "bugs",
+   "name": "Bugs",
+   "formed": 2014,
+   "ended": null,
+   "g": [
+    "indie",
+    "rock"
+   ],
+   "style": {
+    "en": "Indie rock",
+    "pt": "Rock indie"
+   },
+   "kind": {
+    "en": "Trio",
+    "pt": "Trio"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "A fixture of the Brisbane scene for over a decade, with four albums from Growing Up (2016) to Head Noise (2026).",
+    "pt": "Presença constante na cena de Brisbane por mais de uma década, com quatro discos, de Growing Up (2016) a Head Noise (2026)."
+   },
+   "type": "band",
+   "unclear": 2026,
+   "notable": {
+    "t": "Cooties",
+    "y": 2022,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Bugs_(band)",
+   "src": [
+    176,
+    177
+   ]
+  },
+  {
+   "slug": "stepson",
+   "name": "Stepson",
+   "formed": 2014,
+   "ended": null,
+   "g": [
+    "metal",
+    "punk"
+   ],
+   "style": {
+    "en": "Melodic hardcore",
+    "pt": "Hardcore melódico"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "The first Australian band signed to the American label SharpTone Records.",
+    "pt": "A primeira banda australiana contratada pela gravadora americana SharpTone Records."
+   },
+   "type": "band",
+   "notable": {
+    "t": "Help Me, Help You",
+    "y": 2021,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Stepson_(band)",
+   "website": "https://www.stepsonpunk.com",
+   "src": [
+    174,
+    175
+   ]
+  },
+  {
+   "slug": "mallrat",
+   "name": "Mallrat",
+   "type": "solo",
+   "person": "mallrat",
+   "formed": 2015,
+   "ended": null,
+   "g": [
+    "pop",
+    "electronic"
+   ],
+   "style": {
+    "en": "Indie pop and electronic",
+    "pt": "Indie pop e eletrônica"
+   },
+   "kind": {
+    "en": "Singer and rapper",
+    "pt": "Cantora e rapper"
+   },
+   "area": "Brisbane",
+   "notable": {
+    "t": "Butterfly Blue",
+    "y": 2022,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Mallrat",
+   "src": [
+    266,
+    267
+   ]
+  },
+  {
+   "slug": "confidence-man",
+   "name": "Confidence Man",
+   "formed": 2016,
+   "ended": null,
+   "g": [
+    "electronic",
+    "pop"
+   ],
+   "style": {
+    "en": "Dance pop",
+    "pt": "Dance pop"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "A Brisbane dance-pop group that moved to London in 2023; its second album, Tilt, reached No. 7 in Australia.",
+    "pt": "Grupo de dance pop de Brisbane que se mudou para Londres em 2023; o segundo disco, Tilt, chegou ao 7º lugar na Austrália."
+   },
+   "type": "band",
+   "notable": {
+    "t": "Tilt",
+    "y": 2022,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Confidence_Man_(band)",
+   "website": "https://www.confidenceman.com.au",
+   "src": [
+    178,
+    179
+   ]
+  },
+  {
+   "slug": "emily-wurramara",
+   "name": "Emily Wurramara",
+   "type": "solo",
+   "person": "emily-wurramara",
+   "formed": 2016,
+   "ended": null,
+   "g": [
+    "folk"
+   ],
+   "style": {
+    "en": "Folk and roots",
+    "pt": "Folk e roots"
+   },
+   "kind": {
+    "en": "Singer-songwriter",
+    "pt": "Cantora e compositora"
+   },
+   "area": "Brisbane",
+   "notable": {
+    "t": "Milyakburra",
+    "y": 2018,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Emily_Wurramara",
+   "src": [
+    235,
+    236,
+    237,
+    238
+   ]
+  },
+  {
+   "slug": "beddy-rays",
+   "name": "Beddy Rays",
+   "formed": 2017,
+   "ended": null,
+   "g": [
+    "punk",
+    "rock"
+   ],
+   "style": {
+    "en": "Surf punk",
+    "pt": "Surf punk"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Redland Bay",
+   "fact": {
+    "en": "School friends from Redland Bay; the name plays on \"Reddy Bay\", the local nickname for their suburb.",
+    "pt": "Amigos de escola de Redland Bay; o nome brinca com \"Reddy Bay\", o apelido local do bairro."
+   },
+   "type": "band",
+   "notable": {
+    "t": "Sobercoaster",
+    "y": 2020,
+    "k": "song"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Beddy_Rays",
+   "src": [
+    180,
+    181
+   ]
+  },
+  {
+   "slug": "sycco",
+   "name": "Sycco",
+   "type": "solo",
+   "formed": 2018,
+   "ended": null,
+   "g": [
+    "pop",
+    "indie"
+   ],
+   "style": {
+    "en": "Bedroom pop",
+    "pt": "Bedroom pop"
+   },
+   "kind": {
+    "en": "Singer and producer",
+    "pt": "Cantora e produtora"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Her first album, Zorb, won triple j's J Award for Australian Album of the Year in 2024.",
+    "pt": "Seu primeiro álbum, Zorb, ganhou o J Award de álbum australiano do ano da triple j em 2024."
+   },
+   "notable": {
+    "t": "Zorb",
+    "y": 2024,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Sycco",
+   "website": "https://syccoworld.com",
+   "src": [
+    286,
+    287
+   ]
+  },
+  {
+   "slug": "hope-d",
+   "name": "Hope D",
+   "type": "solo",
+   "formed": 2019,
+   "ended": null,
+   "g": [
+    "indie",
+    "pop"
+   ],
+   "style": {
+    "en": "Indie pop",
+    "pt": "Indie pop"
+   },
+   "kind": {
+    "en": "Singer-songwriter",
+    "pt": "Cantora e compositora"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Her single Second placed 69th in triple j's Hottest 100 of 2020.",
+    "pt": "Seu single Second ficou em 69º no Hottest 100 de 2020 da rádio triple j."
+   },
+   "notable": {
+    "t": "Second",
+    "y": 2020,
+    "k": "song"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Hope_D",
+   "website": "https://hopedmusic.com",
+   "src": [
+    284,
+    285
+   ]
+  },
+  {
+   "slug": "jem-cassar-daley",
+   "name": "Jem Cassar-Daley",
+   "type": "solo",
+   "formed": 2021,
+   "ended": null,
+   "g": [
+    "indie",
+    "pop"
+   ],
+   "style": {
+    "en": "Indie pop",
+    "pt": "Indie pop"
+   },
+   "kind": {
+    "en": "Singer-songwriter",
+    "pt": "Cantora e compositora"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Troy Cassar-Daley's daughter began releasing music from Brisbane in 2021.",
+    "pt": "Filha de Troy Cassar-Daley, começou a lançar músicas a partir de Brisbane em 2021."
+   },
+   "notable": {
+    "t": "Tattoos Used to Come Off in the Pool",
+    "y": 2026,
+    "k": "album"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Jem_Cassar-Daley",
+   "website": "https://jemcassardaley.com",
+   "src": [
+    295,
+    296
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "t": "Bee Gees — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Bee_Gees"
+  },
+  {
+   "t": "Bee Gees Way — City of Moreton Bay",
+   "u": "https://www.moretonbay.qld.gov.au/Services/Arts-Culture-Heritage/Creative-Festivals-And-Experiences/Bee-Gees-Way"
+  },
+  {
+   "t": "The Purple Hearts (Australian band) — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/The_Purple_Hearts_(Australian_band)"
+  },
+  {
+   "t": "Mick Hadley of Purple Hearts loses cancer battle — Noise11",
+   "u": "https://noise11.com/news/mick-hadley-of-purple-hearts-loses-cancer-battle-20121027"
+  },
+  {
+   "t": "The Pleazers — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/The_Pleazers"
+  },
+  {
+   "t": "The PleaZers — AudioCulture",
+   "u": "https://audioculture.co.nz/profile/1563"
+  },
+  {
+   "t": "Railroad Gin — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Railroad_Gin"
+  },
+  {
+   "t": "Vale Carol Lloyd — State Library of Queensland",
+   "u": "https://www.slq.qld.gov.au/blog/vale-carol-lloyd"
+  },
+  {
+   "t": "The Saints (Australian band) — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/The_Saints_(Australian_band)"
+  },
+  {
+   "t": "(I'm) Stranded / No Time, The Saints 1976: treasure collection of the John Oxley Library — State Library of Queensland",
+   "u": "https://www.slq.qld.gov.au/blog/im-stranded-no-time-saints-1976-treasure-collection-john-oxley-library"
+  },
+  {
+   "t": "The Leftovers (Australian band) — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/The_Leftovers_(Australian_band)"
+  },
+  {
+   "t": "Remembering Brisbane's 'punk pioneer' Ed Dziduch aka Ed Wreckage — State Library of Queensland",
+   "u": "https://www.slq.qld.gov.au/blog/remembering-brisbanes-punk-pioneer-ed-dziduch-aka-ed-wreckage"
+  },
+  {
+   "t": "The Survivors (Australian band) — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/The_Survivors_(Australian_band)"
+  },
+  {
+   "t": "The Survivors — Divine Rites",
+   "u": "http://www.divinerites.com/b_surviv.htm"
+  },
+  {
+   "t": "The Go-Betweens — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/The_Go-Betweens"
+  },
+  {
+   "t": "The Go-Betweens: Right Here documentary features SLQ images — State Library of Queensland",
+   "u": "https://www.slq.qld.gov.au/blog/go-betweens-right-here-documentary-features-slq-images"
+  },
+  {
+   "t": "The Riptides — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/The_Riptides"
+  },
+  {
+   "t": "Week commencing 6 May 1991 — Bubbling Down Under",
+   "u": "https://www.bubblingdownunder.com/2022/05/week-commencing-6-may-1991.html"
+  },
+  {
+   "t": "The Apartments — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/The_Apartments"
+  },
+  {
+   "t": "The Apartments — official website",
+   "u": "http://www.theapartments-music.com/"
+  },
+  {
+   "t": "Fun Things — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Fun_Things"
+  },
+  {
+   "t": "Fun Things — breakmyface.com",
+   "u": "http://www.breakmyface.com/bands/funthings.html"
+  },
+  {
+   "t": "The Screaming Tribesmen — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/The_Screaming_Tribesmen"
+  },
+  {
+   "t": "Noise for Heroes - Screaming Tribesmen — Divine Rites",
+   "u": "https://www.divinerites.com/nk_screa"
+  },
+  {
+   "t": "Boxcar (band) — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Boxcar_(band)"
+  },
+  {
+   "t": "Boxcar — History of Australian Music from 1960 until 2000",
+   "u": "https://historyofaussiemusic.blogspot.com/2013/10/boxcar.html"
+  },
+  {
+   "t": "Indecent Obsession — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Indecent_Obsession"
+  },
+  {
+   "t": "Indecent Obsession — Australian Music Database",
+   "u": "https://australianmusicdatabase.com/bands/786"
+  },
+  {
+   "t": "Indecent Obsession — australian-charts.com",
+   "u": "http://australian-charts.com/showinterpret.asp?interpret=Indecent+Obsession"
+  },
+  {
+   "t": "Custard (Australian band) — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Custard_(Australian_band)"
+  },
+  {
+   "t": "Custard performing at the Livid Festival in Bowen Hills, Queensland, 1998 — State Library of Queensland (Google Arts & Culture)",
+   "u": "https://artsandculture.google.com/asset/custard-performing-at-the-livid-festival-in-bowen-hills-queensland-1998-peter-fischmann/ZgFgJ-wyZD7XuA"
+  },
+  {
+   "t": "Custard Premiere 'Someday' With Serena Ryder — Noise11",
+   "u": "https://www.noise11.com/news/custard-premiere-someday-with-serena-ryder-20240927"
+  },
+  {
+   "t": "Powderfinger — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Powderfinger"
+  },
+  {
+   "t": "Powderfinger: Every ARIA Awards Performance And Chart Success — ARIA",
+   "u": "https://www.aria.com.au/awards/news/powderfinger-at-the-arias"
+  },
+  {
+   "t": "Purple Avengers — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Purple_Avengers"
+  },
+  {
+   "t": "Brisbane '90s Rockers, Purple Avengers Rise Again With A New Album — scenestr",
+   "u": "https://scenestr.com.au/music/brisbane-90s-rockers-purple-avengers-rise-again-with-a-new-album"
+  },
+  {
+   "t": "Vision Four 5 — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Vision_Four_5"
+  },
+  {
+   "t": "Deep Fantasy Redux | Vision Four 5 — Trans:Com",
+   "u": "https://transcom.bandcamp.com/album/deep-fantasy-redux"
+  },
+  {
+   "t": "Screamfeeder — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Screamfeeder"
+  },
+  {
+   "t": "Song You Need to Know: Screamfeeder, 'Don't Get Me Started' — Rolling Stone Australia",
+   "u": "https://au.rollingstone.com/music/music-news/song-you-need-to-know-screamfeeder-dont-get-me-started-37280"
+  },
+  {
+   "t": "Budd (band) — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Budd_(band)"
+  },
+  {
+   "t": "Budd team with some heavy hitters for run of split-single shows — The I-94 Bar",
+   "u": "https://www.i94bar.com/news/3368-budd-team-with-some-heavy-hitters-for-run-of-split-single-shows"
+  },
+  {
+   "t": "Misery (band) — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Misery_(band)"
+  },
+  {
+   "t": "Misery — Metallian",
+   "u": "https://metallian.com/miserya.php"
+  },
+  {
+   "t": "Pangaea (band) — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Pangaea_(band)"
+  },
+  {
+   "t": "Brisbane Band Pangaea Drift Back Together At Dead Of Winter Festival — scenestr",
+   "u": "https://scenestr.com.au/music/brisbane-band-pangaea-drift-back-together-at-dead-of-winter-festival"
+  },
+  {
+   "t": "The Onyas — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/The_Onyas"
+  },
+  {
+   "t": "The Onyas — Beat Magazine",
+   "u": "https://beat.com.au/the-onyas/"
+  },
+  {
+   "t": "Not from There — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Not_from_There"
+  },
+  {
+   "t": "Not From There's Heinz Riegler on the band — Double J (ABC)",
+   "u": "https://www.abc.net.au/listen/doublej/music-reads/features/not-from-there-released-a-classic-won-an-aria-and-split-up-what-/10267940"
+  },
+  {
+   "t": "Isis (Australian band) — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Isis_(Australian_band)"
+  },
+  {
+   "t": "Queer Brisbane '90s Band Isis Reissue Entire Back Catalogue — Frooty (scenestr)",
+   "u": "https://frooty.com.au/music/queer-brisbane-90s-band-isis-reissue-entire-back-catalogue"
+  },
+  {
+   "t": "Regurgitator — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Regurgitator"
+  },
+  {
+   "t": "Discussing the classic Australian album Unit by Regurgitator — NFSA",
+   "u": "https://www.nfsa.gov.au/stories/articles/conversation-regurgitator-unit"
+  },
+  {
+   "t": "Savage Garden — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Savage_Garden"
+  },
+  {
+   "t": "Savage Garden — Encyclopedia.com",
+   "u": "https://www.encyclopedia.com/people/literature-and-arts/music-popular-and-jazz-biographies/savage-garden"
+  },
+  {
+   "t": "Minimum Chips — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Minimum_Chips"
+  },
+  {
+   "t": "Portfolio | Minimum Chips — Bandcamp (official)",
+   "u": "https://minimumchips.bandcamp.com/album/portfolio"
+  },
+  {
+   "t": "Portal (band) — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Portal_(band)"
+  },
+  {
+   "t": "Portal — Metallian",
+   "u": "https://metallian.com/portal.php"
+  },
+  {
+   "t": "Speedstar — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Speedstar"
+  },
+  {
+   "t": "Would Speedstar Have Made It Big—If Anyone Outside Australia Had Heard Them? — Dig Me Out",
+   "u": "https://www.digmeoutpodcast.com/p/would-speedstar-have-made-it-bigif"
+  },
+  {
+   "t": "Six Ft Hick — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Six_Ft_Hick"
+  },
+  {
+   "t": "SixFtHick @ The Bearded Lady Review — scenestr",
+   "u": "https://scenestr.com.au/music/sixfthick-the-bearded-lady-review"
+  },
+  {
+   "t": "George (band) — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/George_(band)"
+  },
+  {
+   "t": "Aussie Indie Darlings george Celebrate The 20th Anniversary Of Seminal Album 'Polyserena' — scenestr",
+   "u": "https://scenestr.com.au/music/aussie-indie-darlings-george-celebrate-the-20th-anniversary-of-seminal-album-polyserena-with-a-series-of-brisbane-concerts-20210323"
+  },
+  {
+   "t": "Resin Dogs — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Resin_Dogs"
+  },
+  {
+   "t": "Music | Hydrofunk Records — Bandcamp (label)",
+   "u": "https://hydrofunkrecords.bandcamp.com/"
+  },
+  {
+   "t": "Stringmansassy — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Stringmansassy"
+  },
+  {
+   "t": "Stringmansassy — NQ Music Press",
+   "u": "https://www.nqmusicpress.com/news/gig/stringmansassy/"
+  },
+  {
+   "t": "Rhubarb (band) — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Rhubarb_(band)"
+  },
+  {
+   "t": "Rhubarb Music — official website",
+   "u": "https://rhubarbmusic.com/"
+  },
+  {
+   "t": "Broken Head — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Broken_Head"
+  },
+  {
+   "t": "Broken Head – Locarno — Valve Records (Bandcamp)",
+   "u": "https://consumevalve.bandcamp.com/album/broken-head-locarno"
+  },
+  {
+   "t": "Elixir (Australian band) — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Elixir_(Australian_band)"
+  },
+  {
+   "t": "Take 5 with Katie Noonan, performing with Elixir at Gundaroo — Canberra Daily",
+   "u": "https://canberradaily.com.au/?p=144688"
+  },
+  {
+   "t": "Small Mercies — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Small_Mercies"
+  },
+  {
+   "t": "Small Mercies Innocent Tour — Moshtix",
+   "u": "https://www.moshtix.com.au/v2/event/small-mercies-innocent-tour/13096"
+  },
+  {
+   "t": "Far Out Corporation — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Far_Out_Corporation"
+  },
+  {
+   "t": "The Church Discography - Far Out Corporation — shadowcabi.net",
+   "u": "https://shadowcabi.net/side-projects/far-out-corporation.html"
+  },
+  {
+   "t": "Astriaal — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Astriaal"
+  },
+  {
+   "t": "Astriaal biography — Spirit of Metal",
+   "u": "https://www.spirit-of-metal.com/en/biography/Astriaal/5871"
+  },
+  {
+   "t": "Native Ryme Syndicate — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Native_Ryme_Syndicate"
+  },
+  {
+   "t": "Native Ryme — Real Talk (Shorthand Social)",
+   "u": "https://social.shorthand.com/RealTalkTheBook/uyfB1uxqBOY/native-ryme"
+  },
+  {
+   "t": "Sekiden — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Sekiden"
+  },
+  {
+   "t": "One of Brisbane, Australia's most established and loveable bands — In Music We Trust",
+   "u": "https://inmusicwetrust.com/articles/65h08.html"
+  },
+  {
+   "t": "Giants of Science — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Giants_of_Science"
+  },
+  {
+   "t": "Giants Of Science Brisbane Review @ Crowbar — Scenestr",
+   "u": "https://scenestr.com.au/music/giants-of-science-brisbane-review-crowbar-20180606"
+  },
+  {
+   "t": "The Butterfly Effect (band) — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/The_Butterfly_Effect_(band)"
+  },
+  {
+   "t": "The Butterfly Effect Let Fans Drive the Tour Bus — Rolling Stone Australia",
+   "u": "https://au.rollingstone.com/music/music-features/the-butterfly-effect-let-fans-drive-the-tour-bus-69941"
+  },
+  {
+   "t": "Halfway (band) — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Halfway_(band)"
+  },
+  {
+   "t": "Winner of 2008 Grant McLennan Fellowship announced — Queensland Government Media Statements",
+   "u": "https://statements.qld.gov.au/statements/52807"
+  },
+  {
+   "t": "The Boat People (band) — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/The_Boat_People_(band)"
+  },
+  {
+   "t": "The Boat People - Words and Music - 2009 — WFUV",
+   "u": "https://wfuv.org/content/boat-people-words-and-music-2009"
+  },
+  {
+   "t": "Butterfingers (Australian band) — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Butterfingers_(Australian_band)"
+  },
+  {
+   "t": "Butterfingers announce '15 Years Of Fatboys' anniversary tour — Tone Deaf",
+   "u": "https://tonedeaf.thebrag.com/butterfingers-15-years-fatboys-anniversary-tour/"
+  },
+  {
+   "t": "Statler & Waldorf (musicians) — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Statler_%26_Waldorf_(musicians)"
+  },
+  {
+   "t": "What makes Statler and Waldorf tick? — Resident Advisor",
+   "u": "https://pt.ra.co/news/7200"
+  },
+  {
+   "t": "The Grates — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/The_Grates"
+  },
+  {
+   "t": "The Grates - Gravity Won't Get You High — ABC listen (Double J Classic Albums)",
+   "u": "https://www.abc.net.au/listen/programs/doublej-classic-albums/classic-albums-the-grates-gravity-wont-get-you-high/106276632"
+  },
+  {
+   "t": "Iron On (band) — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Iron_On_(band)"
+  },
+  {
+   "t": "Iron On — Exclaim!",
+   "u": "https://exclaim.ca/music/article/iron_on-oh_romance"
+  },
+  {
+   "t": "Dead Letter Circus — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Dead_Letter_Circus"
+  },
+  {
+   "t": "Dead Letter Circus — ABC Rage",
+   "u": "https://www.abc.net.au/rage/guest/dead-letter-circus/9647050"
+  },
+  {
+   "t": "The Veronicas — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/The_Veronicas"
+  },
+  {
+   "t": "Identical twins Lisa and Jess Origliasso are The Veronicas — ABC listen",
+   "u": "https://www.abc.net.au/listen/programs/melbourne-afternoons/veronicas/8620658"
+  },
+  {
+   "t": "Violent Soho — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Violent_Soho"
+  },
+  {
+   "t": "Violent Soho return with a headline tour after four year hiatus — triple j (ABC)",
+   "u": "https://www.abc.net.au/triplej/news/violent-soho-2026-return-australian-tour/106584718"
+  },
+  {
+   "t": "The Gin Club — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/The_Gin_Club"
+  },
+  {
+   "t": "The Gin Club — Tone Deaf",
+   "u": "https://tonedeaf.thebrag.com/the-gin-club/"
+  },
+  {
+   "t": "Banawurun — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Banawurun"
+  },
+  {
+   "t": "TROY n TREVELYN — triple j Unearthed",
+   "u": "https://www.abc.net.au/triplejunearthed/artist/troy-n-trevelyn"
+  },
+  {
+   "t": "Avalon Drive — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Avalon_Drive"
+  },
+  {
+   "t": "Avalon Drive Reform For One Show Only — Tone Deaf",
+   "u": "https://tonedeaf.thebrag.com/avalon-drive-reform-for-one-show-only/"
+  },
+  {
+   "t": "Blank Realm — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Blank_Realm"
+  },
+  {
+   "t": "The 50 best albums of 2015 — Double J (ABC)",
+   "u": "https://www.abc.net.au/listen/doublej/music-reads/features/the-50-best-albums-of-2015/10270650"
+  },
+  {
+   "t": "The Blackwater Fever — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/The_Blackwater_Fever"
+  },
+  {
+   "t": "BIO — The Blackwater Fever (official site)",
+   "u": "https://www.theblackwaterfever.com/bio/"
+  },
+  {
+   "t": "The Predators (Australian band) — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/The_Predators_(Australian_band)"
+  },
+  {
+   "t": "Powderfinger is back. Here's a look at what the titans of Australian rock have been up to since the band broke up — ABC News",
+   "u": "https://www.abc.net.au/news/2026-10-17/powderfinger-reunion-what-have-they-been-doing/107260914"
+  },
+  {
+   "t": "Feathers (Australian band) — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Feathers_(Australian_band)"
+  },
+  {
+   "t": "Feathers on a Hunter's Moon — Obscure Sound",
+   "u": "https://www.obscuresound.com/2011/11/feathers-on-a-hunters-moon/"
+  },
+  {
+   "t": "Arrows (Australian band) — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Arrows_(Australian_band)"
+  },
+  {
+   "t": "Modern Art & Politics — Arrows (official Bandcamp)",
+   "u": "https://arrowsmusic.bandcamp.com/album/modern-art-politics-2"
+  },
+  {
+   "t": "An Horse — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/An_Horse"
+  },
+  {
+   "t": "An Horse: Grammar Nazis — Blunt Magazine",
+   "u": "https://bluntmag.com.au/music/an-horse-interview/"
+  },
+  {
+   "t": "Hungry Kids of Hungary — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Hungry_Kids_of_Hungary"
+  },
+  {
+   "t": "Hungry Kids Of Hungary Announce Split — Music Feeds",
+   "u": "https://musicfeeds.com.au/news/hungry-kids-of-hungary-announce-split/"
+  },
+  {
+   "t": "The John Steel Singers — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/The_John_Steel_Singers"
+  },
+  {
+   "t": "triple j Unearthed: Where are they now? — Tone Deaf",
+   "u": "https://tonedeaf.thebrag.com/unearthed-where-are-they-now/"
+  },
+  {
+   "t": "Last Dinosaurs — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Last_Dinosaurs"
+  },
+  {
+   "t": "Last Dinosaurs announce tour, unpack album #3 — triple j",
+   "u": "https://www.abc.net.au/triplej/news/musicnews/last-dinosaurs-yumeno-garden-album-tour-interview/10354600"
+  },
+  {
+   "t": "Ball Park Music — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Ball_Park_Music"
+  },
+  {
+   "t": "Ball Park Music reach peak Ball Park Music with their impeccable self-titled album — triple j",
+   "u": "https://abc.net.au/triplej/news/musicnews/ball-park-music-impeccable-self-titled-album/12804066"
+  },
+  {
+   "t": "DZ Deathrays — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/DZ_Deathrays"
+  },
+  {
+   "t": "DZ Deathrays on Rage — ABC Rage",
+   "u": "https://www.abc.net.au/rage/guest/dz-deathrays-on-rage/9637686"
+  },
+  {
+   "t": "Numbers Radio — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Numbers_Radio"
+  },
+  {
+   "t": "NUMBERS RADIO — triple j Unearthed",
+   "u": "https://www.abc.net.au/triplejunearthed/artist/numbers-radio/"
+  },
+  {
+   "t": "Sheppard (band) — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Sheppard_(band)"
+  },
+  {
+   "t": "Sheppard's APRA nominations another sign of success for Brisbane brother and sisters — ABC News",
+   "u": "https://www.abc.net.au/news/2014-06-22/sheppard-apra-nominations-a-sign-of-success-for-brisbane-band/5540046"
+  },
+  {
+   "t": "Aversions Crown — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Aversions_Crown"
+  },
+  {
+   "t": "AVERSIONS CROWN Announces New EP 'A Voice From The Outer Dark' — Blabbermouth",
+   "u": "https://blabbermouth.net/news/aversions-crown-announces-new-ep-a-voice-from-the-outer-dark"
+  },
+  {
+   "t": "Disentomb — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Disentomb"
+  },
+  {
+   "t": "Disentomb Rise From The Grave — scenestr",
+   "u": "https://scenestr.com.au/music/disentomb-rise-from-the-grave-20190408"
+  },
+  {
+   "t": "The Cairos — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/The_Cairos"
+  },
+  {
+   "t": "The Cairos 'Dream Of Reason' National Tour Announced — Music Feeds",
+   "u": "https://musicfeeds.com.au/?p=102624"
+  },
+  {
+   "t": "Dune Rats — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Dune_Rats"
+  },
+  {
+   "t": "Dune Rats - The Kids Will Know It's Bullshit — triple j",
+   "u": "https://www.abc.net.au/triplej/featured-music/feature-albums/dune-rats---the-kids-will-know-its-bullshit/8579140"
+  },
+  {
+   "t": "Cub Sport — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Cub_Sport"
+  },
+  {
+   "t": "Brisbane band Cub Sport share their 15 year love story with music — ABC listen",
+   "u": "https://www.abc.net.au/listen/programs/radionational-breakfast/cub-sport-ability-fest/104476548"
+  },
+  {
+   "t": "A Breach of Silence — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/A_Breach_of_Silence"
+  },
+  {
+   "t": "A BREACH OF SILENCE Signs With ECLIPSE RECORDS — Blabbermouth",
+   "u": "https://blabbermouth.net/news/a-breach-of-silence-signs-with-eclipse-records"
+  },
+  {
+   "t": "The Mouldy Lovers — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/The_Mouldy_Lovers"
+  },
+  {
+   "t": "Premiere: The Mouldy Lovers' Killer New LP 'Mondegreen' — Tone Deaf",
+   "u": "https://tonedeaf.thebrag.com/?p=434447"
+  },
+  {
+   "t": "Babaganouj (band) — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Babaganouj_(band)"
+  },
+  {
+   "t": "Track: Tasty Brisbane quartet Babaganouj want to know 'What Planet Do You Come From?' — Backseat Mafia",
+   "u": "https://www.backseatmafia.com/track-tasty-brisbane-quartet-babaganouj-want-to-know-what-planet-do-you-come-from-a-zesty-tangy-aperitif-to-their-newly-announced-debut-album/"
+  },
+  {
+   "t": "The Jungle Giants — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/The_Jungle_Giants"
+  },
+  {
+   "t": "The Jungle Giants — triple j Unearthed",
+   "u": "https://www.abc.net.au/triplejunearthed/artist/jungle-giants"
+  },
+  {
+   "t": "Caligula's Horse — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Caligula's_Horse"
+  },
+  {
+   "t": "Caligula's Horse | Official Website | Progressive Metal Band — Caligula's Horse",
+   "u": "http://caligulashorse.com/"
+  },
+  {
+   "t": "Shag Rock (band) — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Shag_Rock_(band)"
+  },
+  {
+   "t": "ABOUT — Shag Rock (official site)",
+   "u": "https://www.shagrockmusic.com/the-band"
+  },
+  {
+   "t": "Art of Sleeping — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Art_of_Sleeping"
+  },
+  {
+   "t": "Art of Sleeping — triple j Unearthed",
+   "u": "https://www.abc.net.au/triplejunearthed/artist/art-sleeping/"
+  },
+  {
+   "t": "Waax (band) — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Waax_(band)"
+  },
+  {
+   "t": "WAAX announce hiatus after one final hometown show in Brisbane — triple j",
+   "u": "https://www.abc.net.au/triplej/news/waax-announce-hiatus-final-brisbane-show/102259416"
+  },
+  {
+   "t": "The Goon Sax — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/The_Goon_Sax"
+  },
+  {
+   "t": "Brisbane group The Goon Sax cracks Billboard's Top 50 for 2016 — ABC News",
+   "u": "https://www.abc.net.au/news/2016-12-23/the-goon-sax-crack-billboard-top-50-2016/8145592"
+  },
+  {
+   "t": "The Creases — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/The_Creases"
+  },
+  {
+   "t": "The Creases ask 'Is It Love?' on debut album — Scenestr",
+   "u": "https://scenestr.com.au/music/the-creases-ask-is-it-love-on-debut-album"
+  },
+  {
+   "t": "The Brave (band) — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/The_Brave_(band)"
+  },
+  {
+   "t": "Fortune favours The Brave: the unexpected success of Australia's metalcore mob — Louder",
+   "u": "https://www.loudersound.com/features/fortune-favours-the-brave-the-unexpected-success-of-australias-metalcore-mob"
+  },
+  {
+   "t": "Mashd N Kutcher — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Mashd_N_Kutcher"
+  },
+  {
+   "t": "ARIA DJ of the Week: Mashd N Kutcher — ARIA",
+   "u": "https://www.aria.com.au/news/aria-dj-of-the-week-mashd-n-kutcher"
+  },
+  {
+   "t": "Stepson (band) — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Stepson_(band)"
+  },
+  {
+   "t": "Stepson Announce Signing to Sharptone Records + Drop Heated New Single 'Run' — Wall of Sound",
+   "u": "https://wallofsoundau.com/2020/03/20/stepson-announce-signing-to-sharptone-records-drop-heated-new-single-run"
+  },
+  {
+   "t": "Bugs (band) — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Bugs_(band)"
+  },
+  {
+   "t": "Brisbane's Bugs return with new single 'Tough Love' — The Note",
+   "u": "https://www.thenote.com.au/news/brisbanes-bugs-return-with-new-single-tough-love"
+  },
+  {
+   "t": "Confidence Man (band) — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Confidence_Man_(band)"
+  },
+  {
+   "t": "Confidence Man Rolling Stone interview — Rolling Stone Australia",
+   "u": "https://au.rollingstone.com/music/music-features/confidence-man-rolling-stone-interview-67831"
+  },
+  {
+   "t": "Beddy Rays — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Beddy_Rays"
+  },
+  {
+   "t": "Beddy Rays — BIGSOUND 2020 (QMusic)",
+   "u": "https://2020.bigsound.org.au/the-bigsound50/artists/beddy-rays"
+  },
+  {
+   "t": "Topology (musical ensemble) — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Topology_(musical_ensemble)"
+  },
+  {
+   "t": "Topology tops lot — UQ News (University of Queensland)",
+   "u": "https://news.uq.edu.au/2009-09-25-topology-tops-lot"
+  },
+  {
+   "t": "Brisbane Municipal Concert Band — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Brisbane_Municipal_Concert_Band"
+  },
+  {
+   "t": "Bands in parks: 100 years of entertaining the Brisbane public — State Library of Queensland",
+   "u": "https://www.slq.qld.gov.au/blog/bands-parks-100-years-entertaining-brisbane-public"
+  },
+  {
+   "t": "Yves Klein Blue — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Yves_Klein_Blue"
+  },
+  {
+   "t": "Yves Klein Blue break up — Music Feeds",
+   "u": "https://musicfeeds.com.au/?p=25132"
+  },
+  {
+   "t": "Queensland Symphony Orchestra — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Queensland_Symphony_Orchestra"
+  },
+  {
+   "t": "Queensland Symphony Orchestra's first public concert, 1947 — State Library of Queensland",
+   "u": "https://www.slq.qld.gov.au/blog/queensland-symphony-orchestras-first-public-concert-1947"
+  },
+  {
+   "t": "About — Camerata – Queensland's Chamber Orchestra",
+   "u": "https://camerata.net.au/about/"
+  },
+  {
+   "t": "Camerata – Queensland's Chamber Orchestra — Queensland Music Trails",
+   "u": "https://qldmusictrails.com/artists/camerata-queenslands-chamber-orchestra/"
+  },
+  {
+   "t": "The Australian Voices — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/The_Australian_Voices"
+  },
+  {
+   "t": "Live review: The Australian Voices (Brisbane) — Limelight",
+   "u": "https://limelight-arts.com.au/reviews/live-review-the-australian-voices-brisbane/"
+  },
+  {
+   "t": "Jeremy Neale — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Jeremy_Neale"
+  },
+  {
+   "t": "Velociraptor — triple j Unearthed (ABC)",
+   "u": "https://www.abc.net.au/triplejunearthed/artist/velociraptor/"
+  },
+  {
+   "t": "Kate Miller-Heidke — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Kate_Miller-Heidke"
+  },
+  {
+   "t": "Kate Miller-Heidke receives Honorary Doctorate — Griffith News",
+   "u": "https://news.griffith.edu.au/?p=75111"
+  },
+  {
+   "t": "Logies 2025: Kate Miller-Heidke on her first nomination and new coaches on The Voice — The Nightly",
+   "u": "https://thenightly.com.au/culture/tv/logies-2025-kate-miller-heidke-on-her-first-nomination-and-new-coaches-on-the-voice-c-19507791"
+  },
+  {
+   "t": "Robert Forster (musician) — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Robert_Forster_(musician)"
+  },
+  {
+   "t": "Grant & I — Penguin Books Australia",
+   "u": "https://www.penguin.com.au/books/grant-and-i-9780670078226"
+  },
+  {
+   "t": "Grant McLennan — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Grant_McLennan"
+  },
+  {
+   "t": "The Go-Betweens' McLennan Dies at 48 — Rolling Stone",
+   "u": "https://www.rollingstone.com/music/music-news/the-go-betweens-mclennan-dies-at-48-76653/"
+  },
+  {
+   "t": "Chris Bailey (musician, born 1956) — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Chris_Bailey_(musician,_born_1956)"
+  },
+  {
+   "t": "Tributes for The Saints lead singer Chris Bailey after his death — SBS News",
+   "u": "https://www.sbs.com.au/news/article/one-of-our-greatest-global-tributes-for-australian-lead-singer-chris-bailey-of-the-saints/mvx08nsuh"
+  },
+  {
+   "t": "Chris Bailey, Frontman and Founder of Pioneering Punk Band the Saints, Dead at 65 — Rolling Stone",
+   "u": "https://www.rollingstone.com/music/music-news/chris-bailey-the-saints-dead-obituary-1335779/"
+  },
+  {
+   "t": "Darren Hayes — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Darren_Hayes"
+  },
+  {
+   "t": "Darren Hayes facts: Savage Garden singer's age and career explained — Smooth Radio",
+   "u": "https://www.smoothradio.com/news/music/darren-hayes-age-singer-wife-husband/"
+  },
+  {
+   "t": "ARIA Music Awards of 1997 — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/ARIA_Music_Awards_of_1997"
+  },
+  {
+   "t": "Bernard Fanning — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Bernard_Fanning"
+  },
+  {
+   "t": "Bernard Fanning — National Portrait Gallery",
+   "u": "https://www.portrait.gov.au/people/bernard-fanning-1969"
+  },
+  {
+   "t": "Tea & Sympathy (Bernard Fanning album) — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Tea_%26_Sympathy_(Bernard_Fanning_album)"
+  },
+  {
+   "t": "Bernard Fanning interview — Australian Times",
+   "u": "https://www.australiantimes.co.uk/?p=2372068"
+  },
+  {
+   "t": "Keith Urban — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Keith_Urban"
+  },
+  {
+   "t": "Keith Urban rocks out in Maroons jersey — Queensland Rugby League",
+   "u": "https://www.qrl.com.au/news/2019/02/06/keith-urban-rocks-out-in-maroons-jersey/"
+  },
+  {
+   "t": "Keith Urban — Caboolture State High School",
+   "u": "https://cabooltureshs.eq.edu.au/our-community/past-students/2014-keith-urban"
+  },
+  {
+   "t": "Keith Urban — Britannica",
+   "u": "https://www.britannica.com/biography/Keith-Urban"
+  },
+  {
+   "t": "Thelma Plum — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Thelma_Plum"
+  },
+  {
+   "t": "Thelma Plum paints loving tribute of her river city — The Canberra Times",
+   "u": "https://www.canberratimes.com.au/story/7863464/thelma-plum-paints-loving-tribute-of-her-river-city/"
+  },
+  {
+   "t": "Thelma Plum on her new EP 'Meanjin' — NME",
+   "u": "https://www.nme.com/en_au/features/music-features/thelma-plum-meanjin-ep-interview-3282061"
+  },
+  {
+   "t": "Lisa Gasteen — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Lisa_Gasteen"
+  },
+  {
+   "t": "Lisa Gasteen AO — Melba Recordings",
+   "u": "https://www.melbarecordings.com.au/artist/lisa-gasteen-ao"
+  },
+  {
+   "t": "Harold Blair — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Harold_Blair"
+  },
+  {
+   "t": "Blair, Harold (1924–1976) — Australian Dictionary of Biography",
+   "u": "https://adb.anu.edu.au/biography/blair-harold-9520"
+  },
+  {
+   "t": "A short black history of Indigenous opera singers — SBS NITV",
+   "u": "https://www.sbs.com.au/nitv/article/a-short-black-history-of-indigenous-opera-singers/r3l7cnuxa"
+  },
+  {
+   "t": "Megan Washington — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Megan_Washington"
+  },
+  {
+   "t": "Angus and Julia Stone win big at ARIAs — SBS News",
+   "u": "https://www.sbs.com.au/news/article/angus-and-julia-stone-win-big-at-arias/wjshbokd6"
+  },
+  {
+   "t": "Meg Washington — Apple Music",
+   "u": "https://music.apple.com/au/artist/11540"
+  },
+  {
+   "t": "Ed Kuepper — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Ed_Kuepper"
+  },
+  {
+   "t": "Deep Reads: The Saints – Pioneers of Punk — Museum of Brisbane",
+   "u": "https://www.museumofbrisbane.com.au/?p=42441"
+  },
+  {
+   "t": "Queensland Music Awards 2012: The Winners — Scenestr",
+   "u": "https://scenestr.com.au/music/queensland-music-awards-the-winners"
+  },
+  {
+   "t": "Tom Thum — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Tom_Thum"
+  },
+  {
+   "t": "Beatboxer Tom Thum joins with Queensland Symphony Orchestra for world premiere — ABC News",
+   "u": "https://www.abc.net.au/news/2016-04-29/beatboxer-tom-thum-and-queensland-orchestra-create-fresh-sound/7370046"
+  },
+  {
+   "t": "Tom Thum — triple j Unearthed",
+   "u": "https://www.abc.net.au/triplejunearthed/artist/tom-thum"
+  },
+  {
+   "t": "Three Years Ago Tom Thum Headed West For A Change Of Pace; He Now Proudly Calls Ipswich Home — Scenestr",
+   "u": "https://scenestr.com.au/music/three-years-ago-tom-thum-headed-west-for-a-change-of-pace-he-now-proudly-calls-ipswich-queensland-home-20210624"
+  },
+  {
+   "t": "Emily Wurramara — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Emily_Wurramara"
+  },
+  {
+   "t": "Emily Wurramara named Emerging Songwriter of the Year at the 2026 APRA Music Awards — National Indigenous Times",
+   "u": "https://nit.com.au/30-04-2026/24001/emily-wurramara-named-emerging-songwriter-of-the-year-at-the-2026-apra-music-awards"
+  },
+  {
+   "t": "Winners of the 2026 APRA Music Awards announced — APRA AMCOS",
+   "u": "https://www.apraamcos.com.au/about-us/news-and-events/2026-apra-music-award-winners"
+  },
+  {
+   "t": "'There is no shame': Emily Wurramara determined to preserve culture through song — SBS NITV",
+   "u": "https://www.sbs.com.au/nitv/nitv-news/article/2017/05/30/there-no-shame-emily-wurramara-determined-preserve-culture-through-song"
+  },
+  {
+   "t": "Billy Thorpe — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Billy_Thorpe"
+  },
+  {
+   "t": "Obituary: Billy Thorpe — The New Zealand Herald",
+   "u": "https://www.nzherald.co.nz/world/iobituaryi-billy-thorpe/G7E6QEHNN4OUYTN26ING7DLUCU/"
+  },
+  {
+   "t": "ARIA Hall of Fame — ARIA",
+   "u": "https://www.aria.com.au/hall-of-fame/"
+  },
+  {
+   "t": "Lobby Loyde — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Lobby_Loyde"
+  },
+  {
+   "t": "Lobby Loyde — Australian Music Database",
+   "u": "https://australianmusicdatabase.com/people/95"
+  },
+  {
+   "t": "Mick Hadley of Purple Hearts loses cancer battle — Noise11",
+   "u": "https://www.noise11.com/news/mick-hadley-of-purple-hearts-loses-cancer-battle-20121027"
+  },
+  {
+   "t": "Tex Perkins — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Tex_Perkins"
+  },
+  {
+   "t": "Australian rock royalty Tex Perkins pens his autobiography, Tex — Scenestr",
+   "u": "https://scenestr.com.au/music/australian-rock-royalty-tex-perkins-pens-his-autobiography-tex"
+  },
+  {
+   "t": "Tex Perkins comes to town — Out In Perth",
+   "u": "https://www.outinperth.com/tex-perkins"
+  },
+  {
+   "t": "Darren Middleton — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Darren_Middleton"
+  },
+  {
+   "t": "Darren Middleton, Brisbane Boys' College, 1983–1988 — GPS 100 History Makers",
+   "u": "https://gps100.org.au/historymakers/darren-middleton-bbc-musician-powderfinger/"
+  },
+  {
+   "t": "Dami Im — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Dami_Im"
+  },
+  {
+   "t": "South Korean-born Dami Im's first day in Australia — SBS News",
+   "u": "https://www.sbs.com.au/news/go-back-to-your-country-china-south-korean-born-dami-im-s-first-day-in-australia"
+  },
+  {
+   "t": "Gina G — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Gina_G"
+  },
+  {
+   "t": "Gina G: Where is she now? — Nine",
+   "u": "https://www.nine.com.au/entertainment/celebrity/gina-g-where-is-she-now-what-happened-ooh-aah-just-a-little-bit-singer-20240626-p5pmjz.html"
+  },
+  {
+   "t": "Conrad Sewell — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Conrad_Sewell"
+  },
+  {
+   "t": "Meet Conrad: Pop's Hair-Flipping, Rock-Loving Rising Star — Rolling Stone",
+   "u": "https://www.rollingstone.com/music/features/conrad-pops-hairflipping-rockloving-rising-star-20150114"
+  },
+  {
+   "t": "Billo Smith — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Billo_Smith"
+  },
+  {
+   "t": "\"For 1150 dancers\", The Courier-Mail, 24 November 1953 — Trove",
+   "u": "http://nla.gov.au/nla.news-article51077649"
+  },
+  {
+   "t": "Patrick Thomas (conductor) — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Patrick_Thomas_(conductor)"
+  },
+  {
+   "t": "Patrick Thomas has died — Limelight",
+   "u": "http://www.limelightmagazine.com.au/news/patrick-thomas-has-died"
+  },
+  {
+   "t": "Donald Shanks — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Donald_Shanks_(bass-baritone)"
+  },
+  {
+   "t": "Versatile bass never lost his sense of wonder — The Sydney Morning Herald",
+   "u": "https://www.smh.com.au/entertainment/music/versatile-bass-never-lost-his-sense-of-wonder-20110411-1day7.html"
+  },
+  {
+   "t": "Diana Doherty — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Diana_Doherty"
+  },
+  {
+   "t": "Farewell Diana Doherty — Sydney Symphony Orchestra",
+   "u": "https://www.sydneysymphony.com/posts/farewell-diana-doherty"
+  },
+  {
+   "t": "Hatchie — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Hatchie"
+  },
+  {
+   "t": "The double life of Hatchie — The Guardian",
+   "u": "https://www.theguardian.com/music/2022/apr/19/the-double-life-of-hatchie-i-toured-with-kylie-then-came-home-and-worked-in-a-cafe"
+  },
+  {
+   "t": "Mallrat — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Mallrat"
+  },
+  {
+   "t": "First Play: Mallrat kicks off new era with 'Your Love' — triple j",
+   "u": "https://www.abc.net.au/triplej/news/musicnews/mallrat-kicks-off-new-era-2022-single-your-love/13739710"
+  },
+  {
+   "t": "Katie Noonan — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Katie_Noonan"
+  },
+  {
+   "t": "Making Music, Making Ends Meet: Katie Noonan — Rolling Stone Australia",
+   "u": "https://au.rollingstone.com/music/music-features/katie-noonan-making-music-making-ends-meet-96698/"
+  },
+  {
+   "t": "Pete Murray (Australian musician) — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Pete_Murray_(Australian_musician)"
+  },
+  {
+   "t": "Pete Murray On Music, Family And His Legacy — Style Magazines",
+   "u": "https://stylemagazines.com.au/lifestyle/pete-murray-interview/"
+  },
+  {
+   "t": "Emma Louise — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Emma_Louise"
+  },
+  {
+   "t": "Emma Louise Brisbane Festival Review @ The Tivoli Theatre — scenestr",
+   "u": "https://scenestr.com.au/music/emma-louise-brisbane-festival-review-the-tivoli-theatre-20190920"
+  },
+  {
+   "t": "Jarryd James — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Jarryd_James"
+  },
+  {
+   "t": "Interscope signs Brisbane's Jarryd James for the US — The Music Network",
+   "u": "https://themusicnetwork.com/interscope-signs-brisbanes-jarryd-james-for-the-us/"
+  },
+  {
+   "t": "The Kite String Tangle — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/The_Kite_String_Tangle"
+  },
+  {
+   "t": "My Brisbane: Aria-Nominated Musician, The Kite String Tangle, on Brisbane's 'Massive Glow-Up' — Broadsheet",
+   "u": "https://www.broadsheet.com.au/brisbane/entertainment/article/my-brisbane-aria-nominated-musician-kite-string-tangle-brisbanes-massive-glow-"
+  },
+  {
+   "t": "Sahara Beck — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Sahara_Beck"
+  },
+  {
+   "t": "Sahara Beck Is Getting Things Done In 2019 As Well As Receiving Music Industry Recognition — scenestr",
+   "u": "https://scenestr.com.au/music/sahara-beck-is-getting-things-done-in-2019-as-well-as-receiving-music-industry-recognition-20190530"
+  },
+  {
+   "t": "Eves Karydas — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Eves_Karydas"
+  },
+  {
+   "t": "'In My Room' With Eves Karydas — Rolling Stone Australia",
+   "u": "https://au.rollingstone.com/music/music-news/in-my-room-with-eves-karydas-21169/"
+  },
+  {
+   "t": "Jaguar Jonze — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Jaguar_Jonze"
+  },
+  {
+   "t": "Jaguar Jonze on the inspiring spirit of both Thelma Plum and Brisbane — Double J (ABC)",
+   "u": "https://www.abc.net.au/doublej/music-reads/features/jaguar-jonze-brisbane-thelma-plum-ausmusic-month-home/12844832"
+  },
+  {
+   "t": "Hope D — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Hope_D"
+  },
+  {
+   "t": "From Hottest 100 to a G Flip collab, Hope D is scoring hits from heavy topics — triple j (ABC)",
+   "u": "https://abc.net.au/triplej/news/musicnews/hope-d-on-hottest-100-react-ep-tour-g-flip-collab/13116450"
+  },
+  {
+   "t": "Sycco — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Sycco"
+  },
+  {
+   "t": "Sycco Is Already One of Australia's Best Young Artists. But She's Really Just Getting Started — Rolling Stone Australia",
+   "u": "https://au.rollingstone.com/music/music-features/sycco-future-of-music-2025-75591"
+  },
+  {
+   "t": "Vancouver Sleep Clinic — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Vancouver_Sleep_Clinic"
+  },
+  {
+   "t": "Vancouver Sleep Clinic — triple j Unearthed (ABC)",
+   "u": "https://www.abc.net.au/triplejunearthed/artist/vancouver-sleep-clinic/"
+  },
+  {
+   "t": "Jeremy Neale — triple j Unearthed (ABC)",
+   "u": "https://www.abc.net.au/triplejunearthed/artist/jeremy-neale"
+  },
+  {
+   "t": "Kev Carmody — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Kev_Carmody"
+  },
+  {
+   "t": "Big things will grow — UQ Contact magazine (University of Queensland)",
+   "u": "https://stories.uq.edu.au/contact-magazine/2022/big-things-will-grow-kev-carmody/index.html"
+  },
+  {
+   "t": "Troy Cassar-Daley — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Troy_Cassar-Daley"
+  },
+  {
+   "t": "Troy Cassar-Daley in documentary 'A Journey Between the Fires' — NITV Radio (SBS)",
+   "u": "https://www.sbs.com.au/language/nitv-radio/en/podcast-episode/troy-cassar-daley-in-documentary-a-journey-between-the-fires/k1mybfu1n"
+  },
+  {
+   "t": "Jem Cassar-Daley — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Jem_Cassar-Daley"
+  },
+  {
+   "t": "Continuing the family legacy, Jem Cassar-Daley is making her mark with music — NITV (SBS)",
+   "u": "https://www.sbs.com.au/nitv/article/continuing-the-family-legacy-jem-cassar-daley-is-making-her-mark-with-music/oqbckpk7p"
+  }
+ ],
+ "checked": "2026-12-06"
+}
