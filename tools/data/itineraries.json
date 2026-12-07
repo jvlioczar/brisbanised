@@ -1,0 +1,1279 @@
+{
+ "intro": {
+  "en": "Twelve days out in Brisbane, each with three to five stops close enough to string together on the same day, in an order that saves your legs. Every stop has its own page on Brisbanised, with opening hours, prices and sources; the itineraries add the order, the walk or ferry ride between stops, a map and a route you can open in Google Maps.\n\nThey work for a first visit and for locals who want to know their own city better. Choose by theme or by how much time you have, and check the opening days before you go: several stops open only on weekdays or only at weekends. Hungry on the way? The <a href=\"https://brisbaneveganguide.com\" rel=\"noopener\" target=\"_blank\">Brisbane Vegan Guide</a> maps plant-based places to eat all over the city.",
+  "pt": "Doze passeios por Brisbane, cada um com três a cinco paradas perto o bastante para fazer no mesmo dia, numa ordem que poupa as pernas. Cada parada tem página própria no Brisbanised, com horários, preços e fontes; os roteiros acrescentam a ordem, a caminhada ou o barco entre uma parada e outra, um mapa e um trajeto para abrir no Google Maps.\n\nServem para quem visita a cidade pela primeira vez e para quem mora aqui e quer conhecer melhor a própria cidade. Escolha pelo tema ou pelo tempo que tem, e confira os dias de funcionamento antes de sair: várias paradas abrem só em dias úteis ou só no fim de semana. Bateu a fome no caminho? O <a href=\"https://brisbaneveganguide.com\" rel=\"noopener\" target=\"_blank\">Brisbane Vegan Guide</a> mostra lugares veganos para comer na cidade inteira."
+ },
+ "sources": [
+  {
+   "t": "CityCats and ferries — Brisbane City Council",
+   "u": "https://www.brisbane.qld.gov.au/transport-and-parking/public-transport/citycats-and-ferries"
+  },
+  {
+   "t": "Journey planner — Translink",
+   "u": "https://jp.translink.com.au/plan-your-journey/journey-planner"
+  },
+  {
+   "t": "Walking routes (OSRM foot profile) — FOSSGIS / OpenStreetMap",
+   "u": "https://routing.openstreetmap.de/"
+  }
+ ],
+ "checked": "2026-12-07",
+ "tours": [
+  {
+   "slug": "first-day-south-bank",
+   "title": {
+    "en": "Your first day: South Bank and the Kangaroo Point Cliffs",
+    "pt": "Seu primeiro dia: South Bank e os penhascos de Kangaroo Point"
+   },
+   "lede": {
+    "en": "Brisbane's greatest hits on one riverbank: a free modern art gallery, the state museum, a city beach and sunset over the skyline from the Kangaroo Point Cliffs.",
+    "pt": "Os grandes sucessos de Brisbane numa só margem do rio: um museu de arte moderna gratuito, o museu do estado, uma praia no meio da cidade e o pôr do sol sobre os prédios visto dos penhascos de Kangaroo Point."
+   },
+   "area": {
+    "en": "South Brisbane and Kangaroo Point",
+    "pt": "South Brisbane e Kangaroo Point"
+   },
+   "tags": [
+    "first-time",
+    "free",
+    "family",
+    "art",
+    "river"
+   ],
+   "length": "full",
+   "cost": "free",
+   "when": {
+    "en": "Any day; time it so you reach the cliffs around sunset.",
+    "pt": "Qualquer dia; calcule para chegar aos penhascos perto do pôr do sol."
+   },
+   "stops": [
+    {
+     "place": "goma",
+     "stay": {
+      "en": "1 to 2 h",
+      "pt": "1 a 2 h"
+     },
+     "tip": {
+      "en": "Start at the Gallery of Modern Art by the river. General entry is free, and the Queensland Art Gallery, also free, is a short walk away if you want more.",
+      "pt": "Comece pela Gallery of Modern Art, à beira do rio. A entrada geral é gratuita, e a Queensland Art Gallery, também de graça, fica a uma curta caminhada, se quiser mais."
+     }
+    },
+    {
+     "place": "queensland-museum-kurilpa",
+     "stay": {
+      "en": "1 to 1.5 h",
+      "pt": "1 a 1,5 h"
+     },
+     "tip": {
+      "en": "Free galleries of natural history and Queensland stories, including the only surviving A7V tank. SparkLab, the science centre, is the ticketed extra for kids.",
+      "pt": "Galerias gratuitas de história natural e de histórias de Queensland, incluindo o único tanque A7V que sobreviveu. O SparkLab, o centro de ciências, é o extra pago para as crianças."
+     }
+    },
+    {
+     "place": "south-bank-parklands",
+     "stay": {
+      "en": "1 h",
+      "pt": "1 h"
+     },
+     "tip": {
+      "en": "Walk under the kilometre-long bougainvillea Arbour and find the Nepal Peace Pagoda, the only Expo 88 pavilion still standing on the site.",
+      "pt": "Caminhe sob o Arbour, o caramanchão de buganvílias de um quilômetro, e encontre o Nepal Peace Pagoda, o único pavilhão da Expo 88 ainda de pé no local."
+     }
+    },
+    {
+     "place": "streets-beach",
+     "stay": {
+      "en": "1 h",
+      "pt": "1 h"
+     },
+     "tip": {
+      "en": "A free swim in a lifeguarded lagoon, with the CBD towers across the river. Lifeguard hours change with the season, so check before you go.",
+      "pt": "Um mergulho grátis numa lagoa com salva-vidas e as torres do centro do outro lado do rio. O horário dos salva-vidas muda com a estação, então confira antes de ir."
+     }
+    },
+    {
+     "place": "kangaroo-point-cliffs",
+     "stay": {
+      "en": "until dark",
+      "pt": "até escurecer"
+     },
+     "tip": {
+      "en": "Old quarry cliffs facing the city across the river: the place to watch the sun go down behind the skyline. The park is open at all hours.",
+      "pt": "Penhascos de uma antiga pedreira de frente para a cidade, do outro lado do rio: o lugar para ver o sol se pôr atrás dos prédios. O parque fica aberto a qualquer hora."
+     }
+    }
+   ],
+   "legs": [
+    {
+     "mode": "walk"
+    },
+    {
+     "mode": "walk"
+    },
+    {
+     "mode": "walk"
+    },
+    {
+     "mode": "walk"
+    }
+   ]
+  },
+  {
+   "slug": "heritage-walk-cbd",
+   "title": {
+    "en": "Convicts to clock tower: a heritage walk through the CBD",
+    "pt": "Dos condenados à torre do relógio: um passeio histórico pelo centro"
+   },
+   "lede": {
+    "en": "Two buildings raised by convicts in the 1820s, Queensland's main war memorial, the clock tower of City Hall and the state's oldest heritage garden, all within a 3 km walk.",
+    "pt": "Duas construções erguidas por condenados nos anos 1820, o principal memorial de guerra de Queensland, a torre do relógio da prefeitura e o jardim histórico mais antigo do estado, tudo numa caminhada de 3 km."
+   },
+   "area": {
+    "en": "Brisbane City",
+    "pt": "Centro de Brisbane"
+   },
+   "tags": [
+    "heritage",
+    "first-time"
+   ],
+   "length": "half",
+   "cost": "extras",
+   "when": {
+    "en": "Tuesday to Friday, when the Commissariat Store is open. Book the clock tower tour ahead.",
+    "pt": "De terça a sexta, quando o Commissariat Store abre. Reserve antes a visita à torre do relógio."
+   },
+   "stops": [
+    {
+     "place": "old-windmill",
+     "stay": {
+      "en": "15 min",
+      "pt": "15 min"
+     },
+     "tip": {
+      "en": "Begin on Wickham Terrace at the windmill tower of 1828, the oldest surviving convict structure in Queensland. It is seen from outside; the interior is not open.",
+      "pt": "Comece na Wickham Terrace, na torre do moinho de 1828, a construção mais antiga feita por condenados que sobrevive em Queensland. Ela é vista por fora; o interior não abre."
+     }
+    },
+    {
+     "place": "anzac-square",
+     "stay": {
+      "en": "30 min",
+      "pt": "30 min"
+     },
+     "tip": {
+      "en": "Downhill, opposite Central station: the sandstone shrine of 1930 with its eternal flame, and free memorial galleries beneath it.",
+      "pt": "Ladeira abaixo, em frente à estação Central: o santuário de arenito de 1930, com a chama eterna, e galerias memoriais gratuitas embaixo dele."
+     }
+    },
+    {
+     "place": "brisbane-city-hall",
+     "stay": {
+      "en": "1 to 1.5 h",
+      "pt": "1 a 1,5 h"
+     },
+     "tip": {
+      "en": "Ride the original cage lift up the clock tower on a free tour (everyone needs a ticket, so book online with the Museum of Brisbane), then see the free museum on level 3.",
+      "pt": "Suba a torre do relógio no elevador de grade original numa visita gratuita (todo mundo precisa de ingresso, então reserve online com o Museum of Brisbane) e depois veja o museu gratuito no 3º andar."
+     }
+    },
+    {
+     "place": "commissariat-store-museum",
+     "stay": {
+      "en": "45 min",
+      "pt": "45 min"
+     },
+     "tip": {
+      "en": "The stone store built by convicts in 1828–29, one of the two convict-era buildings left in Brisbane, now the museum of the Royal Historical Society of Queensland. An entry fee applies.",
+      "pt": "O armazém de pedra construído por condenados em 1828–29, um dos dois prédios da época dos condenados que restam em Brisbane, hoje museu da Royal Historical Society of Queensland. A entrada é paga."
+     }
+    },
+    {
+     "place": "city-botanic-gardens",
+     "stay": {
+      "en": "1 h",
+      "pt": "1 h"
+     },
+     "tip": {
+      "en": "End under the bunya pines and weeping figs of Queensland's oldest heritage garden. On weekdays, Parliament House next door runs free tours at 1, 2 and 3 pm.",
+      "pt": "Termine sob os pinheiros-bunya e as figueiras do jardim histórico mais antigo de Queensland. Nos dias úteis, o Parlamento, ao lado, faz visitas guiadas gratuitas às 13h, 14h e 15h."
+     }
+    }
+   ],
+   "legs": [
+    {
+     "mode": "walk"
+    },
+    {
+     "mode": "walk"
+    },
+    {
+     "mode": "walk"
+    },
+    {
+     "mode": "walk"
+    }
+   ]
+  },
+  {
+   "slug": "mount-coot-tha",
+   "title": {
+    "en": "Mount Coot-tha: gardens, stars and the big view",
+    "pt": "Mount Coot-tha: jardins, estrelas e a grande vista"
+   },
+   "lede": {
+    "en": "Subtropical gardens and a planetarium at the foot of the mountain, a picnic ground by the creek, then the walk up to the city's highest lookout.",
+    "pt": "Jardins subtropicais e um planetário no pé da montanha, uma área de piquenique junto ao riacho e depois a subida até o mirante mais alto da cidade."
+   },
+   "area": {
+    "en": "Mount Coot-tha and Toowong",
+    "pt": "Mount Coot-tha e Toowong"
+   },
+   "tags": [
+    "nature",
+    "family",
+    "first-time"
+   ],
+   "length": "full",
+   "cost": "extras",
+   "when": {
+    "en": "Tuesday to Sunday (the planetarium closes on Mondays outside the school holidays). Reach the summit in the late afternoon.",
+    "pt": "De terça a domingo (o planetário fecha às segundas fora das férias escolares). Chegue ao topo no fim da tarde."
+   },
+   "stops": [
+    {
+     "place": "brisbane-botanic-gardens-mount-coot-tha",
+     "stay": {
+      "en": "1.5 to 2 h",
+      "pt": "1,5 a 2 h"
+     },
+     "tip": {
+      "en": "Free gardens with a Japanese garden that came from Expo 88 and a bonsai house. The gates open at 8 am.",
+      "pt": "Jardins gratuitos, com um jardim japonês que veio da Expo 88 e uma casa de bonsais. Os portões abrem às 8h."
+     }
+    },
+    {
+     "place": "brisbane-planetarium",
+     "stay": {
+      "en": "1 h",
+      "pt": "1 h"
+     },
+     "tip": {
+      "en": "Inside the gardens: the space displays in the foyer are free, and the shows under the 12.5-metre dome are ticketed.",
+      "pt": "Dentro dos jardins: as exposições sobre o espaço no saguão são gratuitas, e as sessões sob a cúpula de 12,5 metros são pagas."
+     }
+    },
+    {
+     "place": "jc-slaughter-falls",
+     "stay": {
+      "en": "30 min",
+      "pt": "30 min"
+     },
+     "tip": {
+      "en": "A shaded picnic ground on Ithaca Creek and the usual starting point for the walk to the summit.",
+      "pt": "Uma área de piquenique na sombra, à beira do Ithaca Creek, e o ponto de partida habitual da caminhada até o topo."
+     }
+    },
+    {
+     "place": "mount-coot-tha-lookout",
+     "stay": {
+      "en": "1 h",
+      "pt": "1 h"
+     },
+     "tip": {
+      "en": "The classic panorama of Brisbane from the city's highest point, with a café by the platform and The Summit restaurant in the heritage-listed kiosk.",
+      "pt": "O panorama clássico de Brisbane do ponto mais alto da cidade, com um café ao lado da plataforma e o restaurante The Summit no antigo quiosque tombado."
+     }
+    }
+   ],
+   "legs": [
+    {
+     "mode": "walk"
+    },
+    {
+     "mode": "walk",
+     "text": {
+      "en": "Partly beside the road; by car it is a short drive.",
+      "pt": "Em parte ao lado da estrada; de carro, é um trajeto curto."
+     }
+    },
+    {
+     "mode": "walk",
+     "text": {
+      "en": "The Summit Track: 1.9 km, mostly paved, with stairs, from the end of the second car park.",
+      "pt": "A Summit Track: 1,9 km, quase toda pavimentada, com escadas, a partir do fim do segundo estacionamento."
+     }
+    }
+   ],
+   "start": {
+    "en": "Bus 471 from the city runs along Mount Coot-tha Road to the Botanic Gardens.",
+    "pt": "O ônibus 471 sai do centro e passa pela Mount Coot-tha Road até o Jardim Botânico."
+   },
+   "end": {
+    "en": "Bus 471 runs from the summit back to the city.",
+    "pt": "O ônibus 471 desce do topo de volta ao centro."
+   }
+  },
+  {
+   "slug": "new-farm-riverwalk",
+   "title": {
+    "en": "New Farm by the river: woolstores, roses and the Riverwalk",
+    "pt": "New Farm à beira do rio: armazéns de lã, rosas e o Riverwalk"
+   },
+   "lede": {
+    "en": "From Teneriffe's brick woolstores through New Farm Park and the Powerhouse, then along the Riverwalk over the water to Howard Smith Wharves, under the Story Bridge.",
+    "pt": "Dos armazéns de lã de tijolo de Teneriffe, passando pelo New Farm Park e pela Powerhouse, e depois pelo Riverwalk sobre a água até Howard Smith Wharves, debaixo da Story Bridge."
+   },
+   "area": {
+    "en": "Teneriffe and New Farm",
+    "pt": "Teneriffe e New Farm"
+   },
+   "tags": [
+    "river",
+    "heritage",
+    "markets",
+    "free"
+   ],
+   "length": "half",
+   "cost": "free",
+   "when": {
+    "en": "Saturday morning, for the farmers' market at the Powerhouse (6 am to midday).",
+    "pt": "Sábado de manhã, por causa da feira de produtores na Powerhouse (das 6h ao meio-dia)."
+   },
+   "stops": [
+    {
+     "place": "teneriffe-woolstores",
+     "stay": {
+      "en": "30 min",
+      "pt": "30 min"
+     },
+     "tip": {
+      "en": "Step off the CityCat among brick woolstores of the early 1900s turned into lofts, on the site of Australia's largest wartime submarine base.",
+      "pt": "Desça do CityCat entre armazéns de lã de tijolo do início dos anos 1900 transformados em lofts, no local da maior base de submarinos da Austrália na guerra."
+     }
+    },
+    {
+     "place": "new-farm-park",
+     "stay": {
+      "en": "1 h",
+      "pt": "1 h"
+     },
+     "tip": {
+      "en": "A heritage-listed park on a former racecourse, with rose gardens and a playground among giant figs; the jacarandas flower in October.",
+      "pt": "Um parque tombado num antigo hipódromo, com roseirais e um parquinho entre figueiras gigantes; os jacarandás florescem em outubro."
+     }
+    },
+    {
+     "place": "brisbane-powerhouse",
+     "stay": {
+      "en": "1 h",
+      "pt": "1 h"
+     },
+     "tip": {
+      "en": "A tram power station of 1928 turned arts centre. On Saturday mornings the Jan Powers farmers' market fills the riverfront.",
+      "pt": "Uma usina de energia dos bondes, de 1928, transformada em centro cultural. Aos sábados de manhã, a feira de produtores Jan Powers ocupa a beira do rio."
+     }
+    },
+    {
+     "place": "new-farm-riverwalk",
+     "stay": {
+      "en": "30 min",
+      "pt": "30 min"
+     },
+     "tip": {
+      "en": "An 870-metre path built out over the river, with separate lanes for walkers and bikes and the city skyline ahead.",
+      "pt": "Um caminho de 870 metros construído sobre o rio, com faixas separadas para pedestres e bicicletas e os prédios do centro à frente."
+     }
+    },
+    {
+     "place": "howard-smith-wharves",
+     "stay": {
+      "en": "1 h or more",
+      "pt": "1 h ou mais"
+     },
+     "tip": {
+      "en": "Finish at the Depression-era wharves under the Story Bridge, now a riverside dining precinct where the wartime air-raid shelters are still in place.",
+      "pt": "Termine nos cais da época da Grande Depressão, debaixo da Story Bridge, hoje um polo de restaurantes à beira do rio onde os abrigos antiaéreos da guerra continuam no lugar."
+     }
+    }
+   ],
+   "legs": [
+    {
+     "mode": "walk",
+     "text": {
+      "en": "Along the river, past the Submariners' Walk.",
+      "pt": "Pela beira do rio, passando pelo Submariners' Walk."
+     }
+    },
+    {
+     "mode": "walk"
+    },
+    {
+     "mode": "walk"
+    },
+    {
+     "mode": "walk"
+    }
+   ],
+   "start": {
+    "en": "CityCat to the Teneriffe ferry terminal.",
+    "pt": "CityCat até o terminal de Teneriffe."
+   },
+   "end": {
+    "en": "The CityCat stops at Howard Smith Wharves; the Riverwalk also carries on into the CBD.",
+    "pt": "O CityCat para em Howard Smith Wharves; o Riverwalk também segue até o centro."
+   }
+  },
+  {
+   "slug": "fortitude-valley",
+   "title": {
+    "en": "Fortitude Valley: boutiques, laneways and art",
+    "pt": "Fortitude Valley: lojas, vielas e arte"
+   },
+   "lede": {
+    "en": "James Street's boutiques, the tiny shops of Winn Lane, free contemporary art, a pastel laneway and Chinatown, in Brisbane's live-music district.",
+    "pt": "As lojas da James Street, as lojinhas da Winn Lane, arte contemporânea gratuita, uma viela em tons pastel e a Chinatown, no bairro da música ao vivo de Brisbane."
+   },
+   "area": {
+    "en": "Fortitude Valley",
+    "pt": "Fortitude Valley"
+   },
+   "tags": [
+    "art",
+    "night",
+    "free"
+   ],
+   "length": "half",
+   "cost": "free",
+   "when": {
+    "en": "Tuesday to Sunday afternoon (the IMA closes on Mondays), staying on into the evening.",
+    "pt": "De terça a domingo à tarde (o IMA fecha às segundas), ficando para a noite."
+   },
+   "stops": [
+    {
+     "place": "james-street",
+     "stay": {
+      "en": "45 min",
+      "pt": "45 min"
+     },
+     "tip": {
+      "en": "A leafy strip of designer boutiques, restaurants and a cinema, on the New Farm edge of the Valley.",
+      "pt": "Uma rua arborizada de lojas de grife, restaurantes e um cinema, na ponta do Valley que encosta em New Farm."
+     }
+    },
+    {
+     "place": "winn-lane-bakery-lane",
+     "stay": {
+      "en": "45 min",
+      "pt": "45 min"
+     },
+     "tip": {
+      "en": "Two pocket-sized laneways off Ann Street, full of independent boutiques, studios, galleries and small eateries.",
+      "pt": "Duas vielas minúsculas saindo da Ann Street, cheias de lojas independentes, ateliês, galerias e lugares pequenos para comer."
+     }
+    },
+    {
+     "place": "institute-of-modern-art",
+     "stay": {
+      "en": "45 min",
+      "pt": "45 min"
+     },
+     "tip": {
+      "en": "Free, experimental contemporary art since 1975, on the ground floor of the Judith Wright Arts Centre.",
+      "pt": "Arte contemporânea experimental e gratuita desde 1975, no térreo do Judith Wright Arts Centre."
+     }
+    },
+    {
+     "place": "california-lane",
+     "stay": {
+      "en": "30 min",
+      "pt": "30 min"
+     },
+     "tip": {
+      "en": "Pastel walls, palm trees and small bars, in a laneway named after the California Café that stood on the corner for decades.",
+      "pt": "Paredes em tons pastel, palmeiras e barzinhos, numa viela batizada em homenagem ao California Café, que ficou na esquina por décadas."
+     }
+    },
+    {
+     "place": "chinatown-brisbane",
+     "stay": {
+      "en": "1 h",
+      "pt": "1 h"
+     },
+     "tip": {
+      "en": "Finish under the Tang-inspired gates of the Chinatown mall for dinner, then stay on: the Valley is Brisbane's live-music district.",
+      "pt": "Termine sob os portais de inspiração Tang da Chinatown para jantar e depois fique: o Valley é o bairro da música ao vivo de Brisbane."
+     }
+    }
+   ],
+   "legs": [
+    {
+     "mode": "walk"
+    },
+    {
+     "mode": "walk"
+    },
+    {
+     "mode": "walk"
+    },
+    {
+     "mode": "walk"
+    }
+   ],
+   "end": {
+    "en": "Fortitude Valley station is a short walk from Chinatown.",
+    "pt": "A estação Fortitude Valley fica a uma curta caminhada da Chinatown."
+   }
+  },
+  {
+   "slug": "west-end-saturday",
+   "title": {
+    "en": "West End on a Saturday",
+    "pt": "West End num sábado"
+   },
+   "lede": {
+    "en": "A riverside start at Orleigh Park, the Davies Park market under the trees, Boundary Street's bookshop, Musgrave Park and the murals of Fish Lane.",
+    "pt": "Um começo à beira do rio no Orleigh Park, a feira de Davies Park debaixo das árvores, a livraria da Boundary Street, o Musgrave Park e os murais da Fish Lane."
+   },
+   "area": {
+    "en": "West End and South Brisbane",
+    "pt": "West End e South Brisbane"
+   },
+   "tags": [
+    "markets",
+    "art",
+    "free",
+    "river"
+   ],
+   "length": "half",
+   "cost": "free",
+   "when": {
+    "en": "Saturday, from early morning: the market runs from 6 am to 2 pm.",
+    "pt": "Sábado, desde cedo: a feira vai das 6h às 14h."
+   },
+   "stops": [
+    {
+     "place": "orleigh-park",
+     "stay": {
+      "en": "30 min",
+      "pt": "30 min"
+     },
+     "tip": {
+      "en": "A riverbank park, bought for the public in 1916 after the 1893 flood swept away most of the estate that stood there.",
+      "pt": "Um parque à beira do rio, comprado para o público em 1916, depois que a enchente de 1893 levou quase toda a propriedade que existia ali."
+     }
+    },
+    {
+     "place": "davies-park-market",
+     "stay": {
+      "en": "1.5 h",
+      "pt": "1,5 h"
+     },
+     "tip": {
+      "en": "Produce, street food and crafts under the big trees of Davies Park, every Saturday.",
+      "pt": "Hortifrúti, comida de rua e artesanato debaixo das árvores grandes do Davies Park, todo sábado."
+     }
+    },
+    {
+     "place": "avid-reader",
+     "stay": {
+      "en": "45 min",
+      "pt": "45 min"
+     },
+     "tip": {
+      "en": "West End's much-loved independent bookshop, open since 1997, with a courtyard café.",
+      "pt": "A querida livraria independente de West End, aberta desde 1997, com um café no pátio."
+     }
+    },
+    {
+     "place": "musgrave-park",
+     "stay": {
+      "en": "20 min",
+      "pt": "20 min"
+     },
+     "tip": {
+      "en": "A park on the remnant of the Kurilpa Aboriginal camping ground, central to Brisbane's Aboriginal history and home to NAIDOC gatherings.",
+      "pt": "Um parque no que restou do acampamento aborígene de Kurilpa, central na história aborígene de Brisbane e palco dos encontros do NAIDOC."
+     }
+    },
+    {
+     "place": "fish-lane",
+     "stay": {
+      "en": "45 min",
+      "pt": "45 min"
+     },
+     "tip": {
+      "en": "A service lane turned arts precinct, with murals, sculptures and tiny doors between West End and the Gallery of Modern Art.",
+      "pt": "Uma viela de serviço transformada em polo artístico, com murais, esculturas e portinhas minúsculas entre West End e a Gallery of Modern Art."
+     }
+    }
+   ],
+   "legs": [
+    {
+     "mode": "walk",
+     "text": {
+      "en": "Along the riverside path.",
+      "pt": "Pelo caminho à beira do rio."
+     }
+    },
+    {
+     "mode": "walk"
+    },
+    {
+     "mode": "walk"
+    },
+    {
+     "mode": "walk"
+    }
+   ],
+   "start": {
+    "en": "CityCat to the West End ferry terminal, near the park.",
+    "pt": "CityCat até o terminal de West End, perto do parque."
+   },
+   "end": {
+    "en": "South Brisbane station and the Cultural Centre busway station are a few hundred metres away.",
+    "pt": "A estação South Brisbane e a estação de ônibus Cultural Centre ficam a poucas centenas de metros."
+   }
+  },
+  {
+   "slug": "wynnum-to-manly",
+   "title": {
+    "en": "Bayside: Wynnum to Manly along Moreton Bay",
+    "pt": "Baía: de Wynnum a Manly pela Moreton Bay"
+   },
+   "lede": {
+    "en": "Mangroves, a Depression-era tidal wading pool and a long waterfront path to Manly's harbour village, with a craft market on Sundays.",
+    "pt": "Manguezais, uma piscina de maré da época da Grande Depressão e um longo caminho à beira da água até o porto de Manly, com feira de artesanato aos domingos."
+   },
+   "area": {
+    "en": "Wynnum and Manly",
+    "pt": "Wynnum e Manly"
+   },
+   "tags": [
+    "bayside",
+    "family",
+    "nature",
+    "free"
+   ],
+   "length": "half",
+   "cost": "free",
+   "when": {
+    "en": "Sunday, for the Manly Creative Markets (8 am to 2 pm).",
+    "pt": "Domingo, por causa da Manly Creative Markets (das 8h às 14h)."
+   },
+   "stops": [
+    {
+     "place": "wynnum-mangrove-boardwalk",
+     "stay": {
+      "en": "45 min",
+      "pt": "45 min"
+     },
+     "tip": {
+      "en": "A timber boardwalk through grey and red mangroves, with a bird hide over the saltmarsh where migratory shorebirds feed.",
+      "pt": "Uma passarela de madeira entre manguezais, com um abrigo para observar aves sobre o brejo salgado onde as aves limícolas migratórias se alimentam."
+     }
+    },
+    {
+     "place": "wynnum-wading-pool",
+     "stay": {
+      "en": "30 min",
+      "pt": "30 min"
+     },
+     "tip": {
+      "en": "A free tidal saltwater pool built by Depression relief workers on the bay foreshore, next to free water play for kids.",
+      "pt": "Uma piscina de maré de água salgada, gratuita, construída por trabalhadores das frentes de trabalho da Grande Depressão na orla da baía, ao lado de brinquedos aquáticos gratuitos para crianças."
+     }
+    },
+    {
+     "place": "manly-creative-markets",
+     "stay": {
+      "en": "1 h",
+      "pt": "1 h"
+     },
+     "tip": {
+      "en": "Arts and crafts under the fig trees beside Manly Pool, every Sunday since 1991.",
+      "pt": "Arte e artesanato debaixo das figueiras ao lado da piscina de Manly, todo domingo desde 1991."
+     }
+    },
+    {
+     "place": "manly-harbour",
+     "stay": {
+      "en": "1 h",
+      "pt": "1 h"
+     },
+     "tip": {
+      "en": "A bayside village around a 41.8-hectare boat harbour, the main gateway from Brisbane to the Moreton Bay Marine Park.",
+      "pt": "Uma vila à beira da baía em volta de um porto de barcos de 41,8 hectares, a principal porta de saída de Brisbane para o parque marinho da Moreton Bay."
+     }
+    }
+   ],
+   "legs": [
+    {
+     "mode": "walk",
+     "text": {
+      "en": "Along the foreshore.",
+      "pt": "Pela orla."
+     }
+    },
+    {
+     "mode": "walk",
+     "text": {
+      "en": "Follow the waterfront path of the Bayside Parklands along the Esplanade.",
+      "pt": "Siga o caminho à beira da água do Bayside Parklands pela Esplanade."
+     }
+    },
+    {
+     "mode": "walk"
+    }
+   ],
+   "start": {
+    "en": "Wynnum station; the boardwalk starts at Elanora Park, off Granada Street.",
+    "pt": "Estação Wynnum; a passarela começa no Elanora Park, saindo da Granada Street."
+   },
+   "end": {
+    "en": "Manly station, on the Cleveland line, is about 500 m from the Esplanade.",
+    "pt": "A estação Manly, na linha de Cleveland, fica a uns 500 m da Esplanade."
+   }
+  },
+  {
+   "slug": "sandgate-and-shorncliffe",
+   "title": {
+    "en": "Sandgate and Shorncliffe: the old seaside by train",
+    "pt": "Sandgate e Shorncliffe: o velho litoral de trem"
+   },
+   "lede": {
+    "en": "Brisbane's old seaside resort at the end of the train line: a lagoon loved by birdwatchers, a Federation town hall, a cliff-top café and the city's longest timber pier.",
+    "pt": "O antigo balneário de Brisbane no fim da linha de trem: uma lagoa querida pelos observadores de aves, uma prefeitura do início do século 20, um café no alto da falésia e o píer de madeira mais longo da cidade."
+   },
+   "area": {
+    "en": "Sandgate and Shorncliffe",
+    "pt": "Sandgate e Shorncliffe"
+   },
+   "tags": [
+    "bayside",
+    "heritage",
+    "nature",
+    "free"
+   ],
+   "length": "half",
+   "cost": "free",
+   "when": {
+    "en": "Any day; trains run to both Sandgate and Shorncliffe stations.",
+    "pt": "Qualquer dia; os trens vão até as estações Sandgate e Shorncliffe."
+   },
+   "stops": [
+    {
+     "place": "dowse-lagoon",
+     "stay": {
+      "en": "45 min",
+      "pt": "45 min"
+     },
+     "tip": {
+      "en": "A shallow freshwater lagoon of almost 22 hectares in the middle of Sandgate, ringed by a path and loved by birdwatchers.",
+      "pt": "Uma lagoa rasa de água doce, com quase 22 hectares, no meio de Sandgate, cercada por uma trilha e querida pelos observadores de aves."
+     }
+    },
+    {
+     "place": "sandgate-town-hall",
+     "stay": {
+      "en": "15 min",
+      "pt": "15 min"
+     },
+     "tip": {
+      "en": "A Federation-era civic hall of 1911–12 by the architect Thomas Ramsay Hall.",
+      "pt": "Um prédio cívico de 1911–12, da era da Federação, do arquiteto Thomas Ramsay Hall."
+     }
+    },
+    {
+     "place": "matthew-thomas-sandgate",
+     "stay": {
+      "en": "45 min",
+      "pt": "45 min"
+     },
+     "tip": {
+      "en": "Coffee in a Victorian shop on the cliff top that served the town's Freemasons for some seventy years, with the bay spread out in front.",
+      "pt": "Um café numa loja vitoriana no alto da falésia, que serviu aos maçons da cidade por uns setenta anos, com a baía inteira à frente."
+     }
+    },
+    {
+     "place": "shorncliffe-foreshore-sculptures",
+     "stay": {
+      "en": "30 min",
+      "pt": "30 min"
+     },
+     "tip": {
+      "en": "Seaside artworks along the bayside walk, from the sail-inspired Billow near the pier to Whale Tails on Lovers Walk.",
+      "pt": "Obras de arte à beira-mar ao longo da caminhada da baía, da Billow, inspirada em velas, perto do píer, até as Whale Tails na Lovers Walk."
+     }
+    },
+    {
+     "place": "shorncliffe-pier",
+     "stay": {
+      "en": "30 min",
+      "pt": "30 min"
+     },
+     "tip": {
+      "en": "Walk 351.5 metres out over Bramble Bay on the longest timber pier in Brisbane, rebuilt and reopened in 2016.",
+      "pt": "Caminhe 351,5 metros sobre a Bramble Bay no píer de madeira mais longo de Brisbane, reconstruído e reaberto em 2016."
+     }
+    }
+   ],
+   "legs": [
+    {
+     "mode": "walk"
+    },
+    {
+     "mode": "walk"
+    },
+    {
+     "mode": "walk"
+    },
+    {
+     "mode": "walk"
+    }
+   ],
+   "start": {
+    "en": "Sandgate station, on the Shorncliffe line; the lagoon paths are within walking distance.",
+    "pt": "Estação Sandgate, na linha de Shorncliffe; as trilhas da lagoa ficam a uma caminhada."
+   },
+   "end": {
+    "en": "Shorncliffe station is about ten minutes on foot from the pier.",
+    "pt": "A estação Shorncliffe fica a uns dez minutos a pé do píer."
+   }
+  },
+  {
+   "slug": "rainy-day",
+   "title": {
+    "en": "A rainy day in Brisbane",
+    "pt": "Um dia de chuva em Brisbane"
+   },
+   "lede": {
+    "en": "City Hall's museum and a 1924 arcade, then the library, museum and cinema of the Cultural Centre, nearly all of it free and indoors.",
+    "pt": "O museu da prefeitura e uma galeria de 1924, depois a biblioteca, o museu e o cinema do Cultural Centre, quase tudo de graça e debaixo de teto."
+   },
+   "area": {
+    "en": "Brisbane City and South Brisbane",
+    "pt": "Centro e South Brisbane"
+   },
+   "tags": [
+    "rainy",
+    "family",
+    "art",
+    "free"
+   ],
+   "length": "full",
+   "cost": "extras",
+   "when": {
+    "en": "Any day. The Australian Cinémathèque screens on Wednesday and Friday evenings and on weekend afternoons.",
+    "pt": "Qualquer dia. A Australian Cinémathèque tem sessões nas noites de quarta e sexta e nas tardes de fim de semana."
+   },
+   "stops": [
+    {
+     "place": "museum-of-brisbane",
+     "stay": {
+      "en": "1 h",
+      "pt": "1 h"
+     },
+     "tip": {
+      "en": "The city's own museum on level 3 of City Hall; add the free clock tower tour if you have booked ahead.",
+      "pt": "O museu da própria cidade, no 3º andar da prefeitura; inclua a visita gratuita à torre do relógio se tiver reservado antes."
+     }
+    },
+    {
+     "place": "brisbane-arcade",
+     "stay": {
+      "en": "30 min",
+      "pt": "30 min"
+     },
+     "tip": {
+      "en": "A 1924 arcade between the Queen Street Mall and Adelaide Street, built with a bequest that still supports the University of Queensland's medical school.",
+      "pt": "Uma galeria de 1924 entre o Queen Street Mall e a Adelaide Street, construída com uma herança que até hoje sustenta a faculdade de medicina da University of Queensland."
+     }
+    },
+    {
+     "place": "state-library-of-queensland",
+     "stay": {
+      "en": "1 h",
+      "pt": "1 h"
+     },
+     "tip": {
+      "en": "Free, with Queensland's history collection, the kuril dhagun First Nations space and a digital makerspace.",
+      "pt": "Gratuita, com o acervo de história de Queensland, o espaço kuril dhagun dos Povos Originários e um makerspace digital."
+     }
+    },
+    {
+     "place": "queensland-museum-kurilpa",
+     "stay": {
+      "en": "1.5 h",
+      "pt": "1,5 h"
+     },
+     "tip": {
+      "en": "Free galleries of natural history and Queensland stories; SparkLab is the ticketed science centre for kids.",
+      "pt": "Galerias gratuitas de história natural e de histórias de Queensland; o SparkLab é o centro de ciências pago para as crianças."
+     }
+    },
+    {
+     "place": "australian-cinematheque",
+     "stay": {
+      "en": "2 h",
+      "pt": "2 h"
+     },
+     "tip": {
+      "en": "Finish with a film in the two cinemas inside the Gallery of Modern Art; many sessions are free.",
+      "pt": "Termine com um filme nas duas salas dentro da Gallery of Modern Art; muitas sessões são gratuitas."
+     }
+    }
+   ],
+   "legs": [
+    {
+     "mode": "walk"
+    },
+    {
+     "mode": "walk",
+     "text": {
+      "en": "Cross the Victoria Bridge on foot, or check the Translink Journey Planner for a bus from King George Square busway station, under City Hall, to Cultural Centre station.",
+      "pt": "Atravesse a Victoria Bridge a pé ou procure no Journey Planner da Translink um ônibus da estação King George Square, debaixo da prefeitura, até a estação Cultural Centre."
+     }
+    },
+    {
+     "mode": "walk"
+    },
+    {
+     "mode": "walk"
+    }
+   ],
+   "end": {
+    "en": "Cultural Centre busway station and South Brisbane station are a short walk away.",
+    "pt": "A estação de ônibus Cultural Centre e a estação South Brisbane ficam a uma curta caminhada."
+   }
+  },
+  {
+   "slug": "paddington-and-petrie-terrace",
+   "title": {
+    "en": "Paddington and Petrie Terrace: hills, antiques and old pubs",
+    "pt": "Paddington e Petrie Terrace: morros, antiguidades e pubs antigos"
+   },
+   "lede": {
+    "en": "Rosalie's village cafés, antiques inside a 1929 picture palace, giant kookaburras along the ridge, and Brisbane's rare 19th-century terraces on the walk down to Caxton Street.",
+    "pt": "Os cafés da vila de Rosalie, antiguidades dentro de um cinema de 1929, cucaburras gigantes ao longo do espigão e os raros sobrados geminados do século 19 de Brisbane na descida até a Caxton Street."
+   },
+   "area": {
+    "en": "Paddington and Petrie Terrace",
+    "pt": "Paddington e Petrie Terrace"
+   },
+   "tags": [
+    "heritage",
+    "art",
+    "free"
+   ],
+   "length": "half",
+   "cost": "free",
+   "when": {
+    "en": "Any day, from late morning, when the shops are open.",
+    "pt": "Qualquer dia, a partir do fim da manhã, quando as lojas estão abertas."
+   },
+   "stops": [
+    {
+     "place": "rosalie-village",
+     "stay": {
+      "en": "45 min",
+      "pt": "45 min"
+     },
+     "tip": {
+      "en": "A compact village of cafés, delis and boutiques around Baroona Road and Nash Street.",
+      "pt": "Uma vilinha de cafés, delicatessens e lojas em volta da Baroona Road e da Nash Street."
+     }
+    },
+    {
+     "place": "empire-revival",
+     "stay": {
+      "en": "45 min",
+      "pt": "45 min"
+     },
+     "tip": {
+      "en": "Dozens of antiques and vintage traders inside Paddington's heritage-listed Plaza Theatre, a 1929 'atmospheric' cinema with a night-sky ceiling.",
+      "pt": "Dezenas de antiquários e brechós dentro do Plaza Theatre, tombado, um cinema 'atmosférico' de 1929 com teto de céu noturno."
+     }
+    },
+    {
+     "place": "paddington-latrobe-terrace",
+     "stay": {
+      "en": "45 min",
+      "pt": "45 min"
+     },
+     "tip": {
+      "en": "The ridge-top strip of boutiques, cafés and antiques among old Queenslander houses; look out for the decorated kookaburras of the Kooka Trail.",
+      "pt": "A rua de lojas, cafés e antiquários no alto do espigão, entre casas antigas no estilo Queenslander; repare nas cucaburras decoradas da Kooka Trail."
+     }
+    },
+    {
+     "place": "petrie-terrace-street",
+     "stay": {
+      "en": "30 min",
+      "pt": "30 min"
+     },
+     "tip": {
+      "en": "Some of Brisbane's rare 19th-century terrace houses, from Princess Row of 1863 to the Illawarra Buildings. The houses are private, so admire them from the footpath.",
+      "pt": "Alguns dos raros sobrados geminados do século 19 de Brisbane, da Princess Row, de 1863, aos Illawarra Buildings. As casas são particulares, então admire da calçada."
+     }
+    },
+    {
+     "place": "caxton-street",
+     "stay": {
+      "en": "1 h",
+      "pt": "1 h"
+     },
+     "tip": {
+      "en": "Finish at the old pubs beside Suncorp Stadium and The Barracks, the former Police Depot.",
+      "pt": "Termine nos pubs antigos ao lado do Suncorp Stadium e do The Barracks, o antigo quartel da polícia."
+     }
+    }
+   ],
+   "legs": [
+    {
+     "mode": "walk",
+     "text": {
+      "en": "Uphill to the ridge.",
+      "pt": "Morro acima até o espigão."
+     }
+    },
+    {
+     "mode": "walk"
+    },
+    {
+     "mode": "walk",
+     "text": {
+      "en": "Downhill along Given Terrace, past more of the Kooka Trail, towards the city.",
+      "pt": "Ladeira abaixo pela Given Terrace, passando por mais cucaburras da Kooka Trail, em direção ao centro."
+     }
+    },
+    {
+     "mode": "walk"
+    }
+   ],
+   "end": {
+    "en": "Roma Street and Milton stations are a short walk away.",
+    "pt": "As estações Roma Street e Milton ficam a uma curta caminhada."
+   }
+  },
+  {
+   "slug": "brisbane-after-dark",
+   "title": {
+    "en": "Brisbane after dark: a sky deck and three bridges",
+    "pt": "Brisbane à noite: um mirante no alto e três pontes"
+   },
+   "lede": {
+    "en": "Sunset from the free Sky Deck at Queen's Wharf, then over and along the river: the Kangaroo Point Cliffs facing the city lights, the new Kangaroo Point Bridge and dinner under the Story Bridge.",
+    "pt": "O pôr do sol no Sky Deck gratuito de Queen's Wharf e depois pelo rio e por cima dele: os penhascos de Kangaroo Point de frente para as luzes da cidade, a nova Kangaroo Point Bridge e o jantar debaixo da Story Bridge."
+   },
+   "area": {
+    "en": "Brisbane City, South Bank and Kangaroo Point",
+    "pt": "Centro, South Bank e Kangaroo Point"
+   },
+   "tags": [
+    "night",
+    "river",
+    "free",
+    "first-time"
+   ],
+   "length": "evening",
+   "cost": "free",
+   "when": {
+    "en": "Start about an hour before sunset.",
+    "pt": "Comece mais ou menos uma hora antes do pôr do sol."
+   },
+   "stops": [
+    {
+     "place": "sky-deck-the-star-brisbane",
+     "stay": {
+      "en": "45 min",
+      "pt": "45 min"
+     },
+     "tip": {
+      "en": "A free open-air deck 100 metres above the CBD, with a glass-floor section; no ticket or booking needed.",
+      "pt": "Um mirante ao ar livre e gratuito a 100 metros acima do centro, com um trecho de piso de vidro; não precisa de ingresso nem de reserva."
+     }
+    },
+    {
+     "place": "neville-bonner-bridge",
+     "stay": {
+      "en": "15 min",
+      "pt": "15 min"
+     },
+     "tip": {
+      "en": "Cross to South Bank on the pedestrian bridge opened in 2024, named for Australia's first Indigenous federal parliamentarian.",
+      "pt": "Atravesse até South Bank pela ponte de pedestres aberta em 2024, batizada em homenagem ao primeiro parlamentar federal indígena da Austrália."
+     }
+    },
+    {
+     "place": "kangaroo-point-cliffs",
+     "stay": {
+      "en": "45 min",
+      "pt": "45 min"
+     },
+     "tip": {
+      "en": "The old quarry cliffs, open at all hours, with the skyline lit up across the water.",
+      "pt": "Os penhascos da antiga pedreira, abertos a qualquer hora, com os prédios iluminados do outro lado da água."
+     }
+    },
+    {
+     "place": "kangaroo-point-bridge",
+     "stay": {
+      "en": "20 min",
+      "pt": "20 min"
+     },
+     "tip": {
+      "en": "Cross back on the car-free bridge opened in December 2024, which carries a restaurant above the river.",
+      "pt": "Volte pela ponte sem carros aberta em dezembro de 2024, que tem um restaurante sobre o rio."
+     }
+    },
+    {
+     "place": "howard-smith-wharves",
+     "stay": {
+      "en": "1 h or more",
+      "pt": "1 h ou mais"
+     },
+     "tip": {
+      "en": "Walk the Riverwalk to the wharves under the Story Bridge for dinner or a drink.",
+      "pt": "Siga pelo Riverwalk até os cais debaixo da Story Bridge para jantar ou tomar alguma coisa."
+     }
+    }
+   ],
+   "legs": [
+    {
+     "mode": "walk"
+    },
+    {
+     "mode": "walk"
+    },
+    {
+     "mode": "walk"
+    },
+    {
+     "mode": "walk",
+     "text": {
+      "en": "Along the Riverwalk.",
+      "pt": "Pelo Riverwalk."
+     }
+    }
+   ],
+   "start": {
+    "en": "Take the Sky Deck lifts from The Terrace on level 4 of Queen's Wharf, reached from George Street.",
+    "pt": "Pegue os elevadores do Sky Deck no The Terrace, 4º andar de Queen's Wharf, com acesso pela George Street."
+   },
+   "end": {
+    "en": "The CityCat stops at Howard Smith Wharves; check the last service in the Translink timetable.",
+    "pt": "O CityCat para em Howard Smith Wharves; confira o último horário na tabela da Translink."
+   }
+  },
+  {
+   "slug": "newstead-to-northshore",
+   "title": {
+    "en": "Newstead to Northshore: a colonial house, a gasworks and a night market",
+    "pt": "De Newstead a Northshore: uma casa colonial, um gasômetro e uma feira noturna"
+   },
+   "lede": {
+    "en": "Brisbane's oldest surviving home, the iron frame of a Victorian gasholder and an 1890 pub at the mouth of Breakfast Creek, then the CityCat to Northshore for big murals and a weekend night market.",
+    "pt": "A casa mais antiga ainda de pé em Brisbane, a estrutura de ferro de um gasômetro vitoriano e um pub de 1890 na foz do Breakfast Creek, depois o CityCat até Northshore para murais gigantes e uma feira noturna de fim de semana."
+   },
+   "area": {
+    "en": "Newstead, Albion and Hamilton",
+    "pt": "Newstead, Albion e Hamilton"
+   },
+   "tags": [
+    "heritage",
+    "river",
+    "markets",
+    "art"
+   ],
+   "length": "full",
+   "cost": "extras",
+   "when": {
+    "en": "Sunday: Newstead House opens from 10 am to 4 pm and Eat Street Northshore from 4 pm. Newstead House is closed from 14 December 2026 to 14 January 2027.",
+    "pt": "Domingo: a Newstead House abre das 10h às 16h e o Eat Street Northshore a partir das 16h. A Newstead House fica fechada de 14 de dezembro de 2026 a 14 de janeiro de 2027."
+   },
+   "stops": [
+    {
+     "place": "newstead-gasometer",
+     "stay": {
+      "en": "20 min",
+      "pt": "20 min"
+     },
+     "tip": {
+      "en": "The iron skeleton of an 1873 gasholder, re-erected here in 1887, now the frame around a public plaza in the Gasworks precinct.",
+      "pt": "O esqueleto de ferro de um gasômetro de 1873, remontado aqui em 1887, hoje a moldura de uma praça pública no complexo Gasworks."
+     }
+    },
+    {
+     "place": "newstead-house",
+     "stay": {
+      "en": "1.5 h",
+      "pt": "1,5 h"
+     },
+     "tip": {
+      "en": "Brisbane's oldest surviving residence, built in 1846 above Breakfast Creek and reopened in 2024 after conservation. Entry is paid at the door.",
+      "pt": "A residência mais antiga ainda de pé em Brisbane, construída em 1846 sobre o Breakfast Creek e reaberta em 2024 depois de uma restauração. A entrada é paga na porta."
+     }
+    },
+    {
+     "place": "breakfast-creek-hotel",
+     "stay": {
+      "en": "1 h",
+      "pt": "1 h"
+     },
+     "tip": {
+      "en": "The ornate 'Brekky Creek' hotel of 1890 at the mouth of the creek, long tied to waterside workers and the Labor movement.",
+      "pt": "O ornamentado 'Brekky Creek', hotel de 1890 na foz do riacho, por muito tempo ligado aos estivadores e ao movimento trabalhista."
+     }
+    },
+    {
+     "place": "northshore-hamilton-murals",
+     "stay": {
+      "en": "30 min",
+      "pt": "30 min"
+     },
+     "tip": {
+      "en": "Big walls from the Brisbane Street Art Festival, painted from 2022 to 2025 by artists including Sofles and Fintan Magee.",
+      "pt": "Paredes enormes do Brisbane Street Art Festival, pintadas de 2022 a 2025 por artistas como Sofles e Fintan Magee."
+     }
+    },
+    {
+     "place": "eat-street-northshore",
+     "stay": {
+      "en": "2 h",
+      "pt": "2 h"
+     },
+     "tip": {
+      "en": "Food stalls and bars in shipping containers on the river, Friday to Sunday from 4 pm ($6 entry; under-13s free).",
+      "pt": "Barracas de comida e bares em contêineres à beira do rio, de sexta a domingo a partir das 16h (entrada de 6 dólares; menores de 13 anos não pagam)."
+     }
+    }
+   ],
+   "legs": [
+    {
+     "mode": "walk"
+    },
+    {
+     "mode": "walk"
+    },
+    {
+     "mode": "citycat",
+     "text": {
+      "en": "Walk about ten minutes to the Bretts Wharf terminal and take the CityCat downstream to Northshore Hamilton, the end of the line.",
+      "pt": "Caminhe uns dez minutos até o terminal Bretts Wharf e pegue o CityCat rio abaixo até Northshore Hamilton, o fim da linha."
+     }
+    },
+    {
+     "mode": "walk"
+    }
+   ],
+   "start": {
+    "en": "Buses run along Breakfast Creek Road; the Gasworks plaza is on Skyring Terrace.",
+    "pt": "Ônibus passam pela Breakfast Creek Road; a praça do Gasworks fica na Skyring Terrace."
+   },
+   "end": {
+    "en": "CityCat from Northshore Hamilton, two minutes from the market's east gate.",
+    "pt": "CityCat a partir de Northshore Hamilton, a dois minutos do portão leste da feira."
+   }
+  }
+ ]
+}

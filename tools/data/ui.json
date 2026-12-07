@@ -124,6 +124,10 @@
       "en": "Places to visit",
       "pt": "Lugares para visitar"
     },
+    "itineraries": {
+      "en": "Itineraries",
+      "pt": "Roteiros"
+    },
     "wildlife": {
       "en": "Wildlife",
       "pt": "Fauna"
@@ -233,6 +237,7 @@
     "wildlife": "know",
     "sites": "know",
     "visit": "do",
+    "itineraries": "do",
     "places": "do",
     "parks": "do",
     "beaches": "do",
@@ -323,6 +328,10 @@
     "visit": {
       "en": "Everything worth seeing in Greater Brisbane in one place: landmarks, parks, beaches, islands and museums. Start with the highlights or filter the full list.",
       "pt": "Tudo o que vale a pena ver na Grande Brisbane em um só lugar: pontos turísticos, parques, praias, ilhas e museus. Comece pelos destaques ou filtre a lista completa."
+    },
+    "itineraries": {
+      "en": "Ready-made days out in Brisbane: three to five stops close enough to do on the same day, in a sensible order, with the walk between them, a map and a route for Google Maps.",
+      "pt": "Passeios prontos por Brisbane: de três a cinco paradas perto o bastante para fazer no mesmo dia, numa ordem que faz sentido, com a caminhada entre elas, um mapa e o trajeto para o Google Maps."
     },
     "wildlife": {
       "en": "The animals you will meet in Brisbane, in their own habitat: from the ibis at the bin to the dugongs of Moreton Bay.",
@@ -1797,6 +1806,10 @@
     "visit": {
       "en": "Things to do in Brisbane: places to visit",
       "pt": "O que fazer em Brisbane: lugares para visitar"
+    },
+    "itineraries": {
+      "en": "Brisbane itineraries: day trips with 3 to 5 stops",
+      "pt": "Roteiros em Brisbane: passeios de um dia com 3 a 5 paradas"
     },
     "wildlife": {
       "en": "Brisbane wildlife: birds, possums, flying foxes and more",

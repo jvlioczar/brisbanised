@@ -341,6 +341,19 @@
     }});
     new Go().addTo(map);
   });
+  /* itinerary maps: numbered stops, walking lines (solid) and ferry or bus legs (dashed) */
+  $$('[data-tour-map]').forEach(function (el) {
+    whenLeaflet(function () {
+      var d = JSON.parse(el.getAttribute('data-tour-map')), map = window.L.map(el, {scrollWheelZoom: false}); tiles(map);
+      d.l.forEach(function (ln, i) { window.L.polyline(ln, {color: '#2A5AEA', weight: 4, opacity: .85, dashArray: d.d[i] ? '6 9' : null}).addTo(map); });
+      d.p.forEach(function (p, i) {
+        var ic = window.L.divIcon({className: '', html: '<div class="tour-pin">' + (i + 1) + '</div>', iconSize: [28, 28], iconAnchor: [14, 14], popupAnchor: [0, -12]});
+        window.L.marker([p[0], p[1]], {icon: ic, title: p[2]}).addTo(map).bindPopup('<span class="pop-n">' + (i + 1) + '. ' + esc(p[2]) + '</span>')
+          .on('click', function () { var s = D.getElementById('s' + (i + 1)); if (s && window.innerWidth > 900) s.scrollIntoView({behavior: reduce ? 'auto' : 'smooth', block: 'center'}); });
+      });
+      map.fitBounds(d.p.map(function (p) { return [p[0], p[1]]; }).concat([].concat.apply([], d.l)), {padding: [26, 26], maxZoom: 16});
+    });
+  });
   $$('[data-map-section]').forEach(function (el) {
     whenLeaflet(function () {
       var sec = el.getAttribute('data-map-section'), map = window.L.map(el, {scrollWheelZoom: false}); tiles(map);
