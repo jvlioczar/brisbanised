@@ -1,4 +1,4 @@
-const V='bne-202612071947';const CORE=['/','/styles.css?v=202612071947','/script.js?v=202612071947','/data.js?v=202612071947','/images/icon.svg','/fonts/Basteleur-Bold.woff2','/fonts/Basteleur-Moonlight.woff2','/fonts/Questrial-Regular.woff2'];
+const V='bne-202612072015';const CORE=['/','/styles.css?v=202612072015','/script.js?v=202612072015','/data.js?v=202612072015','/images/icon.svg','/fonts/Basteleur-Bold.woff2','/fonts/Basteleur-Moonlight.woff2','/fonts/Questrial-Regular.woff2'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==V).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
 self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==location.origin)return;

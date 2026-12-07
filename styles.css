@@ -1065,6 +1065,7 @@ a.hs-k{color:#a9b4d8}
 .it-dl{margin:0;background:var(--tint);border-radius:var(--r);padding:16px 18px;font-size:.9rem}
 .it-dl dt{font-family:var(--mono);font-size:.66rem;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin-top:10px}.it-dl dt:first-child{margin-top:0}
 .it-dl dd{margin:2px 0 0}
+.it-hops{margin:4px 0 0;padding-left:1.2em;display:grid;gap:6px}.it-hops b{font-family:var(--mono);font-size:.7rem;text-transform:uppercase;letter-spacing:.06em;margin-right:4px}
 .tour-pin{width:28px;height:28px;border-radius:50%;background:#2A5AEA;color:#fff;border:3px solid #fff;box-shadow:0 1px 5px rgba(0,0,0,.35);font:700 14px/22px var(--body);text-align:center;box-sizing:border-box}
 @media (max-width:900px){.it-wrap{grid-template-columns:1fr}.it-side{position:static;order:-1}.it-map{height:320px}}
 @media (max-width:600px){.it-stop{grid-template-columns:34px minmax(0,1fr);gap:10px}.it-n{width:32px;height:32px;font-size:1.05rem}.it-leg{margin-left:15px;padding-left:29px}.it-pic img{height:170px}}

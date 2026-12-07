@@ -213,10 +213,14 @@ def main(path):
         probs += check_roadtrip(data)
         print(f'{len(data.get("months") or [])} months')
     elif name == 'itinerary_routes.json':  # walking routes written by tools/itinerary_routes.py
-        for slug, legs in data.items():
-            for i, lg in enumerate(legs if isinstance(legs, list) else [None]):
-                if lg is not None and not (isinstance(lg.get('km'), (int, float)) and isinstance(lg.get('min'), int) and len(lg.get('line') or []) >= 2):
-                    probs.append(f'{slug} leg {i + 1}: needs km, min and a line')
+        for slug, r in data.items():
+            if not isinstance(r, dict):
+                probs.append(f'{slug}: old format, run tools/itinerary_routes.py --all')
+                continue
+            for k in ('legs', 'from', 'back'):
+                for i, lg in enumerate(r.get(k) or []):
+                    if not (isinstance(lg.get('min'), int) and lg.get('segs') and all(len(sg.get('line') or []) >= 2 for sg in lg['segs'])):
+                        probs.append(f'{slug} {k} {i + 1}: needs min and a line')
         print(f'{len(data)} tours')
     elif name == 'au_map.json':  # Australia outline for the road-trip map
         if sorted(data.get('states', {})) != sorted(['WA', 'NT', 'SA', 'QLD', 'NSW', 'VIC', 'TAS', 'ACT']): probs.append('au_map: states missing')

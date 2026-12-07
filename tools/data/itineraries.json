@@ -1,7 +1,7 @@
 {
  "intro": {
-  "en": "Twelve days out in Brisbane, each with three to five stops close enough to string together on the same day, in an order that saves your legs. Every stop has its own page on Brisbanised, with opening hours, prices and sources; the itineraries add the order, the walk or ferry ride between stops, a map and a route you can open in Google Maps.\n\nThey work for a first visit and for locals who want to know their own city better. Choose by theme or by how much time you have, and check the opening days before you go: several stops open only on weekdays or only at weekends. Hungry on the way? The <a href=\"https://brisbaneveganguide.com\" rel=\"noopener\" target=\"_blank\">Brisbane Vegan Guide</a> maps plant-based places to eat all over the city.",
-  "pt": "Doze passeios por Brisbane, cada um com três a cinco paradas perto o bastante para fazer no mesmo dia, numa ordem que poupa as pernas. Cada parada tem página própria no Brisbanised, com horários, preços e fontes; os roteiros acrescentam a ordem, a caminhada ou o barco entre uma parada e outra, um mapa e um trajeto para abrir no Google Maps.\n\nServem para quem visita a cidade pela primeira vez e para quem mora aqui e quer conhecer melhor a própria cidade. Escolha pelo tema ou pelo tempo que tem, e confira os dias de funcionamento antes de sair: várias paradas abrem só em dias úteis ou só no fim de semana. Bateu a fome no caminho? O <a href=\"https://brisbaneveganguide.com\" rel=\"noopener\" target=\"_blank\">Brisbane Vegan Guide</a> mostra lugares veganos para comer na cidade inteira."
+  "en": "Sixteen days out in Greater Brisbane, each with three to five stops strung together in an order that saves your legs. Some stay on foot in one neighbourhood; others use the bus, the train, the CityCat or a ferry to reach further, from the Redcliffe peninsula and Ipswich to North Stradbroke Island. Every stop has its own page on Brisbanised, with opening hours, prices and sources; the itineraries add the order, how to get from one stop to the next, the trip from the city and back, a map and a route you can open in Google Maps.\n\nEach one is marked as a half day (4 to 6 hours) or a full day (8 to 12 hours), counting the time at each stop, the legs, the waits for a bus, train or ferry, and the trip from the centre and back where there is one. Bus, train and ferry times come from Translink's published timetable. They work for a first visit and for locals who want to know their own city better: choose by theme, by how long you have or by how you like to get around, and check the opening days before you go. Hungry on the way? The <a href=\"https://brisbaneveganguide.com\" rel=\"noopener\" target=\"_blank\">Brisbane Vegan Guide</a> maps plant-based places to eat all over the city.",
+  "pt": "Dezesseis passeios pela Grande Brisbane, cada um com três a cinco paradas encadeadas numa ordem que poupa as pernas. Alguns ficam a pé num só bairro; outros usam ônibus, trem, CityCat ou barco para ir mais longe, da península de Redcliffe e de Ipswich até North Stradbroke Island. Cada parada tem página própria no Brisbanised, com horários, preços e fontes; os roteiros acrescentam a ordem, como ir de uma parada à outra, a ida e volta do centro, um mapa e um trajeto para abrir no Google Maps.\n\nCada um vem marcado como meio dia (4 a 6 horas) ou dia inteiro (8 a 12 horas), somando o tempo em cada parada, os trechos, a espera por ônibus, trem ou barco e, quando há, a ida e volta do centro. Os tempos de ônibus, trem e barco vêm da tabela de horários publicada pela Translink. Servem para quem visita a cidade pela primeira vez e para quem mora aqui e quer conhecer melhor a própria cidade: escolha pelo tema, pelo tempo que tem ou pelo jeito de se locomover, e confira os dias de funcionamento antes de sair. Bateu a fome no caminho? O <a href=\"https://brisbaneveganguide.com\" rel=\"noopener\" target=\"_blank\">Brisbane Vegan Guide</a> mostra lugares veganos para comer na cidade inteira."
  },
  "sources": [
   {
@@ -11,6 +11,10 @@
   {
    "t": "Journey planner — Translink",
    "u": "https://jp.translink.com.au/plan-your-journey/journey-planner"
+  },
+  {
+   "t": "SEQ GTFS timetable data — Translink, Queensland Government open data",
+   "u": "https://www.data.qld.gov.au/dataset/general-transit-feed-specification-gtfs-translink"
   },
   {
    "t": "Walking routes (OSRM foot profile) — FOSSGIS / OpenStreetMap",
@@ -50,8 +54,8 @@
     {
      "place": "goma",
      "stay": {
-      "en": "1 to 2 h",
-      "pt": "1 a 2 h"
+      "en": "1.5 to 2 h",
+      "pt": "1,5 a 2 h"
      },
      "tip": {
       "en": "Start at the Gallery of Modern Art by the river. General entry is free, and the Queensland Art Gallery, also free, is a short walk away if you want more.",
@@ -72,8 +76,8 @@
     {
      "place": "south-bank-parklands",
      "stay": {
-      "en": "1 h",
-      "pt": "1 h"
+      "en": "1.5 to 2 h, with lunch",
+      "pt": "1,5 a 2 h, com almoço"
      },
      "tip": {
       "en": "Walk under the kilometre-long bougainvillea Arbour and find the Nepal Peace Pagoda, the only Expo 88 pavilion still standing on the site.",
@@ -83,8 +87,8 @@
     {
      "place": "streets-beach",
      "stay": {
-      "en": "1 h",
-      "pt": "1 h"
+      "en": "1 to 2 h",
+      "pt": "1 a 2 h"
      },
      "tip": {
       "en": "A free swim in a lifeguarded lagoon, with the CBD towers across the river. Lifeguard hours change with the season, so check before you go.",
@@ -94,8 +98,8 @@
     {
      "place": "kangaroo-point-cliffs",
      "stay": {
-      "en": "until dark",
-      "pt": "até escurecer"
+      "en": "1 h, at sunset",
+      "pt": "1 h, no pôr do sol"
      },
      "tip": {
       "en": "Old quarry cliffs facing the city across the river: the place to watch the sun go down behind the skyline. The park is open at all hours.",
@@ -243,8 +247,8 @@
     {
      "place": "brisbane-botanic-gardens-mount-coot-tha",
      "stay": {
-      "en": "1.5 to 2 h",
-      "pt": "1,5 a 2 h"
+      "en": "2 to 2.5 h, with lunch",
+      "pt": "2 a 2,5 h, com almoço"
      },
      "tip": {
       "en": "Free gardens with a Japanese garden that came from Expo 88 and a bonsai house. The gates open at 8 am.",
@@ -254,8 +258,8 @@
     {
      "place": "brisbane-planetarium",
      "stay": {
-      "en": "1 h",
-      "pt": "1 h"
+      "en": "1 to 1.5 h",
+      "pt": "1 a 1,5 h"
      },
      "tip": {
       "en": "Inside the gardens: the space displays in the foyer are free, and the shows under the 12.5-metre dome are ticketed.",
@@ -265,8 +269,8 @@
     {
      "place": "jc-slaughter-falls",
      "stay": {
-      "en": "30 min",
-      "pt": "30 min"
+      "en": "1 h",
+      "pt": "1 h"
      },
      "tip": {
       "en": "A shaded picnic ground on Ithaca Creek and the usual starting point for the walk to the summit.",
@@ -276,8 +280,8 @@
     {
      "place": "mount-coot-tha-lookout",
      "stay": {
-      "en": "1 h",
-      "pt": "1 h"
+      "en": "1 to 1.5 h",
+      "pt": "1 a 1,5 h"
      },
      "tip": {
       "en": "The classic panorama of Brisbane from the city's highest point, with a café by the platform and The Summit restaurant in the heritage-listed kiosk.",
@@ -311,7 +315,19 @@
    "end": {
     "en": "Bus 471 runs from the summit back to the city.",
     "pt": "O ônibus 471 desce do topo de volta ao centro."
-   }
+   },
+   "from": [
+    {
+     "mode": "bus",
+     "alight": "Mt Coot-tha Rd at Botanic Gardens, stop 19"
+    }
+   ],
+   "back": [
+    {
+     "mode": "bus",
+     "board": "Sir Samuel Griffith Dr at Mount Coot-tha"
+    }
+   ]
   },
   {
    "slug": "new-farm-riverwalk",
@@ -387,8 +403,8 @@
     {
      "place": "howard-smith-wharves",
      "stay": {
-      "en": "1 h or more",
-      "pt": "1 h ou mais"
+      "en": "1 to 1.5 h",
+      "pt": "1 a 1,5 h"
      },
      "tip": {
       "en": "Finish at the Depression-era wharves under the Story Bridge, now a riverside dining precinct where the wartime air-raid shelters are still in place.",
@@ -632,7 +648,8 @@
    "end": {
     "en": "South Brisbane station and the Cultural Centre busway station are a few hundred metres away.",
     "pt": "A estação South Brisbane e a estação de ônibus Cultural Centre ficam a poucas centenas de metros."
-   }
+   },
+   "day": "saturday"
   },
   {
    "slug": "wynnum-to-manly",
@@ -654,7 +671,7 @@
     "nature",
     "free"
    ],
-   "length": "half",
+   "length": "full",
    "cost": "free",
    "when": {
     "en": "Sunday, for the Manly Creative Markets (8 am to 2 pm).",
@@ -697,8 +714,8 @@
     {
      "place": "manly-harbour",
      "stay": {
-      "en": "1 h",
-      "pt": "1 h"
+      "en": "1.5 to 2 h, with lunch",
+      "pt": "1,5 a 2 h, com almoço"
      },
      "tip": {
       "en": "A bayside village around a 41.8-hectare boat harbour, the main gateway from Brisbane to the Moreton Bay Marine Park.",
@@ -732,7 +749,21 @@
    "end": {
     "en": "Manly station, on the Cleveland line, is about 500 m from the Esplanade.",
     "pt": "A estação Manly, na linha de Cleveland, fica a uns 500 m da Esplanade."
-   }
+   },
+   "day": "sunday",
+   "from": [
+    {
+     "mode": "train",
+     "alight": "Wynnum North station"
+    }
+   ],
+   "back": [
+    {
+     "mode": "train",
+     "board": "Manly station",
+     "alight": "Central station"
+    }
+   ]
   },
   {
    "slug": "sandgate-and-shorncliffe",
@@ -838,7 +869,20 @@
    "end": {
     "en": "Shorncliffe station is about ten minutes on foot from the pier.",
     "pt": "A estação Shorncliffe fica a uns dez minutos a pé do píer."
-   }
+   },
+   "from": [
+    {
+     "mode": "train",
+     "alight": "Sandgate station"
+    }
+   ],
+   "back": [
+    {
+     "mode": "train",
+     "board": "Shorncliffe station",
+     "alight": "Central station"
+    }
+   ]
   },
   {
    "slug": "rainy-day",
@@ -870,8 +914,8 @@
     {
      "place": "museum-of-brisbane",
      "stay": {
-      "en": "1 h",
-      "pt": "1 h"
+      "en": "1 to 1.5 h",
+      "pt": "1 a 1,5 h"
      },
      "tip": {
       "en": "The city's own museum on level 3 of City Hall; add the free clock tower tour if you have booked ahead.",
@@ -892,8 +936,8 @@
     {
      "place": "state-library-of-queensland",
      "stay": {
-      "en": "1 h",
-      "pt": "1 h"
+      "en": "1 to 1.5 h",
+      "pt": "1 a 1,5 h"
      },
      "tip": {
       "en": "Free, with Queensland's history collection, the kuril dhagun First Nations space and a digital makerspace.",
@@ -903,8 +947,8 @@
     {
      "place": "queensland-museum-kurilpa",
      "stay": {
-      "en": "1.5 h",
-      "pt": "1,5 h"
+      "en": "2 to 3 h, with lunch",
+      "pt": "2 a 3 h, com almoço"
      },
      "tip": {
       "en": "Free galleries of natural history and Queensland stories; SparkLab is the ticketed science centre for kids.",
@@ -914,8 +958,8 @@
     {
      "place": "australian-cinematheque",
      "stay": {
-      "en": "2 h",
-      "pt": "2 h"
+      "en": "2 to 3 h",
+      "pt": "2 a 3 h"
      },
      "tip": {
       "en": "Finish with a film in the two cinemas inside the Gallery of Modern Art; many sessions are free.",
@@ -1075,7 +1119,7 @@
     "free",
     "first-time"
    ],
-   "length": "evening",
+   "length": "half",
    "cost": "free",
    "when": {
     "en": "Start about an hour before sunset.",
@@ -1129,8 +1173,8 @@
     {
      "place": "howard-smith-wharves",
      "stay": {
-      "en": "1 h or more",
-      "pt": "1 h ou mais"
+      "en": "1 to 2 h",
+      "pt": "1 a 2 h"
      },
      "tip": {
       "en": "Walk the Riverwalk to the wharves under the Story Bridge for dinner or a drink.",
@@ -1185,7 +1229,7 @@
     "markets",
     "art"
    ],
-   "length": "full",
+   "length": "half",
    "cost": "extras",
    "when": {
     "en": "Sunday: Newstead House opens from 10 am to 4 pm and Eat Street Northshore from 4 pm. Newstead House is closed from 14 December 2026 to 14 January 2027.",
@@ -1206,8 +1250,8 @@
     {
      "place": "newstead-house",
      "stay": {
-      "en": "1.5 h",
-      "pt": "1,5 h"
+      "en": "1 to 1.5 h",
+      "pt": "1 a 1,5 h"
      },
      "tip": {
       "en": "Brisbane's oldest surviving residence, built in 1846 above Breakfast Creek and reopened in 2024 after conservation. Entry is paid at the door.",
@@ -1239,8 +1283,8 @@
     {
      "place": "eat-street-northshore",
      "stay": {
-      "en": "2 h",
-      "pt": "2 h"
+      "en": "1.5 to 2 h",
+      "pt": "1,5 a 2 h"
      },
      "tip": {
       "en": "Food stalls and bars in shipping containers on the river, Friday to Sunday from 4 pm ($6 entry; under-13s free).",
@@ -1257,10 +1301,8 @@
     },
     {
      "mode": "citycat",
-     "text": {
-      "en": "Walk about ten minutes to the Bretts Wharf terminal and take the CityCat downstream to Northshore Hamilton, the end of the line.",
-      "pt": "Caminhe uns dez minutos até o terminal Bretts Wharf e pegue o CityCat rio abaixo até Northshore Hamilton, o fim da linha."
-     }
+     "board": "Bretts Wharf ferry terminal",
+     "alight": "Northshore Hamilton ferry terminal"
     },
     {
      "mode": "walk"
@@ -1273,7 +1315,571 @@
    "end": {
     "en": "CityCat from Northshore Hamilton, two minutes from the market's east gate.",
     "pt": "CityCat a partir de Northshore Hamilton, a dois minutos do portão leste da feira."
-   }
+   },
+   "day": "sunday"
+  },
+  {
+   "slug": "river-by-citycat",
+   "title": {
+    "en": "The river by CityCat: St Lucia to Bulimba",
+    "pt": "O rio de CityCat: de St Lucia a Bulimba"
+   },
+   "lede": {
+    "en": "Hop along the Brisbane River on the CityCat: a sandstone university court, the city's oldest garden, a riverside park and a former power station, ending on a village high street.",
+    "pt": "Vá pulando de terminal em terminal pelo rio Brisbane no CityCat: um pátio de arenito numa universidade, o jardim mais antigo da cidade, um parque à beira do rio e uma antiga usina, terminando na rua principal de um bairro com cara de vila."
+   },
+   "area": {
+    "en": "Along the Brisbane River",
+    "pt": "Ao longo do rio Brisbane"
+   },
+   "tags": [
+    "river",
+    "heritage",
+    "first-time",
+    "free"
+   ],
+   "length": "full",
+   "cost": "free",
+   "when": {
+    "en": "Any day; the CityCat runs about every 15 minutes in the daytime. Finish on Oxford Street for an early dinner. The Bulimba ferry terminal is closed for maintenance from 9 November to mid-December 2026; until it reopens, get off at Hawthorne, the next terminal upriver.",
+    "pt": "Qualquer dia; o CityCat passa mais ou menos a cada 15 minutos durante o dia. Termine na Oxford Street para um jantar cedo. O terminal de Bulimba está fechado para manutenção de 9 de novembro a meados de dezembro de 2026; até reabrir, desça em Hawthorne, o terminal seguinte rio acima."
+   },
+   "from": [
+    {
+     "mode": "citycat",
+     "board": "QUT Gardens Point ferry terminal",
+     "alight": "UQ St Lucia ferry terminal"
+    }
+   ],
+   "back": [
+    {
+     "mode": "citycat",
+     "board": "Bulimba ferry terminal",
+     "alight": "QUT Gardens Point ferry terminal"
+    }
+   ],
+   "stops": [
+    {
+     "place": "uq-great-court",
+     "stay": {
+      "en": "1 to 1.5 h",
+      "pt": "1 a 1,5 h"
+     },
+     "tip": {
+      "en": "The University of Queensland's semicircular lawn ringed by a sandstone colonnade, built in stages from 1937 to 1979, with carvings on nearly every arch and column. It's an open part of the campus, free to wander.",
+      "pt": "O gramado em semicírculo da University of Queensland, cercado por uma colunata de arenito construída em etapas de 1937 a 1979, com entalhes em quase todo arco e coluna. É uma parte aberta do campus, livre para passear."
+     }
+    },
+    {
+     "place": "city-botanic-gardens",
+     "stay": {
+      "en": "1.5 to 2 h, with lunch",
+      "pt": "1,5 a 2 h, com almoço"
+     },
+     "tip": {
+      "en": "Queensland's oldest heritage garden, at the tip of the river bend: the bunya pine avenue from the 1850s and the weeping figs from the 1870s are still there. Bring a picnic or eat on the way through the city.",
+      "pt": "O jardim histórico mais antigo de Queensland, na ponta da curva do rio: a alameda de pinheiros-bunya dos anos 1850 e as figueiras dos anos 1870 continuam lá. Leve um piquenique ou almoce no caminho pelo centro."
+     }
+    },
+    {
+     "place": "new-farm-park",
+     "stay": {
+      "en": "45 min to 1 h",
+      "pt": "45 min a 1 h"
+     },
+     "tip": {
+      "en": "About 15 hectares on a river bend: rose gardens, a playground among the roots of old banyan figs, and more than 100 jacarandas that turn the park purple in October.",
+      "pt": "Cerca de 15 hectares numa curva do rio: roseirais, um parquinho entre as raízes de figueiras antigas e mais de 100 jacarandás que deixam o parque roxo em outubro."
+     }
+    },
+    {
+     "place": "brisbane-powerhouse",
+     "stay": {
+      "en": "1 h",
+      "pt": "1 h"
+     },
+     "tip": {
+      "en": "The 1928 power station that once ran the city's trams, reopened as an arts centre in 2000 with its raw brick and graffiti intact. Free to walk in and look around; shows are ticketed.",
+      "pt": "A usina de 1928 que movia os bondes da cidade, reaberta como centro cultural em 2000 com os tijolos aparentes e os grafites preservados. Entrar e circular é de graça; os espetáculos são pagos."
+     }
+    },
+    {
+     "place": "oxford-street-bulimba",
+     "stay": {
+      "en": "1.5 to 2 h, with dinner",
+      "pt": "1,5 a 2 h, com jantar"
+     },
+     "tip": {
+      "en": "Once called Ferry Road, the street climbs from the ferry terminal past cafés, boutiques and the 1918 Yellowley's corner shop. The council's Bulimba Heritage Trail starts and ends here.",
+      "pt": "Antes chamada Ferry Road, a rua sobe do terminal das barcas entre cafés, lojinhas e a esquina da Yellowley's, de 1918. A trilha histórica de Bulimba da prefeitura começa e termina aqui."
+     }
+    }
+   ],
+   "legs": [
+    {
+     "mode": "citycat",
+     "board": "UQ St Lucia ferry terminal",
+     "alight": "QUT Gardens Point ferry terminal"
+    },
+    {
+     "mode": "citycat",
+     "board": "QUT Gardens Point ferry terminal",
+     "alight": "New Farm Park ferry terminal"
+    },
+    {
+     "mode": "walk"
+    },
+    {
+     "mode": "citycat",
+     "board": "New Farm Park ferry terminal",
+     "alight": "Bulimba ferry terminal"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Bulimba ferry terminal temporary closure — Translink",
+     "u": "https://translink.com.au/updates/1175181"
+    },
+    {
+     "t": "Ferry terminal program: Bulimba peninsula — Brisbane City Council",
+     "u": "https://www.brisbane.qld.gov.au/about-council/council-projects/ferry-terminal-program-bulimba-peninsula"
+    }
+   ]
+  },
+  {
+   "slug": "redcliffe-sunday",
+   "title": {
+    "en": "Redcliffe on a Sunday: jetties, a market and a lagoon by the bay",
+    "pt": "Redcliffe num domingo: píeres, feira e uma lagoa à beira da baía"
+   },
+   "lede": {
+    "en": "Train and bus to the peninsula where Queensland's first European settlement began in 1824: the old Woody Point jetty, a free local museum, the Sunday market on Redcliffe Parade and a swim in a free lagoon.",
+    "pt": "Trem e ônibus até a península onde começou, em 1824, o primeiro assentamento europeu de Queensland: o velho píer de Woody Point, um museu local gratuito, a feira de domingo na Redcliffe Parade e um mergulho numa lagoa gratuita."
+   },
+   "area": {
+    "en": "Redcliffe peninsula",
+    "pt": "Península de Redcliffe"
+   },
+   "tags": [
+    "bayside",
+    "markets",
+    "heritage",
+    "family",
+    "free"
+   ],
+   "length": "full",
+   "cost": "free",
+   "day": "sunday",
+   "when": {
+    "en": "Sunday: the market runs 7 am to 1 pm from December to February and 8 am to 2 pm from March to November, and the museum opens 10 am to 3 pm on weekends.",
+    "pt": "Domingo: a feira vai das 7h às 13h de dezembro a fevereiro e das 8h às 14h de março a novembro, e o museu abre das 10h às 15h nos fins de semana."
+   },
+   "from": [
+    {
+     "mode": "train",
+     "alight": "Kippa-Ring station"
+    },
+    {
+     "mode": "bus",
+     "board": "Kippa-Ring station"
+    }
+   ],
+   "back": [
+    {
+     "mode": "bus",
+     "alight": "Kippa-Ring station"
+    },
+    {
+     "mode": "train",
+     "board": "Kippa-Ring station",
+     "alight": "Central station"
+    }
+   ],
+   "stops": [
+    {
+     "place": "woody-point-jetty",
+     "stay": {
+      "en": "30 min",
+      "pt": "30 min"
+     },
+     "tip": {
+      "en": "The first jetty on the peninsula, rebuilt in 2008 and about 240 m long, looking across Bramble Bay to the bridges. The wreck of the gunboat HMQS Gayundah lies a short walk away at Picnic Point.",
+      "pt": "O primeiro píer da península, reconstruído em 2008, com cerca de 240 m, de frente para a Bramble Bay e as pontes. O casco da canhoneira HMQS Gayundah fica a uma curta caminhada, em Picnic Point."
+     }
+    },
+    {
+     "place": "redcliffe-museum",
+     "stay": {
+      "en": "1 h",
+      "pt": "1 h"
+     },
+     "tip": {
+      "en": "The council's free museum tells the story of the 1824–25 settlement, the first European one in what became Queensland, and of the peninsula's long run as a seaside resort.",
+      "pt": "O museu gratuito da prefeitura conta a história do assentamento de 1824–25, o primeiro europeu no que viria a ser Queensland, e da longa fase da península como balneário."
+     }
+    },
+    {
+     "place": "redcliffe-markets",
+     "stay": {
+      "en": "1 to 1.5 h, with lunch",
+      "pt": "1 a 1,5 h, com almoço"
+     },
+     "tip": {
+      "en": "Redcliffe Parade closes to cars for the stalls: produce, plants, crafts and buskers, with the bay on one side. Go before the early summer close.",
+      "pt": "A Redcliffe Parade fecha para os carros e vira feira: hortifrúti, plantas, artesanato e músicos de rua, com a baía de um lado. Chegue antes do fechamento mais cedo no verão."
+     }
+    },
+    {
+     "place": "redcliffe-jetty",
+     "stay": {
+      "en": "30 min",
+      "pt": "30 min"
+     },
+     "tip": {
+      "en": "The third jetty on this spot, opened in 1999. Bee Gees Way, a 70 m walkway of statues, photos and a mural, runs between Redcliffe Parade and Sutton Street nearby.",
+      "pt": "O terceiro píer neste lugar, inaugurado em 1999. A Bee Gees Way, uma passagem de 70 m com estátuas, fotos e um mural, fica ali perto, entre a Redcliffe Parade e a Sutton Street."
+     }
+    },
+    {
+     "place": "redcliffe",
+     "stay": {
+      "en": "1.5 to 2 h",
+      "pt": "1,5 a 2 h"
+     },
+     "tip": {
+      "en": "End with a swim: Settlement Cove Lagoon is a free saltwater lagoon with lifeguards, and patrolled Suttons Beach is next door. Lagoon lifeguard hours are set by the council, so check before you go.",
+      "pt": "Termine com um mergulho: a Settlement Cove Lagoon é uma lagoa de água salgada gratuita, com salva-vidas, e a Suttons Beach, também vigiada, fica ao lado. O horário dos salva-vidas da lagoa é definido pela prefeitura, então confira antes."
+     }
+    }
+   ],
+   "legs": [
+    {
+     "mode": "bus"
+    },
+    {
+     "mode": "walk"
+    },
+    {
+     "mode": "walk"
+    },
+    {
+     "mode": "walk"
+    }
+   ]
+  },
+  {
+   "slug": "ipswich-by-train",
+   "title": {
+    "en": "Ipswich by train: a heritage city centre and a Japanese garden",
+    "pt": "Ipswich de trem: um centro histórico e um jardim japonês"
+   },
+   "lede": {
+    "en": "An hour west by train to one of Queensland's oldest towns: a free gallery in the 1861 Town Hall, a courthouse older than the state, a walk through the heritage centre and Queens Park with its Japanese garden.",
+    "pt": "Uma hora de trem para o oeste até uma das cidades mais antigas de Queensland: uma galeria gratuita na prefeitura de 1861, um tribunal mais velho que o próprio estado, uma caminhada pelo centro histórico e o Queens Park, com seu jardim japonês."
+   },
+   "area": {
+    "en": "Ipswich",
+    "pt": "Ipswich"
+   },
+   "tags": [
+    "heritage",
+    "art",
+    "family",
+    "free"
+   ],
+   "length": "full",
+   "cost": "free",
+   "when": {
+    "en": "Any day: the gallery opens daily from 10 am. Leave Brisbane around 9 am.",
+    "pt": "Qualquer dia: a galeria abre todos os dias a partir das 10h. Saia de Brisbane por volta das 9h."
+   },
+   "from": [
+    {
+     "mode": "train",
+     "alight": "Ipswich station"
+    }
+   ],
+   "back": [
+    {
+     "mode": "train",
+     "board": "Ipswich station",
+     "alight": "Central station"
+    }
+   ],
+   "stops": [
+    {
+     "place": "ipswich-art-gallery",
+     "stay": {
+      "en": "1 to 1.5 h",
+      "pt": "1 a 1,5 h"
+     },
+     "tip": {
+      "en": "A free gallery in the restored Town Hall of 1861, with changing exhibitions and a dedicated children's gallery.",
+      "pt": "Uma galeria gratuita na antiga prefeitura restaurada, de 1861, com exposições temporárias e uma galeria só para crianças."
+     }
+    },
+    {
+     "place": "old-ipswich-courthouse",
+     "stay": {
+      "en": "15 min",
+      "pt": "15 min"
+     },
+     "tip": {
+      "en": "Completed in 1859, the year Queensland separated from New South Wales: Charles Tiffin's sandstone courtroom is one of the few government buildings older than the state. Seen from the street.",
+      "pt": "Concluído em 1859, o ano em que Queensland se separou de Nova Gales do Sul: o tribunal de arenito de Charles Tiffin é um dos poucos prédios públicos mais velhos que o próprio estado. Visto da rua."
+     }
+    },
+    {
+     "place": "ipswich-heritage-cbd",
+     "stay": {
+      "en": "1.5 to 2 h, with lunch",
+      "pt": "1,5 a 2 h, com almoço"
+     },
+     "tip": {
+      "en": "Founded as a limestone mining settlement in 1827, Ipswich has more than 6,000 heritage-listed sites. Walk the old centre: the Town Hall, the post office and the former Bank of Australasia, then stop for lunch.",
+      "pt": "Fundada como povoado de mineração de calcário em 1827, Ipswich tem mais de 6 mil locais tombados. Percorra o centro antigo, com a prefeitura, os correios e o antigo Bank of Australasia, e pare para almoçar."
+     }
+    },
+    {
+     "place": "queens-park-ipswich",
+     "stay": {
+      "en": "1 h",
+      "pt": "1 h"
+     },
+     "tip": {
+      "en": "Reserved in 1858 as a botanic garden and recreation park. At its edge stands a 1935 incinerator by Walter Burley Griffin, the architect of Canberra, now the Incinerator Theatre.",
+      "pt": "Reservado em 1858 como jardim botânico e parque de lazer. Na borda fica um incinerador de 1935 projetado por Walter Burley Griffin, o arquiteto de Canberra, hoje o Incinerator Theatre."
+     }
+    },
+    {
+     "place": "nerima-gardens",
+     "stay": {
+      "en": "45 min",
+      "pt": "45 min"
+     },
+     "tip": {
+      "en": "A Japanese garden made with Ipswich's sister city, Nerima in Tokyo, opened in 2001 in the park's former glasshouse area; it blends Japanese style with local and endangered plants.",
+      "pt": "Um jardim japonês feito com a cidade-irmã de Ipswich, Nerima, em Tóquio, aberto em 2001 na antiga área das estufas do parque; mistura o estilo japonês com plantas locais e ameaçadas."
+     }
+    }
+   ],
+   "legs": [
+    {
+     "mode": "walk"
+    },
+    {
+     "mode": "walk"
+    },
+    {
+     "mode": "walk"
+    },
+    {
+     "mode": "walk"
+    }
+   ]
+  },
+  {
+   "slug": "minjerribah-north-stradbroke-island",
+   "title": {
+    "en": "Minjerribah: a day on North Stradbroke Island by train, bus and ferry",
+    "pt": "Minjerribah: um dia em North Stradbroke Island de trem, ônibus e barco"
+   },
+   "lede": {
+    "en": "Quandamooka Country without a car: the train to Cleveland, a 25-minute ferry across Moreton Bay, the island museum in Dunwich, then the island bus to Point Lookout for a calm swim, the Gorge Walk on Queensland's most easterly point and the surf of Main Beach.",
+    "pt": "Território quandamooka sem carro: trem até Cleveland, 25 minutos de barco pela Moreton Bay, o museu da ilha em Dunwich e depois o ônibus da ilha até Point Lookout, para um mergulho em água calma, a Gorge Walk no ponto mais a leste de Queensland e as ondas da Main Beach."
+   },
+   "area": {
+    "en": "North Stradbroke Island (Minjerribah)",
+    "pt": "North Stradbroke Island (Minjerribah)"
+   },
+   "tags": [
+    "nature",
+    "bayside",
+    "first-time"
+   ],
+   "length": "full",
+   "cost": "extras",
+   "when": {
+    "en": "Wednesday to Sunday, when the museum opens (10 am to 2 pm). Catch a train from Central around 7.30 am, and plan the trip back around the last ferry. Humpback whales pass the headland from about June to November.",
+    "pt": "De quarta a domingo, quando o museu abre (10h às 14h). Pegue um trem na Central por volta das 7h30 e planeje a volta pelo último barco. As baleias-jubarte passam pela ponta mais ou menos de junho a novembro."
+   },
+   "from": [
+    {
+     "mode": "train",
+     "alight": "Cleveland station"
+    },
+    {
+     "mode": "bus",
+     "board": "Cleveland station",
+     "alight": "Emmett Drive at Toondah Harbour Ferry"
+    },
+    {
+     "mode": "ferry",
+     "min": 25,
+     "every": 60,
+     "text": {
+      "en": "SeaLink passenger ferry from Toondah Harbour to Dunwich: about 25 minutes, with 14 sailings a day (15 from Friday to Sunday), 30 to 75 minutes apart; about $13.50 one way for an adult (2026). It is private, so the 50-cent fare and the go card do not apply. The Stradbroke Flyer also crosses, to One Mile Jetty.",
+      "pt": "Barco de passageiros da SeaLink de Toondah Harbour a Dunwich: cerca de 25 minutos, com 14 saídas por dia (15 de sexta a domingo), com intervalos de 30 a 75 minutos; cerca de 13,50 dólares só ida para adulto (2026). É privado, então a tarifa de 50 centavos e o go card não valem. O Stradbroke Flyer também faz a travessia, até o One Mile Jetty."
+     }
+    }
+   ],
+   "back": [
+    {
+     "mode": "bus",
+     "min": 45,
+     "every": 75,
+     "to": [
+      -27.4996,
+      153.4002
+     ],
+     "text": {
+      "en": "Island bus 880 back to Dunwich, about 45 minutes. The last buses leave the Gorge Walk stop at 6, 7 and 8 pm on weekdays and Saturdays; the 7 pm bus meets the last weekday SeaLink sailing.",
+      "pt": "Ônibus 880 de volta a Dunwich, cerca de 45 minutos. Os últimos saem do ponto da Gorge Walk às 18h, 19h e 20h nos dias de semana e aos sábados; o das 19h combina com a última saída da SeaLink nos dias de semana."
+     }
+    },
+    {
+     "mode": "ferry",
+     "min": 25,
+     "every": 60,
+     "to": [
+      -27.528687,
+      153.284065
+     ],
+     "text": {
+      "en": "SeaLink passenger ferry back to Toondah Harbour, about 25 minutes. The last sailing from Dunwich leaves at 7.45 pm from Monday to Thursday and 8.45 pm from Friday to Sunday (December 2026); SeaLink asks passengers to arrive 15 to 20 minutes early.",
+      "pt": "Barco da SeaLink de volta a Toondah Harbour, cerca de 25 minutos. A última saída de Dunwich é às 19h45 de segunda a quinta e às 20h45 de sexta a domingo (dezembro de 2026); a SeaLink pede para chegar 15 a 20 minutos antes."
+     }
+    },
+    {
+     "mode": "bus",
+     "board": "Emmett Drive at Toondah Harbour Ferry",
+     "alight": "Cleveland station"
+    },
+    {
+     "mode": "train",
+     "board": "Cleveland station",
+     "alight": "Central station"
+    }
+   ],
+   "stops": [
+    {
+     "place": "north-stradbroke-island-museum",
+     "stay": {
+      "en": "45 min to 1 h",
+      "pt": "45 min a 1 h"
+     },
+     "tip": {
+      "en": "Founded by islanders in 1987 and housed since 1991 in a Dunwich house built from the salvaged materials of the old Benevolent Asylum. Look for the whale skull and the display Ngali Dullan – We Remain, opened in 2024. Adult entry is $10.",
+      "pt": "Fundado por moradores em 1987 e instalado desde 1991 numa casa de Dunwich construída com materiais reaproveitados do antigo Benevolent Asylum. Procure o crânio de baleia e a exposição Ngali Dullan – We Remain, aberta em 2024. A entrada de adulto custa 10 dólares."
+     }
+    },
+    {
+     "place": "cylinder-beach",
+     "stay": {
+      "en": "1.5 to 2 h, with lunch",
+      "pt": "1,5 a 2 h, com almoço"
+     },
+     "tip": {
+      "en": "The calm one: sheltered from the big ocean swell and patrolled in season, so this is the place for a swim. Matthew Flinders came ashore here for water in 1803, helped by Aboriginal people.",
+      "pt": "A praia calma: protegida das ondas grandes do oceano e vigiada na temporada, é o lugar para nadar. Matthew Flinders desembarcou aqui para buscar água em 1803, com a ajuda de aborígenes."
+     }
+    },
+    {
+     "place": "north-gorge-walk",
+     "stay": {
+      "en": "45 min to 1 h",
+      "pt": "45 min a 1 h"
+     },
+     "tip": {
+      "en": "About 1.2 km of boardwalk around the tip of Point Lookout, Queensland's most easterly point: the gorge where the swell surges in, a blowhole and lookouts where turtles, dolphins and, in season, humpback whales are often seen.",
+      "pt": "Cerca de 1,2 km de passarelas em volta da ponta de Point Lookout, o ponto mais a leste de Queensland: o cânion onde as ondas entram, um respiradouro e mirantes de onde é comum ver tartarugas, golfinhos e, na temporada, baleias-jubarte."
+     }
+    },
+    {
+     "place": "frenchmans-beach",
+     "stay": {
+      "en": "30 min",
+      "pt": "30 min"
+     },
+     "tip": {
+      "en": "A short, steep track drops to a wild little beach below the bluffs. It is unpatrolled with strong rips, so come for the view and the rock pools, not a swim.",
+      "pt": "Uma trilha curta e íngreme desce até uma prainha selvagem sob as falésias. Não tem salva-vidas e tem correntes fortes, então venha pela vista e pelas piscinas nas pedras, não para nadar."
+     }
+    },
+    {
+     "place": "main-beach-minjerribah",
+     "stay": {
+      "en": "30 min to 1 h",
+      "pt": "30 min a 1 h"
+     },
+     "tip": {
+      "en": "The start of about 32 km of surf beach running south down the island. Swim only between the flags at the northern end, patrolled by the Point Lookout surf club, then catch the island bus back to the ferry.",
+      "pt": "O começo de cerca de 32 km de praia de mar aberto descendo a ilha para o sul. Nade só entre as bandeiras, na ponta norte, vigiada pelo clube de salva-vidas de Point Lookout, e depois pegue o ônibus da ilha de volta para o barco."
+     }
+    }
+   ],
+   "legs": [
+    {
+     "mode": "bus",
+     "min": 45,
+     "every": 75,
+     "text": {
+      "en": "Island bus 880 from Dunwich to Point Lookout: about 40 minutes to Cylinder Beach, roughly every 75 minutes, timed to meet the ferries. It is run for Translink but is not on the go card network: a flat 50-cent paper ticket, paid on board by cash or card.",
+      "pt": "Ônibus 880 da ilha, de Dunwich a Point Lookout: cerca de 40 minutos até a Cylinder Beach, mais ou menos a cada 75 minutos, combinando com os barcos. É operado para a Translink, mas fora da rede do go card: passagem de papel de 50 centavos, paga a bordo em dinheiro ou cartão."
+     }
+    },
+    {
+     "mode": "walk"
+    },
+    {
+     "mode": "walk"
+    },
+    {
+     "mode": "walk"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Ferry timetables for North Stradbroke Island — SeaLink",
+     "u": "https://www.sealink.com.au/north-stradbroke-island/ferry-information/timetable/"
+    },
+    {
+     "t": "North Stradbroke Island ferry fares — SeaLink",
+     "u": "https://www.sealink.com.au/north-stradbroke-island/ferry-information/north-stradbroke-island-ferry-fares/"
+    },
+    {
+     "t": "Getting to North Stradbroke Island — SeaLink",
+     "u": "https://www.sealink.com.au/north-stradbroke-island/guide/getting-here/"
+    },
+    {
+     "t": "Timetable and prices — Stradbroke Flyer",
+     "u": "https://www.flyer.com.au/timetable"
+    },
+    {
+     "t": "Travel information — Redlands Coast",
+     "u": "https://redlandscoast.com.au/discover/travel-information"
+    },
+    {
+     "t": "By ferry — North Stradbroke Island",
+     "u": "https://stradbrokeisland.com/about-stradbroke/passenger-water-taxi-timetables/"
+    },
+    {
+     "t": "Route 880 timetable — Translink",
+     "u": "https://jp.translink.com.au/plan-your-journey/timetables/bus/f/880"
+    },
+    {
+     "t": "North Stradbroke Island fares and tickets — Translink",
+     "u": "https://translink.com.au/tickets-and-fares/fares-and-zones/northstradbrokeisland"
+    },
+    {
+     "t": "Question on Notice No. 859 (2024) — Queensland Parliament",
+     "u": "https://documents.parliament.qld.gov.au/tableOffice/questionsAnswers/2024/859-2024.pdf"
+    },
+    {
+     "t": "Native title — Quandamooka Yoolooburrabee Aboriginal Corporation",
+     "u": "https://qyac.net.au/native-title/"
+    }
+   ]
   }
  ]
 }
