@@ -1611,8 +1611,8 @@
   ],
   "practical": {
    "hours": {
-    "en": "Daytime hours (as of December 2026); see the official site for current days and times.",
-    "pt": "Funciona durante o dia (em dezembro de 2026); confira dias e horários no site oficial."
+    "en": "Monday to Saturday 9 am–5 pm; closed on Sundays (official site, December 2026).",
+    "pt": "De segunda a sábado, das 9h às 17h; fecha aos domingos (site oficial, dezembro de 2026)."
    },
    "price": {
     "en": "Casual café prices; see the official site.",
@@ -1641,9 +1641,13 @@
    {
     "t": "The Green Edge",
     "u": "https://www.thegreenedge.com.au"
+   },
+   {
+    "t": "Hours — The Green Edge",
+    "u": "https://www.thegreenedge.com.au/hours"
    }
   ],
   "no_photo": true,
-  "checked": "2026-12-04"
+  "checked": "2026-12-07"
  }
 ]

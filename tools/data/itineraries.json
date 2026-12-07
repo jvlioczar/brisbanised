@@ -1,7 +1,7 @@
 {
  "intro": {
-  "en": "Sixteen days out in Greater Brisbane, each with three to five stops strung together in an order that saves your legs. Some stay on foot in one neighbourhood; others use the bus, the train, the CityCat or a ferry to reach further, from the Redcliffe peninsula and Ipswich to North Stradbroke Island. Every stop has its own page on Brisbanised, with opening hours, prices and sources; the itineraries add the order, how to get from one stop to the next, the trip from the city and back, a map and a route you can open in Google Maps.\n\nEach one is marked as a half day (4 to 6 hours) or a full day (8 to 12 hours), counting the time at each stop, the legs, the waits for a bus, train or ferry, and the trip from the centre and back where there is one. Bus, train and ferry times come from Translink's published timetable. They work for a first visit and for locals who want to know their own city better: choose by theme, by how long you have or by how you like to get around, and check the opening days before you go. Hungry on the way? The <a href=\"https://brisbaneveganguide.com\" rel=\"noopener\" target=\"_blank\">Brisbane Vegan Guide</a> maps plant-based places to eat all over the city.",
-  "pt": "Dezesseis passeios pela Grande Brisbane, cada um com três a cinco paradas encadeadas numa ordem que poupa as pernas. Alguns ficam a pé num só bairro; outros usam ônibus, trem, CityCat ou barco para ir mais longe, da península de Redcliffe e de Ipswich até North Stradbroke Island. Cada parada tem página própria no Brisbanised, com horários, preços e fontes; os roteiros acrescentam a ordem, como ir de uma parada à outra, a ida e volta do centro, um mapa e um trajeto para abrir no Google Maps.\n\nCada um vem marcado como meio dia (4 a 6 horas) ou dia inteiro (8 a 12 horas), somando o tempo em cada parada, os trechos, a espera por ônibus, trem ou barco e, quando há, a ida e volta do centro. Os tempos de ônibus, trem e barco vêm da tabela de horários publicada pela Translink. Servem para quem visita a cidade pela primeira vez e para quem mora aqui e quer conhecer melhor a própria cidade: escolha pelo tema, pelo tempo que tem ou pelo jeito de se locomover, e confira os dias de funcionamento antes de sair. Bateu a fome no caminho? O <a href=\"https://brisbaneveganguide.com\" rel=\"noopener\" target=\"_blank\">Brisbane Vegan Guide</a> mostra lugares veganos para comer na cidade inteira."
+  "en": "Seventeen days out in Greater Brisbane, each with three to five stops strung together in an order that saves your legs. Some stay on foot in one neighbourhood; others use the bus, the train, the CityCat or a ferry to reach further, from the Redcliffe peninsula and Ipswich to North Stradbroke Island. Every stop has its own page on Brisbanised, with opening hours, prices and sources; the itineraries add the order, how to get from one stop to the next, the trip from the city and back, a map and a route you can open in Google Maps.\n\nEach one is marked as a half day (4 to 6 hours) or a full day (8 to 12 hours), counting the time at each stop, the legs, the waits for a bus, train or ferry, and the trip from the centre and back where there is one. Bus, train and ferry times come from Translink's published timetable. They work for a first visit and for locals who want to know their own city better: choose by theme, by how long you have or by how you like to get around, and check the opening days before you go. Hungry on the way? The <a href=\"https://brisbaneveganguide.com\" rel=\"noopener\" target=\"_blank\">Brisbane Vegan Guide</a> maps plant-based places to eat all over the city.",
+  "pt": "Dezessete passeios pela Grande Brisbane, cada um com três a cinco paradas encadeadas numa ordem que poupa as pernas. Alguns ficam a pé num só bairro; outros usam ônibus, trem, CityCat ou barco para ir mais longe, da península de Redcliffe e de Ipswich até North Stradbroke Island. Cada parada tem página própria no Brisbanised, com horários, preços e fontes; os roteiros acrescentam a ordem, como ir de uma parada à outra, a ida e volta do centro, um mapa e um trajeto para abrir no Google Maps.\n\nCada um vem marcado como meio dia (4 a 6 horas) ou dia inteiro (8 a 12 horas), somando o tempo em cada parada, os trechos, a espera por ônibus, trem ou barco e, quando há, a ida e volta do centro. Os tempos de ônibus, trem e barco vêm da tabela de horários publicada pela Translink. Servem para quem visita a cidade pela primeira vez e para quem mora aqui e quer conhecer melhor a própria cidade: escolha pelo tema, pelo tempo que tem ou pelo jeito de se locomover, e confira os dias de funcionamento antes de sair. Bateu a fome no caminho? O <a href=\"https://brisbaneveganguide.com\" rel=\"noopener\" target=\"_blank\">Brisbane Vegan Guide</a> mostra lugares veganos para comer na cidade inteira."
  },
  "sources": [
   {
@@ -1878,6 +1878,112 @@
     {
      "t": "Native title — Quandamooka Yoolooburrabee Aboriginal Corporation",
      "u": "https://qyac.net.au/native-title/"
+    }
+   ]
+  },
+  {
+   "slug": "vegan-lunch-in-windsor",
+   "title": {
+    "en": "A vegan lunch in Windsor: a hilltop lookout, a sandstone memorial and Brisbane's smallest house",
+    "pt": "Almoço vegano em Windsor: um mirante no alto do morro, um memorial de arenito e a menor casa de Brisbane"
+   },
+   "lede": {
+    "en": "Ten minutes north of the city by train: climb to the lookout on a 1930 reservoir, find Windsor's octagonal war memorial and the tiny cottage locals call the smallest house in Brisbane, then end with lunch and a shop at The Green Edge, a fully vegan bistro, deli, ice creamery and grocery.",
+    "pt": "A poucos minutos do centro, de trem: suba ao mirante sobre um reservatório de 1930, encontre o memorial octogonal de Windsor e a casinha que os moradores chamam de menor casa de Brisbane, e termine com almoço e compras no The Green Edge, bistrô, delicatéssen, sorveteria e mercearia 100% veganos."
+   },
+   "area": {
+    "en": "Windsor",
+    "pt": "Windsor"
+   },
+   "tags": [
+    "vegan",
+    "heritage"
+   ],
+   "length": "half",
+   "cost": "extras",
+   "day": "saturday",
+   "when": {
+    "en": "Monday to Saturday, starting mid-morning: The Green Edge opens 9 am to 5 pm and is closed on Sundays. The Eildon Hill gates close at a set time, posted at the entrance.",
+    "pt": "De segunda a sábado, começando no meio da manhã: o The Green Edge abre das 9h às 17h e fecha aos domingos. Os portões de Eildon Hill fecham num horário fixo, indicado na entrada."
+   },
+   "from": [
+    {
+     "mode": "train",
+     "alight": "Windsor station"
+    }
+   ],
+   "back": [
+    {
+     "mode": "train",
+     "board": "Windsor station",
+     "alight": "Central station"
+    }
+   ],
+   "stops": [
+    {
+     "place": "eildon-hill-reserve",
+     "stay": {
+      "en": "45 min to 1 h",
+      "pt": "45 min a 1 h"
+     },
+     "tip": {
+      "en": "Go in through the white pillars and iron gates on Constitution Road and walk up to the flat roof of the reservoir, in use since 1930 and built to double as a lookout. The council counted the hill among the city's points of vantage as early as 1925.",
+      "pt": "Entre pelos pilares brancos e portões de ferro da Constitution Road e suba até o teto plano do reservatório, em uso desde 1930 e feito para servir também de mirante. Já em 1925 a prefeitura listava o morro entre os pontos de vista da cidade."
+     }
+    },
+    {
+     "place": "windsor-war-memorial-park",
+     "stay": {
+      "en": "20 min",
+      "pt": "20 min"
+     },
+     "tip": {
+      "en": "Instead of the usual obelisk or digger statue, Windsor chose an octagonal pavilion of brown Helidon sandstone on a base of local Brisbane tuff, unveiled on Anzac Day 1925, with about 120 names carved on its panels.",
+      "pt": "Em vez do obelisco ou da estátua de soldado de costume, Windsor escolheu um pavilhão octogonal de arenito marrom de Helidon sobre uma base de tufo de Brisbane, inaugurado no Anzac Day de 1925, com cerca de 120 nomes gravados nos painéis."
+     }
+    },
+    {
+     "place": "smallest-house-windsor",
+     "stay": {
+      "en": "10 min",
+      "pt": "10 min"
+     },
+     "tip": {
+      "en": "On the corner of Rosemount and Prospect Terraces: a timber cottage on a triangular block of just 2.9 perches, under 75 square metres, known locally as the smallest house on the smallest lot in Brisbane. It is a private home, so look from the footpath.",
+      "pt": "Na esquina da Rosemount com a Prospect Terrace: um chalé de madeira num terreno triangular de apenas 2,9 perches, menos de 75 metros quadrados, conhecido na região como a menor casa no menor lote de Brisbane. É uma casa particular, então olhe da calçada."
+     }
+    },
+    {
+     "place": "the-green-edge",
+     "stay": {
+      "en": "1.5 to 2 h, lunch and shopping",
+      "pt": "1,5 a 2 h, almoço e compras"
+     },
+     "tip": {
+      "en": "End with lunch: everything here is plant-based, from the bistro and the juice bar to the ice creamery. Then browse the grocery, which by its own count stocks more than 2,000 vegan products, from cheeses to pantry staples.",
+      "pt": "Termine com o almoço: tudo aqui é vegetal, do bistrô e do bar de sucos à sorveteria. Depois passeie pela mercearia, que diz ter mais de 2.000 produtos veganos, de queijos a itens de despensa."
+     }
+    }
+   ],
+   "legs": [
+    {
+     "mode": "walk"
+    },
+    {
+     "mode": "walk"
+    },
+    {
+     "mode": "walk"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Hours — The Green Edge",
+     "u": "https://www.thegreenedge.com.au/hours"
+    },
+    {
+     "t": "The Green Edge — Brisbane Vegan Guide",
+     "u": "https://brisbaneveganguide.com/the-green-edge.html"
     }
    ]
   }

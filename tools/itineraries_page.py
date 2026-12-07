@@ -36,7 +36,7 @@ DATA = json.load(open(os.path.join(HERE, 'data', 'itineraries.json'), encoding='
 _RP = os.path.join(HERE, 'data', 'itinerary_routes.json')
 ROUTES_FILE = json.load(open(_RP, encoding='utf-8')) if os.path.exists(_RP) else {}
 TOURS = DATA['tours']
-THEMES = ('first-time', 'free', 'family', 'rainy', 'nature', 'river', 'heritage', 'markets', 'art', 'bayside', 'night')
+THEMES = ('first-time', 'free', 'family', 'rainy', 'nature', 'river', 'heritage', 'markets', 'art', 'bayside', 'night', 'vegan')
 LENGTHS = {'half': (4, 6), 'full': (8, 12)}
 MODES = ('walk', 'bus', 'train', 'citycat', 'ferry')
 WAIT_MAX = 15  # minutes of average wait counted per ride (half the gap between services, at most this)
@@ -53,6 +53,7 @@ LBL = {
     'art':        {'en': 'Art', 'pt': 'Arte'},
     'bayside':    {'en': 'Bayside', 'pt': 'Baía'},
     'night':      {'en': 'After dark', 'pt': 'À noite'},
+    'vegan':      {'en': 'Vegan', 'pt': 'Vegano'},
     'half':       {'en': 'Half day (4–6 h)', 'pt': 'Meio dia (4 a 6 h)'},
     'full':       {'en': 'Full day (8–12 h)', 'pt': 'Dia inteiro (8 a 12 h)'},
     'how_long':   {'en': 'How long', 'pt': 'Duração'},
