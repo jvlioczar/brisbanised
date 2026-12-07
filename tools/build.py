@@ -210,6 +210,8 @@ LOGO_SVG = f'<svg class="logo-mark" viewBox="{LOGO_VB}" aria-hidden="true" focus
 
 EXTRA = {  # labels used only by the generator
     'more': {'en': 'More', 'pt': 'Mais'},
+    'follow': {'en': 'Follow Brisbanised', 'pt': 'Siga o Brisbanised'},
+    'on_net': {'en': 'Brisbanised on', 'pt': 'Brisbanised no'},
     'chapter': {'en': 'Chapter', 'pt': 'Capítulo'},
     'related': {'en': 'You might also like', 'pt': 'Veja também'},
     'all_posts': {'en': 'All posts', 'pt': 'Todos os posts'},
@@ -525,6 +527,26 @@ def header(lang, path, current):
 '''
 
 
+# Brisbanised's own accounts (all @brisbanised): drawn in the hero, the page sidebar and the footer.
+_IG = '<rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.25" fill="currentColor"/>'
+BZ_SOCIAL = [
+    ('Instagram', 'https://www.instagram.com/brisbanised/', _IG),
+    ('Facebook', 'https://www.facebook.com/brisbanised', '<path fill="currentColor" d="M13.6 22v-8.1h2.7l.4-3.2h-3.1V8.7c0-.9.3-1.5 1.6-1.5h1.7V4.3c-.3 0-1.3-.1-2.5-.1-2.4 0-4.1 1.5-4.1 4.2v2.3H7.6v3.2h2.7V22z"/>'),
+    ('Threads', 'https://www.threads.com/@brisbanised', '<path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M15.6 12a3.6 3.6 0 1 1-7.2 0 3.6 3.6 0 0 1 7.2 0zm0 0v1.3c0 1.6 1 2.6 2.3 2.6s2.1-1.2 2.1-3.9a8 8 0 1 0-3.2 6.4"/>'),
+    ('X', 'https://x.com/brisbanised', '<path fill="currentColor" d="M3.2 3h5.3l12.3 18h-5.3z"/><path fill="none" stroke="currentColor" stroke-width="1.9" d="M20.3 3.2 13.1 11.4M3.7 20.8l7.2-8.2"/>'),
+    ('Bluesky', 'https://bsky.app/profile/brisbanised.bsky.social', '<path fill="currentColor" d="M12 11C10.5 8 6.8 3.6 4.1 3.1 2.4 2.8 2 4.3 2.2 6c.3 2.3 1.2 5.2 4.2 5.6-3 .6-3.6 2.7-1.6 4.6 3.2 3 5.3-.2 6.2-2.6.1-.3.4-.3.5 0 .9 2.4 3 5.6 6.2 2.6 2-1.9 1.4-4-1.6-4.6 3-.4 3.9-3.3 4.2-5.6.2-1.7-.2-3.2-1.9-2.9C17.2 3.6 13.5 8 12 11z"/>'),
+    ('TikTok', 'https://www.tiktok.com/@brisbanised', '<path fill="currentColor" d="M16.6 2h-3.3v13.2a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9a6.3 6.3 0 1 0 5.3 6.2V8.6a7.9 7.9 0 0 0 4.4 1.4V6.7a4.4 4.4 0 0 1-4.4-4.7z"/>'),
+    ('YouTube', 'https://www.youtube.com/@brisbanised', '<path fill="currentColor" fill-rule="evenodd" d="M21.6 7.2a2.6 2.6 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4a2.6 2.6 0 0 0-1.8 1.8C2 8.8 2 12 2 12s0 3.2.4 4.8a2.6 2.6 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.6 2.6 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5.2 3z"/>'),
+]
+
+
+def social_row(lang, cls=''):
+    """The seven Brisbanised accounts as a row of icon links."""
+    lis = ''.join(f'<li><a href="{u}" rel="me noopener" target="_blank" aria-label="{esc(L("on_net", lang))} {n}" title="{n}">'
+                  f'<svg viewBox="0 0 24 24" aria-hidden="true">{ic}</svg></a></li>' for n, u, ic in BZ_SOCIAL)
+    return f'<ul class="soc{" " + cls if cls else ""}" aria-label="{esc(L("follow", lang))}">{lis}</ul>'
+
+
 def footer(lang, path):
     rel = rel_prefix(path)
     cols = []
@@ -542,6 +564,7 @@ def footer(lang, path):
       <a class="foot-logo" href="{href(path, ROUTES['home'][lang])}" aria-label="{esc(T(UI['site'], lang))}">{LOGO_SVG}<span class="foot-name">Brisbanised</span></a>
       <p class="foot-tag">{esc(T(UI['footer']['tag'], lang))}</p>
       <p class="foot-slogan">{esc(T(UI['tagline'], lang))}</p>
+      {social_row(lang, 'soc-foot')}
       <p class="foot-bv">{esc(L('bv_project', lang))} <a href="https://biblioverse.org" rel="noopener" target="_blank">BiblioVerse</a></p>
     </div>
     {''.join(cols)}
@@ -634,7 +657,8 @@ def widgets(lang, path, big=False):
             f'<div class="wg wg-clock"><p class="wg-h">{esc(L("time_now", lang))}</p><p class="wg-big" data-clock>--:--</p><p class="wg-sub" data-clock-date></p></div>'
             f'<div class="wg wg-wx"><p class="wg-h">{esc(L("weather_now", lang))}</p><div data-wx="mini"><p class="wg-sub">…</p></div>'
             f'<a class="wg-link" href="{rel}{ROUTES["weather"][lang]}">{esc(nav_label("weather", lang))} →</a></div>'
-            f'<div class="wg wg-cal"><p class="wg-h">{esc(L("cal_widget", lang))}</p><ul class="wg-cal-list" data-cal-mini><li class="wg-sub">…</li></ul>'
+            + ('' if big else f'<div class="wg wg-soc"><p class="wg-h">{esc(L("follow", lang))}</p>{social_row(lang)}</div>')
+            + f'<div class="wg wg-cal"><p class="wg-h">{esc(L("cal_widget", lang))}</p><ul class="wg-cal-list" data-cal-mini><li class="wg-sub">…</li></ul>'
             f'<a class="wg-link" href="{rel}{ROUTES["calendar"][lang]}">{esc(nav_label("calendar", lang))} →</a></div>'
             f'<div class="wg wg-idea"><p class="wg-h">{esc(L("tip_today", lang))}</p><div data-idea></div></div></div>')
 
@@ -2298,7 +2322,7 @@ def home_page(lang):
             f'<div class="grid cards four-up">{"".join(post_card(po, lang, path) for po in latest_posts(4))}</div></section></div>')
     ld = {'@context': 'https://schema.org', '@graph': [
         {'@type': 'WebSite', '@id': BASE + '#website', 'url': BASE, 'name': 'Brisbanised', 'alternateName': ['Brisbanised: the encyclopedia and guide to Brisbane'], 'inLanguage': ['en-AU', 'pt-BR'],
-         'publisher': BIBLIOVERSE,
+         'publisher': BIBLIOVERSE, 'sameAs': [u for _, u, _ in BZ_SOCIAL],
          'potentialAction': {'@type': 'SearchAction', 'target': BASE + ROUTES['az']['en'] + '?q={search_term_string}', 'query-input': 'required name=search_term_string'}},
         {'@type': 'WebPage', '@id': BASE + served(path) + '#page', 'url': BASE + served(path), 'name': title, 'description': desc, 'inLanguage': HTML_LANG[lang],
          'isPartOf': {'@id': BASE + '#website'}, 'about': {'@type': 'City', 'name': 'Brisbane', 'sameAs': 'https://en.wikipedia.org/wiki/Brisbane'}, 'dateModified': TODAY}]}
@@ -2309,6 +2333,7 @@ def home_page(lang):
       <h1>{T(h['h1'], lang)}</h1>
       <p class="lede">{esc(T(h['lede'], lang))}</p>
       <div class="actions"><a class="btn" href="{rel}{ROUTES['visit'][lang]}">{esc(L('explore', lang))}</a><a class="btn ghost" href="{rel}{ROUTES['bucket'][lang]}">{esc(nav_label('bucket', lang))}</a></div>
+      {social_row(lang, 'soc-hero')}
     </div>
   </div>
   <figure class="hero-art"><img src="{rel}images/hero-art-1400.webp" srcset="{rel}images/hero-art-800.webp 800w, {rel}images/hero-art-1400.webp 1400w" sizes="(min-width: 900px) 65vw, 100vw" width="1400" height="970" fetchpriority="high" alt="{esc(L('hero_art_alt', lang))}"/></figure>

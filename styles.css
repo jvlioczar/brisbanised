@@ -1069,3 +1069,18 @@ a.hs-k{color:#a9b4d8}
 .tour-pin{width:28px;height:28px;border-radius:50%;background:#2A5AEA;color:#fff;border:3px solid #fff;box-shadow:0 1px 5px rgba(0,0,0,.35);font:700 14px/22px var(--body);text-align:center;box-sizing:border-box}
 @media (max-width:900px){.it-wrap{grid-template-columns:1fr}.it-side{position:static;order:-1}.it-map{height:320px}}
 @media (max-width:600px){.it-stop{grid-template-columns:34px minmax(0,1fr);gap:10px}.it-n{width:32px;height:32px;font-size:1.05rem}.it-leg{margin-left:15px;padding-left:29px}.it-pic img{height:170px}}
+/* Brisbanised's own social accounts: hero, page sidebar, footer */
+.soc{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.soc a{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--navy);color:#fff;transition:background .15s,color .15s,transform .15s}
+.soc a:hover,.soc a:focus-visible{background:var(--blue);transform:translateY(-2px)}
+.soc svg{width:19px;height:19px;display:block}
+.soc-hero{margin-top:18px}
+.soc-hero a{background:rgba(255,255,255,.16);color:#fff}
+.soc-hero a:hover,.soc-hero a:focus-visible{background:var(--sun);color:var(--navy)}
+.soc-foot{margin-top:14px}
+.soc-foot a{background:rgba(255,255,255,.1);color:#fff}
+.soc-foot a:hover,.soc-foot a:focus-visible{background:var(--sun);color:var(--navy)}
+.wg-soc .soc{flex-wrap:nowrap;justify-content:space-between;gap:2px;margin-top:6px}
+.wg-soc .soc a{width:27px;height:27px}
+.wg-soc .soc svg{width:15px;height:15px}
+[data-theme="dark"] .wg-soc .soc a{background:var(--blue)}
