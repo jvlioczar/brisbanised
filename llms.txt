@@ -218,6 +218,18 @@ English at the root, Portuguese under /pt/. Every entry cites its sources.
 - [Seven Hills Bushland Reserve](https://brisbanised.com/places/seven-hills-bushland-reserve.html): About 50 hectares of eucalypt forest in the inner south-east, with Perrin Creek, grass trees and a 3-kilometre circuit of easy bush tracks.
 - [Pooh Corner Bushland Reserve](https://brisbanised.com/places/pooh-corner-bushland-reserve.html): Former army land in Wacol saved from industrial sale in 2005, now a bushland reserve where koalas have been reintroduced since 2022.
 - [Sandy Camp Road Wetlands](https://brisbanised.com/places/sandy-camp-road-wetlands.html): A string of ponds and lagoons on Brisbane's bayside, squeezed between warehouses and a motorway, where birdwatchers come for shy crakes and bitterns.
+- [Anstead Bushland Reserve](https://brisbanised.com/places/anstead-bushland-reserve.html): About 80 hectares of eucalypt bushland on the Brisbane River in Anstead, with covered picnic tables, short loop walks and a lookout over the old Sugars basalt quarry.
+- [Shelley Road Park](https://brisbanised.com/places/shelley-road-park.html): A quiet bushland reserve next to Lake Manchester where a track runs down to a peaceful stretch of the upper Brisbane River, popular with birdwatchers.
+- [Changing Mountain Bushland](https://brisbanised.com/places/changing-mountain-bushland.html): Hilly bushland on Brisbane's rural western edge in Kholo, crossed by fire trails and bordering Seqwater's Mt Crosby Conservation Area, for walkers who like a climb.
+- [Kholo Bushland Reserve](https://brisbanised.com/places/kholo-bushland-reserve.html): Steep, dry eucalypt hill country off Lake Manchester Road in Kholo, with hard fire-trail circuits and hilltop views over Lake Manchester for fit walkers.
+- [Banks Street Reserve](https://brisbanised.com/places/banks-street-reserve.html): Around 35 hectares of bush only 5 km from the CBD, with rainforest remnants along Enoggera Creek, tracks shared by walkers and bike riders, and a big open clearing.
+- [Keperra Bushland](https://brisbanised.com/places/keperra-bushland.html): A 150-hectare bushland on the edge of Keperra and The Gap, where a steep, sealed 2.5-kilometre return walk from Levitt Road climbs to benches looking towards Mt Coot-tha.
+- [Keperra Picnic Ground Park](https://brisbanised.com/places/keperra-picnic-ground-park.html): A Ferny Grove park with a free splash-pad water playground, known as the Upper Kedron Aquatic Playground or Ferny Grove Aqua Park, plus a playground, barbecues and toilets.
+- [Hemmant Quarry Reserve](https://brisbanised.com/places/hemmant-quarry-reserve.html): A 24-hectare reserve around a flooded 1920s quarry, now a quiet lake with turtles and eels, ringed by an easy bitumen-and-boardwalk path beside historic Hemmant Cemetery.
+- [Bayside Parklands](https://brisbanised.com/places/bayside-parklands.html): A 16-kilometre chain of foreshore parks, mangroves and creek bushland on Moreton Bay, from Wynnum North to Lota, with a waterfront path and migratory shorebirds.
+- [Belmont Hills Bushland Reserve](https://brisbanised.com/places/belmont-hills-bushland-reserve.html): About 85 hectares of open eucalypt forest on a hill beside the Gateway Motorway in Carindale, with quiet fire trails, wallabies and plenty of birdlife.
+- [Deagon Wetlands](https://brisbanised.com/places/deagon-wetlands.html): The visitor heart of the North East Wetlands: paperbark woodland and the reed-filled Third Lagoon, joined by a walking circuit, with a picnic park and playground.
+- [Warril Parklands](https://brisbanised.com/places/warril-parklands.html): A nature-play parkland in Brisbane's far south-west, with a water-play playground, lakeside boardwalk and pontoon, picnic shelters and bike-friendly bush trails in Glider Forest.
 
 ## Beaches and islands (https://brisbanised.com/beaches.html)
 
@@ -813,7 +825,7 @@ English at the root, Portuguese under /pt/. Every entry cites its sources.
 - 2nd and 3rd: largest sand islands in the world, as usually ranked: North Stradbroke (Minjerribah) and Moreton (Mulgumpin).
 - 18 million: visits to World Expo 88 in six months; the site became South Bank Parklands.
 - 72 to 5: IOC votes that gave Brisbane the 2032 Olympic and Paralympic Games, in Tokyo on 21 July 2021.
-- 7,385: southern stars in the catalogue that bears Thomas Brisbane's name: the governor the city is named after was an astronomer.
+- 7,385: southern stars in the Brisbane Catalogue, measured at Thomas Brisbane's own observatory in 1822–1826: the governor the city is named after was an astronomer.
 
 ## Skate parks and BMX tracks (https://brisbanised.com/skate-parks-and-bmx-tracks.html)
 

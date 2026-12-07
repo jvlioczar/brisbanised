@@ -5868,5 +5868,1032 @@
   ],
   "checked": "2026-12-06",
   "no_photo": true
+ },
+ {
+  "slug": "anstead-bushland-reserve",
+  "section": "parks",
+  "type": "reserve",
+  "name": {
+   "en": "Anstead Bushland Reserve",
+   "pt": "Anstead Bushland Reserve"
+  },
+  "suburb": "Anstead",
+  "region": "brisbane",
+  "lat": -27.54551,
+  "lng": 152.85617,
+  "tags": [
+   "free",
+   "picnic",
+   "bushwalking",
+   "birds",
+   "views",
+   "history",
+   "river"
+  ],
+  "summary": {
+   "en": "About 80 hectares of eucalypt bushland on the Brisbane River in Anstead, with covered picnic tables, short loop walks and a lookout over the old Sugars basalt quarry.",
+   "pt": "Cerca de 80 hectares de mata de eucaliptos à beira do Brisbane River, em Anstead, com mesas de piquenique cobertas, trilhas curtas em circuito e um mirante sobre a antiga pedreira de basalto Sugars."
+  },
+  "desc": {
+   "en": "Anstead Bushland Reserve covers roughly 80 hectares of open eucalypt forest on the edge of the Brisbane River, about 20 kilometres south-west of the city centre by road. The entrance is on Hawkesbury Road, just off Mount Crosby Road, and leads to a car park beside a grassy picnic area with covered tables, barbecues and toilets, which makes it one of the easier bushland reserves in the west for a family outing.\n\nThe reserve's story is tied to Sugars Quarry, where basalt was dug from the late 1800s. A sealed access road and bush tracks lead to a lookout above the quarry and the river, with an information board on its history; a path continues down to the quarry floor, where high rock walls, rusted machinery and old foundations remain. The walking tracks form easy loops of about 2 to 3 kilometres, with signs about the plants and wildlife along the way. Birdwatchers come for the bush birds, and a group of apostlebirds is often seen around the car park. Some tracks are shared with horse riders, and dogs must stay on a leash.",
+   "pt": "A Anstead Bushland Reserve ocupa cerca de 80 hectares de mata aberta de eucaliptos na beira do Brisbane River, a uns 20 quilômetros a sudoeste do centro pela estrada. A entrada fica na Hawkesbury Road, logo depois da Mount Crosby Road, e leva a um estacionamento ao lado de uma área gramada de piquenique com mesas cobertas, churrasqueiras e banheiros, o que faz dela uma das reservas de mata mais fáceis do oeste para um passeio em família.\n\nA história da reserva está ligada à Sugars Quarry, uma pedreira de onde se tirava basalto desde o fim do século 19. Uma estrada de acesso asfaltada e trilhas no mato levam a um mirante sobre a pedreira e o rio, com um painel informativo sobre a sua história; um caminho desce até o fundo da pedreira, onde ainda estão os altos paredões de rocha, máquinas enferrujadas e restos de fundações. As trilhas formam circuitos fáceis de 2 a 3 quilômetros, com placas sobre as plantas e os bichos pelo caminho. Quem observa aves vem atrás dos pássaros do mato, e um grupo de apostlebirds costuma aparecer perto do estacionamento. Algumas trilhas são compartilhadas com cavaleiros, e cães precisam ficar na guia."
+  },
+  "facts": [
+   {
+    "en": "About 80 hectares of bushland on the Brisbane River.",
+    "pt": "Cerca de 80 hectares de mata à beira do Brisbane River."
+   },
+   {
+    "en": "Built around the former Sugars Quarry, a basalt quarry worked from the late 1800s; machinery remains are still on site.",
+    "pt": "Fica em volta da antiga Sugars Quarry, pedreira de basalto explorada desde o fim do século 19; ainda há restos de máquinas no local."
+   },
+   {
+    "en": "A lookout with an information board looks over the old quarry and the river.",
+    "pt": "Um mirante com painel informativo dá vista para a antiga pedreira e o rio."
+   },
+   {
+    "en": "Easy loop walks of about 2 to 3 km start from the Hawkesbury Road car park.",
+    "pt": "Circuitos fáceis de cerca de 2 a 3 km saem do estacionamento da Hawkesbury Road."
+   },
+   {
+    "en": "Covered picnic tables, barbecues and toilets next to the car park.",
+    "pt": "Mesas de piquenique cobertas, churrasqueiras e banheiros ao lado do estacionamento."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "As of December 2026, no opening hours are published; the reserve is open bushland with a car park off Hawkesbury Road.",
+    "pt": "Em dezembro de 2026, não há horário de funcionamento divulgado; a reserva é mata aberta, com estacionamento na Hawkesbury Road."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Gratuito."
+   },
+   "access": {
+    "en": "Turn off Mount Crosby Road into Hawkesbury Road; the signed entrance and car park are on the right. Dogs on a leash. Bring water and a hat.",
+    "pt": "Saia da Mount Crosby Road para a Hawkesbury Road; a entrada sinalizada e o estacionamento ficam à direita. Cães na guia. Leve água e chapéu."
+   },
+   "address": "Hawkesbury Road, Anstead QLD 4070",
+   "website": "https://www.brisbane.qld.gov.au/parks-and-recreation/bushland-and-wetlands/find-reserves-and-forests"
+  },
+  "sources": [
+   {
+    "t": "Find reserves and forests — Brisbane City Council",
+    "u": "https://www.brisbane.qld.gov.au/parks-and-recreation/bushland-and-wetlands/find-reserves-and-forests"
+   },
+   {
+    "t": "Anstead Bushland Reserve and Sugars Quarry — WeekendNotes",
+    "u": "https://www.weekendnotes.com/anstead-bushland-reserve/"
+   },
+   {
+    "t": "Anstead Bushland Reserve — Aussie Bushwalking",
+    "u": "https://www.aussiebushwalking.com/qld/se-qld/brisbane-city-council/anstead-bushland-reserve"
+   },
+   {
+    "t": "Anstead Bushland Reserve — National Park Odyssey",
+    "u": "https://nationalparkodyssey.blogspot.com/search/label/Anstead%20Bushland%20Reserve?m=0"
+   }
+  ],
+  "checked": "2026-12-07",
+  "photo": "Anstead Bushland Reserve (7114288243).jpg"
+ },
+ {
+  "slug": "shelley-road-park",
+  "section": "parks",
+  "type": "reserve",
+  "name": {
+   "en": "Shelley Road Park",
+   "pt": "Shelley Road Park"
+  },
+  "suburb": "Kholo",
+  "region": "brisbane",
+  "lat": -27.49138,
+  "lng": 152.74368,
+  "tags": [
+   "free",
+   "bushwalking",
+   "birds",
+   "river",
+   "creek",
+   "picnic",
+   "hidden"
+  ],
+  "summary": {
+   "en": "A quiet bushland reserve next to Lake Manchester where a track runs down to a peaceful stretch of the upper Brisbane River, popular with birdwatchers.",
+   "pt": "Uma reserva de mata tranquila ao lado do Lake Manchester, onde uma trilha desce até um trecho calmo do alto Brisbane River, muito procurada por observadores de aves."
+  },
+  "desc": {
+   "en": "Shelley Road Park lies out on Lake Manchester Road in Kholo, right beside the Lake Manchester day-use area, and the way in is from Lake Manchester Road. A big open grassy field lies at the northern end, and the rest of the park is hilly bush crossed by unsealed tracks, with numbered markers at most intersections to help you find your way. Habitats range from open grassland and dry woodland to lush creek-line and riverside vegetation.\n\nThe classic outing is the walk down to the Brisbane River: the track rolls up and down before a long descent to a quiet, undeveloped stretch of the upper river. Cabbage Tree Creek, the stream dammed upstream to form Lake Manchester between 1912 and 1916, runs along the park's eastern side and meets the river here. Birdwatchers have logged around 200 species in the park; the creek and the riverbank are the richest spots, with fairy-wrens and ducks among the regulars. Bring your own water; if you want a longer day, the 17-kilometre Lake Manchester loop starts next door.",
+   "pt": "O Shelley Road Park fica na Lake Manchester Road, em Kholo, bem ao lado da área de uso diurno do Lake Manchester, e a entrada é pela própria Lake Manchester Road. Um grande campo gramado aberto ocupa a ponta norte, e o resto do parque é mata em morros cortada por trilhas de terra, com marcadores numerados na maioria dos cruzamentos para ajudar na orientação. Os ambientes vão de campo aberto e mata seca a vegetação densa à beira do riacho e do rio.\n\nO passeio clássico é a caminhada até o Brisbane River: a trilha sobe e desce antes de uma longa descida até um trecho calmo e sem construções do alto rio. O Cabbage Tree Creek, riacho represado mais acima para formar o Lake Manchester entre 1912 e 1916, corre pelo lado leste do parque e encontra o rio ali. Observadores de aves já registraram cerca de 200 espécies no parque; o riacho e a margem do rio são os pontos mais ricos, com fairy-wrens e patos entre os frequentadores. Leve a sua própria água; para um dia mais longo, o circuito de 17 quilômetros do Lake Manchester começa ao lado."
+  },
+  "facts": [
+   {
+    "en": "A track leads down to a quiet stretch of the upper Brisbane River.",
+    "pt": "Uma trilha desce até um trecho tranquilo do alto Brisbane River."
+   },
+   {
+    "en": "Cabbage Tree Creek, dammed upstream to create Lake Manchester (1912–1916), meets the river at the park.",
+    "pt": "O Cabbage Tree Creek, represado mais acima para criar o Lake Manchester (1912–1916), encontra o rio no parque."
+   },
+   {
+    "en": "Around 200 bird species have been recorded, mostly along the creek and the riverbank.",
+    "pt": "Cerca de 200 espécies de aves já foram registradas, principalmente ao longo do riacho e da margem do rio."
+   },
+   {
+    "en": "Numbered markers at track intersections help with navigation.",
+    "pt": "Marcadores numerados nos cruzamentos das trilhas ajudam na orientação."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "As of December 2026, no gate hours are published; the reserve is open bushland.",
+    "pt": "Em dezembro de 2026, não há horário de portão divulgado; a reserva é mata aberta."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Gratuito."
+   },
+   "access": {
+    "en": "Drive along Lake Manchester Road (the last couple of kilometres are unsealed and can be rough) and park near the Lake Manchester day-use area, a short walk away; foot entrances are along Lake Manchester Road. Dogs on a leash. Bring water.",
+    "pt": "Siga pela Lake Manchester Road (os últimos quilômetros são de terra e podem estar irregulares) e estacione perto da área de uso diurno do Lake Manchester, a uma curta caminhada; as entradas a pé ficam ao longo da Lake Manchester Road. Cães na guia. Leve água."
+   },
+   "address": "Lake Manchester Road, Kholo QLD 4306",
+   "website": "https://www.brisbane.qld.gov.au/parks-and-recreation/bushland-and-wetlands/find-reserves-and-forests/shelley-road-park"
+  },
+  "sources": [
+   {
+    "t": "Find reserves and forests — Brisbane City Council",
+    "u": "https://www.brisbane.qld.gov.au/parks-and-recreation/bushland-and-wetlands/find-reserves-and-forests"
+   },
+   {
+    "t": "Lake Manchester and Shelley Road Park, 2020-2021 — Bird Spots",
+    "u": "https://bird-spots.com/2021/12/11/lake-manchester-and-shelley-road-park-2020-2021/"
+   },
+   {
+    "t": "Shelley Road Park Reserve — Simply Birding",
+    "u": "https://www.simplybirding.com/venues/shelley-road-park-reserve/"
+   },
+   {
+    "t": "Lake Manchester Dam — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Lake_Manchester_Dam"
+   }
+  ],
+  "checked": "2026-12-07",
+  "no_photo": true
+ },
+ {
+  "slug": "changing-mountain-bushland",
+  "section": "parks",
+  "type": "reserve",
+  "name": {
+   "en": "Changing Mountain Bushland",
+   "pt": "Changing Mountain Bushland"
+  },
+  "suburb": "Kholo",
+  "region": "brisbane",
+  "lat": -27.50186,
+  "lng": 152.78113,
+  "tags": [
+   "free",
+   "bushwalking",
+   "hidden"
+  ],
+  "summary": {
+   "en": "Hilly bushland on Brisbane's rural western edge in Kholo, crossed by fire trails and bordering Seqwater's Mt Crosby Conservation Area, for walkers who like a climb.",
+   "pt": "Mata em morros na borda oeste rural de Brisbane, em Kholo, cortada por estradas de bombeiro e vizinha da Mt Crosby Conservation Area da Seqwater, para quem gosta de subidas."
+  },
+  "desc": {
+   "en": "Changing Mountain Bushland is a council reserve in Kholo, the rural locality on Brisbane's far western edge bounded to the south and west by the Brisbane River. It shares its name with Changing Mountain, one of Kholo's low hills, stretches between Lake Manchester Road and Stumers Road, and adjoins the Mt Crosby Conservation Area, water-catchment land looked after by Seqwater.\n\nThe tracks are mostly unsealed fire trails that roll over spur-and-gully country, through bushland and open grassy slopes, with a few properly steep climbs; the council rates them moderate to hard. Entrances are on Lake Manchester Road and Stumers Road, with on-street parking. Bring your own water, wear a hat and tell someone where you are going.",
+   "pt": "A Changing Mountain Bushland é uma reserva da prefeitura em Kholo, a localidade rural no extremo oeste de Brisbane limitada ao sul e a oeste pelo Brisbane River. Ela tem o nome do Changing Mountain, um dos morros baixos de Kholo, se estende entre a Lake Manchester Road e a Stumers Road e faz divisa com a Mt Crosby Conservation Area, terra de proteção de mananciais cuidada pela Seqwater.\n\nAs trilhas são, em sua maioria, estradas de bombeiro de terra que sobem e descem por espigões e grotas, passando por mata e encostas de capim aberto, com algumas subidas bem íngremes; a prefeitura classifica as trilhas como moderadas a difíceis. As entradas ficam na Lake Manchester Road e na Stumers Road, com estacionamento na rua. Leve água, use chapéu e avise alguém aonde você vai."
+  },
+  "facts": [
+   {
+    "en": "Lies between Lake Manchester Road and Stumers Road in Kholo.",
+    "pt": "Fica entre a Lake Manchester Road e a Stumers Road, em Kholo."
+   },
+   {
+    "en": "Adjoins Seqwater's Mt Crosby Conservation Area.",
+    "pt": "Faz divisa com a Mt Crosby Conservation Area, da Seqwater."
+   },
+   {
+    "en": "Shares its name with Changing Mountain, one of the low hills of Kholo.",
+    "pt": "Tem o mesmo nome do Changing Mountain, um dos morros baixos de Kholo."
+   },
+   {
+    "en": "Tracks are unsealed fire trails over hilly country, with some steep climbs.",
+    "pt": "As trilhas são estradas de bombeiro de terra em terreno de morros, com algumas subidas íngremes."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "As of December 2026, no gate hours are published; the reserve is open bushland.",
+    "pt": "Em dezembro de 2026, não há horário de portão divulgado; a reserva é mata aberta."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Gratuito."
+   },
+   "access": {
+    "en": "Entrances and on-street parking on Lake Manchester Road and Stumers Road, Kholo. Dogs on a leash. Bring water and tell someone your plans.",
+    "pt": "Entradas e estacionamento na rua pela Lake Manchester Road e pela Stumers Road, em Kholo. Cães na guia. Leve água e avise alguém dos seus planos."
+   },
+   "address": "Lake Manchester Road, Kholo QLD 4306",
+   "website": "https://www.brisbane.qld.gov.au/parks-and-recreation/bushland-and-wetlands/find-reserves-and-forests/changing-mountain-bushland"
+  },
+  "sources": [
+   {
+    "t": "Find reserves and forests — Brisbane City Council",
+    "u": "https://www.brisbane.qld.gov.au/parks-and-recreation/bushland-and-wetlands/find-reserves-and-forests"
+   },
+   {
+    "t": "Kholo, Queensland — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Kholo,_Queensland"
+   },
+   {
+    "t": "Changing Mountain and Mt Moggill Loop — Meetup",
+    "u": "https://www.meetup.com/en-AU/hiking-affordable-adventures/events/308912596"
+   }
+  ],
+  "checked": "2026-12-07",
+  "no_photo": true
+ },
+ {
+  "slug": "kholo-bushland-reserve",
+  "section": "parks",
+  "type": "reserve",
+  "name": {
+   "en": "Kholo Bushland Reserve",
+   "pt": "Kholo Bushland Reserve"
+  },
+  "suburb": "Kholo",
+  "region": "brisbane",
+  "lat": -27.50328,
+  "lng": 152.80393,
+  "tags": [
+   "free",
+   "bushwalking",
+   "views",
+   "hidden"
+  ],
+  "summary": {
+   "en": "Steep, dry eucalypt hill country off Lake Manchester Road in Kholo, with hard fire-trail circuits and hilltop views over Lake Manchester for fit walkers.",
+   "pt": "Morros íngremes de mata seca de eucaliptos na Lake Manchester Road, em Kholo, com circuitos puxados em estradas de bombeiro e vista do alto para o Lake Manchester, para caminhantes em boa forma."
+  },
+  "desc": {
+   "en": "Kholo Bushland Reserve is the most rugged of the council reserves strung along Lake Manchester Road on Brisbane's far western edge. Its hills are covered in dry eucalypt forest and woodland, and the country is part of the chain of bushland that runs north towards Lake Manchester, a Seqwater reservoir, and the D'Aguilar Range beyond.\n\nThis is not a reserve for a gentle stroll. The circuits climb and drop sharply on loose, unsealed tracks, and the council rates them moderate to hard; you need good fitness and sturdy shoes. The reward is a hilltop outlook with views across Lake Manchester to the west. There are no toilets, taps or other facilities, so carry plenty of water, download the council's track map before you go, and let someone know your plans.",
+   "pt": "A Kholo Bushland Reserve é a mais acidentada entre as reservas da prefeitura enfileiradas ao longo da Lake Manchester Road, no extremo oeste de Brisbane. Seus morros são cobertos de floresta e mata seca de eucaliptos, e a área faz parte da cadeia de mata que segue para o norte rumo ao Lake Manchester, reservatório da Seqwater, e à D'Aguilar Range mais adiante.\n\nNão é uma reserva para passeio leve. Os circuitos sobem e descem forte em trilhas de terra solta, e a prefeitura os classifica como moderados a difíceis; é preciso bom preparo físico e calçado firme. A recompensa é um mirante no alto, com vista sobre o Lake Manchester a oeste. Não há banheiros, torneiras nem outras instalações, então leve bastante água, baixe o mapa de trilhas da prefeitura antes de ir e avise alguém dos seus planos."
+  },
+  "facts": [
+   {
+    "en": "Dry eucalypt forest and woodland on steep hills off Lake Manchester Road.",
+    "pt": "Floresta e mata seca de eucaliptos em morros íngremes na Lake Manchester Road."
+   },
+   {
+    "en": "Circuits are rated moderate to hard, with steep, loose sections.",
+    "pt": "Os circuitos são classificados como moderados a difíceis, com trechos íngremes e de terra solta."
+   },
+   {
+    "en": "A hilltop outlook gives views over Lake Manchester.",
+    "pt": "Um mirante no alto dá vista para o Lake Manchester."
+   },
+   {
+    "en": "No facilities on site: bring all your water.",
+    "pt": "Não há estrutura no local: leve toda a água de que precisar."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "As of December 2026, no gate hours are published; the reserve is open bushland.",
+    "pt": "Em dezembro de 2026, não há horário de portão divulgado; a reserva é mata aberta."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Gratuito."
+   },
+   "access": {
+    "en": "Entrances and on-street parking on Lake Manchester Road, Kholo. Dogs on a leash. No water or toilets; tell someone your plans.",
+    "pt": "Entradas e estacionamento na rua pela Lake Manchester Road, em Kholo. Cães na guia. Não há água nem banheiros; avise alguém dos seus planos."
+   },
+   "address": "Lake Manchester Road, Kholo QLD 4306",
+   "website": "https://www.brisbane.qld.gov.au/parks-and-recreation/bushland-and-wetlands/find-reserves-and-forests/kholo-bushland-reserve"
+  },
+  "sources": [
+   {
+    "t": "Find reserves and forests — Brisbane City Council",
+    "u": "https://www.brisbane.qld.gov.au/parks-and-recreation/bushland-and-wetlands/find-reserves-and-forests"
+   },
+   {
+    "t": "Kholo, Queensland — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Kholo,_Queensland"
+   },
+   {
+    "t": "Lake Manchester Dam — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Lake_Manchester_Dam"
+   },
+   {
+    "t": "Mermaid Mountain and Little Mermaid Lookout — Bushwalk.com",
+    "u": "https://bushwalk.com/j/C9BTER"
+   }
+  ],
+  "checked": "2026-12-07",
+  "no_photo": true
+ },
+ {
+  "slug": "banks-street-reserve",
+  "section": "parks",
+  "type": "reserve",
+  "name": {
+   "en": "Banks Street Reserve",
+   "pt": "Banks Street Reserve"
+  },
+  "suburb": "Alderley",
+  "region": "brisbane",
+  "lat": -27.43388,
+  "lng": 152.9967,
+  "tags": [
+   "free",
+   "bushwalking",
+   "cycling",
+   "mountain-biking",
+   "creek",
+   "rainforest",
+   "birds",
+   "history"
+  ],
+  "summary": {
+   "en": "Around 35 hectares of bush only 5 km from the CBD, with rainforest remnants along Enoggera Creek, tracks shared by walkers and bike riders, and a big open clearing.",
+   "pt": "Cerca de 35 hectares de mata a só 5 km do centro, com restos de floresta tropical ao longo do Enoggera Creek, trilhas divididas entre pedestres e ciclistas e uma grande clareira aberta."
+  },
+  "desc": {
+   "en": "Banks Street Reserve is a patch of bush in Alderley, about 5 kilometres from the city centre, bounded on one side by Enoggera Creek. Its size is quoted at anything from about 34 hectares to the council's 37. In the 1800s the land belonged to the Three Mile Scrub, a rainforest that grew wet and dense along the creek and drier on the slopes above; pockets of that scrub still survive along Enoggera Creek and the tributary that crosses the reserve.\n\nThe wide grassy clearing near the creek tells a later story: Chinese gardeners grew vegetables there until the 1974 floods destroyed the crops, and when a sports ground was later proposed for the site, locals campaigned to keep it as bushland. Today a network of marked tracks, some gentle and some hilly, is shared by walkers and mountain bikers, with riders keeping to the designated bike tracks. You can come in from View Street, Banks Street or Quandong Street. It is a good spot for birdwatching, and dogs are welcome on a leash.",
+   "pt": "A Banks Street Reserve é um pedaço de mata em Alderley, a cerca de 5 quilômetros do centro, com o Enoggera Creek marcando um dos lados. O tamanho citado varia de uns 34 hectares até os 37 informados pela prefeitura. No século 19, a área fazia parte da Three Mile Scrub, uma floresta tropical úmida e fechada junto ao riacho e mais seca nas encostas; trechos dessa mata ainda sobrevivem ao longo do Enoggera Creek e do afluente que corta a reserva.\n\nA grande clareira gramada perto do riacho conta uma história mais recente: horticultores chineses plantavam verduras ali até que as enchentes de 1974 destruíram a plantação, e quando mais tarde surgiu a proposta de transformar o terreno em campo esportivo, os moradores fizeram campanha para mantê-lo como mata. Hoje uma rede de trilhas sinalizadas, algumas suaves e outras com subidas, é dividida entre caminhantes e ciclistas de mountain bike, que devem ficar nas trilhas próprias para bicicleta. Dá para entrar pela View Street, pela Banks Street ou pela Quandong Street. É um bom lugar para observar aves, e cachorros são bem-vindos na guia."
+  },
+  "facts": [
+   {
+    "en": "About 34 to 37 hectares of bushland, roughly 5 km from the CBD.",
+    "pt": "Cerca de 34 a 37 hectares de mata, a uns 5 km do centro."
+   },
+   {
+    "en": "Remnants of the old Three Mile Scrub rainforest survive along Enoggera Creek and its tributary.",
+    "pt": "Restos da antiga floresta tropical Three Mile Scrub sobrevivem ao longo do Enoggera Creek e do seu afluente."
+   },
+   {
+    "en": "The open clearing was a Chinese market garden until the 1974 floods wiped out the crops.",
+    "pt": "A clareira aberta era uma horta de horticultores chineses até que as enchentes de 1974 acabaram com a plantação."
+   },
+   {
+    "en": "Residents campaigned to keep the land as bushland when a sports ground was proposed.",
+    "pt": "Os moradores fizeram campanha para manter o terreno como mata quando foi proposto um campo esportivo."
+   },
+   {
+    "en": "Tracks are shared by walkers and bike riders; dogs must stay on a leash.",
+    "pt": "As trilhas são divididas entre pedestres e ciclistas; cachorros devem ficar na guia."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "As of December 2026, no gate hours are published; the reserve is open bushland.",
+    "pt": "Em dezembro de 2026, não há horário de portão divulgado; a reserva é mata aberta."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Gratuito."
+   },
+   "access": {
+    "en": "Entrances on View Street and Banks Street in Alderley and on Quandong Street. Bike riders must stay on the designated tracks; dogs on a leash.",
+    "pt": "Entradas pela View Street e pela Banks Street, em Alderley, e pela Quandong Street. Ciclistas devem ficar nas trilhas indicadas; cachorros na guia."
+   },
+   "address": "26 View Street, Alderley QLD 4051",
+   "website": "https://www.brisbane.qld.gov.au/parks-and-recreation/bushland-and-wetlands/find-reserves-and-forests/banks-street-reserve"
+  },
+  "sources": [
+   {
+    "t": "Find reserves and forests — Brisbane City Council",
+    "u": "https://www.brisbane.qld.gov.au/parks-and-recreation/bushland-and-wetlands/find-reserves-and-forests"
+   },
+   {
+    "t": "Banks Street Reserve — Brisbane City Council Heritage Register",
+    "u": "https://heritage.brisbane.qld.gov.au/heritage-places/106"
+   },
+   {
+    "t": "Banks Street Reserve — WeekendNotes",
+    "u": "https://www.weekendnotes.com/banks-street-reserve/"
+   },
+   {
+    "t": "Banks Street Reserve — Aussie Bushwalking",
+    "u": "https://www.aussiebushwalking.com/qld/se-qld/brisbane-city-council/banks-street-reserve"
+   }
+  ],
+  "checked": "2026-12-07",
+  "photo": "Banks Street Reserve (7114438895).jpg"
+ },
+ {
+  "slug": "keperra-bushland",
+  "section": "parks",
+  "type": "reserve",
+  "name": {
+   "en": "Keperra Bushland",
+   "pt": "Keperra Bushland"
+  },
+  "suburb": "Keperra",
+  "region": "brisbane",
+  "lat": -27.42063,
+  "lng": 152.93606,
+  "tags": [
+   "free",
+   "bushwalking",
+   "walking",
+   "views",
+   "cycling",
+   "mountain-biking",
+   "birds"
+  ],
+  "summary": {
+   "en": "A 150-hectare bushland on the edge of Keperra and The Gap, where a steep, sealed 2.5-kilometre return walk from Levitt Road climbs to benches looking towards Mt Coot-tha.",
+   "pt": "Uma mata de 150 hectares na divisa de Keperra com The Gap, onde uma caminhada íngreme e pavimentada de 2,5 quilômetros ida e volta, saindo da Levitt Road, sobe até bancos com vista para o Mt Coot-tha."
+  },
+  "desc": {
+   "en": "Keperra Bushland is about 150 hectares of hilly bush on the southern side of Keperra, reaching through to The Gap. It is mostly visited for one short, sharp walk, but the reserve is also home to plenty of wildlife: kookaburras, black cockatoos and wallabies are among the animals people see here.\n\nThe walk to the outlook is about 2.5 kilometres return on a sealed path that starts at the gate at the end of Levitt Road, where there are a few parking spaces. After the first few hundred metres it turns uphill, and some stretches are very steep, so expect a proper workout. Near the top, a short side path leads to benches with a wide view over The Gap to Mt Coot-tha. Dirt fire trails branch off the main path, and bike riders can use the designated tracks. There is no drinking water, so bring your own, and keep dogs on a leash.",
+   "pt": "A Keperra Bushland tem cerca de 150 hectares de mata em morros no lado sul de Keperra, chegando até The Gap. A maioria das pessoas vai lá por uma caminhada curta e puxada, mas a reserva também tem muita vida selvagem: cucaburras, cacatuas-negras e wallabies estão entre os bichos vistos por ali.\n\nA caminhada até o mirante tem cerca de 2,5 quilômetros ida e volta, num caminho pavimentado que começa no portão no fim da Levitt Road, onde há algumas vagas de estacionamento. Depois das primeiras centenas de metros o caminho começa a subir, e alguns trechos são bem íngremes, então conte com um bom exercício. Perto do topo, uma trilha curta à direita leva a bancos com uma vista ampla sobre The Gap até o Mt Coot-tha. Trilhas de terra para bombeiros saem do caminho principal, e ciclistas podem usar as trilhas indicadas. Não há água potável, então leve a sua, e mantenha os cachorros na guia."
+  },
+  "facts": [
+   {
+    "en": "About 150 hectares of bushland between Keperra and The Gap.",
+    "pt": "Cerca de 150 hectares de mata entre Keperra e The Gap."
+   },
+   {
+    "en": "The outlook walk is about 2.5 km return on a sealed, steep path from Levitt Road.",
+    "pt": "A caminhada até o mirante tem cerca de 2,5 km ida e volta, por um caminho pavimentado e íngreme a partir da Levitt Road."
+   },
+   {
+    "en": "Benches at the top look over The Gap to Mt Coot-tha.",
+    "pt": "Bancos no alto têm vista sobre The Gap até o Mt Coot-tha."
+   },
+   {
+    "en": "Kookaburras, black cockatoos and wallabies live in the reserve.",
+    "pt": "Cucaburras, cacatuas-negras e wallabies vivem na reserva."
+   },
+   {
+    "en": "Dogs are allowed on a leash; there is no drinking water on the track.",
+    "pt": "Cachorros são permitidos na guia; não há água potável na trilha."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "As of December 2026, no gate hours are published; the reserve is open bushland.",
+    "pt": "Em dezembro de 2026, não há horário de portão divulgado; a reserva é mata aberta."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Gratuito."
+   },
+   "access": {
+    "en": "The outlook walk starts at the gate at the end of Levitt Road, Keperra, which has a handful of parking spaces. Bring water and keep dogs on a leash.",
+    "pt": "A caminhada até o mirante começa no portão no fim da Levitt Road, em Keperra, onde há poucas vagas de estacionamento. Leve água e mantenha os cachorros na guia."
+   },
+   "address": "70 Levitt Road, Keperra QLD 4054",
+   "website": "https://www.brisbane.qld.gov.au/parks-and-recreation/bushland-and-wetlands/find-reserves-and-forests/keperra-bushland"
+  },
+  "sources": [
+   {
+    "t": "Find reserves and forests — Brisbane City Council",
+    "u": "https://www.brisbane.qld.gov.au/parks-and-recreation/bushland-and-wetlands/find-reserves-and-forests"
+   },
+   {
+    "t": "Keperra Bushland Reserve — Must Do Brisbane",
+    "u": "https://www.mustdobrisbane.com/bush/keperra-bushland-reserve-keperra"
+   },
+   {
+    "t": "Keperra Lookout — Bushwalk.com",
+    "u": "https://bushwalk.com/j/FLYJIL"
+   },
+   {
+    "t": "Keperra Bushland (GC8RNXQ) — Geocaching",
+    "u": "https://www.geocaching.com/geocache/GC8RNXQ"
+   }
+  ],
+  "checked": "2026-12-07",
+  "no_photo": true
+ },
+ {
+  "slug": "keperra-picnic-ground-park",
+  "section": "parks",
+  "type": "park",
+  "name": {
+   "en": "Keperra Picnic Ground Park",
+   "pt": "Keperra Picnic Ground Park"
+  },
+  "suburb": "Ferny Grove",
+  "region": "brisbane",
+  "lat": -27.41206,
+  "lng": 152.94145,
+  "tags": [
+   "free",
+   "family",
+   "kids",
+   "playground",
+   "picnic"
+  ],
+  "summary": {
+   "en": "A Ferny Grove park with a free splash-pad water playground, known as the Upper Kedron Aquatic Playground or Ferny Grove Aqua Park, plus a playground, barbecues and toilets.",
+   "pt": "Um parque em Ferny Grove com um parquinho aquático gratuito, conhecido como Upper Kedron Aquatic Playground ou Ferny Grove Aqua Park, além de parquinho, churrasqueiras e banheiros."
+  },
+  "desc": {
+   "en": "Keperra Picnic Ground Park sits on the corner of Samford Road and Upper Kedron Road in Ferny Grove. Its main draw is a free water playground that the council calls the Upper Kedron Aquatic Playground and most families know as the Ferny Grove Aqua Park. It is a level splash pad that wheelchair users can reach, packed with a spray tunnel, a big tipping bucket and smaller ones, arch sprays, ground jets, bubblers, misters and ladybird-shaped sprayers, plus a water table suited to toddlers. Tiered seating walls around the edge let parents watch the action.\n\nThe water play suits babies up to children in the early primary-school years best. Right next to it is a regular playground with slides and swings, along with open lawn, picnic tables, electric barbecues and toilets, so it is easy to stay for lunch. Entry costs nothing, but the on-site car park is small for such a popular spot and fills up quickly on hot days.",
+   "pt": "O Keperra Picnic Ground Park fica na esquina da Samford Road com a Upper Kedron Road, em Ferny Grove. A grande atração é um parquinho aquático gratuito que a prefeitura chama de Upper Kedron Aquatic Playground e que a maioria das famílias conhece como Ferny Grove Aqua Park. É uma área de jatos d'água plana, acessível para cadeirantes, cheia de brinquedos: túnel de spray, um baldão que vira e baldes menores, arcos de água, jatos no chão, borbulhadores, nebulizadores e esguichos em forma de joaninha, além de uma mesa de água pensada para os pequenos. Muretas em degraus em volta servem de arquibancada para os pais acompanharem tudo.\n\nA parte aquática funciona melhor para bebês até crianças nos primeiros anos do ensino fundamental. Bem ao lado há um parquinho comum com escorregadores e balanços, além de gramado, mesas de piquenique, churrasqueiras elétricas e banheiros, então dá para ficar para o almoço. A entrada é gratuita, mas o estacionamento do local é pequeno para um lugar tão procurado e lota rápido nos dias quentes."
+  },
+  "facts": [
+   {
+    "en": "The water playground is free; the council calls it the Upper Kedron Aquatic Playground, most guides the Ferny Grove Aqua Park.",
+    "pt": "O parquinho aquático é gratuito; a prefeitura o chama de Upper Kedron Aquatic Playground, e a maioria dos guias de Ferny Grove Aqua Park."
+   },
+   {
+    "en": "The level splash pad is accessible to wheelchair users.",
+    "pt": "A área de jatos é plana e acessível para cadeirantes."
+   },
+   {
+    "en": "Water features include a spray tunnel, tipping buckets, ground jets, misters and a toddler water table.",
+    "pt": "Os brinquedos de água incluem túnel de spray, baldes que viram, jatos no chão, nebulizadores e uma mesa de água para os pequenos."
+   },
+   {
+    "en": "A playground with slides and swings, electric barbecues and toilets sit next to the water play.",
+    "pt": "Um parquinho com escorregadores e balanços, churrasqueiras elétricas e banheiros ficam ao lado da área aquática."
+   },
+   {
+    "en": "On-site parking is limited and fills up on hot days.",
+    "pt": "O estacionamento no local é pequeno e lota nos dias quentes."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "As of December 2026, no opening hours are published for the water playground; check the council's water parks page before you go.",
+    "pt": "Em dezembro de 2026, não há horário divulgado para o parquinho aquático; confira a página de parques aquáticos da prefeitura antes de ir."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Gratuito."
+   },
+   "access": {
+    "en": "Small on-site car park at the corner of Samford Road and Upper Kedron Road; on hot weekends it fills early.",
+    "pt": "Estacionamento pequeno no local, na esquina da Samford Road com a Upper Kedron Road; nos fins de semana quentes lota cedo."
+   },
+   "address": "Corner of Samford Road and Upper Kedron Road, Ferny Grove QLD 4055",
+   "website": "https://www.brisbane.qld.gov.au/about-council/your-brisbane/things-to-do-and-see/family-friendly/brisbanes-best-water-parks-for-families"
+  },
+  "sources": [
+   {
+    "t": "Find park facilities and locations — Brisbane City Council",
+    "u": "https://www.brisbane.qld.gov.au/parks-and-recreation/parks-and-greenspaces/find-park-facilities-and-locations"
+   },
+   {
+    "t": "Ferny Grove Aqua Park — Brisbane Kids",
+    "u": "https://brisbanekids.com.au/ferny-grove-aqua-park/"
+   },
+   {
+    "t": "Ferny Grove Aqua Park — Must Do Brisbane",
+    "u": "https://www.mustdobrisbane.com/node/21661"
+   },
+   {
+    "t": "Ferny Grove Aqua Park at Keperra Picnic Grounds — WeekendNotes",
+    "u": "https://www.weekendnotes.com/ferny-grove-aqua-park/"
+   }
+  ],
+  "checked": "2026-12-07",
+  "no_photo": true
+ },
+ {
+  "slug": "hemmant-quarry-reserve",
+  "section": "parks",
+  "type": "reserve",
+  "name": {
+   "en": "Hemmant Quarry Reserve",
+   "pt": "Hemmant Quarry Reserve"
+  },
+  "suburb": "Hemmant",
+  "region": "brisbane",
+  "lat": -27.46469,
+  "lng": 153.14243,
+  "tags": [
+   "free",
+   "walking",
+   "boardwalk",
+   "birds",
+   "history",
+   "picnic",
+   "hidden"
+  ],
+  "summary": {
+   "en": "A 24-hectare reserve around a flooded 1920s quarry, now a quiet lake with turtles and eels, ringed by an easy bitumen-and-boardwalk path beside historic Hemmant Cemetery.",
+   "pt": "Uma reserva de 24 hectares em volta de uma pedreira dos anos 1920 que se encheu de água, hoje um lago tranquilo com tartarugas e enguias, cercado por um caminho fácil de asfalto e passarelas, ao lado do histórico Hemmant Cemetery."
+  },
+  "desc": {
+   "en": "Hemmant Quarry Reserve is a 24-hectare pocket of bush just off Wynnum Road in Brisbane's east. In the 1920s the site was a quarry supplying stone for road building; the pit later filled with water and is now a calm lake where freshwater turtles and eels live, with plenty of birdlife around its edges. The old quarry was turned into a council park in 1988, and it backs onto Hemmant Cemetery, whose oldest headstones go back to the 1870s.\n\nFrom the small car park on Fleming Road, where an information board marks the start, a short path loops around the lake. It is partly bitumen and partly boardwalk, so prams and wheelchairs can manage most of it, and benches along the way look out over the water. There are also picnic facilities, and dogs are welcome. The cemetery itself is not reached from the reserve's paths: go round to Hemmant-Tingalpa Road to visit it.",
+   "pt": "A Hemmant Quarry Reserve é um pedaço de mata de 24 hectares logo ao lado da Wynnum Road, no leste de Brisbane. Nos anos 1920 o local era uma pedreira que fornecia pedra para a construção de estradas; depois a cava se encheu de água e hoje é um lago calmo onde vivem tartarugas e enguias de água doce, com muitas aves em volta. A antiga pedreira virou parque municipal em 1988 e faz fundo com o Hemmant Cemetery, cujas lápides mais antigas são da década de 1870.\n\nDo pequeno estacionamento na Fleming Road, onde uma placa informativa marca o início, um caminho curto dá a volta no lago. Ele é em parte asfaltado e em parte de passarela de madeira, então carrinhos de bebê e cadeiras de rodas conseguem fazer quase todo o trajeto, e há bancos de frente para a água pelo caminho. Também há estrutura para piquenique, e cachorros são bem-vindos. O cemitério não tem acesso pelas trilhas da reserva: para visitá-lo, dê a volta até a Hemmant-Tingalpa Road."
+  },
+  "facts": [
+   {
+    "en": "24 hectares; the former quarry became a park in 1988.",
+    "pt": "24 hectares; a antiga pedreira virou parque em 1988."
+   },
+   {
+    "en": "Quarried in the 1920s for road-making stone, the pit later filled with water and became a lake.",
+    "pt": "Explorada nos anos 1920 para tirar pedra para estradas, a cava depois se encheu de água e virou um lago."
+   },
+   {
+    "en": "Freshwater turtles and eels live in the lake.",
+    "pt": "Tartarugas e enguias de água doce vivem no lago."
+   },
+   {
+    "en": "The lakeside path is part bitumen, part boardwalk, and suits prams and wheelchairs for most of the way.",
+    "pt": "O caminho em volta do lago é em parte asfaltado, em parte de passarela, e serve para carrinhos de bebê e cadeiras de rodas na maior parte do trajeto."
+   },
+   {
+    "en": "It backs onto Hemmant Cemetery, with headstones from the 1870s, reached from Hemmant-Tingalpa Road.",
+    "pt": "Faz fundo com o Hemmant Cemetery, com lápides da década de 1870, cujo acesso é pela Hemmant-Tingalpa Road."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "As of December 2026, no gate hours are published; the reserve is open bushland.",
+    "pt": "Em dezembro de 2026, não há horário de portão divulgado; a reserva é mata aberta."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Gratuito."
+   },
+   "access": {
+    "en": "Small car park with an information board on Fleming Road, just off Wynnum Road; parking on Wynnum Road itself is limited. Dogs welcome.",
+    "pt": "Estacionamento pequeno com placa informativa na Fleming Road, logo ao lado da Wynnum Road; na própria Wynnum Road há pouca vaga. Cachorros são bem-vindos."
+   },
+   "address": "Fleming Road, Hemmant QLD 4174",
+   "website": "https://www.brisbane.qld.gov.au/parks-and-recreation/bushland-and-wetlands/find-reserves-and-forests"
+  },
+  "sources": [
+   {
+    "t": "Find reserves and forests — Brisbane City Council",
+    "u": "https://www.brisbane.qld.gov.au/parks-and-recreation/bushland-and-wetlands/find-reserves-and-forests"
+   },
+   {
+    "t": "Hemmant, Queensland — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Hemmant"
+   },
+   {
+    "t": "Hemmant Quarry Reserve — Must Do Brisbane",
+    "u": "https://www.mustdobrisbane.com/node/13831"
+   },
+   {
+    "t": "Hemmant Quarry Reserve — WeekendNotes",
+    "u": "https://www.weekendnotes.com/hemmant-quarry-reserve/18025/"
+   }
+  ],
+  "checked": "2026-12-07",
+  "photo": "Hemmant Quarry Reserve (6971485790).jpg"
+ },
+ {
+  "slug": "bayside-parklands",
+  "section": "parks",
+  "type": "park",
+  "name": {
+   "en": "Bayside Parklands",
+   "pt": "Bayside Parklands"
+  },
+  "suburb": "Wynnum / Manly / Lota",
+  "region": "brisbane",
+  "lat": -27.45217,
+  "lng": 153.18702,
+  "tags": [
+   "free",
+   "bayside",
+   "walking",
+   "cycling",
+   "birds",
+   "boardwalk",
+   "wetland",
+   "picnic",
+   "playground",
+   "family"
+  ],
+  "summary": {
+   "en": "A 16-kilometre chain of foreshore parks, mangroves and creek bushland on Moreton Bay, from Wynnum North to Lota, with a waterfront path and migratory shorebirds.",
+   "pt": "Uma sequência de 16 quilômetros de parques à beira-mar, manguezais e mata ciliar na Moreton Bay, de Wynnum North a Lota, com caminho à beira d'água e aves migratórias."
+  },
+  "desc": {
+   "en": "The Bayside Parklands are not a single park but a ribbon of them: about 16 kilometres of council land on the western shore of Moreton Bay, running from Wynnum North, near Whyte Island, along the Wynnum, Manly and Lota foreshores to the bushland on Tingalpa and Lota creeks. The parks look out over the tidal flats of the Moreton Bay Marine Park, part of a Ramsar-listed wetland of international importance, and they hold what is left of the area's mangroves, saltmarsh, mudflats and creekside forest. Those flats are a feeding and resting ground for migratory shorebirds.\n\nThe easiest way to take it in is on foot or by bike along the shared path that follows the water through Wynnum, Manly and Lota, past picnic lawns, playgrounds, barbecues and toilets. The best-known stops have their own pages: the Wynnum foreshore with its jetty and tidal Wading Pool, the Manly waterfront, and the Wynnum Mangrove Boardwalk at Elanora Park, a loop of about 1.5 to 2 kilometres through the mangroves with a side path to a bird hide over the saltmarsh. Bring insect repellent for the mangroves and binoculars for the shorebirds.",
+   "pt": "Os Bayside Parklands não são um parque só, e sim uma fileira deles: cerca de 16 quilômetros de áreas da prefeitura na margem oeste da Moreton Bay, de Wynnum North, perto de Whyte Island, passando pelas orlas de Wynnum, Manly e Lota, até a mata às margens dos riachos Tingalpa e Lota. Os parques dão para os bancos de lama da Moreton Bay Marine Park, parte de uma área úmida de importância internacional reconhecida pela Convenção de Ramsar, e guardam o que restou dos manguezais, marismas, lodaçais e matas de beira de riacho da região. Esses bancos de lama são área de alimentação e descanso para aves limícolas migratórias.\n\nO jeito mais fácil de conhecer é a pé ou de bicicleta pelo caminho compartilhado que acompanha a água por Wynnum, Manly e Lota, passando por gramados de piquenique, parquinhos, churrasqueiras e banheiros. As paradas mais conhecidas têm páginas próprias: a orla de Wynnum, com o píer e a Wading Pool de maré, a beira-mar de Manly e a Wynnum Mangrove Boardwalk, no Elanora Park, um circuito de cerca de 1,5 a 2 quilômetros pelo manguezal com um desvio até um esconderijo de observação de aves sobre a marisma. Leve repelente para o manguezal e binóculos para as aves."
+  },
+  "facts": [
+   {
+    "en": "About 16 km of linked parks, from Wynnum North to Lota and the Tingalpa Creek bushland.",
+    "pt": "Cerca de 16 km de parques interligados, de Wynnum North a Lota e à mata do Tingalpa Creek."
+   },
+   {
+    "en": "The parks border the Moreton Bay Marine Park, part of a Ramsar-listed wetland.",
+    "pt": "Os parques fazem divisa com a Moreton Bay Marine Park, parte de uma área úmida da lista de Ramsar."
+   },
+   {
+    "en": "The tidal flats are a feeding and resting ground for migratory shorebirds.",
+    "pt": "Os bancos de lama são área de alimentação e descanso de aves limícolas migratórias."
+   },
+   {
+    "en": "The Wynnum Mangrove Boardwalk loop is about 1.5–2 km and links to a bird hide over the saltmarsh.",
+    "pt": "O circuito da Wynnum Mangrove Boardwalk tem cerca de 1,5 a 2 km e leva a um esconderijo de observação de aves sobre a marisma."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "As of December 2026, no opening hours are published; the foreshore parks are open public land.",
+    "pt": "Em dezembro de 2026, não há horário divulgado; os parques da orla são áreas públicas abertas."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Gratuito."
+   },
+   "access": {
+    "en": "The waterfront path runs along the Esplanade at Wynnum, Manly and Lota. For the Wynnum Mangrove Boardwalk, follow Granada Street to the signposted entrance at Elanora Park (parking at the Elanora dog off-leash area). By train, Manly station on the Cleveland line serves the Manly foreshore.",
+    "pt": "O caminho à beira d'água segue a Esplanade em Wynnum, Manly e Lota. Para a Wynnum Mangrove Boardwalk, siga a Granada Street até a entrada sinalizada no Elanora Park (estacionamento junto à área sem coleira para cães de Elanora). De trem, a estação Manly, da linha Cleveland, atende a orla de Manly."
+   },
+   "address": "Esplanade, Manly QLD 4179",
+   "website": "https://www.brisbane.qld.gov.au/parks-and-recreation/bushland-and-wetlands/find-reserves-and-forests"
+  },
+  "sources": [
+   {
+    "t": "Find reserves and forests — Brisbane City Council",
+    "u": "https://www.brisbane.qld.gov.au/parks-and-recreation/bushland-and-wetlands/find-reserves-and-forests"
+   },
+   {
+    "t": "Bayside foreshore — Moreton Bay Environmental Education Centre",
+    "u": "https://moretoneec.eq.edu.au/our-environment/bayside-foreshore"
+   },
+   {
+    "t": "Wynnum, Queensland — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Wynnum,_Queensland"
+   },
+   {
+    "t": "Explore the Wynnum Mangrove Boardwalk with kids — Brisbane Kids",
+    "u": "https://brisbanekids.com.au/explore-the-wynnum-mangrove-boardwalk-with-kid/"
+   }
+  ],
+  "checked": "2026-12-07",
+  "photo": "Foreshore reserve Lota.jpg"
+ },
+ {
+  "slug": "belmont-hills-bushland-reserve",
+  "section": "parks",
+  "type": "reserve",
+  "name": {
+   "en": "Belmont Hills Bushland Reserve",
+   "pt": "Belmont Hills Bushland Reserve"
+  },
+  "suburb": "Carindale",
+  "region": "brisbane",
+  "lat": -27.50777,
+  "lng": 153.11505,
+  "tags": [
+   "free",
+   "bushwalking",
+   "walking",
+   "birds",
+   "trees",
+   "hidden"
+  ],
+  "summary": {
+   "en": "About 85 hectares of open eucalypt forest on a hill beside the Gateway Motorway in Carindale, with quiet fire trails, wallabies and plenty of birdlife.",
+   "pt": "Cerca de 85 hectares de mata aberta de eucaliptos num morro ao lado da Gateway Motorway, em Carindale, com trilhas tranquilas, wallabies e muitas aves."
+  },
+  "desc": {
+   "en": "Belmont Hills Bushland Reserve protects about 85 hectares of open eucalypt forest on the hills of Carindale, on the western side of the Gateway Motorway. It sits in the Bulimba Creek catchment, where it is one of a string of protected hills that form the catchment's network of nature reserves. The entrances are low-key and easy to drive past, so the forest is usually quiet: wallabies are a fairly common sight, and the canopy is good for birdwatching.\n\nThe main way in is a small car park on Scrub Road, beside a power substation; a second entrance is on Greendale Way. Vickermans Track links the two over the top of the hill, and wide fire trails branch off it through the forest. The walk starts with a fairly steep climb before levelling out under the trees, and a return walk takes roughly 40 minutes to an hour. There are no toilets, taps or picnic facilities, so bring water. Dogs are welcome on a leash.",
+   "pt": "A Belmont Hills Bushland Reserve protege cerca de 85 hectares de mata aberta de eucaliptos nos morros de Carindale, do lado oeste da Gateway Motorway. Ela fica na bacia do Bulimba Creek, onde faz parte de uma série de morros protegidos que formam a rede de reservas naturais da bacia. As entradas são discretas e fáceis de passar batido, então a mata costuma ser tranquila: wallabies aparecem com certa frequência, e a copa das árvores é boa para observar aves.\n\nO acesso principal é um pequeno estacionamento na Scrub Road, ao lado de uma subestação de energia; uma segunda entrada fica na Greendale Way. A Vickermans Track liga as duas passando pelo alto do morro, e largas trilhas de acesso de bombeiros saem dela pela mata. A caminhada começa com uma subida bem íngreme e depois fica mais tranquila sob as árvores; ida e volta leva de 40 minutos a uma hora, mais ou menos. Não há banheiros, torneiras nem estrutura de piquenique, então leve água. Cães são bem-vindos na guia."
+  },
+  "facts": [
+   {
+    "en": "About 85 hectares of bushland in the Bulimba Creek catchment.",
+    "pt": "Cerca de 85 hectares de mata na bacia do Bulimba Creek."
+   },
+   {
+    "en": "Open eucalypt forest, good for birdwatching; wallabies are often seen.",
+    "pt": "Mata aberta de eucaliptos, boa para observar aves; wallabies são vistos com frequência."
+   },
+   {
+    "en": "Vickermans Track crosses the hill between the Scrub Road car park and Greendale Way.",
+    "pt": "A Vickermans Track cruza o morro entre o estacionamento da Scrub Road e a Greendale Way."
+   },
+   {
+    "en": "No toilets, drinking water or picnic facilities on site.",
+    "pt": "Não há banheiros, água potável nem estrutura de piquenique no local."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "As of December 2026, no gate hours are published; the reserve is open bushland.",
+    "pt": "Em dezembro de 2026, não há horário de portão divulgado; a reserva é mata aberta."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Gratuito."
+   },
+   "access": {
+    "en": "Small car park on Scrub Road, Carindale, next to a power substation near Bostock Street (the turn is easy to miss); second entrance from Greendale Way. Bring water.",
+    "pt": "Pequeno estacionamento na Scrub Road, em Carindale, ao lado de uma subestação de energia perto da Bostock Street (a entrada é fácil de perder); segunda entrada pela Greendale Way. Leve água."
+   },
+   "address": "Scrub Road, Carindale QLD 4152",
+   "website": "https://www.brisbane.qld.gov.au/parks-and-recreation/bushland-and-wetlands/find-reserves-and-forests"
+  },
+  "sources": [
+   {
+    "t": "Find reserves and forests — Brisbane City Council",
+    "u": "https://www.brisbane.qld.gov.au/parks-and-recreation/bushland-and-wetlands/find-reserves-and-forests"
+   },
+   {
+    "t": "Belmont Hills Reserve: Brisbane's Best Kept Bushwalk Secret — WeekendNotes",
+    "u": "https://www.weekendnotes.com/belmont-hills-reserve/"
+   },
+   {
+    "t": "Belmont Hills Reserve — Aussie Bushwalking",
+    "u": "https://www.aussiebushwalking.com/qld/se-qld/brisbane-city-council/belmont-hills-reserve"
+   },
+   {
+    "t": "Bulimba Creek — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Bulimba_Creek"
+   }
+  ],
+  "checked": "2026-12-07",
+  "photo": "Belmont Hills Bushland (6968376954).jpg"
+ },
+ {
+  "slug": "deagon-wetlands",
+  "section": "parks",
+  "type": "wetland",
+  "name": {
+   "en": "Deagon Wetlands",
+   "pt": "Deagon Wetlands"
+  },
+  "suburb": "Sandgate",
+  "region": "brisbane",
+  "lat": -27.31537,
+  "lng": 153.05126,
+  "tags": [
+   "free",
+   "wetland",
+   "birds",
+   "walking",
+   "boardwalk",
+   "picnic",
+   "playground",
+   "family",
+   "trees"
+  ],
+  "summary": {
+   "en": "The visitor heart of the North East Wetlands: paperbark woodland and the reed-filled Third Lagoon, joined by a walking circuit, with a picnic park and playground.",
+   "pt": "O coração do North East Wetlands para visitantes: mata de melaleucas e a Third Lagoon cheia de juncos, ligadas por um circuito de caminhada, com parque de piquenique e parquinho."
+  },
+  "desc": {
+   "en": "Deagon Wetlands is the part of the council's North East Wetlands that is set up for visitors. The North East Wetlands are a cluster of small freshwater reserves around Sandgate, Brighton and Deagon: Deagon Wetlands Reserve, Third Lagoon, Dowse Lagoon, Einbunpin Lagoon and the Brighton Wetlands. Deagon Wetlands Reserve itself is about 50 hectares of tea-tree (melaleuca) woodland on the south side of Bracken Ridge Road. Across the road lies Third Lagoon, a broad sweep of reeds and long grass ringed by paperbarks and eucalypts, and the only one of Sandgate's old lagoons still in a largely natural state. Dowse Lagoon, close by in Sandgate, has its own page.\n\nA circuit of sealed and gravel paths joins the two halves. On the Third Lagoon side, Peace Park has a small playground, picnic tables, wood barbecues and a tap; from there a path leads to a viewing platform over the lagoon and a short timber walkway through the reeds, then crosses Bracken Ridge Road into the woodland of Deagon Wetlands Reserve, which can also be reached from Agnew Street. Birds move through the reeds and trees all along the way, although traffic noise from the busy roads nearby carries into parts of the walk.",
+   "pt": "Deagon Wetlands é a parte do North East Wetlands, da prefeitura, preparada para receber visitantes. O North East Wetlands é um conjunto de pequenas reservas de água doce em Sandgate, Brighton e Deagon: Deagon Wetlands Reserve, Third Lagoon, Dowse Lagoon, Einbunpin Lagoon e Brighton Wetlands. A Deagon Wetlands Reserve em si tem cerca de 50 hectares de mata de melaleucas (tea tree) no lado sul da Bracken Ridge Road. Do outro lado da rua fica a Third Lagoon, uma grande extensão de juncos e capim alto cercada de melaleucas e eucaliptos, a única das antigas lagoas de Sandgate que continua num estado bem próximo do natural. A Dowse Lagoon, ali perto em Sandgate, tem página própria.\n\nUm circuito de caminhos asfaltados e de cascalho liga as duas metades. Do lado da Third Lagoon, o Peace Park tem um pequeno parquinho, mesas de piquenique, churrasqueiras a lenha e uma torneira; dali um caminho leva a um mirante sobre a lagoa e a uma curta passarela de madeira entre os juncos, e depois atravessa a Bracken Ridge Road até a mata da Deagon Wetlands Reserve, que também tem entrada pela Agnew Street. Há aves nos juncos e nas árvores ao longo de todo o percurso, mas o barulho do trânsito das ruas movimentadas ao redor chega a alguns trechos da caminhada."
+  },
+  "facts": [
+   {
+    "en": "Part of the North East Wetlands, a group of freshwater reserves around Sandgate and Brighton.",
+    "pt": "Faz parte do North East Wetlands, um grupo de reservas de água doce em Sandgate e Brighton."
+   },
+   {
+    "en": "Deagon Wetlands Reserve is about 50 hectares of tea-tree (melaleuca) woodland.",
+    "pt": "A Deagon Wetlands Reserve tem cerca de 50 hectares de mata de melaleucas."
+   },
+   {
+    "en": "Third Lagoon is the only one of Sandgate's lagoons still in a largely natural state.",
+    "pt": "A Third Lagoon é a única das lagoas de Sandgate que segue num estado bem próximo do natural."
+   },
+   {
+    "en": "Peace Park, on the Third Lagoon side, has a playground, picnic tables and barbecues.",
+    "pt": "O Peace Park, do lado da Third Lagoon, tem parquinho, mesas de piquenique e churrasqueiras."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "As of December 2026, no gate hours are published; the wetlands are open parkland.",
+    "pt": "Em dezembro de 2026, não há horário de portão divulgado; as áreas úmidas são parque aberto."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Gratuito."
+   },
+   "access": {
+    "en": "Entrances from Bracken Ridge Road (Peace Park and Third Lagoon on one side, Deagon Wetlands Reserve opposite) and from Agnew Street, Sandgate.",
+    "pt": "Entradas pela Bracken Ridge Road (Peace Park e Third Lagoon de um lado, Deagon Wetlands Reserve do outro) e pela Agnew Street, em Sandgate."
+   },
+   "address": "Bracken Ridge Road, Sandgate QLD 4017",
+   "website": "https://www.brisbane.qld.gov.au/parks-and-recreation/bushland-and-wetlands/find-reserves-and-forests"
+  },
+  "sources": [
+   {
+    "t": "Find reserves and forests — Brisbane City Council",
+    "u": "https://www.brisbane.qld.gov.au/parks-and-recreation/bushland-and-wetlands/find-reserves-and-forests"
+   },
+   {
+    "t": "Deagon, Queensland — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Deagon,_Queensland"
+   },
+   {
+    "t": "Deagon Wetlands Reserve — WeekendNotes",
+    "u": "https://www.weekendnotes.com/deagon-wetlands-reserve/"
+   },
+   {
+    "t": "Sandgate Third Lagoon — Brisbane City Council Heritage Register",
+    "u": "https://heritage.brisbane.qld.gov.au/heritage-places/285"
+   }
+  ],
+  "checked": "2026-12-07",
+  "no_photo": true
+ },
+ {
+  "slug": "warril-parklands",
+  "section": "parks",
+  "type": "park",
+  "name": {
+   "en": "Warril Parklands",
+   "pt": "Warril Parklands"
+  },
+  "suburb": "Larapinta",
+  "region": "brisbane",
+  "lat": -27.65146,
+  "lng": 153.00433,
+  "tags": [
+   "free",
+   "family",
+   "kids",
+   "playground",
+   "picnic",
+   "walking",
+   "cycling",
+   "mountain-biking",
+   "birds",
+   "bushwalking"
+  ],
+  "summary": {
+   "en": "A nature-play parkland in Brisbane's far south-west, with a water-play playground, lakeside boardwalk and pontoon, picnic shelters and bike-friendly bush trails in Glider Forest.",
+   "pt": "Um parque de brincadeira na natureza no extremo sudoeste de Brisbane, com parquinho com água, passarela e píer flutuante no lago, abrigos de piquenique e trilhas para bike na Glider Forest."
+  },
+  "desc": {
+   "en": "Warril Parkland (often called Warril Parklands) opened its first stage in 2020 on Paradise Road, Larapinta, in the bushland of the Oxley Creek corridor. Just inside the entrance is a lake with a timber boardwalk and a floating pontoon, overlooked by covered picnic tables and barbecues. The main draw is the nature-play area: a big timber fort with climbing nets and a slide, a double flying fox, a nest swing, sand play and balancing logs, plus water play with hand pumps, a water table and a shower feature that runs into a little creek bed. Pack a change of clothes for the kids.\n\nBeyond the playground, the Warril Parkland Discovery Trail sets out 11 signposts with nature activities for children, and the Sea-eagle Lake Trail follows the wetlands along Oxley Creek, a good walk for birdwatching. Directly across Paradise Road, Glider Forest has a network of signed bush trails shared by walkers and off-road cyclists; park at Warril and walk over. The parkland has accessible toilets and a large car park.",
+   "pt": "O Warril Parkland (muitas vezes chamado de Warril Parklands) abriu sua primeira etapa em 2020 na Paradise Road, em Larapinta, na mata do corredor do Oxley Creek. Logo depois da entrada há um lago com passarela de madeira e um píer flutuante, com mesas de piquenique cobertas e churrasqueiras de frente para a água. A grande atração é a área de brincadeira na natureza: um grande forte de madeira com redes de escalada e escorregador, uma tirolesa dupla, um balanço do tipo ninho, areia e troncos de equilíbrio, além de brincadeiras com água, com bombas manuais, uma mesa d'água e um chuveiro que escoa para um pequeno leito de riacho. Leve uma muda de roupa para as crianças.\n\nAlém do parquinho, a Warril Parkland Discovery Trail tem 11 placas com atividades na natureza para crianças, e a Sea-eagle Lake Trail acompanha as áreas úmidas ao longo do Oxley Creek, uma boa caminhada para observar aves. Bem em frente, do outro lado da Paradise Road, a Glider Forest tem uma rede de trilhas sinalizadas no mato, compartilhadas por pedestres e ciclistas de trilha; estacione no Warril e atravesse a pé. O parque tem banheiros acessíveis e um estacionamento grande."
+  },
+  "facts": [
+   {
+    "en": "Stage one of the parkland opened in 2020.",
+    "pt": "A primeira etapa do parque abriu em 2020."
+   },
+   {
+    "en": "Water play with hand pumps, a water table and a shower feature.",
+    "pt": "Brincadeiras com água: bombas manuais, mesa d'água e chuveiro."
+   },
+   {
+    "en": "A lakeside boardwalk and floating pontoon sit by the entrance.",
+    "pt": "Passarela à beira do lago e píer flutuante ficam junto à entrada."
+   },
+   {
+    "en": "Glider Forest, across Paradise Road, has signed trails for walking and off-road cycling.",
+    "pt": "A Glider Forest, do outro lado da Paradise Road, tem trilhas sinalizadas para caminhada e ciclismo de trilha."
+   },
+   {
+    "en": "Accessible toilets and covered picnic areas with barbecues.",
+    "pt": "Banheiros acessíveis e áreas de piquenique cobertas com churrasqueiras."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "As of December 2026, the council's current pages don't publish opening hours; check the signs at the entrance.",
+    "pt": "Em dezembro de 2026, as páginas atuais da prefeitura não divulgam horário de funcionamento; confira as placas na entrada."
+   },
+   "price": {
+    "en": "Free.",
+    "pt": "Gratuito."
+   },
+   "access": {
+    "en": "Entrance and car park off Paradise Road, Larapinta. The Glider Forest trails start directly across the road.",
+    "pt": "Entrada e estacionamento pela Paradise Road, em Larapinta. As trilhas da Glider Forest começam bem em frente, do outro lado da rua."
+   },
+   "address": "1059 Paradise Road, Larapinta QLD 4110",
+   "website": "https://www.brisbane.qld.gov.au/environment-and-water/creeks-and-waterways/waterway-projects"
+  },
+  "sources": [
+   {
+    "t": "Waterway projects — Brisbane City Council",
+    "u": "https://www.brisbane.qld.gov.au/environment-and-water/creeks-and-waterways/waterway-projects"
+   },
+   {
+    "t": "Warril Parklands, Larapinta — Brisbane Kids",
+    "u": "https://brisbanekids.com.au/warril-parklands-larapinta/"
+   },
+   {
+    "t": "Warril Parkland, Larapinta — WeekendNotes",
+    "u": "https://www.weekendnotes.com/warril-parkland-larapinta/"
+   },
+   {
+    "t": "Glider Forest Trails — Aussie Bushwalking",
+    "u": "https://www.aussiebushwalking.com/qld/se-qld/brisbane-city-council/glider-forest-trails"
+   }
+  ],
+  "checked": "2026-12-07",
+  "no_photo": true
  }
 ]

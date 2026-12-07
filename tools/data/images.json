@@ -4199,5 +4199,55 @@
   "license_url": "https://creativecommons.org/licenses/by/2.0",
   "source": "https://commons.wikimedia.org/wiki/File:Hibiscus_Sports_Complex_outdoor_50_metre_pool_(7445932058).jpg",
   "article": "https://en.wikipedia.org/wiki/Hibiscus_Sports_Complex_Pool"
+ },
+ "anstead-bushland-reserve": {
+  "src": "images/places/anstead-bushland-reserve.webp",
+  "w": 1000,
+  "h": 666,
+  "author": "Brisbane City Council",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Anstead_Bushland_Reserve_(7114288243).jpg",
+  "article": "https://en.wikipedia.org/wiki/Anstead_Bushland_Reserve"
+ },
+ "banks-street-reserve": {
+  "src": "images/places/banks-street-reserve.webp",
+  "w": 1000,
+  "h": 336,
+  "author": "Lyle Radford http://www.lyleradford.com.au",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Banks_Street_Reserve_(7114438895).jpg",
+  "article": "https://en.wikipedia.org/wiki/Banks_Street_Reserve"
+ },
+ "hemmant-quarry-reserve": {
+  "src": "images/places/hemmant-quarry-reserve.webp",
+  "w": 1000,
+  "h": 666,
+  "author": "Lyle Radford http://www.lyleradford.com.au",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Hemmant_Quarry_Reserve_(6971485790).jpg",
+  "article": "https://en.wikipedia.org/wiki/Hemmant"
+ },
+ "bayside-parklands": {
+  "src": "images/places/bayside-parklands.webp",
+  "w": 1000,
+  "h": 646,
+  "author": "Shiftchange",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Foreshore_reserve_Lota.jpg",
+  "article": "https://en.wikipedia.org/wiki/Wynnum%2C_Queensland"
+ },
+ "belmont-hills-bushland-reserve": {
+  "src": "images/places/belmont-hills-bushland-reserve.webp",
+  "w": 1000,
+  "h": 666,
+  "author": "Lyle Radford http://www.lyleradford.com.au",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Belmont_Hills_Bushland_(6968376954).jpg",
+  "article": "https://en.wikipedia.org/wiki/Bulimba_Creek"
  }
 }
