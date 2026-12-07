@@ -45,6 +45,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from music_page import music_page, music_index, music_llms, check_music, MUSIC  # noqa: E402
 from numbers_page import numbers_page, numbers_llms, check_numbers  # noqa: E402
+from skate_page import skate_page, skate_index, skate_llms, skate_map_items, check_skate, page_slugs as skate_page_slugs  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, 'tools', 'data')
@@ -81,6 +82,8 @@ KERB = load('kerbside.json')
 CAL = load('calendar.json')
 BUILDINGS = load('buildings.json')
 MAJOR = load('major_events.json')
+from skate_page import SKATE as _SK  # noqa: E402
+SKATE_ROWS = _SK['rows']
 DOGS = load('dogs.json') if os.path.exists(os.path.join(DATA, 'dogs.json')) else {'rows': [], 'sources': []}
 MAJOR_LIST = sorted(MAJOR['events'], key=lambda x: x.get('year', 0))
 
@@ -167,6 +170,7 @@ ROUTES = {
     'shopping':  {'en': 'shopping.html',     'pt': 'pt/compras.html'},
     'sport':     {'en': 'sport.html',        'pt': 'pt/esporte.html'},
     'dogs':      {'en': 'dog-parks-and-beaches.html', 'pt': 'pt/parques-e-praias-para-caes.html'},
+    'skate':     {'en': 'skate-parks-and-bmx-tracks.html', 'pt': 'pt/pistas-de-skate-e-bmx.html'},
     'events':    {'en': 'events.html',       'pt': 'pt/eventos.html'},
     'bucket':    {'en': 'bucket-list.html',  'pt': 'pt/bucket-list.html'},
     'map':       {'en': 'map.html',          'pt': 'pt/mapa.html'},
@@ -190,7 +194,7 @@ DIRS = {'place': {'en': 'places', 'pt': 'pt/lugares'}, 'event': {'en': 'events',
 ITEMS = {'place': PLACES, 'event': EVENTS, 'post': POSTS, 'wildlife': ANIMAL_LIST, 'flora': PLANT_LIST, 'suburb': LOCS, 'beyond': NBS, 'council': GEO['lgas'], 'major': MAJOR_LIST}
 NAV_GROUPS = {
     'know': ['numbers', 'history', 'facts', 'heritage', 'geography', 'buildings', 'people', 'music', 'climate', 'wildlife', 'flora', 'sites'],
-    'do': ['visit', 'places', 'parks', 'beaches', 'lookouts', 'museums', 'art', 'entertainment', 'dining', 'shopping', 'sport', 'dogs', 'events', 'bucket', 'map'],
+    'do': ['visit', 'places', 'parks', 'beaches', 'lookouts', 'museums', 'art', 'entertainment', 'dining', 'shopping', 'sport', 'skate', 'dogs', 'events', 'bucket', 'map'],
     'live': ['live', 'calendar', 'transport', 'driving', 'weather', 'work', 'education', 'taxes', 'documents', 'waste', 'news'],
 }
 PILLAR_OF = {k: p for p, ks in NAV_GROUPS.items() for k in ks}
@@ -719,8 +723,8 @@ def visit_page(lang):
     best.sort(key=lambda p: (0 if place_img(p['slug']) else 1, p.get('bucket_order', 99)))
     start = ''.join(place_card(p, lang, path, 'feature' if i == 0 else '') for i, p in enumerate(best[:7]))
     tiles = []
-    for s in SECTIONS + ['dogs', 'events', 'bucket', 'map']:
-        n = len(sec_items(s)) if s in SECTIONS else {'events': len(EVENTS), 'bucket': len(bucket_items()), 'dogs': len(DOGS['rows'])}.get(s, len(PLACES))
+    for s in SECTIONS + ['skate', 'dogs', 'events', 'bucket', 'map']:
+        n = len(sec_items(s)) if s in SECTIONS else {'events': len(EVENTS), 'bucket': len(bucket_items()), 'dogs': len(DOGS['rows']), 'skate': len(SKATE_ROWS)}.get(s, len(PLACES))
         cover = section_cover(s) if s in SECTIONS else None
         bg = f' style="--tile-img:url({rel}{cover["src"]})"' if cover else ''
         tiles.append(f'<a class="tile {s}{" has-img" if cover else ""}" href="{rel}{ROUTES[s][lang]}"{bg}><b>{n}</b><span>{esc(nav_label(s, lang))}</span></a>')
@@ -867,7 +871,7 @@ def map_page(lang):
     key = 'map'
     path = ROUTES[key][lang]
     title, desc = page_title(key, lang), T(UI['section_lede'][key], lang)
-    sec_chips = ''.join(f'<button type="button" class="on" data-section="{s}"><i class="dot {s}"></i>{esc(nav_label(s, lang))}</button>' for s in SECTIONS + ['dogs'])
+    sec_chips = ''.join(f'<button type="button" class="on" data-section="{s}"><i class="dot {s}"></i>{esc(nav_label(s, lang))}</button>' for s in SECTIONS + ['skate', 'dogs'])
     body = (page_head(lang, path, key, esc(nav_label(key, lang)), esc(desc), f'<div class="chips map-chips" role="group">{sec_chips}</div>')
             + '<section class="wrap map-wrap"><div id="map" class="bigmap" role="application" aria-label="Map"></div></section>')
     page(lang, path, key, title, desc, body, None, LEAFLET_CLUSTER)
@@ -2090,7 +2094,7 @@ def sites_page(lang):
 
 
 def az_entries(lang):
-    out = [(n, k, p) for g, n, k, p, x in index_entries(lang) if g not in ('section', 'school', 'building', 'dogs', 'music') and p != ROUTES['az'][lang]]
+    out = [(n, k, p) for g, n, k, p, x in index_entries(lang) if g not in ('section', 'school', 'building', 'dogs', 'skate', 'music') and p != ROUTES['az'][lang]]
 
     def skey(n):
         n = re.sub(r'^(the|a|o|os|as)\s+', '', n.strip(), flags=re.I)
@@ -2371,6 +2375,7 @@ def index_entries(lang):
     music_index(lang, add)
     for m in MAJOR_LIST:
         add('major', T(m['name'], lang), L('major_h', lang), path_of('major', m, lang), str(m.get('year', '')))
+    skate_index(lang, add)
     for x in DOGS['rows']:
         add('dogs', T(x['name'], lang), type_label('dog-' + x['kind'], lang), f"{ROUTES['dogs'][lang]}#{x['slug']}", x.get('suburb', ''))
     for g, x in edu_items():
@@ -2387,11 +2392,13 @@ def search_index(lang):
 
 
 def data_js():
-    items = [{'slug': p['slug'], 's': p['section'], **({'a': list(p['also'])} if p.get('also') else {}), 't': p['type'], 'n': p['name'], 'sub': p.get('suburb', ''),
+    sk = skate_page_slugs()
+    items = [{'slug': p['slug'], 's': p['section'], **({'a': list(p.get('also') or []) + (['skate'] if p['slug'] in sk else [])} if p.get('also') or p['slug'] in sk else {}), 't': p['type'], 'n': p['name'], 'sub': p.get('suburb', ''),
               'lat': p['lat'], 'lng': p['lng'], 'u': {lg: path_of('place', p, lg) for lg in LANGS}, 'b': p.get('bucket'), 'sum': p.get('summary'),
               'img': (place_img(p['slug']) or {}).get('src')} for p in PLACES if 'lat' in p]
     items += [{'slug': x['slug'], 's': 'dogs', 't': 'dog-' + x['kind'], 'n': x['name'], 'sub': x.get('suburb', ''), 'lat': x['lat'], 'lng': x['lng'],
                'u': {lg: f"{ROUTES['dogs'][lg]}#{x['slug']}" for lg in LANGS}, 'sum': x.get('note')} for x in DOGS['rows']]
+    items += skate_map_items()
     events = [{'slug': e['slug'], 'n': e['name'], 'm': e.get('months', []), 'w': e.get('when'), 'k': e.get('kind'), 'sum': e.get('summary'),
                'u': {lg: path_of('event', e, lg) for lg in LANGS}} for e in EVENTS]
     ui = {'types': UI['types'], 'labels': UI['labels'], 'months': UI['months']}
@@ -2434,6 +2441,7 @@ def llms():
         out += [f"- [{T(p['name'], 'en')}]({BASE}{path_of('place', p, 'en')}): {T(p.get('summary'), 'en')}" for p in PLACES if p['section'] == s]
     out += music_llms()
     out += numbers_llms()
+    out += skate_llms()
     out.append(f"\n## {nav_label('dogs', 'en')} ({BASE}{ROUTES['dogs']['en']})\n")
     out += [f"- {T(x['name'], 'en')} ({'dog beach' if x['kind'] == 'beach' else 'dog park'}, {x.get('suburb', '')}): {T(x.get('note'), 'en')}" for x in DOGS['rows']]
     out.append(f"\n## {nav_label('events', 'en')} ({BASE}{ROUTES['events']['en']})\n")
@@ -2540,7 +2548,7 @@ def check_people():
 
 
 def main():
-    probs = check() + check_subtxt() + check_people() + check_music() + check_numbers()
+    probs = check() + check_subtxt() + check_people() + check_music() + check_numbers() + check_skate() + [f'skate: no place {sl}' for sl in skate_page_slugs() if sl not in {p['slug'] for p in PLACES}]
     for p in probs:
         print('WARN', p)
     clean()
@@ -2577,6 +2585,7 @@ def main():
         numbers_page(lg)
         education_page(lg)
         dogs_page(lg)
+        skate_page(lg)
         heritage_page(lg)
         facts_page(lg)
         buildings_page(lg)

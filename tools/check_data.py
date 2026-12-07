@@ -196,6 +196,12 @@ def main(path):
         sources(data.get('sources'), 'music', probs)
         probs += check_music(data)
         print(f'{len(data.get("rows") or [])} rows')
+    elif name == 'skate.json':  # Skate parks and BMX tracks page: the checks live next to the page (tools/skate_page.py)
+        sys.path.insert(0, HERE)
+        from skate_page import check_skate
+        sources(data.get('sources'), 'skate', probs)
+        probs += check_skate(data)
+        print(f'{len(data.get("rows") or [])} rows')
     elif isinstance(data, dict) and 'neighbours' in data:
         check_neighbours(data, probs)
     elif isinstance(data, list):

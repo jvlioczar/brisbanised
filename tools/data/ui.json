@@ -172,6 +172,10 @@
       "en": "Sport and fitness",
       "pt": "Esporte e atividade física"
     },
+    "skate": {
+      "en": "Skate parks and BMX tracks",
+      "pt": "Pistas de skate e BMX"
+    },
     "dogs": {
       "en": "Dog parks and beaches",
       "pt": "Parques e praias para cães"
@@ -243,6 +247,7 @@
     "entertainment": "do",
     "shopping": "do",
     "sport": "do",
+    "skate": "do",
     "dogs": "do",
     "flora": "know",
     "art": "do",
@@ -349,6 +354,10 @@
     "sport": {
       "en": "A warm city that loves to move: public pools, sports centres, courts, golf courses, climbing cliffs and skate parks, most of them open to anyone.",
       "pt": "Uma cidade quente que adora se mexer: piscinas públicas, centros esportivos, quadras, campos de golfe, paredões de escalada e pistas de skate, a maioria aberta a qualquer pessoa."
+    },
+    "skate": {
+      "en": "Every council skate park, bowl and BMX track in Brisbane, plus favourites in the neighbouring cities, with a map and one sortable table.",
+      "pt": "Todas as pistas de skate, bowls e pistas de BMX da prefeitura de Brisbane, mais algumas favoritas das cidades vizinhas, com mapa e uma tabela que dá para ordenar."
     },
     "dogs": {
       "en": "Where dogs can run free: off-leash beaches and dog parks across Greater Brisbane, with fences, agility gear and rules in one table.",
@@ -551,6 +560,14 @@
     "skate-park": {
       "en": "Skate park",
       "pt": "Pista de skate"
+    },
+    "bmx-track": {
+      "en": "BMX track",
+      "pt": "Pista de BMX"
+    },
+    "skate-bmx": {
+      "en": "Skate and BMX",
+      "pt": "Skate e BMX"
     },
     "cycling": {
       "en": "Cycling",
@@ -1807,6 +1824,10 @@
     "sport": {
       "en": "Sport and fitness in Brisbane: pools, sports centres, courts and more",
       "pt": "Esporte em Brisbane: piscinas, centros esportivos, quadras e mais"
+    },
+    "skate": {
+      "en": "Skate parks and BMX tracks in Brisbane",
+      "pt": "Pistas de skate e BMX em Brisbane"
     },
     "dogs": {
       "en": "Off-leash dog parks and dog beaches in Brisbane",

@@ -1,0 +1,1352 @@
+{
+  "intro": {
+    "en": "Brisbane City Council looks after 38 skate facilities, from mini ramps to concrete bowls and street plazas, and more than 25 parks with BMX dirt tracks and jumps. The table lists every one of them, plus a few favourites in the neighbouring councils and the international BMX track at Chandler. Cycling Brisbane runs free BMX workshops for riders who want to learn or level up. Building your own jumps or tracks in council parks and bushland is not allowed: it puts other park users at risk and damages protected vegetation and wildlife habitat.",
+    "pt": "A prefeitura de Brisbane cuida de 38 espaços de skate, de mini rampas a bowls de concreto e praças de street, e de mais de 25 parques com pistas de terra e saltos de BMX. A tabela traz todos eles, mais alguns favoritos das cidades vizinhas e a pista internacional de BMX de Chandler. O Cycling Brisbane oferece oficinas gratuitas de BMX para quem quer aprender ou evoluir. Construir saltos ou pistas por conta própria em parques e matas da prefeitura é proibido: isso põe em risco quem usa o parque e danifica a vegetação e o habitat protegidos dos animais silvestres."
+  },
+  "rows": [
+    {
+      "slug": "ashgrove-skate-facility",
+      "kinds": [
+        "skate"
+      ],
+      "name": {
+        "en": "Ashgrove Skate Facility",
+        "pt": "Ashgrove Skate Facility"
+      },
+      "park": "Dorrington Park",
+      "address": "5 Mirrabooka Road, Ashgrove",
+      "suburb": "Ashgrove",
+      "region": "brisbane",
+      "lat": -27.43936,
+      "lng": 152.98785,
+      "src": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "slug": "acacia-ridge-plaza",
+      "kinds": [
+        "skate",
+        "bmx"
+      ],
+      "name": {
+        "en": "Acacia Ridge Plaza",
+        "pt": "Acacia Ridge Plaza"
+      },
+      "park": "C.A. O'Sullivan Park",
+      "address": "1367 Beaudesert Road, Acacia Ridge",
+      "suburb": "Acacia Ridge",
+      "region": "brisbane",
+      "lat": -27.58574,
+      "lng": 153.02624,
+      "src": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "bmx_address": "1367 Beaudesert Road, Acacia Ridge"
+    },
+    {
+      "slug": "acacia-ridge-skate-park",
+      "kinds": [
+        "skate"
+      ],
+      "name": {
+        "en": "Acacia Ridge Skate Park",
+        "pt": "Acacia Ridge Skate Park"
+      },
+      "park": "James Freney Park",
+      "address": "563 Beatty Road, Acacia Ridge",
+      "suburb": "Acacia Ridge",
+      "region": "brisbane",
+      "lat": -27.58172,
+      "lng": 153.01034,
+      "src": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "slug": "balmoral-youth-space",
+      "kinds": [
+        "skate"
+      ],
+      "name": {
+        "en": "Balmoral Youth Space",
+        "pt": "Balmoral Youth Space"
+      },
+      "park": "Quinn's Street Park",
+      "address": "216 Thynne Road, Balmoral",
+      "suburb": "Balmoral",
+      "region": "brisbane",
+      "lat": -27.45892,
+      "lng": 153.07129,
+      "src": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "slug": "banyo-bowl",
+      "kinds": [
+        "skate"
+      ],
+      "name": {
+        "en": "Banyo Bowl",
+        "pt": "Banyo Bowl"
+      },
+      "park": "Banyo Memorial Park",
+      "address": "300 St Vincents Road, Banyo",
+      "suburb": "Banyo",
+      "region": "brisbane",
+      "lat": -27.37403,
+      "lng": 153.07832,
+      "src": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "slug": "bellbowrie-skate-park",
+      "kinds": [
+        "skate"
+      ],
+      "name": {
+        "en": "Bellbowrie Skate Park",
+        "pt": "Bellbowrie Skate Park"
+      },
+      "park": "Booker Place Park",
+      "address": "89 Birkin Road, Bellbowrie",
+      "suburb": "Bellbowrie",
+      "region": "brisbane",
+      "lat": -27.56476,
+      "lng": 152.89176,
+      "src": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "slug": "bracken-ridge-bmx-skate-plaza",
+      "kinds": [
+        "skate",
+        "bmx"
+      ],
+      "name": {
+        "en": "Bracken Ridge BMX Facility and Skate Plaza",
+        "pt": "Bracken Ridge BMX Facility e Skate Plaza"
+      },
+      "park": "Bill Brown Sports Reserve",
+      "address": "523 Telegraph Road, Fitzgibbon",
+      "suburb": "Fitzgibbon",
+      "region": "brisbane",
+      "lat": -27.3326,
+      "lng": 153.0432,
+      "src": [
+        0,
+        1,
+        2
+      ],
+      "page": "bracken-ridge-bmx-skate-plaza",
+      "bmx_address": "Corner of Telegraph Road and Lemke Road, Fitzgibbon"
+    },
+    {
+      "slug": "bridgeman-downs-mini-features",
+      "kinds": [
+        "skate"
+      ],
+      "name": {
+        "en": "Bridgeman Downs Mini Features",
+        "pt": "Bridgeman Downs Mini Features"
+      },
+      "park": "Dr Valentine McDowall Park",
+      "address": "99 Streisand Drive, McDowall",
+      "suburb": "McDowall",
+      "region": "brisbane",
+      "lat": -27.37325,
+      "lng": 152.98179,
+      "src": [
+        0,
+        2
+      ]
+    },
+    {
+      "slug": "camp-hill-bowl",
+      "kinds": [
+        "skate"
+      ],
+      "name": {
+        "en": "Camp Hill Bowl",
+        "pt": "Camp Hill Bowl"
+      },
+      "park": "Perth Street Park",
+      "address": "74 Perth Street, Camp Hill",
+      "suburb": "Camp Hill",
+      "region": "brisbane",
+      "lat": -27.486,
+      "lng": 153.07506,
+      "src": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "slug": "carindale-bowl",
+      "kinds": [
+        "skate"
+      ],
+      "name": {
+        "en": "Carindale Bowl",
+        "pt": "Carindale Bowl"
+      },
+      "park": "Preston Road Park",
+      "address": "25 Preston Road, Carina",
+      "suburb": "Carina",
+      "region": "brisbane",
+      "lat": -27.49033,
+      "lng": 153.11636,
+      "src": [
+        0,
+        2
+      ]
+    },
+    {
+      "slug": "carole-park-skate-park",
+      "kinds": [
+        "skate"
+      ],
+      "name": {
+        "en": "Carole Park Skate Park",
+        "pt": "Carole Park Skate Park"
+      },
+      "park": "Warren Ritchie Memorial Complex Park",
+      "address": "1449 Boundary Road, Ellen Grove",
+      "suburb": "Ellen Grove",
+      "region": "brisbane",
+      "lat": -27.60795,
+      "lng": 152.93078,
+      "src": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "slug": "coorparoo-skate-park",
+      "kinds": [
+        "skate"
+      ],
+      "name": {
+        "en": "Coorparoo Skate Park",
+        "pt": "Coorparoo Skate Park"
+      },
+      "park": "The Common Park",
+      "address": "99 Cambridge Street, East Brisbane",
+      "suburb": "East Brisbane",
+      "region": "brisbane",
+      "lat": -27.48947,
+      "lng": 153.05227,
+      "src": [
+        0,
+        2,
+        3
+      ],
+      "page": "coorparoo-skate-park"
+    },
+    {
+      "slug": "deagon-skate-park",
+      "kinds": [
+        "skate"
+      ],
+      "name": {
+        "en": "Deagon Skate Park",
+        "pt": "Deagon Skate Park"
+      },
+      "park": "Deagon Sportsground Park",
+      "address": "83 Board Street, Deagon",
+      "suburb": "Deagon",
+      "region": "brisbane",
+      "lat": -27.32097,
+      "lng": 153.06323,
+      "src": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "slug": "enoggera-mini-ramp",
+      "kinds": [
+        "skate",
+        "bmx"
+      ],
+      "name": {
+        "en": "Enoggera Mini Ramp",
+        "pt": "Enoggera Mini Ramp"
+      },
+      "park": "Shand Street Park (No. 100)",
+      "address": "100 Shand Street, Stafford",
+      "suburb": "Stafford",
+      "region": "brisbane",
+      "lat": -27.41461,
+      "lng": 153.00239,
+      "src": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "bmx_address": "100 Shand Street, Stafford"
+    },
+    {
+      "slug": "fairfield-skate-park",
+      "kinds": [
+        "skate"
+      ],
+      "name": {
+        "en": "Fairfield Skate Park",
+        "pt": "Fairfield Skate Park"
+      },
+      "park": "J.F. O'Grady Memorial Park",
+      "address": "109 Brougham Street, Fairfield",
+      "suburb": "Fairfield",
+      "region": "brisbane",
+      "lat": -27.50734,
+      "lng": 153.02404,
+      "src": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "slug": "ferny-grove-skate-park",
+      "kinds": [
+        "skate"
+      ],
+      "name": {
+        "en": "Ferny Grove Skate Park",
+        "pt": "Ferny Grove Skate Park"
+      },
+      "park": "Ferny Grove Picnic Ground Park",
+      "address": "1233 Samford Road, Ferny Grove",
+      "suburb": "Ferny Grove",
+      "region": "brisbane",
+      "lat": -27.40284,
+      "lng": 152.93861,
+      "src": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "slug": "grovely-skate-park",
+      "kinds": [
+        "skate"
+      ],
+      "name": {
+        "en": "Grovely Skate Park",
+        "pt": "Grovely Skate Park"
+      },
+      "park": "Fihelly Street Park",
+      "address": "97 Fihelly Street, Keperra",
+      "suburb": "Keperra",
+      "region": "brisbane",
+      "lat": -27.40561,
+      "lng": 152.96143,
+      "src": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "slug": "hibiscus-complex-skate-park",
+      "kinds": [
+        "skate"
+      ],
+      "name": {
+        "en": "Hibiscus Complex Skate Park",
+        "pt": "Hibiscus Complex Skate Park"
+      },
+      "park": "Hibiscus Sports Complex",
+      "address": "72 Klumpp Road, Upper Mount Gravatt",
+      "suburb": "Upper Mount Gravatt",
+      "region": "brisbane",
+      "lat": -27.55284,
+      "lng": 153.07364,
+      "src": [
+        0,
+        2
+      ]
+    },
+    {
+      "slug": "holland-park-bowl",
+      "kinds": [
+        "skate"
+      ],
+      "name": {
+        "en": "Holland Park Bowl",
+        "pt": "Holland Park Bowl"
+      },
+      "park": "Glindemann Park",
+      "address": "1208 Logan Road, Holland Park West",
+      "suburb": "Holland Park West",
+      "region": "brisbane",
+      "lat": -27.52525,
+      "lng": 153.06897,
+      "src": [
+        0,
+        2
+      ]
+    },
+    {
+      "slug": "inala-bowl",
+      "kinds": [
+        "skate"
+      ],
+      "name": {
+        "en": "Inala Bowl",
+        "pt": "Inala Bowl"
+      },
+      "park": "Thrush Street Park",
+      "address": "120 Inala Avenue, Inala",
+      "suburb": "Inala",
+      "region": "brisbane",
+      "lat": -27.59965,
+      "lng": 152.97776,
+      "src": [
+        0,
+        2
+      ]
+    },
+    {
+      "slug": "inala-skate-park",
+      "kinds": [
+        "skate"
+      ],
+      "name": {
+        "en": "Inala Skate Park",
+        "pt": "Inala Skate Park"
+      },
+      "park": "D.J. Sherrington Park",
+      "address": "601 Blunder Road, Inala",
+      "suburb": "Inala",
+      "region": "brisbane",
+      "lat": -27.59716,
+      "lng": 152.98619,
+      "src": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "slug": "jindalee-skate-park",
+      "kinds": [
+        "skate",
+        "bmx"
+      ],
+      "name": {
+        "en": "Jindalee Skate Park",
+        "pt": "Jindalee Skate Park"
+      },
+      "park": "Amazons Place Park",
+      "address": "44 Amazons Place, Jindalee",
+      "suburb": "Jindalee",
+      "region": "brisbane",
+      "lat": -27.53173,
+      "lng": 152.95419,
+      "src": [
+        0,
+        1,
+        2
+      ],
+      "bmx_address": "60 Thomas Macleod Avenue, Sinnamon Park"
+    },
+    {
+      "slug": "kuraby-skate-park",
+      "kinds": [
+        "skate"
+      ],
+      "name": {
+        "en": "Kuraby Skate Park",
+        "pt": "Kuraby Skate Park"
+      },
+      "park": "Wally Tate Park",
+      "address": "1406 Beenleigh Road, Kuraby",
+      "suburb": "Kuraby",
+      "region": "brisbane",
+      "lat": -27.59786,
+      "lng": 153.09093,
+      "src": [
+        0,
+        2
+      ]
+    },
+    {
+      "slug": "lota-skate-park",
+      "kinds": [
+        "skate"
+      ],
+      "name": {
+        "en": "Lota Skate Park",
+        "pt": "Lota Skate Park"
+      },
+      "park": "Ed Devenport Rotary Park",
+      "address": "33 Beltana Street, Lota",
+      "suburb": "Lota",
+      "region": "brisbane",
+      "lat": -27.46828,
+      "lng": 153.18929,
+      "src": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "slug": "murarrie-skate-park",
+      "kinds": [
+        "skate"
+      ],
+      "name": {
+        "en": "Murarrie Skate Park",
+        "pt": "Murarrie Skate Park"
+      },
+      "park": "Murarrie Recreation Ground",
+      "address": "1238 Wynnum Road, Murarrie",
+      "suburb": "Murarrie",
+      "region": "brisbane",
+      "lat": -27.4703,
+      "lng": 153.10557,
+      "src": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "slug": "murray-duus-park-skate-facility",
+      "kinds": [
+        "skate"
+      ],
+      "name": {
+        "en": "Murray Duus Park Skate Facility",
+        "pt": "Murray Duus Park Skate Facility"
+      },
+      "park": "Shaw Estate Park",
+      "address": "135 Edinburgh Castle Road, Wavell Heights",
+      "suburb": "Wavell Heights",
+      "region": "brisbane",
+      "lat": -27.40414,
+      "lng": 153.04418,
+      "src": [
+        0,
+        2
+      ]
+    },
+    {
+      "slug": "nundah-bowl",
+      "kinds": [
+        "skate"
+      ],
+      "name": {
+        "en": "Nundah Bowl",
+        "pt": "Nundah Bowl"
+      },
+      "park": "Plaisted Place Park",
+      "address": "28 Maynard Street, Nundah",
+      "suburb": "Nundah",
+      "region": "brisbane",
+      "lat": -27.39079,
+      "lng": 153.06077,
+      "src": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "slug": "paddington-skate-park",
+      "kinds": [
+        "skate"
+      ],
+      "name": {
+        "en": "Paddington Skate Park",
+        "pt": "Paddington Skate Park"
+      },
+      "park": "Neal Macrossan Park",
+      "address": "14 Caroline Street, Paddington",
+      "suburb": "Paddington",
+      "region": "brisbane",
+      "lat": -27.4628,
+      "lng": 153.0108,
+      "src": [
+        0,
+        2,
+        3
+      ],
+      "page": "paddington-skate-park"
+    },
+    {
+      "slug": "peter-scott-skate-park",
+      "kinds": [
+        "skate",
+        "bmx"
+      ],
+      "name": {
+        "en": "Peter Scott Skate Park",
+        "pt": "Peter Scott Skate Park"
+      },
+      "park": "Muriel Avenue Park",
+      "address": "70 Muriel Avenue, Moorooka",
+      "suburb": "Moorooka",
+      "region": "brisbane",
+      "lat": -27.54299,
+      "lng": 153.01482,
+      "src": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "bmx_address": "70 Muriel Avenue, Moorooka"
+    },
+    {
+      "slug": "primrose-park-skate-facility",
+      "kinds": [
+        "skate"
+      ],
+      "name": {
+        "en": "Primrose Park Skate Facility",
+        "pt": "Primrose Park Skate Facility"
+      },
+      "park": "Primrose Park",
+      "address": "2280 Wynnum Road, Wynnum West",
+      "suburb": "Wynnum West",
+      "region": "brisbane",
+      "lat": -27.44154,
+      "lng": 153.15754,
+      "src": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "slug": "stafford-skate-park",
+      "kinds": [
+        "skate"
+      ],
+      "name": {
+        "en": "Stafford Skate Park",
+        "pt": "Stafford Skate Park"
+      },
+      "park": "Webster Road Park",
+      "address": "422 Webster Road, Stafford Heights",
+      "suburb": "Stafford Heights",
+      "region": "brisbane",
+      "lat": -27.39498,
+      "lng": 153.01938,
+      "src": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "slug": "sunnybank-bowl",
+      "kinds": [
+        "skate"
+      ],
+      "name": {
+        "en": "Sunnybank Bowl",
+        "pt": "Sunnybank Bowl"
+      },
+      "park": "Les Atkinson Park",
+      "address": "430 Beenleigh Road, Sunnybank",
+      "suburb": "Sunnybank",
+      "region": "brisbane",
+      "lat": -27.58283,
+      "lng": 153.05262,
+      "src": [
+        0,
+        2
+      ]
+    },
+    {
+      "slug": "sumners-road-skate-facility",
+      "kinds": [
+        "skate",
+        "bmx"
+      ],
+      "name": {
+        "en": "Sumners Road Skate Facility",
+        "pt": "Sumners Road Skate Facility"
+      },
+      "park": "Newcomb Park",
+      "address": "529 Sumners Road, Riverhills",
+      "suburb": "Riverhills",
+      "region": "brisbane",
+      "lat": -27.56234,
+      "lng": 152.89976,
+      "src": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "bmx_address": "529 Sumners Road, Riverhills"
+    },
+    {
+      "slug": "the-gap-bowls",
+      "kinds": [
+        "skate"
+      ],
+      "name": {
+        "en": "The Gap Bowls (Walton Bridge Reserve)",
+        "pt": "The Gap Bowls (Walton Bridge Reserve)"
+      },
+      "park": "Walton Bridge Reserve",
+      "address": "941 Waterworks Road, The Gap",
+      "suburb": "The Gap",
+      "region": "brisbane",
+      "lat": -27.4459,
+      "lng": 152.9543,
+      "src": [
+        0,
+        2,
+        3
+      ],
+      "page": "the-gap-bowls"
+    },
+    {
+      "slug": "toombul-skate-park",
+      "kinds": [
+        "skate",
+        "bmx"
+      ],
+      "name": {
+        "en": "Toombul Skate Park",
+        "pt": "Toombul Skate Park"
+      },
+      "park": "Ross Park",
+      "address": "944 Sandgate Road, Nundah",
+      "suburb": "Nundah",
+      "region": "brisbane",
+      "lat": -27.40959,
+      "lng": 153.0591,
+      "src": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "bmx_address": "1018 Sandgate Road, Nundah"
+    },
+    {
+      "slug": "woolloongabba-bowl",
+      "kinds": [
+        "skate"
+      ],
+      "name": {
+        "en": "Woolloongabba Bowl",
+        "pt": "Woolloongabba Bowl"
+      },
+      "park": "Raymond Park",
+      "address": "184 Wellington Road, Kangaroo Point",
+      "suburb": "Kangaroo Point",
+      "region": "brisbane",
+      "lat": -27.48081,
+      "lng": 153.04084,
+      "src": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "slug": "wooloowin-skate-park",
+      "kinds": [
+        "skate"
+      ],
+      "name": {
+        "en": "Wooloowin Skate Park",
+        "pt": "Wooloowin Skate Park"
+      },
+      "park": "Melrose Park",
+      "address": "76 Rose Street, Kalinga",
+      "suburb": "Kalinga",
+      "region": "brisbane",
+      "lat": -27.41312,
+      "lng": 153.04493,
+      "src": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "slug": "zillmere-skate-park",
+      "kinds": [
+        "skate"
+      ],
+      "name": {
+        "en": "Zillmere Skate Park",
+        "pt": "Zillmere Skate Park"
+      },
+      "park": "O'Callaghan Park",
+      "address": "340 Zillmere Road, Zillmere",
+      "suburb": "Zillmere",
+      "region": "brisbane",
+      "lat": -27.36155,
+      "lng": 153.04384,
+      "src": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "slug": "alfred-lucina-best-park-bmx",
+      "kinds": [
+        "bmx"
+      ],
+      "name": {
+        "en": "Alfred & Lucina Best Park BMX",
+        "pt": "Alfred & Lucina Best Park BMX"
+      },
+      "park": "Alfred & Lucina Best Park",
+      "address": "89 Payne Road, The Gap",
+      "suburb": "The Gap",
+      "region": "brisbane",
+      "lat": -27.44876,
+      "lng": 152.95387,
+      "src": [
+        1,
+        2
+      ]
+    },
+    {
+      "slug": "arbor-street-park-bmx",
+      "kinds": [
+        "bmx"
+      ],
+      "name": {
+        "en": "Arbor Street Park BMX",
+        "pt": "Arbor Street Park BMX"
+      },
+      "park": "Arbor Street Park",
+      "address": "45 Tramway Street, Ferny Grove",
+      "suburb": "Ferny Grove",
+      "region": "brisbane",
+      "lat": -27.40504,
+      "lng": 152.93809,
+      "src": [
+        1,
+        2
+      ]
+    },
+    {
+      "slug": "bowman-park-bmx",
+      "kinds": [
+        "bmx"
+      ],
+      "name": {
+        "en": "Bowman Park BMX",
+        "pt": "Bowman Park BMX"
+      },
+      "park": "Bowman Park",
+      "address": "247 Simpsons Road, Bardon",
+      "suburb": "Bardon",
+      "region": "brisbane",
+      "lat": -27.45681,
+      "lng": 152.977,
+      "src": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "slug": "bridge-street-park-bmx",
+      "kinds": [
+        "bmx"
+      ],
+      "name": {
+        "en": "Bridge Street Park BMX",
+        "pt": "Bridge Street Park BMX"
+      },
+      "park": "Bridge Street Park",
+      "address": "39 Bridge Street, Red Hill",
+      "suburb": "Red Hill",
+      "region": "brisbane",
+      "lat": -27.44704,
+      "lng": 153.00082,
+      "src": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "slug": "chelmer-recreation-reserve-bmx",
+      "kinds": [
+        "bmx"
+      ],
+      "name": {
+        "en": "Chelmer Recreation Reserve BMX",
+        "pt": "Chelmer Recreation Reserve BMX"
+      },
+      "park": "Chelmer Recreation Reserve",
+      "address": "83 Oxley Road, Chelmer",
+      "suburb": "Chelmer",
+      "region": "brisbane",
+      "lat": -27.51273,
+      "lng": 152.97498,
+      "src": [
+        1,
+        2
+      ]
+    },
+    {
+      "slug": "coolabah-crescent-park-bmx",
+      "kinds": [
+        "bmx"
+      ],
+      "name": {
+        "en": "Coolabah Crescent Park BMX",
+        "pt": "Coolabah Crescent Park BMX"
+      },
+      "park": "Coolabah Crescent Park",
+      "address": "27A Coolabah Crescent, Bridgeman Downs",
+      "suburb": "Bridgeman Downs",
+      "region": "brisbane",
+      "lat": -27.36146,
+      "lng": 152.99837,
+      "src": [
+        1,
+        2
+      ]
+    },
+    {
+      "slug": "d-m-henderson-park-bmx",
+      "kinds": [
+        "bmx"
+      ],
+      "name": {
+        "en": "D.M. Henderson Park BMX",
+        "pt": "D.M. Henderson Park BMX"
+      },
+      "park": "D.M. Henderson Park",
+      "address": "434 McCullough Street, MacGregor",
+      "suburb": "MacGregor",
+      "region": "brisbane",
+      "lat": -27.57087,
+      "lng": 153.07347,
+      "src": [
+        1,
+        2
+      ]
+    },
+    {
+      "slug": "goodwin-park-bmx",
+      "kinds": [
+        "bmx"
+      ],
+      "name": {
+        "en": "Goodwin Park BMX",
+        "pt": "Goodwin Park BMX"
+      },
+      "park": "Goodwin Park",
+      "address": "230 Brisbane Corso, Yeronga",
+      "suburb": "Yeronga",
+      "region": "brisbane",
+      "lat": -27.50636,
+      "lng": 153.01321,
+      "src": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "slug": "greenways-esplanade-park-bmx",
+      "kinds": [
+        "bmx"
+      ],
+      "name": {
+        "en": "Greenways Esplanade Park BMX",
+        "pt": "Greenways Esplanade Park BMX"
+      },
+      "park": "Greenways Esplanade Park",
+      "address": "30 Greenways Esplanade, Parkinson",
+      "suburb": "Parkinson",
+      "region": "brisbane",
+      "lat": -27.63674,
+      "lng": 153.0195,
+      "src": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "slug": "keong-park-bmx",
+      "kinds": [
+        "bmx"
+      ],
+      "name": {
+        "en": "Keong Park BMX",
+        "pt": "Keong Park BMX"
+      },
+      "park": "Keong Park",
+      "address": "38 Appleby Road, Stafford",
+      "suburb": "Stafford",
+      "region": "brisbane",
+      "lat": -27.40692,
+      "lng": 153.00583,
+      "src": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "slug": "kianawah-road-park-no-330-bmx",
+      "kinds": [
+        "bmx"
+      ],
+      "name": {
+        "en": "Kianawah Road Park (No. 330) BMX",
+        "pt": "Kianawah Road Park (No. 330) BMX"
+      },
+      "park": "Kianawah Road Park (No. 330)",
+      "address": "1908 Wynnum Road, Wynnum West",
+      "suburb": "Wynnum West",
+      "region": "brisbane",
+      "lat": -27.46018,
+      "lng": 153.1467,
+      "src": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "slug": "mercer-park-bmx",
+      "kinds": [
+        "bmx"
+      ],
+      "name": {
+        "en": "Mercer Park BMX",
+        "pt": "Mercer Park BMX"
+      },
+      "park": "Mercer Park",
+      "address": "100 Fifth Avenue, Kedron",
+      "suburb": "Kedron",
+      "region": "brisbane",
+      "lat": -27.4085,
+      "lng": 153.0402,
+      "src": [
+        1,
+        2
+      ]
+    },
+    {
+      "slug": "monier-road-park-nos-44-84-bmx",
+      "kinds": [
+        "bmx"
+      ],
+      "name": {
+        "en": "Monier Road Park (Nos. 44-84) BMX",
+        "pt": "Monier Road Park (Nos. 44-84) BMX"
+      },
+      "park": "Monier Road Park (Nos. 44-84)",
+      "address": "52 Monier Road, Darra",
+      "suburb": "Darra",
+      "region": "brisbane",
+      "lat": -27.55696,
+      "lng": 152.95911,
+      "src": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "slug": "nudgee-recreation-reserve-bmx",
+      "kinds": [
+        "bmx"
+      ],
+      "name": {
+        "en": "Nudgee Recreation Reserve BMX",
+        "pt": "Nudgee Recreation Reserve BMX"
+      },
+      "park": "Nudgee Recreation Reserve",
+      "address": "290 Elliott Road, Nudgee",
+      "suburb": "Nudgee",
+      "region": "brisbane",
+      "lat": -27.36609,
+      "lng": 153.08255,
+      "src": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "slug": "robert-mitchell-park-bmx",
+      "kinds": [
+        "bmx"
+      ],
+      "name": {
+        "en": "Robert Mitchell Park BMX",
+        "pt": "Robert Mitchell Park BMX"
+      },
+      "park": "Robert Mitchell Park",
+      "address": "126 Ryhill Road, Sunnybank Hills",
+      "suburb": "Sunnybank Hills",
+      "region": "brisbane",
+      "lat": -27.58441,
+      "lng": 153.04216,
+      "src": [
+        1,
+        2
+      ]
+    },
+    {
+      "slug": "sunset-park-bmx-track",
+      "kinds": [
+        "bmx"
+      ],
+      "name": {
+        "en": "Sunset Park BMX Track",
+        "pt": "Sunset Park BMX Track"
+      },
+      "park": "Sunset Park",
+      "address": "105 Barnett Road, Bardon",
+      "suburb": "Bardon",
+      "region": "brisbane",
+      "lat": -27.45144,
+      "lng": 152.97331,
+      "src": [
+        1,
+        2,
+        3
+      ],
+      "page": "sunset-park-bmx-track"
+    },
+    {
+      "slug": "teralba-park-bmx",
+      "kinds": [
+        "bmx"
+      ],
+      "name": {
+        "en": "Teralba Park BMX",
+        "pt": "Teralba Park BMX"
+      },
+      "park": "Teralba Park",
+      "address": "120 Pullen Road, Everton Park",
+      "suburb": "Everton Park",
+      "region": "brisbane",
+      "lat": -27.40511,
+      "lng": 152.98148,
+      "src": [
+        1,
+        2
+      ]
+    },
+    {
+      "slug": "victoria-park-barrambin-bmx",
+      "kinds": [
+        "bmx"
+      ],
+      "name": {
+        "en": "Victoria Park / Barrambin BMX",
+        "pt": "Victoria Park / Barrambin BMX"
+      },
+      "park": "Victoria Park / Barrambin",
+      "address": "309 Herston Road, Herston",
+      "suburb": "Herston",
+      "region": "brisbane",
+      "lat": -27.45246,
+      "lng": 153.02211,
+      "src": [
+        1,
+        2
+      ]
+    },
+    {
+      "slug": "wittonga-park-bmx",
+      "kinds": [
+        "bmx"
+      ],
+      "name": {
+        "en": "Wittonga Park BMX",
+        "pt": "Wittonga Park BMX"
+      },
+      "park": "Wittonga Park",
+      "address": "98 Hilder Road, The Gap",
+      "suburb": "The Gap",
+      "region": "brisbane",
+      "lat": -27.43898,
+      "lng": 152.93297,
+      "src": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "slug": "brisbane-sx-bmx-centre",
+      "kinds": [
+        "bmx"
+      ],
+      "name": {
+        "en": "Brisbane SX International BMX Centre",
+        "pt": "Brisbane SX International BMX Centre"
+      },
+      "park": "",
+      "address": "Sleeman Sports Complex, Old Cleveland Road, Chandler",
+      "suburb": "Chandler",
+      "region": "brisbane",
+      "lat": -27.5146,
+      "lng": 153.1481,
+      "page": "brisbane-sx-bmx-centre",
+      "src": [
+        4
+      ]
+    },
+    {
+      "slug": "albany-creek-skate-park",
+      "kinds": [
+        "skate"
+      ],
+      "name": {
+        "en": "Albany Creek Skate Park",
+        "pt": "Albany Creek Skate Park"
+      },
+      "park": "",
+      "address": "61 Old Northern Road, Albany Creek",
+      "suburb": "Albany Creek",
+      "region": "moreton-bay",
+      "lat": -27.36,
+      "lng": 152.9706,
+      "page": "albany-creek-skate-park",
+      "src": [
+        5
+      ]
+    },
+    {
+      "slug": "beenleigh-skate-bmx-park",
+      "kinds": [
+        "skate",
+        "bmx"
+      ],
+      "name": {
+        "en": "Beenleigh Skate and BMX Park",
+        "pt": "Beenleigh Skate and BMX Park"
+      },
+      "park": "",
+      "address": "Boundary Street, Beenleigh",
+      "suburb": "Beenleigh",
+      "region": "logan",
+      "lat": -27.7071,
+      "lng": 153.1954,
+      "page": "beenleigh-skate-bmx-park",
+      "src": [
+        6
+      ]
+    },
+    {
+      "slug": "redland-youth-plaza",
+      "kinds": [
+        "skate"
+      ],
+      "name": {
+        "en": "Redland Youth Plaza (Capalaba skate park)",
+        "pt": "Redland Youth Plaza (pista de skate de Capalaba)"
+      },
+      "park": "",
+      "address": "1 Banfield Lane, Capalaba",
+      "suburb": "Capalaba",
+      "region": "redlands",
+      "lat": -27.5195,
+      "lng": 153.1945,
+      "page": "redland-youth-plaza",
+      "src": [
+        7
+      ]
+    },
+    {
+      "slug": "sutton-park-skate-park",
+      "kinds": [
+        "skate"
+      ],
+      "name": {
+        "en": "Sutton Park Skate Park",
+        "pt": "Sutton Park Skate Park"
+      },
+      "park": "",
+      "address": "Sutton Park, Brassall",
+      "suburb": "Brassall",
+      "region": "ipswich",
+      "lat": -27.5961,
+      "lng": 152.7421,
+      "page": "sutton-park-skate-park",
+      "src": [
+        8
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "t": "Find park facilities and locations — Brisbane City Council",
+      "u": "https://www.brisbane.qld.gov.au/parks-and-recreation/parks-and-greenspaces/find-park-facilities-and-locations"
+    },
+    {
+      "t": "Riding and BMX tracks — Brisbane City Council",
+      "u": "https://www.brisbane.qld.gov.au/parks-and-recreation/sports-and-leisure/riding-and-bmx-tracks"
+    },
+    {
+      "t": "Park locations (open data) — Brisbane City Council",
+      "u": "https://data.brisbane.qld.gov.au/explore/dataset/park-locations/"
+    },
+    {
+      "t": "Skate parks and BMX tracks mapped on OpenStreetMap — OpenStreetMap",
+      "u": "https://www.openstreetmap.org/"
+    },
+    {
+      "t": "Sleeman Sports Complex — Wikipedia",
+      "u": "https://en.wikipedia.org/wiki/Sleeman_Sports_Complex"
+    },
+    {
+      "t": "Albany Creek Skate Park — City of Moreton Bay",
+      "u": "https://www.moretonbay.qld.gov.au/Services/Sport-Recreation/Parks/Albany-Creek-Skate-Park"
+    },
+    {
+      "t": "Security lighting for Beenleigh skate park — Inside Local Government",
+      "u": "https://insidelocalgovernment.com.au/security-lighting-for-beenleigh-skate-park/"
+    },
+    {
+      "t": "Redland Youth Plaza — Redland City Council",
+      "u": "https://www.redland.qld.gov.au/info/20136/skate_and_ramp_parks/120/redland_youth_plaza"
+    },
+    {
+      "t": "Skate facility ready for kickflips and tailslides — Ipswich City Council",
+      "u": "https://www.ipswich.qld.gov.au/News-Articles-Folder/2022/Skate-facility-ready-for-kickflips-and-tailslides"
+    }
+  ],
+  "checked": "2026-12-07"
+}

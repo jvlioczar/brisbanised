@@ -709,9 +709,9 @@ table.people-t tbody.card{background:none;border-radius:0}
 }
 
 /* new To Do sections */
-.tile.entertainment{background-color:var(--navy);color:var(--mint)}.tile.shopping{background-color:var(--sun);color:var(--navy)}.tile.sport{background-color:#0a8f6a;color:#fff}.tile.dogs{background-color:#d6336c;color:#fff}
+.tile.entertainment{background-color:var(--navy);color:var(--mint)}.tile.shopping{background-color:var(--sun);color:var(--navy)}.tile.sport{background-color:#0a8f6a;color:#fff}.tile.dogs{background-color:#d6336c;color:#fff}.tile.skate{background-color:#0e7490;color:#fff}
 .tile.has-img.entertainment,.tile.has-img.shopping,.tile.has-img.sport,.tile.has-img.dogs{color:#fff}
-.dot.entertainment{background:#1b2e6a}.dot.shopping{background:var(--sun)}.dot.sport{background:#0a8f6a}.dot.dogs{background:#d6336c}
+.dot.entertainment{background:#1b2e6a}.dot.shopping{background:var(--sun)}.dot.sport{background:#0a8f6a}.dot.dogs{background:#d6336c}.dot.skate{background:#0e7490}
 
 /* public art section + education tables */
 .tile.lookouts{background-color:#7c5ce6;color:#fff}.dot.lookouts{background:#7c5ce6}

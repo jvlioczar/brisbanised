@@ -857,6 +857,3502 @@
    ]
   },
   {
+   "slug": "gympie-rd-no-1-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Gympie Rd (No 1) Park Dog Off-Leash Area",
+    "pt": "Gympie Rd (No 1) Park Dog Off-Leash Area"
+   },
+   "suburb": "Kedron",
+   "region": "brisbane",
+   "lat": -27.41197,
+   "lng": 153.03771,
+   "fenced": "no",
+   "features": [],
+   "note": {
+    "en": "An unfenced area of about 5,400 m² in Gympie Rd (No 1) Park, beside Kedron Brook, with no lights, agility gear or small-dog section.",
+    "pt": "Área sem cerca de cerca de 5.400 m² no Gympie Rd (No 1) Park, ao lado do Kedron Brook, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "pioneer-crescent-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Pioneer Crescent Park Dog Off-Leash Area",
+    "pt": "Pioneer Crescent Park Dog Off-Leash Area"
+   },
+   "suburb": "Bellbowrie",
+   "region": "brisbane",
+   "lat": -27.56127,
+   "lng": 152.87205,
+   "fenced": "yes",
+   "features": [
+    "small-dogs"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 3,500 m² in Pioneer Crescent Park, with a small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 3.500 m² no Pioneer Crescent Park, com setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "kookaburra-park-west-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Kookaburra Park West Dog Off-Leash Area",
+    "pt": "Kookaburra Park West Dog Off-Leash Area"
+   },
+   "suburb": "Karana Downs",
+   "region": "brisbane",
+   "lat": -27.54421,
+   "lng": 152.83939,
+   "fenced": "no",
+   "features": [],
+   "note": {
+    "en": "An unfenced area of about 9,300 m² in Kookaburra Park West, with no lights, agility gear or small-dog section.",
+    "pt": "Área sem cerca de cerca de 9.300 m² no Kookaburra Park West, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "greenways-esplanade-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Greenways Esplanade Park Dog Off-Leash Area",
+    "pt": "Greenways Esplanade Park Dog Off-Leash Area"
+   },
+   "suburb": "Parkinson",
+   "region": "brisbane",
+   "lat": -27.63602,
+   "lng": 153.01985,
+   "fenced": "yes",
+   "features": [
+    "agility",
+    "small-dogs"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 3,000 m² in Greenways Esplanade Park, with agility gear and a small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 3.000 m² no Greenways Esplanade Park, com agility e setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "wolston-creek-bushland-reserve-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Wolston Creek Bushland Reserve Dog Off-Leash Area",
+    "pt": "Wolston Creek Bushland Reserve Dog Off-Leash Area"
+   },
+   "suburb": "Riverhills",
+   "region": "brisbane",
+   "lat": -27.56358,
+   "lng": 152.90268,
+   "fenced": "yes",
+   "features": [
+    "agility",
+    "small-dogs"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 3,400 m² in Wolston Creek Bushland Reserve, off Sumners Road, with agility gear and a small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 3.400 m² no Wolston Creek Bushland Reserve, na Sumners Road, com agility e setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "mactier-street-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Mactier Street Park Dog Off-Leash Area",
+    "pt": "Mactier Street Park Dog Off-Leash Area"
+   },
+   "suburb": "Fig Tree Pocket",
+   "region": "brisbane",
+   "lat": -27.53916,
+   "lng": 152.96517,
+   "fenced": "yes",
+   "features": [
+    "small-dogs"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 3,000 m² in Mactier Street Park, off Botticelli Street, with a small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 3.000 m² no Mactier Street Park, na Botticelli Street, com setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "d-m-henderson-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "D.M. Henderson Park Dog Off-Leash Area",
+    "pt": "D.M. Henderson Park Dog Off-Leash Area"
+   },
+   "suburb": "MacGregor",
+   "region": "brisbane",
+   "lat": -27.56942,
+   "lng": 153.07231,
+   "fenced": "yes",
+   "features": [],
+   "note": {
+    "en": "A fully fenced area of about 1,300 m² in D.M. Henderson Park, off Granadilla Street, with no lights, agility gear or small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 1.300 m² no D.M. Henderson Park, na Granadilla Street, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "holmead-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Holmead Park Dog Off-Leash Area",
+    "pt": "Holmead Park Dog Off-Leash Area"
+   },
+   "suburb": "Eight Mile Plains",
+   "region": "brisbane",
+   "lat": -27.56817,
+   "lng": 153.09142,
+   "fenced": "yes",
+   "features": [
+    "small-dogs"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 3,600 m² in Holmead Park, with a small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 3.600 m² no Holmead Park, com setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "stannard-road-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Stannard Road Park Dog Off-Leash Area",
+    "pt": "Stannard Road Park Dog Off-Leash Area"
+   },
+   "suburb": "Manly West",
+   "region": "brisbane",
+   "lat": -27.46122,
+   "lng": 153.16868,
+   "fenced": "yes",
+   "features": [
+    "lights"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 1,300 m² in Stannard Road Park, with lights.",
+    "pt": "Área totalmente cercada de cerca de 1.300 m² no Stannard Road Park, com iluminação."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "perrin-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Perrin Park Dog Off-Leash Area",
+    "pt": "Perrin Park Dog Off-Leash Area"
+   },
+   "suburb": "Toowong",
+   "region": "brisbane",
+   "lat": -27.49192,
+   "lng": 152.99229,
+   "fenced": "yes",
+   "features": [
+    "small-dogs",
+    "lights"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 2,500 m² in Perrin Park, off Heroes Avenue, with lights and a small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 2.500 m² no Perrin Park, na Heroes Avenue, com iluminação e setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "milton-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Milton Park Dog Off-Leash Area",
+    "pt": "Milton Park Dog Off-Leash Area"
+   },
+   "suburb": "Milton",
+   "region": "brisbane",
+   "lat": -27.47125,
+   "lng": 153.00101,
+   "fenced": "yes",
+   "features": [
+    "small-dogs",
+    "lights"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 2,900 m² in Milton Park, with lights and a small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 2.900 m² no Milton Park, com iluminação e setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "evans-road-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Evans Road Park Dog Off-Leash Area",
+    "pt": "Evans Road Park Dog Off-Leash Area"
+   },
+   "suburb": "Moorooka",
+   "region": "brisbane",
+   "lat": -27.54307,
+   "lng": 153.02154,
+   "fenced": "yes",
+   "features": [
+    "small-dogs"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 1,700 m² in Evans Road Park, with a small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 1.700 m² no Evans Road Park, com setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "raymond-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Raymond Park Dog Off-Leash Area",
+    "pt": "Raymond Park Dog Off-Leash Area"
+   },
+   "suburb": "Kangaroo Point",
+   "region": "brisbane",
+   "lat": -27.48127,
+   "lng": 153.03978,
+   "fenced": "yes",
+   "features": [
+    "small-dogs",
+    "lights"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 1,600 m² in Raymond Park, off Baines Street, with lights and a small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 1.600 m² no Raymond Park, na Baines Street, com iluminação e setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "bill-brown-sports-reserve-roghan-road-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Bill Brown Sports Reserve Dog Off-Leash Area (Roghan Road)",
+    "pt": "Bill Brown Sports Reserve Dog Off-Leash Area (Roghan Road)"
+   },
+   "suburb": "Fitzgibbon",
+   "region": "brisbane",
+   "lat": -27.33914,
+   "lng": 153.03479,
+   "fenced": "yes",
+   "features": [
+    "small-dogs",
+    "lights"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 3,300 m² in Bill Brown Sports Reserve, off Roghan Road, with lights and a small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 3.300 m² no Bill Brown Sports Reserve, na Roghan Road, com iluminação e setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "dampier-crescent-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Dampier Crescent Park Dog Off-Leash Area",
+    "pt": "Dampier Crescent Park Dog Off-Leash Area"
+   },
+   "suburb": "Drewvale",
+   "region": "brisbane",
+   "lat": -27.65371,
+   "lng": 153.05754,
+   "fenced": "yes",
+   "features": [],
+   "note": {
+    "en": "A fully fenced area of about 790 m² in Dampier Crescent Park, off Macquarie Way, with no lights, agility gear or small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 790 m² no Dampier Crescent Park, na Macquarie Way, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "perth-street-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Perth Street Park Dog Off-Leash Area",
+    "pt": "Perth Street Park Dog Off-Leash Area"
+   },
+   "suburb": "Camp Hill",
+   "region": "brisbane",
+   "lat": -27.48615,
+   "lng": 153.07597,
+   "fenced": "yes",
+   "features": [],
+   "note": {
+    "en": "A fully fenced area of about 2,000 m² in Perth Street Park, with no lights, agility gear or small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 2.000 m² no Perth Street Park, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "c-j-greenfield-complex-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "C.J. Greenfield Complex Park Dog Off-Leash Area",
+    "pt": "C.J. Greenfield Complex Park Dog Off-Leash Area"
+   },
+   "suburb": "Richlands",
+   "region": "brisbane",
+   "lat": -27.57834,
+   "lng": 152.9674,
+   "fenced": "yes",
+   "features": [],
+   "note": {
+    "en": "A fully fenced area of about 3,400 m² in C.J. Greenfield Complex Park, off Kimberley Street, with no lights, agility gear or small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 3.400 m² no C.J. Greenfield Complex Park, na Kimberley Street, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "phillips-place-park-wakerley-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Phillips Place Park (Wakerley) Dog Off-Leash Area",
+    "pt": "Phillips Place Park (Wakerley) Dog Off-Leash Area"
+   },
+   "suburb": "Wakerley",
+   "region": "brisbane",
+   "lat": -27.48289,
+   "lng": 153.146,
+   "fenced": "yes",
+   "features": [],
+   "note": {
+    "en": "A fully fenced area of about 2,000 m² in Phillips Place Park (Wakerley), off Campbell Street, with no lights, agility gear or small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 2.000 m² no Phillips Place Park (Wakerley), na Campbell Street, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "marnham-street-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Marnham Street Park Dog Off-Leash Area",
+    "pt": "Marnham Street Park Dog Off-Leash Area"
+   },
+   "suburb": "Acacia Ridge",
+   "region": "brisbane",
+   "lat": -27.59329,
+   "lng": 153.02616,
+   "fenced": "yes",
+   "features": [],
+   "note": {
+    "en": "A fully fenced area of about 1,600 m² in Marnham Street Park, off Mitchell Street, with no lights, agility gear or small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 1.600 m² no Marnham Street Park, na Mitchell Street, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "jim-wilding-reserve-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Jim Wilding Reserve Dog Off-Leash Area",
+    "pt": "Jim Wilding Reserve Dog Off-Leash Area"
+   },
+   "suburb": "Bridgeman Downs",
+   "region": "brisbane",
+   "lat": -27.36617,
+   "lng": 152.99811,
+   "fenced": "yes",
+   "features": [
+    "agility"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 4,100 m² in Jim Wilding Reserve, off Karri Place, with agility gear.",
+    "pt": "Área totalmente cercada de cerca de 4.100 m² no Jim Wilding Reserve, na Karri Place, com agility."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "barrett-street-park-water-reserve-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Barrett Street Park (Water Reserve) Dog Off-Leash Area",
+    "pt": "Barrett Street Park (Water Reserve) Dog Off-Leash Area"
+   },
+   "suburb": "Bracken Ridge",
+   "region": "brisbane",
+   "lat": -27.32142,
+   "lng": 153.03194,
+   "fenced": "yes",
+   "features": [
+    "agility",
+    "small-dogs"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 5,400 m² in Barrett Street Park (Water Reserve), with agility gear and a small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 5.400 m² no Barrett Street Park (Water Reserve), com agility e setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "capitol-drive-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Capitol Drive Park Dog Off-Leash Area",
+    "pt": "Capitol Drive Park Dog Off-Leash Area"
+   },
+   "suburb": "Jindalee",
+   "region": "brisbane",
+   "lat": -27.53972,
+   "lng": 152.94455,
+   "fenced": "no",
+   "features": [],
+   "note": {
+    "en": "An unfenced area of about 1,400 m² in Capitol Drive Park, with no lights, agility gear or small-dog section.",
+    "pt": "Área sem cerca de cerca de 1.400 m² no Capitol Drive Park, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "doulton-street-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Doulton Street Park Dog Off-Leash Area",
+    "pt": "Doulton Street Park Dog Off-Leash Area"
+   },
+   "suburb": "Calamvale",
+   "region": "brisbane",
+   "lat": -27.63733,
+   "lng": 153.04874,
+   "fenced": "yes",
+   "features": [],
+   "note": {
+    "en": "A fully fenced area of about 1,100 m² in Doulton Street Park, with no lights, agility gear or small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 1.100 m² no Doulton Street Park, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "james-warner-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "James Warner Park Dog Off-Leash Area",
+    "pt": "James Warner Park Dog Off-Leash Area"
+   },
+   "suburb": "Kangaroo Point",
+   "region": "brisbane",
+   "lat": -27.4668,
+   "lng": 153.03421,
+   "fenced": "yes",
+   "features": [],
+   "note": {
+    "en": "A fully fenced area of about 1,200 m² in James Warner Park, off Annie Street, with no lights, agility gear or small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 1.200 m² no James Warner Park, na Annie Street, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "wally-bourke-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Wally Bourke Park Dog Off-Leash Area",
+    "pt": "Wally Bourke Park Dog Off-Leash Area"
+   },
+   "suburb": "Gordon Park",
+   "region": "brisbane",
+   "lat": -27.42136,
+   "lng": 153.02963,
+   "fenced": "no",
+   "features": [],
+   "note": {
+    "en": "An unfenced area of about 6,700 m² in Wally Bourke Park, beside Kedron Brook, with no lights, agility gear or small-dog section.",
+    "pt": "Área sem cerca de cerca de 6.700 m² no Wally Bourke Park, ao lado do Kedron Brook, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "pat-rafter-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Pat Rafter Park Dog Off-Leash Area",
+    "pt": "Pat Rafter Park Dog Off-Leash Area"
+   },
+   "suburb": "Carseldine",
+   "region": "brisbane",
+   "lat": -27.34093,
+   "lng": 153.00926,
+   "fenced": "yes",
+   "features": [],
+   "note": {
+    "en": "A fully fenced area of about 1,200 m² in Pat Rafter Park, with no lights, agility gear or small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 1.200 m² no Pat Rafter Park, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "woolloongabba-rotary-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Woolloongabba Rotary Park Dog Off-Leash Area",
+    "pt": "Woolloongabba Rotary Park Dog Off-Leash Area"
+   },
+   "suburb": "East Brisbane",
+   "region": "brisbane",
+   "lat": -27.49028,
+   "lng": 153.04277,
+   "fenced": "yes",
+   "features": [
+    "agility",
+    "lights"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 3,200 m² in Woolloongabba Rotary Park, with lights and agility gear.",
+    "pt": "Área totalmente cercada de cerca de 3.200 m² no Woolloongabba Rotary Park, com iluminação e agility."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "gus-davies-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Gus Davies Park Dog Off-Leash Area",
+    "pt": "Gus Davies Park Dog Off-Leash Area"
+   },
+   "suburb": "Bald Hills",
+   "region": "brisbane",
+   "lat": -27.30698,
+   "lng": 153.01982,
+   "fenced": "yes",
+   "features": [
+    "small-dogs"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 3,100 m² in Gus Davies Park, with a small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 3.100 m² no Gus Davies Park, com setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "joe-bradfield-centre-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Joe Bradfield Centre Park Dog Off-Leash Area",
+    "pt": "Joe Bradfield Centre Park Dog Off-Leash Area"
+   },
+   "suburb": "Carina",
+   "region": "brisbane",
+   "lat": -27.49185,
+   "lng": 153.09171,
+   "fenced": "yes",
+   "features": [
+    "lights"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 2,900 m² in Joe Bradfield Centre Park, with lights.",
+    "pt": "Área totalmente cercada de cerca de 2.900 m² no Joe Bradfield Centre Park, com iluminação."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "abbeville-street-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Abbeville Street Park Dog Off-Leash Area",
+    "pt": "Abbeville Street Park Dog Off-Leash Area"
+   },
+   "suburb": "Upper Mount Gravatt",
+   "region": "brisbane",
+   "lat": -27.54463,
+   "lng": 153.08952,
+   "fenced": "yes",
+   "features": [
+    "small-dogs",
+    "lights"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 2,400 m² in Abbeville Street Park, with lights and a small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 2.400 m² no Abbeville Street Park, com iluminação e setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "boondall-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Boondall Park Dog Off-Leash Area",
+    "pt": "Boondall Park Dog Off-Leash Area"
+   },
+   "suburb": "Boondall",
+   "region": "brisbane",
+   "lat": -27.33823,
+   "lng": 153.05627,
+   "fenced": "yes",
+   "features": [
+    "small-dogs"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 2,900 m² in Boondall Park, with a small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 2.900 m² no Boondall Park, com setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "canterbury-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Canterbury Park Dog Off-Leash Area",
+    "pt": "Canterbury Park Dog Off-Leash Area"
+   },
+   "suburb": "Bald Hills",
+   "region": "brisbane",
+   "lat": -27.30455,
+   "lng": 153.00812,
+   "fenced": "yes",
+   "features": [
+    "agility",
+    "small-dogs"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 8,100 m² in Canterbury Park, with agility gear and a small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 8.100 m² no Canterbury Park, com agility e setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "gilbert-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Gilbert Park Dog Off-Leash Area",
+    "pt": "Gilbert Park Dog Off-Leash Area"
+   },
+   "suburb": "Red Hill",
+   "region": "brisbane",
+   "lat": -27.44941,
+   "lng": 152.99686,
+   "fenced": "yes",
+   "features": [],
+   "note": {
+    "en": "A fully fenced area of about 2,100 m² in Gilbert Park, off Kenwyn Road, with no lights, agility gear or small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 2.100 m² no Gilbert Park, na Kenwyn Road, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "wembley-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Wembley Park Dog Off-Leash Area",
+    "pt": "Wembley Park Dog Off-Leash Area"
+   },
+   "suburb": "Coorparoo",
+   "region": "brisbane",
+   "lat": -27.48934,
+   "lng": 153.06347,
+   "fenced": "yes",
+   "features": [
+    "agility",
+    "lights"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 2,600 m² in Wembley Park, off Jackson Street, with lights and agility gear.",
+    "pt": "Área totalmente cercada de cerca de 2.600 m² no Wembley Park, na Jackson Street, com iluminação e agility."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "teralba-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Teralba Park Dog Off-Leash Area",
+    "pt": "Teralba Park Dog Off-Leash Area"
+   },
+   "suburb": "Everton Park",
+   "region": "brisbane",
+   "lat": -27.40789,
+   "lng": 152.98288,
+   "fenced": "yes",
+   "features": [
+    "agility",
+    "small-dogs",
+    "lights"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 4,900 m² in Teralba Park, off Burwood Road, with lights, agility gear and a small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 4.900 m² no Teralba Park, na Burwood Road, com iluminação, agility e setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "shand-street-park-no-100-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Shand Street Park (No.100) Dog Off-Leash Area",
+    "pt": "Shand Street Park (No.100) Dog Off-Leash Area"
+   },
+   "suburb": "Stafford",
+   "region": "brisbane",
+   "lat": -27.41407,
+   "lng": 153.00395,
+   "fenced": "yes",
+   "features": [],
+   "note": {
+    "en": "A fully fenced area of about 2,600 m² in Shand Street Park (No.100), with no lights, agility gear or small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 2.600 m² no Shand Street Park (No.100), sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "quinn-s-street-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Quinn's Street Park Dog Off-Leash Area",
+    "pt": "Quinn's Street Park Dog Off-Leash Area"
+   },
+   "suburb": "Balmoral",
+   "region": "brisbane",
+   "lat": -27.45811,
+   "lng": 153.07087,
+   "fenced": "yes",
+   "features": [
+    "small-dogs",
+    "lights"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 2,000 m² in Quinn's Street Park, off Quinn Street, with lights and a small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 2.000 m² no Quinn's Street Park, na Quinn Street, com iluminação e setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "kianawah-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Kianawah Park Dog Off-Leash Area",
+    "pt": "Kianawah Park Dog Off-Leash Area"
+   },
+   "suburb": "Tingalpa",
+   "region": "brisbane",
+   "lat": -27.4752,
+   "lng": 153.1263,
+   "fenced": "yes",
+   "features": [
+    "agility"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 2,800 m² in Kianawah Park, off Wynnum Road, with agility gear.",
+    "pt": "Área totalmente cercada de cerca de 2.800 m² no Kianawah Park, na Wynnum Road, com agility."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "dutton-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Dutton Park Dog Off-Leash Area",
+    "pt": "Dutton Park Dog Off-Leash Area"
+   },
+   "suburb": "Dutton Park",
+   "region": "brisbane",
+   "lat": -27.49693,
+   "lng": 153.02606,
+   "fenced": "yes",
+   "features": [],
+   "note": {
+    "en": "A fully fenced area of about 1,900 m² in Dutton Park, off Gladstone Road, with no lights, agility gear or small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 1.900 m² no Dutton Park, na Gladstone Road, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "sedgley-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Sedgley Park Dog Off-Leash Area",
+    "pt": "Sedgley Park Dog Off-Leash Area"
+   },
+   "suburb": "Alderley",
+   "region": "brisbane",
+   "lat": -27.42904,
+   "lng": 153.00593,
+   "fenced": "yes",
+   "features": [
+    "small-dogs"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 2,600 m² in Sedgley Park, with a small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 2.600 m² no Sedgley Park, com setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "roy-harvey-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Roy Harvey Park Dog Off-Leash Area",
+    "pt": "Roy Harvey Park Dog Off-Leash Area"
+   },
+   "suburb": "Stafford",
+   "region": "brisbane",
+   "lat": -27.41091,
+   "lng": 153.007,
+   "fenced": "yes",
+   "features": [
+    "agility"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 2,000 m² in Roy Harvey Park, with agility gear.",
+    "pt": "Área totalmente cercada de cerca de 2.000 m² no Roy Harvey Park, com agility."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "neal-macrossan-playground-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Neal Macrossan Playground Park Dog Off-Leash Area",
+    "pt": "Neal Macrossan Playground Park Dog Off-Leash Area"
+   },
+   "suburb": "Paddington",
+   "region": "brisbane",
+   "lat": -27.46227,
+   "lng": 153.00998,
+   "fenced": "yes",
+   "features": [
+    "lights"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 3,300 m² in Neal Macrossan Playground Park, with lights.",
+    "pt": "Área totalmente cercada de cerca de 3.300 m² no Neal Macrossan Playground Park, com iluminação."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "boorabbin-picnic-ground-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Boorabbin Picnic Ground Dog Off-Leash Area",
+    "pt": "Boorabbin Picnic Ground Dog Off-Leash Area"
+   },
+   "suburb": "Wishart",
+   "region": "brisbane",
+   "lat": -27.55298,
+   "lng": 153.11078,
+   "fenced": "yes",
+   "features": [
+    "agility",
+    "small-dogs"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 7,100 m² in Boorabbin Picnic Ground, off Stackpole Street, with agility gear and a small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 7.100 m² no Boorabbin Picnic Ground, na Stackpole Street, com agility e setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "fairfield-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Fairfield Park Dog Off-Leash Area",
+    "pt": "Fairfield Park Dog Off-Leash Area"
+   },
+   "suburb": "Fairfield",
+   "region": "brisbane",
+   "lat": -27.50312,
+   "lng": 153.02663,
+   "fenced": "yes",
+   "features": [
+    "lights"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 1,800 m² in Fairfield Park, with lights.",
+    "pt": "Área totalmente cercada de cerca de 1.800 m² no Fairfield Park, com iluminação."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "sir-john-chandler-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Sir John Chandler Park Dog Off-Leash Area",
+    "pt": "Sir John Chandler Park Dog Off-Leash Area"
+   },
+   "suburb": "Indooroopilly",
+   "region": "brisbane",
+   "lat": -27.51877,
+   "lng": 153.00838,
+   "fenced": "no",
+   "features": [],
+   "note": {
+    "en": "An unfenced area of about 7,100 m² in Sir John Chandler Park, off Meiers Road, with no lights, agility gear or small-dog section.",
+    "pt": "Área sem cerca de cerca de 7.100 m² no Sir John Chandler Park, na Meiers Road, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "preston-road-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Preston Road Park Dog Off-Leash Area",
+    "pt": "Preston Road Park Dog Off-Leash Area"
+   },
+   "suburb": "Carina",
+   "region": "brisbane",
+   "lat": -27.49298,
+   "lng": 153.11711,
+   "fenced": "yes",
+   "features": [
+    "agility",
+    "small-dogs",
+    "lights"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 8,400 m² in Preston Road Park, off Meadowlands Road, with lights, agility gear and a small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 8.400 m² no Preston Road Park, na Meadowlands Road, com iluminação, agility e setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "nudgee-recreation-reserve-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Nudgee Recreation Reserve Dog Off-Leash Area",
+    "pt": "Nudgee Recreation Reserve Dog Off-Leash Area"
+   },
+   "suburb": "Nudgee",
+   "region": "brisbane",
+   "lat": -27.36579,
+   "lng": 153.08206,
+   "fenced": "yes",
+   "features": [
+    "lights"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 1,800 m² in Nudgee Recreation Reserve, with lights.",
+    "pt": "Área totalmente cercada de cerca de 1.800 m² no Nudgee Recreation Reserve, com iluminação."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "glindemann-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Glindemann Park Dog Off-Leash Area",
+    "pt": "Glindemann Park Dog Off-Leash Area"
+   },
+   "suburb": "Holland Park West",
+   "region": "brisbane",
+   "lat": -27.52388,
+   "lng": 153.06778,
+   "fenced": "no",
+   "features": [],
+   "note": {
+    "en": "An unfenced area of about 4,800 m² in Glindemann Park, with no lights, agility gear or small-dog section.",
+    "pt": "Área sem cerca de cerca de 4.800 m² no Glindemann Park, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "dash-street-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Dash Street Park Dog Off-Leash Area",
+    "pt": "Dash Street Park Dog Off-Leash Area"
+   },
+   "suburb": "Keperra",
+   "region": "brisbane",
+   "lat": -27.4092,
+   "lng": 152.95582,
+   "fenced": "yes",
+   "features": [
+    "agility",
+    "small-dogs",
+    "lights"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 3,500 m² in Dash Street Park, with lights, agility gear and a small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 3.500 m² no Dash Street Park, com iluminação, agility e setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "hercules-street-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Hercules Street Park Dog Off-Leash Area",
+    "pt": "Hercules Street Park Dog Off-Leash Area"
+   },
+   "suburb": "Hamilton",
+   "region": "brisbane",
+   "lat": -27.43842,
+   "lng": 153.06904,
+   "fenced": "yes",
+   "features": [
+    "agility"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 2,000 m² in Hercules Street Park, with agility gear.",
+    "pt": "Área totalmente cercada de cerca de 2.000 m² no Hercules Street Park, com agility."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "crosby-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Crosby Park Dog Off-Leash Area",
+    "pt": "Crosby Park Dog Off-Leash Area"
+   },
+   "suburb": "Albion",
+   "region": "brisbane",
+   "lat": -27.4359,
+   "lng": 153.04825,
+   "fenced": "yes",
+   "features": [
+    "small-dogs"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 3,900 m² in Crosby Park, off Royal Terrace, with a small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 3.900 m² no Crosby Park, na Royal Terrace, com setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "kalinga-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Kalinga Park Dog Off-Leash Area",
+    "pt": "Kalinga Park Dog Off-Leash Area"
+   },
+   "suburb": "Kalinga",
+   "region": "brisbane",
+   "lat": -27.40645,
+   "lng": 153.05097,
+   "fenced": "yes",
+   "features": [
+    "agility",
+    "small-dogs",
+    "lights"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 3,400 m² in Kalinga Park, off Bertha Street, with lights, agility gear and a small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 3.400 m² no Kalinga Park, na Bertha Street, com iluminação, agility e setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "lacey-road-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Lacey Road Park Dog Off-Leash Area",
+    "pt": "Lacey Road Park Dog Off-Leash Area"
+   },
+   "suburb": "Carseldine",
+   "region": "brisbane",
+   "lat": -27.33673,
+   "lng": 153.01672,
+   "fenced": "yes",
+   "features": [
+    "small-dogs"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 3,400 m² in Lacey Road Park, with a small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 3.400 m² no Lacey Road Park, com setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "buckingham-place-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Buckingham Place Park Dog Off-Leash Area",
+    "pt": "Buckingham Place Park Dog Off-Leash Area"
+   },
+   "suburb": "Eight Mile Plains",
+   "region": "brisbane",
+   "lat": -27.57524,
+   "lng": 153.09626,
+   "fenced": "no",
+   "features": [],
+   "note": {
+    "en": "An unfenced area of about 190 m² in Buckingham Place Park, off Manchester Street, with no lights, agility gear or small-dog section.",
+    "pt": "Área sem cerca de cerca de 190 m² no Buckingham Place Park, na Manchester Street, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "forest-lake-sports-fields-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Forest Lake Sports Fields Dog Off-Leash Area",
+    "pt": "Forest Lake Sports Fields Dog Off-Leash Area"
+   },
+   "suburb": "Forest Lake",
+   "region": "brisbane",
+   "lat": -27.61901,
+   "lng": 152.97181,
+   "fenced": "yes",
+   "features": [
+    "agility",
+    "small-dogs",
+    "lights"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 2,400 m² in Forest Lake Sports Fields, off College Avenue, with lights, agility gear and a small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 2.400 m² no Forest Lake Sports Fields, na College Avenue, com iluminação, agility e setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "keryn-place-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Keryn Place Park Dog Off-Leash Area",
+    "pt": "Keryn Place Park Dog Off-Leash Area"
+   },
+   "suburb": "Keperra",
+   "region": "brisbane",
+   "lat": -27.42072,
+   "lng": 152.94569,
+   "fenced": "yes",
+   "features": [
+    "agility"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 1,900 m² in Keryn Place Park, with agility gear.",
+    "pt": "Área totalmente cercada de cerca de 1.900 m² no Keryn Place Park, com agility."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "beryl-roberts-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Beryl Roberts Park Dog Off-Leash Area",
+    "pt": "Beryl Roberts Park Dog Off-Leash Area"
+   },
+   "suburb": "Coopers Plains",
+   "region": "brisbane",
+   "lat": -27.56564,
+   "lng": 153.04392,
+   "fenced": "yes",
+   "features": [
+    "agility",
+    "lights"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 2,700 m² in Beryl Roberts Park, off Arrunga Street, with lights and agility gear.",
+    "pt": "Área totalmente cercada de cerca de 2.700 m² no Beryl Roberts Park, na Arrunga Street, com iluminação e agility."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "erna-brazier-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Erna Brazier Park Dog Off-Leash Area",
+    "pt": "Erna Brazier Park Dog Off-Leash Area"
+   },
+   "suburb": "Sherwood",
+   "region": "brisbane",
+   "lat": -27.53113,
+   "lng": 152.99046,
+   "fenced": "no",
+   "features": [],
+   "note": {
+    "en": "An unfenced area of about 4,600 m² in Erna Brazier Park, with no lights, agility gear or small-dog section.",
+    "pt": "Área sem cerca de cerca de 4.600 m² no Erna Brazier Park, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "vectis-street-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Vectis Street Park Dog Off-Leash Area",
+    "pt": "Vectis Street Park Dog Off-Leash Area"
+   },
+   "suburb": "Norman Park",
+   "region": "brisbane",
+   "lat": -27.48017,
+   "lng": 153.05804,
+   "fenced": "yes",
+   "features": [
+    "agility",
+    "lights"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 4,100 m² in Vectis Street Park, off Scott Street, with lights and agility gear.",
+    "pt": "Área totalmente cercada de cerca de 4.100 m² no Vectis Street Park, na Scott Street, com iluminação e agility."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "decker-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Decker Park Dog Off-Leash Area",
+    "pt": "Decker Park Dog Off-Leash Area"
+   },
+   "suburb": "Brighton",
+   "region": "brisbane",
+   "lat": -27.28614,
+   "lng": 153.06341,
+   "fenced": "yes",
+   "features": [
+    "agility",
+    "small-dogs",
+    "lights"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 3,500 m² in Decker Park, with lights, agility gear and a small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 3.500 m² no Decker Park, com iluminação, agility e setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "northumbria-road-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Northumbria Road Park Dog Off-Leash Area",
+    "pt": "Northumbria Road Park Dog Off-Leash Area"
+   },
+   "suburb": "Boondall",
+   "region": "brisbane",
+   "lat": -27.35736,
+   "lng": 153.0735,
+   "fenced": "yes",
+   "features": [
+    "agility",
+    "small-dogs"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 5,900 m² in Northumbria Road Park, off College Way, with agility gear and a small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 5.900 m² no Northumbria Road Park, na College Way, com agility e setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "marchant-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Marchant Park Dog Off-Leash Area",
+    "pt": "Marchant Park Dog Off-Leash Area"
+   },
+   "suburb": "Aspley",
+   "region": "brisbane",
+   "lat": -27.37729,
+   "lng": 153.03035,
+   "fenced": "yes",
+   "features": [],
+   "note": {
+    "en": "A fully fenced area of about 3,100 m² in Marchant Park, off Murphy Road, with no lights, agility gear or small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 3.100 m² no Marchant Park, na Murphy Road, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "bancroft-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Bancroft Park Dog Off-Leash Area",
+    "pt": "Bancroft Park Dog Off-Leash Area"
+   },
+   "suburb": "Kelvin Grove",
+   "region": "brisbane",
+   "lat": -27.44351,
+   "lng": 153.00637,
+   "fenced": "yes",
+   "features": [],
+   "note": {
+    "en": "A fully fenced area of about 1,900 m² in Bancroft Park, with no lights, agility gear or small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 1.900 m² no Bancroft Park, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "archer-street-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Archer Street Park Dog Off-Leash Area",
+    "pt": "Archer Street Park Dog Off-Leash Area"
+   },
+   "suburb": "Gordon Park",
+   "region": "brisbane",
+   "lat": -27.42199,
+   "lng": 153.02532,
+   "fenced": "no",
+   "features": [],
+   "note": {
+    "en": "An unfenced area of about 6,100 m² in Archer Street Park, beside Kedron Brook, with no lights, agility gear or small-dog section.",
+    "pt": "Área sem cerca de cerca de 6.100 m² no Archer Street Park, ao lado do Kedron Brook, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "thistle-street-park-no-74-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Thistle Street Park (No.74) Dog Off-Leash Area",
+    "pt": "Thistle Street Park (No.74) Dog Off-Leash Area"
+   },
+   "suburb": "Gordon Park",
+   "region": "brisbane",
+   "lat": -27.42049,
+   "lng": 153.03109,
+   "fenced": "no",
+   "features": [],
+   "note": {
+    "en": "An unfenced area of about 2,100 m² in Thistle Street Park (No.74), beside Kedron Brook, with no lights, agility gear or small-dog section.",
+    "pt": "Área sem cerca de cerca de 2.100 m² no Thistle Street Park (No.74), ao lado do Kedron Brook, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "barcoorah-street-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Barcoorah Street Park Dog Off-Leash Area",
+    "pt": "Barcoorah Street Park Dog Off-Leash Area"
+   },
+   "suburb": "Westlake",
+   "region": "brisbane",
+   "lat": -27.54774,
+   "lng": 152.90473,
+   "fenced": "yes",
+   "features": [
+    "agility",
+    "lights"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 3,700 m² in Barcoorah Street Park, with lights and agility gear.",
+    "pt": "Área totalmente cercada de cerca de 3.700 m² no Barcoorah Street Park, com iluminação e agility."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "cubberla-creek-reserve-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Cubberla Creek Reserve Dog Off-Leash Area",
+    "pt": "Cubberla Creek Reserve Dog Off-Leash Area"
+   },
+   "suburb": "Chapel Hill",
+   "region": "brisbane",
+   "lat": -27.5139,
+   "lng": 152.95041,
+   "fenced": "partly",
+   "features": [],
+   "note": {
+    "en": "A partly fenced area of about 4,000 m² in Cubberla Creek Reserve, off Hepworth Street, with no lights, agility gear or small-dog section.",
+    "pt": "Área parcialmente cercada de cerca de 4.000 m² no Cubberla Creek Reserve, na Hepworth Street, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "robinson-park-tingalpa-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Robinson Park (Tingalpa) Dog Off-Leash Area",
+    "pt": "Robinson Park (Tingalpa) Dog Off-Leash Area"
+   },
+   "suburb": "Tingalpa",
+   "region": "brisbane",
+   "lat": -27.46911,
+   "lng": 153.14821,
+   "fenced": "yes",
+   "features": [],
+   "note": {
+    "en": "A fully fenced area of about 2,600 m² in Robinson Park (Tingalpa), with no lights, agility gear or small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 2.600 m² no Robinson Park (Tingalpa), sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "burnie-brae-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Burnie Brae Park Dog Off-Leash Area",
+    "pt": "Burnie Brae Park Dog Off-Leash Area"
+   },
+   "suburb": "Chermside",
+   "region": "brisbane",
+   "lat": -27.38905,
+   "lng": 153.03456,
+   "fenced": "yes",
+   "features": [
+    "agility"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 1,700 m² in Burnie Brae Park, with agility gear.",
+    "pt": "Área totalmente cercada de cerca de 1.700 m² no Burnie Brae Park, com agility."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "delapine-place-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Delapine Place Park Dog Off-Leash Area",
+    "pt": "Delapine Place Park Dog Off-Leash Area"
+   },
+   "suburb": "Seventeen Mile Rocks",
+   "region": "brisbane",
+   "lat": -27.54697,
+   "lng": 152.96082,
+   "fenced": "yes",
+   "features": [],
+   "note": {
+    "en": "A fully fenced area of about 3,500 m² in Delapine Place Park, with no lights, agility gear or small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 3.500 m² no Delapine Place Park, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "carawa-street-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Carawa Street Park Dog Off-Leash Area",
+    "pt": "Carawa Street Park Dog Off-Leash Area"
+   },
+   "suburb": "St Lucia",
+   "region": "brisbane",
+   "lat": -27.50265,
+   "lng": 152.99096,
+   "fenced": "yes",
+   "features": [],
+   "note": {
+    "en": "A fully fenced area of about 2,800 m² in Carawa Street Park, with no lights, agility gear or small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 2.800 m² no Carawa Street Park, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "ron-woolley-place-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Ron Woolley Place Dog Off-Leash Area",
+    "pt": "Ron Woolley Place Dog Off-Leash Area"
+   },
+   "suburb": "Mansfield",
+   "region": "brisbane",
+   "lat": -27.53077,
+   "lng": 153.11002,
+   "fenced": "yes",
+   "features": [
+    "agility",
+    "lights"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 4,600 m² in Ron Woolley Place, off Tones Road, with lights and agility gear.",
+    "pt": "Área totalmente cercada de cerca de 4.600 m² no Ron Woolley Place, na Tones Road, com iluminação e agility."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "thomas-macleod-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Thomas Macleod Park Dog Off-Leash Area",
+    "pt": "Thomas Macleod Park Dog Off-Leash Area"
+   },
+   "suburb": "Sinnamon Park",
+   "region": "brisbane",
+   "lat": -27.53908,
+   "lng": 152.95582,
+   "fenced": "yes",
+   "features": [
+    "small-dogs",
+    "lights"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 8,300 m² in Thomas Macleod Park, off Staveley Close, with lights and a small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 8.300 m² no Thomas Macleod Park, na Staveley Close, com iluminação e setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "kokoda-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Kokoda Park Dog Off-Leash Area",
+    "pt": "Kokoda Park Dog Off-Leash Area"
+   },
+   "suburb": "Gordon Park",
+   "region": "brisbane",
+   "lat": -27.4219,
+   "lng": 153.02727,
+   "fenced": "no",
+   "features": [],
+   "note": {
+    "en": "An unfenced area of about 5,900 m² in Kokoda Park, beside Kedron Brook, with no lights, agility gear or small-dog section.",
+    "pt": "Área sem cerca de cerca de 5.900 m² no Kokoda Park, ao lado do Kedron Brook, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "mt-crosby-sportsground-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Mt Crosby Sportsground Dog Off-Leash Area",
+    "pt": "Mt Crosby Sportsground Dog Off-Leash Area"
+   },
+   "suburb": "Chuwar",
+   "region": "brisbane",
+   "lat": -27.53898,
+   "lng": 152.79523,
+   "fenced": "yes",
+   "features": [
+    "small-dogs"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 3,300 m² in Mt Crosby Sportsground, with a small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 3.300 m² no Mt Crosby Sportsground, com setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "salisbury-recreation-reserve-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Salisbury Recreation Reserve Dog Off-Leash Area",
+    "pt": "Salisbury Recreation Reserve Dog Off-Leash Area"
+   },
+   "suburb": "Salisbury",
+   "region": "brisbane",
+   "lat": -27.54641,
+   "lng": 153.03742,
+   "fenced": "yes",
+   "features": [
+    "agility",
+    "small-dogs",
+    "lights"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 2,500 m² in Salisbury Recreation Reserve, off Evans Road, with lights, agility gear and a small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 2.500 m² no Salisbury Recreation Reserve, na Evans Road, com iluminação, agility e setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "freney-street-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Freney Street Park Dog Off-Leash Area",
+    "pt": "Freney Street Park Dog Off-Leash Area"
+   },
+   "suburb": "Rocklea",
+   "region": "brisbane",
+   "lat": -27.55247,
+   "lng": 153.01654,
+   "fenced": "yes",
+   "features": [],
+   "note": {
+    "en": "A fully fenced area of about 1,500 m² in Freney Street Park, with no lights, agility gear or small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 1.500 m² no Freney Street Park, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "shaftesbury-street-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Shaftesbury Street Park Dog Off-Leash Area",
+    "pt": "Shaftesbury Street Park Dog Off-Leash Area"
+   },
+   "suburb": "Tarragindi",
+   "region": "brisbane",
+   "lat": -27.51943,
+   "lng": 153.04146,
+   "fenced": "yes",
+   "features": [
+    "small-dogs",
+    "lights"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 3,400 m² in Shaftesbury Street Park, with lights and a small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 3.400 m² no Shaftesbury Street Park, com iluminação e setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "keralgerie-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Keralgerie Park Dog Off-Leash Area",
+    "pt": "Keralgerie Park Dog Off-Leash Area"
+   },
+   "suburb": "Morningside",
+   "region": "brisbane",
+   "lat": -27.47387,
+   "lng": 153.07932,
+   "fenced": "yes",
+   "features": [
+    "agility",
+    "lights"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 2,800 m² in Keralgerie Park, with lights and agility gear.",
+    "pt": "Área totalmente cercada de cerca de 2.800 m² no Keralgerie Park, com iluminação e agility."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "grange-forest-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Grange Forest Park Dog Off-Leash Area",
+    "pt": "Grange Forest Park Dog Off-Leash Area"
+   },
+   "suburb": "Grange",
+   "region": "brisbane",
+   "lat": -27.4149,
+   "lng": 153.00926,
+   "fenced": "yes",
+   "features": [],
+   "note": {
+    "en": "A fully fenced area of about 2,300 m² in Grange Forest Park, off Mornington Street, with no lights, agility gear or small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 2.300 m² no Grange Forest Park, na Mornington Street, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "jindalee-boat-ramp-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Jindalee Boat Ramp Park Dog Off-Leash Area",
+    "pt": "Jindalee Boat Ramp Park Dog Off-Leash Area"
+   },
+   "suburb": "Jindalee",
+   "region": "brisbane",
+   "lat": -27.52898,
+   "lng": 152.92982,
+   "fenced": "yes",
+   "features": [
+    "agility",
+    "small-dogs",
+    "lights"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 1,900 m² in Jindalee Boat Ramp Park, with lights, agility gear and a small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 1.900 m² no Jindalee Boat Ramp Park, com iluminação, agility e setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "colmslie-reserve-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Colmslie Reserve Dog Off-Leash Area",
+    "pt": "Colmslie Reserve Dog Off-Leash Area"
+   },
+   "suburb": "Morningside",
+   "region": "brisbane",
+   "lat": -27.45049,
+   "lng": 153.08361,
+   "fenced": "yes",
+   "features": [
+    "agility"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 3,400 m² in Colmslie Reserve, with agility gear.",
+    "pt": "Área totalmente cercada de cerca de 3.400 m² no Colmslie Reserve, com agility."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "albert-bishop-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Albert Bishop Park Dog Off-Leash Area",
+    "pt": "Albert Bishop Park Dog Off-Leash Area"
+   },
+   "suburb": "Nundah",
+   "region": "brisbane",
+   "lat": -27.40475,
+   "lng": 153.0674,
+   "fenced": "yes",
+   "features": [
+    "agility"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 1,300 m² in Albert Bishop Park, off Hedley Avenue, with agility gear.",
+    "pt": "Área totalmente cercada de cerca de 1.300 m² no Albert Bishop Park, na Hedley Avenue, com agility."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "endiandra-street-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Endiandra Street Park Dog Off-Leash Area",
+    "pt": "Endiandra Street Park Dog Off-Leash Area"
+   },
+   "suburb": "Algester",
+   "region": "brisbane",
+   "lat": -27.61708,
+   "lng": 153.02974,
+   "fenced": "yes",
+   "features": [],
+   "note": {
+    "en": "A fully fenced area of about 1,700 m² in Endiandra Street Park, off Ridgewood Road, with no lights, agility gear or small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 1.700 m² no Endiandra Street Park, na Ridgewood Road, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "paul-conti-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Paul Conti Park Dog Off-Leash Area",
+    "pt": "Paul Conti Park Dog Off-Leash Area"
+   },
+   "suburb": "Hemmant",
+   "region": "brisbane",
+   "lat": -27.44999,
+   "lng": 153.12864,
+   "fenced": "yes",
+   "features": [],
+   "note": {
+    "en": "A fully fenced area of about 2,200 m² in Paul Conti Park, off Ragnor Road, with no lights, agility gear or small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 2.200 m² no Paul Conti Park, na Ragnor Road, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "northey-street-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Northey Street Park Dog Off-Leash Area",
+    "pt": "Northey Street Park Dog Off-Leash Area"
+   },
+   "suburb": "Windsor",
+   "region": "brisbane",
+   "lat": -27.44362,
+   "lng": 153.02604,
+   "fenced": "yes",
+   "features": [
+    "agility",
+    "lights"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 4,700 m² in Northey Street Park, off Downey Street, with lights and agility gear.",
+    "pt": "Área totalmente cercada de cerca de 4.700 m² no Northey Street Park, na Downey Street, com iluminação e agility."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "yimbun-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Yimbun Park Dog Off-Leash Area",
+    "pt": "Yimbun Park Dog Off-Leash Area"
+   },
+   "suburb": "Sunnybank",
+   "region": "brisbane",
+   "lat": -27.57398,
+   "lng": 153.0736,
+   "fenced": "yes",
+   "features": [
+    "agility",
+    "small-dogs"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 3,700 m² in Yimbun Park, with agility gear and a small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 3.700 m² no Yimbun Park, com agility e setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "john-goss-reserve-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "John Goss Reserve Dog Off-Leash Area",
+    "pt": "John Goss Reserve Dog Off-Leash Area"
+   },
+   "suburb": "Chermside West",
+   "region": "brisbane",
+   "lat": -27.37823,
+   "lng": 153.01231,
+   "fenced": "yes",
+   "features": [
+    "agility",
+    "small-dogs"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 4,100 m² in John Goss Reserve, with agility gear and a small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 4.100 m² no John Goss Reserve, com agility e setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "edenbrooke-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Edenbrooke Park Dog Off-Leash Area",
+    "pt": "Edenbrooke Park Dog Off-Leash Area"
+   },
+   "suburb": "Seventeen Mile Rocks",
+   "region": "brisbane",
+   "lat": -27.55563,
+   "lng": 152.95252,
+   "fenced": "yes",
+   "features": [
+    "small-dogs"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 2,800 m² in Edenbrooke Park, with a small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 2.800 m² no Edenbrooke Park, com setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "real-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Real Park Dog Off-Leash Area",
+    "pt": "Real Park Dog Off-Leash Area"
+   },
+   "suburb": "East Brisbane",
+   "region": "brisbane",
+   "lat": -27.48039,
+   "lng": 153.04903,
+   "fenced": "yes",
+   "features": [],
+   "note": {
+    "en": "A fully fenced area of about 1,300 m² in Real Park, with no lights, agility gear or small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 1.300 m² no Real Park, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "blue-gum-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Blue Gum Park Dog Off-Leash Area",
+    "pt": "Blue Gum Park Dog Off-Leash Area"
+   },
+   "suburb": "Zillmere",
+   "region": "brisbane",
+   "lat": -27.35023,
+   "lng": 153.0358,
+   "fenced": "yes",
+   "features": [],
+   "note": {
+    "en": "A fully fenced area of about 1,400 m² in Blue Gum Park, with no lights, agility gear or small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 1.400 m² no Blue Gum Park, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "grey-gum-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Grey Gum Park Dog Off-Leash Area",
+    "pt": "Grey Gum Park Dog Off-Leash Area"
+   },
+   "suburb": "Stafford Heights",
+   "region": "brisbane",
+   "lat": -27.39139,
+   "lng": 153.00466,
+   "fenced": "yes",
+   "features": [
+    "agility",
+    "small-dogs",
+    "lights"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 4,800 m² in Grey Gum Park, off Remick Street, with lights, agility gear and a small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 4.800 m² no Grey Gum Park, na Remick Street, com iluminação, agility e setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "rowena-street-park-no-36-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Rowena Street Park (No.36) Dog Off-Leash Area",
+    "pt": "Rowena Street Park (No.36) Dog Off-Leash Area"
+   },
+   "suburb": "Kenmore",
+   "region": "brisbane",
+   "lat": -27.51845,
+   "lng": 152.92585,
+   "fenced": "no",
+   "features": [],
+   "note": {
+    "en": "An unfenced area of about 5,500 m² in Rowena Street Park (No.36), with no lights, agility gear or small-dog section.",
+    "pt": "Área sem cerca de cerca de 5.500 m² no Rowena Street Park (No.36), sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "richlands-depot-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Richlands Depot Park Dog Off-Leash Area",
+    "pt": "Richlands Depot Park Dog Off-Leash Area"
+   },
+   "suburb": "Inala",
+   "region": "brisbane",
+   "lat": -27.5999,
+   "lng": 152.95917,
+   "fenced": "yes",
+   "features": [
+    "small-dogs"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 2,700 m² in Richlands Depot Park, off Government Road, with a small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 2.700 m² no Richlands Depot Park, na Government Road, com setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "tigris-street-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Tigris Street Park Dog Off-Leash Area",
+    "pt": "Tigris Street Park Dog Off-Leash Area"
+   },
+   "suburb": "Riverhills",
+   "region": "brisbane",
+   "lat": -27.55811,
+   "lng": 152.90814,
+   "fenced": "yes",
+   "features": [],
+   "note": {
+    "en": "A fully fenced area of about 1,700 m² in Tigris Street Park, with no lights, agility gear or small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 1.700 m² no Tigris Street Park, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "phil-denman-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Phil Denman Park Dog Off-Leash Area",
+    "pt": "Phil Denman Park Dog Off-Leash Area"
+   },
+   "suburb": "Jamboree Heights",
+   "region": "brisbane",
+   "lat": -27.5517,
+   "lng": 152.93015,
+   "fenced": "yes",
+   "features": [
+    "small-dogs",
+    "lights"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 2,600 m² in Phil Denman Park, with lights and a small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 2.600 m² no Phil Denman Park, com iluminação e setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "durella-street-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Durella Street Park Dog Off-Leash Area",
+    "pt": "Durella Street Park Dog Off-Leash Area"
+   },
+   "suburb": "Durack",
+   "region": "brisbane",
+   "lat": -27.59768,
+   "lng": 152.9785,
+   "fenced": "yes",
+   "features": [],
+   "note": {
+    "en": "A fully fenced area of about 1,500 m² in Durella Street Park, off Sycamore Street, with no lights, agility gear or small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 1.500 m² no Durella Street Park, na Sycamore Street, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "boyd-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Boyd Park Dog Off-Leash Area",
+    "pt": "Boyd Park Dog Off-Leash Area"
+   },
+   "suburb": "Nundah",
+   "region": "brisbane",
+   "lat": -27.40089,
+   "lng": 153.05614,
+   "fenced": "yes",
+   "features": [
+    "agility",
+    "lights"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 2,300 m² in Boyd Park, with lights and agility gear.",
+    "pt": "Área totalmente cercada de cerca de 2.300 m² no Boyd Park, com iluminação e agility."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "amelia-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Amelia Park Dog Off-Leash Area",
+    "pt": "Amelia Park Dog Off-Leash Area"
+   },
+   "suburb": "Gordon Park",
+   "region": "brisbane",
+   "lat": -27.41723,
+   "lng": 153.03237,
+   "fenced": "partly",
+   "features": [],
+   "note": {
+    "en": "A partly fenced area of about 1.4 ha in Amelia Park, beside Kedron Brook, with no lights, agility gear or small-dog section.",
+    "pt": "Área parcialmente cercada de cerca de 1,4 ha no Amelia Park, ao lado do Kedron Brook, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "barungwarra-bushland-reserve-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Barungwarra Bushland Reserve Dog Off-Leash Area",
+    "pt": "Barungwarra Bushland Reserve Dog Off-Leash Area"
+   },
+   "suburb": "Bald Hills",
+   "region": "brisbane",
+   "lat": -27.3026,
+   "lng": 153.01521,
+   "fenced": "no",
+   "features": [],
+   "note": {
+    "en": "An unfenced area of about 4,600 m² in Barungwarra Bushland Reserve, with no lights, agility gear or small-dog section.",
+    "pt": "Área sem cerca de cerca de 4.600 m² no Barungwarra Bushland Reserve, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "shaw-estate-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Shaw Estate Park Dog Off-Leash Area",
+    "pt": "Shaw Estate Park Dog Off-Leash Area"
+   },
+   "suburb": "Wavell Heights",
+   "region": "brisbane",
+   "lat": -27.4013,
+   "lng": 153.03969,
+   "fenced": "yes",
+   "features": [
+    "agility",
+    "lights"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 3,400 m² in Shaw Estate Park, with lights and agility gear.",
+    "pt": "Área totalmente cercada de cerca de 3.400 m² no Shaw Estate Park, com iluminação e agility."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "newbury-place-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Newbury Place Park Dog Off-Leash Area",
+    "pt": "Newbury Place Park Dog Off-Leash Area"
+   },
+   "suburb": "Carindale",
+   "region": "brisbane",
+   "lat": -27.52451,
+   "lng": 153.12,
+   "fenced": "yes",
+   "features": [
+    "agility",
+    "small-dogs",
+    "lights"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 3,200 m² in Newbury Place Park, with lights, agility gear and a small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 3.200 m² no Newbury Place Park, com iluminação, agility e setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "julie-road-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Julie Road Park Dog Off-Leash Area",
+    "pt": "Julie Road Park Dog Off-Leash Area"
+   },
+   "suburb": "Ellen Grove",
+   "region": "brisbane",
+   "lat": -27.61394,
+   "lng": 152.93518,
+   "fenced": "yes",
+   "features": [],
+   "note": {
+    "en": "A fully fenced area of about 1,000 m² in Julie Road Park, with no lights, agility gear or small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 1.000 m² no Julie Road Park, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "bulimba-riverside-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Bulimba Riverside Park Dog Off-Leash Area",
+    "pt": "Bulimba Riverside Park Dog Off-Leash Area"
+   },
+   "suburb": "Bulimba",
+   "region": "brisbane",
+   "lat": -27.4539,
+   "lng": 153.05459,
+   "fenced": "yes",
+   "features": [],
+   "note": {
+    "en": "A fully fenced area of about 2,700 m² in Bulimba Riverside Park, with no lights, agility gear or small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 2.700 m² no Bulimba Riverside Park, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "emma-street-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Emma Street Park Dog Off-Leash Area",
+    "pt": "Emma Street Park Dog Off-Leash Area"
+   },
+   "suburb": "Kalinga",
+   "region": "brisbane",
+   "lat": -27.40823,
+   "lng": 153.0433,
+   "fenced": "no",
+   "features": [],
+   "note": {
+    "en": "An unfenced area of about 1.1 ha in Emma Street Park, beside Kedron Brook, with no lights, agility gear or small-dog section.",
+    "pt": "Área sem cerca de cerca de 1,1 ha no Emma Street Park, ao lado do Kedron Brook, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "dorrington-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Dorrington Park Dog Off-Leash Area",
+    "pt": "Dorrington Park Dog Off-Leash Area"
+   },
+   "suburb": "Ashgrove",
+   "region": "brisbane",
+   "lat": -27.43983,
+   "lng": 152.98695,
+   "fenced": "partly",
+   "features": [],
+   "note": {
+    "en": "A partly fenced area of about 6,100 m² in Dorrington Park, with no lights, agility gear or small-dog section.",
+    "pt": "Área parcialmente cercada de cerca de 6.100 m² no Dorrington Park, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "turquoise-place-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Turquoise Place Park Dog Off-Leash Area",
+    "pt": "Turquoise Place Park Dog Off-Leash Area"
+   },
+   "suburb": "Wavell Heights",
+   "region": "brisbane",
+   "lat": -27.38116,
+   "lng": 153.05313,
+   "fenced": "partly",
+   "features": [
+    "agility"
+   ],
+   "note": {
+    "en": "A partly fenced area of about 4,200 m² in Turquoise Place Park, with agility gear.",
+    "pt": "Área parcialmente cercada de cerca de 4.200 m² no Turquoise Place Park, com agility."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "calamvale-district-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Calamvale District Park Dog Off-Leash Area",
+    "pt": "Calamvale District Park Dog Off-Leash Area"
+   },
+   "suburb": "Calamvale",
+   "region": "brisbane",
+   "lat": -27.62174,
+   "lng": 153.03735,
+   "fenced": "yes",
+   "features": [],
+   "note": {
+    "en": "A fully fenced area of about 2,900 m² in Calamvale District Park, off Formby Street, with no lights, agility gear or small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 2.900 m² no Calamvale District Park, na Formby Street, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "carindale-recreation-reserve-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Carindale Recreation Reserve Dog Off-Leash Area",
+    "pt": "Carindale Recreation Reserve Dog Off-Leash Area"
+   },
+   "suburb": "Carindale",
+   "region": "brisbane",
+   "lat": -27.49825,
+   "lng": 153.10954,
+   "fenced": "yes",
+   "features": [],
+   "note": {
+    "en": "A fully fenced area of about 2,000 m² in Carindale Recreation Reserve, with no lights, agility gear or small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 2.000 m² no Carindale Recreation Reserve, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "wally-tate-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Wally Tate Park Dog Off-Leash Area",
+    "pt": "Wally Tate Park Dog Off-Leash Area"
+   },
+   "suburb": "Kuraby",
+   "region": "brisbane",
+   "lat": -27.60207,
+   "lng": 153.0905,
+   "fenced": "yes",
+   "features": [],
+   "note": {
+    "en": "A fully fenced area of about 7,700 m² in Wally Tate Park, with no lights, agility gear or small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 7.700 m² no Wally Tate Park, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "martindale-street-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Martindale Street Park Dog Off-Leash Area",
+    "pt": "Martindale Street Park Dog Off-Leash Area"
+   },
+   "suburb": "Chermside West",
+   "region": "brisbane",
+   "lat": -27.3775,
+   "lng": 153.00301,
+   "fenced": "yes",
+   "features": [],
+   "note": {
+    "en": "A fully fenced area of about 1,900 m² in Martindale Street Park, with no lights, agility gear or small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 1.900 m² no Martindale Street Park, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "englefield-road-park-nos-35-47-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Englefield Road Park (Nos.35-47) Dog Off-Leash Area",
+    "pt": "Englefield Road Park (Nos.35-47) Dog Off-Leash Area"
+   },
+   "suburb": "Oxley",
+   "region": "brisbane",
+   "lat": -27.55707,
+   "lng": 152.97492,
+   "fenced": "yes",
+   "features": [
+    "agility",
+    "small-dogs",
+    "lights"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 3,300 m² in Englefield Road Park (Nos.35-47), with lights, agility gear and a small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 3.300 m² no Englefield Road Park (Nos.35-47), com iluminação, agility e setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "sheriff-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Sheriff Park Dog Off-Leash Area",
+    "pt": "Sheriff Park Dog Off-Leash Area"
+   },
+   "suburb": "Wakerley",
+   "region": "brisbane",
+   "lat": -27.48735,
+   "lng": 153.16261,
+   "fenced": "yes",
+   "features": [
+    "small-dogs"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 1,600 m² in Sheriff Park, off Habitat Drive, with a small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 1.600 m² no Sheriff Park, na Habitat Drive, com setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "ducie-street-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Ducie Street Park Dog Off-Leash Area",
+    "pt": "Ducie Street Park Dog Off-Leash Area"
+   },
+   "suburb": "Darra",
+   "region": "brisbane",
+   "lat": -27.57283,
+   "lng": 152.9511,
+   "fenced": "yes",
+   "features": [
+    "agility"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 2,500 m² in Ducie Street Park, off Ebrington Street, with agility gear.",
+    "pt": "Área totalmente cercada de cerca de 2.500 m² no Ducie Street Park, na Ebrington Street, com agility."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "bradbury-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Bradbury Park Dog Off-Leash Area",
+    "pt": "Bradbury Park Dog Off-Leash Area"
+   },
+   "suburb": "Kedron",
+   "region": "brisbane",
+   "lat": -27.39892,
+   "lng": 153.02762,
+   "fenced": "yes",
+   "features": [
+    "agility",
+    "small-dogs"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 3,700 m² in Bradbury Park, with agility gear and a small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 3.700 m² no Bradbury Park, com agility e setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "upper-kedron-recreation-reserve-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Upper Kedron Recreation Reserve Dog Off-Leash Area",
+    "pt": "Upper Kedron Recreation Reserve Dog Off-Leash Area"
+   },
+   "suburb": "Upper Kedron",
+   "region": "brisbane",
+   "lat": -27.4117,
+   "lng": 152.92357,
+   "fenced": "yes",
+   "features": [
+    "small-dogs"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 4,300 m² in Upper Kedron Recreation Reserve, off Charolais Crescent, with a small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 4.300 m² no Upper Kedron Recreation Reserve, na Charolais Crescent, com setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "downfall-creek-reserve-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Downfall Creek Reserve Dog Off-Leash Area",
+    "pt": "Downfall Creek Reserve Dog Off-Leash Area"
+   },
+   "suburb": "Virginia",
+   "region": "brisbane",
+   "lat": -27.38268,
+   "lng": 153.05649,
+   "fenced": "no",
+   "features": [],
+   "note": {
+    "en": "An unfenced area of about 7,500 m² in Downfall Creek Reserve, with no lights, agility gear or small-dog section.",
+    "pt": "Área sem cerca de cerca de 7.500 m² no Downfall Creek Reserve, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "kev-hooper-memorial-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Kev Hooper Memorial Park Dog Off-Leash Area",
+    "pt": "Kev Hooper Memorial Park Dog Off-Leash Area"
+   },
+   "suburb": "Inala",
+   "region": "brisbane",
+   "lat": -27.59194,
+   "lng": 152.97426,
+   "fenced": "yes",
+   "features": [],
+   "note": {
+    "en": "A fully fenced area of about 1,900 m² in Kev Hooper Memorial Park, off Hyacinth Street, with no lights, agility gear or small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 1.900 m² no Kev Hooper Memorial Park, na Hyacinth Street, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "glenefer-street-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Glenefer Street Park Dog Off-Leash Area",
+    "pt": "Glenefer Street Park Dog Off-Leash Area"
+   },
+   "suburb": "Runcorn",
+   "region": "brisbane",
+   "lat": -27.60099,
+   "lng": 153.06976,
+   "fenced": "yes",
+   "features": [
+    "agility",
+    "small-dogs"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 2,000 m² in Glenefer Street Park, with agility gear and a small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 2.000 m² no Glenefer Street Park, com agility e setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "ashridge-road-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Ashridge Road Park Dog Off-Leash Area",
+    "pt": "Ashridge Road Park Dog Off-Leash Area"
+   },
+   "suburb": "Darra",
+   "region": "brisbane",
+   "lat": -27.55908,
+   "lng": 152.95341,
+   "fenced": "yes",
+   "features": [
+    "lights"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 1,500 m² in Ashridge Road Park, with lights.",
+    "pt": "Área totalmente cercada de cerca de 1.500 m² no Ashridge Road Park, com iluminação."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "hickey-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Hickey Park Dog Off-Leash Area",
+    "pt": "Hickey Park Dog Off-Leash Area"
+   },
+   "suburb": "Stafford",
+   "region": "brisbane",
+   "lat": -27.41658,
+   "lng": 153.02169,
+   "fenced": "yes",
+   "features": [],
+   "note": {
+    "en": "A fully fenced area of about 1,900 m² in Hickey Park, with no lights, agility gear or small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 1.900 m² no Hickey Park, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "ekibin-park-east-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Ekibin Park East Dog Off-Leash Area",
+    "pt": "Ekibin Park East Dog Off-Leash Area"
+   },
+   "suburb": "Greenslopes",
+   "region": "brisbane",
+   "lat": -27.50801,
+   "lng": 153.04082,
+   "fenced": "yes",
+   "features": [],
+   "note": {
+    "en": "A fully fenced area of about 1,900 m² in Ekibin Park East, off Victoria Terrace, with no lights, agility gear or small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 1.900 m² no Ekibin Park East, na Victoria Terrace, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "moss-road-no-42-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Moss Road (No 42) Park Dog Off-Leash Area",
+    "pt": "Moss Road (No 42) Park Dog Off-Leash Area"
+   },
+   "suburb": "Wakerley",
+   "region": "brisbane",
+   "lat": -27.48086,
+   "lng": 153.1626,
+   "fenced": "yes",
+   "features": [],
+   "note": {
+    "en": "A fully fenced area of about 1,100 m² in Moss Road (No 42) Park, off Watervale Parade, with no lights, agility gear or small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 1.100 m² no Moss Road (No 42) Park, na Watervale Parade, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "mortimer-road-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Mortimer Road Park Dog Off-Leash Area",
+    "pt": "Mortimer Road Park Dog Off-Leash Area"
+   },
+   "suburb": "Acacia Ridge",
+   "region": "brisbane",
+   "lat": -27.57802,
+   "lng": 153.01627,
+   "fenced": "yes",
+   "features": [
+    "small-dogs"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 2,500 m² in Mortimer Road Park, with a small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 2.500 m² no Mortimer Road Park, com setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "blackbutt-place-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Blackbutt Place Park Dog Off-Leash Area",
+    "pt": "Blackbutt Place Park Dog Off-Leash Area"
+   },
+   "suburb": "Brookfield",
+   "region": "brisbane",
+   "lat": -27.50361,
+   "lng": 152.93066,
+   "fenced": "yes",
+   "features": [],
+   "note": {
+    "en": "A fully fenced area of about 2,200 m² in Blackbutt Place Park, off Kensington Circuit, with no lights, agility gear or small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 2.200 m² no Blackbutt Place Park, na Kensington Circuit, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "pask-family-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Pask Family Park Dog Off-Leash Area",
+    "pt": "Pask Family Park Dog Off-Leash Area"
+   },
+   "suburb": "Rochedale",
+   "region": "brisbane",
+   "lat": -27.57342,
+   "lng": 153.11615,
+   "fenced": "yes",
+   "features": [],
+   "note": {
+    "en": "A fully fenced area of about 1,300 m² in Pask Family Park, with no lights, agility gear or small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 1.300 m² no Pask Family Park, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "evelyn-road-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Evelyn Road Park Dog Off-Leash Area",
+    "pt": "Evelyn Road Park Dog Off-Leash Area"
+   },
+   "suburb": "Wynnum West",
+   "region": "brisbane",
+   "lat": -27.45178,
+   "lng": 153.14473,
+   "fenced": "yes",
+   "features": [],
+   "note": {
+    "en": "A fully fenced area of about 1,800 m² in Evelyn Road Park, with no lights, agility gear or small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 1.800 m² no Evelyn Road Park, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "mulbeam-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Mulbeam Park Dog Off-Leash Area",
+    "pt": "Mulbeam Park Dog Off-Leash Area"
+   },
+   "suburb": "Boondall",
+   "region": "brisbane",
+   "lat": -27.35202,
+   "lng": 153.05334,
+   "fenced": "yes",
+   "features": [
+    "agility",
+    "lights"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 1,500 m² in Mulbeam Park, with lights and agility gear.",
+    "pt": "Área totalmente cercada de cerca de 1.500 m² no Mulbeam Park, com iluminação e agility."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "jack-pyle-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Jack Pyle Park Dog Off-Leash Area",
+    "pt": "Jack Pyle Park Dog Off-Leash Area"
+   },
+   "suburb": "Sunnybank Hills",
+   "region": "brisbane",
+   "lat": -27.60258,
+   "lng": 153.06287,
+   "fenced": "yes",
+   "features": [],
+   "note": {
+    "en": "A fully fenced area of about 1,100 m² in Jack Pyle Park, with no lights, agility gear or small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 1.100 m² no Jack Pyle Park, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "evergreen-place-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Evergreen Place Park Dog Off-Leash Area",
+    "pt": "Evergreen Place Park Dog Off-Leash Area"
+   },
+   "suburb": "Murarrie",
+   "region": "brisbane",
+   "lat": -27.46515,
+   "lng": 153.09342,
+   "fenced": "yes",
+   "features": [
+    "small-dogs"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 2,900 m² in Evergreen Place Park, off Rosewood Place, with a small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 2.900 m² no Evergreen Place Park, na Rosewood Place, com setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "berkshire-crescent-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Berkshire Crescent Park Dog Off-Leash Area",
+    "pt": "Berkshire Crescent Park Dog Off-Leash Area"
+   },
+   "suburb": "Wishart",
+   "region": "brisbane",
+   "lat": -27.54874,
+   "lng": 153.09927,
+   "fenced": "yes",
+   "features": [],
+   "note": {
+    "en": "A fully fenced area of about 1,100 m² in Berkshire Crescent Park, with no lights, agility gear or small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 1.100 m² no Berkshire Crescent Park, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "ivory-street-park-road-reserve-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Ivory Street Park (Road Reserve) Dog Off-Leash Area",
+    "pt": "Ivory Street Park (Road Reserve) Dog Off-Leash Area"
+   },
+   "suburb": "Fortitude Valley",
+   "region": "brisbane",
+   "lat": -27.46002,
+   "lng": 153.03529,
+   "fenced": "yes",
+   "features": [
+    "lights"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 1,700 m² in Ivory Street Park (Road Reserve), with lights.",
+    "pt": "Área totalmente cercada de cerca de 1.700 m² no Ivory Street Park (Road Reserve), com iluminação."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "webster-road-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Webster Road Park Dog Off-Leash Area",
+    "pt": "Webster Road Park Dog Off-Leash Area"
+   },
+   "suburb": "Stafford Heights",
+   "region": "brisbane",
+   "lat": -27.39464,
+   "lng": 153.01927,
+   "fenced": "yes",
+   "features": [],
+   "note": {
+    "en": "A fully fenced area of about 1,100 m² in Webster Road Park, with no lights, agility gear or small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 1.100 m² no Webster Road Park, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "northgate-reserve-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Northgate Reserve Dog Off-Leash Area",
+    "pt": "Northgate Reserve Dog Off-Leash Area"
+   },
+   "suburb": "Northgate",
+   "region": "brisbane",
+   "lat": -27.39705,
+   "lng": 153.07232,
+   "fenced": "yes",
+   "features": [
+    "agility"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 2,400 m² in Northgate Reserve, off Cambage Road, with agility gear.",
+    "pt": "Área totalmente cercada de cerca de 2.400 m² no Northgate Reserve, na Cambage Road, com agility."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "nudgee-waterhole-reserve-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Nudgee Waterhole Reserve Dog Off-Leash Area",
+    "pt": "Nudgee Waterhole Reserve Dog Off-Leash Area"
+   },
+   "suburb": "Nudgee",
+   "region": "brisbane",
+   "lat": -27.37634,
+   "lng": 153.09353,
+   "fenced": "yes",
+   "features": [],
+   "note": {
+    "en": "A fully fenced area of about 4,800 m² in Nudgee Waterhole Reserve, with no lights, agility gear or small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 4.800 m² no Nudgee Waterhole Reserve, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "merri-merri-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Merri Merri Park Dog Off-Leash Area",
+    "pt": "Merri Merri Park Dog Off-Leash Area"
+   },
+   "suburb": "Chapel Hill",
+   "region": "brisbane",
+   "lat": -27.48409,
+   "lng": 152.93975,
+   "fenced": "yes",
+   "features": [],
+   "note": {
+    "en": "A fully fenced area of about 2,700 m² in Merri Merri Park, off Greenford Street, with no lights, agility gear or small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 2.700 m² no Merri Merri Park, na Greenford Street, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "pallara-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Pallara Park Dog Off-Leash Area",
+    "pt": "Pallara Park Dog Off-Leash Area"
+   },
+   "suburb": "Pallara",
+   "region": "brisbane",
+   "lat": -27.60934,
+   "lng": 153.01224,
+   "fenced": "yes",
+   "features": [
+    "agility",
+    "small-dogs"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 3,800 m² in Pallara Park, off Brookbent Road, with agility gear and a small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 3.800 m² no Pallara Park, na Brookbent Road, com agility e setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "woogaroo-reserve-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Woogaroo Reserve Dog Off-Leash Area",
+    "pt": "Woogaroo Reserve Dog Off-Leash Area"
+   },
+   "suburb": "Forest Lake",
+   "region": "brisbane",
+   "lat": -27.63079,
+   "lng": 152.97779,
+   "fenced": "yes",
+   "features": [],
+   "note": {
+    "en": "A fully fenced area of about 1,400 m² in Woogaroo Reserve, with no lights, agility gear or small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 1.400 m² no Woogaroo Reserve, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "sanananda-street-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Sanananda Street Park Dog Off-Leash Area",
+    "pt": "Sanananda Street Park Dog Off-Leash Area"
+   },
+   "suburb": "Darra",
+   "region": "brisbane",
+   "lat": -27.57448,
+   "lng": 152.94371,
+   "fenced": "yes",
+   "features": [],
+   "note": {
+    "en": "A fully fenced area of about 2,200 m² in Sanananda Street Park, with no lights, agility gear or small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 2.200 m² no Sanananda Street Park, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "ascot-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Ascot Park Dog Off-Leash Area",
+    "pt": "Ascot Park Dog Off-Leash Area"
+   },
+   "suburb": "Ascot",
+   "region": "brisbane",
+   "lat": -27.42872,
+   "lng": 153.06268,
+   "fenced": "yes",
+   "features": [],
+   "note": {
+    "en": "A fully fenced area of about 850 m² in Ascot Park, off Kitchener Road, with no lights, agility gear or small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 850 m² no Ascot Park, na Kitchener Road, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "old-shoreline-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Old Shoreline Park Dog Off-Leash Area",
+    "pt": "Old Shoreline Park Dog Off-Leash Area"
+   },
+   "suburb": "Hamilton",
+   "region": "brisbane",
+   "lat": -27.44062,
+   "lng": 153.08453,
+   "fenced": "yes",
+   "features": [],
+   "note": {
+    "en": "A fully fenced area of about 1,700 m² in Old Shoreline Park, with no lights, agility gear or small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 1.700 m² no Old Shoreline Park, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "rotary-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Rotary Park Dog Off-Leash Area",
+    "pt": "Rotary Park Dog Off-Leash Area"
+   },
+   "suburb": "Heathwood",
+   "region": "brisbane",
+   "lat": -27.63225,
+   "lng": 152.98677,
+   "fenced": "partly",
+   "features": [
+    "lights"
+   ],
+   "note": {
+    "en": "A partly fenced area of about 4,400 m² in Rotary Park, off Berkshire Place, with lights.",
+    "pt": "Área parcialmente cercada de cerca de 4.400 m² no Rotary Park, na Berkshire Place, com iluminação."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "bill-brown-sports-reserve-telegraph-road-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Bill Brown Sports Reserve Dog Off-Leash Area (Telegraph Road)",
+    "pt": "Bill Brown Sports Reserve Dog Off-Leash Area (Telegraph Road)"
+   },
+   "suburb": "Fitzgibbon",
+   "region": "brisbane",
+   "lat": -27.33361,
+   "lng": 153.04129,
+   "fenced": "yes",
+   "features": [
+    "small-dogs"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 3,500 m² in Bill Brown Sports Reserve, off Telegraph Road, with a small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 3.500 m² no Bill Brown Sports Reserve, na Telegraph Road, com setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "ming-shan-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Ming-Shan Park Dog Off-Leash Area",
+    "pt": "Ming-Shan Park Dog Off-Leash Area"
+   },
+   "suburb": "Calamvale",
+   "region": "brisbane",
+   "lat": -27.62716,
+   "lng": 153.05472,
+   "fenced": "yes",
+   "features": [],
+   "note": {
+    "en": "A fully fenced area of about 890 m² in Ming-Shan Park, off Golden Avenue, with no lights, agility gear or small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 890 m² no Ming-Shan Park, na Golden Avenue, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "pardalote-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Pardalote Park Dog Off-Leash Area",
+    "pt": "Pardalote Park Dog Off-Leash Area"
+   },
+   "suburb": "Algester",
+   "region": "brisbane",
+   "lat": -27.60687,
+   "lng": 153.0405,
+   "fenced": "yes",
+   "features": [],
+   "note": {
+    "en": "A fully fenced area of about 500 m² in Pardalote Park, with no lights, agility gear or small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 500 m² no Pardalote Park, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "george-scarlett-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "George Scarlett Park Dog Off-Leash Area",
+    "pt": "George Scarlett Park Dog Off-Leash Area"
+   },
+   "suburb": "Corinda",
+   "region": "brisbane",
+   "lat": -27.54841,
+   "lng": 152.9844,
+   "fenced": "yes",
+   "features": [
+    "agility",
+    "small-dogs",
+    "lights"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 3,700 m² in George Scarlett Park, off Pratten Street, with lights, agility gear and a small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 3.700 m² no George Scarlett Park, na Pratten Street, com iluminação, agility e setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "hyde-road-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Hyde Road Park Dog Off-Leash Area",
+    "pt": "Hyde Road Park Dog Off-Leash Area"
+   },
+   "suburb": "Yeronga",
+   "region": "brisbane",
+   "lat": -27.51184,
+   "lng": 153.01511,
+   "fenced": "yes",
+   "features": [
+    "agility",
+    "lights"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 3,500 m² in Hyde Road Park, off Venner Road, with lights and agility gear.",
+    "pt": "Área totalmente cercada de cerca de 3.500 m² no Hyde Road Park, na Venner Road, com iluminação e agility."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "orleigh-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Orleigh Park Dog Off-Leash Area",
+    "pt": "Orleigh Park Dog Off-Leash Area"
+   },
+   "suburb": "West End",
+   "region": "brisbane",
+   "lat": -27.48719,
+   "lng": 152.99679,
+   "fenced": "yes",
+   "features": [
+    "small-dogs"
+   ],
+   "note": {
+    "en": "A fully fenced area of about 1,500 m² in Orleigh Park, off Hill End Terrace, with a small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 1.500 m² no Orleigh Park, na Hill End Terrace, com setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "byrne-s-paddock-park-dog-park",
+   "kind": "park",
+   "name": {
+    "en": "Byrne's Paddock Park Dog Off-Leash Area",
+    "pt": "Byrne's Paddock Park Dog Off-Leash Area"
+   },
+   "suburb": "Windsor",
+   "region": "brisbane",
+   "lat": -27.44028,
+   "lng": 153.03172,
+   "fenced": "yes",
+   "features": [],
+   "note": {
+    "en": "A fully fenced area of about 2,600 m² in Byrne's Paddock Park, with no lights, agility gear or small-dog section.",
+    "pt": "Área totalmente cercada de cerca de 2.600 m² no Byrne's Paddock Park, sem iluminação, agility ou setor para cães pequenos."
+   },
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
    "slug": "bunya-dog-park",
    "kind": "park",
    "name": {
@@ -1754,5 +5250,5 @@
    "u": "https://www.brisbane.qld.gov.au/parks-and-recreation/parks-and-greenspaces/find-park-facilities-and-locations/victoria-park-barrambin"
   }
  ],
- "checked": "2026-12-06"
+ "checked": "2026-12-07"
 }
