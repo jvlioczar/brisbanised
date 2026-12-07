@@ -862,6 +862,7 @@ table.edu-t td small,.her-list li small{text-transform:none;font-family:inherit;
 .hs-in::-webkit-scrollbar{display:none}
 .hs{display:flex;align-items:baseline;gap:7px;padding:0 16px;border-left:1px solid rgba(255,255,255,.16);color:#fff;flex:none;line-height:var(--strip)}
 .hs:first-child{padding-left:0;border-left:0}
+.hs:last-child{padding-right:0}
 /* centred, but still scrollable from the first item when the strip is wider than the screen */
 .hs-in::before,.hs-in::after{content:'';margin:auto}
 a.hs:hover,.hs a:hover{text-decoration:none;color:var(--sun)}
@@ -884,7 +885,8 @@ a.hs-k{color:#a9b4d8}
 .foot-bv a{color:var(--sun)}
 @media (max-width:1280px){.hs-sub{display:none}}
 @media (max-width:1100px){.hs-next{flex:none}.hs-next .hs-v{overflow:visible}}
-@media (max-width:700px){.hs-next{display:none}}
+@media (max-width:700px){.hs-next{display:none}
+.hstrip .hs-fx{padding-right:0}}
 @media (max-width:700px){.hs-wx .hs-k,.hs-time .hs-k{display:none}.hs{padding:0 12px}}
 @media print{.hstrip{display:none}}
 .dog-t td small.src-n{display:inline;margin:0 0 0 .3em}.dog-t td small.src-n a{font-size:.85em}
