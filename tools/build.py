@@ -45,6 +45,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from music_page import music_page, music_index, music_llms, check_music, MUSIC  # noqa: E402
 from numbers_page import numbers_page, numbers_llms, check_numbers  # noqa: E402
+from roadtrip_page import roadtrip_page, roadtrip_llms, check_roadtrip  # noqa: E402
 from skate_page import skate_page, skate_index, skate_llms, skate_map_items, check_skate, page_slugs as skate_page_slugs  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -173,6 +174,7 @@ ROUTES = {
     'skate':     {'en': 'skate-parks-and-bmx-tracks.html', 'pt': 'pt/pistas-de-skate-e-bmx.html'},
     'events':    {'en': 'events.html',       'pt': 'pt/eventos.html'},
     'bucket':    {'en': 'bucket-list.html',  'pt': 'pt/bucket-list.html'},
+    'roadtrip':  {'en': 'australia-road-trip-calendar.html', 'pt': 'pt/calendario-de-road-trip-pela-australia.html'},
     'map':       {'en': 'map.html',          'pt': 'pt/mapa.html'},
     'live':      {'en': 'living.html',       'pt': 'pt/viver.html'},
     'transport': {'en': 'transport.html',    'pt': 'pt/transporte.html'},
@@ -194,7 +196,7 @@ DIRS = {'place': {'en': 'places', 'pt': 'pt/lugares'}, 'event': {'en': 'events',
 ITEMS = {'place': PLACES, 'event': EVENTS, 'post': POSTS, 'wildlife': ANIMAL_LIST, 'flora': PLANT_LIST, 'suburb': LOCS, 'beyond': NBS, 'council': GEO['lgas'], 'major': MAJOR_LIST}
 NAV_GROUPS = {
     'know': ['numbers', 'history', 'facts', 'heritage', 'geography', 'buildings', 'people', 'music', 'climate', 'wildlife', 'flora', 'sites'],
-    'do': ['visit', 'places', 'parks', 'beaches', 'lookouts', 'museums', 'art', 'entertainment', 'dining', 'shopping', 'sport', 'skate', 'dogs', 'events', 'bucket', 'map'],
+    'do': ['visit', 'places', 'parks', 'beaches', 'lookouts', 'museums', 'art', 'entertainment', 'dining', 'shopping', 'sport', 'skate', 'dogs', 'events', 'bucket', 'roadtrip', 'map'],
     'live': ['live', 'calendar', 'transport', 'driving', 'weather', 'work', 'education', 'taxes', 'documents', 'waste', 'news'],
 }
 PILLAR_OF = {k: p for p, ks in NAV_GROUPS.items() for k in ks}
@@ -723,8 +725,8 @@ def visit_page(lang):
     best.sort(key=lambda p: (0 if place_img(p['slug']) else 1, p.get('bucket_order', 99)))
     start = ''.join(place_card(p, lang, path, 'feature' if i == 0 else '') for i, p in enumerate(best[:7]))
     tiles = []
-    for s in SECTIONS + ['skate', 'dogs', 'events', 'bucket', 'map']:
-        n = len(sec_items(s)) if s in SECTIONS else {'events': len(EVENTS), 'bucket': len(bucket_items()), 'dogs': len(DOGS['rows']), 'skate': len(SKATE_ROWS)}.get(s, len(PLACES))
+    for s in SECTIONS + ['skate', 'dogs', 'events', 'bucket', 'roadtrip', 'map']:
+        n = len(sec_items(s)) if s in SECTIONS else {'events': len(EVENTS), 'bucket': len(bucket_items()), 'dogs': len(DOGS['rows']), 'skate': len(SKATE_ROWS), 'roadtrip': 12}.get(s, len(PLACES))
         cover = section_cover(s) if s in SECTIONS else None
         bg = f' style="--tile-img:url({rel}{cover["src"]})"' if cover else ''
         tiles.append(f'<a class="tile {s}{" has-img" if cover else ""}" href="{rel}{ROUTES[s][lang]}"{bg}><b>{n}</b><span>{esc(nav_label(s, lang))}</span></a>')
@@ -2442,6 +2444,7 @@ def llms():
     out += music_llms()
     out += numbers_llms()
     out += skate_llms()
+    out += roadtrip_llms()
     out.append(f"\n## {nav_label('dogs', 'en')} ({BASE}{ROUTES['dogs']['en']})\n")
     out += [f"- {T(x['name'], 'en')} ({'dog beach' if x['kind'] == 'beach' else 'dog park'}, {x.get('suburb', '')}): {T(x.get('note'), 'en')}" for x in DOGS['rows']]
     out.append(f"\n## {nav_label('events', 'en')} ({BASE}{ROUTES['events']['en']})\n")
@@ -2548,7 +2551,7 @@ def check_people():
 
 
 def main():
-    probs = check() + check_subtxt() + check_people() + check_music() + check_numbers() + check_skate() + [f'skate: no place {sl}' for sl in skate_page_slugs() if sl not in {p['slug'] for p in PLACES}]
+    probs = check() + check_subtxt() + check_people() + check_music() + check_numbers() + check_skate() + check_roadtrip(B=sys.modules[__name__]) + [f'skate: no place {sl}' for sl in skate_page_slugs() if sl not in {p['slug'] for p in PLACES}]
     for p in probs:
         print('WARN', p)
     clean()
@@ -2586,6 +2589,7 @@ def main():
         education_page(lg)
         dogs_page(lg)
         skate_page(lg)
+        roadtrip_page(lg)
         heritage_page(lg)
         facts_page(lg)
         buildings_page(lg)

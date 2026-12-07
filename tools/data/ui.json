@@ -84,6 +84,10 @@
       "en": "Bucket list",
       "pt": "Bucket list"
     },
+    "roadtrip": {
+      "en": "Road-trip calendar",
+      "pt": "Calendário de road trip"
+    },
     "map": {
       "en": "Map",
       "pt": "Mapa"
@@ -235,6 +239,7 @@
     "museums": "do",
     "events": "do",
     "bucket": "do",
+    "roadtrip": "do",
     "map": "do",
     "live": "live",
     "transport": "live",
@@ -298,6 +303,10 @@
     "bucket": {
       "en": "Printable checklists of things to do in Brisbane. Pick the essentials or a whole category, then print it or save it as a PDF or an image, and tick things off by hand.",
       "pt": "Listas para imprimir do que fazer em Brisbane. Escolha os essenciais ou uma categoria inteira, imprima ou salve em PDF ou imagem, e vá marcando à mão."
+    },
+    "roadtrip": {
+      "en": "A viral calendar says which Australian coast to drive in each month. We checked all twelve against tourism bodies and the Bureau of Meteorology, then added where to stop and how to get there from Brisbane.",
+      "pt": "Um calendário que viralizou diz qual litoral da Austrália percorrer em cada mês. Checamos os doze com os órgãos de turismo e o Bureau of Meteorology e acrescentamos onde parar e como chegar saindo de Brisbane."
     },
     "sites": {
       "en": "The best websites about Brisbane, by category: references, guides, news, government, transport, weather and events. Not only this guide matters; these are the places we check too.",
@@ -1740,6 +1749,10 @@
     "bucket": {
       "en": "Brisbane bucket list: printable checklists by category (PDF or image)",
       "pt": "Bucket list de Brisbane: listas para imprimir por categoria (PDF ou imagem)"
+    },
+    "roadtrip": {
+      "en": "Australian road-trip calendar: the best month for each coast",
+      "pt": "Calendário de road trip pela Austrália: o melhor mês para cada litoral"
     },
     "map": {
       "en": "Map of Brisbane attractions, parks, beaches and museums",

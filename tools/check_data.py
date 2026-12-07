@@ -202,6 +202,13 @@ def main(path):
         sources(data.get('sources'), 'skate', probs)
         probs += check_skate(data)
         print(f'{len(data.get("rows") or [])} rows')
+    elif name == 'roadtrip.json':  # Australian road-trip calendar: the checks live next to the page (tools/roadtrip_page.py)
+        sys.path.insert(0, HERE)
+        from roadtrip_page import check_roadtrip
+        probs += check_roadtrip(data)
+        print(f'{len(data.get("months") or [])} months')
+    elif name == 'au_map.json':  # Australia outline for the road-trip map
+        if sorted(data.get('states', {})) != sorted(['WA', 'NT', 'SA', 'QLD', 'NSW', 'VIC', 'TAS', 'ACT']): probs.append('au_map: states missing')
     elif isinstance(data, dict) and 'neighbours' in data:
         check_neighbours(data, probs)
     elif isinstance(data, list):

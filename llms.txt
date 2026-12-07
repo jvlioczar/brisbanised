@@ -892,6 +892,21 @@ English at the root, Portuguese under /pt/. Every entry cites its sources.
 - Redland Youth Plaza (Capalaba skate park) (Skate, Capalaba): 1 Banfield Lane, Capalaba
 - Sutton Park Skate Park (Skate, Brassall): Sutton Park, Brassall
 
+## Road-trip calendar (https://brisbanised.com/australia-road-trip-calendar.html)
+
+- January: Victoria's coast (VIC), good month; best December to March (quieter in February and March, once school is back). Stops: Torquay, Erskine Falls, Cape Otway Lightstation, Twelve Apostles and Loch Ard Gorge, Wilsons Promontory National Park.
+- February: NSW Pacific Coast (NSW), works, not the best; best September to November. Stops: Cape Byron, Yuraygir National Park, Solitary Islands Marine Park, Port Macquarie Coastal Walk, Tomaree Head, Port Stephens.
+- March: Southeast Queensland (QLD), works, not the best; best April to September. Stops: Springbrook National Park, Lamington National Park, Burleigh Head National Park, Glass House Mountains National Park, Noosa National Park, Minjerribah (North Stradbroke Island), Mulgumpin (Moreton Island), K'gari.
+- April: Northeast Queensland (Tropical North) (QLD), works, not the best; best May to October. Stops: Barron Gorge National Park, Atherton Tablelands Waterfall Circuit, Mossman Gorge (Daintree National Park), Cape Tribulation, Four Mile Beach, Port Douglas, Wallaman Falls (Girringun National Park), Magnetic Island, Whitehaven Beach and Hill Inlet.
+- May: The Red Centre (NT), good month; best April to September (May to September for walking at Uluru). Stops: Uluru, Kata Tjuta, Kings Canyon (Watarrka National Park), Ormiston Gorge (Tjoritja / West MacDonnell National Park), Alice Springs Telegraph Station Historical Reserve.
+- June: The Top End (Northern Territory) (NT), good month; best May to October (June to August for Kakadu). Stops: Litchfield National Park, Ubirr (Kakadu National Park), Burrungkuy (Nourlangie), Kakadu National Park, Nitmiluk Gorge (Nitmiluk National Park), Leliyn (Edith Falls), Nitmiluk National Park.
+- July: North WA: the Kimberley (WA), good month; best May to September (the dry season). Stops: Cable Beach, Broome, Gibb River Road, Bandilngan (Windjana Gorge) National Park, Purnululu National Park (Bungle Bungle Range), Horizontal Falls, Talbot Bay.
+- August: Northwest WA: the Coral Coast and Pilbara (WA), good month; best April to October. Stops: Cape Range National Park, Coral Bay, Dales Gorge, Karijini National Park, Oxers Lookout, Karijini National Park, Hamelin Pool, Shark Bay.
+- September: Southwest WA: Margaret River region (WA), good month; best September to November (spring). Stops: Busselton Jetty, Cape to Cape Track (Cape Naturaliste), Boranup Forest Drive, Cape Leeuwin Lighthouse, Augusta.
+- October: South coast WA: Esperance to Albany (WA), good month; best August to November (spring wildflowers); December to February for warm beach days. Stops: Great Ocean Drive and Twilight Beach, Lucky Bay, Cape Le Grand National Park, Frenchman Peak, Cape Le Grand National Park, The Gap and Natural Bridge, Torndirrup National Park, Greens Pool and Elephant Rocks, William Bay National Park.
+- November: South Australia's coast (SA), good month; best September to November and March to May (summer for beach days). Stops: Deep Creek National Park, Remarkable Rocks, Flinders Chase National Park, Dhilba Guuranda-Innes National Park, Murphy's Haystacks.
+- December: Tasmania (TAS), good month; best December to March. Stops: Maria Island National Park, Wineglass Bay Lookout, Freycinet National Park, Bay of Fires, Cradle Mountain–Lake St Clair National Park, Port Arthur Historic Site.
+
 ## Dog parks and beaches (https://brisbanised.com/dog-parks-and-beaches.html)
 
 - Manly Foreshore Dog Off-Leash Area (dog beach, Manly): A short sandy strip at the end of Davenport Drive, between two rock walls; it began as a 2019 trial and is now permanent, and dogs go back on the leash elsewhere on the foreshore.
@@ -1205,6 +1220,7 @@ English at the root, Portuguese under /pt/. Every entry cites its sources.
 - [Dog parks and beaches](https://brisbanised.com/dog-parks-and-beaches.html)
 - [Major events](https://brisbanised.com/events.html)
 - [Bucket list](https://brisbanised.com/bucket-list.html)
+- [Road-trip calendar](https://brisbanised.com/australia-road-trip-calendar.html)
 - [Map](https://brisbanised.com/map.html)
 - [Living in Brisbane](https://brisbanised.com/living.html)
 - [City calendar](https://brisbanised.com/calendar.html)

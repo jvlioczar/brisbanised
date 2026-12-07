@@ -1,0 +1,2055 @@
+{
+ "intro": {
+  "en": "A calendar keeps doing the rounds on social media: twelve months, twelve stretches of Australian coast and outback, one big loop around the country. It is a lovely idea, so we checked it month by month against what the state tourism bodies, the national parks and the Bureau of Meteorology say.\n\nThe verdict: nine months hold up and three work with caveats. The weak spots are the late-summer months on the east coast. February on the New South Wales north coast falls in that coast's wettest stretch, and March in South East Queensland and April in the tropical north both sit at the wet end of summer, inside the cyclone season. Each card below gives the verdict, the better months, the average weather at the nearest Bureau station, places worth the stop and how to get there from Brisbane. Queensland gets the most stops, because it is our home state, and wherever a place has its own page on Brisbanised, the card links to it.\n\nThe weather figures are long-term averages, not forecasts. Roads, parks and flights change from year to year, so check the alerts before you set off.",
+  "pt": "Um calendário vive circulando nas redes sociais: doze meses, doze trechos do litoral e do interior da Austrália, uma grande volta pelo país. A ideia é ótima, então checamos mês a mês o que dizem os órgãos de turismo dos estados, os parques nacionais e o Bureau of Meteorology.\n\nO veredito: nove meses se sustentam e três funcionam com ressalvas. Os pontos fracos são os fins de verão na costa leste. Fevereiro no litoral norte de New South Wales cai no período mais chuvoso daquela costa, e março no Sudeste de Queensland e abril no norte tropical ficam no fim chuvoso do verão, dentro da temporada de ciclones. Cada card abaixo traz o veredito, os meses melhores, a média do clima na estação do Bureau mais próxima, lugares que valem a parada e como chegar saindo de Brisbane. Queensland ganha mais paradas, porque é o nosso estado, e sempre que um lugar tem página própria no Brisbanised, o card leva até ela.\n\nOs números de clima são médias de longo prazo, não previsões. Estradas, parques e voos mudam de um ano para o outro, então confira os avisos antes de sair."
+ },
+ "months": [
+  {
+   "m": 1,
+   "region": {
+    "en": "Victoria's coast",
+    "pt": "Litoral de Victoria"
+   },
+   "state": "VIC",
+   "route": {
+    "en": "Great Ocean Road",
+    "pt": "Great Ocean Road"
+   },
+   "verdict": "yes",
+   "best": {
+    "en": "December to March (quieter in February and March, once school is back)",
+    "pt": "de dezembro a março (mais tranquilo em fevereiro e março, com as aulas já de volta)"
+   },
+   "why": {
+    "en": "January is the warm, fairly dry heart of summer on this coast, and Tourism Australia names summer as the best season to drive the Great Ocean Road, when clear skies show off the cliffs. The catch is that it is high season: the Twelve Apostles and Wilsons Promontory fill up, so book beds early and travel on weekdays or early in the day. Summer also brings fire and storm risk; in January 2026 fire and a flash flood shut parts of the Otways, so check VicEmergency and park alerts before setting off.",
+    "pt": "Janeiro é o miolo quente e relativamente seco do verão nesse litoral, e a Tourism Australia aponta o verão como a melhor estação para percorrer a Great Ocean Road, com céu limpo realçando as falésias. O porém é que é alta temporada: os Twelve Apostles e Wilsons Promontory lotam, então reserve hospedagem cedo e prefira dias de semana ou o começo do dia. O verão também traz risco de incêndio e temporal; em janeiro de 2026, fogo e uma enxurrada fecharam trechos dos Otways, então confira o VicEmergency e os alertas dos parques antes de sair."
+   },
+   "climate": {
+    "station": "Cape Otway Lighthouse (BoM 090015)",
+    "url": "http://www.bom.gov.au/climate/averages/tables/cw_090015.shtml",
+    "max": 21.5,
+    "min": 13.5,
+    "rain": 44.1,
+    "best_month": null
+   },
+   "stops": [
+    {
+     "name": "Torquay",
+     "note": {
+      "en": "Official starting point of the Great Ocean Road, which runs about 243 km to Allansford near Warrnambool and was built by returned First World War soldiers as a memorial.",
+      "pt": "Ponto de partida oficial da Great Ocean Road, que segue por cerca de 243 km até Allansford, perto de Warrnambool, e foi construída por soldados que voltaram da Primeira Guerra Mundial, como memorial."
+     },
+     "lat": -38.3308,
+     "lng": 144.3262
+    },
+    {
+     "name": "Erskine Falls",
+     "note": {
+      "en": "Rainforest waterfall in the Otway Ranges just inland from Lorne, with a stepped track down to its base.",
+      "pt": "Cachoeira em meio à floresta úmida dos Otway Ranges, logo para dentro de Lorne, com uma trilha de degraus até a base."
+     },
+     "lat": -38.5067,
+     "lng": 143.9136
+    },
+    {
+     "name": "Cape Otway Lightstation",
+     "note": {
+      "en": "First lit in 1848 and among the oldest lighthouses on the Australian mainland, on the headland where the road swings around Cape Otway.",
+      "pt": "Aceso pela primeira vez em 1848, é um dos faróis mais antigos do continente australiano, no promontório onde a estrada contorna o Cape Otway."
+     },
+     "lat": -38.8566,
+     "lng": 143.5117
+    },
+    {
+     "name": "Twelve Apostles and Loch Ard Gorge",
+     "note": {
+      "en": "Limestone stacks rising from the Southern Ocean in Port Campbell National Park; a few minutes west, Loch Ard Gorge is named after a clipper wrecked here in 1878 with only two survivors.",
+      "pt": "Torres de calcário que saem do Southern Ocean no Port Campbell National Park; poucos minutos a oeste, a Loch Ard Gorge leva o nome de um veleiro que naufragou ali em 1878, com apenas dois sobreviventes."
+     },
+     "lat": -38.6655,
+     "lng": 143.1048
+    },
+    {
+     "name": "Wilsons Promontory National Park",
+     "note": {
+      "en": "The southernmost tip of mainland Australia, east of Melbourne; climb Mount Oberon for the view, and book camping or rooms well ahead in summer.",
+      "pt": "O extremo sul do continente australiano, a leste de Melbourne; suba o Mount Oberon pela vista e reserve camping ou quarto com bastante antecedência no verão."
+     },
+     "lat": -39.0306,
+     "lng": 146.32
+    }
+   ],
+   "from_bne": {
+    "en": "Fly Brisbane–Melbourne (about 2 h 20 min to 2 h 30 min nonstop), then drive about 110 km from Melbourne Airport to Torquay. Victoria is on daylight saving in January, so its clocks are one hour ahead of Brisbane.",
+    "pt": "Voe de Brisbane a Melbourne (cerca de 2 h 20 min a 2 h 30 min sem escalas) e depois dirija uns 110 km do aeroporto de Melbourne até Torquay. Victoria está no horário de verão em janeiro, então os relógios lá ficam uma hora à frente de Brisbane."
+   },
+   "sources": [
+    {
+     "t": "Twelve Apostles, Great Ocean Road, Victoria — Tourism Australia",
+     "u": "https://www.australia.com/en/places/great-ocean-road.html"
+    },
+    {
+     "t": "When is the best time to visit Australia? — Tourism Australia",
+     "u": "https://www.australia.com/en/facts-and-planning/when-to-go/best-time-to-visit.html"
+    },
+    {
+     "t": "Port Campbell National Park — Great Ocean Road Coast and Parks Authority",
+     "u": "https://www.greatoceanroadauthority.vic.gov.au/Land-We-Manage/National-Parks/Port-Campbell-National-Park"
+    },
+    {
+     "t": "Loch Ard Gorge — Great Ocean Road Coast and Parks Authority",
+     "u": "https://www.greatoceanroadauthority.vic.gov.au/Land-We-Manage/National-Parks/Port-Campbell-National-Park/Loch-Ard-Gorge"
+    },
+    {
+     "t": "Loch Ard Gorge — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Loch_Ard_Gorge"
+    },
+    {
+     "t": "Summer's on along the Great Ocean Road — Great Ocean Road Coast and Parks Authority",
+     "u": "https://www.greatoceanroadauthority.vic.gov.au/Latest-News/Summers-on-along-the-Great-Ocean-Road"
+    },
+    {
+     "t": "Great Otway National Park — Parks Victoria",
+     "u": "https://www.parks.vic.gov.au/places-to-see/parks/great-otway-national-park"
+    },
+    {
+     "t": "The Great Ocean Road: a living memorial — Great Ocean Road Coast and Parks Authority",
+     "u": "https://www.greatoceanroadauthority.vic.gov.au/Latest-News/The-Great-Ocean-Road-a-living-memorial"
+    },
+    {
+     "t": "Building the Great Ocean Road — Australian War Memorial",
+     "u": "https://www.awm.gov.au/articles/blog/building-the-great-ocean-road"
+    },
+    {
+     "t": "Erskine Falls — Visit Great Ocean Road",
+     "u": "https://visitgreatoceanroad.org.au/attractions/erskine-falls/"
+    },
+    {
+     "t": "Erskine Falls — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Erskine_Falls"
+    },
+    {
+     "t": "Cape Otway Lighthouse — Lighthouses of Australia",
+     "u": "https://lighthouses.org.au/vic/cape-otway-lighthouse/"
+    },
+    {
+     "t": "Cape Otway Lighthouse — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Cape_Otway_Lighthouse"
+    },
+    {
+     "t": "Wilsons Promontory National Park — Parks Victoria",
+     "u": "https://www.parks.vic.gov.au/places-to-see/parks/Wilsons-Promontory-National-Park"
+    },
+    {
+     "t": "Wilsons Promontory National Park — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Wilsons_Promontory_National_Park"
+    },
+    {
+     "t": "Cheap flights from Brisbane (BNE) to Melbourne (MEL) — Traveloka",
+     "u": "https://www.traveloka.com/en-au/flight/route/brisbane-melbourne.bne.mel"
+    },
+    {
+     "t": "Direct flights from Brisbane to Melbourne — FlightConnections",
+     "u": "https://www.flightconnections.com/flights-from-bne-to-mel"
+    },
+    {
+     "t": "Brisbane to Melbourne non-stop flights — idealo",
+     "u": "https://flights.idealo.com/route/Brisbane-BNE/Melbourne-MEL/non-stop-flight"
+    },
+    {
+     "t": "Daylight saving time in Australia — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Daylight_saving_time_in_Australia"
+    },
+    {
+     "t": "Daylight saving time changes in Australia — timeanddate.com",
+     "u": "https://www.timeanddate.com/time/change/australia"
+    },
+    {
+     "t": "Climate statistics for Australian locations: Cape Otway Lighthouse — Bureau of Meteorology",
+     "u": "http://www.bom.gov.au/climate/averages/tables/cw_090015.shtml"
+    }
+   ]
+  },
+  {
+   "m": 2,
+   "region": {
+    "en": "NSW Pacific Coast",
+    "pt": "Costa do Pacífico de NSW"
+   },
+   "state": "NSW",
+   "route": {
+    "en": "Legendary Pacific Coast (Brisbane–Sydney)",
+    "pt": "Legendary Pacific Coast (Brisbane–Sydney)"
+   },
+   "verdict": "partly",
+   "best": {
+    "en": "September to November",
+    "pt": "de setembro a novembro"
+   },
+   "why": {
+    "en": "February brings warm sea water and quieter towns once school is back, and Tourism Australia itself suggests February to dodge the summer crowds. But it sits in the wettest, most humid stretch of the north coast: at Coffs Harbour and Byron Bay, February and March average roughly 190–235 mm of rain, against about 60 mm in September. Late-summer downpours can cut roads, as in late February 2022, when Lismore had its worst flood on record.",
+    "pt": "Fevereiro tem mar quente e cidades mais calmas depois da volta às aulas, e a própria Tourism Australia sugere fevereiro para fugir da multidão do verão. Só que é o trecho mais chuvoso e abafado do litoral norte: em Coffs Harbour e Byron Bay, fevereiro e março têm média de uns 190–235 mm de chuva, contra cerca de 60 mm em setembro. Os temporais do fim do verão podem fechar estradas, como no fim de fevereiro de 2022, quando Lismore teve a pior enchente já registrada."
+   },
+   "climate": {
+    "station": "Coffs Harbour MO (BoM 059040)",
+    "url": "http://www.bom.gov.au/climate/averages/tables/cw_059040.shtml",
+    "max": 26.8,
+    "min": 19.5,
+    "rain": 224.8,
+    "best_month": {
+     "m": 9,
+     "max": 22.0,
+     "min": 11.0,
+     "rain": 59.9
+    }
+   },
+   "stops": [
+    {
+     "name": "Cape Byron",
+     "note": {
+      "en": "Byron Bay's lighthouse, built at the start of the 1900s, stands on the easternmost point of the Australian mainland, with a walking track looping around the headland.",
+      "pt": "O farol de Byron Bay, construído no começo dos anos 1900, fica no ponto mais a leste do continente australiano, com uma trilha que contorna o promontório."
+     },
+     "lat": -28.6386,
+     "lng": 153.6364
+    },
+    {
+     "name": "Yuraygir National Park",
+     "note": {
+      "en": "Between Yamba and Coffs Harbour, about 65 km of the longest undeveloped coastline in NSW, walkable over four days on the Yuraygir coastal walk.",
+      "pt": "Entre Yamba e Coffs Harbour, cerca de 65 km do maior trecho de litoral sem construções de NSW, que dá para percorrer em quatro dias pela Yuraygir coastal walk."
+     },
+     "lat": -29.48,
+     "lng": 153.36
+    },
+    {
+     "name": "Solitary Islands Marine Park",
+     "note": {
+      "en": "Off Coffs Harbour, a 71,000-hectare marine park, the third largest in NSW, where tropical and temperate sea life mix.",
+      "pt": "Em frente a Coffs Harbour, um parque marinho de 71 mil hectares, o terceiro maior de NSW, onde a vida marinha tropical e a temperada se encontram."
+     },
+     "lat": -30.3047,
+     "lng": 153.145
+    },
+    {
+     "name": "Port Macquarie Coastal Walk",
+     "note": {
+      "en": "A 9 km one-way walk from the town foreshore to Tacking Point Lighthouse, past a string of beaches and lookouts.",
+      "pt": "Caminhada de 9 km (só ida) da orla da cidade até o Tacking Point Lighthouse, passando por uma sequência de praias e mirantes."
+     },
+     "lat": -31.475,
+     "lng": 152.938
+    },
+    {
+     "name": "Tomaree Head, Port Stephens",
+     "note": {
+      "en": "A short, steep summit walk above the Port Stephens entrance in Tomaree National Park, with island views and Second World War gun emplacements nearby.",
+      "pt": "Subida curta e íngreme até o cume sobre a entrada de Port Stephens, no Tomaree National Park, com vista das ilhas e casamatas da Segunda Guerra Mundial ali perto."
+     },
+     "lat": -32.715,
+     "lng": 152.188
+    }
+   ],
+   "from_bne": {
+    "en": "No flight needed: this coast starts at the Queensland border. Byron Bay is about 165 km (around 2 h) south of Brisbane on the M1, and the road carries on to Sydney, about 1,000 km in all. NSW is on daylight saving in February, so clocks across the border are one hour ahead of Brisbane.",
+    "pt": "Nem precisa de avião: esse litoral começa na divisa com Queensland. Byron Bay fica a cerca de 165 km (umas 2 h) ao sul de Brisbane pela M1, e a estrada segue até Sydney, cerca de 1.000 km no total. NSW está no horário de verão em fevereiro, então do outro lado da divisa os relógios ficam uma hora à frente de Brisbane."
+   },
+   "sources": [
+    {
+     "t": "Drive the Legendary Pacific Coast Touring Route — Tourism Australia",
+     "u": "https://www.australia.com/en/trips-and-itineraries/sydney-and-surrounds/drive-the-legendary-pacific-coast-touring-route.html"
+    },
+    {
+     "t": "The Ultimate Sydney to Brisbane Road Trip Itinerary — Y Travel",
+     "u": "https://www.ytravelblog.com/sydney-to-brisbane-road-trip/"
+    },
+    {
+     "t": "When is the best time to visit Australia? — Tourism Australia",
+     "u": "https://www.australia.com/en/facts-and-planning/when-to-go/best-time-to-visit.html"
+    },
+    {
+     "t": "Climate statistics for Australian locations: Coffs Harbour MO — Bureau of Meteorology",
+     "u": "http://www.bom.gov.au/climate/averages/tables/cw_059040.shtml"
+    },
+    {
+     "t": "Climate statistics for Australian locations: Byron Bay (Cape Byron AWS) — Bureau of Meteorology",
+     "u": "http://www.bom.gov.au/climate/averages/tables/cw_058216.shtml"
+    },
+    {
+     "t": "Flood – New South Wales, 22 February onwards — Australian Disaster Resilience Knowledge Hub",
+     "u": "https://knowledge.aidr.org.au/resources/flood-flooding-new-south-wales-2022/"
+    },
+    {
+     "t": "2022 eastern Australia floods — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/2022_eastern_Australia_floods"
+    },
+    {
+     "t": "Cape Byron Lighthouse — Visit NSW",
+     "u": "https://visitnsw.com/destinations/north-coast/byron-bay-area/byron-bay/attractions/cape-byron-lighthouse"
+    },
+    {
+     "t": "Cape Byron — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Cape_Byron"
+    },
+    {
+     "t": "Yuraygir National Park — NSW National Parks and Wildlife Service",
+     "u": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/yuraygir-national-park"
+    },
+    {
+     "t": "Yuraygir National Park — Visit NSW",
+     "u": "https://www.visitnsw.com/destinations/north-coast/clarence-coast/wooli/attractions/yuraygir-national-park"
+    },
+    {
+     "t": "Solitary Islands Marine Park — Visit NSW",
+     "u": "https://www.visitnsw.com/destinations/north-coast/coffs-harbour-area/coffs-harbour/attractions/solitary-islands-marine-park"
+    },
+    {
+     "t": "Port Macquarie coastal walk — NSW National Parks and Wildlife Service",
+     "u": "https://www.nationalparks.nsw.gov.au/things-to-do/walking-tracks/port-macquarie-coastal-walk"
+    },
+    {
+     "t": "Port Macquarie Coastal Walk — Visit NSW",
+     "u": "https://www.visitnsw.com/destinations/north-coast/port-macquarie-area/port-macquarie/attractions/port-macquarie-coastal-walk"
+    },
+    {
+     "t": "Tomaree Head Summit walk — NSW National Parks and Wildlife Service",
+     "u": "https://www.nationalparks.nsw.gov.au/things-to-do/walking-tracks/tomaree-head-summit-walk"
+    },
+    {
+     "t": "Tomaree National Park — NSW National Parks and Wildlife Service",
+     "u": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/tomaree-national-park"
+    },
+    {
+     "t": "Road trip itinerary from Brisbane to Byron Bay — JUCY",
+     "u": "https://www.jucy.com/au/en/tips-tricks-and-road-trips/road-trip-itinerary-from-brisbane-to-byron-bay"
+    },
+    {
+     "t": "Brisbane to Byron Bay — Rome2Rio",
+     "u": "https://www.rome2rio.com/s/Brisbane/Byron-Bay"
+    },
+    {
+     "t": "Daylight saving time in Australia — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Daylight_saving_time_in_Australia"
+    },
+    {
+     "t": "Daylight saving time changes in Australia — timeanddate.com",
+     "u": "https://www.timeanddate.com/time/change/australia"
+    }
+   ]
+  },
+  {
+   "m": 3,
+   "region": {
+    "en": "Southeast Queensland",
+    "pt": "Sudeste de Queensland"
+   },
+   "state": "QLD",
+   "route": {
+    "en": "Day trips from Brisbane: Gold Coast hinterland to Noosa and the bay islands",
+    "pt": "Bate-voltas a partir de Brisbane: do Gold Coast hinterland a Noosa e às ilhas da baía"
+   },
+   "verdict": "partly",
+   "best": {
+    "en": "April to September",
+    "pt": "de abril a setembro"
+   },
+   "why": {
+    "en": "March opens autumn, the season Queensland's own tourism body promotes as Brisbane's best. But in the Bureau of Meteorology record it is still one of Brisbane's three wettest months, and it sits inside the official cyclone season (1 November to 30 April): ex-Tropical Cyclone Alfred crossed Moreton Island and Bribie Island in March 2025. Rain keeps the hinterland waterfalls full, yet the drier, milder months from April to September suit a road trip better.",
+    "pt": "Março abre o outono, a estação que o próprio órgão de turismo de Queensland promove como a melhor de Brisbane. Só que, nos registros do Bureau of Meteorology, ele continua entre os três meses mais chuvosos de Brisbane e cai dentro da temporada oficial de ciclones (de 1º de novembro a 30 de abril): o ex-ciclone tropical Alfred cruzou Moreton Island e Bribie Island em março de 2025. A chuva deixa as cachoeiras do hinterland cheias, mas os meses mais secos e amenos, de abril a setembro, combinam mais com uma viagem de carro."
+   },
+   "climate": {
+    "station": "Brisbane (BoM 040913)",
+    "url": "http://www.bom.gov.au/climate/averages/tables/cw_040913.shtml",
+    "max": 29.1,
+    "min": 20.3,
+    "rain": 146.9,
+    "best_month": {
+     "m": 9,
+     "max": 25.7,
+     "min": 13.9,
+     "rain": 27.6
+    }
+   },
+   "stops": [
+    {
+     "name": "Springbrook National Park",
+     "note": {
+      "en": "Gondwana World Heritage rainforest on the cliffs of an ancient volcano; at Natural Bridge a waterfall pours through a cave roof, and glow-worms light the cave after dark.",
+      "pt": "Floresta tropical Gondwana, Patrimônio Mundial, sobre os penhascos de um vulcão antigo; no Natural Bridge uma cachoeira despenca pelo teto de uma caverna, que se ilumina com glow-worms (larvas luminosas) depois que escurece."
+     },
+     "lat": -28.233,
+     "lng": 153.237,
+     "page": "beyond:gold-coast"
+    },
+    {
+     "name": "Lamington National Park",
+     "note": {
+      "en": "Two sections of World Heritage rainforest, Green Mountains (O'Reilly's) and Binna Burra, with waterfall walks such as Morans Falls and the long Border Track between them.",
+      "pt": "Duas áreas de floresta Patrimônio Mundial, Green Mountains (O'Reilly's) e Binna Burra, com trilhas de cachoeira como a de Morans Falls e a longa Border Track ligando uma à outra."
+     },
+     "lat": -28.23,
+     "lng": 153.135,
+     "page": "beyond:scenic-rim"
+    },
+    {
+     "name": "Burleigh Head National Park",
+     "note": {
+      "en": "A wild headland in the middle of the Gold Coast, with walks along the rocky shore and through rainforest.",
+      "pt": "Um promontório selvagem no meio da Gold Coast, com trilhas pela costa rochosa e pela mata."
+     },
+     "lat": -28.09,
+     "lng": 153.455,
+     "page": "beyond:gold-coast"
+    },
+    {
+     "name": "Glass House Mountains National Park",
+     "note": {
+      "en": "Craggy peaks about an hour north of Brisbane; walk around the base of Mount Tibrogargan or take in the skyline from the lookouts.",
+      "pt": "Picos escarpados a cerca de uma hora ao norte de Brisbane; dá para contornar a base do Mount Tibrogargan ou apreciar o horizonte a partir dos mirantes."
+     },
+     "lat": -26.907,
+     "lng": 152.918,
+     "page": "place:glass-house-mountains-lookout"
+    },
+    {
+     "name": "Noosa National Park",
+     "note": {
+      "en": "The Coastal Walk from Noosa Heads passes Boiling Pot and Hell's Gates on a 10.8 km return headland path.",
+      "pt": "A Coastal Walk, saindo de Noosa Heads, passa por Boiling Pot e Hell's Gates numa trilha de 10,8 km ida e volta pelo promontório."
+     },
+     "lat": -26.381,
+     "lng": 153.112,
+     "page": "beyond:noosa"
+    },
+    {
+     "name": "Minjerribah (North Stradbroke Island)",
+     "note": {
+      "en": "Quandamooka Country: dunes, heath and freshwater lakes in Naree Budjong Djara National Park, plus the North Gorge Walk at Point Lookout.",
+      "pt": "Terra dos Quandamooka: dunas, charnecas e lagos de água doce no Naree Budjong Djara National Park, além da North Gorge Walk em Point Lookout."
+     },
+     "lat": -27.428,
+     "lng": 153.546,
+     "page": "place:north-stradbroke-island"
+    },
+    {
+     "name": "Mulgumpin (Moreton Island)",
+     "note": {
+      "en": "Tall sand dunes, the Blue Lagoon and the heritage-listed Cape Moreton Lighthouse, on an island explored by 4WD.",
+      "pt": "Dunas altas, a Blue Lagoon e o farol tombado de Cape Moreton, numa ilha que se explora de 4x4."
+     },
+     "lat": -27.17,
+     "lng": 153.37,
+     "page": "place:moreton-island"
+    },
+    {
+     "name": "K'gari",
+     "note": {
+      "en": "The world's largest sand island, World Heritage listed since 1992: perched lakes such as Boorangoora (Lake McKenzie) and rainforest growing on sand, reached only by 4WD with a vehicle permit.",
+      "pt": "A maior ilha de areia do mundo, Patrimônio Mundial desde 1992: lagos suspensos como Boorangoora (Lake McKenzie) e floresta tropical crescendo na areia, só acessível de 4x4 e com licença de veículo."
+     },
+     "lat": -25.447,
+     "lng": 153.052
+    }
+   ],
+   "from_bne": {
+    "en": "No flight needed: Brisbane is the base. Springbrook and Lamington are about 100–110 km south (roughly 1.5–2 h by car), the Glass House Mountains about 1 h north and Noosa under 2 h north. Ferries run from Cleveland to Minjerribah (about 25 min passenger, 45–50 min vehicle) and across Moreton Bay to Mulgumpin; K'gari is about 300 km north and needs a 4WD and a vehicle ferry.",
+    "pt": "Não precisa de avião: Brisbane é a base. Springbrook e Lamington ficam a uns 100–110 km ao sul (cerca de 1h30 a 2 h de carro), as Glass House Mountains a cerca de 1 h ao norte e Noosa a menos de 2 h ao norte. Há balsas de Cleveland para Minjerribah (cerca de 25 min a de passageiros, 45–50 min a de veículos) e pela Moreton Bay até Mulgumpin; K'gari fica a uns 300 km ao norte e exige 4x4 e balsa de veículos."
+   },
+   "sources": [
+    {
+     "t": "Climate statistics for Australian locations: Brisbane 040913 — Bureau of Meteorology",
+     "u": "http://www.bom.gov.au/climate/averages/tables/cw_040913.shtml"
+    },
+    {
+     "t": "Climate statistics for Australian locations: Brisbane Aero 040842 — Bureau of Meteorology",
+     "u": "http://www.bom.gov.au/climate/averages/tables/cw_040842.shtml"
+    },
+    {
+     "t": "Autumn in Brisbane is the best time to visit — Tourism and Events Queensland",
+     "u": "https://www.queensland.com/au/en/places-to-see/destinations/brisbane/autumn-in-brisbane"
+    },
+    {
+     "t": "Brisbane weather — Tourism Australia",
+     "u": "https://www.australia.com/en-gb/facts-and-planning/weather-in-australia/brisbane-weather.html"
+    },
+    {
+     "t": "Australian tropical cyclone season — Bureau of Meteorology",
+     "u": "https://www.bom.gov.au/climate/cyclones/australia/"
+    },
+    {
+     "t": "Cyclone and storm surge — Queensland Government (Get Ready Queensland)",
+     "u": "https://www.getready.qld.gov.au/getting-ready/understand-your-risk/types-disasters/cyclone-and-storm-surge"
+    },
+    {
+     "t": "Severe Tropical Cyclone Alfred (22U) — Bureau of Meteorology",
+     "u": "https://www.bom.gov.au/cyclone/history/Alfred2025.shtml"
+    },
+    {
+     "t": "Cyclone – Tropical Cyclone Alfred, 2025 — Australian Disaster Resilience Knowledge Hub",
+     "u": "https://knowledge.aidr.org.au/resources/cyclone-tropical-cyclone-alfred-queensland-2023/"
+    },
+    {
+     "t": "Springbrook National Park — Queensland Parks and Wildlife Service",
+     "u": "https://parks.qld.gov.au/parks/springbrook"
+    },
+    {
+     "t": "About Springbrook — Queensland Parks and Wildlife Service",
+     "u": "https://parks.qld.gov.au/parks/springbrook/about"
+    },
+    {
+     "t": "How to do Springbrook National Park — Tourism and Events Queensland",
+     "u": "https://www.queensland.com/au/en/places-to-see/experiences/nature-and-wildlife/springbrook-national-park"
+    },
+    {
+     "t": "Lamington National Park — Queensland Parks and Wildlife Service",
+     "u": "https://parks.qld.gov.au/parks/lamington"
+    },
+    {
+     "t": "How to do Lamington National Park — Tourism and Events Queensland",
+     "u": "https://www.queensland.com/au/en/places-to-see/experiences/nature-and-wildlife/national-parks/how-to-do-lamington-national-park"
+    },
+    {
+     "t": "Gondwana Rainforests of Australia — UNESCO World Heritage Centre",
+     "u": "https://whc.unesco.org/en/list/368/"
+    },
+    {
+     "t": "Burleigh Head National Park — Queensland Parks and Wildlife Service",
+     "u": "https://parks.qld.gov.au/parks/burleigh-head"
+    },
+    {
+     "t": "48 hours in Burleigh Heads — Tourism and Events Queensland",
+     "u": "https://www.queensland.com/us/en/plan-your-holiday/itineraries/48-hours-in-burleigh-heads"
+    },
+    {
+     "t": "Glass House Mountains National Park — Queensland Parks and Wildlife Service",
+     "u": "https://parks.qld.gov.au/parks/glass-house-mountains"
+    },
+    {
+     "t": "How to do Glass House Mountains National Park — Tourism and Events Queensland",
+     "u": "https://www.queensland.com/au/en/places-to-see/destinations/sunshine-coast/sunshine-coast-hinterland/how-to-do-the-glasshouse-mountains"
+    },
+    {
+     "t": "Coastal Walk, Noosa National Park — Queensland Parks and Wildlife Service",
+     "u": "https://parks.qld.gov.au/parks/noosa/journeys/coastal-walk"
+    },
+    {
+     "t": "The ultimate guide to Noosa National Park — Tourism and Events Queensland",
+     "u": "https://www.queensland.com/au/en/places-to-see/experiences/nature-and-wildlife/the-ultimate-guide-to-noosa-national-park"
+    },
+    {
+     "t": "Naree Budjong Djara National Park — Queensland Parks and Wildlife Service",
+     "u": "https://parks.qld.gov.au/parks/naree-budjong-djara"
+    },
+    {
+     "t": "Top things to do on North Stradbroke Island (Minjerribah) — Tourism and Events Queensland",
+     "u": "https://www.queensland.com/au/en/places-to-see/experiences/islands/fascinating-things-to-do-north-stradbroke-island"
+    },
+    {
+     "t": "North Stradbroke Island ferries — SeaLink",
+     "u": "https://www.stradbrokeferries.com.au/"
+    },
+    {
+     "t": "Gheebulum Kunungai (Moreton Island) National Park — Queensland Parks and Wildlife Service",
+     "u": "https://parks.qld.gov.au/parks/moreton-island"
+    },
+    {
+     "t": "Mulgumpin (Moreton Island) visitors guide — Tourism and Events Queensland",
+     "u": "https://www.queensland.com/au/en/places-to-see/destinations/brisbane/moreton-island"
+    },
+    {
+     "t": "K'gari (Fraser Island), Great Sandy National Park — Queensland Parks and Wildlife Service",
+     "u": "https://parks.qld.gov.au/parks/kgari-fraser"
+    },
+    {
+     "t": "About K'gari — Queensland Parks and Wildlife Service",
+     "u": "https://parks.qld.gov.au/parks/kgari-fraser/about"
+    },
+    {
+     "t": "K'gari — UNESCO World Heritage Centre",
+     "u": "https://whc.unesco.org/en/list/630/"
+    },
+    {
+     "t": "7 ways to do K'gari in one day — Tourism and Events Queensland",
+     "u": "https://www.queensland.com/au/en/places-to-see/experiences/islands/7-ways-to-do-kgari-in-1-day"
+    },
+    {
+     "t": "Brisbane to Springbrook — Rome2rio",
+     "u": "https://www.rome2rio.com/s/Brisbane/Springbrook-QLD-Australia"
+    },
+    {
+     "t": "Brisbane to Noosa Heads — Rome2rio",
+     "u": "https://www.rome2rio.com/s/Brisbane/Noosa-Heads"
+    }
+   ]
+  },
+  {
+   "m": 4,
+   "region": {
+    "en": "Northeast Queensland (Tropical North)",
+    "pt": "Nordeste de Queensland (Norte Tropical)"
+   },
+   "state": "QLD",
+   "route": {
+    "en": "Cairns to the Whitsundays (Bruce Highway)",
+    "pt": "De Cairns às Whitsundays (Bruce Highway)"
+   },
+   "verdict": "partly",
+   "best": {
+    "en": "May to October",
+    "pt": "de maio a outubro"
+   },
+   "why": {
+    "en": "April closes both the wet season and the official cyclone season (to 30 April), and Cairns still averages about 200 mm of rain that month, against under 50 mm in each month from June to October. Marine stingers remain a higher risk until May, so swim at patrolled beaches, inside stinger nets or in a full-body lycra suit. In April's favour: the rain starts to ease, waterfalls are still full and crowds are thinner than in the June–August peak, but Queensland's tourism pages put the best window at May to October.",
+    "pt": "Abril encerra tanto a estação chuvosa quanto a temporada oficial de ciclones (até 30 de abril), e Cairns ainda recebe em média uns 200 mm de chuva nesse mês, contra menos de 50 mm em cada mês de junho a outubro. As águas-vivas perigosas (marine stingers) seguem como risco maior até maio, então nade em praias com salva-vidas, dentro das redes de proteção ou com roupa de lycra de corpo inteiro. A favor de abril: a chuva começa a diminuir, as cachoeiras continuam cheias e há menos gente do que no pico de junho a agosto, mas as páginas de turismo de Queensland apontam maio a outubro como a melhor janela."
+   },
+   "climate": {
+    "station": "Cairns Aero (BoM 031011)",
+    "url": "http://www.bom.gov.au/climate/averages/tables/cw_031011.shtml",
+    "max": 29.4,
+    "min": 21.8,
+    "rain": 201.7,
+    "best_month": {
+     "m": 8,
+     "max": 26.7,
+     "min": 17.4,
+     "rain": 26.9
+    }
+   },
+   "stops": [
+    {
+     "name": "Barron Gorge National Park",
+     "note": {
+      "en": "Near Kuranda, the Din Din Barron Falls lookout faces falls that roar after the summer and autumn rains.",
+      "pt": "Perto de Kuranda, o mirante Din Din Barron Falls fica de frente para uma queda d'água que ruge depois das chuvas de verão e outono."
+     },
+     "lat": -16.84,
+     "lng": 145.645
+    },
+    {
+     "name": "Atherton Tablelands Waterfall Circuit",
+     "note": {
+      "en": "A loop on the tablelands west of Cairns to Millaa Millaa Falls and its neighbouring falls, still full after the wet season.",
+      "pt": "Um circuito pelo planalto a oeste de Cairns até Millaa Millaa Falls e as cachoeiras vizinhas, ainda cheias depois da estação chuvosa."
+     },
+     "lat": -17.496,
+     "lng": 145.611
+    },
+    {
+     "name": "Mossman Gorge (Daintree National Park)",
+     "note": {
+      "en": "In the World Heritage Wet Tropics, the clear Mossman River runs over granite boulders.",
+      "pt": "Nos Wet Tropics, Patrimônio Mundial, o límpido Mossman River corre sobre rochas de granito."
+     },
+     "lat": -16.471,
+     "lng": 145.334
+    },
+    {
+     "name": "Cape Tribulation",
+     "note": {
+      "en": "North of the Daintree River, rainforest-covered mountains run down to long sandy beaches, where the rainforest meets the reef.",
+      "pt": "Ao norte do Daintree River, montanhas cobertas de floresta descem até longas praias de areia, onde a floresta encontra o recife."
+     },
+     "lat": -16.087,
+     "lng": 145.465
+    },
+    {
+     "name": "Four Mile Beach, Port Douglas",
+     "note": {
+      "en": "A long golden beach on the edge of town; in stinger season follow lifeguard advice and wear a stinger suit.",
+      "pt": "Uma longa praia dourada na beira da cidade; na temporada das águas-vivas, siga as orientações dos salva-vidas e use roupa de proteção."
+     },
+     "lat": -16.497,
+     "lng": 145.465
+    },
+    {
+     "name": "Wallaman Falls (Girringun National Park)",
+     "note": {
+      "en": "Australia's highest permanent single-drop waterfall, inland from Ingham in the World Heritage Wet Tropics.",
+      "pt": "A mais alta cachoeira permanente de queda única da Austrália, no interior de Ingham, nos Wet Tropics, Patrimônio Mundial."
+     },
+     "lat": -18.594,
+     "lng": 145.802
+    },
+    {
+     "name": "Magnetic Island",
+     "note": {
+      "en": "A 20-minute ferry from Townsville; the Forts Walk climbs to the ruins of Second World War forts.",
+      "pt": "A 20 minutos de balsa de Townsville; a Forts Walk sobe até as ruínas de fortes da Segunda Guerra Mundial."
+     },
+     "lat": -19.14,
+     "lng": 146.869
+    },
+    {
+     "name": "Whitehaven Beach and Hill Inlet",
+     "note": {
+      "en": "Almost pure silica sand on Whitsunday Island, reached by boat or tour from Airlie Beach; the Hill Inlet lookout shows the swirling sandbars.",
+      "pt": "Areia de sílica quase pura na Whitsunday Island, acessível de barco ou passeio a partir de Airlie Beach; o mirante de Hill Inlet mostra os bancos de areia em redemoinho."
+     },
+     "lat": -20.28,
+     "lng": 149.04
+    }
+   ],
+   "from_bne": {
+    "en": "Fly Brisbane–Cairns direct (about 2 h 20 min to 2 h 35 min); Townsville (about 2 h) and Proserpine for the Whitsundays (about 1 h 40 min to 1 h 50 min) also have direct flights. Driving the Bruce Highway to Cairns is about 1,670 km.",
+    "pt": "Voo direto Brisbane–Cairns (cerca de 2h20 a 2h35); Townsville (cerca de 2 h) e Proserpine, porta de entrada das Whitsundays (cerca de 1h40 a 1h50), também têm voos diretos. De carro pela Bruce Highway até Cairns são cerca de 1.670 km."
+   },
+   "sources": [
+    {
+     "t": "Climate statistics for Australian locations: Cairns Aero 031011 — Bureau of Meteorology",
+     "u": "http://www.bom.gov.au/climate/averages/tables/cw_031011.shtml"
+    },
+    {
+     "t": "Australian tropical cyclone season — Bureau of Meteorology",
+     "u": "https://www.bom.gov.au/climate/cyclones/australia/"
+    },
+    {
+     "t": "Cyclone and storm surge — Queensland Government (Get Ready Queensland)",
+     "u": "https://www.getready.qld.gov.au/getting-ready/understand-your-risk/types-disasters/cyclone-and-storm-surge"
+    },
+    {
+     "t": "Dangerous marine life — Queensland Government",
+     "u": "https://www.qld.gov.au/emergency/safety/recreation/dangerous-marine"
+    },
+    {
+     "t": "Cairns weather — Tourism Australia",
+     "u": "https://www.australia.com/en-us/facts-and-planning/weather-in-australia/cairns-weather.html"
+    },
+    {
+     "t": "The best beaches in Cairns and Great Barrier Reef — Tourism and Events Queensland",
+     "u": "https://www.queensland.com/us/en/places-to-see/experiences/beaches/best-beaches-tropical-north-queensland"
+    },
+    {
+     "t": "Cairns to the Whitsundays road trip — Tourism and Events Queensland",
+     "u": "https://www.queensland.com/us/en/plan-your-holiday/road-trips/northern-pacific-coast-way"
+    },
+    {
+     "t": "First-timer's guide to the Great Barrier Reef — Tourism and Events Queensland",
+     "u": "https://www.queensland.com/au/en/things-to-do/traveller/first-time-visitor/first-timers-guide-great-barrier-reef"
+    },
+    {
+     "t": "Things to do in Port Douglas and the Daintree — Tourism and Events Queensland",
+     "u": "https://www.queensland.com/au/en/places-to-see/destinations/cairns-and-great-barrier-reef/things-to-do-port-douglas"
+    },
+    {
+     "t": "When is the best time to visit Cairns? — Virgin Australia",
+     "u": "https://www.virginaustralia.com/au/en/destinations/cairns/best-time-to-visit-cairns/"
+    },
+    {
+     "t": "Barron Gorge National Park — Queensland Parks and Wildlife Service",
+     "u": "https://parks.qld.gov.au/parks/barron-gorge"
+    },
+    {
+     "t": "Barron Falls (Din Din) — Tourism Tropical North Queensland",
+     "u": "https://tropicalnorthqueensland.org.au/listing/product/barron-falls-din-din/"
+    },
+    {
+     "t": "The Waterfall Circuit — Tourism Tropical North Queensland",
+     "u": "https://tropicalnorthqueensland.org.au/listing/itinerary/waterfall-circuit/"
+    },
+    {
+     "t": "Atherton Tablelands waterfall circuit itinerary — Tourism and Events Queensland",
+     "u": "https://www.queensland.com/au/en/plan-your-holiday/itineraries/atherton-tablelands-waterfall-circuit-itinerary"
+    },
+    {
+     "t": "Daintree National Park (CYPAL) — Queensland Parks and Wildlife Service",
+     "u": "https://parks.qld.gov.au/parks/daintree-cape-tribulation"
+    },
+    {
+     "t": "Wet Tropics of Queensland — UNESCO World Heritage Centre",
+     "u": "https://whc.unesco.org/en/list/486/"
+    },
+    {
+     "t": "Port Douglas — Tourism Tropical North Queensland",
+     "u": "https://tropicalnorthqueensland.org.au/where-to-go/port-douglas/"
+    },
+    {
+     "t": "Wallaman Falls, Girringun National Park — Queensland Parks and Wildlife Service",
+     "u": "https://parks.qld.gov.au/parks/girringun-wallaman"
+    },
+    {
+     "t": "Chase Wallaman Falls — Tourism and Events Queensland",
+     "u": "https://www.queensland.com/au/en/places-to-see/experiences/nature-and-wildlife/waterfalls/chase-wallaman-falls"
+    },
+    {
+     "t": "Magnetic Island National Park — Queensland Parks and Wildlife Service",
+     "u": "https://parks.qld.gov.au/parks/magnetic-island"
+    },
+    {
+     "t": "Best things to do on Magnetic Island — Tourism and Events Queensland",
+     "u": "https://www.queensland.com/us/en/places-to-see/experiences/islands/things-to-do-magnetic-island"
+    },
+    {
+     "t": "Paradise found on Magnetic Island — Townsville Enterprise",
+     "u": "https://www.townsvillenorthqueensland.com.au/paradise-found-on-magnetic-island/"
+    },
+    {
+     "t": "Whitsunday Islands National Park — Queensland Parks and Wildlife Service",
+     "u": "https://parks.qld.gov.au/parks/whitsunday-islands"
+    },
+    {
+     "t": "How to visit Whitehaven Beach — Tourism and Events Queensland",
+     "u": "https://www.queensland.com/au/en/places-to-see/experiences/beaches/how-to-do-whitehaven-beach"
+    },
+    {
+     "t": "Whitehaven Beach and Hill Inlet — Tourism Whitsundays",
+     "u": "https://www.tourismwhitsundays.com.au/icons/whitehaven-beach-hill-inlet"
+    },
+    {
+     "t": "Brisbane (BNE) to Cairns (CNS) direct flights — DirectFlights",
+     "u": "https://www.directflights.com/BNE-CNS"
+    },
+    {
+     "t": "Direct flights from Brisbane to Cairns — FlightsFrom",
+     "u": "https://www.flightsfrom.com/BNE-CNS"
+    },
+    {
+     "t": "Brisbane (BNE) to Townsville (TSV) direct flights — DirectFlights",
+     "u": "https://www.directflights.com/BNE-TSV"
+    },
+    {
+     "t": "Direct flights from Brisbane to Townsville — FlightsFrom",
+     "u": "https://www.flightsfrom.com/BNE-TSV"
+    },
+    {
+     "t": "Brisbane (BNE) to Proserpine (PPP) direct flights — DirectFlights",
+     "u": "https://www.directflights.com/BNE-PPP"
+    },
+    {
+     "t": "Direct flights from Brisbane to Proserpine — FlightsFrom",
+     "u": "https://www.flightsfrom.com/BNE-PPP"
+    },
+    {
+     "t": "Bruce Highway Vision and Action Plans — Queensland Department of Transport and Main Roads",
+     "u": "https://www.tmr.qld.gov.au/about-us/corporate-information/publications/bruce-highway-action-plan"
+    },
+    {
+     "t": "Brisbane to Cairns — Rome2rio",
+     "u": "https://www.rome2rio.com/s/Brisbane/Cairns"
+    }
+   ]
+  },
+  {
+   "m": 5,
+   "region": {
+    "en": "The Red Centre",
+    "pt": "Red Centre"
+   },
+   "state": "NT",
+   "route": {
+    "en": "Red Centre Way",
+    "pt": "Red Centre Way"
+   },
+   "verdict": "yes",
+   "best": {
+    "en": "April to September (May to September for walking at Uluru)",
+    "pt": "de abril a setembro (de maio a setembro para caminhar em Uluru)"
+   },
+   "why": {
+    "en": "May opens the cool season that the Uluru-Kata Tjuta park itself recommends (May to September), and Tourism NT counts autumn among the best times for Alice Springs. Days average about 23 °C and nights about 8 °C at Alice Springs, so long walks are far safer than in summer, when highs regularly pass 35 °C and the Kings Canyon Rim Walk must be started before 9 am on days forecast at 36 °C or more. Pack warm layers for cold desert nights, and allow at least six days for the full Red Centre Way, which includes a short unsealed stretch (a fully sealed loop exists for 2WD).",
+    "pt": "Maio abre a estação fresca que o próprio parque Uluru-Kata Tjuta recomenda (de maio a setembro), e a Tourism NT põe o outono entre as melhores épocas para Alice Springs. Em Alice Springs os dias têm média de uns 23 °C e as noites de uns 8 °C, então as caminhadas longas são bem mais seguras do que no verão, quando as máximas passam com frequência de 35 °C e a Kings Canyon Rim Walk precisa começar antes das 9 h nos dias com previsão de 36 °C ou mais. Leve agasalho para as noites frias do deserto e reserve pelo menos seis dias para a Red Centre Way completa, que tem um trecho curto sem asfalto (há um circuito todo asfaltado para carros 4x2)."
+   },
+   "climate": {
+    "station": "Alice Springs Airport (BoM 015590)",
+    "url": "http://www.bom.gov.au/climate/averages/tables/cw_015590.shtml",
+    "max": 23.1,
+    "min": 8.1,
+    "rain": 18.4,
+    "best_month": null
+   },
+   "stops": [
+    {
+     "name": "Uluru",
+     "note": {
+      "en": "Walk all or part of the 10.6 km base walk around the rock, in a park that is World Heritage listed for both its nature and its Anangu culture.",
+      "pt": "Faça toda ou parte da base walk, trilha de 10,6 km ao redor da rocha, num parque que é Patrimônio Mundial tanto pela natureza quanto pela cultura Anangu."
+     },
+     "lat": -25.345,
+     "lng": 131.036
+    },
+    {
+     "name": "Kata Tjuta",
+     "note": {
+      "en": "The Valley of the Winds walk loops between the great rock domes, through creek beds and away from the crowds.",
+      "pt": "A trilha Valley of the Winds faz um circuito entre os grandes domos de rocha, passando por leitos de riacho e longe das multidões."
+     },
+     "lat": -25.29,
+     "lng": 130.725
+    },
+    {
+     "name": "Kings Canyon (Watarrka National Park)",
+     "note": {
+      "en": "The 6 km Rim Walk opens with a steep climb, then follows the canyon edge past the Garden of Eden rockhole (3–4 hours; no swimming).",
+      "pt": "A Rim Walk, de 6 km, começa com uma subida íngreme e depois segue a borda do cânion, passando pelo poço Garden of Eden (3 a 4 horas; proibido nadar)."
+     },
+     "lat": -24.253,
+     "lng": 131.572
+    },
+    {
+     "name": "Ormiston Gorge (Tjoritja / West MacDonnell National Park)",
+     "note": {
+      "en": "A towering gorge with a permanent waterhole, about 135 km west of Alice Springs on sealed roads.",
+      "pt": "Um desfiladeiro imponente com poço permanente, a cerca de 135 km a oeste de Alice Springs por estrada asfaltada."
+     },
+     "lat": -23.632,
+     "lng": 132.727
+    },
+    {
+     "name": "Alice Springs Telegraph Station Historical Reserve",
+     "note": {
+      "en": "The best-preserved station of the Overland Telegraph Line (1872), on the original site of the town, 4 km north of Alice Springs.",
+      "pt": "A estação mais bem preservada da Overland Telegraph Line (1872), no local original da cidade, 4 km ao norte de Alice Springs."
+     },
+     "lat": -23.668,
+     "lng": 133.886
+    }
+   ],
+   "from_bne": {
+    "en": "Fly Brisbane–Alice Springs direct (about 3 h 10 min to 3 h 25 min). Uluru is about 465 km (some 5.5 h) by road from Alice Springs; no nonstop Brisbane–Ayers Rock (Uluru) flights were listed when checked, so flying straight to Uluru means connecting elsewhere.",
+    "pt": "Voo direto Brisbane–Alice Springs (cerca de 3h10 a 3h25). Uluru fica a uns 465 km (umas 5h30) de carro de Alice Springs; na consulta não havia voos sem escala Brisbane–Ayers Rock (Uluru), então voar direto para Uluru exige conexão em outra cidade."
+   },
+   "sources": [
+    {
+     "t": "Climate statistics for Australian locations: Alice Springs Airport 015590 — Bureau of Meteorology",
+     "u": "http://www.bom.gov.au/climate/averages/tables/cw_015590.shtml"
+    },
+    {
+     "t": "Climate statistics for Australian locations: Yulara Airport 015635 — Bureau of Meteorology",
+     "u": "http://www.bom.gov.au/climate/averages/tables/cw_015635.shtml"
+    },
+    {
+     "t": "When to come — Uluru-Kata Tjuta National Park (Parks Australia)",
+     "u": "https://uluru.gov.au/plan/when-to-come/"
+    },
+    {
+     "t": "Weather and seasons — Tourism NT",
+     "u": "https://northernterritory.com/us/en/plan/weather-and-seasons"
+    },
+    {
+     "t": "Red Centre Way — Tourism NT",
+     "u": "https://northernterritory.com/us/en/drive/red-centre-way"
+    },
+    {
+     "t": "Uluru base walk — Uluru-Kata Tjuta National Park (Parks Australia)",
+     "u": "https://uluru.gov.au/things-do/activities/walks/uluru-base-walk/"
+    },
+    {
+     "t": "Walks — Uluru-Kata Tjuta National Park (Parks Australia)",
+     "u": "https://uluru.gov.au/things-do/activities/walks/"
+    },
+    {
+     "t": "Walking and hiking in Uluru — Tourism NT",
+     "u": "https://northernterritory.com/uluru-and-surrounds/see-and-do/outdoor-activities/walking-and-hiking"
+    },
+    {
+     "t": "Uluru — Tourism NT",
+     "u": "https://northernterritory.com/us/en/uluru-and-surrounds/destinations/uluru"
+    },
+    {
+     "t": "Kata Tjuta (The Olgas) — Tourism NT",
+     "u": "https://northernterritory.com/uluru-and-surrounds/destinations/kata-tjuta-the-olgas"
+    },
+    {
+     "t": "Kings Canyon Rim Walk — Tourism NT",
+     "u": "https://northernterritory.com/us/en/uluru-and-surrounds/see-and-do/kings-canyon-rim-walk"
+    },
+    {
+     "t": "Short walks in Watarrka National Park — Northern Territory Government",
+     "u": "https://nt.gov.au/leisure/recreation/bushwalking-hiking/watarrka-national-park-short-walks"
+    },
+    {
+     "t": "Watarrka National Park — Northern Territory Government",
+     "u": "https://nt.gov.au/leisure/parks-reserves/find-a-park-to-visit/watarrka-national-park"
+    },
+    {
+     "t": "Ormiston Gorge — Northern Territory Government",
+     "u": "https://nt.gov.au/parks/find-a-park/ormiston-gorge"
+    },
+    {
+     "t": "Tjoritja / West MacDonnell National Park — Tourism NT",
+     "u": "https://northernterritory.com/sg/en/alice-springs-and-surrounds/see-and-do/tjoritja--west-macdonnell-national-park"
+    },
+    {
+     "t": "Alice Springs Telegraph Station Historical Reserve — Northern Territory Government",
+     "u": "https://nt.gov.au/parks/find-a-park/alice-springs-telegraph-station-historical-reserve"
+    },
+    {
+     "t": "Alice Springs Telegraph Station Historical Reserve — Tourism NT",
+     "u": "https://northernterritory.com/us/en/alice-springs-and-surrounds/see-and-do/alice-springs-telegraph-station-historical-reserve"
+    },
+    {
+     "t": "Getting here — Uluru-Kata Tjuta National Park (Parks Australia)",
+     "u": "https://uluru.gov.au/plan/getting-here/"
+    },
+    {
+     "t": "Brisbane (BNE) to Alice Springs (ASP) direct flights — DirectFlights",
+     "u": "https://www.directflights.com/BNE-ASP"
+    },
+    {
+     "t": "Direct flights from Brisbane to Alice Springs — FlightsFrom",
+     "u": "https://www.flightsfrom.com/BNE-ASP"
+    },
+    {
+     "t": "Brisbane (BNE) to Ayers Rock (AYQ) — DirectFlights",
+     "u": "https://www.directflights.com/BNE-AYQ"
+    },
+    {
+     "t": "Direct flights from Brisbane to Ayers Rock — FlightsFrom",
+     "u": "https://www.flightsfrom.com/BNE-AYQ"
+    }
+   ]
+  },
+  {
+   "m": 6,
+   "region": {
+    "en": "The Top End (Northern Territory)",
+    "pt": "Top End (Northern Territory)"
+   },
+   "state": "NT",
+   "route": {
+    "en": "Nature's Way (Darwin, Kakadu, Katherine and Litchfield)",
+    "pt": "Nature's Way (Darwin, Kakadu, Katherine e Litchfield)"
+   },
+   "verdict": "yes",
+   "best": {
+    "en": "May to October (June to August for Kakadu)",
+    "pt": "de maio a outubro (de junho a agosto para Kakadu)"
+   },
+   "why": {
+    "en": "June falls in the heart of the Top End's dry season (May to October): Darwin averages under 2 mm of rain that month, against well over 300 mm a month from January to March, and humidity is low. Tourism NT names June to August as the ideal time for Kakadu, and both Tourism NT and Parks Australia note that flooding closes parts of the park in the wet, so far more is reachable now. Check the Kakadu Access Report and NT park alerts before setting out, as some sites reopen at different times each year.",
+    "pt": "Junho cai no meio da estação seca do Top End (de maio a outubro): Darwin recebe em média menos de 2 mm de chuva nesse mês, contra bem mais de 300 mm por mês de janeiro a março, e a umidade é baixa. A Tourism NT aponta junho a agosto como a época ideal para Kakadu, e tanto ela quanto a Parks Australia lembram que as cheias fecham partes do parque na estação chuvosa, então agora dá para chegar a muito mais lugares. Confira o Kakadu Access Report e os alertas dos parques do NT antes de sair, porque alguns locais reabrem em datas diferentes a cada ano."
+   },
+   "climate": {
+    "station": "Darwin Airport (BoM 014015)",
+    "url": "http://www.bom.gov.au/climate/averages/tables/cw_014015.shtml",
+    "max": 30.8,
+    "min": 20.0,
+    "rain": 1.8,
+    "best_month": null
+   },
+   "stops": [
+    {
+     "name": "Litchfield National Park",
+     "note": {
+      "en": "About an hour from Darwin: waterfalls such as Florence Falls and Wangi Falls spilling into clear pools, Buley Rockhole and fields of magnetic termite mounds.",
+      "pt": "A cerca de uma hora de Darwin: cachoeiras como Florence Falls e Wangi Falls caindo em piscinas límpidas, o Buley Rockhole e campos de cupinzeiros magnéticos."
+     },
+     "lat": -13.1,
+     "lng": 130.785
+    },
+    {
+     "name": "Ubirr (Kakadu National Park)",
+     "note": {
+      "en": "Celebrated Aboriginal rock art galleries on an easy 1 km loop, then a short climb to a lookout over the floodplains at sunset.",
+      "pt": "Galerias célebres de arte rupestre aborígene numa trilha circular fácil de 1 km, seguida de uma subida curta até um mirante sobre as planícies alagáveis ao pôr do sol."
+     },
+     "lat": -12.409,
+     "lng": 132.957
+    },
+    {
+     "name": "Burrungkuy (Nourlangie), Kakadu National Park",
+     "note": {
+      "en": "Rock art and rock shelters that record many thousands of years of Aboriginal occupation.",
+      "pt": "Pinturas rupestres e abrigos de pedra que registram muitos milhares de anos de ocupação aborígene."
+     },
+     "lat": -12.862,
+     "lng": 132.817
+    },
+    {
+     "name": "Nitmiluk Gorge (Nitmiluk National Park)",
+     "note": {
+      "en": "On Jawoyn Country near Katherine: towering sandstone cliffs and rock art, explored by boat, canoe or on foot.",
+      "pt": "Em terra dos Jawoyn, perto de Katherine: paredões de arenito imponentes e arte rupestre, para explorar de barco, canoa ou a pé."
+     },
+     "lat": -14.31,
+     "lng": 132.42
+    },
+    {
+     "name": "Leliyn (Edith Falls), Nitmiluk National Park",
+     "note": {
+      "en": "The park's northern section, about 90 km by road from the gorge, where the multi-day Jatbula Trail ends.",
+      "pt": "A área norte do parque, a cerca de 90 km de estrada do desfiladeiro, onde termina a Jatbula Trail, trilha de vários dias."
+     },
+     "lat": -14.18,
+     "lng": 132.188
+    }
+   ],
+   "from_bne": {
+    "en": "Fly Brisbane–Darwin direct (about 4 h 05 min to 4 h 25 min). From Darwin, Kakadu is about 250 km east, Litchfield about 120 km south-west and Nitmiluk about 320 km south.",
+    "pt": "Voo direto Brisbane–Darwin (cerca de 4h05 a 4h25). De Darwin, Kakadu fica a uns 250 km a leste, Litchfield a uns 120 km a sudoeste e Nitmiluk a uns 320 km ao sul."
+   },
+   "sources": [
+    {
+     "t": "Climate statistics for Australian locations: Darwin Airport 014015 — Bureau of Meteorology",
+     "u": "http://www.bom.gov.au/climate/averages/tables/cw_014015.shtml"
+    },
+    {
+     "t": "Weather and seasons — Tourism NT",
+     "u": "https://northernterritory.com/us/en/plan/weather-and-seasons"
+    },
+    {
+     "t": "Seasons — Kakadu National Park (Parks Australia)",
+     "u": "https://parksaustralia.gov.au/kakadu/discover/nature/seasons"
+    },
+    {
+     "t": "Nature's Way — Tourism NT",
+     "u": "https://northernterritory.com/us/en/drive/natures-way"
+    },
+    {
+     "t": "Litchfield National Park — Northern Territory Government",
+     "u": "https://nt.gov.au/parks/find-a-park/litchfield-national-park"
+    },
+    {
+     "t": "Litchfield National Park — Tourism NT",
+     "u": "https://northernterritory.com/us/en/darwin-and-surrounds/destinations/litchfield-national-park"
+    },
+    {
+     "t": "Ubirr — Kakadu National Park (Parks Australia)",
+     "u": "https://kakadu.gov.au/things-do/activities/rock-art/ubirr/"
+    },
+    {
+     "t": "Ubirr — Tourism NT",
+     "u": "https://northernterritory.com/us/en/kakadu-and-surrounds/destinations/ubirr"
+    },
+    {
+     "t": "Burrungkuy (Nourlangie) — Kakadu National Park (Parks Australia)",
+     "u": "https://parksaustralia.gov.au/kakadu/do/rock-art/burrungkuy"
+    },
+    {
+     "t": "Nitmiluk National Park — Northern Territory Government",
+     "u": "https://nt.gov.au/leisure/parks-reserves/find-a-park-to-visit/nitmiluk-national-park"
+    },
+    {
+     "t": "Nitmiluk (Katherine) Gorge — Tourism NT",
+     "u": "https://northernterritory.com/us/en/katherine-and-surrounds/destinations/nitmiluk-national-park"
+    },
+    {
+     "t": "Brisbane (BNE) to Darwin (DRW) direct flights — DirectFlights",
+     "u": "https://www.directflights.com/BNE-DRW"
+    },
+    {
+     "t": "Direct flights from Brisbane to Darwin — FlightsFrom",
+     "u": "https://www.flightsfrom.com/BNE-DRW"
+    }
+   ]
+  },
+  {
+   "m": 7,
+   "region": {
+    "en": "North WA: the Kimberley",
+    "pt": "Norte da Austrália Ocidental: Kimberley"
+   },
+   "state": "WA",
+   "route": {
+    "en": "Broome and the Gibb River Road",
+    "pt": "Broome e a Gibb River Road"
+   },
+   "verdict": "yes",
+   "best": {
+    "en": "May to September (the dry season)",
+    "pt": "de maio a setembro (estação seca)"
+   },
+   "why": {
+    "en": "July sits in the middle of the Kimberley dry season, with clear skies, warm days and almost no rain, and it is the window when the Gibb River Road and parks such as Purnululu are normally open. From about November to April the wet season and cyclones close roads and many parks. The catch is that July is high season, so book campsites and stays early and check road reports before each leg.",
+    "pt": "Julho cai bem no meio da estação seca de Kimberley: céu limpo, dias quentes e quase nenhuma chuva, e é a época em que a Gibb River Road e parques como Purnululu costumam estar abertos. Mais ou menos de novembro a abril, a estação chuvosa e os ciclones fecham estradas e muitos parques. O porém é que julho é alta temporada, então reserve camping e hospedagem com antecedência e confira as condições das estradas antes de cada trecho."
+   },
+   "climate": {
+    "station": "Broome Airport (BoM 003003)",
+    "url": "http://www.bom.gov.au/climate/averages/tables/cw_003003.shtml",
+    "max": 29.0,
+    "min": 13.7,
+    "rain": 6.2,
+    "best_month": null
+   },
+   "stops": [
+    {
+     "name": "Cable Beach, Broome",
+     "note": {
+      "en": "A 22 km sweep of white sand a few kilometres from Broome's centre, best known for sunsets over the Indian Ocean.",
+      "pt": "Uma faixa de 22 km de areia branca a poucos quilômetros do centro de Broome, famosa pelo pôr do sol sobre o Oceano Índico."
+     },
+     "lat": -17.933,
+     "lng": 122.21
+    },
+    {
+     "name": "Gibb River Road",
+     "note": {
+      "en": "The classic Kimberley 4WD route, roughly 650 km of mostly unsealed road between Derby and the Kununurra–Wyndham junction, usually open only in the dry season.",
+      "pt": "A clássica rota 4x4 de Kimberley, cerca de 650 km de estrada quase toda de terra entre Derby e o entroncamento de Kununurra e Wyndham, normalmente aberta só na seca."
+     },
+     "lat": -16.66,
+     "lng": 125.96
+    },
+    {
+     "name": "Bandilngan (Windjana Gorge) National Park",
+     "note": {
+      "en": "A gorge cut through an ancient Devonian reef off the Gibb River Road, where wild freshwater crocodiles can be seen in the deep pools; keep your distance.",
+      "pt": "Um cânion aberto num antigo recife do período Devoniano, perto da Gibb River Road, onde dá para ver crocodilos-de-água-doce selvagens nas piscinas fundas; mantenha distância."
+     },
+     "lat": -17.409,
+     "lng": 124.944
+    },
+    {
+     "name": "Purnululu National Park (Bungle Bungle Range)",
+     "note": {
+      "en": "World Heritage-listed range of striped, beehive-shaped sandstone domes, reached by an unsealed track that needs a 4WD; the park usually opens from April to about the end of November.",
+      "pt": "Cordilheira Patrimônio Mundial de domos de arenito listrados em forma de colmeia, acessada por uma estrada de terra que exige 4x4; o parque costuma abrir de abril até mais ou menos o fim de novembro."
+     },
+     "lat": -17.5,
+     "lng": 128.4
+    },
+    {
+     "name": "Horizontal Falls, Talbot Bay",
+     "note": {
+      "en": "Tides surge through two narrow gaps in the cliffs of Talbot Bay on the remote Kimberley coast; boat rides through the gaps are being phased out, but visitors can still see the falls from the surrounding water.",
+      "pt": "As marés passam com força por duas fendas estreitas nos penhascos de Talbot Bay, no litoral remoto de Kimberley; os passeios de barco atravessando as fendas estão sendo encerrados, mas ainda dá para ver as quedas das águas ao redor."
+     },
+     "lat": -16.38,
+     "lng": 123.96
+    }
+   ],
+   "from_bne": {
+    "en": "Fly Brisbane–Perth (about 5 h 20 min), then Perth–Broome (about 2 h 35 min). Broome Airport's current route list has no Brisbane service, so check the airlines before counting on a seasonal non-stop flight.",
+    "pt": "Voe de Brisbane a Perth (cerca de 5 h 20 min) e depois de Perth a Broome (cerca de 2 h 35 min). A lista atual de rotas do aeroporto de Broome não inclui Brisbane, então confira com as companhias antes de contar com um voo direto sazonal."
+   },
+   "sources": [
+    {
+     "t": "Kimberley destination information — Explore Parks WA (DBCA)",
+     "u": "https://exploreparks.dbca.wa.gov.au/tourism-region/kimberley"
+    },
+    {
+     "t": "The Kimberley, Western Australia — Tourism Australia",
+     "u": "https://www.australia.com/en/places/broome-and-surrounds/guide-to-the-kimberley.html"
+    },
+    {
+     "t": "Driving Gibb River Road — Main Roads Western Australia",
+     "u": "https://www.mainroads.wa.gov.au/gibb-river-rd"
+    },
+    {
+     "t": "Gibb River Road — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Gibb_River_Road"
+    },
+    {
+     "t": "Climate statistics for Australian locations: Broome Airport — Bureau of Meteorology",
+     "u": "http://www.bom.gov.au/climate/averages/tables/cw_003003.shtml"
+    },
+    {
+     "t": "Cable Beach — Australia's North West Tourism",
+     "u": "https://www.australiasnorthwest.com/explore/broome/broome-beaches/cable-beach"
+    },
+    {
+     "t": "Cable Beach — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Cable_Beach"
+    },
+    {
+     "t": "Cable Beach — Tourism Western Australia",
+     "u": "https://westernaustralia.com/au/attraction/cable-beach/56b2669daeeeaaf773cf9303"
+    },
+    {
+     "t": "Bandilngan (Windjana Gorge) National Park — Explore Parks WA (DBCA)",
+     "u": "https://exploreparks.dbca.wa.gov.au/node/2468"
+    },
+    {
+     "t": "Bandilngan (Windjana Gorge) National Park — Australia's North West Tourism",
+     "u": "https://australiasnorthwest.com/explore/kimberley/gibb-river-road/windjana-gorge-national-park"
+    },
+    {
+     "t": "Purnululu National Park — Explore Parks WA (DBCA)",
+     "u": "https://exploreparks.dbca.wa.gov.au/park/purnululu-national-park"
+    },
+    {
+     "t": "Guide to Purnululu National Park — Tourism Australia",
+     "u": "https://www.australia.com/en/places/broome-and-surrounds/guide-to-purnululu-national-park.html"
+    },
+    {
+     "t": "Changes to tourism at the iconic Horizontal Falls — AAP",
+     "u": "https://aapnews.aap.com.au/news/changes-to-tourism-at-the-iconic-horizontal-falls"
+    },
+    {
+     "t": "Horizontal Falls — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Horizontal_Falls"
+    },
+    {
+     "t": "Direct flights from Brisbane to Perth — FlightConnections",
+     "u": "https://www.flightconnections.com/flights-from-bne-to-per"
+    },
+    {
+     "t": "Flight time from Brisbane to Perth — Trip.com",
+     "u": "https://www.trip.com/hot/flight-time-from-brisbane-to-perth"
+    },
+    {
+     "t": "Direct flights from Perth to Broome — FlightConnections",
+     "u": "https://www.flightconnections.com/flights-from-per-to-bme"
+    },
+    {
+     "t": "Flights from Perth to Broome — Traveloka",
+     "u": "https://www.traveloka.com/en-my/flight/route/perth-broome.per.bme"
+    },
+    {
+     "t": "Airlines — Broome International Airport",
+     "u": "https://www.broomeair.com.au/airlines/"
+    },
+    {
+     "t": "Broome International Airport — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Broome_International_Airport"
+    }
+   ]
+  },
+  {
+   "m": 8,
+   "region": {
+    "en": "Northwest WA: the Coral Coast and Pilbara",
+    "pt": "Noroeste da Austrália Ocidental: Coral Coast e Pilbara"
+   },
+   "state": "WA",
+   "route": {
+    "en": "Ningaloo Coast and Karijini",
+    "pt": "Costa de Ningaloo e Karijini"
+   },
+   "verdict": "yes",
+   "best": {
+    "en": "April to October",
+    "pt": "de abril a outubro"
+   },
+   "why": {
+    "en": "August is the mild heart of the Ningaloo season, which runs roughly from Easter to October, and it suits hiking in Cape Range and Karijini, where walks are recommended in the cooler months. From November to April the coast is very hot and it is tropical cyclone season, when parks and roads can close. Humpback whales pass this coast in winter and spring.",
+    "pt": "Agosto é o auge ameno da temporada de Ningaloo, que vai mais ou menos da Páscoa a outubro, e é bom para fazer trilhas em Cape Range e Karijini, onde as caminhadas são recomendadas nos meses mais frescos. De novembro a abril a costa fica muito quente e é temporada de ciclones tropicais, quando parques e estradas podem fechar. Baleias-jubarte passam por essa costa no inverno e na primavera."
+   },
+   "climate": {
+    "station": "Learmonth Airport (BoM 005007)",
+    "url": "http://www.bom.gov.au/climate/averages/tables/cw_005007.shtml",
+    "max": 26.6,
+    "min": 12.3,
+    "rain": 11.8,
+    "best_month": null
+   },
+   "stops": [
+    {
+     "name": "Cape Range National Park",
+     "note": {
+      "en": "Rugged ranges beside Ningaloo Reef, with snorkelling at Turquoise Bay and walks such as Yardie Gorge and Mandu Mandu Gorge, best done between April and September.",
+      "pt": "Serras acidentadas ao lado do recife de Ningaloo, com snorkel em Turquoise Bay e trilhas como Yardie Gorge e Mandu Mandu Gorge, melhores de abril a setembro."
+     },
+     "lat": -22.1,
+     "lng": 113.89
+    },
+    {
+     "name": "Coral Bay",
+     "note": {
+      "en": "A small town where Ningaloo Reef starts just steps from the beach, with calm snorkelling in Bills Bay.",
+      "pt": "Uma cidadezinha onde o recife de Ningaloo começa a poucos passos da praia, com snorkel em águas calmas em Bills Bay."
+     },
+     "lat": -23.14,
+     "lng": 113.77
+    },
+    {
+     "name": "Dales Gorge, Karijini National Park",
+     "note": {
+      "en": "One of the park's must-sees, a gorge with Fortescue Falls and fern-fringed pools.",
+      "pt": "Um dos pontos obrigatórios do parque, um cânion com a cachoeira Fortescue Falls e piscinas cercadas de samambaias."
+     },
+     "lat": -22.48,
+     "lng": 118.56
+    },
+    {
+     "name": "Oxers Lookout, Karijini National Park",
+     "note": {
+      "en": "A short walk from the Weano day-use area to one of the park's most celebrated lookouts, high above deep gorges.",
+      "pt": "Uma caminhada curta a partir da área de Weano até um dos mirantes mais famosos do parque, bem acima de cânions profundos."
+     },
+     "lat": -22.36,
+     "lng": 118.29
+    },
+    {
+     "name": "Hamelin Pool, Shark Bay",
+     "note": {
+      "en": "Living marine stromatolites at Shark Bay, among the best examples in the world; the viewing boardwalk is closed for rebuilding after Cyclone Seroja, so check its status before you go.",
+      "pt": "Estromatólitos marinhos vivos em Shark Bay, entre os melhores exemplos do mundo; a passarela de observação está fechada para reconstrução após o ciclone Seroja, então confira a situação antes de ir."
+     },
+     "lat": -26.395,
+     "lng": 114.165
+    }
+   ],
+   "from_bne": {
+    "en": "Fly Brisbane–Perth (about 5 h 20 min), then Perth–Learmonth, the airport for Exmouth (about 2 h).",
+    "pt": "Voe de Brisbane a Perth (cerca de 5 h 20 min) e depois de Perth a Learmonth, o aeroporto de Exmouth (cerca de 2 h)."
+   },
+   "sources": [
+    {
+     "t": "Exmouth destination information — Explore Parks WA (DBCA)",
+     "u": "https://exploreparks.dbca.wa.gov.au/tourism-region/exmouth"
+    },
+    {
+     "t": "Weather — Australia's Coral Coast",
+     "u": "https://www.australiascoralcoast.com/plan/weather"
+    },
+    {
+     "t": "Guide to Ningaloo Reef — Tourism Australia",
+     "u": "https://www.australia.com/en/places/perth-and-surrounds/guide-to-ningaloo-reef.html"
+    },
+    {
+     "t": "Things to do in Exmouth — Australia's Coral Coast",
+     "u": "https://www.australiascoralcoast.com/blog/things-to-do-in-exmouth"
+    },
+    {
+     "t": "Cape Range National Park — Explore Parks WA (DBCA)",
+     "u": "https://exploreparks.dbca.wa.gov.au/park/cape-range-national-park"
+    },
+    {
+     "t": "Best time to visit Ningaloo Reef — Intrepid Travel",
+     "u": "https://www.intrepidtravel.com/uk/australia/ningaloo-reef/best-time-to-visit-ningaloo-reef"
+    },
+    {
+     "t": "Climate statistics for Australian locations: Learmonth Airport — Bureau of Meteorology",
+     "u": "http://www.bom.gov.au/climate/averages/tables/cw_005007.shtml"
+    },
+    {
+     "t": "About Coral Bay — Shire of Carnarvon",
+     "u": "https://www.carnarvon.wa.gov.au/community/about-coral-bay"
+    },
+    {
+     "t": "Coral Bay — Tourism Western Australia",
+     "u": "https://www.westernaustralia.com/us/places-to-visit/ningaloo-reef-and-the-coral-coast/coral-bay"
+    },
+    {
+     "t": "Karijini National Park — Explore Parks WA (DBCA)",
+     "u": "https://exploreparks.dbca.wa.gov.au/park/karijini-national-park"
+    },
+    {
+     "t": "Karijini National Park — Australia's Coral Coast",
+     "u": "https://www.australiascoralcoast.com/see-do/national-parks/karijini-national-park"
+    },
+    {
+     "t": "Guide to Karijini National Park — Tourism Australia",
+     "u": "https://www.australia.com/en-us/places/perth-and-surrounds/guide-to-karijini-national-park.html"
+    },
+    {
+     "t": "Hamelin Pool Stromatolites — Explore Parks WA (DBCA)",
+     "u": "https://exploreparks.dbca.wa.gov.au/site/hamelin-pool-stromatolites"
+    },
+    {
+     "t": "Hamelin Pool boardwalk project — Department of Biodiversity, Conservation and Attractions",
+     "u": "https://www.dbca.wa.gov.au/management/park-and-infrastructure-projects/hamelin-pool-boardwalk-project"
+    },
+    {
+     "t": "Shark Bay — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Shark_Bay"
+    },
+    {
+     "t": "Direct flights from Brisbane to Perth — FlightConnections",
+     "u": "https://www.flightconnections.com/flights-from-bne-to-per"
+    },
+    {
+     "t": "Flight time from Brisbane to Perth — Trip.com",
+     "u": "https://www.trip.com/hot/flight-time-from-brisbane-to-perth"
+    },
+    {
+     "t": "Direct flights from Perth to Learmonth — FlightConnections",
+     "u": "https://www.flightconnections.com/flights-from-per-to-lea"
+    }
+   ]
+  },
+  {
+   "m": 9,
+   "region": {
+    "en": "Southwest WA: Margaret River region",
+    "pt": "Sudoeste da Austrália Ocidental: região de Margaret River"
+   },
+   "state": "WA",
+   "route": {
+    "en": "Busselton to Augusta (Cape to Cape)",
+    "pt": "De Busselton a Augusta (Cape to Cape)"
+   },
+   "verdict": "yes",
+   "best": {
+    "en": "September to November (spring)",
+    "pt": "de setembro a novembro (primavera)"
+   },
+   "why": {
+    "en": "Tourism Australia names spring as the best time for the Margaret River region: wildflowers and orchids bloom, temperatures suit walking, and humpback whales pass the coast. September is the start of that window and can still be showery, with cool nights, so pack layers and check track conditions after heavy rain.",
+    "pt": "A Tourism Australia aponta a primavera como a melhor época para a região de Margaret River: flores silvestres e orquídeas desabrocham, a temperatura é boa para caminhar e baleias-jubarte passam pela costa. Setembro é o começo dessa janela e ainda pode ter chuvas, com noites frias, então leve agasalho e confira as condições das trilhas depois de chuva forte."
+   },
+   "climate": {
+    "station": "Busselton Aero (BoM 009603)",
+    "url": "http://www.bom.gov.au/climate/averages/tables/cw_009603.shtml",
+    "max": 18.6,
+    "min": 7.9,
+    "rain": 73.2,
+    "best_month": null
+   },
+   "stops": [
+    {
+     "name": "Busselton Jetty",
+     "note": {
+      "en": "A timber-piled jetty about 1.8 km long, described as the longest of its kind in the Southern Hemisphere.",
+      "pt": "Um píer sobre estacas de madeira com cerca de 1,8 km, descrito como o mais longo do tipo no Hemisfério Sul."
+     },
+     "lat": -33.644,
+     "lng": 115.345
+    },
+    {
+     "name": "Cape to Cape Track (Cape Naturaliste)",
+     "note": {
+      "en": "A coastal trail through Leeuwin-Naturaliste National Park between the Cape Naturaliste and Cape Leeuwin lighthouses, usually walked in five to seven days or in short sections.",
+      "pt": "Uma trilha costeira pelo Leeuwin-Naturaliste National Park entre os faróis de Cape Naturaliste e Cape Leeuwin, feita em geral em cinco a sete dias ou em trechos curtos."
+     },
+     "lat": -33.537,
+     "lng": 115.019
+    },
+    {
+     "name": "Boranup Forest Drive",
+     "note": {
+      "en": "A drive suitable for ordinary cars through tall karri forest between Caves Road and the coast, the westernmost place where karri grows.",
+      "pt": "Um trajeto que dá para fazer de carro comum por uma floresta alta de karri entre a Caves Road e o mar, o ponto mais a oeste onde o karri cresce."
+     },
+     "lat": -34.14,
+     "lng": 115.045
+    },
+    {
+     "name": "Cape Leeuwin Lighthouse, Augusta",
+     "note": {
+      "en": "A 39 m stone lighthouse first lit in 1896, the tallest on the Australian mainland, on the cape near Augusta.",
+      "pt": "Um farol de pedra de 39 m aceso pela primeira vez em 1896, o mais alto do continente australiano, no cabo perto de Augusta."
+     },
+     "lat": -34.375,
+     "lng": 115.136
+    }
+   ],
+   "from_bne": {
+    "en": "Fly Brisbane–Perth (about 5 h 20 min), then drive about 270 km (around 3 h) south to Margaret River via Busselton.",
+    "pt": "Voe de Brisbane a Perth (cerca de 5 h 20 min) e depois dirija uns 270 km (cerca de 3 h) para o sul até Margaret River, passando por Busselton."
+   },
+   "sources": [
+    {
+     "t": "Guide to Margaret River — Tourism Australia",
+     "u": "https://www.australia.com/en-us/places/perth-and-surrounds/guide-to-margaret-river.html"
+    },
+    {
+     "t": "Best time to visit Margaret River — Intrepid Travel",
+     "u": "https://www.intrepidtravel.com/au/australia/margaret-river/best-time-to-visit-margaret-river"
+    },
+    {
+     "t": "Cape to Cape Track — Explore Parks WA (DBCA)",
+     "u": "https://exploreparks.dbca.wa.gov.au/trail/cape-cape-track"
+    },
+    {
+     "t": "Cape to Cape Track — Tourism Western Australia",
+     "u": "https://www.westernaustralia.com/au/things-to-do/hikes-and-trails/cape-to-cape-track"
+    },
+    {
+     "t": "Cape to Cape Track — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Cape_to_Cape_Track"
+    },
+    {
+     "t": "Climate statistics for Australian locations: Busselton Aero — Bureau of Meteorology",
+     "u": "http://www.bom.gov.au/climate/averages/tables/cw_009603.shtml"
+    },
+    {
+     "t": "Busselton Jetty — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Busselton_Jetty"
+    },
+    {
+     "t": "Busselton Jetty — City of Busselton",
+     "u": "https://www.busselton.wa.gov.au/discover/tourism/busselton-jetty.aspx"
+    },
+    {
+     "t": "Boranup Forest Drive — Explore Parks WA (DBCA)",
+     "u": "https://exploreparks.dbca.wa.gov.au/site/boranup-forest-drive"
+    },
+    {
+     "t": "Boranup Drive — Tourism Western Australia",
+     "u": "https://www.westernaustralia.com/au/attraction/boranup-drive/56b267dcaeeeaaf773cfab41"
+    },
+    {
+     "t": "Heritage places: Cape Leeuwin — Australian Maritime Safety Authority",
+     "u": "https://www.amsa.gov.au/book/export/html/12036"
+    },
+    {
+     "t": "Cape Leeuwin Lighthouse: guarding the Margaret River coastline — Tourism Western Australia",
+     "u": "https://www.westernaustralia.com/us/plan-my-trip/planning-tools/travel-stories/cape-leeuwin-lighthouse-guarding-the-margaret-river-coastline"
+    },
+    {
+     "t": "Cape Leeuwin Lighthouse — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Cape_Leeuwin_Lighthouse"
+    },
+    {
+     "t": "Direct flights from Brisbane to Perth — FlightConnections",
+     "u": "https://www.flightconnections.com/flights-from-bne-to-per"
+    },
+    {
+     "t": "Flight time from Brisbane to Perth — Trip.com",
+     "u": "https://www.trip.com/hot/flight-time-from-brisbane-to-perth"
+    },
+    {
+     "t": "Perth to Margaret River — Rome2rio",
+     "u": "https://www.rome2rio.com/s/Perth/Margaret-River"
+    },
+    {
+     "t": "Margaret River to Perth drive distance and time — WA Travel",
+     "u": "https://watravel.com.au/distances/wa/margaret-river-to-perth/"
+    }
+   ]
+  },
+  {
+   "m": 10,
+   "region": {
+    "en": "South coast WA: Esperance to Albany",
+    "pt": "Litoral sul da Austrália Ocidental: de Esperance a Albany"
+   },
+   "state": "WA",
+   "route": {
+    "en": "Great Ocean Drive, Esperance",
+    "pt": "Great Ocean Drive, Esperance"
+   },
+   "verdict": "yes",
+   "best": {
+    "en": "August to November (spring wildflowers); December to February for warm beach days",
+    "pt": "de agosto a novembro (flores silvestres da primavera); de dezembro a fevereiro para dias quentes de praia"
+   },
+   "why": {
+    "en": "Spring is the wildflower season around Esperance, and October is also the tail end of the June-to-October whale-watching window from the coast. Days are mild rather than hot, so October suits drives and walks better than swimming; summer (December to February) is warmer and is the high season for the beaches. Expect some showers.",
+    "pt": "A primavera é a época das flores silvestres em Esperance, e outubro também fecha a janela de observação de baleias da costa, que vai de junho a outubro. Os dias são amenos, não quentes, então outubro é melhor para passeios de carro e trilhas do que para nadar; o verão (dezembro a fevereiro) é mais quente e é a alta temporada de praia. Conte com algumas chuvas."
+   },
+   "climate": {
+    "station": "Esperance (BoM 009789)",
+    "url": "http://www.bom.gov.au/climate/averages/tables/cw_009789.shtml",
+    "max": 21.3,
+    "min": 11.0,
+    "rain": 47.0,
+    "best_month": null
+   },
+   "stops": [
+    {
+     "name": "Great Ocean Drive and Twilight Beach",
+     "note": {
+      "en": "A coastal loop west of Esperance past Twilight Beach, the Observatory Point lookout and Pink Lake, which is no longer pink.",
+      "pt": "Um circuito pelo litoral a oeste de Esperance, passando por Twilight Beach, o mirante de Observatory Point e o Pink Lake, que já não é rosa."
+     },
+     "lat": -33.875,
+     "lng": 121.825
+    },
+    {
+     "name": "Lucky Bay, Cape Le Grand National Park",
+     "note": {
+      "en": "A bay of famously white sand in the national park east of Esperance, where wild western grey kangaroos often rest on the beach.",
+      "pt": "Uma baía de areia branquíssima no parque nacional a leste de Esperance, onde cangurus-cinzentos-ocidentais selvagens costumam descansar na praia."
+     },
+     "lat": -33.994,
+     "lng": 122.229
+    },
+    {
+     "name": "Frenchman Peak, Cape Le Grand National Park",
+     "note": {
+      "en": "A steep hike up one of the park's rock peaks, 262 m high.",
+      "pt": "Uma subida íngreme a um dos picos rochosos do parque, com 262 m de altura."
+     },
+     "lat": -33.958,
+     "lng": 122.133
+    },
+    {
+     "name": "The Gap and Natural Bridge, Torndirrup National Park",
+     "note": {
+      "en": "Coastal rock formations carved by the sea a short drive south of Albany, with a see-through platform almost 40 m above the Southern Ocean.",
+      "pt": "Formações rochosas esculpidas pelo mar, a uma curta distância de carro ao sul de Albany, com uma plataforma vazada a quase 40 m acima do Oceano Austral."
+     },
+     "lat": -35.124,
+     "lng": 117.888
+    },
+    {
+     "name": "Greens Pool and Elephant Rocks, William Bay National Park",
+     "note": {
+      "en": "Swimming spots near Denmark, sheltered from the Southern Ocean by granite boulders and linked by a short walk.",
+      "pt": "Pontos de banho perto de Denmark, protegidos do Oceano Austral por rochas de granito e ligados por uma caminhada curta."
+     },
+     "lat": -35.008,
+     "lng": 117.237
+    }
+   ],
+   "from_bne": {
+    "en": "Fly Brisbane–Perth (about 5 h 20 min), then Perth–Esperance with Rex (about 1 h 30 min).",
+    "pt": "Voe de Brisbane a Perth (cerca de 5 h 20 min) e depois de Perth a Esperance pela Rex (cerca de 1 h 30 min)."
+   },
+   "sources": [
+    {
+     "t": "Guide to Esperance — Tourism Australia",
+     "u": "https://www.australia.com/en/places/perth-and-surrounds/guide-to-esperance.html"
+    },
+    {
+     "t": "Great Ocean Drive — Visit Esperance",
+     "u": "https://visitesperance.com/experiences/attractions/great-ocean-drive"
+    },
+    {
+     "t": "Esperance and the Great Ocean Drive — Australia's Golden Outback",
+     "u": "https://www.australiasgoldenoutback.com/road-trips/great-ocean-drive"
+    },
+    {
+     "t": "Climate statistics for Australian locations: Esperance — Bureau of Meteorology",
+     "u": "http://www.bom.gov.au/climate/averages/tables/cw_009789.shtml"
+    },
+    {
+     "t": "Cape Le Grand National Park — Explore Parks WA (DBCA)",
+     "u": "https://exploreparks.dbca.wa.gov.au/park/cape-le-grand-national-park"
+    },
+    {
+     "t": "Cape Le Grand National Park — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Cape_Le_Grand_National_Park"
+    },
+    {
+     "t": "Cape Le Grand National Park — Tourism Western Australia",
+     "u": "https://westernaustralia.com/au/attraction/cape-le-grand-national-park/56b266a6d5f1565045da9afd"
+    },
+    {
+     "t": "Torndirrup National Park — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Torndirrup_National_Park"
+    },
+    {
+     "t": "New park lookout open at The Gap near Albany — Government of Western Australia",
+     "u": "https://www.wa.gov.au/government/media-statements/Barnett%20Liberal%20National%20Government/New-park-lookout-open-at-The-Gap-near-Albany-20160410"
+    },
+    {
+     "t": "Torndirrup National Park — Tourism Western Australia",
+     "u": "https://westernaustralia.com/au/attraction/torndirrup-national-park/56b266a6aeeeaaf773cf9394"
+    },
+    {
+     "t": "Greens Pool — Explore Parks WA (DBCA)",
+     "u": "https://exploreparks.dbca.wa.gov.au/site/greens-pool"
+    },
+    {
+     "t": "William Bay National Park — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/William_Bay_National_Park"
+    },
+    {
+     "t": "Direct flights from Brisbane to Perth — FlightConnections",
+     "u": "https://www.flightconnections.com/flights-from-bne-to-per"
+    },
+    {
+     "t": "Flight time from Brisbane to Perth — Trip.com",
+     "u": "https://www.trip.com/hot/flight-time-from-brisbane-to-perth"
+    },
+    {
+     "t": "Direct flights from Perth to Esperance — FlightConnections",
+     "u": "https://www.flightconnections.com/flights-from-per-to-epr"
+    }
+   ]
+  },
+  {
+   "m": 11,
+   "region": {
+    "en": "South Australia's coast",
+    "pt": "Litoral da South Australia"
+   },
+   "state": "SA",
+   "route": {
+    "en": "Fleurieu Peninsula and Kangaroo Island, then Yorke and Eyre peninsulas",
+    "pt": "Fleurieu Peninsula e Kangaroo Island, depois as penínsulas de Yorke e Eyre"
+   },
+   "verdict": "yes",
+   "best": {
+    "en": "September to November and March to May (summer for beach days)",
+    "pt": "de setembro a novembro e de março a maio (verão para dias de praia)"
+   },
+   "why": {
+    "en": "November is late spring: Kangaroo Island averages about 23 °C with little rain, wildflowers are out, and the busy summer season has not yet started. Travel guides rate spring and autumn as the best seasons for walking and exploring, with summer the pick for beaches. Fire danger season begins in November on Yorke Peninsula and Lower Eyre Peninsula (December on Kangaroo Island), and the 2025–26 algal bloom has eased, with the state saying beaches are safe; check both before you go.",
+    "pt": "Novembro é fim de primavera: Kangaroo Island tem média de uns 23 °C e pouca chuva, as flores silvestres estão abertas e a temporada cheia do verão ainda não começou. Os guias de viagem apontam primavera e outono como as melhores estações para caminhar e explorar, e o verão como a melhor para praia. A temporada de risco de incêndio começa em novembro na Yorke Peninsula e na Lower Eyre Peninsula (em dezembro em Kangaroo Island), e a proliferação de algas de 2025–26 diminuiu, com o governo estadual dizendo que as praias são seguras; confira as duas coisas antes de ir."
+   },
+   "climate": {
+    "station": "Kingscote Aero (BoM 022841)",
+    "url": "http://www.bom.gov.au/climate/averages/tables/cw_022841.shtml",
+    "max": 23.0,
+    "min": 9.7,
+    "rain": 22.4,
+    "best_month": null
+   },
+   "stops": [
+    {
+     "name": "Deep Creek National Park",
+     "note": {
+      "en": "The largest remaining area of natural bushland on the Fleurieu Peninsula, on the south coast near Cape Jervis, crossed by sections of the Heysen Trail.",
+      "pt": "A maior área de mata nativa que restou na Fleurieu Peninsula, no litoral sul perto de Cape Jervis, cortada por trechos da Heysen Trail."
+     },
+     "lat": -35.6278,
+     "lng": 138.2219
+    },
+    {
+     "name": "Remarkable Rocks, Flinders Chase National Park",
+     "note": {
+      "en": "Granite boulders sculpted by wind, sea spray and rain, perched above the sea at the western end of Kangaroo Island.",
+      "pt": "Rochas de granito esculpidas pelo vento, pela maresia e pela chuva, equilibradas sobre o mar no extremo oeste de Kangaroo Island."
+     },
+     "lat": -36.0466,
+     "lng": 136.7104
+    },
+    {
+     "name": "Dhilba Guuranda-Innes National Park",
+     "note": {
+      "en": "Cliffs and beaches at the south-western tip of Yorke Peninsula, where the iron frame of the Ethel, wrecked in 1904, reappears when storms shift the sand.",
+      "pt": "Falésias e praias na ponta sudoeste da Yorke Peninsula, onde a estrutura de ferro do Ethel, naufragado em 1904, reaparece quando as tempestades mexem na areia."
+     },
+     "lat": -35.25,
+     "lng": 136.87
+    },
+    {
+     "name": "Murphy's Haystacks",
+     "note": {
+      "en": "Pink granite inselbergs (\"island mountains\") on private land on the west coast of the Eyre Peninsula.",
+      "pt": "Inselbergs (\"montanhas-ilha\") de granito rosado em terra particular no litoral oeste da Eyre Peninsula."
+     },
+     "lat": -33.0152,
+     "lng": 134.4888
+    }
+   ],
+   "from_bne": {
+    "en": "Fly Brisbane–Adelaide (about 2 h 40 min to 2 h 45 min nonstop). For Kangaroo Island, drive roughly 100–110 km (about 1 h 30 min) to Cape Jervis and take the 45-minute SeaLink car ferry to Penneshaw. In November Adelaide is 30 minutes ahead of Brisbane.",
+    "pt": "Voe de Brisbane a Adelaide (cerca de 2 h 40 min a 2 h 45 min sem escalas). Para Kangaroo Island, dirija uns 100–110 km (cerca de 1 h 30 min) até Cape Jervis e pegue a balsa de carros da SeaLink, de 45 minutos, até Penneshaw. Em novembro Adelaide fica 30 minutos à frente de Brisbane."
+   },
+   "sources": [
+    {
+     "t": "When is the best time to visit Kangaroo Island? — Kangaroo Island Tourism Food Wine and Beverage Association",
+     "u": "https://www.tourkangarooisland.com.au/visit/general-information/best-time-to-visit-kangaroo-island"
+    },
+    {
+     "t": "Best time to visit Kangaroo Island — Intrepid Travel",
+     "u": "https://www.intrepidtravel.com/au/australia/kangaroo-island/best-time-to-visit-kangaroo-island"
+    },
+    {
+     "t": "Best time to visit Kangaroo Island — Responsible Travel",
+     "u": "https://www.responsibletravel.com/holidays/kangaroo-island/travel-guide/best-time-to-visit"
+    },
+    {
+     "t": "When is the best time to visit Australia? — Tourism Australia",
+     "u": "https://www.australia.com/en/facts-and-planning/when-to-go/best-time-to-visit.html"
+    },
+    {
+     "t": "Fire Danger Season dates & permits — SA Country Fire Service",
+     "u": "https://cfs.sa.gov.au/warnings-restrictions/restrictions/fire-danger-season-dates-permits/"
+    },
+    {
+     "t": "Algal Bloom Update — Government of South Australia",
+     "u": "https://www.algalbloom.sa.gov.au/"
+    },
+    {
+     "t": "Wave of algal bloom flare-ups in Yorke Peninsula and KI — InDaily",
+     "u": "https://www.indailysa.com.au/news/just-in/2026/01/14/wave-of-algal-bloom-flare-ups-in-yorke-peninsula-and-ki"
+    },
+    {
+     "t": "Climate statistics for Australian locations: Kingscote Aero — Bureau of Meteorology",
+     "u": "http://www.bom.gov.au/climate/averages/tables/cw_022841.shtml"
+    },
+    {
+     "t": "Deep Creek National Park — National Parks and Wildlife Service South Australia",
+     "u": "https://www.parks.sa.gov.au/parks/deep-creek-national-park"
+    },
+    {
+     "t": "Deep Creek National Park — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Deep_Creek_National_Park"
+    },
+    {
+     "t": "Flinders Chase National Park — National Parks and Wildlife Service South Australia",
+     "u": "https://parks.sa.gov.au/parks/flinders-chase-national-park"
+    },
+    {
+     "t": "Remarkable Rocks, Flinders Chase National Park — South Australian Tourism Commission",
+     "u": "https://southaustralia.com/products/kangaroo-island/attraction/remarkable-rocks-flinders-chase-national-park"
+    },
+    {
+     "t": "Dhilba Guuranda-Innes National Park — National Parks and Wildlife Service South Australia",
+     "u": "https://parks.sa.gov.au/parks/dhilba-guuranda-innes-national-park"
+    },
+    {
+     "t": "Ethel excites in Dhilba Guuranda-Innes National Park — Landscape South Australia Northern and Yorke",
+     "u": "https://www.landscape.sa.gov.au/ny/news/140815-ethel-excites-visitors"
+    },
+    {
+     "t": "Murphy's Haystacks — South Australian Tourism Commission",
+     "u": "https://southaustralia.com/products/eyre-peninsula/attraction/murphys-haystacks"
+    },
+    {
+     "t": "Murphy's Haystacks — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Murphy%27s_Haystacks"
+    },
+    {
+     "t": "Direct flights from Brisbane to Adelaide — FlightConnections",
+     "u": "https://www.flightconnections.com/flights-from-bne-to-adl"
+    },
+    {
+     "t": "Brisbane to Adelaide non-stop flights — idealo",
+     "u": "https://flights.idealo.com/route/Brisbane-BNE/Adelaide-ADL/non-stop-flight"
+    },
+    {
+     "t": "Cheap flights from Brisbane to Adelaide — Traveloka",
+     "u": "https://www.traveloka.com/en-au/flight/route/brisbane-adelaide.bne.adl"
+    },
+    {
+     "t": "Adelaide to Cape Jervis — Rome2Rio",
+     "u": "https://www.rome2rio.com/s/Adelaide/Cape-Jervis"
+    },
+    {
+     "t": "Cape Jervis to Penneshaw ferry — Direct Ferries",
+     "u": "https://www.directferries.com/cape_jervis_penneshaw_ferry.htm"
+    },
+    {
+     "t": "SeaLink Kangaroo Island Ferries — SeaLink",
+     "u": "https://www.sealink.com.au/kangaroo-island/sealink-kangaroo-island-ferry/"
+    },
+    {
+     "t": "Daylight saving time in Australia — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Daylight_saving_time_in_Australia"
+    },
+    {
+     "t": "Daylight saving time changes in Australia — timeanddate.com",
+     "u": "https://www.timeanddate.com/time/change/australia"
+    }
+   ]
+  },
+  {
+   "m": 12,
+   "region": {
+    "en": "Tasmania",
+    "pt": "Tasmânia"
+   },
+   "state": "TAS",
+   "route": {
+    "en": "Great Eastern Drive (Hobart to the Bay of Fires)",
+    "pt": "Great Eastern Drive (de Hobart à Bay of Fires)"
+   },
+   "verdict": "yes",
+   "best": {
+    "en": "December to March",
+    "pt": "de dezembro a março"
+   },
+   "why": {
+    "en": "December opens Tasmania's warm, long-day season: Tourism Australia rates December to March best for the east-coast drive, and Discover Tasmania says December to April for warmer weather. It is also the busiest time of year, so book car hire and beds well ahead. Mountain weather can still turn cold, wet or even snowy at Cradle Mountain in summer, so pack warm layers.",
+    "pt": "Dezembro abre a temporada de calor e dias longos na Tasmânia: a Tourism Australia aponta de dezembro a março como a melhor época para a rota da costa leste, e a Discover Tasmania fala de dezembro a abril para quem quer tempo mais quente. É também a época mais cheia do ano, então reserve carro e hospedagem com bastante antecedência. Na montanha o tempo ainda pode virar frio, chuvoso e até com neve em Cradle Mountain no verão, então leve agasalho."
+   },
+   "climate": {
+    "station": "St Helens Aerodrome (BoM 092120)",
+    "url": "http://www.bom.gov.au/climate/averages/tables/cw_092120.shtml",
+    "max": 21.3,
+    "min": 11.8,
+    "rain": 59.8,
+    "best_month": null
+   },
+   "stops": [
+    {
+     "name": "Maria Island National Park",
+     "note": {
+      "en": "A car-free island off the east coast, explored on foot or by bike; its Darlington convict station is part of the Australian Convict Sites World Heritage listing.",
+      "pt": "Ilha sem carros na costa leste, para explorar a pé ou de bicicleta; a antiga estação penal de Darlington faz parte do conjunto Australian Convict Sites, Patrimônio Mundial."
+     },
+     "lat": -42.585,
+     "lng": 148.066
+    },
+    {
+     "name": "Wineglass Bay Lookout, Freycinet National Park",
+     "note": {
+      "en": "A short, steep climb on stone steps to one of Tasmania's best-known views, over the curve of Wineglass Bay.",
+      "pt": "Subida curta e íngreme por degraus de pedra até uma das vistas mais famosas da Tasmânia, sobre a curva da Wineglass Bay."
+     },
+     "lat": -42.159,
+     "lng": 148.293
+    },
+    {
+     "name": "Bay of Fires",
+     "note": {
+      "en": "Granite boulders coated in bright orange lichen along white beaches, from Binalong Bay north to The Gardens.",
+      "pt": "Rochas de granito cobertas de líquen laranja vivo ao longo de praias brancas, de Binalong Bay rumo ao norte até The Gardens."
+     },
+     "lat": -41.251,
+     "lng": 148.311
+    },
+    {
+     "name": "Cradle Mountain–Lake St Clair National Park",
+     "note": {
+      "en": "World Heritage-listed alpine park in the north-west, a detour from the coast; the 6 km Dove Lake circuit (2–3 h) loops around the lake below Cradle Mountain.",
+      "pt": "Parque alpino tombado como Patrimônio Mundial, no noroeste, um desvio a partir da costa; o circuito de 6 km do Dove Lake (2–3 h) contorna o lago aos pés da Cradle Mountain."
+     },
+     "lat": -41.656,
+     "lng": 145.962
+    },
+    {
+     "name": "Port Arthur Historic Site",
+     "note": {
+      "en": "Convict-era settlement on the Tasman Peninsula, south-east of Hobart, one of the 11 Australian Convict Sites on the World Heritage List.",
+      "pt": "Antigo povoamento penal na Tasman Peninsula, a sudeste de Hobart, um dos 11 Australian Convict Sites da lista do Patrimônio Mundial."
+     },
+     "lat": -43.1478,
+     "lng": 147.85
+    }
+   ],
+   "from_bne": {
+    "en": "Fly Brisbane–Hobart (about 2 h 45 min nonstop with Jetstar, Qantas or Virgin Australia), then drive about 1 h (77–79 km) to Orford, the first stop on the east-coast route. Tasmania is on daylight saving in December, so its clocks are one hour ahead of Brisbane.",
+    "pt": "Voe de Brisbane a Hobart (cerca de 2 h 45 min sem escalas, pela Jetstar, Qantas ou Virgin Australia) e depois dirija cerca de 1 h (77–79 km) até Orford, a primeira parada da rota da costa leste. A Tasmânia está no horário de verão em dezembro, então os relógios lá ficam uma hora à frente de Brisbane."
+   },
+   "sources": [
+    {
+     "t": "5 days road tripping Tasmania's Great Eastern Drive — Tourism Australia",
+     "u": "https://australia.com/en/trips-and-itineraries/hobart-and-surrounds/5-days-road-tripping-tasmanias-great-eastern-drive.html"
+    },
+    {
+     "t": "Seasons — Discover Tasmania (Tourism Tasmania)",
+     "u": "https://www.discovertasmania.com.au/planning/seasons/"
+    },
+    {
+     "t": "Guide to Cradle Mountain-Lake St Clair National Park — Tourism Australia",
+     "u": "https://www.australia.com/en/places/hobart-and-surrounds/guide-to-cradle-mountain-lake-st-clair-national-park.html"
+    },
+    {
+     "t": "Cradle Mountain — Tasmania Parks and Wildlife Service",
+     "u": "https://parks.tas.gov.au/explore-our-parks/cradle-mountain"
+    },
+    {
+     "t": "Cradle Mountain — Discover Tasmania (Tourism Tasmania)",
+     "u": "https://www.discovertasmania.com.au/regions/north-west/cradle-mountain/"
+    },
+    {
+     "t": "Freycinet National Park — Tasmania Parks and Wildlife Service",
+     "u": "https://parks.tas.gov.au/explore-our-parks/freycinet-national-park"
+    },
+    {
+     "t": "Bay of Fires Conservation Area — Tasmania Parks and Wildlife Service",
+     "u": "https://parks.tas.gov.au/explore-our-parks/bay-of-fires-conservation-area"
+    },
+    {
+     "t": "Maria Island National Park — Tasmania Parks and Wildlife Service",
+     "u": "https://parks.tas.gov.au/explore-our-parks/maria-island-national-park"
+    },
+    {
+     "t": "Australian Convict Sites — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Australian_Convict_Sites"
+    },
+    {
+     "t": "Port Arthur Historic Site — Port Arthur Historic Site Management Authority",
+     "u": "https://portarthur.org.au/"
+    },
+    {
+     "t": "Climate statistics for Australian locations: St Helens Aerodrome — Bureau of Meteorology",
+     "u": "http://www.bom.gov.au/climate/averages/tables/cw_092120.shtml"
+    },
+    {
+     "t": "Direct flights from Brisbane to Hobart — FlightConnections",
+     "u": "https://www.flightconnections.com/flights-from-bne-to-hba"
+    },
+    {
+     "t": "Brisbane to Hobart — Rome2Rio",
+     "u": "https://www.rome2rio.com/s/Brisbane/Hobart"
+    },
+    {
+     "t": "Hobart to Orford — Rome2Rio",
+     "u": "https://www.rome2rio.com/s/Hobart/Orford-TAS-Australia"
+    },
+    {
+     "t": "Orford — tasmania.com",
+     "u": "https://tasmania.com/points-of-interest/orford/"
+    },
+    {
+     "t": "Daylight saving time in Australia — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Daylight_saving_time_in_Australia"
+    },
+    {
+     "t": "Daylight saving time changes in Australia — timeanddate.com",
+     "u": "https://www.timeanddate.com/time/change/australia"
+    }
+   ]
+  }
+ ],
+ "checked": "2026-12-07"
+}
