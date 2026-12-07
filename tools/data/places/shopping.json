@@ -3242,5 +3242,145 @@
   ],
   "checked": "2026-12-04",
   "photo": "Empire Revival, Paddington Antique Centre, 2020, 01.jpg"
+ },
+ {
+  "slug": "brisbane-city-markets",
+  "section": "shopping",
+  "type": "market",
+  "name": {
+   "en": "Brisbane City Markets",
+   "pt": "Brisbane City Markets"
+  },
+  "suburb": "Brisbane City",
+  "region": "brisbane",
+  "lat": -27.4712,
+  "lng": 153.0229,
+  "year": 2010,
+  "tags": [
+   "markets",
+   "food"
+  ],
+  "summary": {
+   "en": "The CBD's weekday farmers market: produce, bread, flowers and street food at the top of the Queen Street Mall every Wednesday, plus Thursday markets at Cathedral Square and Queen's Wharf.",
+   "pt": "A feira de produtores do centro em dia de semana: hortifrúti, pães, flores e comida de rua no alto da Queen Street Mall toda quarta, e feiras às quintas na Cathedral Square e no Queen's Wharf."
+  },
+  "desc": {
+   "en": "Every Wednesday, Reddacliff Place at the top of the Queen Street Mall fills with farmers and food stalls: fruit and vegetables, bread, cheese, flowers and lunch for office workers. Jan Power started the market in 2010; Goodwill Projects has run it since 2019 and in 2024 spread it into the mall itself.\n\nThe same operator runs smaller Thursday markets at Cathedral Square on Ann Street and at Queen's Wharf. Entry is free.",
+   "pt": "Toda quarta-feira, a Reddacliff Place, no alto da Queen Street Mall, se enche de produtores e barracas de comida: frutas e verduras, pães, queijos, flores e almoço para quem trabalha no centro. Jan Power criou a feira em 2010; a Goodwill Projects a administra desde 2019 e em 2024 a estendeu para dentro do calçadão.\n\nA mesma empresa faz feiras menores às quintas na Cathedral Square, na Ann Street, e no Queen's Wharf. A entrada é gratuita."
+  },
+  "facts": [
+   {
+    "en": "About 60 stallholders trade each Wednesday, and up to 80 on bigger days (2026).",
+    "pt": "Cerca de 60 barracas funcionam toda quarta, e até 80 nos dias maiores (2026)."
+   },
+   {
+    "en": "A first Friday-night edition was held on 25 September 2026.",
+    "pt": "A primeira edição numa sexta à noite foi em 25 de setembro de 2026."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Reddacliff Place, Wednesdays 8am to 5pm; Cathedral Square (410 Ann Street) and Queen's Wharf (100 George Street), Thursdays 8am to 2pm (as of December 2026).",
+    "pt": "Reddacliff Place, às quartas, das 8h às 17h; Cathedral Square (410 Ann Street) e Queen's Wharf (100 George Street), às quintas, das 8h às 14h (dezembro de 2026)."
+   },
+   "price": {
+    "en": "Free entry.",
+    "pt": "Entrada gratuita."
+   },
+   "access": {
+    "en": "At the top of the Queen Street Mall, near the King George Square busway and Central station.",
+    "pt": "No alto da Queen Street Mall, perto do terminal de ônibus King George Square e da estação Central."
+   },
+   "address": "Reddacliff Place, 266 George Street, Brisbane City",
+   "website": "https://www.goodwillprojects.com.au/markets/brisbane-city"
+  },
+  "sources": [
+   {
+    "t": "Brisbane City Markets — Goodwill Projects",
+    "u": "https://www.goodwillprojects.com.au/markets/brisbane-city"
+   },
+   {
+    "t": "Brisbane City Markets set for growth — Inside Local Government",
+    "u": "https://insidelocalgovernment.com.au/brisbanes-city-markets-set-for-growth/"
+   },
+   {
+    "t": "Brisbane City Markets, Reddacliff Place — Brisbane City Council",
+    "u": "https://www.brisbane.qld.gov.au/events/brisbane-city-markets-reddacliff-place/184203929"
+   }
+  ],
+  "checked": "2026-12-08",
+  "no_photo": true
+ },
+ {
+  "slug": "brisstyle-markets",
+  "section": "shopping",
+  "type": "market",
+  "name": {
+   "en": "BrisStyle markets",
+   "pt": "Feiras BrisStyle"
+  },
+  "suburb": "Brisbane City",
+  "region": "brisbane",
+  "lat": -27.4683,
+  "lng": 153.0242,
+  "year": 2011,
+  "tags": [
+   "markets",
+   "culture"
+  ],
+  "summary": {
+   "en": "Markets of handmade work by Queensland makers: evening Twilight Markets in King George Square and Saturday markets in the Queensland Museum's Whale Mall.",
+   "pt": "Feiras de trabalho feito à mão por artesãos de Queensland: as Twilight Markets, à noite, na King George Square, e feiras aos sábados no Whale Mall do Queensland Museum."
+  },
+  "desc": {
+   "en": "BrisStyle is a not-for-profit community of makers, founded in 2008 by a small group of Brisbane Etsy sellers who met in a West End café. Its markets sell ceramics, jewellery, prints, textiles and homewares, sold by the people who made them.\n\nThe Twilight Market fills King George Square on several Friday evenings a year, from 4pm to 9pm. The Handmade Markets take over the Whale Mall at the Queensland Museum, in South Brisbane, one Saturday a month from May to December. Both are free to enter.",
+   "pt": "A BrisStyle é uma comunidade sem fins lucrativos de artesãos, fundada em 2008 por um pequeno grupo de vendedores do Etsy de Brisbane que se reuniu num café de West End. Suas feiras vendem cerâmica, joias, gravuras, tecidos e objetos para a casa, vendidos por quem os fez.\n\nA Twilight Market ocupa a King George Square em algumas noites de sexta ao longo do ano, das 16h às 21h. As Handmade Markets ocupam o Whale Mall do Queensland Museum, em South Brisbane, num sábado por mês, de maio a dezembro. As duas têm entrada gratuita."
+  },
+  "facts": [
+   {
+    "en": "BrisStyle was founded in March 2008 and has run the Twilight Market with Brisbane City Council since 2011.",
+    "pt": "A BrisStyle foi fundada em março de 2008 e realiza a Twilight Market com a prefeitura desde 2011."
+   },
+   {
+    "en": "In 2026 the Twilight Market was held on 11 September, 23 October, 13 November and 18 December.",
+    "pt": "Em 2026 a Twilight Market aconteceu em 11 de setembro, 23 de outubro, 13 de novembro e 18 de dezembro."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Twilight Market: selected Friday evenings, 4pm to 9pm. Handmade Markets: one Saturday a month from May to December, 10am to 3pm (2026).",
+    "pt": "Twilight Market: algumas noites de sexta, das 16h às 21h. Handmade Markets: um sábado por mês, de maio a dezembro, das 10h às 15h (2026)."
+   },
+   "price": {
+    "en": "Free entry.",
+    "pt": "Entrada gratuita."
+   },
+   "access": {
+    "en": "King George Square is above its busway station; the Whale Mall is by South Brisbane station and the Cultural Centre busway.",
+    "pt": "A King George Square fica sobre o terminal de ônibus de mesmo nome; o Whale Mall fica perto da estação South Brisbane e do terminal Cultural Centre."
+   },
+   "address": "King George Square, Brisbane City",
+   "website": "https://www.brisstyle.com.au"
+  },
+  "sources": [
+   {
+    "t": "About Us — BrisStyle",
+    "u": "https://www.brisstyle.com.au/about-us/"
+   },
+   {
+    "t": "BrisStyle Twilight Market — BrisStyle",
+    "u": "https://www.brisstyle.com.au/brisstyle-twilight-market/"
+   },
+   {
+    "t": "Handmade Markets, Whale Mall — BrisStyle",
+    "u": "https://www.brisstyle.com.au/handmade-markets-whale-mall/"
+   },
+   {
+    "t": "BrisStyle Twilight Markets — Visit Brisbane",
+    "u": "https://visit.brisbane.qld.au/whats-on/the-city/festivals-and-celebrations/brisstyle-twilight-markets-2026"
+   }
+  ],
+  "checked": "2026-12-08",
+  "no_photo": true
  }
 ]

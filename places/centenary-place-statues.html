@@ -31,7 +31,7 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 (function(){try{if(/bot|crawl|spider|slurp|lighthouse|facebookexternalhit|embedly|preview/i.test(navigator.userAgent))return;var cur=document.documentElement.lang.slice(0,2),p=null;try{p=localStorage.getItem('bne-lang')}catch(e){}if(!p){var L=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];for(var i=0;i<L.length&&!p;i++){var b=String(L[i]).slice(0,2).toLowerCase();if(b==='pt'||b==='en')p=b}if(!/^\/(pt\/)?(index\.html)?$/.test(location.pathname))return;if(document.referrer.indexOf(location.origin+'/')===0)return;p=p||'en'}if(p!==cur){var a=document.querySelector('link[rel=alternate][hreflang="'+(p==='en'?'en-AU':'pt-BR')+'"]');if(a){var u=new URL(a.getAttribute('href'));if(u.pathname!==location.pathname)location.replace(u.pathname+location.search+location.hash)}}}catch(e){}})();</script>
 <link rel="preload" href="../fonts/Basteleur-Bold.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
 <link rel="preload" href="../fonts/Questrial-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
-<link href="../styles.css?v=202612072303" rel="stylesheet"/>
+<link href="../styles.css?v=202612080932" rel="stylesheet"/>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"/><script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"TouristAttraction","name":"Robert Burns and T. J. Byrnes statues, Centenary Place","description":"A shady park on Ann Street with two early bronzes: Premier Thomas Joseph Byrnes by Bertram Mackennal (1902) and Scotland's Robert Burns (1929).","url":"https://brisbanised.com/places/centenary-place-statues.html","address":{"@type":"PostalAddress","addressLocality":"Fortitude Valley","addressRegion":"QLD","addressCountry":"AU"},"geo":{"@type":"GeoCoordinates","latitude":-27.461,"longitude":153.032},"sameAs":["https://en.wikipedia.org/wiki/List_of_public_art_in_Brisbane"]}</script>
 </head>
@@ -73,7 +73,7 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
   <aside class="detail-side">
     <div class="minimap" id="minimap" data-lat="-27.461" data-lng="153.032" data-name="Robert Burns and T. J. Byrnes statues, Centenary Place" data-dir="1"></div>
     <section class="prac"><h2>Practical</h2><dl class="practical"><div><dt>Hours</dt><dd>Outdoors and visible at any time.</dd></div><div><dt>Price</dt><dd>Free.</dd></div><div><dt>Getting there</dt><dd>About 400 m from Fortitude Valley station; several Ann Street bus routes stop nearby.</dd></div><div><dt>Address</dt><dd>Centenary Place, Ann Street, Fortitude Valley</dd></div></dl></section>
-    <section class="nearby"><h2>Nearby</h2><ul><li><a href="../places/kemp-place-artworks.html"><span><b>Primordial Trees and Think Bigger, Kemp Place</b><small>Sculpture · Fortitude Valley</small></span></a></li><li><a href="../places/chinatown-brisbane.html"><div class="card-img"><img src="../images/places/chinatown-brisbane.webp" alt="Chinatown Mall" width="1000" height="750" loading="lazy" decoding="async"/></div><span><b>Chinatown Mall</b><small>Precinct · Fortitude Valley</small></span></a></li><li><a href="../places/stanley-howard-smith-wharves.html"><span><b>Stanley, Howard Smith Wharves</b><small>Restaurant · Brisbane City</small></span></a></li><li><a href="../places/knot-series-queen-street.html"><span><b>Knot Series (Bowline)</b><small>Sculpture · Brisbane City</small></span></a></li></ul></section>
+    <section class="nearby"><h2>Nearby</h2><ul><li><a href="../places/kemp-place-artworks.html"><span><b>Primordial Trees and Think Bigger, Kemp Place</b><small>Sculpture · Fortitude Valley</small></span></a></li><li><a href="../places/chinatown-brisbane.html"><div class="card-img"><img src="../images/places/chinatown-brisbane.webp" alt="Chinatown Mall" width="1000" height="750" loading="lazy" decoding="async"/></div><span><b>Chinatown Mall</b><small>Precinct · Fortitude Valley</small></span></a></li><li><a href="../places/prohibition-brisbane.html"><span><b>Prohibition</b><small>Bar · Fortitude Valley</small></span></a></li><li><a href="../places/stanley-howard-smith-wharves.html"><span><b>Stanley, Howard Smith Wharves</b><small>Restaurant · Brisbane City</small></span></a></li></ul></section>
   </aside>
 </div></main>
 <footer class="foot" id="foot">
@@ -94,8 +94,8 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 
   </div>
 </footer>
-<script src="../data.js?v=202612072303"></script>
-<script src="../script.js?v=202612072303"></script>
-<script defer src="../sw-register.js?v=202612072303"></script>
+<script src="../data.js?v=202612080932"></script>
+<script src="../script.js?v=202612080932"></script>
+<script defer src="../sw-register.js?v=202612080932"></script>
 </body>
 </html>

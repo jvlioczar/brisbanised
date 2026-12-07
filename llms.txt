@@ -499,6 +499,10 @@ English at the root, Portuguese under /pt/. Every entry cites its sources.
 - [Brisbane Convention & Exhibition Centre (BCEC)](https://brisbanised.com/places/brisbane-convention-exhibition-centre.html): South Bank's vast convention and exhibition centre, opened in 1995 on former Expo 88 land and host to everything from the 2014 G20 summit to concerts, expos and sport.
 - [Reading Cinemas Newmarket](https://brisbanised.com/places/reading-cinemas-newmarket.html): An eight-screen cinema at Newmarket Village, opened in December 2017, with a giant-screen Titan Luxe auditorium and a lounge bar with an outdoor terrace.
 - [Sandstone Point Hotel](https://brisbanised.com/places/sandstone-point-hotel.html): A big waterfront hotel beside the bridge to Bribie Island whose lawns on Pumicestone Passage host outdoor concerts by Australian and international acts.
+- [The Met](https://brisbanised.com/places/the-met-brisbane.html): A three-level nightclub on Wickham Street with five bars and four dance floors, one of the Valley's big weekend clubs since 2006.
+- [Prohibition](https://brisbanised.com/places/prohibition-brisbane.html): A 1920s speakeasy-themed nightclub in a revamped Valley warehouse, with house, garage, techno and hip-hop nights since 2015.
+- [QUIVR](https://brisbanised.com/places/quivr.html): A queer-owned music space at the end of Winn Lane: a laneway bar, a livestream DJ booth, online radio and a DJ school.
+- [South City Square](https://brisbanised.com/places/south-city-square.html): A new apartment-and-retail village on Logan Road, home to the first Angelika Film Center outside the United States, plus a brewery bar, restaurants and a supermarket.
 
 ## Cafés and restaurants (https://brisbanised.com/cafes-and-restaurants.html)
 
@@ -568,6 +572,8 @@ English at the root, Portuguese under /pt/. Every entry cites its sources.
 - [Avid Reader](https://brisbanised.com/places/avid-reader.html): West End's much-loved independent bookshop, open since 1997, with a courtyard café and a year-round calendar of author talks and book clubs.
 - [Riverbend Books](https://brisbanised.com/places/riverbend-books.html): Bulimba's independent bookshop on Oxford Street, founded in 1998 and the birthplace of the project that grew into the Indigenous Literacy Foundation.
 - [Empire Revival (former Plaza Theatre)](https://brisbanised.com/places/empire-revival.html): An antiques and vintage emporium of dozens of traders inside Paddington's heritage-listed Plaza Theatre, a 1929 'atmospheric' cinema with a night-sky ceiling.
+- [Brisbane City Markets](https://brisbanised.com/places/brisbane-city-markets.html): The CBD's weekday farmers market: produce, bread, flowers and street food at the top of the Queen Street Mall every Wednesday, plus Thursday markets at Cathedral Square and Queen's Wharf.
+- [BrisStyle markets](https://brisbanised.com/places/brisstyle-markets.html): Markets of handmade work by Queensland makers: evening Twilight Markets in King George Square and Saturday markets in the Queensland Museum's Whale Mall.
 
 ## Sport and fitness (https://brisbanised.com/sport.html)
 
@@ -656,6 +662,7 @@ English at the root, Portuguese under /pt/. Every entry cites its sources.
 - [Albany Creek Skate Park](https://brisbanised.com/places/albany-creek-skate-park.html): A rebuilt skate park beside Lemke Park, reopened in August 2024 after a $1.7 million upgrade, with an open spine bowl and street obstacles for all levels.
 - [Beenleigh Skate and BMX Park](https://brisbanised.com/places/beenleigh-skate-bmx-park.html): A $3.1 million skate and BMX freestyle park beside Doug Larsen Park, shaped with input from Olympic champion Logan Martin and floodlit until 10pm.
 - [New Farm parkrun](https://brisbanised.com/places/new-farm-parkrun.html): A free, timed 5 km run or walk on the paths of New Farm Park every Saturday at 7am, organised by volunteers and open to every pace.
+- [Brisbane Table Tennis Centre](https://brisbanised.com/places/brisbane-table-tennis-centre.html): A 27-table table tennis centre in Windsor, open seven days, where anyone can turn up for social play without booking.
 
 ## Music artists (https://brisbanised.com/music-artists.html)
 
@@ -1133,11 +1140,14 @@ English at the root, Portuguese under /pt/. Every entry cites its sources.
 
 ## Major events (https://brisbanised.com/events.html)
 
+- [Brisbane International](https://brisbanised.com/events/brisbane-international.html): One week in early January (3 to 10 January in 2027). The first big tennis of the Australian summer: men's and women's tournaments at the Queensland Tennis Centre in Tennyson, every January, as a warm-up for the Australian Open.
 - [Australia Day in Brisbane](https://brisbanised.com/events/australia-day-brisbane.html): 26 January. The national day brings a free food-and-music festival at South Bank and a large citizenship ceremony at City Hall; for many First Nations people the date is one of protest.
 - [BrisAsia Festival and Lunar New Year in Chinatown](https://brisbanised.com/events/brisasia-lunar-new-year.html): About ten days around Lunar New Year, in late January or February. Brisbane City Council's annual festival of Asian arts and culture, timed to Lunar New Year, with a free day of lion dances in the Valley's Chinatown Mall.
 - [CMC Rocks QLD](https://brisbanised.com/events/cmc-rocks-qld.html): A Friday-to-Sunday weekend in mid to late March. A three-day country music festival with on-site camping, held at Willowbank Raceway in Ipswich since 2015.
 - [World Science Festival Brisbane](https://brisbanised.com/events/world-science-festival-brisbane.html): About five days in March. Queensland Museum's festival of science talks, shows and free street events, the only edition of New York's World Science Festival held outside that city.
+- [Brisbane Cycling Festival](https://brisbanised.com/events/brisbane-cycling-festival.html): About four weeks from mid-March to mid-April (16 March to 12 April in 2026). AusCycling's month of bikes: national track titles at the Chandler velodrome, community rides, an expo in the City Botanic Gardens and the Tour de Brisbane on closed roads.
 - [Anzac Day Dawn Service and Parade](https://brisbanised.com/events/anzac-day-brisbane.html): 25 April: dawn service at 4.28am, parade from about 9.45am. Brisbane's largest Anzac Day commemoration: a dawn service at the Shrine of Remembrance in Anzac Square, followed by a march along Adelaide Street.
+- [Brisbane Illustration Fair](https://brisbanised.com/events/brisbane-illustration-fair.html): A weekend in April, July and October in 2026; 2027 dates not yet announced. A market of independent illustrators, comic artists, zine makers and printmakers at the Brisbane Showgrounds, with entry for two dollars.
 - [Brisbane Comedy Festival](https://brisbanised.com/events/brisbane-comedy-festival.html): Late April to late May. A month of stand-up and comedy shows produced by Brisbane Powerhouse, running from late April into May.
 - [Buddha Birth Day Festival](https://brisbanised.com/events/buddha-birth-day-festival.html): Three days over the Labour Day long weekend, in late April or early May. A free three-day celebration of the Buddha's birthday with blessing ceremonies, lion and dragon dances and vegetarian food, now held at a temple in Logan after many years at South Bank.
 - [Botanica: Contemporary Art Outside](https://brisbanised.com/events/botanica.html): About ten days in May, after dark. A free after-dark trail of light and sculpture installations by contemporary artists in the City Botanic Gardens.
@@ -1151,6 +1161,7 @@ English at the root, Portuguese under /pt/. Every entry cites its sources.
 - [Teneriffe Festival](https://brisbanised.com/events/teneriffe-festival.html): A Saturday in early July. A neighbourhood street festival among Teneriffe's old wool stores, first held in 2010 to celebrate the area becoming a suburb in its own right.
 - [Bridge to Brisbane](https://brisbanised.com/events/bridge-to-brisbane.html): A Sunday morning in late August. A mass fun run over 10 km and 5 km, with the longer course starting on the roadway of the Gateway Bridge and finishing at the Brisbane Showgrounds.
 - [Brisbane Fashion Festival](https://brisbanised.com/events/brisbane-fashion-festival.html): About six days in late August. Queensland's annual runway week, held in Brisbane's city centre each late August since 2006.
+- [Straddie Arts Trail](https://brisbanised.com/events/straddie-arts-trail.html): A long weekend in mid-August (13 to 16 August in 2026). Over a winter weekend, Minjerribah's artists and makers open their studios to visitors, in a free trail across Dunwich, Amity Point and Point Lookout.
 - [BIGSOUND](https://brisbanised.com/events/bigsound.html): Early September, over three or four days. QMusic's annual music industry conference and new-artist showcase, which fills the live venues of Fortitude Valley in early September.
 - [Brisbane Festival](https://brisbanised.com/events/brisbane-festival.html): About three weeks in September, opening with Riverfire. Brisbane's big September arts festival, mixing ticketed theatre and music with free outdoor programs along the river, and opened each year by Riverfire.
 - [Brisbane Pride Festival and Fair Day](https://brisbanised.com/events/brisbane-pride-festival.html): Festival from late September into October; Fair Day on a Saturday in late October. Queensland's main Pride celebration, running since 1990, with a rally and march through the inner north and a free Fair Day in the park.
@@ -1161,6 +1172,7 @@ English at the root, Portuguese under /pt/. Every entry cites its sources.
 - [Oktoberfest Brisbane](https://brisbanised.com/events/oktoberfest-brisbane.html): Two weekends in October. A German-style beer festival with Bavarian music and food, held over two October weekends at the Brisbane Showgrounds since 2008.
 - [Valley Fiesta](https://brisbanised.com/events/valley-fiesta.html): A Saturday in October. Brisbane City Council's free live-music party in Fortitude Valley's Brunswick Street Mall, running since 1993.
 - [Christmas in Brisbane](https://brisbanised.com/events/christmas-in-brisbane.html): Late November to Christmas, with the tree on display into early January. Brisbane City Council's free Christmas season: a giant tree in King George Square, light shows projected on City Hall and the Lord Mayor's Christmas Carols.
+- [The Enchanted Garden](https://brisbanised.com/events/enchanted-garden.html): Evenings from late November to mid-December (20 November to 19 December in 2026). A night-time trail of lights and projections through Roma Street Parkland in the weeks before Christmas, with timed tickets that sell out fast.
 - [Summer cricket at the Gabba](https://brisbanised.com/events/gabba-cricket.html): Test cricket in late November or December; Big Bash League from mid-December to late January. Brisbane's summer of cricket, with an international Test each season and Brisbane Heat's Big Bash matches, at a ground famous for Australia's long home winning streak.
 - [Lord Mayor's New Year's Eve Fireworks](https://brisbanised.com/events/new-years-eve-fireworks.html): 31 December: an early-evening show and another at midnight. Brisbane City Council's free New Year's Eve fireworks over the river, with a family show in the early evening and a second one at midnight.
 - [Woodford Folk Festival](https://brisbanised.com/events/woodford-folk-festival.html): 27 December to 1 January. Six days of folk, world music and the arts at Woodfordia, a festival-owned property in the Moreton Bay hinterland, from 27 December to New Year's Day.

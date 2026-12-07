@@ -6692,5 +6692,72 @@
    }
   ],
   "checked": "2026-12-04"
+ },
+ {
+  "slug": "brisbane-table-tennis-centre",
+  "section": "sport",
+  "type": "sports-centre",
+  "name": {
+   "en": "Brisbane Table Tennis Centre",
+   "pt": "Brisbane Table Tennis Centre"
+  },
+  "suburb": "Windsor",
+  "region": "brisbane",
+  "lat": -27.4397,
+  "lng": 153.0259,
+  "year": 1981,
+  "tags": [
+   "sport"
+  ],
+  "summary": {
+   "en": "A 27-table table tennis centre in Windsor, open seven days, where anyone can turn up for social play without booking.",
+   "pt": "Um centro de tênis de mesa com 27 mesas em Windsor, aberto todos os dias, onde qualquer pessoa pode chegar e jogar sem reserva."
+  },
+  "desc": {
+   "en": "The Brisbane Table Tennis Association's centre on Green Terrace has 27 tables, which third-party listings call the most of any club in Queensland. Tables for social play are first come, first served, with bats and balls included in the price, and there are coaching, competitions and leagues for members.\n\nThe club began in the 1940s in Milton and moved several times, to the RNA grounds, a room above Central station and Albion, before volunteers helped design and build the Windsor centre, which opened in 1981.",
+   "pt": "O centro da Brisbane Table Tennis Association na Green Terrace tem 27 mesas, segundo guias independentes o maior número entre os clubes de Queensland. As mesas para jogo livre são por ordem de chegada, com raquete e bolinha incluídas no preço, e há aulas, competições e ligas para sócios.\n\nO clube começou nos anos 1940, em Milton, e mudou de endereço várias vezes, passando pelo parque da RNA, por uma sala sobre a estação Central e por Albion, até que voluntários ajudaram a projetar e construir o centro de Windsor, inaugurado em 1981."
+  },
+  "facts": [
+   {
+    "en": "Many of the club's early records were lost in the 1974 floods.",
+    "pt": "Boa parte dos registros antigos do clube se perdeu na enchente de 1974."
+   },
+   {
+    "en": "Social play costs $20 for non-members and $15 for members (2026).",
+    "pt": "O jogo livre custa 20 dólares para não sócios e 15 para sócios (2026)."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Open seven days; social-play times vary, so check the calendar on the website.",
+    "pt": "Aberto todos os dias; os horários de jogo livre variam, então confira o calendário no site."
+   },
+   "price": {
+    "en": "Social play $20, or $15 for members, bats and balls included (2026).",
+    "pt": "Jogo livre a 20 dólares, ou 15 para sócios, com raquete e bolinha (2026)."
+   },
+   "access": {
+    "en": "About 600 m from Windsor station.",
+    "pt": "A cerca de 600 m da estação Windsor."
+   },
+   "address": "86 Green Terrace, Windsor",
+   "website": "https://brisbanetabletennis.org.au"
+  },
+  "sources": [
+   {
+    "t": "Brisbane Table Tennis Association",
+    "u": "https://brisbanetabletennis.org.au/"
+   },
+   {
+    "t": "Social Play — Brisbane Table Tennis Association",
+    "u": "https://brisbanetabletennis.org.au/play/"
+   },
+   {
+    "t": "BTTA History — Brisbane Table Tennis Association",
+    "u": "https://brisbanetabletennis.org.au/about/history/"
+   }
+  ],
+  "checked": "2026-12-08",
+  "no_photo": true
  }
 ]

@@ -1,5 +1,71 @@
 [
  {
+  "slug": "brisbane-international",
+  "kind": {
+   "en": "Tennis tournament",
+   "pt": "Torneio de tênis"
+  },
+  "name": {
+   "en": "Brisbane International",
+   "pt": "Brisbane International"
+  },
+  "months": [
+   1
+  ],
+  "when": {
+   "en": "One week in early January (3 to 10 January in 2027)",
+   "pt": "Uma semana no começo de janeiro (de 3 a 10 de janeiro em 2027)"
+  },
+  "venue": {
+   "en": "Pat Rafter Arena, Queensland Tennis Centre, Tennyson",
+   "pt": "Pat Rafter Arena, Queensland Tennis Centre, em Tennyson"
+  },
+  "venue_slug": "queensland-tennis-centre",
+  "since": 2009,
+  "summary": {
+   "en": "The first big tennis of the Australian summer: men's and women's tournaments at the Queensland Tennis Centre in Tennyson, every January, as a warm-up for the Australian Open.",
+   "pt": "O primeiro grande tênis do verão australiano: torneios masculino e feminino no Queensland Tennis Centre, em Tennyson, todo janeiro, como preparação para o Australian Open."
+  },
+  "desc": {
+   "en": "The Brisbane International opens the year on the professional tours. It was created in 2009, when the new Queensland Tennis Centre in Tennyson took over the men's tournament that Adelaide had held since the nineteenth century and the women's event from the Gold Coast. Today it is an ATP 250 for men and a WTA 500 for women, played on hard courts, with Pat Rafter Arena as the show court.\n\nThe list of champions explains its pull: Andy Murray, Roger Federer, Serena Williams, Maria Sharapova and Aryna Sabalenka have all lifted the trophy here. Tickets are sold by session, from day passes to the night matches; the nearest train station is Yeronga, and buses run along Fairfield Road.",
+   "pt": "O Brisbane International abre o ano nos circuitos profissionais. Foi criado em 2009, quando o novo Queensland Tennis Centre, em Tennyson, assumiu o torneio masculino que Adelaide realizava desde o século XIX e o feminino que era disputado na Gold Coast. Hoje é um ATP 250 no masculino e um WTA 500 no feminino, jogado em quadra dura, com a Pat Rafter Arena como quadra central.\n\nA lista de campeões explica o prestígio: Andy Murray, Roger Federer, Serena Williams, Maria Sharapova e Aryna Sabalenka já levantaram o troféu aqui. Os ingressos são vendidos por sessão, do passe diurno aos jogos da noite; a estação de trem mais próxima é Yeronga, e há ônibus pela Fairfield Road."
+  },
+  "facts": [
+   {
+    "en": "Roger Federer won the 1,000th match of his career in the 2015 final, beating Milos Raonic.",
+    "pt": "Roger Federer venceu a milésima partida da carreira na final de 2015, contra Milos Raonic."
+   },
+   {
+    "en": "Aryna Sabalenka won the women's title in 2025 and 2026; Daniil Medvedev won the men's in 2026.",
+    "pt": "Aryna Sabalenka venceu o torneio feminino em 2025 e 2026; Daniil Medvedev venceu o masculino em 2026."
+   },
+   {
+    "en": "There was no tournament from 2021 to 2023, during and after the pandemic; it came back in 2024.",
+    "pt": "Não houve torneio de 2021 a 2023, durante e depois da pandemia; ele voltou em 2024."
+   }
+  ],
+  "website": "https://www.tennis.com.au/brisbane-international",
+  "sources": [
+   {
+    "t": "Brisbane International — Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Brisbane_International"
+   },
+   {
+    "t": "Brisbane 2027 — WTA",
+    "u": "https://www.wtatennis.com/tournaments/800/brisbane/2027/"
+   },
+   {
+    "t": "Federer claims win 1000 and Brisbane title — Tennis Australia",
+    "u": "https://tennis.com.au/news/2015/01/12/federer-claims-win-1000-and-brisbane-title"
+   },
+   {
+    "t": "Media statement, 10 December 2025 — Queensland Government",
+    "u": "https://statements.qld.gov.au/statements/104139"
+   }
+  ],
+  "checked": "2026-12-08"
+ },
+ {
   "slug": "australia-day-brisbane",
   "kind": {
    "en": "National day events",
@@ -291,6 +357,73 @@
   ]
  },
  {
+  "slug": "brisbane-cycling-festival",
+  "kind": {
+   "en": "Cycling festival",
+   "pt": "Festival de ciclismo"
+  },
+  "name": {
+   "en": "Brisbane Cycling Festival",
+   "pt": "Brisbane Cycling Festival"
+  },
+  "months": [
+   3,
+   4
+  ],
+  "when": {
+   "en": "About four weeks from mid-March to mid-April (16 March to 12 April in 2026)",
+   "pt": "Cerca de quatro semanas, de meados de março a meados de abril (de 16 de março a 12 de abril em 2026)"
+  },
+  "venue": {
+   "en": "Across Brisbane, with the track championships at the Anna Meares Velodrome, Chandler, and the closing expo in the City Botanic Gardens",
+   "pt": "Em vários pontos de Brisbane, com os campeonatos de pista no Anna Meares Velodrome, em Chandler, e a feira de encerramento no City Botanic Gardens"
+  },
+  "venue_slug": "anna-meares-velodrome",
+  "since": 2019,
+  "summary": {
+   "en": "AusCycling's month of bikes: national track titles at the Chandler velodrome, community rides, an expo in the City Botanic Gardens and the Tour de Brisbane on closed roads.",
+   "pt": "O mês da bicicleta da AusCycling: campeonatos nacionais de pista no velódromo de Chandler, passeios abertos, uma feira no City Botanic Gardens e o Tour de Brisbane com as ruas fechadas."
+  },
+  "desc": {
+   "en": "Run by AusCycling, the national cycling body, the festival gathers dozens of events under one banner: national track championships for elite, masters and junior riders at the Anna Meares Velodrome, esports racing, and rides for every level.\n\nIt ends with a weekend in the city: the Active Lifestyle Expo in the City Botanic Gardens and the Tour de Brisbane, a mass ride of up to 110 km on closed roads. The festival is free to watch; the Tour de Brisbane and some rides need an entry.",
+   "pt": "Organizado pela AusCycling, a entidade nacional do ciclismo, o festival reúne dezenas de eventos: os campeonatos nacionais de pista de elite, master e juniores no Anna Meares Velodrome, corridas de ciclismo virtual e passeios para todos os níveis.\n\nTermina com um fim de semana no centro: a Active Lifestyle Expo, no City Botanic Gardens, e o Tour de Brisbane, um passeio de massa de até 110 km com as ruas fechadas. Assistir é de graça; o Tour de Brisbane e alguns passeios exigem inscrição."
+  },
+  "facts": [
+   {
+    "en": "The first festival, in 2019, had the Olympic champion Anna Meares as its ambassador; the 2026 edition was the seventh.",
+    "pt": "O primeiro festival, em 2019, teve a campeã olímpica Anna Meares como embaixadora; a edição de 2026 foi a sétima."
+   },
+   {
+    "en": "The first Tour de Brisbane, in April 2019, was a qualifier for the UCI Gran Fondo World Championships.",
+    "pt": "O primeiro Tour de Brisbane, em abril de 2019, valeu vaga para o mundial de Gran Fondo da UCI."
+   },
+   {
+    "en": "In 2026 the 110 km Tour de Brisbane cost $299 at the regular price.",
+    "pt": "Em 2026, a inscrição no Tour de Brisbane de 110 km custava 299 dólares no preço normal."
+   }
+  ],
+  "website": "https://brisbanecyclingfestival.com",
+  "sources": [
+   {
+    "t": "Brisbane Cycling Festival — AusCycling",
+    "u": "https://brisbanecyclingfestival.com"
+   },
+   {
+    "t": "Brisbane Cycling Festival — Visit Brisbane",
+    "u": "https://visit.brisbane.qld.au/whats-on/inner-city/eat-and-drink-events/brisbane-cycling-festival-f19c"
+   },
+   {
+    "t": "Media statement, 26 February 2019 — Queensland Government",
+    "u": "https://statements.qld.gov.au/statements/86692"
+   },
+   {
+    "t": "110km Long Ride — Tour de Brisbane",
+    "u": "https://tourdebrisbane.org/events/110km-long-ride"
+   }
+  ],
+  "checked": "2026-12-08"
+ },
+ {
   "slug": "anzac-day-brisbane",
   "kind": {
    "en": "Commemoration",
@@ -377,6 +510,68 @@
     "u": "https://nit.com.au/23-04-2026/23872/elders-renew-call-for-frontier-wars-recognition-at-annual-anzac-day-march"
    }
   ]
+ },
+ {
+  "slug": "brisbane-illustration-fair",
+  "kind": {
+   "en": "Illustration and zine fair",
+   "pt": "Feira de ilustração e zines"
+  },
+  "name": {
+   "en": "Brisbane Illustration Fair",
+   "pt": "Brisbane Illustration Fair"
+  },
+  "months": [
+   4,
+   7,
+   10
+  ],
+  "when": {
+   "en": "A weekend in April, July and October in 2026; 2027 dates not yet announced",
+   "pt": "Um fim de semana em abril, julho e outubro em 2026; as datas de 2027 ainda não saíram"
+  },
+  "venue": {
+   "en": "John Reid Pavilion, Brisbane Showgrounds, Bowen Hills",
+   "pt": "John Reid Pavilion, Brisbane Showgrounds, em Bowen Hills"
+  },
+  "since": 2023,
+  "summary": {
+   "en": "A market of independent illustrators, comic artists, zine makers and printmakers at the Brisbane Showgrounds, with entry for two dollars.",
+   "pt": "Uma feira de ilustradores independentes, quadrinistas, autores de zines e gravuristas no Brisbane Showgrounds, com entrada a dois dólares."
+  },
+  "desc": {
+   "en": "Started by Brisbane illustrators in 2023, the fair has grown from a few dozen stalls into one of the city's biggest gatherings of independent artists, with prints, comics, zines, stickers and original work for sale straight from the people who made it.\n\nIt runs from 10am to 4pm on both days, with a hands-on Creative Zone for drawing and making. Exhibition station is a few minutes' walk away.",
+   "pt": "Criada por ilustradores de Brisbane em 2023, a feira passou de algumas dezenas de bancas a um dos maiores encontros de artistas independentes da cidade, com gravuras, quadrinhos, zines, adesivos e obras originais vendidos diretamente por quem os fez.\n\nFunciona das 10h às 16h nos dois dias, com uma Creative Zone para desenhar e criar. A estação Exhibition fica a poucos minutos a pé."
+  },
+  "facts": [
+   {
+    "en": "It grew from 26 artists in 2023 to more than 200 in 2025.",
+    "pt": "Passou de 26 artistas em 2023 para mais de 200 em 2025."
+   },
+   {
+    "en": "Entry is $2, and free for children under 12 (2026).",
+    "pt": "A entrada custa 2 dólares e é gratuita para menores de 12 anos (2026)."
+   },
+   {
+    "en": "It moved to the Brisbane Showgrounds in 2025.",
+    "pt": "Mudou-se para o Brisbane Showgrounds em 2025."
+   }
+  ],
+  "sources": [
+   {
+    "t": "Illustration fair to draw art fans to the Brisbane Showgrounds — Brisbane Showgrounds",
+    "u": "https://www.brisbaneshowgrounds.com.au/media/ywhlatwz/media-release-illustration-fair-to-draw-art-fans-to-the-brisbane-showgrounds.pdf"
+   },
+   {
+    "t": "Illustration fair back by popular demand — Brisbane Showgrounds",
+    "u": "https://www.brisbaneshowgrounds.com.au/media/o3rjxtfk/media-release-illustration-fair-back-by-popular-demand.pdf"
+   },
+   {
+    "t": "Brisbane Illustration Fair 2026 — Brisbane Kids",
+    "u": "https://brisbanekids.com.au/event/brisbane-illustration-fair-2026/"
+   }
+  ],
+  "checked": "2026-12-08"
  },
  {
   "slug": "brisbane-comedy-festival",
@@ -1303,6 +1498,67 @@
   "animal_use": false
  },
  {
+  "slug": "straddie-arts-trail",
+  "kind": {
+   "en": "Open studios arts trail",
+   "pt": "Roteiro de ateliês abertos"
+  },
+  "name": {
+   "en": "Straddie Arts Trail",
+   "pt": "Straddie Arts Trail"
+  },
+  "months": [
+   8
+  ],
+  "when": {
+   "en": "A long weekend in mid-August (13 to 16 August in 2026)",
+   "pt": "Um fim de semana prolongado em meados de agosto (de 13 a 16 de agosto em 2026)"
+  },
+  "venue": {
+   "en": "Studios and galleries in Dunwich (Goompi), Amity Point (Pulan Pulan) and Point Lookout (Mooloomba), on Minjerribah",
+   "pt": "Ateliês e galerias em Dunwich (Goompi), Amity Point (Pulan Pulan) e Point Lookout (Mooloomba), em Minjerribah"
+  },
+  "venue_slug": "north-stradbroke-island",
+  "summary": {
+   "en": "Over a winter weekend, Minjerribah's artists and makers open their studios to visitors, in a free trail across Dunwich, Amity Point and Point Lookout.",
+   "pt": "Num fim de semana de inverno, artistas e artesãos de Minjerribah abrem seus ateliês ao público, num roteiro gratuito por Dunwich, Amity Point e Point Lookout."
+  },
+  "desc": {
+   "en": "Run by iam Straddie, the island's artists and makers group, the trail is a map of open doors: painters, potters, weavers, jewellers and printmakers working in their own studios and in pop-up spaces across the three townships.\n\nEntry is free; you pay only for what you buy. The ferry from Cleveland lands at Dunwich, and a car or the island bus helps to reach the stops in Amity Point and Point Lookout.",
+   "pt": "Organizado pelo iam Straddie, o grupo de artistas e artesãos da ilha, o roteiro é um mapa de portas abertas: pintores, ceramistas, tecelões, joalheiros e gravuristas trabalhando nos próprios ateliês e em espaços temporários nas três localidades.\n\nA entrada é gratuita; paga-se só o que se compra. A balsa de Cleveland chega a Dunwich, e um carro ou o ônibus da ilha ajudam a alcançar as paradas em Amity Point e Point Lookout."
+  },
+  "facts": [
+   {
+    "en": "The 2026 trail, the fifth, had more than 70 artists and makers across 33 stops.",
+    "pt": "O roteiro de 2026, o quinto, teve mais de 70 artistas e artesãos em 33 paradas."
+   },
+   {
+    "en": "The 2022 edition ran for ten days, from 12 to 21 August, with more than 50 artists.",
+    "pt": "A edição de 2022 durou dez dias, de 12 a 21 de agosto, com mais de 50 artistas."
+   }
+  ],
+  "website": "https://iamstraddie.com.au",
+  "sources": [
+   {
+    "t": "Straddie Arts Trail — iam Straddie",
+    "u": "https://iamstraddie.com.au"
+   },
+   {
+    "t": "Straddie Arts Trail — Visit Brisbane",
+    "u": "https://visit.brisbane.qld.au/whats-on/north-stradbroke-island/eat-and-drink-events/straddie-arts-trail-1c7e"
+   },
+   {
+    "t": "Straddie Arts Trail 2026 — InDaily",
+    "u": "https://www.indailyqld.com.au/news/out-and-about/2026/08/20/straddie-arts-trail-2026"
+   },
+   {
+    "t": "Get ready to explore jam-packed North Stradbroke Island Minjerribah Arts Trail — Redland City Council",
+    "u": "http://news.redland.qld.gov.au/2022/08/get-ready-to-explore-jam-packed-north-stradbroke-island-minjerribah-arts-trail/"
+   }
+  ],
+  "checked": "2026-12-08"
+ },
+ {
   "slug": "bigsound",
   "kind": {
    "en": "Music industry conference and showcase",
@@ -2045,6 +2301,77 @@
   ],
   "checked": "2026-11-30",
   "animal_use": false
+ },
+ {
+  "slug": "enchanted-garden",
+  "kind": {
+   "en": "Christmas light trail",
+   "pt": "Trilha de luzes de Natal"
+  },
+  "name": {
+   "en": "The Enchanted Garden",
+   "pt": "The Enchanted Garden"
+  },
+  "months": [
+   11,
+   12
+  ],
+  "when": {
+   "en": "Evenings from late November to mid-December (20 November to 19 December in 2026)",
+   "pt": "À noite, do fim de novembro a meados de dezembro (de 20 de novembro a 19 de dezembro em 2026)"
+  },
+  "venue": {
+   "en": "Roma Street Parkland, Brisbane City",
+   "pt": "Roma Street Parkland, no centro"
+  },
+  "venue_slug": "roma-street-parkland",
+  "since": 2016,
+  "summary": {
+   "en": "A night-time trail of lights and projections through Roma Street Parkland in the weeks before Christmas, with timed tickets that sell out fast.",
+   "pt": "Uma trilha noturna de luzes e projeções pelo Roma Street Parkland nas semanas antes do Natal, com ingressos por horário que esgotam rápido."
+  },
+  "desc": {
+   "en": "Every year the parkland's gardens turn into a story told in light along a trail of about a kilometre, step-free and suitable for wheelchairs and prams. In 2026 the theme was Night Flight: two young aviators, Ivy and Bert, guide visitors through seven zones inspired by creatures of the night sky.\n\nIt is a Queensland Government event run by City Parklands. Entry is in timed sessions every 15 minutes from 6.30pm, booked online only, with quieter low-sensory sessions on some nights and food trucks on the Celebration Lawn from 5pm. Roma Street station is next to the park.",
+   "pt": "Todo ano os jardins do parque viram uma história contada com luzes ao longo de uma trilha de cerca de um quilômetro, sem degraus e adequada para cadeiras de rodas e carrinhos de bebê. Em 2026 o tema foi Night Flight: dois jovens aviadores, Ivy e Bert, guiam o público por sete áreas inspiradas em criaturas do céu noturno.\n\nÉ um evento do governo de Queensland organizado pela City Parklands. A entrada é em sessões a cada 15 minutos a partir das 18h30, com reserva só pela internet, sessões mais tranquilas para quem tem sensibilidade sensorial em algumas noites e food trucks no Celebration Lawn a partir das 17h. A estação Roma Street fica ao lado do parque."
+  },
+  "facts": [
+   {
+    "en": "It began in 2016 as a ten-night event in the Spectacle Garden.",
+    "pt": "Começou em 2016, com dez noites no Spectacle Garden."
+   },
+   {
+    "en": "In 2026 tickets cost $9.50 from age 13 and $7.50 for children aged 3 to 12; under-3s were free, and every session sold out.",
+    "pt": "Em 2026 o ingresso custava 9,50 dólares a partir de 13 anos e 7,50 para crianças de 3 a 12; menores de 3 não pagavam, e todas as sessões esgotaram."
+   },
+   {
+    "en": "More than 300,000 people walked the trail between 2021 and 2023.",
+    "pt": "Mais de 300 mil pessoas percorreram a trilha entre 2021 e 2023."
+   }
+  ],
+  "website": "https://enchantedgarden.com.au",
+  "sources": [
+   {
+    "t": "The Enchanted Garden — City Parklands",
+    "u": "https://enchantedgarden.com.au"
+   },
+   {
+    "t": "The Enchanted Garden 2026 — Visit Brisbane",
+    "u": "https://visit.brisbane.qld.au/whats-on/the-city/festivals-and-celebrations/the-enchanted-garden-2026"
+   },
+   {
+    "t": "Sparkle and spectacle: The Enchanted Garden — InDaily",
+    "u": "https://www.indailyqld.com.au/theweekendedition-brisbane/culture/2025/11/07/the-enchanted-garden-brisbane"
+   },
+   {
+    "t": "Enchanted Garden — Australian Institute of Landscape Architects",
+    "u": "https://aila.org.au/AILAWeb/WE_EF_LIGHTING_Landscape_Architecture_After_Dark/Enchanted%20Garden.aspx"
+   },
+   {
+    "t": "The Enchanted Garden — Laservision",
+    "u": "https://laservision.com.au/the-enchanted-garden"
+   }
+  ],
+  "checked": "2026-12-08"
  },
  {
   "slug": "gabba-cricket",

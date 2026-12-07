@@ -149,6 +149,17 @@
       },
       {
         "name": {
+          "en": "Brisbane Greeters",
+          "pt": "Brisbane Greeters"
+        },
+        "url": "https://www.brisbane.qld.gov.au/whats-on-in-brisbane/brisbane-greeter-tours",
+        "desc": {
+          "en": "Brisbane City Council's free guided walks, two to three hours long, led by volunteer locals through the city and the suburbs. Book ahead.",
+          "pt": "Os passeios a pé gratuitos da prefeitura, de duas a três horas, conduzidos por moradores voluntários pelo centro e pelos bairros. Reserve antes."
+        }
+      },
+      {
+        "name": {
           "en": "Must Do Brisbane",
           "pt": "Must Do Brisbane"
         },
@@ -233,6 +244,50 @@
         "desc": {
           "en": "Lesser-known spots, pop-ups and experiences around the city.",
           "pt": "Lugares menos conhecidos, pop-ups e experiências pela cidade."
+        }
+      },
+      {
+        "name": {
+          "en": "Discover Brisbane",
+          "pt": "Discover Brisbane"
+        },
+        "url": "https://discoverbne.com.au",
+        "desc": {
+          "en": "An independent Brisbane lifestyle site, started in 2014 as an Instagram blog: food and drink, people, places and events.",
+          "pt": "Um site independente de estilo de vida em Brisbane, que começou em 2014 como blog no Instagram: comida e bebida, pessoas, lugares e eventos."
+        }
+      },
+      {
+        "name": {
+          "en": "Urban List Brisbane",
+          "pt": "Urban List Brisbane"
+        },
+        "url": "https://www.theurbanlist.com/brisbane",
+        "desc": {
+          "en": "The Brisbane edition of the Urban List: new openings, best-of lists and what's on this week.",
+          "pt": "A edição de Brisbane do Urban List: inaugurações, listas de melhores e a agenda da semana."
+        }
+      },
+      {
+        "name": {
+          "en": "Concrete Playground Brisbane",
+          "pt": "Concrete Playground Brisbane"
+        },
+        "url": "https://concreteplayground.com/brisbane",
+        "desc": {
+          "en": "The Brisbane section of Concrete Playground, on restaurants, bars, culture and things to do.",
+          "pt": "A seção de Brisbane do Concrete Playground, sobre restaurantes, bares, cultura e o que fazer."
+        }
+      },
+      {
+        "name": {
+          "en": "Brisbane Lately",
+          "pt": "Brisbane Lately"
+        },
+        "url": "https://bnelately.com",
+        "desc": {
+          "en": "An independent guide to food, bars, events and weekend plans, with a newsletter.",
+          "pt": "Um guia independente de comida, bares, eventos e programas de fim de semana, com newsletter."
         }
       },
       {
@@ -459,6 +514,17 @@
       },
       {
         "name": {
+          "en": "Brisbane Development",
+          "pt": "Brisbane Development"
+        },
+        "url": "https://brisbanedevelopment.com.au",
+        "desc": {
+          "en": "News on development applications, new towers, infrastructure and the 2032 projects, sorted by area.",
+          "pt": "Notícias sobre pedidos de construção, novas torres, infraestrutura e as obras de 2032, organizadas por região."
+        }
+      },
+      {
+        "name": {
           "en": "Brisbane Now",
           "pt": "Brisbane Now"
         },
@@ -503,6 +569,17 @@
       },
       {
         "name": {
+          "en": "MyBrisbane on Instagram",
+          "pt": "MyBrisbane no Instagram"
+        },
+        "url": "https://www.instagram.com/brisbane/",
+        "desc": {
+          "en": "An independent account, running since 2016, on things to do, food and wine and lifestyle around Brisbane: @brisbane.",
+          "pt": "Uma conta independente, ativa desde 2016, sobre o que fazer, comida e vinho e estilo de vida em Brisbane: @brisbane."
+        }
+      },
+      {
+        "name": {
           "en": "Brisbane City on Instagram",
           "pt": "Brisbane City no Instagram"
         },
@@ -532,6 +609,107 @@
         "desc": {
           "en": "The official tourism account: @visitbrisbane.",
           "pt": "A conta oficial de turismo: @visitbrisbane."
+        }
+      }
+    ]
+  },
+  {
+    "id": "radio",
+    "name": {
+      "en": "Radio",
+      "pt": "Rádio"
+    },
+    "desc": {
+      "en": "The city's stations, on FM, AM and DAB+, and all streaming online.",
+      "pt": "As estações da cidade, em FM, AM e DAB+, todas também on-line."
+    },
+    "sites": [
+      {
+        "name": {
+          "en": "4ZZZ 102.1 FM",
+          "pt": "4ZZZ 102.1 FM"
+        },
+        "url": "https://www.4zzz.org.au",
+        "desc": {
+          "en": "Brisbane's independent community station, run from Fortitude Valley, with local and alternative music.",
+          "pt": "A rádio comunitária independente de Brisbane, feita em Fortitude Valley, com música local e alternativa."
+        }
+      },
+      {
+        "name": {
+          "en": "ABC Radio Brisbane 612 AM",
+          "pt": "ABC Radio Brisbane 612 AM"
+        },
+        "url": "https://www.abc.net.au/brisbane",
+        "desc": {
+          "en": "The ABC's local station: news, talk and the emergency broadcaster during floods and storms.",
+          "pt": "A rádio local da ABC: notícias, entrevistas e a emissora oficial de emergência em enchentes e tempestades."
+        }
+      },
+      {
+        "name": {
+          "en": "triple j 107.7 FM",
+          "pt": "triple j 107.7 FM"
+        },
+        "url": "https://www.abc.net.au/triplej",
+        "desc": {
+          "en": "The ABC's national youth music station, home of the Hottest 100.",
+          "pt": "A rádio musical jovem da ABC, de alcance nacional, casa do Hottest 100."
+        }
+      },
+      {
+        "name": {
+          "en": "4BC 882 AM",
+          "pt": "4BC 882 AM"
+        },
+        "url": "https://www.4bc.com.au",
+        "desc": {
+          "en": "Talk, news and sport (on 882 AM since 2021).",
+          "pt": "Entrevistas, notícias e esporte (em 882 AM desde 2021)."
+        }
+      },
+      {
+        "name": {
+          "en": "Triple M Brisbane 104.5 FM",
+          "pt": "Triple M Brisbane 104.5 FM"
+        },
+        "url": "https://www.triplem.com.au/brisbane",
+        "desc": {
+          "en": "Rock, footy and the breakfast show.",
+          "pt": "Rock, futebol australiano e rugby, e o programa da manhã."
+        }
+      },
+      {
+        "name": {
+          "en": "B105 105.3 FM",
+          "pt": "B105 105.3 FM"
+        },
+        "url": "https://hit.listnr.com/brisbane/",
+        "desc": {
+          "en": "Pop hits and the breakfast show.",
+          "pt": "Sucessos pop e o programa da manhã."
+        }
+      },
+      {
+        "name": {
+          "en": "KIIS 97.3 FM",
+          "pt": "KIIS 97.3 FM"
+        },
+        "url": "https://www.kiis973.com.au",
+        "desc": {
+          "en": "Pop and adult hits.",
+          "pt": "Pop e sucessos para o público adulto."
+        }
+      },
+      {
+        "name": {
+          "en": "Nova 106.9 FM",
+          "pt": "Nova 106.9 FM"
+        },
+        "url": "https://www.novafm.com.au/station/nova1069",
+        "desc": {
+          "en": "Pop and dance hits.",
+          "pt": "Sucessos pop e dance."
         }
       }
     ]
@@ -801,6 +979,28 @@
           "en": "Official profiles of every school in Australia, with enrolments, results and funding, for families choosing where to send their children.",
           "pt": "Perfis oficiais de todas as escolas da Austrália, com matrículas, resultados e financiamento, para famílias que estão escolhendo a escola dos filhos."
         }
+      },
+      {
+        "name": {
+          "en": "Australian Border Force: can you bring it in?",
+          "pt": "Australian Border Force: pode trazer?"
+        },
+        "url": "https://www.abf.gov.au/entering-and-leaving-australia/can-you-bring-it-in",
+        "desc": {
+          "en": "What you can bring into the country, what you must declare and the duty-free limits. Read it before you pack.",
+          "pt": "O que pode entrar no país, o que precisa ser declarado e os limites da isenção de impostos. Leia antes de fazer a mala."
+        }
+      },
+      {
+        "name": {
+          "en": "Insider Guides: studying in Brisbane",
+          "pt": "Insider Guides: estudar em Brisbane"
+        },
+        "url": "https://insiderguides.com.au/destination/studying-in-Brisbane",
+        "desc": {
+          "en": "Guides and news for international students: accommodation, visas, jobs and student life.",
+          "pt": "Guias e notícias para estudantes internacionais: moradia, vistos, trabalho e vida de estudante."
+        }
       }
     ]
   },
@@ -1047,6 +1247,17 @@
           "en": "The state's peak volunteering body, matching people with roles in community organisations across Queensland.",
           "pt": "A principal entidade de voluntariado do estado, que liga pessoas a vagas em organizações comunitárias de Queensland."
         }
+      },
+      {
+        "name": {
+          "en": "Brisbane Business Hub",
+          "pt": "Brisbane Business Hub"
+        },
+        "url": "https://businesshub.brisbane.qld.au/en",
+        "desc": {
+          "en": "Free workshops, mentoring and guides for small businesses, from Brisbane City Council and its economic development agency.",
+          "pt": "Oficinas, mentoria e guias gratuitos para pequenos negócios, da prefeitura de Brisbane e da sua agência de desenvolvimento econômico."
+        }
       }
     ]
   },
@@ -1103,6 +1314,28 @@
         "desc": {
           "en": "Another app for finding and booking GPs, dentists and other practitioners.",
           "pt": "Outro app para encontrar e marcar clínico geral, dentista e outros profissionais."
+        }
+      },
+      {
+        "name": {
+          "en": "Lifeblood: donate blood in Brisbane",
+          "pt": "Lifeblood: doe sangue em Brisbane"
+        },
+        "url": "https://www.lifeblood.com.au/donor-centre",
+        "desc": {
+          "en": "Find a donor centre and book a blood or plasma donation. The main city centre is on Edward Street.",
+          "pt": "Para achar um centro de doação e marcar a doação de sangue ou plasma. O principal centro da cidade fica na Edward Street."
+        }
+      },
+      {
+        "name": {
+          "en": "1800RESPECT",
+          "pt": "1800RESPECT"
+        },
+        "url": "https://www.1800respect.org.au",
+        "desc": {
+          "en": "Free, confidential 24-hour support for domestic, family and sexual violence: call 1800 737 732.",
+          "pt": "Apoio gratuito, sigiloso e 24 horas em casos de violência doméstica, familiar e sexual: ligue 1800 737 732."
         }
       }
     ]
@@ -1306,6 +1539,39 @@
           "en": "A private forecaster with detailed local forecasts, rain radar and lightning tracking, handy in storm season.",
           "pt": "Uma empresa privada de previsão com dados locais detalhados, radar de chuva e rastreamento de raios, útil na temporada de tempestades."
         }
+      },
+      {
+        "name": {
+          "en": "Queensland SES",
+          "pt": "Queensland SES"
+        },
+        "url": "https://www.ses.qld.gov.au",
+        "desc": {
+          "en": "The volunteer State Emergency Service: call 132 500 for help with storm or flood damage that is not life-threatening (000 if it is).",
+          "pt": "O serviço de emergência voluntário do estado: ligue 132 500 para pedir ajuda com estragos de tempestade ou enchente sem risco de vida (000 se houver)."
+        }
+      },
+      {
+        "name": {
+          "en": "Queensland Fire Department",
+          "pt": "Queensland Fire Department"
+        },
+        "url": "https://www.fire.qld.gov.au",
+        "desc": {
+          "en": "Fire warnings, bushfire preparation and smoke alarm rules. Called QFES until July 2024.",
+          "pt": "Alertas de incêndio, preparação para incêndios florestais e regras de alarmes de fumaça. Chamava-se QFES até julho de 2024."
+        }
+      },
+      {
+        "name": {
+          "en": "Crime Stoppers Queensland",
+          "pt": "Crime Stoppers Queensland"
+        },
+        "url": "https://www.crimestoppersqld.com.au",
+        "desc": {
+          "en": "Report information about a crime anonymously, online or on 1800 333 000. For emergencies, 000; for non-urgent police matters, Policelink 131 444.",
+          "pt": "Para passar informações sobre um crime de forma anônima, pela internet ou pelo 1800 333 000. Em emergências, 000; para assuntos policiais sem urgência, Policelink 131 444."
+        }
       }
     ]
   },
@@ -1498,6 +1764,17 @@
         "desc": {
           "en": "The consulate that serves Queensland: passports, CPF, powers of attorney, civil registration and emergency help.",
           "pt": "O consulado que atende Queensland: passaporte, CPF, procurações, registro civil e assistência em emergências."
+        }
+      },
+      {
+        "name": {
+          "en": "Embassy of Brazil in Canberra",
+          "pt": "Embaixada do Brasil em Camberra"
+        },
+        "url": "https://www.gov.br/mre/pt-br/embaixada-camberra",
+        "desc": {
+          "en": "Brazil's diplomatic mission in Australia. Consular services for Queensland stay with the Sydney consulate; the embassy deals with contacts by email.",
+          "pt": "A representação diplomática do Brasil na Austrália. Os serviços consulares de Queensland continuam com o consulado de Sydney; a embaixada atende por e-mail."
         }
       },
       {

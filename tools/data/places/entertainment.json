@@ -5158,5 +5158,290 @@
   ],
   "checked": "2026-12-04",
   "photo": "Sandstone Point Hotel, Queensland, 2020, 01.jpg"
+ },
+ {
+  "slug": "the-met-brisbane",
+  "section": "entertainment",
+  "type": "bar",
+  "name": {
+   "en": "The Met",
+   "pt": "The Met"
+  },
+  "suburb": "Fortitude Valley",
+  "region": "brisbane",
+  "lat": -27.4568,
+  "lng": 153.0338,
+  "year": 2006,
+  "tags": [
+   "night",
+   "music"
+  ],
+  "summary": {
+   "en": "A three-level nightclub on Wickham Street with five bars and four dance floors, one of the Valley's big weekend clubs since 2006.",
+   "pt": "Uma boate de três andares na Wickham Street, com cinco bares e quatro pistas, uma das grandes casas de fim de semana do Valley desde 2006."
+  },
+  "desc": {
+   "en": "The Met opened in November 2006 in a building on Wickham Street, in the heart of the Valley's nightclub strip. Its three levels hold five bars and several dance floors, with DJs and, on some nights, touring international acts; the decor includes walls of 24-carat gold mosaic tiles.\n\nIt is strictly a late-night venue, open on Friday and Saturday nights into the early morning, for over-18s with valid ID. Fortitude Valley station is about 100 m away.",
+   "pt": "O The Met abriu em novembro de 2006 num prédio da Wickham Street, no coração da faixa de boates do Valley. Seus três andares têm cinco bares e várias pistas, com DJs e, em algumas noites, atrações internacionais; a decoração inclui paredes de pastilhas folheadas a ouro 24 quilates.\n\nÉ uma casa da madrugada, aberta nas noites de sexta e sábado até de manhã, só para maiores de 18 anos com documento válido. A estação Fortitude Valley fica a cerca de 100 m."
+  },
+  "facts": [
+   {
+    "en": "Opened in November 2006.",
+    "pt": "Abriu em novembro de 2006."
+   },
+   {
+    "en": "In 2017 the owners, the same pair who own The GPO Hotel, put the club on the market.",
+    "pt": "Em 2017 os donos, a mesma dupla dona do The GPO Hotel, puseram a boate à venda."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Friday and Saturday nights, from 9pm into the early morning (as of December 2026); check before you go.",
+    "pt": "Noites de sexta e sábado, das 21h até a madrugada (dezembro de 2026); confirme antes de ir."
+   },
+   "price": {
+    "en": "Entry varies by night and event; over-18s only, with ID.",
+    "pt": "A entrada varia conforme a noite e o evento; só maiores de 18 anos, com documento."
+   },
+   "access": {
+    "en": "About 100 m from Fortitude Valley station.",
+    "pt": "A cerca de 100 m da estação Fortitude Valley."
+   },
+   "address": "256 Wickham Street, Fortitude Valley",
+   "website": "https://themetbrisbane.com"
+  },
+  "sources": [
+   {
+    "t": "The Met — The Urban List",
+    "u": "https://www.theurbanlist.com/brisbane/directory/met"
+   },
+   {
+    "t": "The Met Nightclub Is Up For Sale — Scenestr",
+    "u": "https://scenestr.com.au/general/the-met-nightclub-is-up-for-sale"
+   },
+   {
+    "t": "The Met Brisbane — Songkick",
+    "u": "https://www.songkick.com/venues/4645165-met-brisbane"
+   }
+  ],
+  "checked": "2026-12-08",
+  "no_photo": true
+ },
+ {
+  "slug": "prohibition-brisbane",
+  "section": "entertainment",
+  "type": "bar",
+  "name": {
+   "en": "Prohibition",
+   "pt": "Prohibition"
+  },
+  "suburb": "Fortitude Valley",
+  "region": "brisbane",
+  "lat": -27.4578,
+  "lng": 153.0331,
+  "year": 2015,
+  "tags": [
+   "night",
+   "music"
+  ],
+  "summary": {
+   "en": "A 1920s speakeasy-themed nightclub in a revamped Valley warehouse, with house, garage, techno and hip-hop nights since 2015.",
+   "pt": "Uma boate inspirada nos bares clandestinos dos anos 1920, num galpão reformado do Valley, com noites de house, garage, techno e hip-hop desde 2015."
+  },
+  "desc": {
+   "en": "Prohibition opened in July 2015 in a warehouse of about 1,100 square metres on Wickham Street, dressed as a Prohibition-era speakeasy: a main hall, a hidden-bar feel and a VIP lounge. Its rooms go by names such as The Main Room and Wall Street.\n\nThe music runs from house, UK garage and techno to hip-hop and R&B, with local and touring DJs. It opens late, from Thursday to Saturday; entry depends on the night, and some events are free.",
+   "pt": "O Prohibition abriu em julho de 2015 num galpão de cerca de 1.100 metros quadrados na Wickham Street, decorado como um bar clandestino da época da Lei Seca: um salão principal, clima de bar escondido e uma área VIP. Os ambientes têm nomes como The Main Room e Wall Street.\n\nA música vai do house, do UK garage e do techno ao hip-hop e ao R&B, com DJs locais e de fora. Abre tarde, de quinta a sábado; a entrada depende da noite, e alguns eventos são gratuitos."
+  },
+  "facts": [
+   {
+    "en": "Its grand opening was on 3 and 4 July 2015.",
+    "pt": "A inauguração foi em 3 e 4 de julho de 2015."
+   },
+   {
+    "en": "The 2015 fit-out included a moving ceiling in the arrival space.",
+    "pt": "A reforma de 2015 incluiu um teto móvel na área de entrada."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Late nights, Thursday to Saturday (as of December 2026); check the event listings.",
+    "pt": "Madrugadas de quinta a sábado (dezembro de 2026); confira a agenda de eventos."
+   },
+   "price": {
+    "en": "Entry varies by event; some nights are free. Over-18s only.",
+    "pt": "A entrada varia conforme o evento; algumas noites são gratuitas. Só maiores de 18 anos."
+   },
+   "access": {
+    "en": "About 200 m from Fortitude Valley station.",
+    "pt": "A cerca de 200 m da estação Fortitude Valley."
+   },
+   "address": "206 Wickham Street, Fortitude Valley",
+   "website": "https://prohibitionbrisbane.com.au"
+  },
+  "sources": [
+   {
+    "t": "Prohibition Brisbane is Fortitude Valley's new 1920s-inspired speakeasy — Concrete Playground",
+    "u": "https://concreteplayground.com/brisbane/food-drink/nightlife/prohibition-brisbane-is-fortitude-valleys-new-1920s-inspired-speakeasy/amp"
+   },
+   {
+    "t": "Prohibition Nightclub — BIGSOUND 2025",
+    "u": "https://2025.bigsound.org.au/information/local-traders/prohibition-nightclub"
+   },
+   {
+    "t": "Prohibition — Songkick",
+    "u": "https://www.songkick.com/venues/3471354-prohibition"
+   }
+  ],
+  "checked": "2026-12-08",
+  "no_photo": true
+ },
+ {
+  "slug": "quivr",
+  "section": "entertainment",
+  "type": "bar",
+  "name": {
+   "en": "QUIVR",
+   "pt": "QUIVR"
+  },
+  "suburb": "Fortitude Valley",
+  "region": "brisbane",
+  "lat": -27.458,
+  "lng": 153.036,
+  "year": 2020,
+  "tags": [
+   "night",
+   "music",
+   "culture"
+  ],
+  "summary": {
+   "en": "A queer-owned music space at the end of Winn Lane: a laneway bar, a livestream DJ booth, online radio and a DJ school.",
+   "pt": "Um espaço de música de donas queer no fim da Winn Lane: bar no beco, cabine de DJ com transmissão ao vivo, rádio on-line e escola de DJ."
+  },
+  "desc": {
+   "en": "QUIVR began in February 2020 as a three-by-three-metre DJ booth at the end of Winn Lane, streaming sets live. A DJ school followed the same year, then a laneway bar in November 2023 and an online radio station in July 2024; in 2026 it announced the Sound Room, a larger room in the former Tym's Guitars space with its own entrance on Winn Street.\n\nTo find the bar, walk down Winn Lane past Ben's Burgers to the very end.",
+   "pt": "O QUIVR começou em fevereiro de 2020 como uma cabine de DJ de três por três metros no fim da Winn Lane, transmitindo sets ao vivo. A escola de DJ veio no mesmo ano, depois um bar no beco, em novembro de 2023, e uma rádio on-line, em julho de 2024; em 2026 anunciou o Sound Room, uma sala maior no antigo espaço da Tym's Guitars, com entrada própria pela Winn Street.\n\nPara achar o bar, siga pela Winn Lane, passe o Ben's Burgers e vá até o fim."
+  },
+  "facts": [
+   {
+    "en": "The original booth measured three metres by three.",
+    "pt": "A cabine original media três metros por três."
+   },
+   {
+    "en": "The Sound Room was planned for 170 people; the first bar holds about 100.",
+    "pt": "O Sound Room foi planejado para 170 pessoas; o primeiro bar recebe cerca de 100."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Thursday 5pm to 10pm, Friday and Saturday 5pm to midnight (as of December 2026).",
+    "pt": "Quinta das 17h às 22h, sexta e sábado das 17h à meia-noite (dezembro de 2026)."
+   },
+   "price": {
+    "en": "No cover charge listed for the bar; the DJ booth can be hired from $30 an hour.",
+    "pt": "O bar não cobra entrada; a cabine de DJ pode ser alugada a partir de 30 dólares a hora."
+   },
+   "access": {
+    "en": "At the end of Winn Lane, about 300 m from Fortitude Valley station.",
+    "pt": "No fim da Winn Lane, a cerca de 300 m da estação Fortitude Valley."
+   },
+   "address": "5D Winn Street, Fortitude Valley",
+   "website": "https://thequivr.com"
+  },
+  "sources": [
+   {
+    "t": "About — QUIVR",
+    "u": "https://thequivr.com/about"
+   },
+   {
+    "t": "Bar — QUIVR",
+    "u": "https://thequivr.com/bar"
+   },
+   {
+    "t": "QUIVR to turn up the volume with new music-first extension, the Sound Room — InDaily",
+    "u": "https://www.indailyqld.com.au/theweekendedition-brisbane/food-drink/2026/08/10/quivr-sound-room-fortitude-valley"
+   },
+   {
+    "t": "QUIVR — The Urban List",
+    "u": "https://www.theurbanlist.com/brisbane/directory/quivr"
+   }
+  ],
+  "checked": "2026-12-08",
+  "no_photo": true
+ },
+ {
+  "slug": "south-city-square",
+  "section": "entertainment",
+  "type": "precinct",
+  "name": {
+   "en": "South City Square",
+   "pt": "South City Square"
+  },
+  "suburb": "Woolloongabba",
+  "region": "brisbane",
+  "lat": -27.4928,
+  "lng": 153.0418,
+  "year": 2023,
+  "tags": [
+   "culture",
+   "food"
+  ],
+  "summary": {
+   "en": "A new apartment-and-retail village on Logan Road, home to the first Angelika Film Center outside the United States, plus a brewery bar, restaurants and a supermarket.",
+   "pt": "Uma nova vila de apartamentos e comércio na Logan Road, com o primeiro Angelika Film Center fora dos Estados Unidos, um bar de cervejaria, restaurantes e um supermercado."
+  },
+  "desc": {
+   "en": "South City Square is a mixed-use village by the developers Pellicano and Perri Projects, on a block between Logan Road and Deshon Street. Around a central square, towers of apartments sit above shops and places to eat and drink.\n\nIts main draw is the Angelika Film Center, opened in August 2023: eight screens, three of them lounge cinemas, programming new releases alongside independent and arthouse films. Hop City Bar, from the team behind Happy Valley Brewing, opened in March 2026, and there are restaurants and a Woolworths. Buranda train and busway station is a short walk south.",
+   "pt": "A South City Square é uma vila de uso misto das incorporadoras Pellicano e Perri Projects, num quarteirão entre a Logan Road e a Deshon Street. Em volta de uma praça central, torres de apartamentos ficam sobre lojas, restaurantes e bares.\n\nA grande atração é o Angelika Film Center, aberto em agosto de 2023: oito salas, três delas com poltronas tipo lounge, com lançamentos ao lado de filmes independentes e de arte. O Hop City Bar, da equipe da Happy Valley Brewing, abriu em março de 2026, e há restaurantes e um Woolworths. A estação de trem e de ônibus de Buranda fica a uma curta caminhada ao sul."
+  },
+  "facts": [
+   {
+    "en": "The Angelika opened on 24 August 2023, the first outside the United States; the original opened in New York's SoHo in 1989.",
+    "pt": "O Angelika abriu em 24 de agosto de 2023, o primeiro fora dos Estados Unidos; o original abriu no SoHo, em Nova York, em 1989."
+   },
+   {
+    "en": "Hop City Bar seats about 200 people.",
+    "pt": "O Hop City Bar tem cerca de 200 lugares."
+   },
+   {
+    "en": "Woolloongabba's Cross River Rail station, nearby, is expected to open by 2029.",
+    "pt": "A estação Woolloongabba do Cross River Rail, ali perto, deve abrir até 2029."
+   }
+  ],
+  "practical": {
+   "hours": {
+    "en": "Each cinema, bar and shop keeps its own hours.",
+    "pt": "Cada cinema, bar e loja tem seu próprio horário."
+   },
+   "price": {
+    "en": "Free to walk around; cinema tickets and drinks priced by each venue.",
+    "pt": "Circular é de graça; ingressos e bebidas têm preço definido por cada lugar."
+   },
+   "access": {
+    "en": "About 550 m from Buranda station and busway; buses run along Logan Road.",
+    "pt": "A cerca de 550 m da estação e do terminal de ônibus de Buranda; há ônibus pela Logan Road."
+   },
+   "address": "148 Logan Road, Woolloongabba",
+   "website": "https://www.angelikafilmcenter.com.au"
+  },
+  "sources": [
+   {
+    "t": "Inside Woolloongabba's hottest new cinema — Pellicano",
+    "u": "https://www.pellicano.com.au/news/inside-woolloongabbas-hottest-new-cinema-angelika-film-centre/"
+   },
+   {
+    "t": "Reading International Announces First-Ever Angelika Film Center Opening in Australia — BoxOfficePro",
+    "u": "https://www.boxofficepro.com/reading-international-announces-first-ever-angelika-film-center-opening-in-australia/"
+   },
+   {
+    "t": "South City Square scores a new neighbourhood haunt with Hop City Bar — InDaily",
+    "u": "https://www.indailyqld.com.au/theweekendedition-brisbane/food-drink/2026/03/09/hop-city-bar-woolloongabba"
+   },
+   {
+    "t": "Woolloongabba Station — Cross River Rail",
+    "u": "https://crossriverrail.qld.gov.au/stations-routes/woolloongabba-station/"
+   }
+  ],
+  "checked": "2026-12-08",
+  "no_photo": true
  }
 ]
