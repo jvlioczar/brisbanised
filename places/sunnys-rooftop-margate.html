@@ -31,7 +31,7 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 (function(){try{if(/bot|crawl|spider|slurp|lighthouse|facebookexternalhit|embedly|preview/i.test(navigator.userAgent))return;var cur=document.documentElement.lang.slice(0,2),p=null;try{p=localStorage.getItem('bne-lang')}catch(e){}if(!p){var L=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];for(var i=0;i<L.length&&!p;i++){var b=String(L[i]).slice(0,2).toLowerCase();if(b==='pt'||b==='en')p=b}if(!/^\/(pt\/)?(index\.html)?$/.test(location.pathname))return;if(document.referrer.indexOf(location.origin+'/')===0)return;p=p||'en'}if(p!==cur){var a=document.querySelector('link[rel=alternate][hreflang="'+(p==='en'?'en-AU':'pt-BR')+'"]');if(a){var u=new URL(a.getAttribute('href'));if(u.pathname!==location.pathname)location.replace(u.pathname+location.search+location.hash)}}}catch(e){}})();</script>
 <link rel="preload" href="../fonts/Basteleur-Bold.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
 <link rel="preload" href="../fonts/Questrial-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
-<link href="../styles.css?v=202612071756" rel="stylesheet"/>
+<link href="../styles.css?v=202612071802" rel="stylesheet"/>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"/><script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"TouristAttraction","name":"Sunny's Rooftop at The Sebel Margate Beach","description":"A rooftop terrace with a pool on top of a beachfront hotel at Margate, on the Redcliffe Peninsula, looking straight out over Moreton Bay.","url":"https://brisbanised.com/places/sunnys-rooftop-margate.html","address":{"@type":"PostalAddress","addressLocality":"Margate","addressRegion":"QLD","addressCountry":"AU"},"geo":{"@type":"GeoCoordinates","latitude":-27.2412,"longitude":153.1124},"sameAs":["https://all.accor.com/hotel/B2R3/index.en.shtml"]}</script>
 </head>
@@ -71,7 +71,7 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
     <p class="checked">Checked on 2026-12-05</p>
   </div>
   <aside class="detail-side">
-    <div class="minimap" id="minimap" data-lat="-27.2412" data-lng="153.1124" data-name="Sunny&#x27;s Rooftop at The Sebel Margate Beach"></div>
+    <div class="minimap" id="minimap" data-lat="-27.2412" data-lng="153.1124" data-name="Sunny&#x27;s Rooftop at The Sebel Margate Beach" data-dir="1"></div>
     <section class="prac"><h2>Practical</h2><dl class="practical"><div><dt>Hours</dt><dd>As of December 2026 the hotel lists the rooftop as open on Friday and Sunday afternoons, with Saturdays for private functions; The Rooftop Guide also lists Saturday from midday. Closed Monday to Thursday. Check before you go.</dd></div><div><dt>Price</dt><dd>No entry fee is advertised, but this is a licensed bar, not a free lookout: expect to order. Over-18s only (hotel page, December 2026).</dd></div><div><dt>Getting there</dt><dd>On the roof of the hotel, beside Margate Beach on the Redcliffe Peninsula.</dd></div><div><dt>Address</dt><dd>The Sebel Brisbane Margate Beach, 1 McCulloch Avenue, Margate</dd></div><div><dt>Website</dt><dd><a href="https://all.accor.com/hotel/B2R3/index.en.shtml" rel="noopener nofollow" target="_blank">all.accor.com/hotel/B2R3/index.en.shtml</a></dd></div></dl></section>
     <section class="nearby"><h2>Nearby</h2><ul><li><a href="../places/redcliffe.html"><div class="card-img"><img src="../images/places/redcliffe.webp" alt="Redcliffe: Suttons Beach and Settlement Cove" width="1000" height="645" loading="lazy" decoding="async"/></div><span><b>Redcliffe: Suttons Beach and Settlement Cove</b><small>Beach · Redcliffe</small></span></a></li><li><a href="../places/redcliffe-war-memorial-pool.html"><span><b>Redcliffe War Memorial Pool</b><small>Swimming pool · Redcliffe</small></span></a></li><li><a href="../places/redcliffe-museum.html"><span><b>Redcliffe Museum</b><small>Museum · Redcliffe</small></span></a></li><li><a href="../places/redcliffe-markets.html"><span><b>Redcliffe Markets</b><small>Market · Redcliffe</small></span></a></li></ul></section>
   </aside>
@@ -94,8 +94,8 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 
   </div>
 </footer>
-<script src="../data.js?v=202612071756"></script>
-<script src="../script.js?v=202612071756"></script>
-<script defer src="../sw-register.js?v=202612071756"></script>
+<script src="../data.js?v=202612071802"></script>
+<script src="../script.js?v=202612071802"></script>
+<script defer src="../sw-register.js?v=202612071802"></script>
 </body>
 </html>

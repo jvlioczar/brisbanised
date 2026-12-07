@@ -31,7 +31,7 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 (function(){try{if(/bot|crawl|spider|slurp|lighthouse|facebookexternalhit|embedly|preview/i.test(navigator.userAgent))return;var cur=document.documentElement.lang.slice(0,2),p=null;try{p=localStorage.getItem('bne-lang')}catch(e){}if(!p){var L=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];for(var i=0;i<L.length&&!p;i++){var b=String(L[i]).slice(0,2).toLowerCase();if(b==='pt'||b==='en')p=b}if(!/^\/(pt\/)?(index\.html)?$/.test(location.pathname))return;if(document.referrer.indexOf(location.origin+'/')===0)return;p=p||'en'}if(p!==cur){var a=document.querySelector('link[rel=alternate][hreflang="'+(p==='en'?'en-AU':'pt-BR')+'"]');if(a){var u=new URL(a.getAttribute('href'));if(u.pathname!==location.pathname)location.replace(u.pathname+location.search+location.hash)}}}catch(e){}})();</script>
 <link rel="preload" href="../../fonts/Basteleur-Bold.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
 <link rel="preload" href="../../fonts/Questrial-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
-<link href="../../styles.css?v=202612071756" rel="stylesheet"/>
+<link href="../../styles.css?v=202612071802" rel="stylesheet"/>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"/><script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Beach","name":"Wellington Point e King Island","description":"Reserva num promontório do litoral de Redlands onde, na maré baixa, surge uma faixa de areia que permite atravessar a baía a pé até King Island.","url":"https://brisbanised.com/pt/lugares/wellington-point.html","address":{"@type":"PostalAddress","addressLocality":"Wellington Point","addressRegion":"QLD","addressCountry":"AU"},"geo":{"@type":"GeoCoordinates","latitude":-27.46968,"longitude":153.23755},"image":"https://brisbanised.com/images/places/wellington-point.webp","sameAs":["https://visit.brisbane.qld.au/things-to-do/redlands-coast/natural-attractions/king-island-walk-c961","https://en.wikipedia.org/wiki/Wellington_Point,_Queensland"]}</script>
 </head>
@@ -71,7 +71,7 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
     <p class="checked">Checado em 2026-11-30</p>
   </div>
   <aside class="detail-side">
-    <div class="minimap" id="minimap" data-lat="-27.46968" data-lng="153.23755" data-name="Wellington Point e King Island"></div>
+    <div class="minimap" id="minimap" data-lat="-27.46968" data-lng="153.23755" data-name="Wellington Point e King Island" data-dir="1"></div>
     <section class="prac"><h2>Na prática</h2><dl class="practical"><div><dt>Horário</dt><dd>Aberto 24 horas; confira a tábua de marés antes de ir a King Island, porque a faixa de areia alaga depressa (em novembro de 2026).</dd></div><div><dt>Preço</dt><dd>Gratuito (em novembro de 2026).</dd></div><div><dt>Como chegar</dt><dd>Main Road, Wellington Point; a estação Wellington Point fica a cerca de 2 km.</dd></div><div><dt>Site</dt><dd><a href="https://visit.brisbane.qld.au/things-to-do/redlands-coast/natural-attractions/king-island-walk-c961" rel="noopener nofollow" target="_blank">visit.brisbane.qld.au/things-to-do/redlands-coast/natural-attractions/king-island-walk-c961</a></dd></div></dl></section>
     <section class="nearby"><h2>Perto daqui</h2><ul><li><a href="../../pt/lugares/ormiston-house.html"><div class="card-img"><img src="../../images/places/ormiston-house.webp" alt="Ormiston House" width="1000" height="750" loading="lazy" decoding="async"/></div><span><b>Ormiston House</b><small>Sítio histórico · Ormiston</small></span></a></li><li><a href="../../pt/lugares/howeston-golf-course.html"><span><b>Howeston Golf Course</b><small>Campo de golfe · Birkdale</small></span></a></li><li><a href="../../pt/lugares/manly-brisbane.html"><div class="card-img"><img src="../../images/places/manly-brisbane.webp" alt="Orla de Manly e Boat Harbour" width="1000" height="750" loading="lazy" decoding="async"/></div><span><b>Orla de Manly e Boat Harbour</b><small>Praia · Manly</small></span></a></li><li><a href="../../pt/lugares/manly-harbour.html"><div class="card-img"><img src="../../images/places/manly-harbour.webp" alt="Manly Harbour" width="1000" height="750" loading="lazy" decoding="async"/></div><span><b>Manly Harbour</b><small>Bairro / área · Manly</small></span></a></li></ul></section>
   </aside>
@@ -94,8 +94,8 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 
   </div>
 </footer>
-<script src="../../data.js?v=202612071756"></script>
-<script src="../../script.js?v=202612071756"></script>
-<script defer src="../../sw-register.js?v=202612071756"></script>
+<script src="../../data.js?v=202612071802"></script>
+<script src="../../script.js?v=202612071802"></script>
+<script defer src="../../sw-register.js?v=202612071802"></script>
 </body>
 </html>

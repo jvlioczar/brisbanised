@@ -31,7 +31,7 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 (function(){try{if(/bot|crawl|spider|slurp|lighthouse|facebookexternalhit|embedly|preview/i.test(navigator.userAgent))return;var cur=document.documentElement.lang.slice(0,2),p=null;try{p=localStorage.getItem('bne-lang')}catch(e){}if(!p){var L=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];for(var i=0;i<L.length&&!p;i++){var b=String(L[i]).slice(0,2).toLowerCase();if(b==='pt'||b==='en')p=b}if(!/^\/(pt\/)?(index\.html)?$/.test(location.pathname))return;if(document.referrer.indexOf(location.origin+'/')===0)return;p=p||'en'}if(p!==cur){var a=document.querySelector('link[rel=alternate][hreflang="'+(p==='en'?'en-AU':'pt-BR')+'"]');if(a){var u=new URL(a.getAttribute('href'));if(u.pathname!==location.pathname)location.replace(u.pathname+location.search+location.hash)}}}catch(e){}})();</script>
 <link rel="preload" href="../fonts/Basteleur-Bold.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
 <link rel="preload" href="../fonts/Questrial-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
-<link href="../styles.css?v=202612071756" rel="stylesheet"/>
+<link href="../styles.css?v=202612071802" rel="stylesheet"/>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"/><script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"TouristAttraction","name":"Kingsford Smith Drive","description":"The riverside road from Breakfast Creek along the Hamilton Reach, named after the aviator and now lined by the Lores Bonney Riverwalk.","url":"https://brisbanised.com/places/kingsford-smith-drive.html","address":{"@type":"PostalAddress","addressLocality":"Hamilton","addressRegion":"QLD","addressCountry":"AU"},"geo":{"@type":"GeoCoordinates","latitude":-27.4394,"longitude":153.0637},"image":"https://brisbanised.com/images/places/kingsford-smith-drive.webp","sameAs":["https://en.wikipedia.org/wiki/Kingsford_Smith_Drive,_Brisbane"]}</script>
 </head>
@@ -71,7 +71,7 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
     <p class="checked">Checked on 2026-11-30</p>
   </div>
   <aside class="detail-side">
-    <div class="minimap" id="minimap" data-lat="-27.4394" data-lng="153.0637" data-name="Kingsford Smith Drive"></div>
+    <div class="minimap" id="minimap" data-lat="-27.4394" data-lng="153.0637" data-name="Kingsford Smith Drive" data-dir="1"></div>
     <section class="prac"><h2>Practical</h2><dl class="practical"><div><dt>Hours</dt><dd>A public street, open at all times.</dd></div><div><dt>Price</dt><dd>Free.</dd></div><div><dt>Getting there</dt><dd>CityCat to Bretts Wharf or Northshore Hamilton, then walk the Lores Bonney Riverwalk back towards Newstead; buses run along the drive.</dd></div><div><dt>Address</dt><dd>Kingsford Smith Drive, Hamilton</dd></div></dl></section>
     <section class="nearby"><h2>Nearby</h2><ul><li><a href="../places/racecourse-road.html"><div class="card-img"><img src="../images/places/racecourse-road.webp" alt="Racecourse Road" width="1000" height="680" loading="lazy" decoding="async"/></div><span><b>Racecourse Road</b><small>Shopping street · Hamilton</small></span></a></li><li><a href="../places/portside-wharf.html"><div class="card-img"><img src="../images/places/portside-wharf.webp" alt="Portside Wharf" width="330" height="440" loading="lazy" decoding="async"/></div><span><b>Portside Wharf</b><small>Precinct · Hamilton</small></span></a></li><li><a href="../places/lores-bonney-riverwalk.html"><div class="card-img"><img src="../images/places/lores-bonney-riverwalk.webp" alt="Lores Bonney Riverwalk" width="1000" height="759" loading="lazy" decoding="async"/></div><span><b>Lores Bonney Riverwalk</b><small>Cycling · Hamilton</small></span></a></li><li><a href="../places/oxford-street-bulimba.html"><div class="card-img"><img src="../images/places/oxford-street-bulimba.webp" alt="Oxford Street, Bulimba" width="1000" height="750" loading="lazy" decoding="async"/></div><span><b>Oxford Street, Bulimba</b><small>Shopping street · Bulimba</small></span></a></li></ul></section>
   </aside>
@@ -94,8 +94,8 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 
   </div>
 </footer>
-<script src="../data.js?v=202612071756"></script>
-<script src="../script.js?v=202612071756"></script>
-<script defer src="../sw-register.js?v=202612071756"></script>
+<script src="../data.js?v=202612071802"></script>
+<script src="../script.js?v=202612071802"></script>
+<script defer src="../sw-register.js?v=202612071802"></script>
 </body>
 </html>

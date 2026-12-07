@@ -31,7 +31,7 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 (function(){try{if(/bot|crawl|spider|slurp|lighthouse|facebookexternalhit|embedly|preview/i.test(navigator.userAgent))return;var cur=document.documentElement.lang.slice(0,2),p=null;try{p=localStorage.getItem('bne-lang')}catch(e){}if(!p){var L=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];for(var i=0;i<L.length&&!p;i++){var b=String(L[i]).slice(0,2).toLowerCase();if(b==='pt'||b==='en')p=b}if(!/^\/(pt\/)?(index\.html)?$/.test(location.pathname))return;if(document.referrer.indexOf(location.origin+'/')===0)return;p=p||'en'}if(p!==cur){var a=document.querySelector('link[rel=alternate][hreflang="'+(p==='en'?'en-AU':'pt-BR')+'"]');if(a){var u=new URL(a.getAttribute('href'));if(u.pathname!==location.pathname)location.replace(u.pathname+location.search+location.hash)}}}catch(e){}})();</script>
 <link rel="preload" href="../../fonts/Basteleur-Bold.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
 <link rel="preload" href="../../fonts/Questrial-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
-<link href="../../styles.css?v=202612071756" rel="stylesheet"/>
+<link href="../../styles.css?v=202612071802" rel="stylesheet"/>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"/><script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"EntertainmentBusiness","name":"Black Bear Lodge","description":"Um bar à meia-luz no primeiro andar da Brunswick Street, com ar aconchegante de chalé de montanha, palco para bandas em ascensão e sede antiga do BIGSOUND.","url":"https://brisbanised.com/pt/lugares/black-bear-lodge.html","address":{"@type":"PostalAddress","addressLocality":"Fortitude Valley","addressRegion":"QLD","addressCountry":"AU"},"geo":{"@type":"GeoCoordinates","latitude":-27.458,"longitude":153.0348},"image":"https://brisbanised.com/images/places/black-bear-lodge.webp"}</script>
 </head>
@@ -71,7 +71,7 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
     <p class="checked">Checado em 2026-11-30</p>
   </div>
   <aside class="detail-side">
-    <div class="minimap" id="minimap" data-lat="-27.458" data-lng="153.0348" data-name="Black Bear Lodge"></div>
+    <div class="minimap" id="minimap" data-lat="-27.458" data-lng="153.0348" data-name="Black Bear Lodge" data-dir="1"></div>
     <section class="prac"><h2>Na prática</h2><dl class="practical"><div><dt>Horário</dt><dd>Abre para shows, quase sempre à noite; confira a agenda.</dd></div><div><dt>Preço</dt><dd>Algumas noites com entrada livre; os shows costumam ser pagos (novembro de 2026).</dd></div><div><dt>Como chegar</dt><dd>A poucos minutos a pé da estação Fortitude Valley.</dd></div><div><dt>Endereço</dt><dd>Level 1, 322 Brunswick Street, Fortitude Valley</dd></div></dl></section>
     <section class="nearby"><h2>Perto daqui</h2><ul><li><a href="../../pt/lugares/fortitude-music-hall.html"><span><b>The Fortitude Music Hall</b><small>Casa de shows · Fortitude Valley</small></span></a></li><li><a href="../../pt/lugares/echo-orbit-brunswick-street-mall.html"><span><b>Echo Orbit, Brunswick Street Mall</b><small>Instalação · Fortitude Valley</small></span></a></li><li><a href="../../pt/lugares/raw-power-mural-warner-lane.html"><span><b>Mural Raw Power, Warner Lane</b><small>Mural · Fortitude Valley</small></span></a></li><li><a href="../../pt/lugares/brunswick-street.html"><div class="card-img"><img src="../../images/places/brunswick-street.webp" alt="Brunswick Street" width="1000" height="750" loading="lazy" decoding="async"/></div><span><b>Brunswick Street</b><small>Rua · Fortitude Valley</small></span></a></li></ul></section>
   </aside>
@@ -94,8 +94,8 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 
   </div>
 </footer>
-<script src="../../data.js?v=202612071756"></script>
-<script src="../../script.js?v=202612071756"></script>
-<script defer src="../../sw-register.js?v=202612071756"></script>
+<script src="../../data.js?v=202612071802"></script>
+<script src="../../script.js?v=202612071802"></script>
+<script defer src="../../sw-register.js?v=202612071802"></script>
 </body>
 </html>

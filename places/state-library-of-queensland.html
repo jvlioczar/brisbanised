@@ -31,7 +31,7 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 (function(){try{if(/bot|crawl|spider|slurp|lighthouse|facebookexternalhit|embedly|preview/i.test(navigator.userAgent))return;var cur=document.documentElement.lang.slice(0,2),p=null;try{p=localStorage.getItem('bne-lang')}catch(e){}if(!p){var L=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];for(var i=0;i<L.length&&!p;i++){var b=String(L[i]).slice(0,2).toLowerCase();if(b==='pt'||b==='en')p=b}if(!/^\/(pt\/)?(index\.html)?$/.test(location.pathname))return;if(document.referrer.indexOf(location.origin+'/')===0)return;p=p||'en'}if(p!==cur){var a=document.querySelector('link[rel=alternate][hreflang="'+(p==='en'?'en-AU':'pt-BR')+'"]');if(a){var u=new URL(a.getAttribute('href'));if(u.pathname!==location.pathname)location.replace(u.pathname+location.search+location.hash)}}}catch(e){}})();</script>
 <link rel="preload" href="../fonts/Basteleur-Bold.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
 <link rel="preload" href="../fonts/Questrial-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
-<link href="../styles.css?v=202612071756" rel="stylesheet"/>
+<link href="../styles.css?v=202612071802" rel="stylesheet"/>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"/><script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Library","name":"State Library of Queensland","description":"The state library on the river at South Bank: free to enter, with Queensland's history collection, a First Nations space and a digital makerspace.","url":"https://brisbanised.com/places/state-library-of-queensland.html","address":{"@type":"PostalAddress","addressLocality":"South Brisbane","addressRegion":"QLD","addressCountry":"AU"},"geo":{"@type":"GeoCoordinates","latitude":-27.47129,"longitude":153.01793},"image":"https://brisbanised.com/images/places/state-library-of-queensland.webp","sameAs":["https://www.slq.qld.gov.au/","https://en.wikipedia.org/wiki/State_Library_of_Queensland"]}</script>
 </head>
@@ -71,7 +71,7 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
     <p class="checked">Checked on 2026-11-30</p>
   </div>
   <aside class="detail-side">
-    <div class="minimap" id="minimap" data-lat="-27.47129" data-lng="153.01793" data-name="State Library of Queensland"></div>
+    <div class="minimap" id="minimap" data-lat="-27.47129" data-lng="153.01793" data-name="State Library of Queensland" data-dir="1"></div>
     <section class="prac"><h2>Practical</h2><dl class="practical"><div><dt>Hours</dt><dd>According to the library, as of November 2026: reading rooms (Levels 2–3) Mon–Thu 10:00–20:00 and Fri–Sun 10:00–17:00; John Oxley Library daily 10:00–17:00; kuril dhagun Mon–Thu 9:00–20:00, Fri 9:00–17:00, Sat–Sun 10:00–17:00. Closed Good Friday, Christmas Day and Boxing Day.</dd></div><div><dt>Price</dt><dd>Free (as of November 2026).</dd></div><div><dt>Getting there</dt><dd>South Brisbane station or Cultural Centre busway station.</dd></div><div><dt>Address</dt><dd>Stanley Place, Cultural Precinct, South Brisbane</dd></div><div><dt>Website</dt><dd><a href="https://www.slq.qld.gov.au/" rel="noopener nofollow" target="_blank">slq.qld.gov.au</a></dd></div></dl></section>
     <section class="nearby"><h2>Nearby</h2><ul><li><a href="../places/goma.html"><div class="card-img"><img src="../images/places/goma.webp" alt="Gallery of Modern Art (GOMA)" width="1000" height="667" loading="lazy" decoding="async"/></div><span><b>Gallery of Modern Art (GOMA)</b><small>Gallery · South Brisbane</small></span></a></li><li><a href="../places/the-world-turns-goma.html"><div class="card-img"><img src="../images/places/the-world-turns-goma.webp" alt="The World Turns" width="1000" height="750" loading="lazy" decoding="async"/></div><span><b>The World Turns</b><small>Sculpture · South Brisbane</small></span></a></li><li><a href="../places/australian-cinematheque.html"><div class="card-img"><img src="../images/places/australian-cinematheque.webp" alt="Australian Cinémathèque at GOMA" width="1000" height="753" loading="lazy" decoding="async"/></div><span><b>Australian Cinémathèque at GOMA</b><small>Cinema · South Brisbane</small></span></a></li><li><a href="../places/queensland-cultural-centre.html"><div class="card-img"><img src="../images/places/queensland-cultural-centre.webp" alt="Queensland Cultural Centre" width="1000" height="750" loading="lazy" decoding="async"/></div><span><b>Queensland Cultural Centre</b><small>Precinct · South Brisbane</small></span></a></li></ul></section>
   </aside>
@@ -94,8 +94,8 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 
   </div>
 </footer>
-<script src="../data.js?v=202612071756"></script>
-<script src="../script.js?v=202612071756"></script>
-<script defer src="../sw-register.js?v=202612071756"></script>
+<script src="../data.js?v=202612071802"></script>
+<script src="../script.js?v=202612071802"></script>
+<script defer src="../sw-register.js?v=202612071802"></script>
 </body>
 </html>

@@ -31,7 +31,7 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 (function(){try{if(/bot|crawl|spider|slurp|lighthouse|facebookexternalhit|embedly|preview/i.test(navigator.userAgent))return;var cur=document.documentElement.lang.slice(0,2),p=null;try{p=localStorage.getItem('bne-lang')}catch(e){}if(!p){var L=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];for(var i=0;i<L.length&&!p;i++){var b=String(L[i]).slice(0,2).toLowerCase();if(b==='pt'||b==='en')p=b}if(!/^\/(pt\/)?(index\.html)?$/.test(location.pathname))return;if(document.referrer.indexOf(location.origin+'/')===0)return;p=p||'en'}if(p!==cur){var a=document.querySelector('link[rel=alternate][hreflang="'+(p==='en'?'en-AU':'pt-BR')+'"]');if(a){var u=new URL(a.getAttribute('href'));if(u.pathname!==location.pathname)location.replace(u.pathname+location.search+location.hash)}}}catch(e){}})();</script>
 <link rel="preload" href="../fonts/Basteleur-Bold.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
 <link rel="preload" href="../fonts/Questrial-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
-<link href="../styles.css?v=202612071756" rel="stylesheet"/>
+<link href="../styles.css?v=202612071802" rel="stylesheet"/>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"/><script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ShoppingCenter","name":"Jan Powers Farmers Markets","description":"Brisbane's best-known farmers' market brand, with its main Saturday market on the riverfront at the Brisbane Powerhouse.","url":"https://brisbanised.com/places/jan-powers-farmers-markets.html","address":{"@type":"PostalAddress","addressLocality":"New Farm","addressRegion":"QLD","addressCountry":"AU"},"geo":{"@type":"GeoCoordinates","latitude":-27.46907,"longitude":153.05436},"sameAs":["https://www.janpowersfarmersmarkets.com.au","https://en.wikipedia.org/wiki/New_Farm,_Queensland"]}</script>
 </head>
@@ -71,7 +71,7 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
     <p class="checked">Checked on 2026-11-30</p>
   </div>
   <aside class="detail-side">
-    <div class="minimap" id="minimap" data-lat="-27.46907" data-lng="153.05436" data-name="Jan Powers Farmers Markets"></div>
+    <div class="minimap" id="minimap" data-lat="-27.46907" data-lng="153.05436" data-name="Jan Powers Farmers Markets" data-dir="1"></div>
     <section class="prac"><h2>Practical</h2><dl class="practical"><div><dt>Hours</dt><dd>Powerhouse market Saturdays 6am to midday (November 2026).</dd></div><div><dt>Price</dt><dd>Free entry.</dd></div><div><dt>Getting there</dt><dd>CityCat to New Farm Park; buses 195 and 196.</dd></div><div><dt>Website</dt><dd><a href="https://www.janpowersfarmersmarkets.com.au" rel="noopener nofollow" target="_blank">janpowersfarmersmarkets.com.au</a></dd></div></dl></section>
     <section class="nearby"><h2>Nearby</h2><ul><li><a href="../places/brisbane-powerhouse.html"><div class="card-img"><img src="../images/places/brisbane-powerhouse.webp" alt="Brisbane Powerhouse" width="1000" height="666" loading="lazy" decoding="async"/></div><span><b>Brisbane Powerhouse</b><small>Theatre / arts centre · New Farm</small></span></a></li><li><a href="../places/bar-alto-brisbane-powerhouse.html"><span><b>Bar Alto, Brisbane Powerhouse</b><small>Restaurant · New Farm</small></span></a></li><li><a href="../places/new-farm-parkrun.html"><div class="card-img"><img src="../images/places/new-farm-parkrun.webp" alt="New Farm parkrun" width="500" height="667" loading="lazy" decoding="async"/></div><span><b>New Farm parkrun</b><small>Walking track · New Farm</small></span></a></li><li><a href="../places/new-farm-park.html"><div class="card-img"><img src="../images/places/new-farm-park.webp" alt="New Farm Park" width="900" height="1200" loading="lazy" decoding="async"/></div><span><b>New Farm Park</b><small>Park · New Farm</small></span></a></li></ul></section>
   </aside>
@@ -94,8 +94,8 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 
   </div>
 </footer>
-<script src="../data.js?v=202612071756"></script>
-<script src="../script.js?v=202612071756"></script>
-<script defer src="../sw-register.js?v=202612071756"></script>
+<script src="../data.js?v=202612071802"></script>
+<script src="../script.js?v=202612071802"></script>
+<script defer src="../sw-register.js?v=202612071802"></script>
 </body>
 </html>

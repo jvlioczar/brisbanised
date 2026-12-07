@@ -31,7 +31,7 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 (function(){try{if(/bot|crawl|spider|slurp|lighthouse|facebookexternalhit|embedly|preview/i.test(navigator.userAgent))return;var cur=document.documentElement.lang.slice(0,2),p=null;try{p=localStorage.getItem('bne-lang')}catch(e){}if(!p){var L=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];for(var i=0;i<L.length&&!p;i++){var b=String(L[i]).slice(0,2).toLowerCase();if(b==='pt'||b==='en')p=b}if(!/^\/(pt\/)?(index\.html)?$/.test(location.pathname))return;if(document.referrer.indexOf(location.origin+'/')===0)return;p=p||'en'}if(p!==cur){var a=document.querySelector('link[rel=alternate][hreflang="'+(p==='en'?'en-AU':'pt-BR')+'"]');if(a){var u=new URL(a.getAttribute('href'));if(u.pathname!==location.pathname)location.replace(u.pathname+location.search+location.hash)}}}catch(e){}})();</script>
 <link rel="preload" href="../../fonts/Basteleur-Bold.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
 <link rel="preload" href="../../fonts/Questrial-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
-<link href="../../styles.css?v=202612071756" rel="stylesheet"/>
+<link href="../../styles.css?v=202612071802" rel="stylesheet"/>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"/><script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"TouristAttraction","name":"Cervejaria XXXX, Milton","description":"A cervejaria mais famosa de Queensland, em atividade ao lado da estação Milton desde 1878 e coroada por um letreiro de neon vermelho XXXX, com visitas guiadas de quarta a domingo.","url":"https://brisbanised.com/pt/lugares/xxxx-brewery-milton.html","address":{"@type":"PostalAddress","addressLocality":"Milton","addressRegion":"QLD","addressCountry":"AU"},"geo":{"@type":"GeoCoordinates","latitude":-27.4682,"longitude":153.0057},"image":"https://brisbanised.com/images/places/xxxx-brewery-milton.webp","sameAs":["https://www.xxxx.com.au/the-brewery","https://en.wikipedia.org/wiki/Castlemaine_Perkins"]}</script>
 </head>
@@ -71,7 +71,7 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
     <p class="checked">Checado em 2026-12-04</p>
   </div>
   <aside class="detail-side">
-    <div class="minimap" id="minimap" data-lat="-27.4682" data-lng="153.0057" data-name="Cervejaria XXXX, Milton"></div>
+    <div class="minimap" id="minimap" data-lat="-27.4682" data-lng="153.0057" data-name="Cervejaria XXXX, Milton" data-dir="1"></div>
     <section class="prac"><h2>Na prática</h2><dl class="practical"><div><dt>Horário</dt><dd>Visitas de quarta a domingo, só com reserva; o Alehouse abre das 10h30 às 17h de quarta a domingo (dezembro de 2026).</dd></div><div><dt>Preço</dt><dd>Visitas a partir de 41 dólares por adulto, mais taxa de reserva on-line (dezembro de 2026).</dd></div><div><dt>Como chegar</dt><dd>A estação Milton (linha de Ipswich) fica do outro lado da Milton Road; a entrada de visitantes é pela Paten Street.</dd></div><div><dt>Endereço</dt><dd>185 Milton Road, Milton (entrance off Paten Street)</dd></div><div><dt>Site</dt><dd><a href="https://www.xxxx.com.au/the-brewery" rel="noopener nofollow" target="_blank">xxxx.com.au/the-brewery</a></dd></div></dl></section>
     <section class="nearby"><h2>Perto daqui</h2><ul><li><a href="../../pt/lugares/coronation-drive.html"><div class="card-img"><img src="../../images/places/coronation-drive.webp" alt="Coronation Drive" width="1000" height="1334" loading="lazy" decoding="async"/></div><span><b>Coronation Drive</b><small>Rua · Milton</small></span></a></li><li><a href="../../pt/lugares/bicentennial-bikeway.html"><div class="card-img"><img src="../../images/places/bicentennial-bikeway.webp" alt="Bicentennial Bikeway" width="1000" height="750" loading="lazy" decoding="async"/></div><span><b>Bicentennial Bikeway</b><small>Ciclismo · Milton</small></span></a></li><li><a href="../../pt/lugares/suncorp-stadium.html"><div class="card-img"><img src="../../images/places/suncorp-stadium.webp" alt="Suncorp Stadium (Lang Park)" width="1000" height="750" loading="lazy" decoding="async"/></div><span><b>Suncorp Stadium (Lang Park)</b><small>Estádio · Milton</small></span></a></li><li><a href="../../pt/lugares/frew-park.html"><div class="card-img"><img src="../../images/places/frew-park.webp" alt="Frew Park" width="1000" height="586" loading="lazy" decoding="async"/></div><span><b>Frew Park</b><small>Parque · Milton</small></span></a></li></ul></section>
   </aside>
@@ -94,8 +94,8 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 
   </div>
 </footer>
-<script src="../../data.js?v=202612071756"></script>
-<script src="../../script.js?v=202612071756"></script>
-<script defer src="../../sw-register.js?v=202612071756"></script>
+<script src="../../data.js?v=202612071802"></script>
+<script src="../../script.js?v=202612071802"></script>
+<script defer src="../../sw-register.js?v=202612071802"></script>
 </body>
 </html>

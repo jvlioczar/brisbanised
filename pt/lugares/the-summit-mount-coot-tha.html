@@ -31,7 +31,7 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 (function(){try{if(/bot|crawl|spider|slurp|lighthouse|facebookexternalhit|embedly|preview/i.test(navigator.userAgent))return;var cur=document.documentElement.lang.slice(0,2),p=null;try{p=localStorage.getItem('bne-lang')}catch(e){}if(!p){var L=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];for(var i=0;i<L.length&&!p;i++){var b=String(L[i]).slice(0,2).toLowerCase();if(b==='pt'||b==='en')p=b}if(!/^\/(pt\/)?(index\.html)?$/.test(location.pathname))return;if(document.referrer.indexOf(location.origin+'/')===0)return;p=p||'en'}if(p!==cur){var a=document.querySelector('link[rel=alternate][hreflang="'+(p==='en'?'en-AU':'pt-BR')+'"]');if(a){var u=new URL(a.getAttribute('href'));if(u.pathname!==location.pathname)location.replace(u.pathname+location.search+location.hash)}}}catch(e){}})();</script>
 <link rel="preload" href="../../fonts/Basteleur-Bold.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
 <link rel="preload" href="../../fonts/Questrial-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
-<link href="../../styles.css?v=202612071756" rel="stylesheet"/>
+<link href="../../styles.css?v=202612071802" rel="stylesheet"/>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"/><script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FoodEstablishment","name":"The Summit, quiosque do Mount Coot-tha","description":"O quiosque tombado ao lado do mirante do Mount Coot-tha, que atende visitantes desde cerca de 1918 e reabriu em 2025 como restaurante e bar, com uma varanda sobre a cidade inteira.","url":"https://brisbanised.com/pt/lugares/the-summit-mount-coot-tha.html","address":{"@type":"PostalAddress","addressLocality":"Mount Coot-tha","addressRegion":"QLD","addressCountry":"AU"},"geo":{"@type":"GeoCoordinates","latitude":-27.4846,"longitude":152.9593},"sameAs":["https://summitbrisbane.com.au","https://en.wikipedia.org/wiki/Mount_Coot-tha_Lookout"]}</script>
 </head>
@@ -71,7 +71,7 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
     <p class="checked">Checado em 2026-11-30</p>
   </div>
   <aside class="detail-side">
-    <div class="minimap" id="minimap" data-lat="-27.4846" data-lng="152.9593" data-name="The Summit, quiosque do Mount Coot-tha"></div>
+    <div class="minimap" id="minimap" data-lat="-27.4846" data-lng="152.9593" data-name="The Summit, quiosque do Mount Coot-tha" data-dir="1"></div>
     <section class="prac"><h2>Na prática</h2><dl class="practical"><div><dt>Horário</dt><dd>Todos os dias a partir do fim da manhã (em novembro de 2026); confira o site oficial.</dd></div><div><dt>Preço</dt><dd>Preços de restaurante e bar; o mirante do lado de fora é grátis.</dd></div><div><dt>Como chegar</dt><dd>Ônibus 471 a partir do centro, ou de carro pela Sir Samuel Griffith Drive; o estacionamento no alto é limitado.</dd></div><div><dt>Endereço</dt><dd>1012 Sir Samuel Griffith Drive, Mount Coot-tha</dd></div><div><dt>Site</dt><dd><a href="https://summitbrisbane.com.au" rel="noopener nofollow" target="_blank">summitbrisbane.com.au</a></dd></div></dl></section>
     <section class="nearby"><h2>Perto daqui</h2><ul><li><a href="../../pt/lugares/mount-coot-tha-lookout.html"><div class="card-img"><img src="../../images/places/mount-coot-tha-lookout.webp" alt="Mirante do Mount Coot-tha" width="1000" height="750" loading="lazy" decoding="async"/></div><span><b>Mirante do Mount Coot-tha</b><small>Mirante · Mount Coot-tha</small></span></a></li><li><a href="../../pt/lugares/mount-coot-tha.html"><div class="card-img"><img src="../../images/places/mount-coot-tha.webp" alt="Mount Coot-tha Reserve" width="1000" height="750" loading="lazy" decoding="async"/></div><span><b>Mount Coot-tha Reserve</b><small>Reserva / mata · Mount Coot-tha</small></span></a></li><li><a href="../../pt/lugares/mount-coot-tha-summit-track.html"><span><b>Summit Track do Mount Coot-tha</b><small>Trilha · Mount Coot-tha</small></span></a></li><li><a href="../../pt/lugares/jc-slaughter-falls.html"><div class="card-img"><img src="../../images/places/jc-slaughter-falls.webp" alt="J.C. Slaughter Falls" width="1000" height="750" loading="lazy" decoding="async"/></div><span><b>J.C. Slaughter Falls</b><small>Reserva / mata · Mount Coot-tha</small></span></a></li></ul></section>
   </aside>
@@ -94,8 +94,8 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 
   </div>
 </footer>
-<script src="../../data.js?v=202612071756"></script>
-<script src="../../script.js?v=202612071756"></script>
-<script defer src="../../sw-register.js?v=202612071756"></script>
+<script src="../../data.js?v=202612071802"></script>
+<script src="../../script.js?v=202612071802"></script>
+<script defer src="../../sw-register.js?v=202612071802"></script>
 </body>
 </html>

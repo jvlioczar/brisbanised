@@ -31,7 +31,7 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 (function(){try{if(/bot|crawl|spider|slurp|lighthouse|facebookexternalhit|embedly|preview/i.test(navigator.userAgent))return;var cur=document.documentElement.lang.slice(0,2),p=null;try{p=localStorage.getItem('bne-lang')}catch(e){}if(!p){var L=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];for(var i=0;i<L.length&&!p;i++){var b=String(L[i]).slice(0,2).toLowerCase();if(b==='pt'||b==='en')p=b}if(!/^\/(pt\/)?(index\.html)?$/.test(location.pathname))return;if(document.referrer.indexOf(location.origin+'/')===0)return;p=p||'en'}if(p!==cur){var a=document.querySelector('link[rel=alternate][hreflang="'+(p==='en'?'en-AU':'pt-BR')+'"]');if(a){var u=new URL(a.getAttribute('href'));if(u.pathname!==location.pathname)location.replace(u.pathname+location.search+location.hash)}}}catch(e){}})();</script>
 <link rel="preload" href="../../fonts/Basteleur-Bold.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
 <link rel="preload" href="../../fonts/Questrial-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
-<link href="../../styles.css?v=202612071756" rel="stylesheet"/>
+<link href="../../styles.css?v=202612071802" rel="stylesheet"/>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"/><script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"TouristAttraction","name":"Estação South Brisbane","description":"Estação de trem de tijolos de 1891, ao lado do Cultural Centre, que já foi o ponto final dos trens vindos do sul e de Sydney e segue em uso todos os dias.","url":"https://brisbanised.com/pt/lugares/south-brisbane-station.html","address":{"@type":"PostalAddress","addressLocality":"South Brisbane","addressRegion":"QLD","addressCountry":"AU"},"geo":{"@type":"GeoCoordinates","latitude":-27.475,"longitude":153.0186},"image":"https://brisbanised.com/images/places/south-brisbane-station.webp","sameAs":["https://en.wikipedia.org/wiki/South_Brisbane_railway_station"]}</script>
 </head>
@@ -71,7 +71,7 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
     <p class="checked">Checado em 2026-12-04</p>
   </div>
   <aside class="detail-side">
-    <div class="minimap" id="minimap" data-lat="-27.475" data-lng="153.0186" data-name="Estação South Brisbane"></div>
+    <div class="minimap" id="minimap" data-lat="-27.475" data-lng="153.0186" data-name="Estação South Brisbane" data-dir="1"></div>
     <section class="prac"><h2>Na prática</h2><dl class="practical"><div><dt>Horário</dt><dd>Estação em funcionamento, aberta todos os dias enquanto há trens.</dd></div><div><dt>Preço</dt><dd>Ver da Grey Street é grátis; para as plataformas é preciso bilhete ou cartão de transporte.</dd></div><div><dt>Como chegar</dt><dd>Na Grey Street com a Melbourne Street, ao lado do Queensland Performing Arts Centre e da estação de ônibus Cultural Centre.</dd></div><div><dt>Endereço</dt><dd>133 Grey Street, South Brisbane</dd></div></dl></section>
     <section class="nearby"><h2>Perto daqui</h2><ul><li><a href="../../pt/lugares/fox-rooftop-hotel-terminus.html"><div class="card-img"><img src="../../images/places/fox-rooftop-hotel-terminus.webp" alt="Fox Rooftop, Hotel Terminus" width="1000" height="767" loading="lazy" decoding="async"/></div><span><b>Fox Rooftop, Hotel Terminus</b><small>Rooftop com vista · South Brisbane</small></span></a></li><li><a href="../../pt/lugares/qpac.html"><div class="card-img"><img src="../../images/places/qpac.webp" alt="Queensland Performing Arts Centre (QPAC)" width="1000" height="750" loading="lazy" decoding="async"/></div><span><b>Queensland Performing Arts Centre (QPAC)</b><small>Teatro / centro de artes · South Brisbane</small></span></a></li><li><a href="../../pt/lugares/brisbane-convention-exhibition-centre.html"><div class="card-img"><img src="../../images/places/brisbane-convention-exhibition-centre.webp" alt="Brisbane Convention &amp; Exhibition Centre (BCEC)" width="1000" height="750" loading="lazy" decoding="async"/></div><span><b>Brisbane Convention &amp; Exhibition Centre (BCEC)</b><small>Arena · South Brisbane</small></span></a></li><li><a href="../../pt/lugares/queensland-museum-kurilpa.html"><div class="card-img"><img src="../../images/places/queensland-museum-kurilpa.webp" alt="Queensland Museum Kurilpa" width="1000" height="750" loading="lazy" decoding="async"/></div><span><b>Queensland Museum Kurilpa</b><small>Museu · South Brisbane</small></span></a></li></ul></section>
   </aside>
@@ -94,8 +94,8 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 
   </div>
 </footer>
-<script src="../../data.js?v=202612071756"></script>
-<script src="../../script.js?v=202612071756"></script>
-<script defer src="../../sw-register.js?v=202612071756"></script>
+<script src="../../data.js?v=202612071802"></script>
+<script src="../../script.js?v=202612071802"></script>
+<script defer src="../../sw-register.js?v=202612071802"></script>
 </body>
 </html>

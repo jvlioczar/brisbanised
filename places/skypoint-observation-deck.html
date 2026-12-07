@@ -31,7 +31,7 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 (function(){try{if(/bot|crawl|spider|slurp|lighthouse|facebookexternalhit|embedly|preview/i.test(navigator.userAgent))return;var cur=document.documentElement.lang.slice(0,2),p=null;try{p=localStorage.getItem('bne-lang')}catch(e){}if(!p){var L=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];for(var i=0;i<L.length&&!p;i++){var b=String(L[i]).slice(0,2).toLowerCase();if(b==='pt'||b==='en')p=b}if(!/^\/(pt\/)?(index\.html)?$/.test(location.pathname))return;if(document.referrer.indexOf(location.origin+'/')===0)return;p=p||'en'}if(p!==cur){var a=document.querySelector('link[rel=alternate][hreflang="'+(p==='en'?'en-AU':'pt-BR')+'"]');if(a){var u=new URL(a.getAttribute('href'));if(u.pathname!==location.pathname)location.replace(u.pathname+location.search+location.hash)}}}catch(e){}})();</script>
 <link rel="preload" href="../fonts/Basteleur-Bold.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
 <link rel="preload" href="../fonts/Questrial-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
-<link href="../styles.css?v=202612071756" rel="stylesheet"/>
+<link href="../styles.css?v=202612071802" rel="stylesheet"/>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"/><script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"TouristAttraction","name":"SkyPoint Observation Deck","description":"The observation deck on level 77 of Q1, Australia's tallest building, 230 m above Surfers Paradise with a 360-degree view of the Gold Coast.","url":"https://brisbanised.com/places/skypoint-observation-deck.html","address":{"@type":"PostalAddress","addressLocality":"Surfers Paradise (Gold Coast)","addressRegion":"QLD","addressCountry":"AU"},"geo":{"@type":"GeoCoordinates","latitude":-28.0063,"longitude":153.4296},"image":"https://brisbanised.com/images/places/skypoint-observation-deck.webp","sameAs":["https://www.skypoint.com.au/","https://en.wikipedia.org/wiki/Q1_Tower"]}</script>
 </head>
@@ -71,7 +71,7 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
     <p class="checked">Checked on 2026-12-05</p>
   </div>
   <aside class="detail-side">
-    <div class="minimap" id="minimap" data-lat="-28.0063" data-lng="153.4296" data-name="SkyPoint Observation Deck"></div>
+    <div class="minimap" id="minimap" data-lat="-28.0063" data-lng="153.4296" data-name="SkyPoint Observation Deck" data-dir="1"></div>
     <section class="prac"><h2>Practical</h2><dl class="practical"><div><dt>Hours</dt><dd>Most days 7.30am–9pm, last entry 8.30pm, with early closing on some dates for private events; 7am–10pm from 26 December; closed Christmas Day (as of December 2026). Check the calendar on the official site.</dd></div><div><dt>Price</dt><dd>Fixed-date day tickets from $33 (as of December 2026).</dd></div><div><dt>Getting there</dt><dd>The G:link light rail stops in front of the SkyPoint lobby; visitor parking is under the building, entered from Hamilton Avenue.</dd></div><div><dt>Address</dt><dd>Level 77, Q1 Building, 9 Hamilton Avenue, Surfers Paradise</dd></div><div><dt>Website</dt><dd><a href="https://www.skypoint.com.au/" rel="noopener nofollow" target="_blank">skypoint.com.au</a></dd></div></dl></section>
     <section class="nearby"><h2>Nearby</h2><ul><li><a href="../places/tamborine-rainforest-skywalk.html"><span><b>Tamborine Rainforest Skywalk</b><small>Canopy walk · Tamborine Mountain (Scenic Rim)</small></span></a></li><li><a href="../places/wickham-peak-lookout.html"><span><b>Wickham Peak lookout</b><small>Lookout · Cedar Creek</small></span></a></li><li><a href="../places/beenleigh-artisan-distillery.html"><div class="card-img"><img src="../images/places/beenleigh-artisan-distillery.webp" alt="Beenleigh Artisan Distillery" width="960" height="720" loading="lazy" decoding="async"/></div><span><b>Beenleigh Artisan Distillery</b><small>Heritage building · Eagleby</small></span></a></li><li><a href="../places/beenleigh-historical-village.html"><div class="card-img"><img src="../images/places/beenleigh-historical-village.webp" alt="Beenleigh Historical Village and Museum" width="1000" height="1334" loading="lazy" decoding="async"/></div><span><b>Beenleigh Historical Village and Museum</b><small>Museum · Beenleigh</small></span></a></li></ul></section>
   </aside>
@@ -94,8 +94,8 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 
   </div>
 </footer>
-<script src="../data.js?v=202612071756"></script>
-<script src="../script.js?v=202612071756"></script>
-<script defer src="../sw-register.js?v=202612071756"></script>
+<script src="../data.js?v=202612071802"></script>
+<script src="../script.js?v=202612071802"></script>
+<script defer src="../sw-register.js?v=202612071802"></script>
 </body>
 </html>

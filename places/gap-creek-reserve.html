@@ -31,7 +31,7 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 (function(){try{if(/bot|crawl|spider|slurp|lighthouse|facebookexternalhit|embedly|preview/i.test(navigator.userAgent))return;var cur=document.documentElement.lang.slice(0,2),p=null;try{p=localStorage.getItem('bne-lang')}catch(e){}if(!p){var L=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];for(var i=0;i<L.length&&!p;i++){var b=String(L[i]).slice(0,2).toLowerCase();if(b==='pt'||b==='en')p=b}if(!/^\/(pt\/)?(index\.html)?$/.test(location.pathname))return;if(document.referrer.indexOf(location.origin+'/')===0)return;p=p||'en'}if(p!==cur){var a=document.querySelector('link[rel=alternate][hreflang="'+(p==='en'?'en-AU':'pt-BR')+'"]');if(a){var u=new URL(a.getAttribute('href'));if(u.pathname!==location.pathname)location.replace(u.pathname+location.search+location.hash)}}}catch(e){}})();</script>
 <link rel="preload" href="../fonts/Basteleur-Bold.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
 <link rel="preload" href="../fonts/Questrial-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
-<link href="../styles.css?v=202612071756" rel="stylesheet"/>
+<link href="../styles.css?v=202612071802" rel="stylesheet"/>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"/><script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Park","name":"Gap Creek Reserve","description":"The quiet western side of Mount Coot-tha's forest, with a creekside picnic area off Gap Creek Road and fire trails shared by walkers, riders and horses.","url":"https://brisbanised.com/places/gap-creek-reserve.html","address":{"@type":"PostalAddress","addressLocality":"Mount Coot-tha","addressRegion":"QLD","addressCountry":"AU"},"geo":{"@type":"GeoCoordinates","latitude":-27.47836,"longitude":152.92919},"sameAs":["https://www.brisbane.qld.gov.au/libraries-venues-and-facilities/malls-and-precincts/mt-coot-tha-precinct/mt-coot-tha-walking-tracks-and-bike-trails","https://en.wikipedia.org/wiki/Mount_Coot-tha_Forest"]}</script>
 </head>
@@ -71,7 +71,7 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
     <p class="checked">Checked on 2026-12-06</p>
   </div>
   <aside class="detail-side">
-    <div class="minimap" id="minimap" data-lat="-27.47836" data-lng="152.92919" data-name="Gap Creek Reserve"></div>
+    <div class="minimap" id="minimap" data-lat="-27.47836" data-lng="152.92919" data-name="Gap Creek Reserve" data-dir="1"></div>
     <section class="prac"><h2>Practical</h2><dl class="practical"><div><dt>Hours</dt><dd>As of December 2026, the council publishes no gate hours for the reserve; bike trails close during and straight after rain.</dd></div><div><dt>Price</dt><dd>Free.</dd></div><div><dt>Getting there</dt><dd>By car along Gap Creek Road, which links Kenmore Hills and The Gap; parking at the picnic area.</dd></div><div><dt>Address</dt><dd>275 Gap Creek Road, Mount Coot-tha QLD 4066</dd></div><div><dt>Website</dt><dd><a href="https://www.brisbane.qld.gov.au/libraries-venues-and-facilities/malls-and-precincts/mt-coot-tha-precinct/mt-coot-tha-walking-tracks-and-bike-trails" rel="noopener nofollow" target="_blank">brisbane.qld.gov.au/libraries-venues-and-facilities/malls-and-precincts/mt-coot-tha-precinct/mt-coot-tha-walking-tracks-and-bike-trails</a></dd></div></dl></section>
     <section class="nearby"><h2>Nearby</h2><ul><li><a href="../places/gap-creek-mountain-bike-trails.html"><span><b>Gap Creek mountain bike trails</b><small>Cycling · Mount Coot-tha</small></span></a></li><li><a href="../places/mount-coot-tha-road-cycling.html"><div class="card-img"><img src="../images/places/mount-coot-tha-road-cycling.webp" alt="Mount Coot-tha road cycling climbs" width="1000" height="666" loading="lazy" decoding="async"/></div><span><b>Mount Coot-tha road cycling climbs</b><small>Cycling · Mount Coot-tha</small></span></a></li><li><a href="../places/simpson-falls.html"><div class="card-img"><img src="../images/places/simpson-falls.webp" alt="Simpson Falls" width="500" height="637" loading="lazy" decoding="async"/></div><span><b>Simpson Falls</b><small>Waterfall · Mount Coot-tha</small></span></a></li><li><a href="../places/mount-coot-tha-lookout.html"><div class="card-img"><img src="../images/places/mount-coot-tha-lookout.webp" alt="Mount Coot-tha Summit Lookout" width="1000" height="750" loading="lazy" decoding="async"/></div><span><b>Mount Coot-tha Summit Lookout</b><small>Lookout · Mount Coot-tha</small></span></a></li></ul></section>
   </aside>
@@ -94,8 +94,8 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 
   </div>
 </footer>
-<script src="../data.js?v=202612071756"></script>
-<script src="../script.js?v=202612071756"></script>
-<script defer src="../sw-register.js?v=202612071756"></script>
+<script src="../data.js?v=202612071802"></script>
+<script src="../script.js?v=202612071802"></script>
+<script defer src="../sw-register.js?v=202612071802"></script>
 </body>
 </html>

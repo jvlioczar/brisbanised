@@ -31,7 +31,7 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 (function(){try{if(/bot|crawl|spider|slurp|lighthouse|facebookexternalhit|embedly|preview/i.test(navigator.userAgent))return;var cur=document.documentElement.lang.slice(0,2),p=null;try{p=localStorage.getItem('bne-lang')}catch(e){}if(!p){var L=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];for(var i=0;i<L.length&&!p;i++){var b=String(L[i]).slice(0,2).toLowerCase();if(b==='pt'||b==='en')p=b}if(!/^\/(pt\/)?(index\.html)?$/.test(location.pathname))return;if(document.referrer.indexOf(location.origin+'/')===0)return;p=p||'en'}if(p!==cur){var a=document.querySelector('link[rel=alternate][hreflang="'+(p==='en'?'en-AU':'pt-BR')+'"]');if(a){var u=new URL(a.getAttribute('href'));if(u.pathname!==location.pathname)location.replace(u.pathname+location.search+location.hash)}}}catch(e){}})();</script>
 <link rel="preload" href="../../fonts/Basteleur-Bold.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
 <link rel="preload" href="../../fonts/Questrial-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
-<link href="../../styles.css?v=202612071756" rel="stylesheet"/>
+<link href="../../styles.css?v=202612071802" rel="stylesheet"/>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"/><script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ShoppingCenter","name":"West End Markets em Davies Park","description":"Grande feira de sábado com hortifrúti, comida de rua e artesanato sob as árvores de Davies Park, à beira do rio em West End.","url":"https://brisbanised.com/pt/lugares/davies-park-market.html","address":{"@type":"PostalAddress","addressLocality":"West End","addressRegion":"QLD","addressCountry":"AU"},"geo":{"@type":"GeoCoordinates","latitude":-27.47861,"longitude":153.005},"image":"https://brisbanised.com/images/places/davies-park-market.webp","sameAs":["https://en.wikipedia.org/wiki/Davies_Park"]}</script>
 </head>
@@ -71,7 +71,7 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
     <p class="checked">Checado em 2026-11-30</p>
   </div>
   <aside class="detail-side">
-    <div class="minimap" id="minimap" data-lat="-27.47861" data-lng="153.005" data-name="West End Markets em Davies Park"></div>
+    <div class="minimap" id="minimap" data-lat="-27.47861" data-lng="153.005" data-name="West End Markets em Davies Park" data-dir="1"></div>
     <section class="prac"><h2>Na prática</h2><dl class="practical"><div><dt>Horário</dt><dd>Sábados, das 6h às 14h (novembro de 2026).</dd></div><div><dt>Preço</dt><dd>Entrada gratuita.</dd></div><div><dt>Como chegar</dt><dd>Ônibus CityGlider pela Montague Road, ou o caminho à beira-rio desde o Orleigh Park.</dd></div><div><dt>Endereço</dt><dd>277 Montague Road, West End</dd></div></dl></section>
     <section class="nearby"><h2>Perto daqui</h2><ul><li><a href="../../pt/lugares/davies-park.html"><div class="card-img"><img src="../../images/places/davies-park.webp" alt="Davies Park" width="1000" height="750" loading="lazy" decoding="async"/></div><span><b>Davies Park</b><small>Parque · West End</small></span></a></li><li><a href="../../pt/lugares/urban-climb-west-end.html"><span><b>Urban Climb West End</b><small>Escalada · West End</small></span></a></li><li><a href="../../pt/lugares/west-end.html"><div class="card-img"><img src="../../images/places/west-end.webp" alt="West End e Boundary Street" width="1000" height="750" loading="lazy" decoding="async"/></div><span><b>West End e Boundary Street</b><small>Bairro / área · West End</small></span></a></li><li><a href="../../pt/lugares/metro-arts.html"><div class="card-img"><img src="../../images/places/metro-arts.webp" alt="Metro Arts" width="1000" height="743" loading="lazy" decoding="async"/></div><span><b>Metro Arts</b><small>Teatro / centro de artes · West End</small></span></a></li></ul></section>
   </aside>
@@ -94,8 +94,8 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 
   </div>
 </footer>
-<script src="../../data.js?v=202612071756"></script>
-<script src="../../script.js?v=202612071756"></script>
-<script defer src="../../sw-register.js?v=202612071756"></script>
+<script src="../../data.js?v=202612071802"></script>
+<script src="../../script.js?v=202612071802"></script>
+<script defer src="../../sw-register.js?v=202612071802"></script>
 </body>
 </html>

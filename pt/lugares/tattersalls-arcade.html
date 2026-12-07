@@ -31,7 +31,7 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 (function(){try{if(/bot|crawl|spider|slurp|lighthouse|facebookexternalhit|embedly|preview/i.test(navigator.userAgent))return;var cur=document.documentElement.lang.slice(0,2),p=null;try{p=localStorage.getItem('bne-lang')}catch(e){}if(!p){var L=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];for(var i=0;i<L.length&&!p;i++){var b=String(L[i]).slice(0,2).toLowerCase();if(b==='pt'||b==='en')p=b}if(!/^\/(pt\/)?(index\.html)?$/.test(location.pathname))return;if(document.referrer.indexOf(location.origin+'/')===0)return;p=p||'en'}if(p!==cur){var a=document.querySelector('link[rel=alternate][hreflang="'+(p==='en'?'en-AU':'pt-BR')+'"]');if(a){var u=new URL(a.getAttribute('href'));if(u.pathname!==location.pathname)location.replace(u.pathname+location.search+location.hash)}}}catch(e){}})();</script>
 <link rel="preload" href="../../fonts/Basteleur-Bold.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
 <link rel="preload" href="../../fonts/Questrial-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
-<link href="../../styles.css?v=202612071756" rel="stylesheet"/>
+<link href="../../styles.css?v=202612071802" rel="stylesheet"/>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"/><script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ShoppingCenter","name":"Tattersall's Arcade","description":"Uma galeria curta e elegante de joalherias e butiques sob o Tattersall's Club, prédio tombado como patrimônio, ligando a Queen Street Mall à Edward Street.","url":"https://brisbanised.com/pt/lugares/tattersalls-arcade.html","address":{"@type":"PostalAddress","addressLocality":"Brisbane City","addressRegion":"QLD","addressCountry":"AU"},"geo":{"@type":"GeoCoordinates","latitude":-27.4687,"longitude":153.0272},"image":"https://brisbanised.com/images/places/tattersalls-arcade.webp","sameAs":["https://tattersallsclub.com.au/the-club/arcade/","https://en.wikipedia.org/wiki/Tattersalls_Club"]}</script>
 </head>
@@ -71,7 +71,7 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
     <p class="checked">Checado em 2026-12-04</p>
   </div>
   <aside class="detail-side">
-    <div class="minimap" id="minimap" data-lat="-27.4687" data-lng="153.0272" data-name="Tattersall&#x27;s Arcade"></div>
+    <div class="minimap" id="minimap" data-lat="-27.4687" data-lng="153.0272" data-name="Tattersall&#x27;s Arcade" data-dir="1"></div>
     <section class="prac"><h2>Na prática</h2><dl class="practical"><div><dt>Horário</dt><dd>Cada loja tem seu horário, em geral o do comércio do centro, de segunda a sábado; confira com as lojas.</dd></div><div><dt>Preço</dt><dd>Entrada gratuita.</dd></div><div><dt>Como chegar</dt><dd>Entradas pela Queen Street Mall e pela Edward Street; a estação Central fica a poucos minutos a pé.</dd></div><div><dt>Endereço</dt><dd>215 Queen Street, Brisbane City</dd></div><div><dt>Site</dt><dd><a href="https://tattersallsclub.com.au/the-club/arcade/" rel="noopener nofollow" target="_blank">tattersallsclub.com.au/the-club/arcade</a></dd></div></dl></section>
     <section class="nearby"><h2>Perto daqui</h2><ul><li><a href="../../pt/lugares/tattersalls-club.html"><div class="card-img"><img src="../../images/places/tattersalls-club.webp" alt="Tattersall&#x27;s Club" width="1000" height="750" loading="lazy" decoding="async"/></div><span><b>Tattersall&#x27;s Club</b><small>Prédio histórico · Brisbane City</small></span></a></li><li><a href="../../pt/lugares/macarthur-chambers.html"><div class="card-img"><img src="../../images/places/macarthur-chambers.webp" alt="MacArthur Chambers" width="1000" height="1595" loading="lazy" decoding="async"/></div><span><b>MacArthur Chambers</b><small>Prédio histórico · Brisbane City</small></span></a></li><li><a href="../../pt/lugares/macarthur-museum-brisbane.html"><div class="card-img"><img src="../../images/places/macarthur-museum-brisbane.webp" alt="MacArthur Museum Brisbane" width="1000" height="1595" loading="lazy" decoding="async"/></div><span><b>MacArthur Museum Brisbane</b><small>Museu · Brisbane City</small></span></a></li><li><a href="../../pt/lugares/edward-street.html"><div class="card-img"><img src="../../images/places/edward-street.webp" alt="Edward Street" width="1000" height="667" loading="lazy" decoding="async"/></div><span><b>Edward Street</b><small>Rua de compras · Brisbane City</small></span></a></li></ul></section>
   </aside>
@@ -94,8 +94,8 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 
   </div>
 </footer>
-<script src="../../data.js?v=202612071756"></script>
-<script src="../../script.js?v=202612071756"></script>
-<script defer src="../../sw-register.js?v=202612071756"></script>
+<script src="../../data.js?v=202612071802"></script>
+<script src="../../script.js?v=202612071802"></script>
+<script defer src="../../sw-register.js?v=202612071802"></script>
 </body>
 </html>

@@ -31,7 +31,7 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 (function(){try{if(/bot|crawl|spider|slurp|lighthouse|facebookexternalhit|embedly|preview/i.test(navigator.userAgent))return;var cur=document.documentElement.lang.slice(0,2),p=null;try{p=localStorage.getItem('bne-lang')}catch(e){}if(!p){var L=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];for(var i=0;i<L.length&&!p;i++){var b=String(L[i]).slice(0,2).toLowerCase();if(b==='pt'||b==='en')p=b}if(!/^\/(pt\/)?(index\.html)?$/.test(location.pathname))return;if(document.referrer.indexOf(location.origin+'/')===0)return;p=p||'en'}if(p!==cur){var a=document.querySelector('link[rel=alternate][hreflang="'+(p==='en'?'en-AU':'pt-BR')+'"]');if(a){var u=new URL(a.getAttribute('href'));if(u.pathname!==location.pathname)location.replace(u.pathname+location.search+location.hash)}}}catch(e){}})();</script>
 <link rel="preload" href="../../fonts/Basteleur-Bold.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
 <link rel="preload" href="../../fonts/Questrial-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
-<link href="../../styles.css?v=202612071756" rel="stylesheet"/>
+<link href="../../styles.css?v=202612071802" rel="stylesheet"/>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"/><script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"TouristAttraction","name":"Igreja St Mary's, Ipswich","description":"A igreja católica de duas agulhas de Ipswich, construída em arenito de Helidon de 1900 a 1904 com a planta da catedral de Rockhampton.","url":"https://brisbanised.com/pt/lugares/st-marys-church-ipswich.html","address":{"@type":"PostalAddress","addressLocality":"Woodend","addressRegion":"QLD","addressCountry":"AU"},"geo":{"@type":"GeoCoordinates","latitude":-27.61,"longitude":152.756},"image":"https://brisbanised.com/images/places/st-marys-church-ipswich.webp","sameAs":["https://en.wikipedia.org/wiki/St_Mary%27s_Roman_Catholic_Church,_Ipswich"]}</script>
 </head>
@@ -71,7 +71,7 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
     <p class="checked">Checado em 2026-12-04</p>
   </div>
   <aside class="detail-side">
-    <div class="minimap" id="minimap" data-lat="-27.61" data-lng="152.756" data-name="Igreja St Mary&#x27;s, Ipswich"></div>
+    <div class="minimap" id="minimap" data-lat="-27.61" data-lng="152.756" data-name="Igreja St Mary&#x27;s, Ipswich" data-dir="1"></div>
     <section class="prac"><h2>Na prática</h2><dl class="practical"><div><dt>Horário</dt><dd>Igreja em atividade; confira no site os horários das celebrações e quando as portas ficam abertas.</dd></div><div><dt>Como chegar</dt><dd>Na Mary Street, em Woodend, a cerca de 700 m da estação Ipswich.</dd></div><div><dt>Endereço</dt><dd>Mary Street, Woodend</dd></div></dl></section>
     <section class="nearby"><h2>Perto daqui</h2><ul><li><a href="../../pt/lugares/riverlink-ipswich.html"><div class="card-img"><img src="../../images/places/riverlink-ipswich.webp" alt="Riverlink Shopping Centre" width="1000" height="750" loading="lazy" decoding="async"/></div><span><b>Riverlink Shopping Centre</b><small>Shopping center · North Ipswich</small></span></a></li><li><a href="../../pt/lugares/bremer-river-rail-bridge.html"><div class="card-img"><img src="../../images/places/bremer-river-rail-bridge.webp" alt="Bremer River Rail Bridge" width="1000" height="661" loading="lazy" decoding="async"/></div><span><b>Bremer River Rail Bridge</b><small>Ponte · North Ipswich / Ipswich</small></span></a></li><li><a href="../../pt/lugares/tulmur-place-artworks-ipswich.html"><span><b>Obras de arte da Tulmur Place, Ipswich</b><small>Instalação · Ipswich</small></span></a></li><li><a href="../../pt/lugares/mill-coffee-shop-ipswich.html"><div class="card-img"><img src="../../images/places/mill-coffee-shop-ipswich.webp" alt="The Mill Coffee Shop (Old Flour Mill)" width="1000" height="750" loading="lazy" decoding="async"/></div><span><b>The Mill Coffee Shop (Old Flour Mill)</b><small>Café · Ipswich</small></span></a></li></ul></section>
   </aside>
@@ -94,8 +94,8 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 
   </div>
 </footer>
-<script src="../../data.js?v=202612071756"></script>
-<script src="../../script.js?v=202612071756"></script>
-<script defer src="../../sw-register.js?v=202612071756"></script>
+<script src="../../data.js?v=202612071802"></script>
+<script src="../../script.js?v=202612071802"></script>
+<script defer src="../../sw-register.js?v=202612071802"></script>
 </body>
 </html>

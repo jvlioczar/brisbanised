@@ -31,7 +31,7 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 (function(){try{if(/bot|crawl|spider|slurp|lighthouse|facebookexternalhit|embedly|preview/i.test(navigator.userAgent))return;var cur=document.documentElement.lang.slice(0,2),p=null;try{p=localStorage.getItem('bne-lang')}catch(e){}if(!p){var L=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];for(var i=0;i<L.length&&!p;i++){var b=String(L[i]).slice(0,2).toLowerCase();if(b==='pt'||b==='en')p=b}if(!/^\/(pt\/)?(index\.html)?$/.test(location.pathname))return;if(document.referrer.indexOf(location.origin+'/')===0)return;p=p||'en'}if(p!==cur){var a=document.querySelector('link[rel=alternate][hreflang="'+(p==='en'?'en-AU':'pt-BR')+'"]');if(a){var u=new URL(a.getAttribute('href'));if(u.pathname!==location.pathname)location.replace(u.pathname+location.search+location.hash)}}}catch(e){}})();</script>
 <link rel="preload" href="../../fonts/Basteleur-Bold.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
 <link rel="preload" href="../../fonts/Questrial-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
-<link href="../../styles.css?v=202612071756" rel="stylesheet"/>
+<link href="../../styles.css?v=202612071802" rel="stylesheet"/>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"/><script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Museum","name":"Queensland Police Museum","description":"Um museu gratuito sobre polícia e crime em Queensland, criado em 1893 como coleção de estudo e instalado no quartel-general da polícia, na Roma Street, desde 1990.","url":"https://brisbanised.com/pt/lugares/queensland-police-museum.html","address":{"@type":"PostalAddress","addressLocality":"Brisbane City","addressRegion":"QLD","addressCountry":"AU"},"geo":{"@type":"GeoCoordinates","latitude":-27.46667,"longitude":153.01806},"image":"https://brisbanised.com/images/places/queensland-police-museum.webp","sameAs":["https://www.police.qld.gov.au/museum","https://en.wikipedia.org/wiki/Queensland_Police_Museum"]}</script>
 </head>
@@ -71,7 +71,7 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
     <p class="checked">Checado em 2026-11-30</p>
   </div>
   <aside class="detail-side">
-    <div class="minimap" id="minimap" data-lat="-27.46667" data-lng="153.01806" data-name="Queensland Police Museum"></div>
+    <div class="minimap" id="minimap" data-lat="-27.46667" data-lng="153.01806" data-name="Queensland Police Museum" data-dir="1"></div>
     <section class="prac"><h2>Na prática</h2><dl class="practical"><div><dt>Horário</dt><dd>De segunda a quinta, das 9h às 16h, e no último domingo do mês de fevereiro a novembro, das 10h às 15h, com palestras (novembro de 2026).</dd></div><div><dt>Preço</dt><dd>Gratuito (novembro de 2026).</dd></div><div><dt>Como chegar</dt><dd>Em frente à estação Roma Street.</dd></div><div><dt>Endereço</dt><dd>Police Headquarters, 200 Roma Street, Brisbane City</dd></div><div><dt>Site</dt><dd><a href="https://www.police.qld.gov.au/museum" rel="noopener nofollow" target="_blank">police.qld.gov.au/museum</a></dd></div></dl></section>
     <section class="nearby"><h2>Perto daqui</h2><ul><li><a href="../../pt/lugares/eyes-are-singing-out.html"><div class="card-img"><img src="../../images/places/eyes-are-singing-out.webp" alt="Eyes Are Singing Out" width="1000" height="750" loading="lazy" decoding="async"/></div><span><b>Eyes Are Singing Out</b><small>Instalação · Brisbane City</small></span></a></li><li><a href="../../pt/lugares/kurilpa-bridge.html"><div class="card-img"><img src="../../images/places/kurilpa-bridge.webp" alt="Kurilpa Bridge" width="1000" height="750" loading="lazy" decoding="async"/></div><span><b>Kurilpa Bridge</b><small>Ponte · South Brisbane / Brisbane City</small></span></a></li><li><a href="../../pt/lugares/gandhi-statue-roma-street.html"><span><b>Estátua de Mahatma Gandhi, Roma Street Parkland</b><small>Estátua · Brisbane City</small></span></a></li><li><a href="../../pt/lugares/witnessing-to-silence.html"><span><b>Witnessing to Silence, de Fiona Foley</b><small>Instalação · Brisbane City</small></span></a></li></ul></section>
   </aside>
@@ -94,8 +94,8 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 
   </div>
 </footer>
-<script src="../../data.js?v=202612071756"></script>
-<script src="../../script.js?v=202612071756"></script>
-<script defer src="../../sw-register.js?v=202612071756"></script>
+<script src="../../data.js?v=202612071802"></script>
+<script src="../../script.js?v=202612071802"></script>
+<script defer src="../../sw-register.js?v=202612071802"></script>
 </body>
 </html>

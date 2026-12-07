@@ -31,7 +31,7 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 (function(){try{if(/bot|crawl|spider|slurp|lighthouse|facebookexternalhit|embedly|preview/i.test(navigator.userAgent))return;var cur=document.documentElement.lang.slice(0,2),p=null;try{p=localStorage.getItem('bne-lang')}catch(e){}if(!p){var L=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];for(var i=0;i<L.length&&!p;i++){var b=String(L[i]).slice(0,2).toLowerCase();if(b==='pt'||b==='en')p=b}if(!/^\/(pt\/)?(index\.html)?$/.test(location.pathname))return;if(document.referrer.indexOf(location.origin+'/')===0)return;p=p||'en'}if(p!==cur){var a=document.querySelector('link[rel=alternate][hreflang="'+(p==='en'?'en-AU':'pt-BR')+'"]');if(a){var u=new URL(a.getAttribute('href'));if(u.pathname!==location.pathname)location.replace(u.pathname+location.search+location.hash)}}}catch(e){}})();</script>
 <link rel="preload" href="../../fonts/Basteleur-Bold.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
 <link rel="preload" href="../../fonts/Questrial-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
-<link href="../../styles.css?v=202612071756" rel="stylesheet"/>
+<link href="../../styles.css?v=202612071802" rel="stylesheet"/>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"/><script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"TouristAttraction","name":"Normanby Hotel","description":"Pub vitoriano de 1890, marco do cruzamento Normanby Fiveways, conhecido pelo beer garden em terraços sob árvores antigas.","url":"https://brisbanised.com/pt/lugares/normanby-hotel.html","address":{"@type":"PostalAddress","addressLocality":"Red Hill","addressRegion":"QLD","addressCountry":"AU"},"geo":{"@type":"GeoCoordinates","latitude":-27.4592,"longitude":153.0143},"image":"https://brisbanised.com/images/places/normanby-hotel.webp","sameAs":["https://en.wikipedia.org/wiki/Normanby_Hotel"]}</script>
 </head>
@@ -71,7 +71,7 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
     <p class="checked">Checado em 2026-11-30</p>
   </div>
   <aside class="detail-side">
-    <div class="minimap" id="minimap" data-lat="-27.4592" data-lng="153.0143" data-name="Normanby Hotel"></div>
+    <div class="minimap" id="minimap" data-lat="-27.4592" data-lng="153.0143" data-name="Normanby Hotel" data-dir="1"></div>
     <section class="prac"><h2>Na prática</h2><dl class="practical"><div><dt>Horário</dt><dd>Horário do pub.</dd></div><div><dt>Preço</dt><dd>Entrada livre.</dd></div><div><dt>Como chegar</dt><dd>Estação de ônibus Normanby.</dd></div><div><dt>Endereço</dt><dd>1 Musgrave Road, Red Hill</dd></div></dl></section>
     <section class="nearby"><h2>Perto daqui</h2><ul><li><a href="../../pt/lugares/la-boite-theatre.html"><span><b>La Boite Theatre (Roundhouse Theatre)</b><small>Teatro / centro de artes · Kelvin Grove</small></span></a></li><li><a href="../../pt/lugares/st-brigids-red-hill.html"><div class="card-img"><img src="../../images/places/st-brigids-red-hill.webp" alt="Igreja St Brigid&#x27;s, Red Hill" width="960" height="718" loading="lazy" decoding="async"/></div><span><b>Igreja St Brigid&#x27;s, Red Hill</b><small>Igreja · Red Hill</small></span></a></li><li><a href="../../pt/lugares/paddington-skate-park.html"><div class="card-img"><img src="../../images/places/paddington-skate-park.webp" alt="Paddington Skate Park" width="1000" height="750" loading="lazy" decoding="async"/></div><span><b>Paddington Skate Park</b><small>Pista de skate · Paddington</small></span></a></li><li><a href="../../pt/lugares/petrie-terrace-street.html"><div class="card-img"><img src="../../images/places/petrie-terrace-street.webp" alt="Petrie Terrace e suas casas em fileira" width="1000" height="750" loading="lazy" decoding="async"/></div><span><b>Petrie Terrace e suas casas em fileira</b><small>Rua · Petrie Terrace</small></span></a></li></ul></section>
   </aside>
@@ -94,8 +94,8 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 
   </div>
 </footer>
-<script src="../../data.js?v=202612071756"></script>
-<script src="../../script.js?v=202612071756"></script>
-<script defer src="../../sw-register.js?v=202612071756"></script>
+<script src="../../data.js?v=202612071802"></script>
+<script src="../../script.js?v=202612071802"></script>
+<script defer src="../../sw-register.js?v=202612071802"></script>
 </body>
 </html>

@@ -545,6 +545,8 @@ table.climate thead th{background:var(--sun);color:var(--navy);font-family:var(-
 .pop-t{font-size:.6rem}
 .pop-n{font-family:var(--display);font-size:1.15rem;font-weight:700;margin:2px 0 4px;display:block}
 .pop-s{font-size:.85rem;color:#555;margin:0}
+.pop-go{display:flex;flex-direction:column;gap:6px;margin:8px 0 0}.pop-go a{font-weight:700;color:#2A5AEA}
+.map-go{display:block;background:#fff;color:#1b2e6a;font-weight:700;font-size:.78rem;line-height:1;padding:8px 12px;border-radius:999px;box-shadow:0 1px 5px rgba(0,0,0,.3);text-decoration:none}.map-go:hover{background:var(--sun);color:#1b2e6a;text-decoration:none}.pop-open .map-go,.pop-open .leaflet-control-zoom{display:none}
 .pin{width:26px;height:26px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);border:3px solid #1b2e6a}
 .cluster{background:var(--blue);color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--display);font-weight:700;border:3px solid #fff}
 

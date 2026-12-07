@@ -31,7 +31,7 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 (function(){try{if(/bot|crawl|spider|slurp|lighthouse|facebookexternalhit|embedly|preview/i.test(navigator.userAgent))return;var cur=document.documentElement.lang.slice(0,2),p=null;try{p=localStorage.getItem('bne-lang')}catch(e){}if(!p){var L=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];for(var i=0;i<L.length&&!p;i++){var b=String(L[i]).slice(0,2).toLowerCase();if(b==='pt'||b==='en')p=b}if(!/^\/(pt\/)?(index\.html)?$/.test(location.pathname))return;if(document.referrer.indexOf(location.origin+'/')===0)return;p=p||'en'}if(p!==cur){var a=document.querySelector('link[rel=alternate][hreflang="'+(p==='en'?'en-AU':'pt-BR')+'"]');if(a){var u=new URL(a.getAttribute('href'));if(u.pathname!==location.pathname)location.replace(u.pathname+location.search+location.hash)}}}catch(e){}})();</script>
 <link rel="preload" href="../fonts/Basteleur-Bold.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
 <link rel="preload" href="../fonts/Questrial-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
-<link href="../styles.css?v=202612071756" rel="stylesheet"/>
+<link href="../styles.css?v=202612071802" rel="stylesheet"/>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"/><script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SportsActivityLocation","name":"Royal Queensland Golf Club","description":"A private riverside club at Eagle Farm, founded in 1920, host of three Australian Opens and lined up for golf at the Brisbane 2032 Games.","url":"https://brisbanised.com/places/royal-queensland-golf-club.html","address":{"@type":"PostalAddress","addressLocality":"Eagle Farm","addressRegion":"QLD","addressCountry":"AU"},"geo":{"@type":"GeoCoordinates","latitude":-27.4393,"longitude":153.0897},"sameAs":["https://www.rqgolf.com.au","https://en.wikipedia.org/wiki/Royal_Queensland_Golf_Club"]}</script>
 </head>
@@ -71,7 +71,7 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
     <p class="checked">Checked on 2026-12-06</p>
   </div>
   <aside class="detail-side">
-    <div class="minimap" id="minimap" data-lat="-27.4393" data-lng="153.0897" data-name="Royal Queensland Golf Club"></div>
+    <div class="minimap" id="minimap" data-lat="-27.4393" data-lng="153.0897" data-name="Royal Queensland Golf Club" data-dir="1"></div>
     <section class="prac"><h2>Practical</h2><dl class="practical"><div><dt>Hours</dt><dd>Visitors may play on Mondays, Thursdays and Fridays, subject to availability; book ahead through the Golf Shop on (07) 3633 6526.</dd></div><div><dt>Price</dt><dd>As of December 2026, the visitor green fee is $650. A Golf Link number or overseas club membership and a letter of introduction are required. Check with the club for current rates.</dd></div><div><dt>Getting there</dt><dd>Best reached by car at the end of Curtin Avenue West; Doomben station is about 1.5 km away in a straight line.</dd></div><div><dt>Address</dt><dd>431 Curtin Avenue West, Eagle Farm QLD 4009</dd></div><div><dt>Website</dt><dd><a href="https://www.rqgolf.com.au" rel="noopener nofollow" target="_blank">rqgolf.com.au</a></dd></div></dl></section>
     <section class="nearby"><h2>Nearby</h2><ul><li><a href="../places/eat-street-northshore.html"><div class="card-img"><img src="../images/places/eat-street-northshore.webp" alt="Eat Street Northshore" width="1000" height="750" loading="lazy" decoding="async"/></div><span><b>Eat Street Northshore</b><small>Market · Hamilton</small></span></a></li><li><a href="../places/northshore-hamilton-murals.html"><span><b>Northshore murals, Hamilton</b><small>Street art · Hamilton</small></span></a></li><li><a href="../places/colmslie-beach-reserve.html"><span><b>Colmslie Beach Reserve</b><small>Park · Murarrie</small></span></a></li><li><a href="../places/sir-leo-hielscher-bridges.html"><div class="card-img"><img src="../images/places/sir-leo-hielscher-bridges.webp" alt="Sir Leo Hielscher Bridges (Gateway Bridges)" width="800" height="300" loading="lazy" decoding="async"/></div><span><b>Sir Leo Hielscher Bridges (Gateway Bridges)</b><small>Bridge · Eagle Farm / Murarrie</small></span></a></li></ul></section>
   </aside>
@@ -94,8 +94,8 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 
   </div>
 </footer>
-<script src="../data.js?v=202612071756"></script>
-<script src="../script.js?v=202612071756"></script>
-<script defer src="../sw-register.js?v=202612071756"></script>
+<script src="../data.js?v=202612071802"></script>
+<script src="../script.js?v=202612071802"></script>
+<script defer src="../sw-register.js?v=202612071802"></script>
 </body>
 </html>

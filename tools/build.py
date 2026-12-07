@@ -859,7 +859,7 @@ def detail_page(p, lang):
     {checked_line(p.get('checked', TODAY), lang)}
   </div>
   <aside class="detail-side">
-    {f'<div class="minimap" id="minimap" data-lat="{p["lat"]}" data-lng="{p["lng"]}" data-name="{esc(name)}"></div>' if 'lat' in p else ''}
+    {f'<div class="minimap" id="minimap" data-lat="{p["lat"]}" data-lng="{p["lng"]}" data-name="{esc(name)}" data-dir="1"></div>' if 'lat' in p else ''}
     {f'<section class="prac"><h2>{esc(L("practical", lang))}</h2>{practical_rows(p, lang)}</section>' if practical_rows(p, lang) else ''}
     {f'<section class="nearby"><h2>{esc(L("nearby", lang))}</h2><ul>{near}</ul></section>' if near else ''}
   </aside>

@@ -31,7 +31,7 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 (function(){try{if(/bot|crawl|spider|slurp|lighthouse|facebookexternalhit|embedly|preview/i.test(navigator.userAgent))return;var cur=document.documentElement.lang.slice(0,2),p=null;try{p=localStorage.getItem('bne-lang')}catch(e){}if(!p){var L=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];for(var i=0;i<L.length&&!p;i++){var b=String(L[i]).slice(0,2).toLowerCase();if(b==='pt'||b==='en')p=b}if(!/^\/(pt\/)?(index\.html)?$/.test(location.pathname))return;if(document.referrer.indexOf(location.origin+'/')===0)return;p=p||'en'}if(p!==cur){var a=document.querySelector('link[rel=alternate][hreflang="'+(p==='en'?'en-AU':'pt-BR')+'"]');if(a){var u=new URL(a.getAttribute('href'));if(u.pathname!==location.pathname)location.replace(u.pathname+location.search+location.hash)}}}catch(e){}})();</script>
 <link rel="preload" href="../fonts/Basteleur-Bold.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
 <link rel="preload" href="../fonts/Questrial-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
-<link href="../styles.css?v=202612071756" rel="stylesheet"/>
+<link href="../styles.css?v=202612071802" rel="stylesheet"/>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"/><script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Park","name":"City Botanic Gardens","description":"Queensland's oldest heritage garden, on a river bend beside the CBD, with avenues of bunya pines and weeping figs planted in the 1850s and 1870s.","url":"https://brisbanised.com/places/city-botanic-gardens.html","address":{"@type":"PostalAddress","addressLocality":"Brisbane City","addressRegion":"QLD","addressCountry":"AU"},"geo":{"@type":"GeoCoordinates","latitude":-27.4747,"longitude":153.0301},"image":"https://brisbanised.com/images/places/city-botanic-gardens.webp","sameAs":["https://www.brisbane.qld.gov.au/things-to-see-and-do/council-venues-and-precincts/parks/botanic-gardens-in-brisbane/city-botanic-gardens","https://en.wikipedia.org/wiki/City_Botanic_Gardens"]}</script>
 </head>
@@ -71,7 +71,7 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
     <p class="checked">Checked on 2026-11-30</p>
   </div>
   <aside class="detail-side">
-    <div class="minimap" id="minimap" data-lat="-27.4747" data-lng="153.0301" data-name="City Botanic Gardens"></div>
+    <div class="minimap" id="minimap" data-lat="-27.4747" data-lng="153.0301" data-name="City Botanic Gardens" data-dir="1"></div>
     <section class="prac"><h2>Practical</h2><dl class="practical"><div><dt>Hours</dt><dd>Open 24 hours (as of November 2026).</dd></div><div><dt>Price</dt><dd>Free, including guided walks (as of November 2026).</dd></div><div><dt>Getting there</dt><dd>147 Alice Street; QUT Gardens Point ferry terminal; a short walk from Queen Street.</dd></div><div><dt>Address</dt><dd>147 Alice Street, Brisbane City</dd></div><div><dt>Website</dt><dd><a href="https://www.brisbane.qld.gov.au/things-to-see-and-do/council-venues-and-precincts/parks/botanic-gardens-in-brisbane/city-botanic-gardens" rel="noopener nofollow" target="_blank">brisbane.qld.gov.au/things-to-see-and-do/council-venues-and-precincts/parks/botanic-gardens-in-brisbane/city-botanic-gardens</a></dd></div></dl></section>
     <section class="nearby"><h2>Nearby</h2><ul><li><a href="../places/walter-hill-fountain.html"><div class="card-img"><img src="../images/places/walter-hill-fountain.webp" alt="Walter Hill Fountain" width="1000" height="609" loading="lazy" decoding="async"/></div><span><b>Walter Hill Fountain</b><small>Fountain · Brisbane City</small></span></a></li><li><a href="../places/plant-form-robert-juniper.html"><div class="card-img"><img src="../images/places/plant-form-robert-juniper.webp" alt="Plant Form, by Robert Juniper" width="960" height="1280" loading="lazy" decoding="async"/></div><span><b>Plant Form, by Robert Juniper</b><small>Sculpture · Brisbane City</small></span></a></li><li><a href="../places/queensland-police-memorial.html"><span><b>Queensland Police Memorial</b><small>Memorial · Brisbane City</small></span></a></li><li><a href="../places/morning-star-ii.html"><div class="card-img"><img src="../images/places/morning-star-ii.webp" alt="Morning Star II" width="1000" height="750" loading="lazy" decoding="async"/></div><span><b>Morning Star II</b><small>Sculpture · Brisbane City</small></span></a></li></ul></section>
   </aside>
@@ -94,8 +94,8 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 
   </div>
 </footer>
-<script src="../data.js?v=202612071756"></script>
-<script src="../script.js?v=202612071756"></script>
-<script defer src="../sw-register.js?v=202612071756"></script>
+<script src="../data.js?v=202612071802"></script>
+<script src="../script.js?v=202612071802"></script>
+<script defer src="../sw-register.js?v=202612071802"></script>
 </body>
 </html>

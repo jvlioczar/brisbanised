@@ -31,7 +31,7 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 (function(){try{if(/bot|crawl|spider|slurp|lighthouse|facebookexternalhit|embedly|preview/i.test(navigator.userAgent))return;var cur=document.documentElement.lang.slice(0,2),p=null;try{p=localStorage.getItem('bne-lang')}catch(e){}if(!p){var L=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];for(var i=0;i<L.length&&!p;i++){var b=String(L[i]).slice(0,2).toLowerCase();if(b==='pt'||b==='en')p=b}if(!/^\/(pt\/)?(index\.html)?$/.test(location.pathname))return;if(document.referrer.indexOf(location.origin+'/')===0)return;p=p||'en'}if(p!==cur){var a=document.querySelector('link[rel=alternate][hreflang="'+(p==='en'?'en-AU':'pt-BR')+'"]');if(a){var u=new URL(a.getAttribute('href'));if(u.pathname!==location.pathname)location.replace(u.pathname+location.search+location.hash)}}}catch(e){}})();</script>
 <link rel="preload" href="../fonts/Basteleur-Bold.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
 <link rel="preload" href="../fonts/Questrial-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
-<link href="../styles.css?v=202612071756" rel="stylesheet"/>
+<link href="../styles.css?v=202612071802" rel="stylesheet"/>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"/><script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SportsActivityLocation","name":"White Rock–Spring Mountain Conservation Estate","description":"Ipswich's biggest bush playground: more than 2,500 hectares with 39 mountain-bike trails totalling 35 km and walks of up to 19 km, around the pale sandstone of White Rock.","url":"https://brisbanised.com/places/white-rock-spring-mountain.html","address":{"@type":"PostalAddress","addressLocality":"White Rock","addressRegion":"QLD","addressCountry":"AU"},"geo":{"@type":"GeoCoordinates","latitude":-27.6763,"longitude":152.8497},"image":"https://brisbanised.com/images/places/white-rock-spring-mountain.webp","sameAs":["https://www.ipswich.qld.gov.au/Explore/Parks-and-Reserves/Parks-Search/White-Rock-%E2%80%93-Spring-Mountain-Conservation-Estate-%E2%80%93-Including-Paperbark-Flats-Picnic-Area","https://en.wikipedia.org/wiki/White_Rock_Conservation_Park"]}</script>
 </head>
@@ -71,7 +71,7 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
     <p class="checked">Checked on 2026-12-04</p>
   </div>
   <aside class="detail-side">
-    <div class="minimap" id="minimap" data-lat="-27.6763" data-lng="152.8497" data-name="White Rock–Spring Mountain Conservation Estate"></div>
+    <div class="minimap" id="minimap" data-lat="-27.6763" data-lng="152.8497" data-name="White Rock–Spring Mountain Conservation Estate" data-dir="1"></div>
     <section class="prac"><h2>Practical</h2><dl class="practical"><div><dt>Hours</dt><dd>As of December 2026, open daily from 6am to 6pm; check the council website for closures and planned burns.</dd></div><div><dt>Price</dt><dd>Free to visit; the council requires a permit for bookings of the day-use area and the Yaddamun Trail.</dd></div><div><dt>Getting there</dt><dd>By car to Paperbark Flats off School Road; the council suggests White Rock Drive if School Road is blocked by development works.</dd></div><div><dt>Address</dt><dd>Paperbark Flats Picnic Area, 265-317 School Road, Redbank Plains</dd></div><div><dt>Website</dt><dd><a href="https://www.ipswich.qld.gov.au/Explore/Parks-and-Reserves/Parks-Search/White-Rock-%E2%80%93-Spring-Mountain-Conservation-Estate-%E2%80%93-Including-Paperbark-Flats-Picnic-Area" rel="noopener nofollow" target="_blank">ipswich.qld.gov.au/Explore/Parks-and-Reserves/Parks-Search/White-Rock-%E2%80%93-Spring-Mountain-Conservation-Estate-%E2%80%93-Including-Paperbark-Flats-Picnic-Area</a></dd></div></dl></section>
     <section class="nearby"><h2>Nearby</h2><ul><li><a href="../places/brookwater-golf-country-club.html"><span><b>Brookwater Golf &amp; Country Club</b><small>Golf course · Brookwater</small></span></a></li><li><a href="../places/orion-lagoon.html"><div class="card-img"><img src="../images/places/orion-lagoon.webp" alt="Orion Lagoon" width="1000" height="750" loading="lazy" decoding="async"/></div><span><b>Orion Lagoon</b><small>Lagoon / pool · Springfield Central</small></span></a></li><li><a href="../places/orion-springfield-central.html"><div class="card-img"><img src="../images/places/orion-springfield-central.webp" alt="Orion Springfield Central" width="1000" height="750" loading="lazy" decoding="async"/></div><span><b>Orion Springfield Central</b><small>Shopping centre · Springfield Central</small></span></a></li><li><a href="../places/cooneana-heritage-centre.html"><div class="card-img"><img src="../images/places/cooneana-heritage-centre.webp" alt="Cooneana Heritage Centre" width="1000" height="562" loading="lazy" decoding="async"/></div><span><b>Cooneana Heritage Centre</b><small>Museum · New Chum</small></span></a></li></ul></section>
   </aside>
@@ -94,8 +94,8 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 
   </div>
 </footer>
-<script src="../data.js?v=202612071756"></script>
-<script src="../script.js?v=202612071756"></script>
-<script defer src="../sw-register.js?v=202612071756"></script>
+<script src="../data.js?v=202612071802"></script>
+<script src="../script.js?v=202612071802"></script>
+<script defer src="../sw-register.js?v=202612071802"></script>
 </body>
 </html>

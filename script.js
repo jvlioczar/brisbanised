@@ -323,7 +323,23 @@
   if (mini) whenLeaflet(function () {
     var la = +mini.getAttribute('data-lat'), lo = +mini.getAttribute('data-lng');
     var map = window.L.map(mini, {scrollWheelZoom: false}).setView([la, lo], 15); tiles(map);
-    window.L.marker([la, lo], {icon: pin(D.body.getAttribute('data-page'))}).addTo(map);
+    /* links out: Google Maps (open + directions on place pages) and Apple Maps, from the pin and a corner button */
+    var ll = la + ',' + lo, nm = mini.getAttribute('data-name') || '', ext = ' target="_blank" rel="noopener"';
+    var gOpen = 'https://www.google.com/maps/search/?api=1&query=' + ll;
+    var gDir = 'https://www.google.com/maps/dir/?api=1&destination=' + ll;
+    var aOpen = 'https://maps.apple.com/?ll=' + ll + '&q=' + encodeURIComponent(nm);
+    window.L.marker([la, lo], {icon: pin(D.body.getAttribute('data-page')), title: nm}).addTo(map)
+      .bindPopup('<span class="pop-n">' + esc(nm) + '</span><p class="pop-go">'
+        + (mini.hasAttribute('data-dir') ? '<a href="' + gDir + '"' + ext + '>' + esc(L('map_directions')) + ' ↗</a>' : '')
+        + '<a href="' + gOpen + '"' + ext + '>' + esc(L('map_open_google')) + ' ↗</a>'
+        + '<a href="' + aOpen + '"' + ext + '>' + esc(L('map_open_apple')) + ' ↗</a></p>', {autoPanPaddingTopLeft: [10, 10], autoPanPaddingBottomRight: [10, 10]});
+    map.on('popupopen', function () { mini.classList.add('pop-open'); });
+    map.on('popupclose', function () { mini.classList.remove('pop-open'); });
+    var Go = window.L.Control.extend({options: {position: 'topright'}, onAdd: function () {
+      var a = D.createElement('a'); a.className = 'map-go'; a.href = gOpen; a.target = '_blank'; a.rel = 'noopener';
+      a.textContent = L('map_open_google') + ' ↗'; window.L.DomEvent.disableClickPropagation(a); return a;
+    }});
+    new Go().addTo(map);
   });
   $$('[data-map-section]').forEach(function (el) {
     whenLeaflet(function () {

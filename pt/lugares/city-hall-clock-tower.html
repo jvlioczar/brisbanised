@@ -31,7 +31,7 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 (function(){try{if(/bot|crawl|spider|slurp|lighthouse|facebookexternalhit|embedly|preview/i.test(navigator.userAgent))return;var cur=document.documentElement.lang.slice(0,2),p=null;try{p=localStorage.getItem('bne-lang')}catch(e){}if(!p){var L=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];for(var i=0;i<L.length&&!p;i++){var b=String(L[i]).slice(0,2).toLowerCase();if(b==='pt'||b==='en')p=b}if(!/^\/(pt\/)?(index\.html)?$/.test(location.pathname))return;if(document.referrer.indexOf(location.origin+'/')===0)return;p=p||'en'}if(p!==cur){var a=document.querySelector('link[rel=alternate][hreflang="'+(p==='en'?'en-AU':'pt-BR')+'"]');if(a){var u=new URL(a.getAttribute('href'));if(u.pathname!==location.pathname)location.replace(u.pathname+location.search+location.hash)}}}catch(e){}})();</script>
 <link rel="preload" href="../../fonts/Basteleur-Bold.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
 <link rel="preload" href="../../fonts/Questrial-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
-<link href="../../styles.css?v=202612071756" rel="stylesheet"/>
+<link href="../../styles.css?v=202612071802" rel="stylesheet"/>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"/><script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"TouristAttraction","name":"Torre do Relógio do City Hall","description":"Visita gratuita de 15 minutos à torre do relógio do Brisbane City Hall, de 1930: um dos elevadores de gaiola mais antigos da cidade ainda em uso sobe por trás dos mostradores até a plataforma de observação.","url":"https://brisbanised.com/pt/lugares/city-hall-clock-tower.html","address":{"@type":"PostalAddress","addressLocality":"Brisbane City","addressRegion":"QLD","addressCountry":"AU"},"geo":{"@type":"GeoCoordinates","latitude":-27.4689,"longitude":153.0235},"image":"https://brisbanised.com/images/places/city-hall-clock-tower.webp","sameAs":["https://www.museumofbrisbane.com.au/whats-on/clock-tower-tour/","https://en.wikipedia.org/wiki/Brisbane_City_Hall"]}</script>
 </head>
@@ -71,7 +71,7 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
     <p class="checked">Checado em 2026-12-04</p>
   </div>
   <aside class="detail-side">
-    <div class="minimap" id="minimap" data-lat="-27.4689" data-lng="153.0235" data-name="Torre do Relógio do City Hall"></div>
+    <div class="minimap" id="minimap" data-lat="-27.4689" data-lng="153.0235" data-name="Torre do Relógio do City Hall" data-dir="1"></div>
     <section class="prac"><h2>Na prática</h2><dl class="practical"><div><dt>Horário</dt><dd>Em dezembro de 2026: visitas todos os dias, a cada 15 minutos, das 10h15 às 16h45; chegue 15 minutos antes. Podem ser canceladas em dias de calor extremo.</dd></div><div><dt>Preço</dt><dd>Grátis, mas todos precisam de ingresso, inclusive crianças. Reserve on-line com o Museum of Brisbane, porque as vagas acabam rápido; sem reserva, só se sobrar lugar no dia (dezembro de 2026).</dd></div><div><dt>Como chegar</dt><dd>O encontro é na recepção do Museum of Brisbane, no 3º andar do City Hall. Todas as idades são bem-vindas; crianças de até 12 anos precisam de um adulto. Mochilas e bolsas grandes ficam nos armários do 3º andar. A estação de ônibus King George Square fica sob a praça, e a estação Central, a uns cinco minutos a pé.</dd></div><div><dt>Endereço</dt><dd>Museum of Brisbane, Level 3, Brisbane City Hall, 64 Adelaide Street, Brisbane City</dd></div><div><dt>Site</dt><dd><a href="https://www.museumofbrisbane.com.au/whats-on/clock-tower-tour/" rel="noopener nofollow" target="_blank">museumofbrisbane.com.au/whats-on/clock-tower-tour</a></dd></div></dl></section>
     <section class="nearby"><h2>Perto daqui</h2><ul><li><a href="../../pt/lugares/brisbane-city-hall.html"><div class="card-img"><img src="../../images/places/brisbane-city-hall.webp" alt="Brisbane City Hall e torre do relógio" width="1000" height="1023" loading="lazy" decoding="async"/></div><span><b>Brisbane City Hall e torre do relógio</b><small>Prédio histórico · Brisbane City</small></span></a></li><li><a href="../../pt/lugares/museum-of-brisbane.html"><div class="card-img"><img src="../../images/places/museum-of-brisbane.webp" alt="Museum of Brisbane" width="1000" height="750" loading="lazy" decoding="async"/></div><span><b>Museum of Brisbane</b><small>Museu · Brisbane City</small></span></a></li><li><a href="../../pt/lugares/shingle-inn-city-hall.html"><div class="card-img"><img src="../../images/places/shingle-inn-city-hall.webp" alt="Shingle Inn City Hall" width="1000" height="750" loading="lazy" decoding="async"/></div><span><b>Shingle Inn City Hall</b><small>Café · Brisbane City</small></span></a></li><li><a href="../../pt/lugares/clem-jones-statue.html"><div class="card-img"><img src="../../images/places/clem-jones-statue.webp" alt="Estátua de Clem Jones" width="1000" height="1334" loading="lazy" decoding="async"/></div><span><b>Estátua de Clem Jones</b><small>Estátua · Brisbane City</small></span></a></li></ul></section>
   </aside>
@@ -94,8 +94,8 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 
   </div>
 </footer>
-<script src="../../data.js?v=202612071756"></script>
-<script src="../../script.js?v=202612071756"></script>
-<script defer src="../../sw-register.js?v=202612071756"></script>
+<script src="../../data.js?v=202612071802"></script>
+<script src="../../script.js?v=202612071802"></script>
+<script defer src="../../sw-register.js?v=202612071802"></script>
 </body>
 </html>

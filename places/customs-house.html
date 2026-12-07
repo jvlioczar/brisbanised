@@ -31,7 +31,7 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 (function(){try{if(/bot|crawl|spider|slurp|lighthouse|facebookexternalhit|embedly|preview/i.test(navigator.userAgent))return;var cur=document.documentElement.lang.slice(0,2),p=null;try{p=localStorage.getItem('bne-lang')}catch(e){}if(!p){var L=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];for(var i=0;i<L.length&&!p;i++){var b=String(L[i]).slice(0,2).toLowerCase();if(b==='pt'||b==='en')p=b}if(!/^\/(pt\/)?(index\.html)?$/.test(location.pathname))return;if(document.referrer.indexOf(location.origin+'/')===0)return;p=p||'en'}if(p!==cur){var a=document.querySelector('link[rel=alternate][hreflang="'+(p==='en'?'en-AU':'pt-BR')+'"]');if(a){var u=new URL(a.getAttribute('href'));if(u.pathname!==location.pathname)location.replace(u.pathname+location.search+location.hash)}}}catch(e){}})();</script>
 <link rel="preload" href="../fonts/Basteleur-Bold.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
 <link rel="preload" href="../fonts/Questrial-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
-<link href="../styles.css?v=202612071756" rel="stylesheet"/>
+<link href="../styles.css?v=202612071802" rel="stylesheet"/>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"/><script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"TouristAttraction","name":"Customs House","description":"The copper-domed customs house of 1889 on the river bend below the Story Bridge, now a University of Queensland venue and restaurant.","url":"https://brisbanised.com/places/customs-house.html","address":{"@type":"PostalAddress","addressLocality":"Brisbane City","addressRegion":"QLD","addressCountry":"AU"},"geo":{"@type":"GeoCoordinates","latitude":-27.4654,"longitude":153.0311},"image":"https://brisbanised.com/images/places/customs-house.webp","sameAs":["https://customshouse.com.au","https://en.wikipedia.org/wiki/Customs_House,_Brisbane"]}</script>
 </head>
@@ -71,7 +71,7 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
     <p class="checked">Checked on 2026-11-30</p>
   </div>
   <aside class="detail-side">
-    <div class="minimap" id="minimap" data-lat="-27.4654" data-lng="153.0311" data-name="Customs House"></div>
+    <div class="minimap" id="minimap" data-lat="-27.4654" data-lng="153.0311" data-name="Customs House" data-dir="1"></div>
     <section class="prac"><h2>Practical</h2><dl class="practical"><div><dt>Hours</dt><dd>Exterior visible at any time; the restaurant keeps its own hours.</dd></div><div><dt>Price</dt><dd>Free to view from outside.</dd></div><div><dt>Getting there</dt><dd>Queen Street near Riverside; on the Riverwalk.</dd></div><div><dt>Address</dt><dd>427 Queen Street, Brisbane City</dd></div><div><dt>Website</dt><dd><a href="https://customshouse.com.au" rel="noopener nofollow" target="_blank">customshouse.com.au</a></dd></div></dl></section>
     <section class="nearby"><h2>Nearby</h2><ul><li><a href="../places/patina-customs-house.html"><div class="card-img"><img src="../images/places/patina-customs-house.webp" alt="Patina at Customs House" width="1000" height="742" loading="lazy" decoding="async"/></div><span><b>Patina at Customs House</b><small>Restaurant · Brisbane City</small></span></a></li><li><a href="../places/mooney-memorial-fountain.html"><div class="card-img"><img src="../images/places/mooney-memorial-fountain.webp" alt="Mooney Memorial Fountain" width="1000" height="1344" loading="lazy" decoding="async"/></div><span><b>Mooney Memorial Fountain</b><small>Fountain · Brisbane City</small></span></a></li><li><a href="../places/knot-series-queen-street.html"><span><b>Knot Series (Bowline)</b><small>Sculpture · Brisbane City</small></span></a></li><li><a href="../places/st-johns-cathedral.html"><div class="card-img"><img src="../images/places/st-johns-cathedral.webp" alt="St John&#x27;s Cathedral" width="1000" height="1200" loading="lazy" decoding="async"/></div><span><b>St John&#x27;s Cathedral</b><small>Church · Brisbane City</small></span></a></li></ul></section>
   </aside>
@@ -94,8 +94,8 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 
   </div>
 </footer>
-<script src="../data.js?v=202612071756"></script>
-<script src="../script.js?v=202612071756"></script>
-<script defer src="../sw-register.js?v=202612071756"></script>
+<script src="../data.js?v=202612071802"></script>
+<script src="../script.js?v=202612071802"></script>
+<script defer src="../sw-register.js?v=202612071802"></script>
 </body>
 </html>

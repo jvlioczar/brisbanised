@@ -31,7 +31,7 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 (function(){try{if(/bot|crawl|spider|slurp|lighthouse|facebookexternalhit|embedly|preview/i.test(navigator.userAgent))return;var cur=document.documentElement.lang.slice(0,2),p=null;try{p=localStorage.getItem('bne-lang')}catch(e){}if(!p){var L=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];for(var i=0;i<L.length&&!p;i++){var b=String(L[i]).slice(0,2).toLowerCase();if(b==='pt'||b==='en')p=b}if(!/^\/(pt\/)?(index\.html)?$/.test(location.pathname))return;if(document.referrer.indexOf(location.origin+'/')===0)return;p=p||'en'}if(p!==cur){var a=document.querySelector('link[rel=alternate][hreflang="'+(p==='en'?'en-AU':'pt-BR')+'"]');if(a){var u=new URL(a.getAttribute('href'));if(u.pathname!==location.pathname)location.replace(u.pathname+location.search+location.hash)}}}catch(e){}})();</script>
 <link rel="preload" href="../../fonts/Basteleur-Bold.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
 <link rel="preload" href="../../fonts/Questrial-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
-<link href="../../styles.css?v=202612071756" rel="stylesheet"/>
+<link href="../../styles.css?v=202612071802" rel="stylesheet"/>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"/><script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"TouristAttraction","name":"Sir Leo Hielscher Bridges (Gateway Bridges)","description":"As duas pontes Gateway perto da foz do rio, com 64,5 m de altura e 1,6 km de extensão, levando a Gateway Motorway, com caminho para pedestres e ciclistas na mais nova.","url":"https://brisbanised.com/pt/lugares/sir-leo-hielscher-bridges.html","address":{"@type":"PostalAddress","addressLocality":"Eagle Farm / Murarrie","addressRegion":"QLD","addressCountry":"AU"},"geo":{"@type":"GeoCoordinates","latitude":-27.4444,"longitude":153.1006},"image":"https://brisbanised.com/images/places/sir-leo-hielscher-bridges.webp","sameAs":["https://en.wikipedia.org/wiki/Sir_Leo_Hielscher_Bridges"]}</script>
 </head>
@@ -71,7 +71,7 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
     <p class="checked">Checado em 2026-11-30</p>
   </div>
   <aside class="detail-side">
-    <div class="minimap" id="minimap" data-lat="-27.4444" data-lng="153.1006" data-name="Sir Leo Hielscher Bridges (Gateway Bridges)"></div>
+    <div class="minimap" id="minimap" data-lat="-27.4444" data-lng="153.1006" data-name="Sir Leo Hielscher Bridges (Gateway Bridges)" data-dir="1"></div>
     <section class="prac"><h2>Na prática</h2><dl class="practical"><div><dt>Horário</dt><dd>Aberta 24 horas.</dd></div><div><dt>Preço</dt><dd>Grátis a pé ou de bicicleta; veículos pagam pedágio eletrônico (Linkt).</dd></div><div><dt>Como chegar</dt><dd>O caminho compartilhado é acessado de bicicleta ou a pé por Murarrie (sul) ou Eagle Farm (norte); não há parada de transporte público na ponte.</dd></div></dl></section>
     <section class="nearby"><h2>Perto daqui</h2><ul><li><a href="../../pt/lugares/colmslie-beach-reserve.html"><span><b>Colmslie Beach Reserve</b><small>Parque · Murarrie</small></span></a></li><li><a href="../../pt/lugares/royal-queensland-golf-club.html"><span><b>Royal Queensland Golf Club</b><small>Campo de golfe · Eagle Farm</small></span></a></li><li><a href="../../pt/lugares/revel-brewing-rivermakers.html"><div class="card-img"><img src="../../images/places/revel-brewing-rivermakers.webp" alt="Revel Brewing Co, Rivermakers" width="1000" height="750" loading="lazy" decoding="async"/></div><span><b>Revel Brewing Co, Rivermakers</b><small>Cervejaria · Morningside</small></span></a></li><li><a href="../../pt/lugares/colmslie-aquatic-centre.html"><span><b>Colmslie Aquatic Centre</b><small>Piscina · Morningside</small></span></a></li></ul></section>
   </aside>
@@ -94,8 +94,8 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 
   </div>
 </footer>
-<script src="../../data.js?v=202612071756"></script>
-<script src="../../script.js?v=202612071756"></script>
-<script defer src="../../sw-register.js?v=202612071756"></script>
+<script src="../../data.js?v=202612071802"></script>
+<script src="../../script.js?v=202612071802"></script>
+<script defer src="../../sw-register.js?v=202612071802"></script>
 </body>
 </html>

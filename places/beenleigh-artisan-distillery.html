@@ -31,7 +31,7 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 (function(){try{if(/bot|crawl|spider|slurp|lighthouse|facebookexternalhit|embedly|preview/i.test(navigator.userAgent))return;var cur=document.documentElement.lang.slice(0,2),p=null;try{p=localStorage.getItem('bne-lang')}catch(e){}if(!p){var L=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];for(var i=0;i<L.length&&!p;i++){var b=String(L[i]).slice(0,2).toLowerCase();if(b==='pt'||b==='en')p=b}if(!/^\/(pt\/)?(index\.html)?$/.test(location.pathname))return;if(document.referrer.indexOf(location.origin+'/')===0)return;p=p||'en'}if(p!==cur){var a=document.querySelector('link[rel=alternate][hreflang="'+(p==='en'?'en-AU':'pt-BR')+'"]');if(a){var u=new URL(a.getAttribute('href'));if(u.pathname!==location.pathname)location.replace(u.pathname+location.search+location.hash)}}}catch(e){}})();</script>
 <link rel="preload" href="../fonts/Basteleur-Bold.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
 <link rel="preload" href="../fonts/Questrial-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
-<link href="../styles.css?v=202612071756" rel="stylesheet"/>
+<link href="../styles.css?v=202612071802" rel="stylesheet"/>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"/><script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"TouristAttraction","name":"Beenleigh Artisan Distillery","description":"A bright red rum distillery on the Albert River at Eagleby, licensed in 1884 with a still salvaged from a floating distillery, and open for tours.","url":"https://brisbanised.com/places/beenleigh-artisan-distillery.html","address":{"@type":"PostalAddress","addressLocality":"Eagleby","addressRegion":"QLD","addressCountry":"AU"},"geo":{"@type":"GeoCoordinates","latitude":-27.7238,"longitude":153.2224},"image":"https://brisbanised.com/images/places/beenleigh-artisan-distillery.webp","sameAs":["https://www.beenleighrum.com.au/visit-us/","https://en.wikipedia.org/wiki/Beenleigh_Rum_Distillery"]}</script>
 </head>
@@ -71,7 +71,7 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
     <p class="checked">Checked on 2026-12-04</p>
   </div>
   <aside class="detail-side">
-    <div class="minimap" id="minimap" data-lat="-27.7238" data-lng="153.2224" data-name="Beenleigh Artisan Distillery"></div>
+    <div class="minimap" id="minimap" data-lat="-27.7238" data-lng="153.2224" data-name="Beenleigh Artisan Distillery" data-dir="1"></div>
     <section class="prac"><h2>Practical</h2><dl class="practical"><div><dt>Hours</dt><dd>Check the distillery website for visitor centre hours and tour times.</dd></div><div><dt>Price</dt><dd>Tours are ticketed; see the website for current prices.</dd></div><div><dt>Getting there</dt><dd>On Distillery Road, Eagleby, beside the Albert River.</dd></div><div><dt>Address</dt><dd>142 Distillery Road, Eagleby</dd></div><div><dt>Website</dt><dd><a href="https://www.beenleighrum.com.au/visit-us/" rel="noopener nofollow" target="_blank">beenleighrum.com.au/visit-us</a></dd></div></dl></section>
     <section class="nearby"><h2>Nearby</h2><ul><li><a href="../places/beenleigh-historical-village.html"><div class="card-img"><img src="../images/places/beenleigh-historical-village.webp" alt="Beenleigh Historical Village and Museum" width="1000" height="1334" loading="lazy" decoding="async"/></div><span><b>Beenleigh Historical Village and Museum</b><small>Museum · Beenleigh</small></span></a></li><li><a href="../places/eagleby-wetlands.html"><div class="card-img"><img src="../images/places/eagleby-wetlands.webp" alt="Eagleby Wetlands" width="1000" height="562" loading="lazy" decoding="async"/></div><span><b>Eagleby Wetlands</b><small>Wetland · Eagleby</small></span></a></li><li><a href="../places/beenleigh-aquatic-centre.html"><span><b>Beenleigh Aquatic Centre</b><small>Swimming pool · Beenleigh</small></span></a></li><li><a href="../places/beenleigh-skate-bmx-park.html"><span><b>Beenleigh Skate and BMX Park</b><small>Skate park · Beenleigh</small></span></a></li></ul></section>
   </aside>
@@ -94,8 +94,8 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 
   </div>
 </footer>
-<script src="../data.js?v=202612071756"></script>
-<script src="../script.js?v=202612071756"></script>
-<script defer src="../sw-register.js?v=202612071756"></script>
+<script src="../data.js?v=202612071802"></script>
+<script src="../script.js?v=202612071802"></script>
+<script defer src="../sw-register.js?v=202612071802"></script>
 </body>
 </html>
