@@ -1,16 +1,24 @@
 {
  "lede": {
-  "en": "Brisbanised has no accounts, no ads, no tracking and no cookies. Here is everything this site keeps, and every other service your browser talks to while you read it.",
-  "pt": "O Brisbanised não tem cadastro, anúncios, rastreamento nem cookies. Aqui está tudo o que o site guarda e todos os outros serviços com que o seu navegador conversa enquanto você lê."
+  "en": "Brisbanised has no accounts, no ads and no cookies, and it only counts visits, without knowing who you are. Here is everything this site keeps, and every other service your browser talks to while you read it.",
+  "pt": "O Brisbanised não tem cadastro, anúncios nem cookies, e só conta as visitas, sem saber quem você é. Aqui está tudo o que o site guarda e todos os outros serviços com que o seu navegador conversa enquanto você lê."
  },
- "checked": "2026-12-06",
+ "checked": "2026-12-08",
  "sections": [
   {
    "id": "short",
    "h": {"en": "In short", "pt": "Em resumo"},
    "p": {
-    "en": "We do not ask for your name, email or anything else about you, and there is no form that sends what you type to us. There is no analytics script, no advertising and no social media tracker. The search box works entirely inside your browser: what you type in it is never sent anywhere.",
-    "pt": "Não pedimos seu nome, e-mail nem nada sobre você, e nenhum formulário nos envia o que você digita. Não há script de estatísticas, publicidade nem rastreador de redes sociais. A caixa de busca funciona inteiramente dentro do seu navegador: o que você digita nela não é enviado a lugar nenhum."
+    "en": "We do not ask for your name, email or anything else about you, and there is no form that sends what you type to us. There is no advertising and no social media tracker. The search box works entirely inside your browser: what you type in it is never sent anywhere.",
+    "pt": "Não pedimos seu nome, e-mail nem nada sobre você, e nenhum formulário nos envia o que você digita. Não há publicidade nem rastreador de redes sociais. A caixa de busca funciona inteiramente dentro do seu navegador: o que você digita nela não é enviado a lugar nenhum."
+   }
+  },
+  {
+   "id": "visits",
+   "h": {"en": "Counting visits", "pt": "Contagem de visitas"},
+   "p": {
+    "en": "To know how many people visit and which pages they read, the site uses Cloudflare Web Analytics. It sets no cookies, stores nothing on your device and does not follow you across sites: it only counts page views, with details like the country, the device and the page you came from. We only see the totals, never who you are. Cloudflare handles this under its <a href=\"https://www.cloudflare.com/privacypolicy/\" rel=\"noopener\" target=\"_blank\">privacy policy</a>.",
+    "pt": "Para saber quantas pessoas visitam o site e quais páginas leem, usamos o Cloudflare Web Analytics. Ele não grava cookies, não guarda nada no seu aparelho e não segue você por outros sites: só conta as visualizações de página, com dados como o país, o aparelho e a página de onde você veio. Nós só vemos os totais, nunca quem você é. A Cloudflare trata esses dados segundo a sua <a href=\"https://www.cloudflare.com/privacypolicy/\" rel=\"noopener\" target=\"_blank\">política de privacidade</a>."
    }
   },
   {
@@ -33,11 +41,12 @@
    "id": "services",
    "h": {"en": "Other services your browser talks to", "pt": "Outros serviços com que o seu navegador conversa"},
    "p": {
-    "en": "Some parts of the site load data from other services. When they do, your browser connects to them directly, so they receive the technical details every web request carries, such as your IP address and browser type. We receive nothing from them.",
-    "pt": "Algumas partes do site carregam dados de outros serviços. Quando isso acontece, o seu navegador se conecta diretamente a eles, que recebem os dados técnicos de qualquer acesso à web, como o seu endereço IP e o tipo de navegador. Nós não recebemos nada deles."
+    "en": "Some parts of the site load data from other services. When they do, your browser connects to them directly, so they receive the technical details every web request carries, such as your IP address and browser type. Apart from the visit totals above, we receive nothing from them.",
+    "pt": "Algumas partes do site carregam dados de outros serviços. Quando isso acontece, o seu navegador se conecta diretamente a eles, que recebem os dados técnicos de qualquer acesso à web, como o seu endereço IP e o tipo de navegador. Fora os totais de visitas citados acima, não recebemos nada deles."
    },
    "list": [
     {"en": "<strong>GitHub Pages</strong> hosts the site. GitHub may log visits for security, as its <a href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\" rel=\"noopener\" target=\"_blank\">privacy statement</a> explains.", "pt": "<strong>GitHub Pages</strong> hospeda o site. O GitHub pode registrar acessos por segurança, como explica a sua <a href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\" rel=\"noopener\" target=\"_blank\">declaração de privacidade</a>."},
+    {"en": "<strong>Cloudflare</strong> counts the visits, as described above.", "pt": "<strong>Cloudflare</strong> conta as visitas, como explicado acima."},
     {"en": "<strong>Open-Meteo</strong> supplies the weather at the top of every page and the forecast on the weather page.", "pt": "<strong>Open-Meteo</strong> fornece o tempo no topo de todas as páginas e a previsão da página do tempo."},
     {"en": "<strong>Frankfurter</strong> supplies the Australian dollar rate at the top of every page (the European Central Bank's reference rate).", "pt": "<strong>Frankfurter</strong> fornece a cotação do dólar australiano no topo de todas as páginas (a taxa de referência do Banco Central Europeu)."},
     {"en": "<strong>OpenStreetMap</strong> supplies the map tiles, and <strong>cdnjs</strong> (Cloudflare) the map software, on pages with a map.", "pt": "<strong>OpenStreetMap</strong> fornece as imagens dos mapas, e o <strong>cdnjs</strong> (Cloudflare), o programa dos mapas, nas páginas que têm mapa."},

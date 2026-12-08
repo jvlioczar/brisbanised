@@ -57,6 +57,7 @@ HTML_LANG = {'en': 'en-AU', 'pt': 'pt-BR'}
 TODAY = date.today().isoformat()
 BIBLIOVERSE = {'@type': 'Organization', 'name': 'BiblioVerse', 'url': 'https://biblioverse.org', 'sameAs': ['https://www.linkedin.com/company/biblioverse.org']}
 VERSION = datetime.now().strftime('%Y%m%d%H%M')
+CF_TOKEN = '71dd6f5cdcaf46468f3d297d862b754f'  # Cloudflare Web Analytics (cookieless page counts); see the Privacy page
 
 
 # ================================================================ data ========
@@ -592,6 +593,7 @@ def footer(lang, path):
 <script src="{rel}data.js?v={VERSION}"></script>
 <script src="{rel}script.js?v={VERSION}"></script>
 <script defer src="{rel}sw-register.js?v={VERSION}"></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{{"token": "{CF_TOKEN}"}}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
 '''
