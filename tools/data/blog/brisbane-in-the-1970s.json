@@ -12,8 +12,8 @@
  },
  "image": "openverse:0ce33c92-affb-40ff-bb02-0f68415f92de",
  "intro": {
-  "en": "The 1970s were the decade Brisbane started to look like a modern city. The trams had made their last run in 1969, the first freeways and the Riverside Expressway arrived, office towers rose over the old skyline, and in January 1974 the river reminded everyone who was really in charge.\n\nHere is the decade in photos, in order, most of them kept by the Queensland State Archives. One postcard can only be dated to \"the 1970s\", so it comes at the end.",
-  "pt": "Os anos 70 foram a década em que Brisbane começou a ter cara de cidade moderna. Os bondes tinham feito a última viagem em 1969, chegaram as primeiras freeways e a Riverside Expressway, prédios de escritórios subiram por cima do velho horizonte, e em janeiro de 1974 o rio lembrou a todo mundo quem mandava de verdade.\n\nAqui está a década em fotos, em ordem, quase todas guardadas pelos Queensland State Archives. Um cartão-postal só tem a data \"anos 1970\", então fica no fim."
+  "en": "The 1970s were the decade Brisbane started to look like a modern city. The trams had made their last run in 1969, the first freeways and the Riverside Expressway arrived, office towers rose over the old skyline, and in January 1974 the river reminded everyone who was really in charge.\n\nHere is the decade in photos, in order, all of them kept by the Queensland State Archives.",
+  "pt": "Os anos 70 foram a década em que Brisbane começou a ter cara de cidade moderna. Os bondes tinham feito a última viagem em 1969, chegaram as primeiras freeways e a Riverside Expressway, prédios de escritórios subiram por cima do velho horizonte, e em janeiro de 1974 o rio lembrou a todo mundo quem mandava de verdade.\n\nAqui está a década em fotos, em ordem, todas guardadas pelos Queensland State Archives."
  },
  "items": [
   {
@@ -72,6 +72,36 @@
     {
      "t": "Trams in Brisbane — Wikipedia",
      "u": "https://en.wikipedia.org/wiki/Trams_in_Brisbane"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "1972: lawns and a fountain at King George Square",
+    "pt": "1972: gramado e chafariz na King George Square"
+   },
+   "text": {
+    "en": "A sunny day in King George Square: people sit on the rim of the round fountain, a child plays on the lawn and City Hall stands at right. The square kept a fountain until the drought of the mid-2000s, when it was taken out, and the redesign that opened in October 2009, built with a new busway station underneath, swapped the grass for paving that has been criticised as hot and short on shade.",
+    "pt": "Um dia de sol na King George Square: gente sentada na borda do chafariz redondo, uma criança brincando no gramado e a City Hall à direita. A praça teve chafariz até a seca de meados dos anos 2000, quando ele foi retirado, e a reforma inaugurada em outubro de 2009, feita junto com uma nova estação de ônibus no subsolo, trocou a grama por um piso criticado por ser quente e ter pouca sombra."
+   },
+   "image": "openverse:f1e71aa1-9ba3-4671-8605-a8c7da2d460b",
+   "place_slug": "king-george-square",
+   "sources": [
+    {
+     "t": "Brisbane City, King George Square (1972) — Queensland State Archives",
+     "u": "https://www.flickr.com/photos/60455048@N02/50586406642"
+    },
+    {
+     "t": "Metropolitan (item ITM1871781) — Queensland State Archives",
+     "u": "https://www.archivessearch.qld.gov.au/items/ITM1871781"
+    },
+    {
+     "t": "King George Square — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/King_George_Square"
+    },
+    {
+     "t": "Dry argument that turned 'King George Hotplate' into an urban desert — InQueensland",
+     "u": "https://www.indailyqld.com.au/news/archive/2022/11/02/a-dry-argument-how-the-king-george-hotplate-became-south-banks-ugly-step-brother"
     }
    ]
   },
@@ -521,32 +551,6 @@
     {
      "t": "Brisbane City (item ITM1850422) — Queensland State Archives",
      "u": "https://www.archivessearch.qld.gov.au/items/ITM1850422"
-    }
-   ]
-  },
-  {
-   "title": {
-    "en": "1970s: lawns and a fountain at King George Square",
-    "pt": "Anos 1970: gramado e chafariz na King George Square"
-   },
-   "text": {
-    "en": "On this postcard, City Hall looks out over lawns and a round fountain. The square kept a fountain until the drought of the mid-2000s, when it was taken out, and the redesign that opened in October 2009, built with a new busway station underneath, swapped the grass for paving that has been criticised as hot and short on shade.",
-    "pt": "Neste cartão-postal, a City Hall dá para um gramado e um chafariz redondo. A praça teve chafariz até a seca de meados dos anos 2000, quando ele foi retirado, e a reforma inaugurada em outubro de 2009, feita junto com uma nova estação de ônibus no subsolo, trocou a grama por um piso criticado por ser quente e ter pouca sombra."
-   },
-   "image": "openverse:ce034ba5-5c81-4e72-bd98-a41a8fde26ce",
-   "place_slug": "king-george-square",
-   "sources": [
-    {
-     "t": "Brisbane City Hall and King George Square, Brisbane - 1970s — Flickr",
-     "u": "https://www.flickr.com/photos/70994841@N07/44680627104"
-    },
-    {
-     "t": "King George Square — Wikipedia",
-     "u": "https://en.wikipedia.org/wiki/King_George_Square"
-    },
-    {
-     "t": "Dry argument that turned 'King George Hotplate' into an urban desert — InQueensland",
-     "u": "https://www.indailyqld.com.au/news/archive/2022/11/02/a-dry-argument-how-the-king-george-hotplate-became-south-banks-ugly-step-brother"
     }
    ]
   }

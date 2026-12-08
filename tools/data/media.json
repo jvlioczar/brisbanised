@@ -4476,5 +4476,15 @@
   "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
   "source": "https://www.flickr.com/photos/60455048@N02/50586032402",
   "site": "Flickr"
+ },
+ "openverse:f1e71aa1-9ba3-4671-8605-a8c7da2d460b": {
+  "src": "images/media/openverse-f1e71aa1-9ba3-4671-8605-a8c7da2d460b.webp",
+  "w": 1000,
+  "h": 665,
+  "author": "Queensland State Archives",
+  "license": "Public domain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://www.flickr.com/photos/60455048@N02/50586406642",
+  "site": "Flickr"
  }
 }
