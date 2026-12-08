@@ -1105,14 +1105,26 @@ a.hs-k{color:#a9b4d8}
 .aw-group h2 small{font-size:.95rem;opacity:.7;margin-left:4px}
 .aw-arts{--gcol:#ffb4d9}.aw-community{--gcol:var(--mint)}.aw-business{--gcol:var(--sun)}.aw-environment{--gcol:var(--sky)}.aw-young{--gcol:var(--orange)}
 .aw-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;margin:14px 0 30px}
-.aw-card{background:var(--tint);border-radius:var(--r);padding:18px 20px;display:flex;flex-direction:column;gap:8px;border-top:6px solid var(--gcol,var(--sky))}
-.aw-card h3{margin:0;font-size:1.2rem;line-height:1.2}
+.aw-grid{align-items:start}
+.aw-card{background:var(--tint);border-radius:var(--r);padding:14px 16px;display:flex;flex-direction:column;gap:6px}
+.aw-top{display:flex;align-items:center;gap:12px}
+.aw-top svg{flex:none;width:40px;height:40px;padding:9px;border-radius:50%;background:var(--gcol,var(--sky));color:var(--navy)}
+.aw-card h3{margin:0;font-size:1.08rem;line-height:1.25}
+.aw-what{margin:0;font-size:.95rem}
+.aw-more>summary{list-style:none;cursor:var(--hand,pointer);align-self:flex-start;display:inline-flex;align-items:center;gap:8px;font-size:.84rem;color:var(--ink-2);padding:5px 13px;border-radius:var(--blob);background:rgba(27,46,106,.07);width:max-content}
+.aw-more>summary::-webkit-details-marker{display:none}
+.aw-more>summary::after{content:'+';font-size:1rem;line-height:1}
+.aw-more[open]>summary::after{content:'−'}
+.aw-more>summary:hover{color:var(--ink)}
+[data-theme="dark"] .aw-more>summary{background:rgba(255,255,255,.09)}
+.aw-more[open]{display:flex;flex-direction:column;gap:8px}
+.aw-more[open]>summary{margin-bottom:4px}
 .aw-what{margin:0}
 .aw-facts{margin:2px 0 0;display:grid;gap:4px;font-size:.92rem}
 .aw-facts div{display:grid;grid-template-columns:7.5em 1fr;gap:8px}
 .aw-facts dt{color:var(--muted);text-transform:uppercase;letter-spacing:.06em;font-size:.72rem;padding-top:.2em}
 .aw-facts dd{margin:0}
-.aw-link{font-weight:700;margin-top:auto}
+.aw-link{font-weight:700}
 .aw-ended{align-self:flex-start;font-size:.75rem;letter-spacing:.05em;text-transform:uppercase;background:var(--paper-2);color:var(--muted);padding:3px 9px;border-radius:99px}
 .aw-card.is-ended{opacity:.85}
 .aw-card .sources{margin-top:2px}

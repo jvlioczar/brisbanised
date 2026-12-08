@@ -223,6 +223,7 @@ EXTRA = {  # labels used only by the generator
     'aw_ended': {'en': 'No longer held', 'pt': 'Não acontece mais'},
     'aw_last': {'en': 'last held', 'pt': 'última edição'},
     'aw_site': {'en': 'Official site', 'pt': 'Site oficial'},
+    'aw_more': {'en': 'Details', 'pt': 'Detalhes'},
     'on_net': {'en': 'Brisbanised on', 'pt': 'Brisbanised no'},
     'chapter': {'en': 'Chapter', 'pt': 'Capítulo'},
     'related': {'en': 'You might also like', 'pt': 'Veja também'},
@@ -2155,6 +2156,10 @@ def follow_page(lang):
     page(lang, path, key, title, desc, page_head(lang, path, key, esc(nav_label(key, lang)), esc(desc), f'<nav class="jump">{toc}</nav>') + f'<div class="wrap ig-page">{main}</div>')
 
 
+AW_ICON = ('<path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4zM17 6h3v1a3 3 0 0 1-3 3M7 6H4v1a3 3 0 0 0 3 3" '
+           'fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>')
+
+
 def awards_page(lang):
     """Awards and prizes in Brisbane, in groups, each with who runs it, who can enter, the prize, when and its sources."""
     key = 'awards'
@@ -2172,8 +2177,9 @@ def awards_page(lang):
             last = f' · {L("aw_last", lang)} {a["last"]}' if a.get('last') else ''
             badge = f'<span class="aw-ended">{esc(L("aw_ended", lang) + last)}</span>' if ended else ''
             link = f'<a class="aw-link" href="{esc(a["url"])}" rel="noopener nofollow" target="_blank">{esc(L("aw_site", lang))} ↗</a>' if a.get('url') else ''
-            cards += (f'<article class="aw-card{" is-ended" if ended else ""}" id="{a["slug"]}"><h3>{esc(T(a["name"], lang))}</h3>{badge}'
-                      f'<p class="aw-what">{esc(T(a["what"], lang))}</p><dl class="aw-facts">{rows}</dl>{link}{sources_block(a.get("sources"), lang)}</article>')
+            cards += (f'<article class="aw-card{" is-ended" if ended else ""}" id="{a["slug"]}"><div class="aw-top"><svg viewBox="0 0 24 24" aria-hidden="true">{AW_ICON}</svg>'
+                      f'<h3>{esc(T(a["name"], lang))}</h3></div>{badge}<p class="aw-what">{esc(T(a["what"], lang))}</p>'
+                      f'<details class="aw-more"><summary>{esc(L("aw_more", lang))}</summary><dl class="aw-facts">{rows}</dl>{link}{sources_block(a.get("sources"), lang)}</details></article>')
         toc += f'<a href="#{g["id"]}">{esc(T(g["name"], lang))}</a>'
         secs += (f'<section class="aw-group aw-{g["id"]}" id="{g["id"]}"><h2>{esc(T(g["name"], lang))} <small>{len(g["awards"])}</small></h2>'
                  f'{paras(g.get("desc"), lang)}<div class="aw-grid">{cards}</div></section>')
