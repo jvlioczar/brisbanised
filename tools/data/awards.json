@@ -831,6 +831,49 @@
      ]
     },
     {
+     "slug": "courier-mail-power-100",
+     "name": {
+      "en": "The Courier-Mail Power 100",
+      "pt": "The Courier-Mail Power 100"
+     },
+     "status": "active",
+     "what": {
+      "en": "The Courier-Mail's ranked list of the 100 most powerful and influential Queenslanders, from politics and unions to business and culture, chosen by the paper's editors. It comes with lists by sector, such as education and property. Editions came out in 2018, 2022 and 2026.",
+      "pt": "A lista da Courier-Mail com as 100 pessoas mais poderosas e influentes de Queensland, em ordem, da política e dos sindicatos aos negócios e à cultura, escolhidas pela redação do jornal. Vem acompanhada de listas por setor, como educação e mercado imobiliário. Saíram edições em 2018, 2022 e 2026."
+     },
+     "org": {
+      "en": "The Courier-Mail",
+      "pt": "The Courier-Mail"
+     },
+     "who": {
+      "en": "Influential Queenslanders from any field",
+      "pt": "Pessoas influentes de Queensland, de qualquer área"
+     },
+     "url": "https://www.couriermail.com.au/news/queensland/qld-politics/power-list-why-annastacia-palaszczuk-is-not-qlds-most-powerful-person/news-story/d053ea9a31481456242179f01e2c9dd6",
+     "sources": [
+      {
+       "t": "Top 100 Power List — The Courier-Mail on LinkedIn",
+       "u": "https://au.linkedin.com/posts/couriermail.com.au_director-union-queensland-activity-6976389905388093440-TwU8"
+      },
+      {
+       "t": "Queensland education power list — UQ School of Education",
+       "u": "https://education.uq.edu.au/article/2022/09/queensland-education-power-list"
+      },
+      {
+       "t": "2026 Women to Watch in AI & Machine Learning — Women in Digital",
+       "u": "https://womenindigital.org/2026-women-to-watch-in-ai-machine-learning/"
+      },
+      {
+       "t": "This power list speaks volumes — Mister Brisbane",
+       "u": "https://misterbrisbane.substack.com/p/this-power-list-speaks-volumes"
+      },
+      {
+       "t": "Courier Mail: Qld's 60 most powerful property players — Joe Adsett",
+       "u": "https://www.joeadsett.com.au/media/courier-mail-qlds-60-most-powerful-property-players"
+      }
+     ]
+    },
+    {
      "slug": "abc-best-suburb",
      "name": {
       "en": "ABC's Search for Greater Brisbane's Best Suburb",
