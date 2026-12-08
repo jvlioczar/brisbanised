@@ -31,7 +31,7 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 (function(){try{if(/bot|crawl|spider|slurp|lighthouse|facebookexternalhit|embedly|preview/i.test(navigator.userAgent))return;var cur=document.documentElement.lang.slice(0,2),p=null;try{p=localStorage.getItem('bne-lang')}catch(e){}if(!p){var L=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];for(var i=0;i<L.length&&!p;i++){var b=String(L[i]).slice(0,2).toLowerCase();if(b==='pt'||b==='en')p=b}if(!/^\/(pt\/)?(index\.html)?$/.test(location.pathname))return;if(document.referrer.indexOf(location.origin+'/')===0)return;p=p||'en'}if(p!==cur){var a=document.querySelector('link[rel=alternate][hreflang="'+(p==='en'?'en-AU':'pt-BR')+'"]');if(a){var u=new URL(a.getAttribute('href'));if(u.pathname!==location.pathname)location.replace(u.pathname+location.search+location.hash)}}}catch(e){}})();</script>
 <link rel="preload" href="../../fonts/Basteleur-Bold.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
 <link rel="preload" href="../../fonts/Questrial-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
-<link href="../../styles.css?v=202612081006" rel="stylesheet"/>
+<link href="../../styles.css?v=202612081024" rel="stylesheet"/>
 
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Cobra-de-olhos-pequenos","description":"Preta e brilhante, de olhos escuros minúsculos e barriga rosada que, ao contrário da cobra-preta-de-barriga-vermelha, não aparece nos flancos.","url":"https://brisbanised.com/pt/fauna/eastern-small-eyed-snake.html","inLanguage":"pt-BR","about":{"@type":"Taxon","name":"Cryptophis nigrescens","alternateName":"Cobra-de-olhos-pequenos"},"image":"https://brisbanised.com/images/media/cryptophis-nigrescens-227024187.webp"}</script>
 </head>
@@ -90,8 +90,8 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 
   </div>
 </footer>
-<script src="../../data.js?v=202612081006"></script>
-<script src="../../script.js?v=202612081006"></script>
-<script defer src="../../sw-register.js?v=202612081006"></script>
+<script src="../../data.js?v=202612081024"></script>
+<script src="../../script.js?v=202612081024"></script>
+<script defer src="../../sw-register.js?v=202612081024"></script>
 </body>
 </html>

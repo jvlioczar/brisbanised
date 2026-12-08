@@ -2141,7 +2141,7 @@ def follow_page(lang):
         toc += f'<a href="#{g["id"]}">{esc(T(g["name"], lang))}</a>'
         secs += (f'<section class="ig-group ig-{g["id"]}" id="{g["id"]}"><h2>{esc(T(g["name"], lang))} <small>{len(g["accounts"])}</small></h2>'
                  f'{paras(g.get("desc"), lang)}<ul class="ig-grid">{cards}</ul></section>')
-    main = secs + paras(IG.get('note'), lang) + sources_block(IG.get('sources'), lang) + checked_line(IG.get('checked', TODAY), lang)
+    main = secs + paras(IG.get('note'), lang) + checked_line(IG.get('checked', TODAY), lang)  # no sources: the links are public profiles
     page(lang, path, key, title, desc, page_head(lang, path, key, esc(nav_label(key, lang)), esc(desc), f'<nav class="jump">{toc}</nav>') + f'<div class="wrap ig-page">{main}</div>')
 
 

@@ -230,8 +230,8 @@
     "pt": "Artistas musicais"
    },
    "desc": {
-    "en": "Active artists and bands from the Music artists page, with the official account recorded on Wikidata.",
-    "pt": "Artistas e bandas em atividade da página Artistas musicais, com a conta oficial registrada no Wikidata."
+    "en": "Active artists and bands from the Music artists page.",
+    "pt": "Artistas e bandas em atividade da página Artistas musicais."
    },
    "accounts": [
     {
@@ -450,11 +450,5 @@
   "en": "Only accounts about Brisbane and its region, with four exceptions: the official tourism accounts of the Sunshine Coast, the Gold Coast, Queensland and Australia. Links open Instagram.",
   "pt": "Só contas sobre Brisbane e região, com quatro exceções: as contas oficiais de turismo da Sunshine Coast, da Gold Coast, de Queensland e da Austrália. Os links abrem o Instagram."
  },
- "sources": [
-  {
-   "t": "Instagram accounts of the music artists — Wikidata",
-   "u": "https://www.wikidata.org/wiki/Property:P2003"
-  }
- ],
  "checked": "2026-12-08"
 }
