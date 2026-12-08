@@ -336,6 +336,17 @@
       },
       {
         "name": {
+          "en": "Capturing Brisbane",
+          "pt": "Capturing Brisbane"
+        },
+        "url": "https://www.capturingbrisbane.com",
+        "desc": {
+          "en": "Historian Brian Rough's guide to the commercial photographers who worked in Brisbane from 1855 to 1901, with their biographies and an index of photographers and studios. Supported by Brisbane City Council.",
+          "pt": "O guia do historiador Brian Rough sobre os fotógrafos comerciais que trabalharam em Brisbane de 1855 a 1901, com as biografias e um índice de fotógrafos e estúdios. Com apoio da prefeitura de Brisbane."
+        }
+      },
+      {
+        "name": {
           "en": "Cultural Attractions of Australia: Brisbane",
           "pt": "Cultural Attractions of Australia: Brisbane"
         },

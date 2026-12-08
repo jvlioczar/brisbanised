@@ -1,6 +1,6 @@
 {
  "group": "extra",
- "checked": "2026-11-30",
+ "checked": "2026-12-08",
  "people": [
   {
    "name": "Wayne Goss",
@@ -837,6 +837,82 @@
     {
      "t": "Supercar Blondie: the social media mega star leaving online trolls in the rear-view mirror — The National",
      "u": "https://www.thenationalnews.com/uae/transport/supercar-blondie-the-social-media-mega-star-leaving-online-trolls-in-the-rear-view-mirror-1.965008"
+    }
+   ]
+  },
+  {
+   "name": "Helen Taylor",
+   "slug": "helen-taylor",
+   "cat": "letters",
+   "born": 1941,
+   "died": 2006,
+   "role": {
+    "en": "Historian, known as \"the people's historian\"",
+    "pt": "Historiadora, conhecida como \"a historiadora do povo\""
+   },
+   "desc": {
+    "en": "Spent fourteen years as Brisbane City Council's historian, from 1990 to 2004, bringing the city's past to a wide audience through exhibitions, and became known as \"the people's historian\". She started the network of small museums and heritage places that is now the charity Brisbane Living Heritage. The council named its Lord Mayor's award for local history after her.",
+    "pt": "Foi historiadora da prefeitura de Brisbane por catorze anos, de 1990 a 2004, levando o passado da cidade ao grande público com exposições, e ficou conhecida como \"a historiadora do povo\". Criou a rede de pequenos museus e lugares históricos que hoje é a entidade Brisbane Living Heritage. A prefeitura deu o nome dela ao prêmio de história local do Lord Mayor."
+   },
+   "tie": {
+    "en": "Brisbane City Council's historian from 1990 to 2004",
+    "pt": "Historiadora da prefeitura de Brisbane de 1990 a 2004"
+   },
+   "links": [
+    {
+     "t": "Brisbane Living Heritage",
+     "u": "https://www.brisbanelivingheritage.org/brisbane-city-council-25-years-heritage"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Editorial, Queensland Review vol. 15 no. 2 (2008) — Cambridge University Press",
+     "u": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/2F6F4951F097808C356A326050AB6CD0/S1321816600004736a.pdf/editorial.pdf"
+    },
+    {
+     "t": "25 Years, One Partnership — Brisbane Living Heritage",
+     "u": "https://www.brisbanelivingheritage.org/brisbane-city-council-25-years-heritage"
+    },
+    {
+     "t": "Capturing Brisbane: Introduction — Capturing Brisbane",
+     "u": "https://www.capturingbrisbane.com/introduction"
+    }
+   ]
+  },
+  {
+   "name": "Brian Rough",
+   "slug": "brian-rough",
+   "cat": "letters",
+   "role": {
+    "en": "Historian and author",
+    "pt": "Historiador e escritor"
+   },
+   "desc": {
+    "en": "Wrote Capturing Brisbane: The City's First Photographers, 1855 to 1901, which tells the stories of the commercial photographers who worked in Brisbane in its first decades, with a companion website of their biographies. The research won him the Lord Mayor's Helen Taylor Research Award for Local History in 2019.",
+    "pt": "Escreveu Capturing Brisbane: The City's First Photographers, 1855 to 1901, que conta a história dos fotógrafos comerciais que trabalharam em Brisbane nas primeiras décadas da cidade, com um site que reúne as biografias deles. A pesquisa recebeu o prêmio de história local Lord Mayor's Helen Taylor Research Award em 2019."
+   },
+   "tie": {
+    "en": "A Brisbane historian; the council backed his book and hosted his talks in its libraries",
+    "pt": "Historiador de Brisbane; a prefeitura apoiou o livro e levou as palestras dele às bibliotecas"
+   },
+   "links": [
+    {
+     "t": "Capturing Brisbane",
+     "u": "https://www.capturingbrisbane.com"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Capturing Brisbane: Introduction — Capturing Brisbane",
+     "u": "https://www.capturingbrisbane.com/introduction"
+    },
+    {
+     "t": "Meet Brian Rough, Inala Library — Brisbane City Council on Eventbrite",
+     "u": "https://www.eventbrite.com.au/e/meet-brian-rough-inala-library-tickets-343685180627"
+    },
+    {
+     "t": "Capturing Brisbane: City's First Photographers — AbeBooks",
+     "u": "https://www.abebooks.com/book-search/title/capturing-brisbane-citys-first-photographers/author/rough-brian/used/"
     }
    ]
   }
