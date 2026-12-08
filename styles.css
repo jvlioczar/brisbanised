@@ -159,6 +159,7 @@ html.seen .curtain{display:none}
   .ng-solo a{padding:9px 2px;font-size:1.15rem;font-family:var(--display);font-weight:700}
   .ng-solo a.on{background:none;color:var(--link)}
 }
+@media (min-width:600px) and (max-width:1100px){.ng-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(var(--rows,8),auto);grid-auto-flow:column;column-gap:28px}}
 @media (max-width:480px){:root{--head:66px}.logo b{font-size:1.32rem}.logo-mark{height:30px}.tools{gap:5px}.theme,.menu-btn,.ss-btn{width:34px;height:34px}.top-in{gap:8px}}
 
 /* page head: coloured band per category */
