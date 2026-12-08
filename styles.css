@@ -108,7 +108,6 @@ html.seen .curtain{display:none}
 .ng-menu::before{content:'';position:absolute;left:0;right:0;top:-12px;height:12px}
 .ng.open .ng-menu{opacity:1;visibility:visible;transform:translate(-50%,0);transition:opacity .18s,transform .18s}
 .ng-links{display:grid;grid-template-columns:repeat(2,max-content);grid-template-rows:repeat(var(--rows,8),auto);grid-auto-flow:column;column-gap:6px}
-.ng-live .ng-menu{left:auto;right:0;transform:translateY(6px)}.ng-live.open .ng-menu{transform:none}
 .ng-menu a{display:block;color:var(--navy);padding:8px 10px;border-radius:var(--r-s);font-size:.95rem;white-space:nowrap}
 .ng-menu a:hover{background:rgba(27,46,106,.09);text-decoration:none}
 .ng-menu a.on{background:var(--navy);color:#fff}
@@ -151,7 +150,7 @@ html.seen .curtain{display:none}
   .ngt::before{content:'';width:12px;height:12px;border-radius:40% 60% 55% 45%;background:var(--pcol);flex:none}
   .ngt{pointer-events:none;justify-content:flex-start;padding:6px 2px;font-family:var(--display);font-weight:700;font-size:1.25rem;background:none!important;color:var(--ink)!important}
   .ngt .chev{display:none}
-  .ng-menu,.ng-live .ng-menu{position:static;transform:none;opacity:1;visibility:visible;min-width:0;padding:0;background:none}
+  .ng-menu{position:static;transform:none;opacity:1;visibility:visible;min-width:0;padding:0;background:none}
   .ng-links{display:flex;flex-direction:column}
   .ng-menu a{color:var(--ink);font-size:1.05rem;padding:9px 2px}
   .ng-menu a:hover{background:var(--tint)}
