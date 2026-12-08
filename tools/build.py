@@ -2598,7 +2598,7 @@ def check_people():
         for k in ('role', 'desc'):
             if not all((x.get(k) or {}).get(lg) for lg in LANGS):
                 out.append(f'people/{s}: {k} missing a language')
-        if len(x.get('sources') or []) < 2:
+        if len(x.get('sources') or []) < (1 if x.get('one_source') else 2):  # one_source: a written reason why a single source is accepted
             out.append(f'people/{s}: fewer than 2 sources')
     return out
 

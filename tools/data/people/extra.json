@@ -915,6 +915,36 @@
      "u": "https://www.abebooks.com/book-search/title/capturing-brisbane-citys-first-photographers/author/rough-brian/used/"
     }
    ]
+  },
+  {
+   "name": "Robert Noffke",
+   "slug": "robert-noffke",
+   "cat": "letters",
+   "role": {
+    "en": "Brisbane City Council photographer and archivist",
+    "pt": "Fotógrafo e arquivista da prefeitura de Brisbane"
+   },
+   "desc": {
+    "en": "Joined Brisbane City Council in 1968 as a teenage clerk, trained as a cadet photographer and became the city's official photographer; when the council's photography unit closed in 2000 he moved to the Brisbane City Archives. His more than 250,000 photos include Elton John meeting Lord Mayor Roy Harvey in 1982, Princess Diana arriving at City Hall in 1983 and the repainting of the Story Bridge in 1994. He retired in 2021 after 53 years.",
+    "pt": "Entrou na prefeitura de Brisbane em 1968, ainda adolescente, como auxiliar administrativo, virou fotógrafo aprendiz e depois o fotógrafo oficial da cidade; quando o setor de fotografia fechou, em 2000, foi para o Brisbane City Archives. Entre as mais de 250 mil fotos dele estão Elton John com o prefeito Roy Harvey em 1982, a princesa Diana chegando à City Hall em 1983 e a repintura da Story Bridge em 1994. Aposentou-se em 2021, depois de 53 anos."
+   },
+   "tie": {
+    "en": "Spent 53 years at Brisbane City Council, as photographer and then archivist",
+    "pt": "Passou 53 anos na prefeitura de Brisbane, como fotógrafo e depois arquivista"
+   },
+   "links": [
+    {
+     "t": "ABC News",
+     "u": "https://www.abc.net.au/news/2021-12-02/brisbane-city-photographer-retires-after-53-years/100666026"
+    }
+   ],
+   "one_source": "Only the ABC has written about his career; added at the editor's request (2026-12-08).",
+   "sources": [
+    {
+     "t": "Princess Diana, Elton John and Brisbane: Council photographer Robert Noffke retires after 53 years — ABC News",
+     "u": "https://www.abc.net.au/news/2021-12-02/brisbane-city-photographer-retires-after-53-years/100666026"
+    }
+   ]
   }
  ]
 }
