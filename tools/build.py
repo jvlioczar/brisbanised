@@ -208,9 +208,9 @@ DIRS = {'place': {'en': 'places', 'pt': 'pt/lugares'}, 'event': {'en': 'events',
         'itinerary': {'en': 'itineraries', 'pt': 'pt/roteiros'}, 'timeline': {'en': 'timelines', 'pt': 'pt/linhas-do-tempo'}}
 ITEMS = {'place': PLACES, 'event': EVENTS, 'post': POSTS, 'wildlife': ANIMAL_LIST, 'flora': PLANT_LIST, 'suburb': LOCS, 'beyond': NBS, 'council': GEO['lgas'], 'major': MAJOR_LIST, 'itinerary': TOURS, 'timeline': TL_THEMES}
 NAV_GROUPS = {
-    'know': ['numbers', 'history', 'timelines', 'facts', 'heritage', 'geography', 'buildings', 'people', 'music', 'awards', 'climate', 'wildlife', 'flora', 'sites', 'follow'],
-    'do': ['visit', 'itineraries', 'places', 'parks', 'beaches', 'lookouts', 'museums', 'art', 'entertainment', 'dining', 'shopping', 'sport', 'skate', 'dogs', 'events', 'bucket', 'roadtrip', 'map'],
-    'live': ['live', 'calendar', 'transport', 'driving', 'weather', 'work', 'education', 'taxes', 'documents', 'waste', 'news'],
+    'know': ['numbers', 'facts', 'history', 'timelines', 'heritage', 'geography', 'buildings', 'people', 'music', 'awards', 'climate', 'wildlife', 'flora', 'sites', 'follow'],
+    'do': ['visit', 'map', 'bucket', 'itineraries', 'roadtrip', 'places', 'parks', 'beaches', 'lookouts', 'museums', 'art', 'entertainment', 'events', 'dining', 'shopping', 'sport', 'skate', 'dogs'],
+    'live': ['live', 'weather', 'calendar', 'news', 'transport', 'driving', 'waste', 'work', 'education', 'documents', 'taxes'],
 }
 PILLAR_OF = {k: p for p, ks in NAV_GROUPS.items() for k in ks}
 
@@ -502,7 +502,7 @@ def nav_links(lang, path, current):
         active = ' on' if current in keys else ''
         out.append(f'<div class="ng ng-{pillar}{active}" data-group>'
                    f'<button class="ngt" type="button" aria-expanded="false" aria-controls="ng-{pillar}">{esc(T(UI["pillars"][pillar], lang))}{CHEVRON}</button>'
-                   f'<div class="ng-menu" id="ng-{pillar}"><div class="ng-links">{links}</div></div></div>')
+                   f'<div class="ng-menu" id="ng-{pillar}"><div class="ng-links" style="--rows:{(len(keys) + 1) // 2}">{links}</div></div></div>')
     for k in ('blog', 'about'):
         out.append(f'<div class="ng ng-solo ng-{k}"><a href="{rel}{ROUTES[k][lang]}"{" class=\"on\"" if k == current else ""}>{esc(nav_label(k, lang))}</a></div>')
     return ''.join(out)
