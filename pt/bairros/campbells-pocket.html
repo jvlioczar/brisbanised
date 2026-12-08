@@ -31,7 +31,7 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 (function(){try{if(/bot|crawl|spider|slurp|lighthouse|facebookexternalhit|embedly|preview/i.test(navigator.userAgent))return;var cur=document.documentElement.lang.slice(0,2),p=null;try{p=localStorage.getItem('bne-lang')}catch(e){}if(!p){var L=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];for(var i=0;i<L.length&&!p;i++){var b=String(L[i]).slice(0,2).toLowerCase();if(b==='pt'||b==='en')p=b}if(!/^\/(pt\/)?(index\.html)?$/.test(location.pathname))return;if(document.referrer.indexOf(location.origin+'/')===0)return;p=p||'en'}if(p!==cur){var a=document.querySelector('link[rel=alternate][hreflang="'+(p==='en'?'en-AU':'pt-BR')+'"]');if(a){var u=new URL(a.getAttribute('href'));if(u.pathname!==location.pathname)location.replace(u.pathname+location.search+location.hash)}}}catch(e){}})();</script>
 <link rel="preload" href="../../fonts/Basteleur-Bold.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
 <link rel="preload" href="../../fonts/Questrial-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
-<link href="../../styles.css?v=202612082026" rel="stylesheet"/>
+<link href="../../styles.css?v=202612082059" rel="stylesheet"/>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"/><script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Place","name":"Campbells Pocket","url":"https://brisbanised.com/pt/bairros/campbells-pocket.html","description":"Campbells Pocket é uma localidade rural da City of Moreton Bay, a cerca de 49 km a noroeste do centro de Brisbane em linha reta. No Censo de 2021 tinha 77 moradores, a 92ª localidade mais populosa das 94 da prefeitura com contagem.","address":{"@type":"PostalAddress","addressLocality":"Campbells Pocket","postalCode":"4521","addressRegion":"QLD","addressCountry":"AU"},"containedInPlace":{"@type":"AdministrativeArea","name":"City of Moreton Bay"},"geo":{"@type":"GeoCoordinates","latitude":-27.078,"longitude":152.8047}}</script>
 </head>
@@ -97,8 +97,8 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 
   </div>
 </footer>
-<script src="../../data.js?v=202612082026"></script>
-<script src="../../script.js?v=202612082026"></script>
-<script defer src="../../sw-register.js?v=202612082026"></script>
+<script src="../../data.js?v=202612082059"></script>
+<script src="../../script.js?v=202612082059"></script>
+<script defer src="../../sw-register.js?v=202612082059"></script>
 </body>
 </html>

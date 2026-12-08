@@ -31,7 +31,7 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 (function(){try{if(/bot|crawl|spider|slurp|lighthouse|facebookexternalhit|embedly|preview/i.test(navigator.userAgent))return;var cur=document.documentElement.lang.slice(0,2),p=null;try{p=localStorage.getItem('bne-lang')}catch(e){}if(!p){var L=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];for(var i=0;i<L.length&&!p;i++){var b=String(L[i]).slice(0,2).toLowerCase();if(b==='pt'||b==='en')p=b}if(!/^\/(pt\/)?(index\.html)?$/.test(location.pathname))return;if(document.referrer.indexOf(location.origin+'/')===0)return;p=p||'en'}if(p!==cur){var a=document.querySelector('link[rel=alternate][hreflang="'+(p==='en'?'en-AU':'pt-BR')+'"]');if(a){var u=new URL(a.getAttribute('href'));if(u.pathname!==location.pathname)location.replace(u.pathname+location.search+location.hash)}}}catch(e){}})();</script>
 <link rel="preload" href="../fonts/Basteleur-Bold.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
 <link rel="preload" href="../fonts/Questrial-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
-<link href="../styles.css?v=202612082026" rel="stylesheet"/>
+<link href="../styles.css?v=202612082059" rel="stylesheet"/>
 
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Common tree snake","description":"A slender, fast-moving snake, usually olive to green with a yellow belly, active by day in trees and shrubs.","url":"https://brisbanised.com/wildlife/common-tree-snake.html","inLanguage":"en-AU","about":{"@type":"Taxon","name":"Dendrelaphis punctulatus","alternateName":"Common tree snake"},"image":"https://brisbanised.com/images/media/green-tree-snake-andrewmercer-img07784.webp"}</script>
 </head>
@@ -90,8 +90,8 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 
   </div>
 </footer>
-<script src="../data.js?v=202612082026"></script>
-<script src="../script.js?v=202612082026"></script>
-<script defer src="../sw-register.js?v=202612082026"></script>
+<script src="../data.js?v=202612082059"></script>
+<script src="../script.js?v=202612082059"></script>
+<script defer src="../sw-register.js?v=202612082059"></script>
 </body>
 </html>

@@ -399,8 +399,8 @@
     "pt": "Pessoas"
    },
    "desc": {
-    "en": "Locals who post about Brisbane: creators, photographers, the Instagramers community and one very Brisbane meme page.",
-    "pt": "Gente daqui que posta sobre Brisbane: criadores, fotógrafos, a comunidade de instagramers e uma página de memes muito Brisbane."
+    "en": "Locals who post about Brisbane: creators, photographers, the Instagramers community, a craft and textile charity and one very Brisbane meme page.",
+    "pt": "Gente daqui que posta sobre Brisbane: criadores, fotógrafos, a comunidade de instagramers, uma ONG de artesanato e reaproveitamento de tecidos e uma página de memes muito Brisbane."
    },
    "accounts": [
     {
@@ -442,6 +442,10 @@
     {
      "h": "igersbrisbane",
      "n": "Igers Brisbane"
+    },
+    {
+     "h": "thenestcommunity",
+     "n": "The Nest Community"
     },
     {
      "h": "brisbaneaffirmations",

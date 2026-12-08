@@ -1,7 +1,7 @@
 {
  "intro": {
-  "en": "Most of Brisbane's awards are run or funded by Brisbane City Council and handed out by the Lord Mayor, usually at City Hall. Each card says who runs it, who can enter, what winners get and when, with its sources. Amounts are in Australian dollars.",
-  "pt": "A maioria dos prêmios de Brisbane é organizada ou bancada pela prefeitura e entregue pelo Lord Mayor, quase sempre na City Hall. Cada card diz quem organiza, quem pode participar, o que os vencedores ganham e quando, com as fontes. Os valores estão em dólares australianos (A$)."
+  "en": "Many of Brisbane's awards are run or funded by Brisbane City Council and handed out by the Lord Mayor, usually at City Hall. Each card says who runs it, who can enter, what winners get and when, with its sources. Amounts are in Australian dollars.",
+  "pt": "Muitos prêmios de Brisbane são organizados ou bancados pela prefeitura e entregues pelo Lord Mayor, quase sempre na City Hall. Cada card diz quem organiza, quem pode participar, o que os vencedores ganham e quando, com as fontes. Os valores estão em dólares australianos (A$)."
  },
  "groups": [
   {
@@ -253,6 +253,391 @@
      ]
     },
     {
+     "slug": "queens-wharf-brisbane-art-prize",
+     "name": {
+      "en": "Queen's Wharf Brisbane Art Prize",
+      "pt": "Queen's Wharf Brisbane Art Prize"
+     },
+     "status": "active",
+     "what": {
+      "en": "A prize for artworks that show what makes Brisbane and its surroundings unique. The finalists hang at Petrie Terrace Gallery and the winners are named at The Star, in Queen's Wharf.",
+      "pt": "Um prêmio para obras que mostram o que Brisbane e arredores têm de único. As finalistas ficam expostas na Petrie Terrace Gallery e as vencedoras são anunciadas no The Star, em Queen's Wharf."
+     },
+     "org": {
+      "en": "Royal Queensland Art Society (Brisbane Branch), with Queen's Wharf Brisbane and The Star Brisbane",
+      "pt": "Royal Queensland Art Society (núcleo de Brisbane), com Queen's Wharf Brisbane e The Star Brisbane"
+     },
+     "who": {
+      "en": "Artists who live in Queensland",
+      "pt": "Artistas que moram em Queensland"
+     },
+     "prize": {
+      "en": "A$20,000 first prize, from a A$30,000 prize pool (2026)",
+      "pt": "A$ 20 mil para o primeiro lugar, de um total de A$ 30 mil em prêmios (2026)"
+     },
+     "when": {
+      "en": "Entries close in June; in 2026 the winners were named in August and the finalists were shown until mid-September.",
+      "pt": "As inscrições fecham em junho; em 2026 as vencedoras saíram em agosto e a exposição das finalistas foi até meados de setembro."
+     },
+     "since": 2025,
+     "url": "https://rqas.com.au/event/qwbap-2026/",
+     "sources": [
+      {
+       "t": "QWBAP 2026 — Royal Queensland Art Society",
+       "u": "https://rqas.com.au/event/qwbap-2026/"
+      },
+      {
+       "t": "Vision splendid: Art prize captures Brisbane from all sides — InDaily Queensland",
+       "u": "https://www.indailyqld.com.au/inreview/visual-art/2026/08/19/vision-splendid-art-prize-captures-brisbane-from-all-sides"
+      },
+      {
+       "t": "Telling their story: inaugural art prize salutes the City of Brisbane — InDaily Queensland",
+       "u": "https://www.indailyqld.com.au/inreview/visual-art/2025/09/10/telling-their-story-inaugural-art-prize-salutes-the-city-of-brisbane"
+      },
+      {
+       "t": "Queen's Wharf Brisbane Art Prize 2026 — Visit Brisbane",
+       "u": "https://visit.brisbane.qld.au/whats-on/inner-city/eat-and-drink-events/queens-wharf-brisbane-art-prize-2026-40d5"
+      }
+     ]
+    },
+    {
+     "slug": "brisbane-rotary-art-show",
+     "name": {
+      "en": "Brisbane Rotary Art Show",
+      "pt": "Brisbane Rotary Art Show"
+     },
+     "status": "active",
+     "what": {
+      "en": "A big charity art show and sale in the foyer of Central Plaza One, on Queen Street, run for more than four decades by Brisbane's Rotary clubs, with prizes judged on opening night. It was formerly the Rotary Art Spectacular, and sales raise money for charities and Rotary projects.",
+      "pt": "Uma grande exposição e venda de arte beneficente no saguão do Central Plaza One, na Queen Street, feita há mais de quatro décadas pelos Rotary Clubs de Brisbane, com prêmios julgados na abertura. Antes se chamava Rotary Art Spectacular, e as vendas arrecadam dinheiro para instituições de caridade e projetos do Rotary."
+     },
+     "org": {
+      "en": "Brisbane's Rotary clubs",
+      "pt": "Rotary Clubs de Brisbane"
+     },
+     "who": {
+      "en": "Emerging and established Australian artists",
+      "pt": "Artistas australianos, iniciantes e consagrados"
+     },
+     "when": {
+      "en": "Two weeks in July, with the prizes presented at the opening.",
+      "pt": "Duas semanas em julho, com a entrega dos prêmios na abertura."
+     },
+     "url": "https://rotaryart.au/",
+     "sources": [
+      {
+       "t": "Brisbane Rotary Art Show — Brisbane Rotary Art Show",
+       "u": "https://rotaryart.au/"
+      },
+      {
+       "t": "Archer Davies wins 2026 Brisbane Rotary Art Show — Jan Murphy Gallery",
+       "u": "https://www.janmurphygallery.com.au/archer-davies-in-2026-brisbane-rotary-art-show/"
+      },
+      {
+       "t": "Rotary Art Spectacular — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Rotary_Art_Spectacular"
+      }
+     ]
+    },
+    {
+     "slug": "lethbridge-small-scale-art-award",
+     "name": {
+      "en": "Lethbridge Small-Scale Art Award",
+      "pt": "Lethbridge Small-Scale Art Award"
+     },
+     "status": "active",
+     "what": {
+      "en": "An open prize for small works, no bigger than 61 cm in any direction, in any 2D or 3D medium. The finalists are shown at Lethbridge Gallery in Paddington. It was first called the Lethbridge 10,000 and then the Lethbridge 20,000.",
+      "pt": "Um prêmio aberto para obras pequenas, de no máximo 61 cm em qualquer direção, em qualquer técnica 2D ou 3D. As finalistas são expostas na Lethbridge Gallery, em Paddington. Antes se chamou Lethbridge 10,000 e depois Lethbridge 20,000."
+     },
+     "org": {
+      "en": "Lethbridge Gallery, Paddington",
+      "pt": "Lethbridge Gallery, Paddington"
+     },
+     "who": {
+      "en": "Australian and international artists, emerging and established",
+      "pt": "Artistas australianos e estrangeiros, iniciantes e consagrados"
+     },
+     "prize": {
+      "en": "A$20,000, acquisitive (2026)",
+      "pt": "A$ 20 mil, com aquisição da obra (2026)"
+     },
+     "when": {
+      "en": "Entries close in late June; the winner is named in early August, when the finalists' exhibition opens.",
+      "pt": "As inscrições fecham no fim de junho; a vencedora sai no começo de agosto, na abertura da exposição das finalistas."
+     },
+     "since": 2010,
+     "url": "https://lethbridgegallery.com/microsite/lethbridge-small-scale-art-award-2026",
+     "sources": [
+      {
+       "t": "Lethbridge Small-Scale Art Award 2026 — Lethbridge Gallery",
+       "u": "https://lethbridgegallery.com/microsite/lethbridge-small-scale-art-award-2026"
+      },
+      {
+       "t": "Conditions of Entry — Lethbridge Gallery",
+       "u": "https://lethbridgegallery.com/microsite/lethbridge-small-scale-art-award-2026/terms"
+      },
+      {
+       "t": "Lethbridge 20,000 Small Scale Art Award — Art Prizes Planner",
+       "u": "https://www.art-prizes.com/ArtPrize/Lethbridge-20000-Small-Scale-Art-Award"
+      },
+      {
+       "t": "Lethbridge 20,000 Small Scale Art Award — Indulge Magazine",
+       "u": "https://indulgemagazine.net/lethbridge-art-award/"
+      }
+     ]
+    },
+    {
+     "slug": "artforce-brisbane-awards",
+     "name": {
+      "en": "Artforce Brisbane Awards",
+      "pt": "Artforce Brisbane Awards"
+     },
+     "status": "active",
+     "what": {
+      "en": "Awards for the best Artforce Brisbane artworks of the past year: the painted traffic signal boxes, Energex boxes and vinyl wraps around the city. Categories include the Lord Mayor's Award, Best Overall Traffic Signal Box, awards for kids and schools, and a People's Choice decided by public vote. Artforce itself started in 1999.",
+      "pt": "Prêmios para as melhores obras do Artforce Brisbane do último ano: as caixas de semáforo pintadas, as caixas da Energex e os adesivos espalhados pela cidade. Entre as categorias estão o Lord Mayor's Award, a melhor caixa de semáforo, prêmios para crianças e escolas e um voto popular (People's Choice). O Artforce existe desde 1999."
+     },
+     "org": {
+      "en": "Brisbane City Council",
+      "pt": "Prefeitura de Brisbane"
+     },
+     "who": {
+      "en": "Artforce Brisbane artists, from kids and schools to community groups",
+      "pt": "Artistas do Artforce Brisbane, de crianças e escolas a grupos comunitários"
+     },
+     "prize": {
+      "en": "Cash prizes (a A$4,600 pool in 2023)",
+      "pt": "Prêmios em dinheiro (A$ 4.600 no total em 2023)"
+     },
+     "when": {
+      "en": "An awards night at Brisbane City Hall, usually between February and May.",
+      "pt": "Uma noite de premiação na City Hall, em geral entre fevereiro e maio."
+     },
+     "url": "https://artforcebrisbane.com.au/awards",
+     "sources": [
+      {
+       "t": "Awards — Artforce Brisbane",
+       "u": "https://artforcebrisbane.com.au/awards"
+      },
+      {
+       "t": "Artforce award winners crowned — Lord Mayor of Brisbane",
+       "u": "https://www.adrianschrinner.com.au/media-announcements/artforce-award-winners-crowned/"
+      },
+      {
+       "t": "Creativity sparks Brisbane Artforce awards — Inside Local Government",
+       "u": "https://insidelocalgovernment.com.au/creativity-sparks-brisbane-artforce-awards/"
+      },
+      {
+       "t": "Infrastructure art for the win in Brisbane — Inside Local Government",
+       "u": "https://insidelocalgovernment.com.au/infrastructure-art-for-the-win-in-brisbane"
+      }
+     ]
+    },
+    {
+     "slug": "queensland-regional-art-awards",
+     "name": {
+      "en": "Queensland Regional Art Awards",
+      "pt": "Queensland Regional Art Awards"
+     },
+     "status": "active",
+     "what": {
+      "en": "A visual art prize for artists in regional, rural and remote Queensland, run from Brisbane: the winners are named at a gala in the city and the finalists are shown here before touring the state. Artists living in the Brisbane City Council area cannot enter.",
+      "pt": "Um prêmio de artes visuais para artistas do interior e de áreas remotas de Queensland, organizado em Brisbane: as vencedoras saem numa gala na cidade e as finalistas são expostas aqui antes de rodar o estado. Quem mora na área da prefeitura de Brisbane não pode participar."
+     },
+     "org": {
+      "en": "Flying Arts Alliance, based in Brisbane",
+      "pt": "Flying Arts Alliance, com sede em Brisbane"
+     },
+     "who": {
+      "en": "Artists living in Queensland outside the Brisbane City Council area",
+      "pt": "Artistas que moram em Queensland, fora da área da prefeitura de Brisbane"
+     },
+     "prize": {
+      "en": "A$326,800 in cash prizes, solo shows, residencies and professional development (2026)",
+      "pt": "A$ 326.800 em prêmios em dinheiro, exposições individuais, residências e capacitação (2026)"
+     },
+     "when": {
+      "en": "Entries open in August and close in September; the gala is in November.",
+      "pt": "As inscrições abrem em agosto e fecham em setembro; a gala é em novembro."
+     },
+     "url": "https://flyingarts.org.au/queensland-regional-art-awards/",
+     "sources": [
+      {
+       "t": "Queensland Regional Art Awards — Flying Arts Alliance",
+       "u": "https://flyingarts.org.au/queensland-regional-art-awards/"
+      },
+      {
+       "t": "Entries are now open for the 2026 Queensland Regional Art Awards — Flying Arts Alliance",
+       "u": "https://flyingarts.org.au/media-release-entries-are-now-open-for-the-2026-queensland-regional-art-awards/"
+      },
+      {
+       "t": "Queensland Regional Art Awards — Art Collector",
+       "u": "https://artcollector.net.au/art_prizes/queensland-regional-art-awards/"
+      },
+      {
+       "t": "Regional Art Awards on the road — RACQ",
+       "u": "https://www.racq.com.au/articles/road-trip/regional-art-awards-on-the-road"
+      }
+     ]
+    },
+    {
+     "slug": "australian-women-in-music-awards",
+     "name": {
+      "en": "Australian Women in Music Awards",
+      "pt": "Australian Women in Music Awards"
+     },
+     "status": "active",
+     "what": {
+      "en": "A ceremony, concert and conference held in Brisbane, honouring women and gender-diverse people in Australian music: artists, musicians, technicians, photographers, journalists and industry leaders. The 2024 and 2025 ceremonies were at The Fortitude Music Hall, and the 2026 awards moved to May 2027.",
+      "pt": "Cerimônia, show e conferência realizados em Brisbane que homenageiam mulheres e pessoas de gênero diverso na música australiana: artistas, músicos, técnicos, fotógrafos, jornalistas e líderes do setor. As cerimônias de 2024 e 2025 foram no The Fortitude Music Hall, e a edição de 2026 passou para maio de 2027."
+     },
+     "org": {
+      "en": "Australian Women in Music, a not-for-profit",
+      "pt": "Australian Women in Music, uma organização sem fins lucrativos"
+     },
+     "who": {
+      "en": "Women and gender-diverse people working in Australian music",
+      "pt": "Mulheres e pessoas de gênero diverso que trabalham na música australiana"
+     },
+     "when": {
+      "en": "Nominations open around April; the ceremony is usually in October. The 2026 awards will be presented on 27 May 2027.",
+      "pt": "As indicações abrem por volta de abril; a cerimônia costuma ser em outubro. Os prêmios de 2026 serão entregues em 27 de maio de 2027."
+     },
+     "since": 2018,
+     "url": "https://womeninmusicawards.com.au/",
+     "sources": [
+      {
+       "t": "Australian Women in Music Awards — Australian Women in Music",
+       "u": "https://womeninmusicawards.com.au/"
+      },
+      {
+       "t": "Australian Women in Music Awards announce finalists after record nominations — The Music Network",
+       "u": "https://themusicnetwork.com/news/australian-women-in-music-awards-announce-finalists-after-record-nominations"
+      },
+      {
+       "t": "2026 Australian Women in Music Awards finalists announced — Limelight",
+       "u": "https://limelight-arts.com.au/news/2026-australian-women-in-music-awards-finalists-announced/"
+      },
+      {
+       "t": "AWMA 2025 Awards Ceremony and Concert — Visit Brisbane",
+       "u": "https://visit.brisbane.qld.au/whats-on/inner-city/live-performances/awma-2025-awards-ceremony-and-concert-7a24"
+      },
+      {
+       "t": "Australian Women in Music Awards — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Australian_Women_in_Music_Awards"
+      }
+     ]
+    },
+    {
+     "slug": "queensland-music-awards",
+     "name": {
+      "en": "Queensland Music Awards",
+      "pt": "Queensland Music Awards"
+     },
+     "status": "active",
+     "what": {
+      "en": "Queensland's music industry awards, for artists, songs, albums and videos as well as venues, festivals and industry figures, in 20 genre and excellence categories plus People's Choice awards. It began as the Q Song Awards in 2006. Recent ceremonies were at The Fortitude Music Hall; in 2026 it went to the Gold Coast for the first time.",
+      "pt": "Os prêmios da indústria da música de Queensland, para artistas, músicas, álbuns e clipes, e também casas de show, festivais e profissionais do setor, em 20 categorias de gênero e excelência, mais os prêmios de voto popular. Começou como Q Song Awards em 2006. As cerimônias recentes foram no The Fortitude Music Hall; em 2026 foi pela primeira vez para a Gold Coast."
+     },
+     "org": {
+      "en": "QMusic",
+      "pt": "QMusic"
+     },
+     "who": {
+      "en": "Queensland artists, filmmakers, producers, venues and festivals; most categories are self-nominated",
+      "pt": "Artistas, cineastas, produtores, casas de show e festivais de Queensland; a maioria das categorias é por inscrição própria"
+     },
+     "prize": {
+      "en": "Trophies, plus four A$15,000 scholarships; the Song of the Year also earns a plaque on the Valley Walk of Fame",
+      "pt": "Troféus, mais quatro bolsas de A$ 15 mil; a música do ano também ganha uma placa no Valley Walk of Fame"
+     },
+     "when": {
+      "en": "Nominations open around October and close in December; the ceremony is usually in March or April.",
+      "pt": "As inscrições abrem por volta de outubro e fecham em dezembro; a cerimônia costuma ser em março ou abril."
+     },
+     "since": 2006,
+     "url": "https://www.qmusic.com.au/qma",
+     "sources": [
+      {
+       "t": "Queensland Music Awards — QMusic",
+       "u": "https://www.qmusic.com.au/qma"
+      },
+      {
+       "t": "Recapping the 2026 QMAs — QMusic",
+       "u": "https://www.qmusic.com.au/news/RECAPPING-THE-2026-QMAS"
+      },
+      {
+       "t": "Queensland Music Awards — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Queensland_Music_Awards"
+      },
+      {
+       "t": "2026 Queensland Music Awards winners — Scenestr",
+       "u": "https://scenestr.com.au/music/2026-queensland-music-awards-winners"
+      },
+      {
+       "t": "2025 Queensland Music Awards winners — Scenestr",
+       "u": "https://scenestr.com.au/music/2025-queensland-music-awards-winners-20250326"
+      },
+      {
+       "t": "Brisbane indie band wins big at Queensland music industry night of nights — InDaily Queensland",
+       "u": "https://www.indailyqld.com.au/news/just-in/2026/04/23/brisbane-indie-band-wins-big-at-queensland-music-industry-night-of-nights"
+      }
+     ]
+    },
+    {
+     "slug": "valley-walk-of-fame",
+     "name": {
+      "en": "Valley Walk of Fame",
+      "pt": "Valley Walk of Fame"
+     },
+     "status": "active",
+     "what": {
+      "en": "Bronze plaques set in the pavement of the Brunswick Street Mall, in Fortitude Valley, honouring Queensland music. The first ten went in in 2008, for acts such as the Bee Gees, Powderfinger, Savage Garden, Keith Urban and The Go-Betweens; since then each Queensland Music Awards Song of the Year has earned a plaque.",
+      "pt": "Placas de bronze no calçamento do Brunswick Street Mall, em Fortitude Valley, que homenageiam a música de Queensland. As dez primeiras foram instaladas em 2008, para nomes como Bee Gees, Powderfinger, Savage Garden, Keith Urban e The Go-Betweens; desde então cada música do ano do Queensland Music Awards ganha uma placa."
+     },
+     "org": {
+      "en": "Brisbane City Council and QMusic",
+      "pt": "Prefeitura de Brisbane e QMusic"
+     },
+     "who": {
+      "en": "The act behind the Queensland Music Awards Song of the Year",
+      "pt": "Quem fez a música do ano do Queensland Music Awards"
+     },
+     "prize": {
+      "en": "A bronze plaque in the mall",
+      "pt": "Uma placa de bronze no calçadão"
+     },
+     "when": {
+      "en": "A new plaque each year, unveiled around the Queensland Music Awards.",
+      "pt": "Uma placa nova por ano, inaugurada perto do Queensland Music Awards."
+     },
+     "since": 2008,
+     "url": "https://www.qmusic.com.au/news/sycco-makes-queensland-history-with-second-consecutive-plaque-on-valley-walk-of-fame",
+     "sources": [
+      {
+       "t": "Bernard Fanning, The Grates star on Brisbane Walk of Fame — Tone Deaf",
+       "u": "https://tonedeaf.thebrag.com/bernard-fanning-grates-stars-brisbane-walk-fame/"
+      },
+      {
+       "t": "Popular entertainment in Brisbane — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Popular_entertainment_in_Brisbane"
+      },
+      {
+       "t": "Sycco makes Queensland history with second consecutive plaque on Valley Walk of Fame — QMusic",
+       "u": "https://www.qmusic.com.au/news/sycco-makes-queensland-history-with-second-consecutive-plaque-on-valley-walk-of-fame"
+      },
+      {
+       "t": "From the Valley to forever: Young Franco immortalised in bronze on the Valley Walk of Fame — QMusic",
+       "u": "https://www.qmusic.com.au/news/meet-queenslands-first-regional-arts-advisor-music"
+      },
+      {
+       "t": "Jungle Giants unveil Song of the Year plaque — The Music Network",
+       "u": "https://themusicnetwork.com/news/jungle-giants-qmas-plaque"
+      }
+     ]
+    },
+    {
      "slug": "helen-taylor-research-award",
      "name": {
       "en": "Lord Mayor's Helen Taylor Research Award for Local History",
@@ -394,6 +779,54 @@
       {
        "t": "Unsung heroes honoured at Lord Mayor's Australia Day Awards — Lord Mayor of Brisbane",
        "u": "https://www.adrianschrinner.com.au/media-announcements/unsung-heroes-honoured-at-lord-mayors-australia-day-awards/"
+      }
+     ]
+    },
+    {
+     "slug": "queensland-philanthropy-awards",
+     "name": {
+      "en": "Queensland Philanthropy Awards",
+      "pt": "Queensland Philanthropy Awards"
+     },
+     "status": "active",
+     "what": {
+      "en": "Queensland's awards for giving, presented at a lunch at Brisbane City Hall that closes Queensland Philanthropy Week. They honour people, families, businesses and foundations in seven categories, such as Community, Emerging, Corporate and Environmental Philanthropist of the Year.",
+      "pt": "Os prêmios de filantropia de Queensland, entregues num almoço na City Hall de Brisbane que encerra a Queensland Philanthropy Week. Homenageiam pessoas, famílias, empresas e fundações em sete categorias, como filantropo comunitário, revelação, corporativo e ambiental do ano."
+     },
+     "org": {
+      "en": "Queensland Gives (Queensland Community Foundation)",
+      "pt": "Queensland Gives (Queensland Community Foundation)"
+     },
+     "who": {
+      "en": "People, families, businesses and foundations that give to Queensland causes",
+      "pt": "Pessoas, famílias, empresas e fundações que doam para causas de Queensland"
+     },
+     "when": {
+      "en": "A lunch at Brisbane City Hall in early June.",
+      "pt": "Um almoço na City Hall de Brisbane no começo de junho."
+     },
+     "since": 2011,
+     "url": "https://qcf.org.au/philanthropy-week/philanthropy-awards/",
+     "sources": [
+      {
+       "t": "Philanthropy Awards — Queensland Community Foundation",
+       "u": "https://qcf.org.au/philanthropy-week/philanthropy-awards/"
+      },
+      {
+       "t": "Philanthropy Awards Roll of Honour — Queensland Community Foundation",
+       "u": "https://qcf.org.au/philanthropy-week/philanthropy-awards-roll-of-honour/"
+      },
+      {
+       "t": "2026 Queensland Philanthropy Awards — Philanthropy Australia",
+       "u": "https://www.philanthropy.org.au/news-and-stories/2026-queensland-philanthropy-awards/"
+      },
+      {
+       "t": "2026 Queensland Philanthropy Week — Philanthropy Australia",
+       "u": "https://www.philanthropy.org.au/whats-on/2026-queensland-philanthropy-week/"
+      },
+      {
+       "t": "Queensland Philanthropy Awards 2024 winners announced — Philanthropy Australia",
+       "u": "https://www.philanthropy.org.au/news-and-stories/queensland-philanthropy-awards-2024-winners-announced/"
       }
      ]
     },
@@ -585,6 +1018,45 @@
       {
        "t": "Brisbane multicultural business leaders honoured — Inside Local Government",
        "u": "https://insidelocalgovernment.com.au/brisbane-multicultural-business-leaders-honoured/"
+      }
+     ]
+    },
+    {
+     "slug": "greater-brisbane-women-in-business-awards",
+     "name": {
+      "en": "Greater Brisbane Women in Business Awards",
+      "pt": "Greater Brisbane Women in Business Awards"
+     },
+     "status": "active",
+     "what": {
+      "en": "Annual awards for women in business across Greater Brisbane, one of the regional rounds of a Queensland program that also runs on the Gold Coast, the Downs, Central and Northern Queensland and the Sunshine and Fraser Coast. Categories include Woman in Business of the Year, Business Achiever, Community Dedication & Social Justice and Innovation & Technology.",
+      "pt": "Prêmios anuais para mulheres de negócios da Grande Brisbane, uma das etapas regionais de um programa de Queensland que também acontece na Gold Coast, nos Downs, no centro e no norte de Queensland e na Sunshine e Fraser Coast. Entre as categorias estão Mulher de Negócios do Ano, Business Achiever, Dedicação Comunitária e Justiça Social e Inovação e Tecnologia."
+     },
+     "org": {
+      "en": "Women in Business Awards of Australia",
+      "pt": "Women in Business Awards of Australia"
+     },
+     "who": {
+      "en": "Women in business in the Greater Brisbane region, who can enter themselves or be nominated",
+      "pt": "Mulheres de negócios da região da Grande Brisbane, que podem se inscrever ou ser indicadas"
+     },
+     "when": {
+      "en": "Nominations open once a year; winners are named at the awards gala.",
+      "pt": "As indicações abrem uma vez por ano; as vencedoras saem na noite de gala da premiação."
+     },
+     "url": "https://wibaa.com.au/nominate-now/greater-brisbane/",
+     "sources": [
+      {
+       "t": "Greater Brisbane — Women in Business Awards of Australia",
+       "u": "https://wibaa.com.au/nominate-now/greater-brisbane/"
+      },
+      {
+       "t": "About the awards — Women in Business Awards of Australia",
+       "u": "https://wibaa.com.au/purpose-of-awards/"
+      },
+      {
+       "t": "Marie Mortimer nominated for 2020 Greater Brisbane Women in Business Awards — loans.com.au",
+       "u": "https://www.loans.com.au/media-releases/marie-mortimer-nominated-for-2020-greater-brisbane-women-in-business-awards"
       }
      ]
     }

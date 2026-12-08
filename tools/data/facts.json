@@ -1610,6 +1610,144 @@
      ]
     }
    ]
+  },
+  {
+   "id": "rankings",
+   "h": {
+    "en": "Brisbane in the rankings",
+    "pt": "Brisbane nos rankings"
+   },
+   "items": [
+    {
+     "id": "best-city-to-raise-a-family",
+     "title": {
+      "en": "The best city in the world to raise a family",
+      "pt": "A melhor cidade do mundo para criar filhos"
+     },
+     "text": {
+      "en": "In 2026 Compare the Market ranked Brisbane first of 50 cities in its Best Cities to Raise a Family Index. Brisbane had the most parks and playgrounds per person on the list, the second-best safety score, behind Helsinki, and lower living costs for a family than Sydney.",
+      "pt": "Em 2026 a Compare the Market pôs Brisbane em primeiro lugar entre 50 cidades no seu índice das melhores cidades para criar filhos. Brisbane teve o maior número de parques e parquinhos por habitante da lista, a segunda melhor nota de segurança, atrás de Helsinque, e um custo de vida para famílias menor que o de Sydney."
+     },
+     "sources": [
+      {
+       "t": "The best cities to raise a family — Compare the Market",
+       "u": "https://www.comparethemarket.com.au/home-loans/features/the-best-cities-to-raise-a-family"
+      },
+      {
+       "t": "This laidback Australian city is the best place to raise a family in the entire world — Time Out Australia",
+       "u": "https://www.timeout.com/australia/news/this-laidback-australian-city-is-the-best-place-to-raise-a-family-in-the-entire-world-030126"
+      }
+     ]
+    },
+    {
+     "id": "global-cities-index",
+     "title": {
+      "en": "36th of the world's 1,000 biggest cities",
+      "pt": "36ª entre as mil maiores cidades do mundo"
+     },
+     "text": {
+      "en": "Oxford Economics' Global Cities Index ranks the world's 1,000 largest cities. In the 2026 edition Brisbane came 36th, down from 23rd in 2025.",
+      "pt": "O Global Cities Index, da Oxford Economics, classifica as mil maiores cidades do mundo. Na edição de 2026 Brisbane ficou em 36º lugar, abaixo do 23º de 2025."
+     },
+     "sources": [
+      {
+       "t": "The top cities in the Asia Pacific in 2026 — Oxford Economics",
+       "u": "https://www.oxfordeconomics.com/resource/the-top-cities-in-the-asia-pacific-in-2026/"
+      },
+      {
+       "t": "Where every major Australian city ranked in the 2026 Global Cities Index — Time Out Australia",
+       "u": "https://www.timeout.com/australia/news/where-every-major-australian-city-ranked-in-the-2026-global-cities-index-091526"
+      },
+      {
+       "t": "Two Australian cities have cracked the Global Cities Index top ten for 2025 — Time Out Australia",
+       "u": "https://www.timeout.com/australia/news/two-australian-cities-have-cracked-the-global-cities-index-top-ten-for-2025-052025"
+      }
+     ]
+    },
+    {
+     "id": "gawc-beta-city",
+     "title": {
+      "en": "A Beta world city",
+      "pt": "Uma cidade global Beta"
+     },
+     "text": {
+      "en": "The Globalization and World Cities research network (GaWC), at Loughborough University, ranks cities by how linked they are to the world economy through global firms. In its 2026 list Brisbane is a Beta city: a city that links a moderate economic region to the world economy.",
+      "pt": "A rede de pesquisa Globalization and World Cities (GaWC), da Universidade de Loughborough, classifica as cidades pela ligação que têm com a economia mundial por meio de empresas globais. Na lista de 2026 Brisbane é uma cidade Beta: uma cidade que liga uma região econômica média à economia mundial."
+     },
+     "sources": [
+      {
+       "t": "World Cities 2026 — GaWC",
+       "u": "https://gawc.lboro.ac.uk/gawc-worlds/the-world-according-to-gawc/world-cities-2026/"
+      },
+      {
+       "t": "Globalization and World Cities Research Network — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Globalization_and_World_Cities_Research_Network"
+      }
+     ]
+    },
+    {
+     "id": "worlds-best-cities",
+     "title": {
+      "en": "79th best city in the world",
+      "pt": "A 79ª melhor cidade do mundo"
+     },
+     "text": {
+      "en": "Resonance Consultancy's World's Best Cities 2026, made with Ipsos, put Brisbane 79th, up from 90th, and called it Australia's stealthy, thriving cultural hub. In the first Asia-Pacific edition, in 2025, Brisbane came 19th of the region's 100 best cities.",
+      "pt": "O World's Best Cities 2026, da Resonance Consultancy com a Ipsos, pôs Brisbane em 79º lugar, acima do 90º anterior, e a chamou de polo cultural discreto e próspero da Austrália. Na primeira edição para a Ásia-Pacífico, em 2025, Brisbane ficou em 19º entre as 100 melhores cidades da região."
+     },
+     "sources": [
+      {
+       "t": "World's Best Cities — Resonance Consultancy",
+       "u": "https://www.worldsbestcities.com/rankings/worlds-best-cities/"
+      },
+      {
+       "t": "Australia's underrated capitals climb the highest in the 2026 World's Best Cities — Time Out Australia",
+       "u": "https://www.timeout.com/australia/news/australias-underrated-capitals-climb-the-highest-in-the-2026-worlds-best-cities-110725"
+      },
+      {
+       "t": "Asia-Pacific's 100 Best Cities — Resonance Consultancy",
+       "u": "https://www.worldsbestcities.com/rankings/asia-pacifics-best-cities/"
+      },
+      {
+       "t": "Australia's five biggest cities are ranked among the 30 best in the Asia Pacific region — Time Out Australia",
+       "u": "https://www.timeout.com/australia/news/australias-five-biggest-cities-are-ranked-among-the-30-best-in-the-asia-pacific-region-021225"
+      }
+     ]
+    },
+    {
+     "id": "better-brisbane-index",
+     "title": {
+      "en": "92% of locals rate their life here well",
+      "pt": "92% dos moradores aprovam a vida aqui"
+     },
+     "text": {
+      "en": "In the 2025 Better Brisbane Index, Brisbane City Council's yearly survey of residents, 92% rated their quality of life positively, against 82% in Melbourne and 77% in Sydney, which the survey also sampled. To compare suburbs, RMIT's Australian Urban Observatory maps liveability across Australia's 21 largest cities, down to each suburb.",
+      "pt": "No Better Brisbane Index 2025, pesquisa anual da prefeitura com os moradores, 92% avaliaram bem a sua qualidade de vida, contra 82% em Melbourne e 77% em Sydney, que a pesquisa também ouviu. Para comparar bairros, o Australian Urban Observatory, da RMIT, mapeia a qualidade de vida nas 21 maiores cidades da Austrália, bairro por bairro."
+     },
+     "sources": [
+      {
+       "t": "Better Brisbane Index — Brisbane City Council",
+       "u": "https://www.brisbane.qld.gov.au/about-council/news-and-community-updates/better-brisbane-index"
+      },
+      {
+       "t": "Brisbane beats Sydney and Melbourne in latest liveability index — Lord Mayor of Brisbane",
+       "u": "https://www.adrianschrinner.com.au/media-announcements/brisbane-beats-sydney-and-melbourne-in-latest-liveability-index/"
+      },
+      {
+       "t": "Australian Urban Observatory — RMIT University",
+       "u": "https://www.rmit.edu.au/research/centres-collaborations/centre-for-urban-research/current-projects/australian-urban-observatory"
+      },
+      {
+       "t": "Using the indicators — Australian Urban Observatory",
+       "u": "https://auo.org.au/using-the-indicators/"
+      }
+     ],
+     "link": {
+      "route": "sites",
+      "hash": "reference"
+     }
+    }
+   ]
   }
  ],
  "checked": "2026-12-06"

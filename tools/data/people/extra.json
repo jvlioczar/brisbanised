@@ -945,6 +945,235 @@
      "u": "https://www.abc.net.au/news/2021-12-02/brisbane-city-photographer-retires-after-53-years/100666026"
     }
    ]
+  },
+  {
+   "name": "Chris Dawson",
+   "slug": "chris-dawson",
+   "cat": "letters",
+   "role": {
+    "en": "Historian and author",
+    "pt": "Historiador e escritor"
+   },
+   "desc": {
+    "en": "A Brisbane public historian who has written a shelf of books on Boggo Road Gaol, executions and the Moreton Bay convicts, among them A Pit of Shame (2005) and No Ordinary Run of Men: The Queensland Executioners (2010). He is secretary of the Friends of South Brisbane Cemetery, and his research there with Tracey Olivieri won the John Oxley Library Award in 2021.",
+    "pt": "Historiador de Brisbane que escreveu uma série de livros sobre a prisão de Boggo Road, as execuções e os presos de Moreton Bay, entre eles A Pit of Shame (2005) e No Ordinary Run of Men: The Queensland Executioners (2010). É secretário dos Friends of South Brisbane Cemetery, e a pesquisa sobre o cemitério feita com Tracey Olivieri ganhou o John Oxley Library Award em 2021."
+   },
+   "tie": {
+    "en": "Brisbane-based historian; consultant on cemetery and prison sites for Mapping Brisbane History",
+    "pt": "Historiador baseado em Brisbane; consultor de cemitérios e prisões do Mapping Brisbane History"
+   },
+   "links": [
+    {
+     "t": "dawsonchris.com",
+     "u": "https://dawsonchris.com/"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Books — Chris Dawson",
+     "u": "https://dawsonchris.com/books/"
+    },
+    {
+     "t": "No ordinary run of men — National Library of Australia",
+     "u": "https://catalogue.nla.gov.au/catalog/4933797"
+    },
+    {
+     "t": "2021 Queensland Memory Awards announced — State Library of Queensland",
+     "u": "https://www.slq.qld.gov.au/blog/2021-queensland-memory-awards-announced"
+    },
+    {
+     "t": "Acknowledgements — Mapping Brisbane History",
+     "u": "https://mappingbrisbanehistory.com.au/contact-us/acknowledgements/"
+    },
+    {
+     "t": "Celebrating our local heroes in Griffith — Westender",
+     "u": "https://westender.com.au/celebrating-our-local-heroes-in-griffith/"
+    }
+   ]
+  },
+  {
+   "name": "Jack Sim",
+   "slug": "jack-sim",
+   "cat": "letters",
+   "role": {
+    "en": "Historian, author and ghost-tour guide",
+    "pt": "Historiador, escritor e guia de passeios de fantasmas"
+   },
+   "desc": {
+    "en": "Started Brisbane's historic ghost tours in 1998 with Ghost Tours Australia, walking groups through the city's old cemeteries and Boggo Road Gaol at night. He wrote Haunted Brisbane: Ghosts of the River City (2005) and The Ghosts of South Brisbane Cemetery (2024).",
+    "pt": "Criou em 1998 os passeios históricos de fantasmas de Brisbane, com a Ghost Tours Australia, levando grupos à noite pelos cemitérios antigos da cidade e pela prisão de Boggo Road. Escreveu Haunted Brisbane: Ghosts of the River City (2005) e The Ghosts of South Brisbane Cemetery (2024)."
+   },
+   "tie": {
+    "en": "Brisbane's \"haunted historian\"; his tours run in the city's cemeteries",
+    "pt": "O \"historiador assombrado\" de Brisbane; os passeios dele acontecem nos cemitérios da cidade"
+   },
+   "links": [
+    {
+     "t": "jacksim.com.au",
+     "u": "https://www.jacksim.com.au/"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Ghost Tours Australia – Brisbane — Visit Brisbane",
+     "u": "https://visit.brisbane.qld.au/things-to-do/southern-suburbs/arts-and-culture/ghost-tours-australia-brisbane-ca11"
+    },
+    {
+     "t": "Small business Ghost Tours Australia hits its 28th year — PR Wire",
+     "u": "https://prwire.com.au/pr/126795/small-business-ghost-tours-australia-hits-its-28th-year-remaining-the-longest-running-historic-cemetery-ghost-tour-operator-in-the-world"
+    },
+    {
+     "t": "Haunted Brisbane: ghosts of the river city — National Library of Australia",
+     "u": "https://catalogue.nla.gov.au/catalog/3543988"
+    },
+    {
+     "t": "On tour: the storyteller and Ipswich General Cemetery ghosts — Ipswich First",
+     "u": "https://www.ipswichfirst.com.au/on-tour-the-storyteller-and-ipswich-general-cemetery-ghosts/"
+    },
+    {
+     "t": "Iconic Brisbane gaol unable to get tourism funding to prepare for 2032 Olympics — The Courier-Mail",
+     "u": "https://realcommercial.com.au/news/iconic-brisbane-gaol-unable-to-get-tourism-funding-to-prepare-for-2032-olympics"
+    }
+   ]
+  },
+  {
+   "name": "Neville Buch",
+   "slug": "neville-buch",
+   "cat": "letters",
+   "role": {
+    "en": "Historian",
+    "pt": "Historiador"
+   },
+   "desc": {
+    "en": "An intellectual historian who directs the Brisbane Southside History Network and manages Mapping Brisbane History, an online map of more than 1,000 historical sites. He wrote No Regrets in the Evening of Life (2015), the history of Junction Park State School, and was a Q ANZAC 100 Fellow at the State Library of Queensland.",
+    "pt": "Historiador das ideias que dirige o Brisbane Southside History Network e coordena o Mapping Brisbane History, um mapa online com mais de mil lugares históricos. Escreveu No Regrets in the Evening of Life (2015), a história da escola Junction Park State School, e foi bolsista Q ANZAC 100 da State Library of Queensland."
+   },
+   "tie": {
+    "en": "A Brisbane history consultant who leads the southside's local history network",
+    "pt": "Consultor de história em Brisbane, à frente da rede de história local da zona sul"
+   },
+   "links": [
+    {
+     "t": "drnevillebuch.com",
+     "u": "https://drnevillebuch.com/"
+    },
+    {
+     "t": "Mapping Brisbane History",
+     "u": "https://mappingbrisbanehistory.com.au/"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Neville Buch — Boolarong Press",
+     "u": "https://boolarongpress.com.au/our-authors/authors-b/neville-buch/"
+    },
+    {
+     "t": "Dissent in wartime — State Library of Queensland",
+     "u": "https://www.slq.qld.gov.au/blog/dissent-wartime"
+    },
+    {
+     "t": "No regrets in the evening of life — National Library of Australia",
+     "u": "https://catalogue.nla.gov.au/catalog?q=%22No+regrets+in+the+evening+of+life%22"
+    },
+    {
+     "t": "Acknowledgements — Mapping Brisbane History",
+     "u": "https://mappingbrisbanehistory.com.au/contact-us/acknowledgements/"
+    }
+   ]
+  },
+  {
+   "name": "Ray Kerkhove",
+   "slug": "ray-kerkhove",
+   "cat": "letters",
+   "role": {
+    "en": "Historian",
+    "pt": "Historiador"
+   },
+   "desc": {
+    "en": "A historian of Aboriginal southern Queensland and the Frontier Wars. He wrote Aboriginal Camp Sites of Greater Brisbane (2015), a guide to where Aboriginal people camped across the region, and How They Fought (2023), on Indigenous tactics and weapons in the Frontier Wars. He advises Mapping Brisbane History on Aboriginal, religious and marginal communities' sites.",
+    "pt": "Historiador da história aborígene do sul de Queensland e das Guerras de Fronteira. Escreveu Aboriginal Camp Sites of Greater Brisbane (2015), um guia dos lugares onde os povos aborígenes acampavam na região, e How They Fought (2023), sobre as táticas e armas indígenas nas Guerras de Fronteira. É consultor do Mapping Brisbane History para sítios aborígenes, religiosos e de comunidades marginalizadas."
+   },
+   "tie": {
+    "en": "Writes the Aboriginal history of Greater Brisbane",
+    "pt": "Escreve a história aborígene da Grande Brisbane"
+   },
+   "links": [
+    {
+     "t": "The Conversation",
+     "u": "https://theconversation.com/profiles/ray-kerkhove-1437442"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Aboriginal camp sites of greater Brisbane — National Library of Australia",
+     "u": "https://catalogue.nla.gov.au/catalog/6934944"
+    },
+    {
+     "t": "Mapping frontier conflict in South East Queensland — Harry Gentle Resource Centre, Griffith University",
+     "u": "https://harrygentle.griffith.edu.au/projects/mapping-frontier-conflict-in-south-east-queensland/"
+    },
+    {
+     "t": "How They Fought (review) — Professional Historians Australia",
+     "u": "https://www.historians.org.au/book-reviews/howtheyfought"
+    },
+    {
+     "t": "The strategies and weapons Indigenous people used in the face of invasion — SBS NITV",
+     "u": "https://www.sbs.com.au/nitv/article/the-strategies-and-weapons-indigenous-people-used-in-the-face-of-invasion/nszfg4qct"
+    },
+    {
+     "t": "Members work: new book by Ray Kerkhove — Professional Historians Association (Qld)",
+     "u": "https://qldhistorians.org.au/members-work-new-book-by-ray-kerkhove/"
+    },
+    {
+     "t": "Acknowledgements — Mapping Brisbane History",
+     "u": "https://mappingbrisbanehistory.com.au/contact-us/acknowledgements/"
+    }
+   ]
+  },
+  {
+   "name": "Jonathan Richards",
+   "slug": "jonathan-richards",
+   "cat": "letters",
+   "role": {
+    "en": "Historian",
+    "pt": "Historiador"
+   },
+   "desc": {
+    "en": "A historian of colonial Queensland who works mostly in the Queensland State Archives, on frontier violence and Indigenous people in the justice system. His book The Secret War: A True History of Queensland's Native Police (2008) grew out of his doctorate, and he co-wrote The Wild Australia Show (2025), the story of an Aboriginal performance troupe.",
+    "pt": "Historiador do Queensland colonial que trabalha sobretudo no Arquivo do Estado de Queensland, com a violência de fronteira e a passagem dos povos indígenas pela justiça. O livro The Secret War: A True History of Queensland's Native Police (2008) nasceu do doutorado dele, e ele é coautor de The Wild Australia Show (2025), a história de uma trupe aborígene de espetáculos."
+   },
+   "tie": {
+    "en": "Researches Queensland's frontier history in the State Archives; The Secret War was launched in Brisbane",
+    "pt": "Pesquisa a história de fronteira de Queensland no Arquivo do Estado; The Secret War foi lançado em Brisbane"
+   },
+   "links": [
+    {
+     "t": "UQ Experts",
+     "u": "https://about.uq.edu.au/experts/6438"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Jonathan Richards — ANU Press",
+     "u": "https://press.anu.edu.au/publications/authors-editors/jonathan-richards"
+    },
+    {
+     "t": "Researching frontier violence in the archives — Queensland State Archives",
+     "u": "https://blogs.archives.qld.gov.au/2023/03/20/researching-frontier-violence-in-the-archives/"
+    },
+    {
+     "t": "Dr Jonathan Richards — UQ Experts, University of Queensland",
+     "u": "https://about.uq.edu.au/experts/6438"
+    },
+    {
+     "t": "The Secret War launch — Griffith University News",
+     "u": "https://news.griffith.edu.au/?p=6911"
+    },
+    {
+     "t": "Truth-telling: Queensland's unparalleled cold-blooded cruelty — SBS NITV",
+     "u": "https://www.sbs.com.au/nitv/article/truth-telling-queenslands-unparalleled-cold-blooded-cruelty/2i1jq5ext"
+    }
+   ]
   }
  ]
 }

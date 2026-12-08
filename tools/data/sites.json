@@ -59,6 +59,28 @@
       },
       {
         "name": {
+          "en": "Mapping Brisbane History",
+          "pt": "Mapping Brisbane History"
+        },
+        "url": "https://mappingbrisbanehistory.com.au/",
+        "desc": {
+          "en": "An interactive map of more than 1,000 historical sites across Brisbane's 11 regions, from 1823 to 2000: schools, churches, cemeteries, prisons, and Aboriginal and military sites, with essays by local historians. Funded by Brisbane City Council history grants.",
+          "pt": "Um mapa interativo com mais de mil lugares históricos nas 11 regiões de Brisbane, de 1823 a 2000: escolas, igrejas, cemitérios, prisões e sítios aborígenes e militares, com ensaios de historiadores locais. Feito com verbas de história da prefeitura."
+        }
+      },
+      {
+        "name": {
+          "en": "Brisbane Southside History Network",
+          "pt": "Brisbane Southside History Network"
+        },
+        "url": "https://bshn.org/",
+        "desc": {
+          "en": "A network of local history and environmental groups south of the river, between Oxley Creek and Bulimba Creek, formed in 2013. It shares their projects and publications and posts On This Day in Brisbane.",
+          "pt": "Uma rede de grupos de história local e de meio ambiente da zona sul, entre o Oxley Creek e o Bulimba Creek, criada em 2013. Reúne os projetos e publicações dos grupos e publica a série On This Day in Brisbane."
+        }
+      },
+      {
+        "name": {
           "en": "2021 Census QuickStats: Greater Brisbane",
           "pt": "Censo 2021, QuickStats: Grande Brisbane"
         },
@@ -1268,6 +1290,17 @@
         "desc": {
           "en": "The state's peak volunteering body, matching people with roles in community organisations across Queensland.",
           "pt": "A principal entidade de voluntariado do estado, que liga pessoas a vagas em organizações comunitárias de Queensland."
+        }
+      },
+      {
+        "name": {
+          "en": "The Nest Community",
+          "pt": "The Nest Community"
+        },
+        "url": "https://www.nestcommunity.org.au/",
+        "desc": {
+          "en": "A volunteer-led charity in Brendale that recovers donated fabric and craft supplies, sells them cheaply at The Nest Haberdashery and runs sewing and craft workshops. Volunteers are welcome.",
+          "pt": "Uma ONG tocada por voluntários em Brendale que recebe doações de tecidos e materiais de artesanato, vende tudo barato na The Nest Haberdashery e dá oficinas de costura e artesanato. Aceita voluntários."
         }
       },
       {
