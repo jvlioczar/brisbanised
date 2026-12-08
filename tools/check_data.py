@@ -203,6 +203,19 @@ def main(path):
                 if not a.get('url', '').startswith('https://'): probs.append(f'{s}: no link')
                 sources(a.get('sources'), s, probs)
         print(f'{len(slugs)} awards')
+    elif name == 'timelines.json':  # themed timelines: every theme and entry bilingual, every entry with two sources
+        bil(data.get('intro'), 'intro', probs)
+        n = 0
+        for th in data.get('themes', []):
+            t = th.get('slug')
+            for k in ('name', 'lede', 'criterion'): bil(th.get(k), f'{t} {k}', probs)
+            for e in th.get('entries', []):
+                n += 1
+                w = f'{t} {e.get("year")}'
+                if not isinstance(e.get('year'), int): probs.append(f'{w}: year must be a number')
+                for k in ('title', 'text'): bil(e.get(k), f'{w} {k}', probs)
+                sources(e.get('sources'), w, probs)
+        print(f'{len(data.get("themes", []))} timelines, {n} entries')
     elif name == 'instagram.json':  # Follow on Instagram: named groups of handles, no handle twice, Brisbanised first in Guides
         seen = set()
         for g in data.get('groups', []):

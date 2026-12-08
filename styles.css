@@ -1127,3 +1127,16 @@ a.hs-k{color:#a9b4d8}
 .aw-ended{align-self:flex-start;font-size:.75rem;letter-spacing:.05em;text-transform:uppercase;background:var(--paper-2);color:var(--muted);padding:3px 9px;border-radius:99px}
 .aw-card.is-ended{opacity:.85}
 .aw-card .sources{margin-top:2px}
+/* Timelines (hub + themed pages) */
+.tlx-page{max-width:900px}
+.tlx-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;margin:24px 0 30px}
+.tlx-card{display:flex;flex-direction:column;gap:6px;padding:20px 20px 18px;border-radius:var(--r);background:var(--tint);color:inherit;text-decoration:none;transition:transform .15s}
+.tlx-card:hover{transform:translateY(-2px)}
+.tlx-card h3{margin:0;font-size:1.35rem}.tlx-card p{margin:0;color:var(--ink-2);font-size:.97rem}
+.tlx-span{font-family:var(--display);font-weight:700;color:var(--brand);font-size:.95rem}
+.tlx-n{margin-top:auto;padding-top:8px;font-weight:700;font-size:.9rem;color:var(--brand)}
+.tlx-crit{margin:18px 0 34px;padding:16px 20px;border-radius:var(--r);border-left:4px solid var(--brand);background:var(--tint)}
+.tlx-crit strong{display:block;margin-bottom:4px;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--brand)}.tlx-crit p{margin:0}
+.tl-more{margin:4px 0 6px;font-weight:600}
+.tlx-hist{margin:10px 0 0;font-weight:600}
+.tlx-more{margin-top:40px}

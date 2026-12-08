@@ -1228,6 +1228,7 @@ English at the root, Portuguese under /pt/. Every entry cites its sources.
 
 - [Brisbane in numbers](https://brisbanised.com/brisbane-in-numbers.html)
 - [History](https://brisbanised.com/history.html)
+- [Timelines](https://brisbanised.com/timelines.html)
 - [Facts and curiosities](https://brisbanised.com/facts-and-curiosities.html)
 - [Heritage register](https://brisbanised.com/heritage.html)
 - [Suburbs](https://brisbanised.com/suburbs.html)

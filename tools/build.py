@@ -91,6 +91,10 @@ from skate_page import SKATE as _SK  # noqa: E402
 SKATE_ROWS = _SK['rows']
 DOGS = load('dogs.json') if os.path.exists(os.path.join(DATA, 'dogs.json')) else {'rows': [], 'sources': []}
 MAJOR_LIST = sorted(MAJOR['events'], key=lambda x: x.get('year', 0))
+TIMELINES = load('timelines.json') if os.path.exists(os.path.join(DATA, 'timelines.json')) else {'themes': []}  # themed timelines (music, discoveries...)
+TL_THEMES = TIMELINES['themes']
+for _th in TL_THEMES:
+    _th['entries'] = sorted(_th['entries'], key=lambda e: e['year'])
 
 
 def _slug(s):
@@ -163,6 +167,7 @@ ROUTES = {
     'people':    {'en': 'people.html',       'pt': 'pt/pessoas.html'},
     'music':     {'en': 'music-artists.html', 'pt': 'pt/artistas-musicais.html'},
     'awards':    {'en': 'awards.html',        'pt': 'pt/premiacoes.html'},
+    'timelines': {'en': 'timelines.html',     'pt': 'pt/linhas-do-tempo.html'},
     'visit':     {'en': 'places.html',       'pt': 'pt/lugares.html'},
     'places':    {'en': 'landmarks.html',    'pt': 'pt/pontos-turisticos.html'},
     'parks':     {'en': 'parks.html',        'pt': 'pt/parques.html'},
@@ -200,10 +205,10 @@ ROUTES = {
 DIRS = {'place': {'en': 'places', 'pt': 'pt/lugares'}, 'event': {'en': 'events', 'pt': 'pt/eventos'}, 'post': {'en': 'blog', 'pt': 'pt/blog'},
         'wildlife': {'en': 'wildlife', 'pt': 'pt/fauna'}, 'flora': {'en': 'flora', 'pt': 'pt/flora'}, 'suburb': {'en': 'suburbs', 'pt': 'pt/bairros'},
         'beyond': {'en': 'beyond', 'pt': 'pt/arredores'}, 'council': {'en': 'councils', 'pt': 'pt/prefeituras'}, 'major': {'en': 'major-events', 'pt': 'pt/grandes-eventos'},
-        'itinerary': {'en': 'itineraries', 'pt': 'pt/roteiros'}}
-ITEMS = {'place': PLACES, 'event': EVENTS, 'post': POSTS, 'wildlife': ANIMAL_LIST, 'flora': PLANT_LIST, 'suburb': LOCS, 'beyond': NBS, 'council': GEO['lgas'], 'major': MAJOR_LIST, 'itinerary': TOURS}
+        'itinerary': {'en': 'itineraries', 'pt': 'pt/roteiros'}, 'timeline': {'en': 'timelines', 'pt': 'pt/linhas-do-tempo'}}
+ITEMS = {'place': PLACES, 'event': EVENTS, 'post': POSTS, 'wildlife': ANIMAL_LIST, 'flora': PLANT_LIST, 'suburb': LOCS, 'beyond': NBS, 'council': GEO['lgas'], 'major': MAJOR_LIST, 'itinerary': TOURS, 'timeline': TL_THEMES}
 NAV_GROUPS = {
-    'know': ['numbers', 'history', 'facts', 'heritage', 'geography', 'buildings', 'people', 'music', 'awards', 'climate', 'wildlife', 'flora', 'sites', 'follow'],
+    'know': ['numbers', 'history', 'timelines', 'facts', 'heritage', 'geography', 'buildings', 'people', 'music', 'awards', 'climate', 'wildlife', 'flora', 'sites', 'follow'],
     'do': ['visit', 'itineraries', 'places', 'parks', 'beaches', 'lookouts', 'museums', 'art', 'entertainment', 'dining', 'shopping', 'sport', 'skate', 'dogs', 'events', 'bucket', 'roadtrip', 'map'],
     'live': ['live', 'calendar', 'transport', 'driving', 'weather', 'work', 'education', 'taxes', 'documents', 'waste', 'news'],
 }
@@ -225,6 +230,12 @@ EXTRA = {  # labels used only by the generator
     'aw_last': {'en': 'last held', 'pt': 'última edição'},
     'aw_site': {'en': 'Official site', 'pt': 'Site oficial'},
     'aw_more': {'en': 'Details', 'pt': 'Detalhes'},
+    'tl_crit': {'en': 'What gets in', 'pt': 'O que entra'},
+    'tl_more': {'en': 'More', 'pt': 'Mais'},
+    'tl_n': {'en': 'moments', 'pt': 'momentos'},
+    'tl_other': {'en': 'Other timelines', 'pt': 'Outras linhas do tempo'},
+    'tl_kind': {'en': 'Timeline', 'pt': 'Linha do tempo'},
+    'tl_all': {'en': 'All timelines', 'pt': 'Todas as linhas do tempo'},
     'on_net': {'en': 'Brisbanised on', 'pt': 'Brisbanised no'},
     'chapter': {'en': 'Chapter', 'pt': 'Capítulo'},
     'related': {'en': 'You might also like', 'pt': 'Veja também'},
@@ -1195,7 +1206,7 @@ def history_page(lang):
 
     def entry(t):
         src = ''.join(f'<a href="{esc(s["u"])}" rel="noopener nofollow" target="_blank">{esc(s["t"])}</a>' for s in t.get('sources', []))
-        return (f'<li class="tl" id="y{t["year"]}"><div class="tl-y">{esc(str(t.get("label") or t["year"]))}</div><div class="tl-b"><h3>{esc(T(t["title"], lang))}</h3>{paras(t["text"], lang)}'
+        return (f'<li class="tl" id="y{t["year"]}"><div class="tl-y">{esc(year_label(t, lang))}</div><div class="tl-b"><h3>{esc(T(t["title"], lang))}</h3>{paras(t["text"], lang)}'
                 f'<details class="src-d"><summary>{esc(L("sources", lang))} <small>{len(t.get("sources", []))}</small></summary><p class="src">{src}</p></details></div></li>')
     body, toc = '', []
     for i, c in enumerate(chapters):
@@ -1203,7 +1214,7 @@ def history_page(lang):
         items = [t for t in TIMELINE if c['from'] <= t['year'] < end]
         if not items:
             continue
-        span = (f"{items[0].get('label') or items[0]['year']}" if items[0]['year'] < 0 else str(items[0]['year'])) + (f"–{items[-1]['year']}" if len(items) > 1 else '')
+        span = (year_label(items[0], lang) if items[0]['year'] < 0 else str(items[0]['year'])) + (f"–{items[-1]['year']}" if len(items) > 1 else '')
         if T(c['title'], lang):
             body += (f'<section class="tl-ch" id="ch-{c["id"]}"><p class="tl-ch-n">{esc(L("chapter", lang))} {i + 1} · {esc(span)}</p>'
                      f'<h2>{esc(T(c["title"], lang))}</h2>{paras(c.get("lede"), lang)}</section>')
@@ -1212,6 +1223,93 @@ def history_page(lang):
     main = paras(H_['intro'], lang) + body + sources_block(H_['sources'], lang)
     ld = {'@context': 'https://schema.org', '@type': 'Article', 'headline': title, 'url': BASE + path, 'about': {'@type': 'City', 'name': 'Brisbane'}, 'inLanguage': HTML_LANG[lang]}
     page(lang, path, key, title, desc, page_head(lang, path, key, esc(nav_label(key, lang)), esc(desc)) + doc_layout(lang, path, toc, main), ld)
+
+
+_PT_DATE = {'Jan': 'jan.', 'Feb': 'fev.', 'Mar': 'mar.', 'Apr': 'abr.', 'May': 'maio', 'June': 'jun.', 'July': 'jul.', 'Aug': 'ago.',
+            'Sept': 'set.', 'Oct': 'out.', 'Nov': 'nov.', 'Dec': 'dez.', 'Before': 'Antes de'}
+
+
+def year_label(t, lang):
+    """A timeline entry's date label ('label', else the year); the English month words become Portuguese on PT pages."""
+    s = str(t.get('label') or t['year'])
+    if lang == 'pt':
+        s = re.sub(r'(?<![A-Za-z])(' + '|'.join(_PT_DATE) + r')(?![A-Za-z])', lambda m: _PT_DATE[m.group(1)], s).replace(' & ', ' e ')
+    return s
+
+
+def tl_ids(entries):
+    """Anchor id per entry: y<year>, with -2, -3... when a year repeats."""
+    seen, out = {}, []
+    for e in entries:
+        y = str(e['year'])
+        seen[y] = seen.get(y, 0) + 1
+        out.append(f'y{y}' + (f'-{seen[y]}' if seen[y] > 1 else ''))
+    return out
+
+
+def tl_link(lk, lang, rel):
+    """An entry's 'more' link: {'route': key, 'hash': ...} for a page, or {'kind': ..., 'slug': ...} for an item page."""
+    if not lk:
+        return ''
+    if lk.get('route'):
+        href, label = ROUTES[lk['route']][lang] + (f"#{lk['hash']}" if lk.get('hash') else ''), nav_label(lk['route'], lang)
+    else:
+        x = next((i for i in ITEMS[lk['kind']] if i.get('slug') == lk['slug']), None)
+        if not x:
+            print(f"  ! timeline link not found: {lk}")
+            return ''
+        href, label = path_of(lk['kind'], x, lang), T(x.get('name') or x.get('title'), lang)
+    if lk.get('label'):
+        label = T(lk['label'], lang)
+    return f'<p class="tl-more"><a href="{rel}{href}">{esc(L("tl_more", lang))}: {esc(label)} →</a></p>'
+
+
+def tl_span(th):
+    ys = [e['year'] for e in th['entries']]
+    return (f"{min(ys)}–{max(ys)}" if min(ys) != max(ys) else str(ys[0])) if ys else ''
+
+
+def tl_card(th, lang, path):
+    rel = rel_prefix(path)
+    return (f'<a class="tlx-card" href="{rel}{path_of("timeline", th, lang)}"><span class="tlx-span">{esc(tl_span(th))}</span>'
+            f'<h3>{esc(T(th["name"], lang))}</h3><p>{esc(T(th["lede"], lang))}</p>'
+            f'<span class="tlx-n">{len(th["entries"])} {esc(L("tl_n", lang))} →</span></a>')
+
+
+def timelines_page(lang):
+    """The hub: one card per themed timeline."""
+    key = 'timelines'
+    path = ROUTES[key][lang]
+    title, desc = page_title(key, lang), T(UI['section_lede'][key], lang)
+    rel = rel_prefix(path)
+    hist = f'<p class="tlx-hist"><a href="{rel}{ROUTES["history"][lang]}">{esc(nav_label("history", lang))} →</a></p>'
+    main = (f'<div class="wrap tlx-page">{paras(TIMELINES.get("intro"), lang)}{hist}'
+            f'<div class="tlx-grid">{"".join(tl_card(th, lang, path) for th in TL_THEMES)}</div>{checked_line(TIMELINES.get("checked", TODAY), lang)}</div>')
+    page(lang, path, key, title, desc, page_head(lang, path, key, esc(nav_label(key, lang)), esc(desc)) + main)
+
+
+def timeline_theme_page(th, lang):
+    """One themed timeline: what gets in, then short dated entries, each with sources and a link to the page that tells more."""
+    key = 'timelines'
+    path = path_of('timeline', th, lang)
+    rel = rel_prefix(path)
+    name = T(th['name'], lang)
+    title, desc = site_title(T(th.get('seo') or th['name'], lang), lang), T(th['lede'], lang)
+    items = ''
+    for e, i in zip(th['entries'], tl_ids(th['entries'])):
+        src = ''.join(f'<a href="{esc(s["u"])}" rel="noopener nofollow" target="_blank">{esc(s["t"])}</a>' for s in e.get('sources', []))
+        items += (f'<li class="tl" id="{i}"><div class="tl-y">{esc(year_label(e, lang))}</div><div class="tl-b"><h3>{esc(T(e["title"], lang))}</h3>'
+                  f'{paras(e["text"], lang)}{tl_link(e.get("link"), lang, rel)}'
+                  f'<details class="src-d"><summary>{esc(L("sources", lang))} <small>{len(e.get("sources", []))}</small></summary><p class="src">{src}</p></details></div></li>')
+    crit = f'<aside class="tlx-crit"><strong>{esc(L("tl_crit", lang))}</strong>{paras(th.get("criterion"), lang)}</aside>' if th.get('criterion') else ''
+    others = [x for x in TL_THEMES if x is not th]
+    more = (f'<section class="tlx-more"><h2 class="line-h">{esc(L("tl_other", lang))}</h2><div class="tlx-grid">{"".join(tl_card(x, lang, path) for x in others)}</div></section>' if others else '')
+    back = f'<p class="tlx-hist"><a href="{rel}{ROUTES[key][lang]}">← {esc(L("tl_all", lang))}</a></p>'
+    main = (f'<div class="wrap tlx-page">{paras(th.get("intro"), lang)}{crit}<ol class="timeline">{items}</ol>'
+            f'{sources_block(th.get("sources"), lang)}{checked_line(th.get("checked") or TIMELINES.get("checked", TODAY), lang)}{back}{more}</div>')
+    kicker = f'{L("tl_kind", lang)} · {tl_span(th)}'
+    ld = {'@context': 'https://schema.org', '@type': 'Article', 'headline': name, 'url': BASE + path, 'about': {'@type': 'City', 'name': 'Brisbane'}, 'inLanguage': HTML_LANG[lang]}
+    page(lang, path, key, title, desc, page_head(lang, path, key, esc(name), esc(desc), last=name, kicker=f'<p class="kind">{esc(kicker)}</p>') + main, ld)
 
 
 def climate_table(lang):
@@ -2451,7 +2549,7 @@ def index_entries(lang):
     for po in POSTS:
         add('post', T(po['title'], lang), 'Blog', path_of('post', po, lang))
     for t in TIMELINE:
-        add('history', T(t['title'], lang), f"{T(UI['labels']['az_kinds']['history'], lang)} · {t.get('label') or t['year']}", f"{ROUTES['history'][lang]}#y{t['year']}")
+        add('history', T(t['title'], lang), f"{T(UI['labels']['az_kinds']['history'], lang)} · {year_label(t, lang)}", f"{ROUTES['history'][lang]}#y{t['year']}")
     for a in BIO_LIST:
         add('bio', T(a['name'], lang), nav_label(a['_kind'], lang), path_of(a['_kind'], a, lang), a.get('sci', ''))
     for keys in list(NAV_GROUPS.values()) + [['az']]:
@@ -2472,6 +2570,10 @@ def index_entries(lang):
     music_index(lang, add)
     for m in MAJOR_LIST:
         add('major', T(m['name'], lang), L('major_h', lang), path_of('major', m, lang), str(m.get('year', '')))
+    for th in TL_THEMES:
+        add('timeline', T(th['name'], lang), L('tl_kind', lang), path_of('timeline', th, lang), tl_span(th))
+        for e, i in zip(th['entries'], tl_ids(th['entries'])):
+            add('tl_entry', T(e['title'], lang), f"{T(th['name'], lang)} · {year_label(e, lang)}", f"{path_of('timeline', th, lang)}#{i}")
     skate_index(lang, add)
     itineraries_index(lang, add)
     for x in DOGS['rows']:
@@ -2565,7 +2667,7 @@ def llms():
             if e.get('first_nations'):
                 full.append(f"{L('first_nations', lg)}: {strip_tags(T(e['first_nations'], lg))}\n")
         full.append(f"\n## {nav_label('history', lg)}\n")
-        full += [f"- {t.get('label') or t['year']}: {T(t['title'], lg)}. {strip_tags(T(t['text'], lg))}" for t in TIMELINE]
+        full += [f"- {year_label(t, lg)}: {T(t['title'], lg)}. {strip_tags(T(t['text'], lg))}" for t in TIMELINE]
         for k, a in sorted(ARTICLES.items()):
             if k in ('history', 'about', 'privacy'):
                 continue
@@ -2667,6 +2769,9 @@ def main():
         map_page(lg)
         bucket_page(lg)
         history_page(lg)
+        timelines_page(lg)
+        for th in TL_THEMES:
+            timeline_theme_page(th, lg)
         geography_page(lg)
         for x in LOCS:
             suburb_page(x, lg)

@@ -1,0 +1,628 @@
+{
+ "checked": "2026-12-08",
+ "intro": {
+  "en": "The History page tells the story of the city. These timelines zoom in on one theme at a time, with only the moments that stood out, a few lines on each and the sources behind them.",
+  "pt": "A página História conta a trajetória da cidade. Estas linhas do tempo olham para um tema de cada vez, só com os momentos que se destacaram, poucas linhas sobre cada um e as fontes por trás."
+ },
+ "themes": [
+  {
+   "slug": "music",
+   "name": {
+    "en": "Music in Brisbane",
+    "pt": "Música em Brisbane"
+   },
+   "seo": {
+    "en": "Brisbane music timeline: the biggest concerts and festivals",
+    "pt": "Linha do tempo da música em Brisbane: os maiores shows e festivais"
+   },
+   "lede": {
+    "en": "The tours that stopped the city and the festivals that shaped it, from the first rock'n'roll shows to today.",
+    "pt": "As turnês que pararam a cidade e os festivais que a marcaram, dos primeiros shows de rock'n'roll até hoje."
+   },
+   "criterion": {
+    "en": "Concerts and festivals in Greater Brisbane that broke records, sold out stadiums, made national news or were a first for the city. Every fact is checked in at least two sources.",
+    "pt": "Shows e festivais na Grande Brisbane que bateram recordes, lotaram estádios, viraram notícia nacional ou foram os primeiros do tipo na cidade. Cada fato é checado em pelo menos duas fontes."
+   },
+   "entries": [
+    {
+     "year": 1958,
+     "label": "Feb 1958",
+     "title": {
+      "en": "Buddy Holly at Cloudland",
+      "pt": "Buddy Holly no Cloudland"
+     },
+     "text": {
+      "en": "Rock'n'roll reached the ballroom on the hill at Bowen Hills in February 1958, when Buddy Holly and the Crickets played Cloudland on a touring bill with Paul Anka. The building itself was knocked down overnight in 1982.",
+      "pt": "O rock'n'roll chegou ao salão de baile no alto do morro de Bowen Hills em fevereiro de 1958, quando Buddy Holly and the Crickets tocaram no Cloudland, numa turnê com Paul Anka. O prédio foi demolido de madrugada em 1982."
+     },
+     "link": {
+      "route": "history",
+      "hash": "y1979",
+      "label": {
+       "en": "Cloudland's demolition (History)",
+       "pt": "A demolição do Cloudland (História)"
+      }
+     },
+     "sources": [
+      {
+       "t": "Cloudland — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Cloudland"
+      },
+      {
+       "t": "Remembering Cloudland: 40 years since the demolition — State Library of Queensland",
+       "u": "https://www.slq.qld.gov.au/blog/remembering-cloudland-40-years-demolition-brisbane-performing-arts-icon"
+      },
+      {
+       "t": "Paul Anka — AusTourDBase",
+       "u": "https://www.austourdbase.com/paul-anka.html"
+      }
+     ]
+    },
+    {
+     "year": 1962,
+     "label": "1962",
+     "title": {
+      "en": "Warana, the spring festival",
+      "pt": "Warana, o festival da primavera"
+     },
+     "text": {
+      "en": "Warana, Brisbane's spring festival, began in 1962 (the festival itself gives 1961). In 1996 the state government and the city council relaunched it as Brisbane Festival, which in 2009 merged with Riverfestival, the home of Riverfire.",
+      "pt": "O Warana, o festival de primavera de Brisbane, começou em 1962 (o próprio festival diz 1961). Em 1996, o governo estadual e a prefeitura o relançaram como Brisbane Festival, que em 2009 se juntou ao Riverfestival, a casa do Riverfire."
+     },
+     "link": {
+      "kind": "event",
+      "slug": "brisbane-festival"
+     },
+     "sources": [
+      {
+       "t": "Wonderful Warana: Queensland's own spring festival — State Library of Queensland",
+       "u": "https://www.slq.qld.gov.au/blog/wonderful-warana-queenslands-own-spring-festival"
+      },
+      {
+       "t": "Brisbane Festival — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Brisbane_Festival"
+      },
+      {
+       "t": "About — Brisbane Festival",
+       "u": "https://www.brisbanefestival.com.au/about"
+      }
+     ]
+    },
+    {
+     "year": 1964,
+     "label": "29–30 June 1964",
+     "title": {
+      "en": "The Beatles at Festival Hall",
+      "pt": "Os Beatles no Festival Hall"
+     },
+     "text": {
+      "en": "The Beatles landed just after midnight on 29 June to a crowd of thousands, and were pelted with eggs and tomatoes at the airport. Police guarded Lennons Hotel, where they stayed, and the band played four concerts over two nights at Festival Hall.",
+      "pt": "Os Beatles pousaram logo depois da meia-noite de 29 de junho, diante de milhares de fãs, e levaram ovos e tomates no aeroporto. A polícia guardou o Lennons Hotel, onde a banda se hospedou, e foram quatro shows em duas noites no Festival Hall."
+     },
+     "sources": [
+      {
+       "t": "The Beatles come to Brisbane — State Library of Queensland",
+       "u": "https://www.slq.qld.gov.au/blog/beatles-come-brisbane"
+      },
+      {
+       "t": "Policing the Beatles — Queensland State Archives",
+       "u": "https://blogs.archives.qld.gov.au/2017/06/02/policing-the-beatles/"
+      }
+     ]
+    },
+    {
+     "year": 1976,
+     "label": "Oct 1976",
+     "title": {
+      "en": "The ABBA concert that never was",
+      "pt": "O show do ABBA que nunca aconteceu"
+     },
+     "text": {
+      "en": "ABBA's March 1977 tour of Australia played Sydney, Melbourne, Adelaide and Perth, but not Brisbane. A \"Get ABBA to Brisbane\" petition gathered more than 30,000 signatures and fans rallied in King George Square in October 1976, but the band's agent said a Brisbane show was \"physically impossible\".",
+      "pt": "A turnê do ABBA pela Austrália, em março de 1977, passou por Sydney, Melbourne, Adelaide e Perth, mas não por Brisbane. Um abaixo-assinado para levar o ABBA a Brisbane juntou mais de 30 mil assinaturas, e os fãs fizeram um ato na King George Square em outubro de 1976, mas o agente da banda disse que um show em Brisbane era \"fisicamente impossível\"."
+     },
+     "sources": [
+      {
+       "t": "ABBA, Joh, his deputy and the Brisbane concert that never was — State Library of Queensland",
+       "u": "https://www.slq.qld.gov.au/blog/abba-joh-his-deputy-and-brisbane-concert-never-was"
+      },
+      {
+       "t": "ABBA: European & Australian Tour — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/ABBA:_European_%26_Australian_Tour"
+      },
+      {
+       "t": "ABBA in Australia: 40th Anniversary Celebration — WeekendNotes",
+       "u": "https://www.weekendnotes.com/double-pass-to-abba-in-australia-40th-anniversary-celebration/"
+      }
+     ]
+    },
+    {
+     "year": 1989,
+     "label": "1989–2003",
+     "title": {
+      "en": "Livid, Brisbane's own rock festival",
+      "pt": "Livid, o festival de rock de Brisbane"
+     },
+     "text": {
+      "en": "Born at the University of Queensland in January 1989 with about 1,500 people, Livid moved to the RNA Showgrounds and grew into a rival to the Big Day Out. The 2003 edition was the last.",
+      "pt": "Nascido na University of Queensland em janeiro de 1989, com cerca de 1.500 pessoas, o Livid foi para o RNA Showgrounds e virou rival do Big Day Out. A edição de 2003 foi a última."
+     },
+     "link": {
+      "route": "history",
+      "hash": "y1989",
+      "label": {
+       "en": "Livid (History)",
+       "pt": "Livid (História)"
+      }
+     },
+     "sources": [
+      {
+       "t": "Livid Festival, 1998 — State Library of Queensland",
+       "u": "https://www.slq.qld.gov.au/blog/livid-festival-1998"
+      },
+      {
+       "t": "Livid (festival) — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Livid_(festival)"
+      },
+      {
+       "t": "Livid Festival to relaunch in 2014 for 25th anniversary? — Tone Deaf",
+       "u": "https://tonedeaf.thebrag.com/?p=361448"
+      },
+      {
+       "t": "Livid Festival eyes relaunch, but Splendour promoter denies involvement — Tone Deaf",
+       "u": "https://tonedeaf.thebrag.com/?p=224145"
+      }
+     ]
+    },
+    {
+     "year": 1992,
+     "label": "13–14 Apr 1992",
+     "title": {
+      "en": "Prince starts his first Australian tour",
+      "pt": "Prince começa sua primeira turnê australiana"
+     },
+     "text": {
+      "en": "Prince's first tour of Australia began in Brisbane, with two concerts at the Brisbane Entertainment Centre on 13 and 14 April 1992.",
+      "pt": "A primeira turnê de Prince pela Austrália começou em Brisbane, com dois shows no Brisbane Entertainment Centre, em 13 e 14 de abril de 1992."
+     },
+     "sources": [
+      {
+       "t": "Prince goes clubbing in Brisbane, 1992 — State Library of Queensland",
+       "u": "https://www.slq.qld.gov.au/blog/prince-goes-clubbing-brisbane-1992"
+      },
+      {
+       "t": "Diamonds and Pearls Tour — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Diamonds_and_Pearls_Tour"
+      }
+     ]
+    },
+    {
+     "year": 1994,
+     "label": "1994",
+     "title": {
+      "en": "Woodford Folk Festival finds its home",
+      "pt": "O Woodford Folk Festival encontra sua casa"
+     },
+     "text": {
+      "en": "Born as the Maleny Folk Festival in 1987, it moved to Woodford in 1994 and runs from 27 December to 1 January. The 2016/17 festival drew more than 130,000 people over six days.",
+      "pt": "Nascido como Maleny Folk Festival em 1987, mudou-se para Woodford em 1994 e acontece de 27 de dezembro a 1º de janeiro. A edição de 2016/17 reuniu mais de 130 mil pessoas em seis dias."
+     },
+     "link": {
+      "kind": "event",
+      "slug": "woodford-folk-festival"
+     },
+     "sources": [
+      {
+       "t": "Woodford Folk Festival — State Library of Queensland",
+       "u": "https://www.slq.qld.gov.au/blog/woodford-folk-festival"
+      },
+      {
+       "t": "Woodford Folk Festival — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Woodford_Folk_Festival"
+      },
+      {
+       "t": "Record crowds at Woodford Folk Festival hit 132,000 — scenestr",
+       "u": "https://scenestr.com.au/music/record-crowds-at-woodford-folk-festival-hit-132-000"
+      }
+     ]
+    },
+    {
+     "year": 2002,
+     "label": "2002",
+     "title": {
+      "en": "BIGSOUND begins in the Valley",
+      "pt": "Nasce o BIGSOUND, no Valley"
+     },
+     "text": {
+      "en": "The music body QMusic launched BIGSOUND in Fortitude Valley in 2002. Each September it fills the Valley's venues with showcase gigs by new artists, alongside a conference for the music industry.",
+      "pt": "A entidade musical QMusic lançou o BIGSOUND em Fortitude Valley em 2002. Todo mês de setembro, o evento enche as casas do Valley de shows de artistas novos, junto com uma conferência para a indústria da música."
+     },
+     "link": {
+      "kind": "event",
+      "slug": "bigsound"
+     },
+     "sources": [
+      {
+       "t": "What is BIGSOUND and why is it important for Indigenous artists — National Indigenous Times",
+       "u": "https://nit.com.au/24-08-2026/26068/what-is-bigsound-and-why-is-it-important-for-indigenous-artists"
+      },
+      {
+       "t": "About — BIGSOUND",
+       "u": "https://2023.bigsound.org.au/information/about"
+      }
+     ]
+    },
+    {
+     "year": 2003,
+     "label": "2003",
+     "title": {
+      "en": "Festival Hall comes down",
+      "pt": "O Festival Hall vai abaixo"
+     },
+     "text": {
+      "en": "From 1959, Festival Hall was one of Brisbane's main concert venues; the Beatles played there in 1964. It closed in 2003 and was demolished the same year.",
+      "pt": "Desde 1959, o Festival Hall foi uma das principais casas de show de Brisbane; os Beatles tocaram ali em 1964. Fechou em 2003 e foi demolido no mesmo ano."
+     },
+     "sources": [
+      {
+       "t": "A night at Festival Hall with the Ramones (1980) — State Library of Queensland",
+       "u": "https://www.slq.qld.gov.au/blog/night-festival-hall-ramones-1980"
+      },
+      {
+       "t": "Brisbane Festival Hall — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Brisbane_Festival_Hall"
+      }
+     ]
+    },
+    {
+     "year": 2006,
+     "label": "13–14 Dec 2006",
+     "title": {
+      "en": "Concerts come back to Suncorp Stadium",
+      "pt": "Os shows voltam ao Suncorp Stadium"
+     },
+     "text": {
+      "en": "Robbie Williams played two nights at Suncorp Stadium in December 2006, to more than 104,000 people in all. They were the first concerts at the stadium since its redevelopment.",
+      "pt": "Robbie Williams fez duas noites no Suncorp Stadium em dezembro de 2006, para mais de 104 mil pessoas no total. Foram os primeiros shows no estádio desde a reforma."
+     },
+     "sources": [
+      {
+       "t": "Robbie Williams Close Encounters Tour, post-event report — Suncorp Stadium",
+       "u": "https://suncorpstadium.com.au/content/dam/sqld/bfs/documents/concert-reports/2006.12.13-14-RobbieWilliams.pdf.coredownload.pdf"
+      },
+      {
+       "t": "Lang Park — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Lang_Park"
+      }
+     ]
+    },
+    {
+     "year": 2007,
+     "label": "14 July 2007",
+     "title": {
+      "en": "Pig City celebrates Brisbane's own music",
+      "pt": "Pig City celebra a música de Brisbane"
+     },
+     "text": {
+      "en": "Inspired by Andrew Stafford's book on the city's music, the Pig City concert at UQ's St Lucia campus brought together Brisbane acts old and new, including The Saints and Regurgitator, as part of the Queensland Music Festival.",
+      "pt": "Inspirado no livro de Andrew Stafford sobre a música da cidade, o show Pig City, no campus da UQ em St Lucia, reuniu nomes antigos e novos de Brisbane, entre eles The Saints e Regurgitator, dentro do Queensland Music Festival."
+     },
+     "link": {
+      "route": "music",
+      "hash": "the-saints",
+      "label": {
+       "en": "The Saints",
+       "pt": "The Saints"
+      }
+     },
+     "sources": [
+      {
+       "t": "Pig City: Brisbane's historic soundtrack concert (2007) — State Library of Queensland",
+       "u": "https://www.slq.qld.gov.au/blog/pig-city-brisbanes-historic-soundtrack-concert-2007"
+      },
+      {
+       "t": "Pig City (music festival) — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Pig_City_(music_festival)"
+      }
+     ]
+    },
+    {
+     "year": 2009,
+     "label": "2009–2015",
+     "title": {
+      "en": "Soundwave at the Showgrounds",
+      "pt": "Soundwave no Showgrounds"
+     },
+     "text": {
+      "en": "The touring heavy music festival Soundwave held its Brisbane day at the Showgrounds in Bowen Hills from 2009. Its 2016 edition, due in Brisbane on 23 January, was cancelled in December 2015 over poor ticket sales.",
+      "pt": "O festival itinerante de rock pesado Soundwave fez sua etapa de Brisbane no Showgrounds, em Bowen Hills, a partir de 2009. A edição de 2016, marcada para 23 de janeiro em Brisbane, foi cancelada em dezembro de 2015 por causa da venda fraca de ingressos."
+     },
+     "sources": [
+      {
+       "t": "Soundwave (Australian music festival) — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Soundwave_(Australian_music_festival)"
+      },
+      {
+       "t": "Soundwave 2016 pulled due to 'poor' sales — Louder",
+       "u": "https://www.loudersound.com/news/soundwave-2016-pulled-due-to-poor-sales"
+      },
+      {
+       "t": "Indie Brisbane — State Library of Queensland on Google Arts & Culture",
+       "u": "https://artsandculture.google.com/story/indie-brisbane/1QJC5beW7m96Lg"
+      }
+     ]
+    },
+    {
+     "year": 2009,
+     "label": "2009",
+     "title": {
+      "en": "P!nk's eleven nights at the BEC",
+      "pt": "As onze noites de P!nk no BEC"
+     },
+     "text": {
+      "en": "On her Funhouse tour in 2009, P!nk played 11 shows at the Brisbane Entertainment Centre, and the venue named a set of women's toilets the \"P!nk Ladies\" in her honour.",
+      "pt": "Na turnê Funhouse, em 2009, P!nk fez 11 shows no Brisbane Entertainment Centre, e a casa deu o nome de \"P!nk Ladies\" a um conjunto de banheiros femininos, em sua homenagem."
+     },
+     "sources": [
+      {
+       "t": "Funhouse Tour — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Funhouse_Tour"
+      },
+      {
+       "t": "Happy 40th birthday, Brisbane Entertainment Centre — Stadiums Queensland",
+       "u": "https://stadiums.qld.gov.au/about/news-and-media/news/-happy-40th-birthday-brisbane-entertainment-centre-"
+      },
+      {
+       "t": "Pink attends toilet-naming honour — BBC News",
+       "u": "http://news.bbc.co.uk/2/hi/entertainment/8224061.stm"
+      }
+     ]
+    },
+    {
+     "year": 2010,
+     "label": "2010–2011",
+     "title": {
+      "en": "Splendour in the Grass comes to Woodfordia",
+      "pt": "O Splendour in the Grass vem para Woodfordia"
+     },
+     "text": {
+      "en": "Splendour in the Grass moved from Byron Bay to Woodfordia, home of the Woodford Folk Festival, in 2010, and came back for a second year in 2011.",
+      "pt": "O Splendour in the Grass trocou Byron Bay por Woodfordia, a casa do Woodford Folk Festival, em 2010, e voltou para um segundo ano em 2011."
+     },
+     "sources": [
+      {
+       "t": "Splendour in the Grass — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Splendour_in_the_Grass"
+      },
+      {
+       "t": "Splendour posts a success — Pollstar",
+       "u": "https://news.pollstar.com/2010/08/04/splendour-posts-a-success/"
+      },
+      {
+       "t": "Splendour in the Grass: Day Three, Woodfordia, QLD (01.08.10) — The AU Review",
+       "u": "https://www.theaureview.com/music/splendour-in-the-grass-day-three-woodfordia-qld-01-08-10/"
+      },
+      {
+       "t": "Splendour in the Grass: Sunday feat. Coldplay, Pulp & Elbow (31.07.11) — The AU Review",
+       "u": "https://www.theaureview.com/music/splendour-in-the-grass-sunday-feat-coldplay-pulp-elbow-31-07-11/"
+      }
+     ]
+    },
+    {
+     "year": 2010,
+     "label": "13 Nov 2010",
+     "title": {
+      "en": "Powderfinger say goodbye at Riverstage",
+      "pt": "O Powderfinger se despede no Riverstage"
+     },
+     "text": {
+      "en": "Brisbane's Powderfinger ended their Sunsets farewell tour at home, with a final public concert at Riverstage on 13 November 2010.",
+      "pt": "A banda de Brisbane Powderfinger encerrou a turnê de despedida Sunsets em casa, com o último show aberto ao público no Riverstage, em 13 de novembro de 2010."
+     },
+     "link": {
+      "route": "music",
+      "hash": "powderfinger",
+      "label": {
+       "en": "Powderfinger",
+       "pt": "Powderfinger"
+      }
+     },
+     "sources": [
+      {
+       "t": "Riverstage — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Riverstage"
+      },
+      {
+       "t": "Where are Powderfinger now? — Tone Deaf",
+       "u": "https://tonedeaf.thebrag.com/where-are-powderfinger-now/"
+      }
+     ]
+    },
+    {
+     "year": 2011,
+     "label": "27 Mar 2011",
+     "title": {
+      "en": "Foo Fighters play for flood relief",
+      "pt": "Foo Fighters tocam pelas vítimas da enchente"
+     },
+     "text": {
+      "en": "In March 2011, after the January flood, Foo Fighters played a sold-out benefit concert at Riverstage, with the profits going to the Queensland Premier's Disaster Relief Appeal.",
+      "pt": "Em março de 2011, depois da enchente de janeiro, os Foo Fighters fizeram um show beneficente lotado no Riverstage, com o lucro revertido para o fundo de ajuda às vítimas do governo de Queensland."
+     },
+     "link": {
+      "route": "history",
+      "hash": "y2011",
+      "label": {
+       "en": "The 2011 flood (History)",
+       "pt": "A enchente de 2011 (História)"
+      }
+     },
+     "sources": [
+      {
+       "t": "Foo Fighters flood & earthquake charity concerts — Frontier Touring",
+       "u": "https://frontiertouring.com/past-tours/2011/foo-fighters-flood-earthquake-charity-concerts"
+      },
+      {
+       "t": "Riverstage — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Riverstage"
+      }
+     ]
+    },
+    {
+     "year": 2017,
+     "label": "4–5 Mar 2017",
+     "title": {
+      "en": "Adele fills the Gabba twice",
+      "pt": "Adele lota o Gabba duas vezes"
+     },
+     "text": {
+      "en": "Adele played two shows at the Gabba, to about 60,000 people a night and 120,000 over the weekend.",
+      "pt": "Adele fez dois shows no Gabba, para cerca de 60 mil pessoas por noite e 120 mil no fim de semana."
+     },
+     "sources": [
+      {
+       "t": "Adele tells Brisbane mayor to 'shut up' at Gabba gig — NZ Herald",
+       "u": "https://nzherald.co.nz/entertainment/adele-tells-brisbane-mayor-to-shut-up-at-gabba-gig/U3ITTJ733HZ6DTXMBPFDCNVANU"
+      },
+      {
+       "t": "Adele Live 2016–2017 — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Adele_Live_2016%E2%80%932017"
+      },
+      {
+       "t": "Concert attendances — Austadiums",
+       "u": "https://www.austadiums.com/concerts/attendances"
+      }
+     ]
+    },
+    {
+     "year": 2023,
+     "label": "17–19 Feb 2023",
+     "title": {
+      "en": "Ed Sheeran sets Suncorp's crowd record",
+      "pt": "Ed Sheeran bate o recorde de público do Suncorp"
+     },
+     "text": {
+      "en": "Ed Sheeran played three nights at Suncorp Stadium to 175,938 people. The 59,185 there on 18 February are the biggest crowd in the stadium's history.",
+      "pt": "Ed Sheeran fez três noites no Suncorp Stadium para 175.938 pessoas. As 59.185 de 18 de fevereiro são o maior público da história do estádio."
+     },
+     "sources": [
+      {
+       "t": "Ed Sheeran, post-event report, February 2023 — Suncorp Stadium",
+       "u": "https://suncorpstadium.com.au/content/dam/sqld/bfs/documents/concert-reports/2023.02.17-18-19%20-%20Ed%20Sheeran.coredownload.pdf"
+      },
+      {
+       "t": "Lang Park — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Lang_Park"
+      },
+      {
+       "t": "Ed Sheeran to draw biggest crowds to Suncorp Stadium — 4BC",
+       "u": "https://www.4bc.com.au/ed-sheeran-to-draw-biggest-crowds-to-suncorp-stadium/"
+      }
+     ]
+    },
+    {
+     "year": 2023,
+     "label": "26 Mar 2023",
+     "title": {
+      "en": "Knotfest sells out the Showgrounds",
+      "pt": "O Knotfest esgota o Showgrounds"
+     },
+     "text": {
+      "en": "Knotfest, the festival created by Slipknot, toured Australia for the first time in 2023, and its Brisbane Showgrounds show sold out. It came back in 2024 and 2025 and, after a break in 2026, is due to return in 2027.",
+      "pt": "O Knotfest, festival criado pelo Slipknot, rodou a Austrália pela primeira vez em 2023, e o show no Brisbane Showgrounds esgotou. Voltou em 2024 e 2025 e, depois de uma pausa em 2026, deve voltar em 2027."
+     },
+     "sources": [
+      {
+       "t": "Slipknot to stun sell-out crowd at the Brisbane Showgrounds — Brisbane Showgrounds",
+       "u": "https://brisbaneshowgrounds.com.au/media/u12n4vkx/media-release-slipknot-to-stun-sell-out-crowd-at-the-brisbane-showgrounds.pdf"
+      },
+      {
+       "t": "Review: 2023 Knotfest @ Brisbane Showgrounds — scenestr",
+       "u": "https://scenestr.com.au/music/review-2023-knotfest-brisbane-showgrounds-20230330"
+      },
+      {
+       "t": "Knotfest — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Knotfest"
+      },
+      {
+       "t": "Knotfest Australia 2024 line-up and dates — The AU Review",
+       "u": "https://www.theaureview.com/music/knotfest-australia-2024-lineup-dates/"
+      },
+      {
+       "t": "Knotfest 2024 — TEG Live",
+       "u": "https://www.teglive.com.au/events/knotfest-2024/"
+      },
+      {
+       "t": "Review: 2025 Knotfest @ Brisbane Showgrounds — scenestr",
+       "u": "https://scenestr.com.au/music/review-2025-knotfest-brisbane-showgrounds-20250304"
+      },
+      {
+       "t": "Knotfest Australia confirms brief hiatus, return in 2027 — Rolling Stone Australia",
+       "u": "https://au.rollingstone.com/music/music-news/knotfest-australia-confirms-brief-hiatus-return-in-2027-83777"
+      },
+      {
+       "t": "Knotfest to skip Australia in 2026 and return in 2027 — Noise11",
+       "u": "https://www.noise11.com/news/knotfest-skip-australia-2026-return-2027-20250920"
+      }
+     ]
+    },
+    {
+     "year": 2024,
+     "label": "Feb 2024",
+     "title": {
+      "en": "The Eras Tour skips Brisbane",
+      "pt": "A Eras Tour pula Brisbane"
+     },
+     "text": {
+      "en": "Taylor Swift's Eras Tour played three shows in Sydney and two in Melbourne in February 2024, and none in Brisbane, despite appeals from Queensland fans and a petition started by a Queensland federal MP.",
+      "pt": "A Eras Tour de Taylor Swift fez três shows em Sydney e dois em Melbourne em fevereiro de 2024, e nenhum em Brisbane, apesar dos apelos de fãs de Queensland e de um abaixo-assinado lançado por um deputado federal do estado."
+     },
+     "sources": [
+      {
+       "t": "MP's desperate demand to Taylor Swift — Yahoo News Australia",
+       "u": "https://au.news.yahoo.com/mp-desperate-demand-taylor-swift-005200053.html"
+      },
+      {
+       "t": "Taylor Swift 2024: come to Queensland — Andrew Wallace MP",
+       "u": "https://andrewwallacemp.com.au/?p=7999"
+      },
+      {
+       "t": "Ready for it? The BNE Taylor Swift exodus begins — Brisbane Airport",
+       "u": "https://newsroom.bne.com.au/ready-for-it-the-bne-taylor-swift-exodus-begins/"
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "label": "14 & 18 Dec 2025",
+     "title": {
+      "en": "AC/DC close their Australian tour at Suncorp",
+      "pt": "O AC/DC encerra a turnê australiana no Suncorp"
+     },
+     "text": {
+      "en": "On their first Australian tour since 2015, AC/DC finished with two shows at Suncorp Stadium, on 14 and 18 December 2025.",
+      "pt": "Na primeira turnê pela Austrália desde 2015, o AC/DC fechou a etapa com dois shows no Suncorp Stadium, em 14 e 18 de dezembro de 2025."
+     },
+     "sources": [
+      {
+       "t": "AC/DC close Australian tour in Brisbane — Noise11",
+       "u": "https://www.noise11.com/news/ac-dc-close-australian-tour-brisbane-2025-20251219"
+      },
+      {
+       "t": "AC/DC heading to Suncorp Stadium — Suncorp Stadium",
+       "u": "https://suncorpstadium.com.au/about/news/acdc-heading-to-suncorp-stadium"
+      },
+      {
+       "t": "AC/DC Power Up Tour, post-event report — Suncorp Stadium",
+       "u": "https://suncorpstadium.com.au/content/dam/sqld/bfs/documents/concert-reports/Post%20Event%20Report%20-%20ACDC%20251214-18.pdf.coredownload.pdf"
+      },
+      {
+       "t": "Power Up Tour — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Power_Up_Tour"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

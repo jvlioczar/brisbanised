@@ -60,6 +60,10 @@
       "en": "History",
       "pt": "História"
     },
+    "timelines": {
+      "en": "Timelines",
+      "pt": "Linhas do tempo"
+    },
     "places": {
       "en": "Landmarks and heritage",
       "pt": "Pontos turísticos e patrimônio"
@@ -240,6 +244,7 @@
   "nav_pillar": {
     "az": "know",
     "history": "know",
+    "timelines": "know",
     "geography": "know",
     "climate": "know",
     "wildlife": "know",
@@ -310,6 +315,10 @@
     "history": {
       "en": "From Meanjin to the 2032 Olympic city: the story of Brisbane in dates.",
       "pt": "De Meanjin à cidade olímpica de 2032: a história de Brisbane em datas."
+    },
+    "timelines": {
+      "en": "Brisbane's biggest moments, theme by theme: the concerts and festivals, the discoveries, the companies and more, each told in a few lines with its sources.",
+      "pt": "Os grandes momentos de Brisbane, tema por tema: shows e festivais, descobertas, empresas e mais, cada um contado em poucas linhas e com fontes."
     },
     "map": {
       "en": "Every place in this guide on one map. Tap a pin to open it.",
@@ -1804,6 +1813,10 @@
     "history": {
       "en": "History of Brisbane: a timeline from Meanjin to 2032",
       "pt": "História de Brisbane: linha do tempo de Meanjin a 2032"
+    },
+    "timelines": {
+      "en": "Brisbane timelines: music, discoveries and more",
+      "pt": "Linhas do tempo de Brisbane: música, descobertas e mais"
     },
     "geography": {
       "en": "Brisbane suburbs: the full list by council",
