@@ -73,6 +73,7 @@ TIMELINE = load('timeline.json')
 ARTICLES = {os.path.splitext(os.path.basename(f))[0]: json.load(open(f, encoding='utf-8')) for f in glob.glob(os.path.join(DATA, 'articles', '*.json'))}
 HOME = load('home.json')
 SITES = load('sites.json')
+IG = load('instagram.json')  # Instagram accounts to follow, in groups (page 'follow')
 GEO = load('geography.json')
 NEIGHBOURS = load('neighbours.json')
 ANIMALS = load('animals.json')
@@ -156,6 +157,7 @@ ROUTES = {
     'facts':     {'en': 'facts-and-curiosities.html', 'pt': 'pt/fatos-e-curiosidades.html'},
     'buildings': {'en': 'skyscrapers.html',   'pt': 'pt/arranha-ceus.html'},
     'sites':     {'en': 'websites.html',     'pt': 'pt/sites.html'},
+    'follow':    {'en': 'follow-on-instagram.html', 'pt': 'pt/para-seguir-no-instagram.html'},
     'people':    {'en': 'people.html',       'pt': 'pt/pessoas.html'},
     'music':     {'en': 'music-artists.html', 'pt': 'pt/artistas-musicais.html'},
     'visit':     {'en': 'places.html',       'pt': 'pt/lugares.html'},
@@ -198,7 +200,7 @@ DIRS = {'place': {'en': 'places', 'pt': 'pt/lugares'}, 'event': {'en': 'events',
         'itinerary': {'en': 'itineraries', 'pt': 'pt/roteiros'}}
 ITEMS = {'place': PLACES, 'event': EVENTS, 'post': POSTS, 'wildlife': ANIMAL_LIST, 'flora': PLANT_LIST, 'suburb': LOCS, 'beyond': NBS, 'council': GEO['lgas'], 'major': MAJOR_LIST, 'itinerary': TOURS}
 NAV_GROUPS = {
-    'know': ['numbers', 'history', 'facts', 'heritage', 'geography', 'buildings', 'people', 'music', 'climate', 'wildlife', 'flora', 'sites'],
+    'know': ['numbers', 'history', 'facts', 'heritage', 'geography', 'buildings', 'people', 'music', 'climate', 'wildlife', 'flora', 'sites', 'follow'],
     'do': ['visit', 'itineraries', 'places', 'parks', 'beaches', 'lookouts', 'museums', 'art', 'entertainment', 'dining', 'shopping', 'sport', 'skate', 'dogs', 'events', 'bucket', 'roadtrip', 'map'],
     'live': ['live', 'calendar', 'transport', 'driving', 'weather', 'work', 'education', 'taxes', 'documents', 'waste', 'news'],
 }
@@ -2122,6 +2124,27 @@ def sites_page(lang):
     page(lang, path, key, title, desc, page_head(lang, path, key, esc(nav_label(key, lang)), esc(desc), f'<nav class="jump">{toc}</nav>') + f'<div class="wrap sites">{secs}</div>')
 
 
+def follow_page(lang):
+    """Instagram accounts about Brisbane to follow, as simple name + @handle cards in five groups."""
+    key = 'follow'
+    path = ROUTES[key][lang]
+    title, desc = page_title(key, lang), T(UI['section_lede'][key], lang)
+    ig = BZ_SOCIAL[0][2]
+    toc, secs, n = '', '', 0
+    for g in IG['groups']:
+        cards = ''
+        for a in g['accounts']:
+            own = a['h'] == 'brisbanised'
+            cards += (f'<li class="ig-card{" ig-own" if own else ""}"><a href="https://www.instagram.com/{esc(a["h"])}/" rel="{"me noopener" if own else "noopener nofollow"}" target="_blank">'
+                      f'<svg viewBox="0 0 24 24" aria-hidden="true">{ig}</svg><span class="ig-n">{esc(T(a["n"], lang))}</span><span class="ig-h">@{esc(a["h"])}</span></a></li>')
+        n += len(g['accounts'])
+        toc += f'<a href="#{g["id"]}">{esc(T(g["name"], lang))}</a>'
+        secs += (f'<section class="ig-group ig-{g["id"]}" id="{g["id"]}"><h2>{esc(T(g["name"], lang))} <small>{len(g["accounts"])}</small></h2>'
+                 f'{paras(g.get("desc"), lang)}<ul class="ig-grid">{cards}</ul></section>')
+    main = secs + paras(IG.get('note'), lang) + sources_block(IG.get('sources'), lang) + checked_line(IG.get('checked', TODAY), lang)
+    page(lang, path, key, title, desc, page_head(lang, path, key, esc(nav_label(key, lang)), esc(desc), f'<nav class="jump">{toc}</nav>') + f'<div class="wrap ig-page">{main}</div>')
+
+
 def az_entries(lang):
     out = [(n, k, p) for g, n, k, p, x in index_entries(lang) if g not in ('section', 'school', 'building', 'dogs', 'skate', 'music') and p != ROUTES['az'][lang]]
 
@@ -2613,6 +2636,7 @@ def main():
         for a in BIO_LIST:
             animal_page(a, lg)
         sites_page(lg)
+        follow_page(lg)
         people_page(lg)
         music_page(lg)
         numbers_page(lg)

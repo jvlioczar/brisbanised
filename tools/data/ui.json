@@ -112,6 +112,10 @@
       "en": "Websites",
       "pt": "Sites"
     },
+    "follow": {
+      "en": "Follow on Instagram",
+      "pt": "Para seguir no Instagram"
+    },
     "geography": {
       "en": "Suburbs",
       "pt": "Bairros"
@@ -236,6 +240,7 @@
     "climate": "know",
     "wildlife": "know",
     "sites": "know",
+    "follow": "know",
     "visit": "do",
     "itineraries": "do",
     "places": "do",
@@ -316,6 +321,10 @@
     "sites": {
       "en": "The best websites about Brisbane, by category: references, guides, news, government, transport, weather and events. Not only this guide matters; these are the places we check too.",
       "pt": "Os melhores sites sobre Brisbane, por categoria: referências, guias, notícias, governo, transporte, clima e eventos. Não é só este guia que importa; são os lugares que também consultamos."
+    },
+    "follow": {
+      "en": "The Instagram accounts worth following if you want Brisbane in your feed: the official ones, the local guides, the news, the city's music artists and the people who post about it.",
+      "pt": "As contas do Instagram que valem a pena para ter Brisbane no seu feed: as oficiais, os guias locais, as notícias, os artistas da cidade e as pessoas que postam sobre ela."
     },
     "geography": {
       "en": "Greater Brisbane is five cities and hundreds of suburbs. Here is every one of them, with which council it belongs to, its postcode and its place on the map.",
@@ -1794,6 +1803,10 @@
     "sites": {
       "en": "The best websites about Brisbane: guides, news and services",
       "pt": "Os melhores sites sobre Brisbane: guias, notícias e serviços"
+    },
+    "follow": {
+      "en": "Brisbane on Instagram: accounts to follow",
+      "pt": "Brisbane no Instagram: contas para seguir"
     },
     "about": {
       "en": "About Brisbanised",

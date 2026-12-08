@@ -1,0 +1,460 @@
+{
+ "groups": [
+  {
+   "id": "official",
+   "name": {
+    "en": "Official",
+    "pt": "Oficial"
+   },
+   "desc": {
+    "en": "Councils, tourism and city services of Greater Brisbane, plus the tourism accounts of the Sunshine Coast, the Gold Coast, Queensland and Australia.",
+    "pt": "Prefeituras, turismo e serviços da Grande Brisbane, mais as contas de turismo da Sunshine Coast, da Gold Coast, de Queensland e da Austrália."
+   },
+   "accounts": [
+    {
+     "h": "brisbanecitycouncil",
+     "n": "Brisbane City Council"
+    },
+    {
+     "h": "visitbrisbane",
+     "n": "Visit Brisbane"
+    },
+    {
+     "h": "brisbanelibraries",
+     "n": "Brisbane City Council Libraries"
+    },
+    {
+     "h": "sustainablebne",
+     "n": "Sustainable Brisbane"
+    },
+    {
+     "h": "brisbanebusinesshub",
+     "n": "Brisbane Business Hub"
+    },
+    {
+     "h": "visitsouthbank",
+     "n": "Visit South Bank"
+    },
+    {
+     "h": "translinkqld",
+     "n": "Translink"
+    },
+    {
+     "h": "brisbaneairport",
+     "n": "Brisbane Airport"
+    },
+    {
+     "h": "brisbane2032",
+     "n": "Brisbane 2032"
+    },
+    {
+     "h": "cityofmoretonbay",
+     "n": "City of Moreton Bay"
+    },
+    {
+     "h": "visitmoretonbay",
+     "n": "Visit Moreton Bay"
+    },
+    {
+     "h": "logancity.council",
+     "n": "Logan City Council"
+    },
+    {
+     "h": "ipswichcitycouncil",
+     "n": "Ipswich City Council"
+    },
+    {
+     "h": "redlandcouncil",
+     "n": "Redland City Council"
+    },
+    {
+     "h": "visitsunshinecoast",
+     "n": "Visit Sunshine Coast"
+    },
+    {
+     "h": "experiencegoldcoast",
+     "n": "Experience Gold Coast"
+    },
+    {
+     "h": "queensland",
+     "n": "Queensland"
+    },
+    {
+     "h": "australia",
+     "n": "Australia"
+    }
+   ]
+  },
+  {
+   "id": "guides",
+   "name": {
+    "en": "Guides",
+    "pt": "Guias"
+   },
+   "desc": {
+    "en": "What to do, where to eat and what is new around town.",
+    "pt": "O que fazer, onde comer e o que há de novo na cidade."
+   },
+   "accounts": [
+    {
+     "h": "brisbanised",
+     "n": "Brisbanised"
+    },
+    {
+     "h": "discoverbrisbane",
+     "n": "Discover Brisbane"
+    },
+    {
+     "h": "urbanlistbne",
+     "n": "Urban List Brisbane"
+    },
+    {
+     "h": "concreteplaygroundbrisbane",
+     "n": "Concrete Playground Brisbane"
+    },
+    {
+     "h": "bnelately",
+     "n": "Brisbane Lately"
+    },
+    {
+     "h": "secretbrisbane_",
+     "n": "Secret Brisbane"
+    },
+    {
+     "h": "mustdobrisbane",
+     "n": "Must Do Brisbane"
+    },
+    {
+     "h": "brisbanista",
+     "n": "Brisbanista"
+    },
+    {
+     "h": "bestof_brisbane",
+     "n": "Best of Brisbane"
+    },
+    {
+     "h": "brisbanekidsofficial",
+     "n": "Brisbane Kids"
+    },
+    {
+     "h": "brisbane",
+     "n": "MyBrisbane"
+    },
+    {
+     "h": "lady_brisbane",
+     "n": "Lady Brisbane"
+    },
+    {
+     "h": "brisbanegreeter",
+     "n": "Brisbane Greeters"
+    },
+    {
+     "h": "brisbane_lines",
+     "n": "Brisbane Lines"
+    },
+    {
+     "h": "brisbaddies",
+     "n": "Brisbane Baddies"
+    },
+    {
+     "h": "northstraddieisland",
+     "n": "North Stradbroke Island"
+    }
+   ]
+  },
+  {
+   "id": "news",
+   "name": {
+    "en": "News",
+    "pt": "Notícias"
+   },
+   "desc": {
+    "en": "Local newsrooms, TV, radio and city development.",
+    "pt": "Jornais, TV e rádio locais, e as obras e projetos da cidade."
+   },
+   "accounts": [
+    {
+     "h": "brisbane_times",
+     "n": "Brisbane Times"
+    },
+    {
+     "h": "couriermail",
+     "n": "The Courier-Mail"
+    },
+    {
+     "h": "abcbrisbane",
+     "n": "ABC Brisbane"
+    },
+    {
+     "h": "9newsqueensland",
+     "n": "9News Queensland"
+    },
+    {
+     "h": "7newsqueensland",
+     "n": "7NEWS Queensland"
+    },
+    {
+     "h": "brisbane_development",
+     "n": "Brisbane Development"
+    },
+    {
+     "h": "4zzzradio",
+     "n": "4ZZZ 102.1"
+    },
+    {
+     "h": "4bc882",
+     "n": "4BC 882"
+    },
+    {
+     "h": "triplembrisbane",
+     "n": "Triple M Brisbane"
+    },
+    {
+     "h": "b105brisbane",
+     "n": "B105"
+    },
+    {
+     "h": "kiis973bne",
+     "n": "KIIS 97.3"
+    },
+    {
+     "h": "nova1069",
+     "n": "Nova 106.9"
+    }
+   ]
+  },
+  {
+   "id": "music",
+   "name": {
+    "en": "Music artists",
+    "pt": "Artistas musicais"
+   },
+   "desc": {
+    "en": "Active artists and bands from the Music artists page, with the official account recorded on Wikidata.",
+    "pt": "Artistas e bandas em atividade da página Artistas musicais, com a conta oficial registrada no Wikidata."
+   },
+   "accounts": [
+    {
+     "h": "theamityaffliction",
+     "n": "The Amity Affliction"
+    },
+    {
+     "h": "anhorse",
+     "n": "An Horse"
+    },
+    {
+     "h": "ballparkmusic",
+     "n": "Ball Park Music"
+    },
+    {
+     "h": "theblackwaterfever",
+     "n": "The Blackwater Fever"
+    },
+    {
+     "h": "budd_band_official",
+     "n": "Budd"
+    },
+    {
+     "h": "caligulashorse",
+     "n": "Caligula's Horse"
+    },
+    {
+     "h": "confidenceman",
+     "n": "Confidence Man"
+    },
+    {
+     "h": "conradofficial",
+     "n": "Conrad Sewell"
+    },
+    {
+     "h": "cubsport",
+     "n": "Cub Sport"
+    },
+    {
+     "h": "custar0",
+     "n": "Custard"
+    },
+    {
+     "h": "damiim",
+     "n": "Dami Im"
+    },
+    {
+     "h": "darrenhayes",
+     "n": "Darren Hayes"
+    },
+    {
+     "h": "deadletterinsta",
+     "n": "Dead Letter Circus"
+    },
+    {
+     "h": "disentomb_",
+     "n": "Disentomb"
+    },
+    {
+     "h": "dunerats",
+     "n": "Dune Rats"
+    },
+    {
+     "h": "dzdeathrays",
+     "n": "DZ Deathrays"
+    },
+    {
+     "h": "edkuepper",
+     "n": "Ed Kuepper"
+    },
+    {
+     "h": "emmalouisemusic",
+     "n": "Emma Louise"
+    },
+    {
+     "h": "eveskarydas",
+     "n": "Eves Karydas"
+    },
+    {
+     "h": "hopedmusic",
+     "n": "Hope D"
+    },
+    {
+     "h": "jaguarjonze",
+     "n": "Jaguar Jonze"
+    },
+    {
+     "h": "thejunglegiants",
+     "n": "The Jungle Giants"
+    },
+    {
+     "h": "katemillerheidke",
+     "n": "Kate Miller-Heidke"
+    },
+    {
+     "h": "keithurban",
+     "n": "Keith Urban"
+    },
+    {
+     "h": "thekitestringtangle",
+     "n": "The Kite String Tangle"
+    },
+    {
+     "h": "lastdinosaurs",
+     "n": "Last Dinosaurs"
+    },
+    {
+     "h": "lilmallrat",
+     "n": "Mallrat"
+    },
+    {
+     "h": "mashdnkutcher",
+     "n": "Mashd N Kutcher"
+    },
+    {
+     "h": "washingtongram",
+     "n": "Megan Washington"
+    },
+    {
+     "h": "powderfinger_bandofficial",
+     "n": "Powderfinger"
+    },
+    {
+     "h": "saharabeck",
+     "n": "Sahara Beck"
+    },
+    {
+     "h": "therealscreamfeeder",
+     "n": "Screamfeeder"
+    },
+    {
+     "h": "wearesheppard",
+     "n": "Sheppard"
+    },
+    {
+     "h": "thelmaplum",
+     "n": "Thelma Plum"
+    },
+    {
+     "h": "tomthummer",
+     "n": "Tom Thum"
+    },
+    {
+     "h": "vancouversleepclinic",
+     "n": "Vancouver Sleep Clinic"
+    },
+    {
+     "h": "theveronicasmusic",
+     "n": "The Veronicas"
+    },
+    {
+     "h": "violentsoho4122",
+     "n": "Violent Soho"
+    }
+   ]
+  },
+  {
+   "id": "people",
+   "name": {
+    "en": "People",
+    "pt": "Pessoas"
+   },
+   "desc": {
+    "en": "Locals who post about Brisbane: creators, photographers, the Instagramers community and one very Brisbane meme page.",
+    "pt": "Gente daqui que posta sobre Brisbane: criadores, fotógrafos, a comunidade de instagramers e uma página de memes muito Brisbane."
+   },
+   "accounts": [
+    {
+     "h": "scottymcdonald",
+     "n": "Scotty McDonald"
+    },
+    {
+     "h": "immyonboard",
+     "n": "Immy"
+    },
+    {
+     "h": "anto_brisbane",
+     "n": "Anto"
+    },
+    {
+     "h": "thebrisbanegirl",
+     "n": "The Brisbane Girl"
+    },
+    {
+     "h": "heybrisbane",
+     "n": "Hey Brisbane"
+    },
+    {
+     "h": "brisbanefoodadventure",
+     "n": "Brisbane Food Adventure"
+    },
+    {
+     "h": "britinbrisbane",
+     "n": "Brit in Brisbane"
+    },
+    {
+     "h": "brizzypix",
+     "n": "Brizzypix"
+    },
+    {
+     "h": "brisbaneatnight",
+     "n": "Brisbane at Night"
+    },
+    {
+     "h": "igersbrisbane",
+     "n": "Igers Brisbane"
+    },
+    {
+     "h": "brisbaneaffirmations",
+     "n": "Brisbane Affirmations"
+    }
+   ]
+  }
+ ],
+ "note": {
+  "en": "Only accounts about Brisbane and its region, with four exceptions: the official tourism accounts of the Sunshine Coast, the Gold Coast, Queensland and Australia. Links open Instagram.",
+  "pt": "Só contas sobre Brisbane e região, com quatro exceções: as contas oficiais de turismo da Sunshine Coast, da Gold Coast, de Queensland e da Austrália. Os links abrem o Instagram."
+ },
+ "sources": [
+  {
+   "t": "Instagram accounts of the music artists — Wikidata",
+   "u": "https://www.wikidata.org/wiki/Property:P2003"
+  }
+ ],
+ "checked": "2026-12-08"
+}

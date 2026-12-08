@@ -1238,6 +1238,7 @@ English at the root, Portuguese under /pt/. Every entry cites its sources.
 - [Wildlife](https://brisbanised.com/wildlife.html)
 - [Flora](https://brisbanised.com/flora.html)
 - [Websites](https://brisbanised.com/websites.html)
+- [Follow on Instagram](https://brisbanised.com/follow-on-instagram.html)
 - [Places to visit](https://brisbanised.com/places.html)
 - [Itineraries](https://brisbanised.com/itineraries.html)
 - [Landmarks and heritage](https://brisbanised.com/landmarks.html)

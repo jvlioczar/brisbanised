@@ -1,6 +1,7 @@
 """Validate one data file for the Brisbane site. Usage: python tools/check_data.py <file.json>
 Detects the shape (places array, events array, article object) and prints problems."""
-import json, os, sys, re
+import json
+import re, os, sys, re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 UI = json.load(open(os.path.join(HERE, 'data', 'ui.json'), encoding='utf-8'))
@@ -186,6 +187,19 @@ def main(path):
         bil(data.get('lede'), 'lede', probs); check_sections(data, probs)
     elif isinstance(data, dict) and 'items' in data and 'dek' in data:
         check_blog(data, probs)
+    elif name == 'instagram.json':  # Follow on Instagram: named groups of handles, no handle twice, Brisbanised first in Guides
+        seen = set()
+        for g in data.get('groups', []):
+            bil(g.get('name'), f'{g.get("id")} name', probs); bil(g.get('desc'), f'{g.get("id")} desc', probs)
+            for a in g.get('accounts', []):
+                h = a.get('h', '')
+                if not re.fullmatch(r'[a-z0-9._]{1,30}', h): probs.append(f'bad handle {h!r}')
+                if h in seen: probs.append(f'{h} listed twice')
+                seen.add(h)
+                if not a.get('n'): probs.append(f'{h}: no name')
+        if [a['h'] for g in data.get('groups', []) if g['id'] == 'guides' for a in g['accounts']][:1] != ['brisbanised']: probs.append('Brisbanised must open Guides')
+        bil(data.get('note'), 'note', probs)
+        print(f'{len(seen)} accounts')
     elif isinstance(data, dict) and 'groups' in data:
         check_animals(data, probs)
     elif name == 'dogs.json':
