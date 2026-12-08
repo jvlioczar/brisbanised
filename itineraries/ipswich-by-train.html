@@ -31,7 +31,7 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 (function(){try{if(/bot|crawl|spider|slurp|lighthouse|facebookexternalhit|embedly|preview/i.test(navigator.userAgent))return;var cur=document.documentElement.lang.slice(0,2),p=null;try{p=localStorage.getItem('bne-lang')}catch(e){}if(!p){var L=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];for(var i=0;i<L.length&&!p;i++){var b=String(L[i]).slice(0,2).toLowerCase();if(b==='pt'||b==='en')p=b}if(!/^\/(pt\/)?(index\.html)?$/.test(location.pathname))return;if(document.referrer.indexOf(location.origin+'/')===0)return;p=p||'en'}if(p!==cur){var a=document.querySelector('link[rel=alternate][hreflang="'+(p==='en'?'en-AU':'pt-BR')+'"]');if(a){var u=new URL(a.getAttribute('href'));if(u.pathname!==location.pathname)location.replace(u.pathname+location.search+location.hash)}}}catch(e){}})();</script>
 <link rel="preload" href="../fonts/Basteleur-Bold.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
 <link rel="preload" href="../fonts/Questrial-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
-<link href="../styles.css?v=202612082008" rel="stylesheet"/>
+<link href="../styles.css?v=202612082026" rel="stylesheet"/>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"/><script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"TouristTrip","name":"Ipswich by train: a heritage city centre and a Japanese garden","description":"An hour west by train to one of Queensland's oldest towns: a free gallery in the 1861 Town Hall, a courthouse older than the state, a walk through the heritage centre and Queens Park with its Japanese garden.","url":"https://brisbanised.com/itineraries/ipswich-by-train.html","inLanguage":"en-AU","itinerary":{"@type":"ItemList","numberOfItems":5,"itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"TouristAttraction","name":"Ipswich Art Gallery","url":"https://brisbanised.com/places/ipswich-art-gallery.html","geo":{"@type":"GeoCoordinates","latitude":-27.61472,"longitude":152.75912}}},{"@type":"ListItem","position":2,"item":{"@type":"TouristAttraction","name":"Old Ipswich Courthouse","url":"https://brisbanised.com/places/old-ipswich-courthouse.html","geo":{"@type":"GeoCoordinates","latitude":-27.6178,"longitude":152.7597}}},{"@type":"ListItem","position":3,"item":{"@type":"TouristAttraction","name":"Ipswich heritage city centre","url":"https://brisbanised.com/places/ipswich-heritage-cbd.html","geo":{"@type":"GeoCoordinates","latitude":-27.6147,"longitude":152.7591}}},{"@type":"ListItem","position":4,"item":{"@type":"TouristAttraction","name":"Queens Park, Ipswich","url":"https://brisbanised.com/places/queens-park-ipswich.html","geo":{"@type":"GeoCoordinates","latitude":-27.6177,"longitude":152.7682}}},{"@type":"ListItem","position":5,"item":{"@type":"TouristAttraction","name":"Nerima Gardens","url":"https://brisbanised.com/places/nerima-gardens.html","geo":{"@type":"GeoCoordinates","latitude":-27.62011,"longitude":152.76944}}}]}}</script>
 </head>
@@ -80,8 +80,8 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 
   </div>
 </footer>
-<script src="../data.js?v=202612082008"></script>
-<script src="../script.js?v=202612082008"></script>
-<script defer src="../sw-register.js?v=202612082008"></script>
+<script src="../data.js?v=202612082026"></script>
+<script src="../script.js?v=202612082026"></script>
+<script defer src="../sw-register.js?v=202612082026"></script>
 </body>
 </html>
