@@ -12,10 +12,40 @@
  },
  "image": "openverse:0ce33c92-affb-40ff-bb02-0f68415f92de",
  "intro": {
-  "en": "The 1970s were the decade Brisbane started to look like a modern city. The trams had made their last run in 1969, the first freeways and the Riverside Expressway arrived, office towers rose over the old skyline, and in January 1974 the river reminded everyone who was really in charge.\n\nHere is the decade in photos, in order, most of them kept by the Queensland State Archives. A few can only be dated to \"the 1970s\", so they come at the end.",
-  "pt": "Os anos 70 foram a década em que Brisbane começou a ter cara de cidade moderna. Os bondes tinham feito a última viagem em 1969, chegaram as primeiras freeways e a Riverside Expressway, prédios de escritórios subiram por cima do velho horizonte, e em janeiro de 1974 o rio lembrou a todo mundo quem mandava de verdade.\n\nAqui está a década em fotos, em ordem, quase todas guardadas pelos Queensland State Archives. Algumas só têm a data \"anos 1970\", então ficam no fim."
+  "en": "The 1970s were the decade Brisbane started to look like a modern city. The trams had made their last run in 1969, the first freeways and the Riverside Expressway arrived, office towers rose over the old skyline, and in January 1974 the river reminded everyone who was really in charge.\n\nHere is the decade in photos, in order, most of them kept by the Queensland State Archives. One postcard can only be dated to \"the 1970s\", so it comes at the end.",
+  "pt": "Os anos 70 foram a década em que Brisbane começou a ter cara de cidade moderna. Os bondes tinham feito a última viagem em 1969, chegaram as primeiras freeways e a Riverside Expressway, prédios de escritórios subiram por cima do velho horizonte, e em janeiro de 1974 o rio lembrou a todo mundo quem mandava de verdade.\n\nAqui está a década em fotos, em ordem, quase todas guardadas pelos Queensland State Archives. Um cartão-postal só tem a data \"anos 1970\", então fica no fim."
  },
  "items": [
+  {
+   "title": {
+    "en": "1971: palms and briefcases in Anzac Square",
+    "pt": "1971: palmeiras e pastas executivas na Anzac Square"
+   },
+   "text": {
+    "en": "Suits, briefcases and summer dresses on the paths of Anzac Square, under its palms, with Central station's clock tower peeking out at top right. The square sits right across Ann Street from the station, and its Shrine of Remembrance was dedicated on Armistice Day, 11 November 1930.",
+    "pt": "Ternos, pastas executivas e vestidos de verão nos caminhos da Anzac Square, sob as palmeiras, com a torre do relógio da estação Central aparecendo no canto superior direito. A praça fica bem em frente à estação, do outro lado da Ann Street, e o seu Shrine of Remembrance foi consagrado no Dia do Armistício, 11 de novembro de 1930."
+   },
+   "image": "openverse:7639f835-06d5-4054-a4da-749089d4f732",
+   "place_slug": "anzac-square",
+   "sources": [
+    {
+     "t": "Brisbane City (1971) — Queensland State Archives",
+     "u": "https://www.flickr.com/photos/60455048@N02/50585543068"
+    },
+    {
+     "t": "Metropolitan (item ITM1871774) — Queensland State Archives",
+     "u": "https://www.archivessearch.qld.gov.au/items/ITM1871774"
+    },
+    {
+     "t": "ANZAC Square, Brisbane — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/ANZAC_Square,_Brisbane"
+    },
+    {
+     "t": "Anzac Square — Queensland Heritage Register",
+     "u": "https://web.archive.org/web/20250418205751/https://apps.des.qld.gov.au/heritage-register/detail/?id=600062"
+    }
+   ]
+  },
   {
    "title": {
     "en": "1972: the buses take over",
@@ -290,6 +320,27 @@
   },
   {
    "title": {
+    "en": "1976: a phone box and a pedestrian subway",
+    "pt": "1976: uma cabine telefônica e uma passagem subterrânea"
+   },
+   "text": {
+    "en": "Someone makes a call from a glass phone box on the footpath, a sign points the way to a pedestrian subway (an underpass), and a passer-by in a red cardigan and white skirt walks on up the hill.",
+    "pt": "Alguém faz uma ligação de dentro de uma cabine telefônica de vidro na calçada, uma placa indica a passagem subterrânea para pedestres e uma pessoa de blusa vermelha e saia branca segue ladeira acima."
+   },
+   "image": "openverse:d78cc011-82a0-4945-966d-cb91ce211b62",
+   "sources": [
+    {
+     "t": "Brisbane City (1976) — Queensland State Archives",
+     "u": "https://www.flickr.com/photos/60455048@N02/50586032402"
+    },
+    {
+     "t": "Brisbane City (item ITM1848416) — Queensland State Archives",
+     "u": "https://www.archivessearch.qld.gov.au/items/ITM1848416"
+    }
+   ]
+  },
+  {
+   "title": {
     "en": "1977: the expressway on the river",
     "pt": "1977: a via expressa sobre o rio"
    },
@@ -479,8 +530,8 @@
     "pt": "Anos 1970: gramado e chafariz na King George Square"
    },
    "text": {
-    "en": "On this postcard, City Hall looks out over lawns and a round fountain. The fountain was removed during the drought of the mid-2000s, and the redesign that opened in October 2009, built with a new busway station underneath, swapped the grass for paving that has been criticised as hot and short on shade.",
-    "pt": "Neste cartão-postal, a City Hall dá para um gramado e um chafariz redondo. O chafariz foi retirado durante a seca de meados dos anos 2000, e a reforma inaugurada em outubro de 2009, feita junto com uma nova estação de ônibus no subsolo, trocou a grama por um piso criticado por ser quente e ter pouca sombra."
+    "en": "On this postcard, City Hall looks out over lawns and a round fountain. The square kept a fountain until the drought of the mid-2000s, when it was taken out, and the redesign that opened in October 2009, built with a new busway station underneath, swapped the grass for paving that has been criticised as hot and short on shade.",
+    "pt": "Neste cartão-postal, a City Hall dá para um gramado e um chafariz redondo. A praça teve chafariz até a seca de meados dos anos 2000, quando ele foi retirado, e a reforma inaugurada em outubro de 2009, feita junto com uma nova estação de ônibus no subsolo, trocou a grama por um piso criticado por ser quente e ter pouca sombra."
    },
    "image": "openverse:ce034ba5-5c81-4e72-bd98-a41a8fde26ce",
    "place_slug": "king-george-square",
@@ -498,66 +549,11 @@
      "u": "https://www.indailyqld.com.au/news/archive/2022/11/02/a-dry-argument-how-the-king-george-hotplate-became-south-banks-ugly-step-brother"
     }
    ]
-  },
-  {
-   "title": {
-    "en": "1970s: the freeway heads south",
-    "pt": "Anos 1970: a freeway segue para o sul"
-   },
-   "text": {
-    "en": "Cars spread out on the South-East Freeway, with the city's towers on the horizon. Its first stage opened with the Captain Cook Bridge in 1972–73, and the freeway kept growing south in stages into the 1980s. Today it is part of the Pacific Motorway.",
-    "pt": "Carros espaçados na South-East Freeway, com as torres da cidade no horizonte. O primeiro trecho abriu junto com a Captain Cook Bridge em 1972–73, e a via continuou crescendo para o sul, em etapas, até os anos 1980. Hoje ela faz parte da Pacific Motorway."
-   },
-   "image": "openverse:be0d46e9-402f-4015-ab61-25dce692e8b9",
-   "sources": [
-    {
-     "t": "South-East Freeway. Brisbane (1970s) — Queensland State Archives",
-     "u": "https://www.flickr.com/photos/60455048@N02/50585118238"
-    },
-    {
-     "t": "1970s — Transport and Main Roads 100 years",
-     "u": "https://100years.tmr.qld.gov.au/1970s"
-    },
-    {
-     "t": "Southeast Freeway — Wikipedia",
-     "u": "https://en.wikipedia.org/wiki/Southeast_Freeway"
-    },
-    {
-     "t": "Captain Cook Bridge, Brisbane — Wikipedia",
-     "u": "https://en.wikipedia.org/wiki/Captain_Cook_Bridge,_Brisbane"
-    }
-   ]
-  },
-  {
-   "title": {
-    "en": "1970s: the bridge with flats in its towers",
-    "pt": "Anos 1970: a ponte com apartamentos nas torres"
-   },
-   "text": {
-    "en": "The Walter Taylor Bridge between Indooroopilly and Chelmer, seen from below, next to the railway bridge. It opened in 1936 as the Indooroopilly Toll Bridge, and its two towers held small apartments that were lived in until 2010.",
-    "pt": "A Walter Taylor Bridge, entre Indooroopilly e Chelmer, vista de baixo, ao lado da ponte ferroviária. Ela abriu em 1936 como Indooroopilly Toll Bridge, e suas duas torres tinham pequenos apartamentos, habitados até 2010."
-   },
-   "image": "openverse:66729ac0-8cfb-4557-b28a-1032de0738fa",
-   "place_slug": "walter-taylor-bridge",
-   "sources": [
-    {
-     "t": "Walter Taylor Bridge (1970s) — Queensland State Archives",
-     "u": "https://www.flickr.com/photos/60455048@N02/50585569198"
-    },
-    {
-     "t": "Walter Taylor Bridge — Wikipedia",
-     "u": "https://en.wikipedia.org/wiki/Walter_Taylor_Bridge"
-    },
-    {
-     "t": "Walter Taylor Bridge — Queensland Heritage Register",
-     "u": "https://web.archive.org/web/20251110233033/https://apps.des.qld.gov.au/heritage-register/detail/?id=600181"
-    }
-   ]
   }
  ],
  "outro": {
-  "en": "Plenty of these views still work today: look down Ann Street from Anzac Square, stand in King George Square, or walk under the Walter Taylor Bridge at Indooroopilly, and compare. The Queensland State Archives shares many more photos from its collection on Flickr, well worth a browse for anyone who likes a good rabbit hole.",
-  "pt": "Muitas dessas vistas ainda funcionam: olhe a Ann Street a partir da Anzac Square, pare na King George Square ou passe embaixo da Walter Taylor Bridge, em Indooroopilly, e compare. Os Queensland State Archives compartilham muitas outras fotos do acervo no Flickr, uma boa garimpada para quem gosta de se perder numa pesquisa."
+  "en": "Plenty of these views still work today: look down Ann Street from Anzac Square, stand in King George Square, or cross the Victoria Bridge, and compare. The Queensland State Archives shares many more photos from its collection on Flickr, well worth a browse for anyone who likes a good rabbit hole.",
+  "pt": "Muitas dessas vistas ainda funcionam: olhe a Ann Street a partir da Anzac Square, pare na King George Square ou atravesse a Victoria Bridge e compare. Os Queensland State Archives compartilham muitas outras fotos do acervo no Flickr, uma boa garimpada para quem gosta de se perder numa pesquisa."
  },
  "cta": {
   "route": "history",
