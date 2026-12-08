@@ -82,6 +82,10 @@
     {
      "h": "australia",
      "n": "Australia"
+    },
+    {
+     "h": "australia.guides",
+     "n": "Australia Guides"
     }
    ]
   },
@@ -455,8 +459,8 @@
   }
  ],
  "note": {
-  "en": "Only accounts about Brisbane and its region, with four exceptions: the official tourism accounts of the Sunshine Coast, the Gold Coast, Queensland and Australia. Links open Instagram.",
-  "pt": "Só contas sobre Brisbane e região, com quatro exceções: as contas oficiais de turismo da Sunshine Coast, da Gold Coast, de Queensland e da Austrália. Os links abrem o Instagram."
+  "en": "Only accounts about Brisbane and its region, except for the official tourism accounts of the Sunshine Coast, the Gold Coast, Queensland and Australia. Links open Instagram.",
+  "pt": "Só contas sobre Brisbane e região, fora as contas oficiais de turismo da Sunshine Coast, da Gold Coast, de Queensland e da Austrália. Os links abrem o Instagram."
  },
- "checked": "2026-12-08"
+ "checked": "2026-12-09"
 }
