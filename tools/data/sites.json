@@ -70,6 +70,17 @@
       },
       {
         "name": {
+          "en": "Australian Urban Observatory (RMIT)",
+          "pt": "Australian Urban Observatory (RMIT)"
+        },
+        "url": "https://auo.org.au/",
+        "desc": {
+          "en": "RMIT University's liveability maps of Australia's 21 largest cities, Brisbane included, with city scorecards and a liveability index by council area.",
+          "pt": "Os mapas de qualidade de vida da RMIT University para as 21 maiores cidades da Austrália, Brisbane entre elas, com avaliações por cidade e um índice de qualidade de vida por município."
+        }
+      },
+      {
+        "name": {
           "en": "Museum of Brisbane",
           "pt": "Museum of Brisbane"
         },

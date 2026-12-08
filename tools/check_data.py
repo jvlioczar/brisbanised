@@ -187,6 +187,22 @@ def main(path):
         bil(data.get('lede'), 'lede', probs); check_sections(data, probs)
     elif isinstance(data, dict) and 'items' in data and 'dek' in data:
         check_blog(data, probs)
+    elif name == 'awards.json':  # Awards page: every award bilingual, two sources, a status, an official or archived link
+        bil(data.get('intro'), 'intro', probs)
+        slugs = set()
+        for g in data.get('groups', []):
+            bil(g.get('name'), f'{g.get("id")} name', probs)
+            for a in g.get('awards', []):
+                s = a.get('slug')
+                if s in slugs: probs.append(f'{s} listed twice')
+                slugs.add(s)
+                for k in ('name', 'what', 'org'): bil(a.get(k), f'{s} {k}', probs)
+                for k in ('who', 'prize', 'when'):
+                    if a.get(k): bil(a[k], f'{s} {k}', probs)
+                if a.get('status') not in ('active', 'discontinued'): probs.append(f'{s}: status must be active or discontinued')
+                if not a.get('url', '').startswith('https://'): probs.append(f'{s}: no link')
+                sources(a.get('sources'), s, probs)
+        print(f'{len(slugs)} awards')
     elif name == 'instagram.json':  # Follow on Instagram: named groups of handles, no handle twice, Brisbanised first in Guides
         seen = set()
         for g in data.get('groups', []):

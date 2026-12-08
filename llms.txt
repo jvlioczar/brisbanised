@@ -1234,6 +1234,7 @@ English at the root, Portuguese under /pt/. Every entry cites its sources.
 - [Skyscrapers](https://brisbanised.com/skyscrapers.html)
 - [People](https://brisbanised.com/people.html)
 - [Music artists](https://brisbanised.com/music-artists.html)
+- [Awards](https://brisbanised.com/awards.html)
 - [Climate](https://brisbanised.com/climate.html)
 - [Wildlife](https://brisbanised.com/wildlife.html)
 - [Flora](https://brisbanised.com/flora.html)

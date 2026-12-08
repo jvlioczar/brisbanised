@@ -172,6 +172,10 @@
       "en": "Music artists",
       "pt": "Artistas musicais"
     },
+    "awards": {
+      "en": "Awards",
+      "pt": "Premiações"
+    },
     "entertainment": {
       "en": "Entertainment",
       "pt": "Entretenimento"
@@ -275,6 +279,7 @@
     "calendar": "live",
     "lookouts": "do",
     "music": "know",
+    "awards": "know",
     "numbers": "know"
   },
   "section_lede": {
@@ -369,6 +374,10 @@
     "music": {
       "en": "Solo artists, musical groups and bands from Greater Brisbane, from the Bee Gees and the Saints to Keith Urban, Powderfinger and Sycco, in one table you can filter by kind, genre, decade and whether they still play.",
       "pt": "Artistas solo, grupos musicais e bandas da Grande Brisbane, dos Bee Gees e dos Saints a Keith Urban, Powderfinger e Sycco, numa tabela que dá para filtrar por tipo, gênero, década e por quem ainda está na ativa."
+    },
+    "awards": {
+      "en": "The awards, prizes and fellowships Brisbane gives its people, artists, businesses and community groups: who runs each one, who can enter and when.",
+      "pt": "Os prêmios, concursos e bolsas que Brisbane dá a moradores, artistas, empresas e grupos comunitários: quem organiza cada um, quem pode participar e quando."
     },
     "entertainment": {
       "en": "Where Brisbane goes out: the stadiums that roar on game night, the music halls and pub stages where bands cut their teeth, and the cinemas, from art-house screens to films under the stars.",
@@ -1863,6 +1872,10 @@
     "music": {
       "en": "Brisbane music artists: solo artists, groups and bands",
       "pt": "Artistas musicais de Brisbane: solo, grupos e bandas"
+    },
+    "awards": {
+      "en": "Brisbane awards and prizes: arts, community and business",
+      "pt": "Prêmios de Brisbane: artes, comunidade e negócios"
     },
     "entertainment": {
       "en": "Brisbane stadiums, live music venues and cinemas",

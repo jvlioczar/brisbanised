@@ -1099,3 +1099,20 @@ a.hs-k{color:#a9b4d8}
 .ig-own a{background:var(--blue);color:#fff}
 .ig-own .ig-h{color:rgba(255,255,255,.8)}
 .ig-own svg{background:var(--sun)}
+/* Awards page */
+.aw-group{margin:26px 0 10px}
+.aw-group h2{display:inline-block;padding:4px 16px;border-radius:var(--blob);font-size:1.5rem;color:var(--navy);background:var(--gcol,var(--sky))}
+.aw-group h2 small{font-size:.95rem;opacity:.7;margin-left:4px}
+.aw-arts{--gcol:#ffb4d9}.aw-community{--gcol:var(--mint)}.aw-business{--gcol:var(--sun)}.aw-environment{--gcol:var(--sky)}.aw-young{--gcol:var(--orange)}
+.aw-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;margin:14px 0 30px}
+.aw-card{background:var(--tint);border-radius:var(--r);padding:18px 20px;display:flex;flex-direction:column;gap:8px;border-top:6px solid var(--gcol,var(--sky))}
+.aw-card h3{margin:0;font-size:1.2rem;line-height:1.2}
+.aw-what{margin:0}
+.aw-facts{margin:2px 0 0;display:grid;gap:4px;font-size:.92rem}
+.aw-facts div{display:grid;grid-template-columns:7.5em 1fr;gap:8px}
+.aw-facts dt{color:var(--muted);text-transform:uppercase;letter-spacing:.06em;font-size:.72rem;padding-top:.2em}
+.aw-facts dd{margin:0}
+.aw-link{font-weight:700;margin-top:auto}
+.aw-ended{align-self:flex-start;font-size:.75rem;letter-spacing:.05em;text-transform:uppercase;background:var(--paper-2);color:var(--muted);padding:3px 9px;border-radius:99px}
+.aw-card.is-ended{opacity:.85}
+.aw-card .sources{margin-top:2px}

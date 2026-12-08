@@ -1,0 +1,595 @@
+{
+ "intro": {
+  "en": "Most of Brisbane's awards are run or funded by Brisbane City Council and handed out by the Lord Mayor, usually at City Hall. Each card says who runs it, who can enter, what winners get and when, with its sources. Amounts are in Australian dollars.",
+  "pt": "A maioria dos prêmios de Brisbane é organizada ou bancada pela prefeitura e entregue pelo Lord Mayor, quase sempre na City Hall. Cada card diz quem organiza, quem pode participar, o que os vencedores ganham e quando, com as fontes. Os valores estão em dólares australianos (A$)."
+ },
+ "groups": [
+  {
+   "id": "arts",
+   "name": {
+    "en": "Arts and culture",
+    "pt": "Artes e cultura"
+   },
+   "awards": [
+    {
+     "slug": "brisbane-portrait-prize",
+     "name": {
+      "en": "Brisbane Portrait Prize and the Lord Mayor's Prize",
+      "pt": "Brisbane Portrait Prize e o Lord Mayor's Prize"
+     },
+     "status": "active",
+     "since": 2019,
+     "what": {
+      "en": "A yearly portrait prize where both the artist and the person painted must have a Brisbane connection. Its top award, the Lord Mayor's Prize, is acquisitive: the winning work joins a collection.",
+      "pt": "Um concurso anual de retratos em que o artista e a pessoa retratada precisam ter ligação com Brisbane. O prêmio principal, o Lord Mayor's Prize, é de aquisição: a obra vencedora entra para um acervo."
+     },
+     "org": {
+      "en": "The Queensland Portrait Prize Ltd, a not-for-profit; Brisbane City Council funds the Lord Mayor's Prize",
+      "pt": "The Queensland Portrait Prize Ltd, sem fins lucrativos; a prefeitura de Brisbane banca o Lord Mayor's Prize"
+     },
+     "who": {
+      "en": "Adult artists with a Brisbane connection",
+      "pt": "Artistas adultos com ligação com Brisbane"
+     },
+     "prize": {
+      "en": "Lord Mayor's Prize: $50,000 (2026)",
+      "pt": "Lord Mayor's Prize: A$ 50 mil (2026)"
+     },
+     "when": {
+      "en": "Entries close in July; winners are named in September and the finalists are shown at the State Library of Queensland until November.",
+      "pt": "As inscrições fecham em julho; os vencedores saem em setembro e os finalistas ficam expostos na State Library of Queensland até novembro."
+     },
+     "url": "https://brisbaneportraitprize.org/2026-prize/",
+     "sources": [
+      {
+       "t": "2026 Prize — Brisbane Portrait Prize",
+       "u": "https://brisbaneportraitprize.org/2026-prize/"
+      },
+      {
+       "t": "Winners overview — Brisbane Portrait Prize",
+       "u": "https://brisbaneportraitprize.org/galleries/winners-overview/"
+      },
+      {
+       "t": "Eyes wide open: Calling all entries for Brisbane Portrait Prize — InDaily Queensland",
+       "u": "https://www.indailyqld.com.au/inreview/visual-art/2026/02/25/eyes-wide-open-calling-all-entries-for-brisbane-portrait-prize"
+      },
+      {
+       "t": "Veterans triumph at Brisbane Portrait Prize — InDaily Queensland",
+       "u": "https://www.indailyqld.com.au/inreview/visual-art/2026/09/21/veterans-triumph-at-brisbane-portrait-prize"
+      }
+     ]
+    },
+    {
+     "slug": "lord-mayors-photographic-awards",
+     "name": {
+      "en": "Lord Mayor's Photographic Awards",
+      "pt": "Lord Mayor's Photographic Awards"
+     },
+     "status": "active",
+     "what": {
+      "en": "A yearly photo competition on a Brisbane theme (\"Everyday Brisbane\" in 2026). The winning images are shown at the Museum of Brisbane.",
+      "pt": "Um concurso anual de fotografia com um tema de Brisbane (\"Everyday Brisbane\" em 2026). As fotos vencedoras são expostas no Museum of Brisbane."
+     },
+     "org": {
+      "en": "Brisbane City Council",
+      "pt": "Prefeitura de Brisbane"
+     },
+     "who": {
+      "en": "People who live, work or study in Brisbane; free to enter",
+      "pt": "Quem mora, trabalha ou estuda em Brisbane; inscrição grátis"
+     },
+     "prize": {
+      "en": "Open category winner: $5,000 (2024 and 2026)",
+      "pt": "Vencedor da categoria aberta: A$ 5 mil (2024 e 2026)"
+     },
+     "when": {
+      "en": "Entries open around May and close in June; the winners' exhibition opens in August.",
+      "pt": "As inscrições abrem por volta de maio e fecham em junho; a exposição dos vencedores abre em agosto."
+     },
+     "url": "https://www.brisbane.qld.gov.au/events-arts-and-culture/creative-programs-and-awards/lord-mayor-s-photographic-awards",
+     "sources": [
+      {
+       "t": "Lord Mayor's Photographic Awards — Brisbane City Council",
+       "u": "https://www.brisbane.qld.gov.au/events-arts-and-culture/creative-programs-and-awards/lord-mayor-s-photographic-awards"
+      },
+      {
+       "t": "Lord Mayor's Photographic Awards 2026 — Museum of Brisbane",
+       "u": "https://www.museumofbrisbane.com.au/whats-on/lord-mayors-photographic-awards-2026/"
+      },
+      {
+       "t": "Photographers invited to snap up awards and cash prizes — Lord Mayor of Brisbane",
+       "u": "https://adrianschrinner.com.au/media-announcements/photographers-invited-to-snap-up-awards-and-cash-prizes"
+      }
+     ]
+    },
+    {
+     "slug": "lord-mayors-creative-fellowships",
+     "name": {
+      "en": "Lord Mayor's Creative Fellowships",
+      "pt": "Lord Mayor's Creative Fellowships"
+     },
+     "status": "active",
+     "what": {
+      "en": "Grants that pay for emerging Brisbane artists and creative workers to train: courses, mentorships, residencies and industry programs. Until 2021 it was the Lord Mayor's Young and Emerging Artists Fellowships, for artists aged 17 to 30.",
+      "pt": "Bolsas que pagam a formação de artistas e profissionais criativos de Brisbane em início de carreira: cursos, mentorias, residências e programas do setor. Até 2021 se chamava Lord Mayor's Young and Emerging Artists Fellowships e era para artistas de 17 a 30 anos."
+     },
+     "org": {
+      "en": "Brisbane City Council",
+      "pt": "Prefeitura de Brisbane"
+     },
+     "who": {
+      "en": "Emerging and early-career artists and creative workers living in the City of Brisbane",
+      "pt": "Artistas e profissionais criativos em início de carreira que moram na City of Brisbane"
+     },
+     "prize": {
+      "en": "Up to $10,000 per person (2026–27 round)",
+      "pt": "Até A$ 10 mil por pessoa (rodada 2026–27)"
+     },
+     "when": {
+      "en": "One round a year, open around September to November.",
+      "pt": "Uma rodada por ano, aberta mais ou menos de setembro a novembro."
+     },
+     "url": "https://www.brisbane.qld.gov.au/community-support-and-safety/grants-and-sponsorship/applying-for-a-grant/creative-and-history-grants",
+     "sources": [
+      {
+       "t": "Creative and history grants — Brisbane City Council",
+       "u": "https://www.brisbane.qld.gov.au/community-support-and-safety/grants-and-sponsorship/applying-for-a-grant/creative-and-history-grants"
+      },
+      {
+       "t": "Lord Mayor's Creative Fellowships guidelines 2026–27 — Brisbane City Council",
+       "u": "https://www.brisbane.qld.gov.au/content/dam/brisbanecitycouncil/corpwebsite/Community-support-and-safety/documents/lord-mayors-creative-fellowship-guidelines-2026-27.pdf"
+      },
+      {
+       "t": "Lord Mayor's Young and Emerging Artists Fellowships (archived October 2021) — Brisbane City Council",
+       "u": "https://web.archive.org/web/20211026205622/https://www.brisbane.qld.gov.au/community-and-safety/grants-awards-and-sponsorships/creative-and-history-grants/lord-mayors-young-and-emerging-artists-fellowships"
+      },
+      {
+       "t": "Lord Mayor's Creative Fellowships (archived November 2021) — Brisbane City Council",
+       "u": "https://web.archive.org/web/20211109202759/https://www.brisbane.qld.gov.au/community-and-safety/grants-awards-and-sponsorships/creative-and-history-grants/lord-mayors-creative-fellowships"
+      },
+      {
+       "t": "Lord Mayor's Fellowships offer $100,000 in support — Central Ward councillor",
+       "u": "https://vickihoward.com/lord-mayors-fellowships-offer-100000-in-support-music-to-creative-ears/"
+      }
+     ]
+    },
+    {
+     "slug": "creative-brisbane-awards",
+     "name": {
+      "en": "Creative Brisbane Awards",
+      "pt": "Creative Brisbane Awards"
+     },
+     "status": "active",
+     "since": 2026,
+     "what": {
+      "en": "Awards for creative partnerships and collaborations in Brisbane, first held in April 2026.",
+      "pt": "Prêmios para parcerias e colaborações criativas em Brisbane, entregues pela primeira vez em abril de 2026."
+     },
+     "org": {
+      "en": "Creative Brisbane Collab, presented by South Bank Corporation with Brisbane City Council support",
+      "pt": "Creative Brisbane Collab, com apresentação da South Bank Corporation e apoio da prefeitura de Brisbane"
+     },
+     "when": {
+      "en": "Once a year, with a gala in April.",
+      "pt": "Uma vez por ano, com uma festa em abril."
+     },
+     "url": "https://www.creativebrisbane.com.au/about-the-awards",
+     "sources": [
+      {
+       "t": "About the awards — Creative Brisbane",
+       "u": "https://www.creativebrisbane.com.au/about-the-awards"
+      },
+      {
+       "t": "Winners are great collaborators at inaugural creative awards — InDaily Queensland",
+       "u": "https://www.indailyqld.com.au/inreview/commentary/2026/04/29/winners-are-great-collaborators-at-inaugural-creative-awards"
+      }
+     ]
+    },
+    {
+     "slug": "matilda-awards",
+     "name": {
+      "en": "Matilda Awards",
+      "pt": "Matilda Awards"
+     },
+     "status": "active",
+     "since": 1987,
+     "what": {
+      "en": "Brisbane's theatre awards, given every year since 1987, with the Gold Matilda for a lifetime of work. They now cover productions across south-east Queensland.",
+      "pt": "Os prêmios de teatro de Brisbane, entregues todo ano desde 1987, com a Gold Matilda pelo conjunto da obra. Hoje cobrem espetáculos de todo o sudeste de Queensland."
+     },
+     "org": {
+      "en": "The Matilda Awards committee, a not-for-profit",
+      "pt": "O comitê do Matilda Awards, sem fins lucrativos"
+     },
+     "when": {
+      "en": "Once a year, around March.",
+      "pt": "Uma vez por ano, por volta de março."
+     },
+     "url": "https://www.matildaawards.com.au/",
+     "sources": [
+      {
+       "t": "Matilda Awards — Wikipedia",
+       "u": "https://en.wikipedia.org/wiki/Matilda_Awards"
+      },
+      {
+       "t": "Arts doyen nabs Gold at the Matilda Awards — InDaily Queensland",
+       "u": "https://www.indailyqld.com.au/inreview/theatre/2026/03/03/arts-doyen-nabs-gold-at-the-matilda-awards"
+      }
+     ]
+    },
+    {
+     "slug": "greater-brisbane-architecture-awards",
+     "name": {
+      "en": "Greater Brisbane Regional Architecture Awards",
+      "pt": "Greater Brisbane Regional Architecture Awards"
+     },
+     "status": "active",
+     "what": {
+      "en": "The Greater Brisbane round of the Queensland Architecture Awards. It includes the Lord Mayor's Buildings That Breathe prize for subtropical buildings, given with Brisbane City Council.",
+      "pt": "A etapa da Grande Brisbane do Queensland Architecture Awards. Inclui o Lord Mayor's Buildings That Breathe, prêmio para prédios pensados para o clima subtropical, entregue com a prefeitura de Brisbane."
+     },
+     "org": {
+      "en": "Australian Institute of Architects (Queensland)",
+      "pt": "Australian Institute of Architects (Queensland)"
+     },
+     "who": {
+      "en": "Architects, for built work in Greater Brisbane",
+      "pt": "Arquitetos, por obras construídas na Grande Brisbane"
+     },
+     "when": {
+      "en": "Winners are announced around May.",
+      "pt": "Os vencedores saem por volta de maio."
+     },
+     "url": "https://www.architecture.com.au/2025-qld-regional-award-buildings-that-breathe",
+     "sources": [
+      {
+       "t": "Lord Mayor's Brisbane Buildings That Breathe Architecture Prize — Australian Institute of Architects",
+       "u": "https://www.architecture.com.au/2025-qld-regional-award-buildings-that-breathe"
+      },
+      {
+       "t": "Greater Brisbane Architecture Awards — Style Magazines",
+       "u": "https://stylemagazines.com.au/lifestyle/greater-brisbane-architecture-awards/"
+      }
+     ]
+    },
+    {
+     "slug": "helen-taylor-research-award",
+     "name": {
+      "en": "Lord Mayor's Helen Taylor Research Award for Local History",
+      "pt": "Lord Mayor's Helen Taylor Research Award for Local History"
+     },
+     "status": "discontinued",
+     "last": 2022,
+     "what": {
+      "en": "Funded historians and researchers to study Brisbane's local history and share it with the public, as books, exhibitions or digital projects. It was named after council historian Helen Taylor.",
+      "pt": "Financiava historiadores e pesquisadores para estudar a história local de Brisbane e levá-la ao público, em livros, exposições ou projetos digitais. Levava o nome da historiadora da prefeitura Helen Taylor."
+     },
+     "org": {
+      "en": "Brisbane City Council",
+      "pt": "Prefeitura de Brisbane"
+     },
+     "who": {
+      "en": "Historians and researchers living in Brisbane",
+      "pt": "Historiadores e pesquisadores que moram em Brisbane"
+     },
+     "url": "https://web.archive.org/web/20250108162014/https://www.brisbane.qld.gov.au/community-and-safety/grants-awards-and-sponsorships/creative-and-history-grants/lord-mayors-helen-taylor-research-award-for-local-history",
+     "sources": [
+      {
+       "t": "Lord Mayor's Helen Taylor Research Award for Local History (archived) — Brisbane City Council",
+       "u": "https://web.archive.org/web/20250108162014/https://www.brisbane.qld.gov.au/community-and-safety/grants-awards-and-sponsorships/creative-and-history-grants/lord-mayors-helen-taylor-research-award-for-local-history"
+      },
+      {
+       "t": "Lord Mayor's Helen Taylor Award: previous recipients (archived) — Brisbane City Council",
+       "u": "https://web.archive.org/web/20250123230149/https://www.brisbane.qld.gov.au/community-and-safety/grants-awards-and-sponsorships/creative-and-history-grants/lord-mayors-helen-taylor-research-award-for-local-history/previous-recipients"
+      },
+      {
+       "t": "Brisbane City Council history grants — Professional Historians Association (Queensland)",
+       "u": "https://qldhistorians.org.au/brisbane-city-council-history-grants/"
+      },
+      {
+       "t": "Editorial, Queensland Review vol. 15 no. 2 (2008) — Cambridge University Press",
+       "u": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/2F6F4951F097808C356A326050AB6CD0/S1321816600004736a.pdf/editorial.pdf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "young",
+   "name": {
+    "en": "Young people",
+    "pt": "Jovens"
+   },
+   "awards": [
+    {
+     "slug": "qube-effect",
+     "name": {
+      "en": "The QUBE Effect",
+      "pt": "The QUBE Effect"
+     },
+     "status": "active",
+     "since": 2015,
+     "what": {
+      "en": "A year-long program for young Brisbane music acts: the chosen acts get mentoring, make a music video and play live, and the year ends with an awards night that includes an Innovation Award.",
+      "pt": "Um programa de um ano para jovens artistas de música de Brisbane: os selecionados recebem mentoria, gravam um clipe e fazem shows, e o ano termina com uma noite de prêmios que inclui um Innovation Award."
+     },
+     "org": {
+      "en": "Brisbane City Council",
+      "pt": "Prefeitura de Brisbane"
+     },
+     "who": {
+      "en": "Solo acts and bands aged 12 to 25 from Brisbane",
+      "pt": "Artistas solo e bandas de 12 a 25 anos de Brisbane"
+     },
+     "when": {
+      "en": "Applications open late in the year for the next year's program; the awards night is in the second half of the year.",
+      "pt": "As inscrições abrem no fim do ano para o programa do ano seguinte; a noite de prêmios é no segundo semestre."
+     },
+     "url": "https://brisbane.qld.gov.au/events-arts-and-culture/creative-programs-and-awards/qube-effect",
+     "sources": [
+      {
+       "t": "The QUBE Effect — Brisbane City Council",
+       "u": "https://brisbane.qld.gov.au/events-arts-and-culture/creative-programs-and-awards/qube-effect"
+      },
+      {
+       "t": "Next generation of Brisbane talent crowned — Lord Mayor of Brisbane",
+       "u": "https://www.adrianschrinner.com.au/media-announcements/next-generation-of-brisbane-talent-crowned/"
+      },
+      {
+       "t": "Next big names in music announced as QUBE Effect finalists — Lord Mayor of Brisbane",
+       "u": "https://www.adrianschrinner.com.au/media-announcements/next-big-names-in-music-announced-as-qube-effect-finalists/"
+      },
+      {
+       "t": "QUBE Effect Awards 2024 — West End Magazine",
+       "u": "https://westendmagazine.com/qube-effect-awards-2024/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "community",
+   "name": {
+    "en": "Community",
+    "pt": "Comunidade"
+   },
+   "awards": [
+    {
+     "slug": "australia-day-awards",
+     "name": {
+      "en": "Lord Mayor's Australia Day Awards",
+      "pt": "Lord Mayor's Australia Day Awards"
+     },
+     "status": "active",
+     "what": {
+      "en": "Thanks Brisbane residents, groups and businesses for voluntary work in their suburbs and the city, with awards such as Citizen, Senior Citizen and Young Citizen of the Year, Community Event of the Year and the Green Heart Award for the environment.",
+      "pt": "Agradece a moradores, grupos e empresas de Brisbane pelo trabalho voluntário nos bairros e na cidade, com prêmios como Cidadão, Cidadão Sênior e Jovem Cidadão do Ano, Evento Comunitário do Ano e o Green Heart Award, de meio ambiente."
+     },
+     "org": {
+      "en": "Brisbane City Council",
+      "pt": "Prefeitura de Brisbane"
+     },
+     "who": {
+      "en": "Anyone can nominate people and groups from the City of Brisbane",
+      "pt": "Qualquer pessoa pode indicar pessoas e grupos da City of Brisbane"
+     },
+     "when": {
+      "en": "Nominations close in October; winners are honoured at City Hall in January, before Australia Day.",
+      "pt": "As indicações fecham em outubro; os vencedores são homenageados na City Hall em janeiro, antes do Australia Day."
+     },
+     "url": "https://www.brisbane.qld.gov.au/community-support-and-safety/support-for-community/lord-mayor-s-australia-day-awards",
+     "sources": [
+      {
+       "t": "Lord Mayor's Australia Day Awards — Brisbane City Council",
+       "u": "https://www.brisbane.qld.gov.au/community-support-and-safety/support-for-community/lord-mayor-s-australia-day-awards"
+      },
+      {
+       "t": "2026 Lord Mayor's Australia Day Awards — Brisbane City Council",
+       "u": "https://www.brisbane.qld.gov.au/content/dam/brisbanecitycouncil/corpwebsite/Community-support-and-safety/documents/2026-lord-mayors-australia-day-awards.pdf"
+      },
+      {
+       "t": "Unsung heroes celebrated in annual Australia Day Awards — Lord Mayor of Brisbane",
+       "u": "https://www.adrianschrinner.com.au/media-announcements/unsung-heroes-celebrated-in-annual-australia-day-awards/"
+      },
+      {
+       "t": "Unsung heroes honoured at Lord Mayor's Australia Day Awards — Lord Mayor of Brisbane",
+       "u": "https://www.adrianschrinner.com.au/media-announcements/unsung-heroes-honoured-at-lord-mayors-australia-day-awards/"
+      }
+     ]
+    },
+    {
+     "slug": "abc-best-suburb",
+     "name": {
+      "en": "ABC's Search for Greater Brisbane's Best Suburb",
+      "pt": "Search for Greater Brisbane's Best Suburb, da ABC"
+     },
+     "status": "active",
+     "since": 2026,
+     "what": {
+      "en": "A listener vote run by ABC Radio Brisbane through 2026, going through Greater Brisbane's suburbs from A to Z. The round winners meet in Northside and Southside knockouts, then in a Northside v Southside grand final.",
+      "pt": "Uma votação dos ouvintes da ABC Radio Brisbane ao longo de 2026, passando pelos bairros da Grande Brisbane de A a Z. Os vencedores de cada rodada se enfrentam em mata-matas do Northside e do Southside e depois numa grande final Northside contra Southside."
+     },
+     "org": {
+      "en": "ABC Radio Brisbane (612 AM)",
+      "pt": "ABC Radio Brisbane (612 AM)"
+     },
+     "who": {
+      "en": "Listeners vote for their suburb",
+      "pt": "Os ouvintes votam no seu bairro"
+     },
+     "prize": {
+      "en": "The breakfast show broadcasts live from the winning suburb (11 December 2026)",
+      "pt": "O programa da manhã vai ao ar ao vivo do bairro vencedor (11 de dezembro de 2026)"
+     },
+     "when": {
+      "en": "February to December 2026",
+      "pt": "De fevereiro a dezembro de 2026"
+     },
+     "url": "https://www.abc.net.au/brisbane/abc-s-brisbane-finals/107391844",
+     "sources": [
+      {
+       "t": "Greater Brisbane's best suburb is about to be crowned — ABC Brisbane",
+       "u": "https://www.abc.net.au/brisbane/abc-s-brisbane-finals/107391844"
+      },
+      {
+       "t": "This time the A-Z of Brisbane for the ABC — RadioInfo Australia",
+       "u": "https://radioinfo.com.au/news/this-time-the-a-z-of-brisbane-for-the-abc/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "environment",
+   "name": {
+    "en": "Environment",
+    "pt": "Meio ambiente"
+   },
+   "awards": [
+    {
+     "slug": "wastesmart-brisbane-awards",
+     "name": {
+      "en": "WasteSMART Brisbane Awards",
+      "pt": "WasteSMART Brisbane Awards"
+     },
+     "status": "active",
+     "what": {
+      "en": "Awards for Brisbane people, schools, early learning centres, community groups and businesses that cut the waste going to landfill: recycling, reuse, composting, clean-ups and circular projects.",
+      "pt": "Prêmios para pessoas, escolas, creches, grupos comunitários e empresas de Brisbane que reduzem o lixo que vai para o aterro: reciclagem, reúso, compostagem, mutirões de limpeza e projetos de economia circular."
+     },
+     "org": {
+      "en": "Brisbane City Council, run by the Brisbane Sustainability Agency",
+      "pt": "Prefeitura de Brisbane, com organização da Brisbane Sustainability Agency"
+     },
+     "who": {
+      "en": "Brisbane residents, groups, schools and businesses; you can nominate yourself or others",
+      "pt": "Moradores, grupos, escolas e empresas de Brisbane; dá para se inscrever ou indicar outros"
+     },
+     "prize": {
+      "en": "A prize pool of more than $4,000, shared across the categories",
+      "pt": "Mais de A$ 4 mil em prêmios, divididos entre as categorias"
+     },
+     "when": {
+      "en": "Nominations open around July and close in August; winners are named at City Hall in November.",
+      "pt": "As indicações abrem por volta de julho e fecham em agosto; os vencedores saem numa cerimônia na City Hall em novembro."
+     },
+     "url": "https://www.wastesmartawards.com.au/",
+     "sources": [
+      {
+       "t": "WasteSMART Brisbane Awards — Brisbane City Council",
+       "u": "https://www.wastesmartawards.com.au/"
+      },
+      {
+       "t": "WasteSMART Brisbane Awards — Brisbane Sustainability Agency",
+       "u": "https://www.sustainablebrisbane.com.au/programs/wastesmart-awards/"
+      },
+      {
+       "t": "WasteSMART nominations open with new award categories — Lord Mayor of Brisbane",
+       "u": "https://adrianschrinner.com.au/?p=12273"
+      },
+      {
+       "t": "Brisbane's waste champions honoured at 2025 WasteSMART Brisbane Awards — Brisbane Sustainability Agency",
+       "u": "https://www.sustainablebrisbane.com.au/news/brisbanes-waste-champions-honoured/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "name": {
+    "en": "Business",
+    "pt": "Negócios"
+   },
+   "awards": [
+    {
+     "slug": "lord-mayors-business-awards",
+     "name": {
+      "en": "Lord Mayor's Business Awards",
+      "pt": "Lord Mayor's Business Awards"
+     },
+     "status": "active",
+     "what": {
+      "en": "Brisbane's main business awards, for firms and business leaders of every size, from micro businesses and start-ups to social enterprises and exporters. Categories include Small Business, Social Enterprise, Product Innovation and Business Person of the Year.",
+      "pt": "Os principais prêmios de negócios de Brisbane, para empresas e empresários de todo porte, de microempresas e start-ups a negócios sociais e exportadores. Entre as categorias estão Pequena Empresa, Negócio Social, Inovação em Produto e Empresário do Ano."
+     },
+     "org": {
+      "en": "Brisbane Economic Development Agency (BEDA), presented by the Lord Mayor",
+      "pt": "Brisbane Economic Development Agency (BEDA), com entrega pelo Lord Mayor"
+     },
+     "who": {
+      "en": "Businesses, people and non-profits based in the City of Brisbane",
+      "pt": "Empresas, pessoas e entidades sem fins lucrativos sediadas na City of Brisbane"
+     },
+     "when": {
+      "en": "Entries open around May; winners are named at City Hall in October or November.",
+      "pt": "As inscrições abrem por volta de maio; os vencedores saem na City Hall em outubro ou novembro."
+     },
+     "url": "https://beda.brisbane.qld.au/our-work/lmba",
+     "sources": [
+      {
+       "t": "Lord Mayor's Business Awards — Brisbane Economic Development Agency",
+       "u": "https://beda.brisbane.qld.au/our-work/lmba"
+      },
+      {
+       "t": "Brisbane's best honoured at the 20th annual Lord Mayor's Business Awards — Brisbane Economic Development Agency",
+       "u": "https://beda.brisbane.qld.au/news-and-events/brisbanes-best-honoured-at-the-20th-annual-lord-mayors-business-awards"
+      },
+      {
+       "t": "Brisbane crowns 12 innovators steering the city's next economic chapter — Dynamic Business",
+       "u": "https://dynamicbusiness.com/topics/news/brisbane-crowns-12-innovators-steering-the-citys-next-economic-chapter.html"
+      },
+      {
+       "t": "From start-ups to global players: Brisbane's top innovators named in 2025 business awards — Dynamic Business",
+       "u": "https://dynamicbusiness.com/topics/news/from-start-ups-to-global-players-brisbanes-top-innovators-named-in-2025-business-awards.html"
+      }
+     ]
+    },
+    {
+     "slug": "lord-mayors-multicultural-business-awards",
+     "name": {
+      "en": "Lord Mayor's Multicultural Business Awards",
+      "pt": "Lord Mayor's Multicultural Business Awards"
+     },
+     "status": "active",
+     "what": {
+      "en": "Celebrates business people from multicultural backgrounds and their part in Brisbane's economy, with awards for Young Business Person, Emerging Leader, Entrepreneur and Business Person of the Year. The dinner raises money for a business skills scholarship.",
+      "pt": "Celebra empresários de origem multicultural e o papel deles na economia de Brisbane, com prêmios de Jovem Empresário, Liderança Emergente, Empreendedor e Empresário do Ano. O jantar arrecada dinheiro para uma bolsa de capacitação em negócios."
+     },
+     "org": {
+      "en": "Brisbane City Council",
+      "pt": "Prefeitura de Brisbane"
+     },
+     "who": {
+      "en": "Business people from a culturally diverse background who live and run a business in Brisbane",
+      "pt": "Empresários de origem culturalmente diversa que moram e têm negócio em Brisbane"
+     },
+     "when": {
+      "en": "Nominations open around May; winners are named at a City Hall dinner in October or November.",
+      "pt": "As indicações abrem por volta de maio; os vencedores saem num jantar na City Hall em outubro ou novembro."
+     },
+     "url": "https://www.brisbane.qld.gov.au/business/business-support/multicultural-business-and-awards",
+     "sources": [
+      {
+       "t": "Multicultural business and awards — Brisbane City Council",
+       "u": "https://www.brisbane.qld.gov.au/business/business-support/multicultural-business-and-awards"
+      },
+      {
+       "t": "Brisbane's multicultural business success stories celebrated — Lord Mayor of Brisbane",
+       "u": "https://www.adrianschrinner.com.au/media-announcements/brisbanes-multicultural-business-success-stories-celebrated/"
+      },
+      {
+       "t": "Brisbane multicultural business awards mark 15th year — Inside Local Government",
+       "u": "https://insidelocalgovernment.com.au/brisbane-multicultural-business-awards-mark-15th-year/"
+      },
+      {
+       "t": "Brisbane multicultural business leaders honoured — Inside Local Government",
+       "u": "https://insidelocalgovernment.com.au/brisbane-multicultural-business-leaders-honoured/"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "checked": "2026-12-08"
+}
