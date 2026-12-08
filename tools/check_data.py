@@ -14,13 +14,16 @@ def bil(v, where, probs):
     if not isinstance(v, dict) or not v.get('en') or not v.get('pt'):
         probs.append(f'{where}: needs {{"en","pt"}} both non-empty')
 
+# "Title, by Jane Doe" or "Title by Jane Doe, Publisher"; not "battered by Alfred's deadly winds, heavy rains"
+BYLINE = re.compile(r",\s*by\s+[A-Z]|\bby\s+(?:[A-Z][^\s,]*\s+){0,2}[A-Z][^\s,]*\s*,")
+
 def sources(v, where, probs):
     if not isinstance(v, list) or len(v) < 2:
         probs.append(f'{where}: needs at least 2 sources'); return
     for s in v:
         if not isinstance(s, dict) or not s.get('t') or not str(s.get('u', '')).startswith('http'):
             probs.append(f'{where}: bad source {s}')
-        elif ' by ' in s['t'].lower() and ',' in s['t']:
+        elif ' by ' in s['t'].lower() and ',' in s['t'] and BYLINE.search(s['t']):
             probs.append(f'{where}: source title looks like it names an author: {s["t"]}')
 
 def check_place(p, probs):
