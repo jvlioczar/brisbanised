@@ -292,6 +292,17 @@
       },
       {
         "name": {
+          "en": "The Weekend Edition",
+          "pt": "The Weekend Edition"
+        },
+        "url": "https://www.indailyqld.com.au/theweekendedition-brisbane",
+        "desc": {
+          "en": "A weekly lifestyle guide to Brisbane, out every Thursday: food and drink, design, culture, property and what's on. Started by the makers of the free magazine map, it now lives on InDaily Queensland.",
+          "pt": "Um guia semanal de estilo de vida de Brisbane, que sai toda quinta-feira: comida e bebida, design, cultura, imóveis e agenda. Criado pelos autores da revista gratuita map, hoje fica no site do InDaily Queensland."
+        }
+      },
+      {
+        "name": {
           "en": "Lonely Planet: Brisbane and around",
           "pt": "Lonely Planet: Brisbane e arredores"
         },
