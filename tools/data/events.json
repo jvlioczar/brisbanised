@@ -1803,7 +1803,7 @@
   "checked": "2026-11-30",
   "animal_use": false,
   "first_nations": {
-   "en": "In 2017 Brisbane Pride invited the state's Aboriginal and Torres Strait Islander LGBTI community to lead the festival for the first time: representatives led the march, and Elders exchanged the Aboriginal and Torres Strait Islander flags with the rainbow flag.",
+   "en": "In 2017 Brisbane Pride invited the state's Aboriginal and Torres Strait Islander LGBTI community to lead the festival for the first time: representatives led the march, and in a flag ceremony Elders swapped the Aboriginal and Torres Strait Islander flags for the rainbow flag.",
    "pt": "Em 2017, o Brisbane Pride convidou pela primeira vez a comunidade LGBTI aborígene e ilhéu do Estreito de Torres do estado para liderar o festival: seus representantes abriram a marcha, e anciãos trocaram as bandeiras aborígene e do Estreito de Torres com a bandeira do arco-íris."
   },
   "fn_sources": [
@@ -2284,11 +2284,11 @@
     "pt": "O Lord Mayor's Christmas Carols de 2026 acontece no sábado, 5 de dezembro, das 16h às 21h, no Riverstage; as inscrições gratuitas se esgotaram, e o concerto é transmitido ao vivo no Roma Street Parkland e pelo Channel Nine."
    }
   ],
-  "website": "https://www.brisbane.qld.gov.au/whats-on-and-events/christmas-in-brisbane",
+  "website": "https://www.brisbane.qld.gov.au/events-arts-and-culture/what-s-on-in-brisbane/christmas-in-brisbane",
   "sources": [
    {
     "t": "Christmas in Brisbane — Brisbane City Council",
-    "u": "https://www.brisbane.qld.gov.au/whats-on-and-events/christmas-in-brisbane"
+    "u": "https://www.brisbane.qld.gov.au/events-arts-and-culture/what-s-on-in-brisbane/christmas-in-brisbane"
    },
    {
     "t": "Lord Mayor's Christmas Carols 2026 — Visit Brisbane",
@@ -2965,6 +2965,24 @@
    {
     "t": "The federal environment minister has knocked back heritage applications for Barrambin Victoria Park — NITV",
     "u": "https://www.sbs.com.au/nitv/article/the-federal-environment-minister-has-knocked-back-heritage-applications-for-barrambin-victoria-park/z5e3v4ajt"
+   }
+  ],
+  "editions": [
+   {
+    "start": "2032-07-23",
+    "end": "2032-08-08",
+    "name": {
+     "en": "Brisbane 2032 Olympic Games",
+     "pt": "Jogos Olímpicos de Brisbane 2032"
+    }
+   },
+   {
+    "start": "2032-08-24",
+    "end": "2032-09-05",
+    "name": {
+     "en": "Brisbane 2032 Paralympic Games",
+     "pt": "Jogos Paralímpicos de Brisbane 2032"
+    }
    }
   ]
  }

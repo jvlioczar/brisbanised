@@ -1,7 +1,7 @@
 {
  "intro": {
-  "en": "Seventeen days out in Greater Brisbane, each with three to five stops strung together in an order that saves your legs. Some stay on foot in one neighbourhood; others use the bus, the train, the CityCat or a ferry to reach further, from the Redcliffe peninsula and Ipswich to North Stradbroke Island. Every stop has its own page on Brisbanised, with opening hours, prices and sources; the itineraries add the order, how to get from one stop to the next, the trip from the city and back, a map and a route you can open in Google Maps.\n\nEach one is marked as a half day (4 to 6 hours) or a full day (8 to 12 hours), counting the time at each stop, the legs, the waits for a bus, train or ferry, and the trip from the centre and back where there is one. Bus, train and ferry times come from Translink's published timetable. They work for a first visit and for locals who want to know their own city better: choose by theme, by how long you have or by how you like to get around, and check the opening days before you go. Hungry on the way? The <a href=\"https://brisbaneveganguide.com\" rel=\"noopener\" target=\"_blank\">Brisbane Vegan Guide</a> maps plant-based places to eat all over the city.",
-  "pt": "Dezessete passeios pela Grande Brisbane, cada um com três a cinco paradas encadeadas numa ordem que poupa as pernas. Alguns ficam a pé num só bairro; outros usam ônibus, trem, CityCat ou barco para ir mais longe, da península de Redcliffe e de Ipswich até North Stradbroke Island. Cada parada tem página própria no Brisbanised, com horários, preços e fontes; os roteiros acrescentam a ordem, como ir de uma parada à outra, a ida e volta do centro, um mapa e um trajeto para abrir no Google Maps.\n\nCada um vem marcado como meio dia (4 a 6 horas) ou dia inteiro (8 a 12 horas), somando o tempo em cada parada, os trechos, a espera por ônibus, trem ou barco e, quando há, a ida e volta do centro. Os tempos de ônibus, trem e barco vêm da tabela de horários publicada pela Translink. Servem para quem visita a cidade pela primeira vez e para quem mora aqui e quer conhecer melhor a própria cidade: escolha pelo tema, pelo tempo que tem ou pelo jeito de se locomover, e confira os dias de funcionamento antes de sair. Bateu a fome no caminho? O <a href=\"https://brisbaneveganguide.com\" rel=\"noopener\" target=\"_blank\">Brisbane Vegan Guide</a> mostra lugares veganos para comer na cidade inteira."
+  "en": "Nineteen outings in Greater Brisbane, each with three to five stops strung together in an order that saves your legs. Some stay on foot in one neighbourhood; others use the bus, the train, the CityCat or a ferry to reach further, from the Redcliffe peninsula and Ipswich to North Stradbroke Island. Almost every stop has its own page on Brisbanised, with opening hours, prices and sources; the itineraries add the order, how to get from one stop to the next, the trip from the city and back, a map and a route you can open in Google Maps.\n\nEach one is marked as short (2 to 4 hours), a half day (4 to 6 hours) or a full day (8 to 12 hours), counting the time at each stop, the legs, the waits for a bus, train or ferry, and the trip from the centre and back where there is one. Bus, train and ferry times come from Translink's published timetable. They work for a first visit and for locals who want to know their own city better: choose by theme, by how long you have or by how you like to get around, and check the opening days before you go. Hungry on the way? The <a href=\"https://brisbaneveganguide.com\" rel=\"noopener\" target=\"_blank\">Brisbane Vegan Guide</a> maps plant-based places to eat all over the city.",
+  "pt": "Dezenove passeios pela Grande Brisbane, cada um com três a cinco paradas encadeadas numa ordem que poupa as pernas. Alguns ficam a pé num só bairro; outros usam ônibus, trem, CityCat ou barco para ir mais longe, da península de Redcliffe e de Ipswich até North Stradbroke Island. Quase toda parada tem página própria no Brisbanised, com horários, preços e fontes; os roteiros acrescentam a ordem, como ir de uma parada à outra, a ida e volta do centro, um mapa e um trajeto para abrir no Google Maps.\n\nCada um vem marcado como curto (2 a 4 horas), meio dia (4 a 6 horas) ou dia inteiro (8 a 12 horas), somando o tempo em cada parada, os trechos, a espera por ônibus, trem ou barco e, quando há, a ida e volta do centro. Os tempos de ônibus, trem e barco vêm da tabela de horários publicada pela Translink. Servem para quem visita a cidade pela primeira vez e para quem mora aqui e quer conhecer melhor a própria cidade: escolha pelo tema, pelo tempo que tem ou pelo jeito de se locomover, e confira os dias de funcionamento antes de sair. Bateu a fome no caminho? O <a href=\"https://brisbaneveganguide.com\" rel=\"noopener\" target=\"_blank\">Brisbane Vegan Guide</a> mostra lugares veganos para comer na cidade inteira."
  },
  "sources": [
   {
@@ -21,7 +21,7 @@
    "u": "https://routing.openstreetmap.de/"
   }
  ],
- "checked": "2026-12-07",
+ "checked": "2026-12-11",
  "tours": [
   {
    "slug": "first-day-south-bank",
@@ -1984,6 +1984,270 @@
     {
      "t": "The Green Edge — Brisbane Vegan Guide",
      "u": "https://brisbaneveganguide.com/the-green-edge.html"
+    }
+   ]
+  },
+  {
+   "slug": "bin-chicken-trail",
+   "title": {
+    "en": "The Bin Chicken Trail: metal ibis from Milton to Sherwood",
+    "pt": "A trilha dos bin chickens: íbis de metal de Milton a Sherwood"
+   },
+   "lede": {
+    "en": "Brisbane's cheekiest bird, cut from metal and perched on rooftops: spot the ibis with a can of XXXX on the brewery in Milton, then ride the train to Sherwood for two more on the local shops and finish among real birds at the arboretum.",
+    "pt": "A ave mais atrevida de Brisbane, recortada em metal e empoleirada nos telhados: ache o íbis com uma lata de XXXX na cervejaria de Milton, pegue o trem até Sherwood para ver mais dois no comércio do bairro e termine entre aves de verdade no arboreto."
+   },
+   "area": {
+    "en": "Milton and Sherwood",
+    "pt": "Milton e Sherwood"
+   },
+   "tags": [
+    "art"
+   ],
+   "length": "short",
+   "cost": "extras",
+   "when": {
+    "en": "Any day, in daylight. The Binnies sit on shops and are seen from the street; the arboretum is open around the clock.",
+    "pt": "Qualquer dia, com luz do dia. Os Binnies ficam no alto de lojas e são vistos da rua; o arboreto abre o tempo todo."
+   },
+   "from": [
+    {
+     "mode": "train",
+     "alight": "Milton station"
+    }
+   ],
+   "back": [
+    {
+     "mode": "train",
+     "board": "Sherwood station",
+     "alight": "Central station"
+    }
+   ],
+   "stops": [
+    {
+     "place": "xxxx-brewery-milton",
+     "stay": {
+      "en": "15 min",
+      "pt": "15 min"
+     },
+     "tip": {
+      "en": "Look up at the brewery roof, across from Milton station: the XXXX Binny perches there with a can in hand. Artist Ryan Forster, who works as Sethius Art, began putting metal ibis around Brisbane in 2023. The first ones kept being stolen, so now businesses and homeowners commission a Binny and he fixes it to their building, with part of the money going to wildlife charities. Dozens are up across Greater Brisbane.",
+      "pt": "Olhe para o telhado da cervejaria, em frente à estação Milton: o XXXX Binny fica lá em cima, de lata na mão. O artista Ryan Forster, que assina Sethius Art, começou a espalhar íbis de metal por Brisbane em 2023. Os primeiros viviam sendo roubados, então hoje empresas e moradores encomendam um Binny e ele o fixa no prédio, com parte do dinheiro indo para entidades de proteção à fauna. Já são dezenas pela Grande Brisbane."
+     }
+    },
+    {
+     "spot": {
+      "name": {
+       "en": "Barber Binny, Black Book Barber",
+       "pt": "Barber Binny, Black Book Barber"
+      },
+      "type": "sculpture",
+      "suburb": "Sherwood",
+      "address": "2/660 Sherwood Road, Sherwood",
+      "lat": -27.53243,
+      "lng": 152.98195
+     },
+     "stay": {
+      "en": "10 min",
+      "pt": "10 min"
+     },
+     "tip": {
+      "en": "On Sherwood Road, a short walk from the station, the Barber Binny keeps watch from the roof of Black Book Barber. Look up as you pass: the bird is small and easy to miss.",
+      "pt": "Na Sherwood Road, a poucos passos da estação, o Barber Binny vigia do telhado da barbearia Black Book Barber. Olhe para cima ao passar: a escultura é pequena e passa despercebida."
+     }
+    },
+    {
+     "spot": {
+      "name": {
+       "en": "Tattoo Binny, True Love Tattoo",
+       "pt": "Tattoo Binny, True Love Tattoo"
+      },
+      "type": "sculpture",
+      "suburb": "Sherwood",
+      "address": "465 Oxley Road, Sherwood",
+      "lat": -27.5319,
+      "lng": 152.9828
+     },
+     "stay": {
+      "en": "10 min",
+      "pt": "10 min"
+     },
+     "tip": {
+      "en": "Round the corner on Oxley Road, the Tattoo Binny wears ink of their own, fitting for the tattoo studio below.",
+      "pt": "Virando a esquina, na Oxley Road, o Tattoo Binny exibe as próprias tatuagens, bem a calhar para o estúdio de tatuagem logo abaixo."
+     }
+    },
+    {
+     "place": "sherwood-arboretum",
+     "stay": {
+      "en": "1 to 1.5 h",
+      "pt": "1 a 1,5 h"
+     },
+     "tip": {
+      "en": "Finish with real birds. The riverside arboretum, opened in 1925, has about 1,100 trees, an avenue of kauri pines planted on opening day, and lagoons where 124 bird species have been recorded.",
+      "pt": "Termine com aves de verdade. O arboreto à beira do rio, aberto em 1925, tem cerca de 1.100 árvores, uma alameda de pinheiros-kauri plantados no dia da inauguração e lagoas onde já foram registradas 124 espécies de aves."
+     }
+    }
+   ],
+   "legs": [
+    {
+     "mode": "train",
+     "board": "Milton station",
+     "alight": "Sherwood station"
+    },
+    {
+     "mode": "walk"
+    },
+    {
+     "mode": "walk"
+    }
+   ],
+   "sources": [
+    {
+     "t": "The Bin Chicken Trail — Must Do Brisbane",
+     "u": "https://www.mustdobrisbane.com/arts-culture/bin-chicken-trail-brisbane"
+    },
+    {
+     "t": "Brisbane's unique and iconic Bin Chicken Trail just got a new Binny — Secret Brisbane",
+     "u": "https://secretbrisbane.co/bin-chicken-trail/"
+    },
+    {
+     "t": "Meet the Sherwood artist behind the Brisbane Bin Chicken Trail — Over The Walter Taylor Bridge",
+     "u": "https://overthewaltertaylorbridge.com.au/meet-the-sherwood-artist-behind-the-brisbane-bin-chicken-trail/"
+    },
+    {
+     "t": "The man behind mysterious 'bin chicken sculptures' — The Canberra Times",
+     "u": "https://www.canberratimes.com.au/story/9109499/brisbanes-bin-chicken-sculptures-a-quirky-local-legend/"
+    },
+    {
+     "t": "Bin Chicken Trail — Sethius Art",
+     "u": "https://www.sethius.art/binny"
+    }
+   ]
+  },
+  {
+   "slug": "christmas-tiny-doors",
+   "title": {
+    "en": "Christmas Tiny Doors: a December door hunt in the city",
+    "pt": "Christmas Tiny Doors: a caça às portinhas de Natal no centro"
+   },
+   "lede": {
+    "en": "Sixteen miniature doors by Brisbane artist Mace Robertson hide around the city centre from 1 to 25 December: in a garden square, in shopping centres and all along Queen Street Mall. Free, and made for kids.",
+    "pt": "Dezesseis portas em miniatura do artista de Brisbane Mace Robertson ficam escondidas pelo centro de 1º a 25 de dezembro: numa praça ajardinada, em shoppings e ao longo de toda a Queen Street Mall. De graça, e feita para crianças."
+   },
+   "area": {
+    "en": "Brisbane City",
+    "pt": "Centro de Brisbane"
+   },
+   "tags": [
+    "family",
+    "free",
+    "art"
+   ],
+   "length": "short",
+   "cost": "free",
+   "when": {
+    "en": "Only from 1 to 25 December (this is the 2026 trail; the doors change each year). Go in the morning, or late in the day and stay for the City Hall Lights, which start on 4 December.",
+    "pt": "Só de 1º a 25 de dezembro (esta é a trilha de 2026; as portas mudam a cada ano). Vá de manhã, ou no fim do dia, e fique para as luzes da prefeitura, que começam em 4 de dezembro."
+   },
+   "events": [
+    "christmas-in-brisbane"
+   ],
+   "stops": [
+    {
+     "place": "post-office-square",
+     "stay": {
+      "en": "20 min",
+      "pt": "20 min"
+     },
+     "tip": {
+      "en": "Get the free Adventure Map at the Visitor Information Centre in Queen Street Mall, or open it online, then start the hunt here: the first door hides in the square. MacArthur Central, just across Queen Street, has another.",
+      "pt": "Pegue o mapa gratuito (Adventure Map) no Visitor Information Centre da Queen Street Mall, ou abra a versão online, e comece a caça aqui: a primeira porta fica escondida na praça. O MacArthur Central, do outro lado da Queen Street, tem outra."
+     }
+    },
+    {
+     "place": "queensplaza",
+     "stay": {
+      "en": "20 min",
+      "pt": "20 min"
+     },
+     "tip": {
+      "en": "Another door is tucked away inside QueensPlaza, among the shops. Keep your eyes low: the doors are small enough for an elf.",
+      "pt": "Outra porta está escondida dentro do QueensPlaza, entre as lojas. Olhe para baixo: as portas são do tamanho de um duende."
+     }
+    },
+    {
+     "place": "king-george-square",
+     "stay": {
+      "en": "30 min",
+      "pt": "30 min"
+     },
+     "tip": {
+      "en": "Brisbane's big Christmas tree stands in the square, and a door hides close to City Hall. From 4 December, the City Hall Lights turn the facade into a light show after dark.",
+      "pt": "A grande árvore de Natal de Brisbane fica na praça, e uma porta se esconde perto da prefeitura. A partir de 4 de dezembro, as City Hall Lights transformam a fachada num show de luzes à noite."
+     }
+    },
+    {
+     "place": "queen-street-mall",
+     "stay": {
+      "en": "1 to 1.5 h",
+      "pt": "1 a 1,5 h"
+     },
+     "tip": {
+      "en": "The busiest stretch of the hunt: several doors are spread along the mall and the lanes and arcades around it, and another waits at the entrance to the Wintergarden. Take a photo at each one to keep count.",
+      "pt": "O trecho mais cheio da caça: várias portas estão espalhadas pela rua e pelas vielas e galerias em volta, e outra espera na entrada do Wintergarden. Tire uma foto em cada uma para não perder a conta."
+     }
+    },
+    {
+     "place": "uptown-brisbane",
+     "stay": {
+      "en": "30 min",
+      "pt": "30 min"
+     },
+     "tip": {
+      "en": "One more door hides inside Uptown, at the top end of the mall. The last two are at Brisbane Quarter, 300 George Street, a short walk away, where the trail ends and you can count your finds.",
+      "pt": "Mais uma porta fica dentro do Uptown, na ponta alta da Queen Street Mall. As duas últimas estão no Brisbane Quarter, na 300 George Street, a uma curta caminhada, onde a trilha termina e dá para contar quantas você achou."
+     }
+    }
+   ],
+   "legs": [
+    {
+     "mode": "walk"
+    },
+    {
+     "mode": "walk"
+    },
+    {
+     "mode": "walk"
+    },
+    {
+     "mode": "walk"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Christmas in Brisbane — Brisbane City Council",
+     "u": "https://www.brisbane.qld.gov.au/events-arts-and-culture/what-s-on-in-brisbane/christmas-in-brisbane"
+    },
+    {
+     "t": "Christmas Tiny Doors — Visit Brisbane",
+     "u": "https://visit.brisbane.qld.au/whats-on/the-city/festivals-and-celebrations/christmas-tiny-doors-2026"
+    },
+    {
+     "t": "Discover the Christmas Tiny Doors in Brisbane City — Visit Brisbane",
+     "u": "https://visit.brisbane.qld.au/inspiration/christmas-tiny-doors-in-brisbane-city"
+    },
+    {
+     "t": "Christmas Tiny Doors map 2026 (PDF) — Visit Brisbane",
+     "u": "https://cd-beda.beda.systems/-/media/Project/BEDA/Shared/PDF/Tiny%20Doors%20Map%202026%20Christmas%20in%20Brisbane"
+    },
+    {
+     "t": "Christmas Tiny Doors arrive at Brisbane Quarter — Brisbane Quarter",
+     "u": "https://www.brisbanequarter.com.au/retail/christmas-tiny-doors-arrive-at-brisbane-quarter/"
+    },
+    {
+     "t": "Christmas Tiny Doors Brisbane: where to find all 16 — School Holidays Australia",
+     "u": "https://schoolholidaysaustralia.com.au/christmas-tiny-doors-brisbane-where-to-find-all-16-free-map-and-tips/"
     }
    ]
   }

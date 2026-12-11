@@ -112,6 +112,12 @@
      "t": "Queensland Sport and Athletics Centre — Wikipedia",
      "u": "https://en.wikipedia.org/wiki/Queensland_Sport_and_Athletics_Centre"
     }
+   ],
+   "editions": [
+    {
+     "start": "1982-09-30",
+     "end": "1982-10-09"
+    }
    ]
   },
   {
@@ -175,6 +181,12 @@
     {
      "t": "New Zealand v Wales, Men's Rugby World Cup 1987 — World Rugby",
      "u": "https://www.world.rugby/match/626"
+    }
+   ],
+   "editions": [
+    {
+     "start": "1987-05-24",
+     "end": "1987-06-14"
     }
    ]
   },
@@ -267,6 +279,12 @@
      "t": "South Bank Parklands — Wikipedia",
      "u": "https://en.wikipedia.org/wiki/South_Bank_Parklands"
     }
+   ],
+   "editions": [
+    {
+     "start": "1988-04-30",
+     "end": "1988-10-30"
+    }
    ]
   },
   {
@@ -335,6 +353,12 @@
     {
      "t": "Mboma: Nothing gave me more pleasure than winning gold — FIFA",
      "u": "https://inside.fifa.com/en/news/mboma-nothing-gave-me-more-pleasure-than-winning-gold"
+    }
+   ],
+   "editions": [
+    {
+     "start": "2000-09-13",
+     "end": "2000-09-23"
     }
    ]
   },
@@ -422,6 +446,12 @@
      "t": "Goodwill Bridge — Wikipedia",
      "u": "https://en.wikipedia.org/wiki/Goodwill_Bridge"
     }
+   ],
+   "editions": [
+    {
+     "start": "2001-08-29",
+     "end": "2001-09-09"
+    }
    ]
   },
   {
@@ -490,6 +520,12 @@
     {
      "t": "Lang Park — Wikipedia",
      "u": "https://en.wikipedia.org/wiki/Lang_Park"
+    }
+   ],
+   "editions": [
+    {
+     "start": "2003-10-11",
+     "end": "2003-11-09"
     }
    ]
   },
@@ -564,6 +600,32 @@
      "t": "Rugby League World Cup 2026 finals: Australia and New Zealand face off in double-header — SBS News",
      "u": "https://www.sbs.com.au/news/article/rugby-league-world-cup-finals-2026-australia-new-zealand/60rsocbr4"
     }
+   ],
+   "editions": [
+    {
+     "start": "2008-11-22",
+     "end": "2008-11-22",
+     "name": {
+      "en": "2008 Rugby League World Cup Final",
+      "pt": "Final da Copa do Mundo de Rugby League de 2008"
+     }
+    },
+    {
+     "start": "2017-12-02",
+     "end": "2017-12-02",
+     "name": {
+      "en": "2017 Rugby League World Cup Final",
+      "pt": "Final da Copa do Mundo de Rugby League de 2017"
+     }
+    },
+    {
+     "start": "2026-11-15",
+     "end": "2026-11-15",
+     "name": {
+      "en": "2026 Rugby League World Cup Final",
+      "pt": "Final da Copa do Mundo de Rugby League de 2026"
+     }
+    }
    ]
   },
   {
@@ -631,6 +693,12 @@
     {
      "t": "Brisbane Convention & Exhibition Centre — Wikipedia",
      "u": "https://en.wikipedia.org/wiki/Brisbane_Convention_%26_Exhibition_Centre"
+    }
+   ],
+   "editions": [
+    {
+     "start": "2014-11-15",
+     "end": "2014-11-16"
     }
    ]
   },
@@ -701,6 +769,12 @@
      "t": "History Wall — Suncorp Stadium",
      "u": "https://suncorpstadium.com.au/about/history-and-honours/history-wall"
     }
+   ],
+   "editions": [
+    {
+     "start": "2015-01-10",
+     "end": "2015-01-22"
+    }
    ]
   },
   {
@@ -770,6 +844,12 @@
      "t": "Australia edges France on penalties to reach Women's World Cup semifinals for 1st time — CBC Sports",
      "u": "https://www.cbc.ca/sports/soccer/worldcup/australia-france-womens-world-cup-quarterfinal-recap-1.6934875"
     }
+   ],
+   "editions": [
+    {
+     "start": "2023-07-22",
+     "end": "2023-08-19"
+    }
    ]
   },
   {
@@ -835,6 +915,12 @@
     {
      "t": "Men's Rugby World Cup 2027 schedule revealed with first tickets available from 18 February — World Rugby",
      "u": "https://www.world.rugby/news/1020949/mens-rugby-world-cup-2027-schedule-revealed-with-first-tickets-available-from-18-february"
+    }
+   ],
+   "editions": [
+    {
+     "start": "2027-10-02",
+     "end": "2027-10-31"
     }
    ]
   },
@@ -928,6 +1014,24 @@
     {
      "t": "Brisbane Stadium — Wikipedia",
      "u": "https://en.wikipedia.org/wiki/Brisbane_Stadium"
+    }
+   ],
+   "editions": [
+    {
+     "start": "2032-07-23",
+     "end": "2032-08-08",
+     "name": {
+      "en": "Brisbane 2032 Olympic Games",
+      "pt": "Jogos Olímpicos de Brisbane 2032"
+     }
+    },
+    {
+     "start": "2032-08-24",
+     "end": "2032-09-05",
+     "name": {
+      "en": "Brisbane 2032 Paralympic Games",
+      "pt": "Jogos Paralímpicos de Brisbane 2032"
+     }
     }
    ]
   }

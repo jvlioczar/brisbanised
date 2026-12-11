@@ -1,0 +1,909 @@
+{
+ "group": "architects",
+ "checked": "2026-12-11",
+ "people": [
+  {
+   "name": "Robin Dods",
+   "slug": "robin-dods",
+   "cat": "architecture",
+   "born": 1868,
+   "died": 1920,
+   "role": {
+    "en": "Architect",
+    "pt": "Arquiteto"
+   },
+   "desc": {
+    "en": "As a partner in Hall & Dods from 1896 to 1913, he designed hospitals, churches, offices and many houses. His Brisbane work includes the Mater Misericordiae Hospital in South Brisbane, St Brigid's Church at Red Hill and nurses' quarters at the General Hospital, before he moved to Sydney in 1913.",
+    "pt": "Como sócio do escritório Hall & Dods de 1896 a 1913, projetou hospitais, igrejas, escritórios e muitas casas. Em Brisbane, sua obra inclui o Mater Misericordiae Hospital, em South Brisbane, a St Brigid's Church, em Red Hill, e a residência das enfermeiras do General Hospital. Em 1913 mudou-se para Sydney."
+   },
+   "tie": {
+    "en": "Born in New Zealand; raised in Brisbane",
+    "pt": "Nasceu na Nova Zelândia; foi criado em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Robin_Dods"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Robin Dods — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Robin_Dods"
+    },
+    {
+     "t": "Hall & Dods — State Library of Queensland",
+     "u": "https://content.slq.qld.gov.au/sites/default/files/Hall%20%26%20Dods_0.pdf"
+    }
+   ]
+  },
+  {
+   "name": "Andrew Petrie",
+   "slug": "andrew-petrie",
+   "cat": "architecture",
+   "also_cats": [
+    "history"
+   ],
+   "born": 1798,
+   "died": 1872,
+   "role": {
+    "en": "Builder and architect",
+    "pt": "Construtor e arquiteto"
+   },
+   "desc": {
+    "en": "Sent to the Moreton Bay penal settlement in 1837 as superintendent of works, he repaired the Old Windmill and later ran his own building business in Brisbane. Among its works is Adelaide House (about 1853), now The Deanery. He went blind in 1848 but stayed active in the town's life.",
+    "pt": "Enviado em 1837 ao presídio da baía de Moreton como superintendente de obras, consertou o Old Windmill e depois abriu sua própria construtora em Brisbane. Entre as obras da firma está a Adelaide House (por volta de 1853), hoje The Deanery. Ficou cego em 1848, mas continuou ativo na vida da cidade."
+   },
+   "tie": {
+    "en": "Born in Scotland; arrived at Moreton Bay in 1837",
+    "pt": "Nasceu na Escócia; chegou à baía de Moreton em 1837"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Andrew_Petrie"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Andrew Petrie — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Andrew_Petrie"
+    },
+    {
+     "t": "The Petrie family — State Library of Queensland",
+     "u": "https://www.slq.qld.gov.au/blog/petrie-family"
+    },
+    {
+     "t": "The Deanery, Brisbane — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/The_Deanery,_Brisbane"
+    }
+   ]
+  },
+  {
+   "name": "Francis Drummond Greville Stanley",
+   "slug": "francis-drummond-greville-stanley",
+   "cat": "architecture",
+   "born": 1839,
+   "died": 1897,
+   "role": {
+    "en": "Queensland Colonial Architect",
+    "pt": "Arquiteto colonial de Queensland"
+   },
+   "desc": {
+    "en": "Succeeding Charles Tiffin, he became Queensland's Colonial Architect and is remembered as a noted designer of the colony's public buildings. In Brisbane he drew the General Post Office, whose first building was completed in 1872.",
+    "pt": "Sucessor de Charles Tiffin, tornou-se arquiteto colonial de Queensland e é lembrado como um nome de destaque nos prédios públicos da colônia. Em Brisbane, projetou o General Post Office, cujo primeiro edifício ficou pronto em 1872."
+   },
+   "tie": {
+    "en": "Worked in Brisbane as Colonial Architect",
+    "pt": "Trabalhou em Brisbane como arquiteto colonial"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Francis_Drummond_Greville_Stanley"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Francis Drummond Greville Stanley — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Francis_Drummond_Greville_Stanley"
+    },
+    {
+     "t": "Francis Drummond Grenville Stanley — Friends of Toowong Cemetery",
+     "u": "https://www.fotc.au/research/francis-drummond-grenville-stanley"
+    },
+    {
+     "t": "General Post Office — Brisbane City Council Heritage Register",
+     "u": "https://heritage.brisbane.qld.gov.au/heritage-places/408"
+    }
+   ]
+  },
+  {
+   "name": "Richard George Suter",
+   "slug": "richard-george-suter",
+   "cat": "architecture",
+   "role": {
+    "en": "Architect",
+    "pt": "Arquiteto"
+   },
+   "desc": {
+    "en": "A prolific architect for the Anglican Church and the Board of Education, he supplied most of the board's school designs between 1868 and 1875. In Brisbane he designed St Mary's Anglican Church at Kangaroo Point, completed in 1873, before he left Queensland.",
+    "pt": "Arquiteto prolífico da Igreja Anglicana e do Board of Education, assinou a maior parte dos projetos de escolas do conselho entre 1868 e 1875. Em Brisbane, projetou a St Mary's Anglican Church, em Kangaroo Point, concluída em 1873, antes de deixar Queensland."
+   },
+   "tie": {
+    "en": "Practised in Brisbane in the 1860s and 1870s",
+    "pt": "Atuou em Brisbane nas décadas de 1860 e 1870"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Richard_George_Suter"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Richard George Suter — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Richard_George_Suter"
+    },
+    {
+     "t": "Our History — St Mary's Anglican Church Kangaroo Point",
+     "u": "https://www.saintmarys.org.au/our-history"
+    },
+    {
+     "t": "Pinkenba State School — Brisbane City Council Heritage Register",
+     "u": "https://heritage.brisbane.qld.gov.au/heritage-places/1361"
+    },
+    {
+     "t": "St James' College — Brisbane City Council Heritage Register",
+     "u": "https://heritage.brisbane.qld.gov.au/heritage-places/1556"
+    }
+   ]
+  },
+  {
+   "name": "Robin Gibson",
+   "slug": "robin-gibson",
+   "cat": "architecture",
+   "died": 2014,
+   "role": {
+    "en": "Architect",
+    "pt": "Arquiteto"
+   },
+   "desc": {
+    "en": "He designed the Queensland Cultural Centre at South Bank: the Queensland Art Gallery, the Performing Arts Complex, the Queensland Museum and the State Library. He also designed the Queen Street Mall and was named Queenslander of the Year in 1982.",
+    "pt": "Projetou o Queensland Cultural Centre, em South Bank, com a Queensland Art Gallery, o complexo de artes cênicas (hoje QPAC), o Queensland Museum e a State Library. Também desenhou o Queen Street Mall e foi eleito Queenslander of the Year em 1982."
+   },
+   "tie": {
+    "en": "Grew up and practised in Brisbane",
+    "pt": "Cresceu e trabalhou em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Robin_Gibson_(architect)"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Robin Gibson — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Robin_Gibson_(architect)"
+    },
+    {
+     "t": "Who was Robin Gibson? — Griffith University Library",
+     "u": "https://blogs.griffith.edu.au/library/?p=15247"
+    },
+    {
+     "t": "Robin Gibson — UQ Alumni, The University of Queensland",
+     "u": "https://alumni.uq.edu.au/node/1500"
+    },
+    {
+     "t": "Mr Robin Gibson, architect — GPS 100 History Makers",
+     "u": "https://gps100.org.au/historymakers/mr-robin-gibson-architect/"
+    }
+   ]
+  },
+  {
+   "name": "James Birrell",
+   "slug": "james-birrell",
+   "cat": "architecture",
+   "born": 1928,
+   "died": 2019,
+   "role": {
+    "en": "Architect",
+    "pt": "Arquiteto"
+   },
+   "desc": {
+    "en": "As Brisbane City Architect he designed Centenary Pool in Spring Hill, the Wickham Terrace Car Park and Toowong Municipal Library, then Union College and other buildings at the University of Queensland. He received the RAIA Gold Medal in 2005.",
+    "pt": "Como arquiteto da prefeitura de Brisbane, projetou a Centenary Pool, em Spring Hill, o edifício-garagem de Wickham Terrace e a biblioteca municipal de Toowong; depois, na University of Queensland, o Union College e outros prédios. Recebeu a Medalha de Ouro do RAIA em 2005."
+   },
+   "tie": {
+    "en": "Born in Victoria; Brisbane City Architect in the 1950s",
+    "pt": "Nasceu em Victoria; foi arquiteto da prefeitura de Brisbane nos anos 1950"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/James_Birrell"
+    }
+   ],
+   "sources": [
+    {
+     "t": "James Birrell — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/James_Birrell"
+    },
+    {
+     "t": "'Architectural champion' James Birrell dies at 90 — ArchitectureAU",
+     "u": "https://architectureau.com/articles/architectural-champion-james-birrell-dies-at-90/"
+    },
+    {
+     "t": "James Birrell, Queensland architect — State Library of Queensland",
+     "u": "https://www.slq.qld.gov.au/blog/james-birrell-queensland-architect"
+    }
+   ]
+  },
+  {
+   "name": "Karl Langer",
+   "slug": "karl-langer",
+   "cat": "architecture",
+   "born": 1903,
+   "died": 1969,
+   "role": {
+    "en": "Architect and town planner",
+    "pt": "Arquiteto e urbanista"
+   },
+   "desc": {
+    "en": "Formerly head of Peter Behrens's Vienna office, he set out ideas for building in a warm climate in his 1944 booklet Sub-Tropical Housing. His Brisbane works include his own house at St Lucia (1950), the chapel at St Peter's Lutheran College and the Main Roads building in Spring Hill (1967).",
+    "pt": "Ex-chefe do escritório de Peter Behrens em Viena, expôs suas ideias sobre como construir num clima quente no livreto Sub-Tropical Housing, de 1944. Em Brisbane, sua obra inclui a própria casa em St Lucia (1950), a capela do St Peter's Lutheran College e o prédio do Main Roads em Spring Hill (1967)."
+   },
+   "tie": {
+    "en": "Born in Vienna; settled in Brisbane in 1939",
+    "pt": "Nasceu em Viena; radicou-se em Brisbane em 1939"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Karl_Langer_(architect)"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Karl Langer — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Karl_Langer_(architect)"
+    },
+    {
+     "t": "Karl Langer architectural plans — State Library of Queensland",
+     "u": "https://www.slq.qld.gov.au/blog/karl-langer-architectural-plans"
+    },
+    {
+     "t": "Main Roads Department Building (former), heritage recommendation 602830 — Queensland Government",
+     "u": "https://www.qld.gov.au/__data/assets/pdf_file/0020/906500/602830-recommendation.pdf"
+    }
+   ]
+  },
+  {
+   "name": "Lange Powell",
+   "slug": "lange-powell",
+   "cat": "architecture",
+   "role": {
+    "en": "Architect",
+    "pt": "Arquiteto"
+   },
+   "desc": {
+    "en": "He won the competition for the Masonic Temple on Ann Street, built from 1928 to 1930, and designed St Martin's Hospital, also on Ann Street, and Perry House. In 1923 he built his own home at Hamilton, and he later became a partner of Henry Atkinson and Arnold Conrad.",
+    "pt": "Venceu o concurso do Masonic Temple, na Ann Street, construído entre 1928 e 1930, e projetou o St Martin's Hospital, na mesma rua, e a Perry House. Em 1923 construiu a própria casa em Hamilton e, mais tarde, tornou-se sócio de Henry Atkinson e Arnold Conrad."
+   },
+   "tie": {
+    "en": "Practised in Brisbane",
+    "pt": "Atuou em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Lange_Powell"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Lange Powell — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Lange_Powell"
+    },
+    {
+     "t": "Lange Powell Residence — Brisbane City Council Heritage Register",
+     "u": "https://heritage.brisbane.qld.gov.au/heritage-places/823"
+    },
+    {
+     "t": "Masonic Memorial Centre — Brisbane Open House",
+     "u": "https://brisbaneopenhouse.com.au/building/masonic-memorial-centre/"
+    },
+    {
+     "t": "Conrad Gargett — State Library of Queensland",
+     "u": "https://content.slq.qld.gov.au/sites/default/files/Conrad%20Gargett%201.pdf"
+    }
+   ]
+  },
+  {
+   "name": "Charles McLay",
+   "slug": "charles-mclay",
+   "cat": "architecture",
+   "died": 1918,
+   "role": {
+    "en": "Architect",
+    "pt": "Arquiteto"
+   },
+   "desc": {
+    "en": "Working in the Queensland Colonial Architect's office, he designed Brisbane's Customs House, built between 1886 and 1889. He also designed the Nazareth Lutheran Church at Woolloongabba (1895–96) and later became a partner of Henry Wallace Atkinson.",
+    "pt": "No gabinete do arquiteto colonial de Queensland, projetou a Customs House de Brisbane, construída entre 1886 e 1889. Também desenhou a Nazareth Lutheran Church, em Woolloongabba (1895–96), e depois tornou-se sócio de Henry Wallace Atkinson."
+   },
+   "tie": {
+    "en": "Worked in Brisbane",
+    "pt": "Trabalhou em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Charles_McLay"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Charles McLay — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Charles_McLay"
+    },
+    {
+     "t": "History — Customs House",
+     "u": "https://customshouse.com.au/history/"
+    },
+    {
+     "t": "Nazareth Lutheran Church & Sunday School — Brisbane City Council Heritage Register",
+     "u": "https://heritage.brisbane.qld.gov.au/heritage-places/1823"
+    },
+    {
+     "t": "Conrad Gargett — State Library of Queensland",
+     "u": "https://content.slq.qld.gov.au/sites/default/files/Conrad%20Gargett%201.pdf"
+    }
+   ]
+  },
+  {
+   "name": "George Henry Male Addison",
+   "slug": "george-henry-male-addison",
+   "cat": "architecture",
+   "died": 1922,
+   "role": {
+    "en": "Architect",
+    "pt": "Arquiteto"
+   },
+   "desc": {
+    "en": "Sent to Brisbane to supervise the London Chartered Bank building, he decided to stay and practise there. His works include the Albert Street Wesleyan (now Uniting) Church, the mansion Cumbooquepa (1890) and the Exhibition Building at Bowen Hills (1891), today the Old Museum Building.",
+    "pt": "Enviado a Brisbane para supervisionar a obra do London Chartered Bank, decidiu ficar e trabalhar na cidade. Entre suas obras estão a Albert Street Wesleyan Church (hoje Uniting Church), a mansão Cumbooquepa (1890) e o Exhibition Building de Bowen Hills (1891), hoje Old Museum Building."
+   },
+   "tie": {
+    "en": "Born in Wales; settled in Brisbane in the 1880s",
+    "pt": "Nasceu no País de Gales; fixou-se em Brisbane nos anos 1880"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/George_Henry_Male_Addison"
+    }
+   ],
+   "sources": [
+    {
+     "t": "George Henry Male Addison — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/George_Henry_Male_Addison"
+    },
+    {
+     "t": "What is important about the Old Museum — Old Museum Building conservation plan",
+     "u": "https://www.marquis-kyle.com.au/oldmuseum_significance.pdf"
+    },
+    {
+     "t": "Old Museum Building 125th anniversary — State Library of Queensland",
+     "u": "https://www.slq.qld.gov.au/blog/old-museum-building-125th-anniversary"
+    }
+   ]
+  },
+  {
+   "name": "Brit Andresen",
+   "slug": "brit-andresen",
+   "cat": "architecture",
+   "born": 1945,
+   "role": {
+    "en": "Architect and educator",
+    "pt": "Arquiteta e professora"
+   },
+   "desc": {
+    "en": "In 2002 she became the first woman to receive the RAIA Gold Medal. She taught at the University of Queensland for 33 years and, with her husband Peter O'Gorman, designed houses such as Rosebery House in Highgate Hill and Mooloomba House.",
+    "pt": "Em 2002 tornou-se a primeira mulher a receber a Medalha de Ouro do RAIA. Lecionou por 33 anos na University of Queensland e, com o marido, Peter O'Gorman, projetou casas como a Rosebery House, em Highgate Hill, e a Mooloomba House."
+   },
+   "tie": {
+    "en": "Born in Norway; based in Brisbane since the late 1970s",
+    "pt": "Nasceu na Noruega; radicada em Brisbane desde o fim dos anos 1970"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Brit_Andresen"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Brit Andresen — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Brit_Andresen"
+    },
+    {
+     "t": "Brit Andresen — AWARE Archives of Women Artists, Research and Exhibitions",
+     "u": "https://awarewomenartists.com/en/artiste/brit-andresen/"
+    },
+    {
+     "t": "Emeritus Professor Brit Andresen — The University of Queensland",
+     "u": "https://adp.uq.edu.au/node/776"
+    }
+   ]
+  },
+  {
+   "name": "Gabriel Poole",
+   "slug": "gabriel-poole",
+   "cat": "architecture",
+   "born": 1934,
+   "died": 2020,
+   "role": {
+    "en": "Architect",
+    "pt": "Arquiteto"
+   },
+   "desc": {
+    "en": "He designed houses in Brisbane in the 1960s before settling on the Sunshine Coast. He received the RAIA Gold Medal in 1998 for his lifetime contribution, and his Tent House at Eumundi won the national Robin Boyd Award.",
+    "pt": "Projetou casas em Brisbane nos anos 1960 antes de se fixar na Sunshine Coast. Recebeu a Medalha de Ouro do RAIA em 1998 pelo conjunto da obra, e sua Tent House, em Eumundi, ganhou o prêmio nacional Robin Boyd."
+   },
+   "tie": {
+    "en": "Born in Ipswich",
+    "pt": "Nasceu em Ipswich"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Gabriel_Poole"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Gabriel Poole — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Gabriel_Poole"
+    },
+    {
+     "t": "Vale Gabriel Poole, architect — State Library of Queensland",
+     "u": "https://www.slq.qld.gov.au/blog/vale-gabriel-poole-architect"
+    }
+   ]
+  },
+  {
+   "name": "Rex Addison",
+   "slug": "rex-addison",
+   "cat": "architecture",
+   "role": {
+    "en": "Architect",
+    "pt": "Arquiteto"
+   },
+   "desc": {
+    "en": "A University of Queensland graduate, he practised in Papua New Guinea from 1978 to 1982 before opening his own office in Brisbane. He built his family home at Taringa in the 1970s, and a later house and studio of his won the RAIA Queensland Robin Dods Award in 2000.",
+    "pt": "Formado pela University of Queensland, trabalhou em Papua-Nova Guiné de 1978 a 1982 antes de abrir o próprio escritório em Brisbane. Construiu a casa da família em Taringa nos anos 1970, e uma casa e ateliê posteriores lhe renderam o prêmio Robin Dods do RAIA de Queensland em 2000."
+   },
+   "tie": {
+    "en": "Raised in Brisbane",
+    "pt": "Foi criado em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Rex_Addison"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Rex Addison — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Rex_Addison"
+    },
+    {
+     "t": "Addison House No. 1 — Brisbane City Council Heritage Register",
+     "u": "https://heritage.brisbane.qld.gov.au/heritage-places/2821"
+    }
+   ]
+  },
+  {
+   "name": "Kevin O'Brien",
+   "slug": "kevin-obrien",
+   "cat": "architecture",
+   "role": {
+    "en": "Architect",
+    "pt": "Arquiteto"
+   },
+   "desc": {
+    "en": "His Finding Country project asked designers to remove half the built fabric from a map of Brisbane to reveal the Aboriginal Country beneath. Shown at the 2012 Venice Architecture Biennale, it won the Karl Langer Award for Urban Design and a National Award for International Architecture in 2013.",
+    "pt": "Seu projeto Finding Country pediu a arquitetos e designers que apagassem metade do tecido construído de um mapa de Brisbane para revelar o território aborígene por baixo. Exibido na Bienal de Arquitetura de Veneza de 2012, ganhou em 2013 o Karl Langer Award de desenho urbano e um prêmio nacional de arquitetura internacional."
+   },
+   "tie": {
+    "en": "Based in Brisbane",
+    "pt": "Radicado em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Kevin_O%27Brien_(architect)"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Kevin O'Brien — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Kevin_O%27Brien_(architect)"
+    },
+    {
+     "t": "Finding Country — ArchitectureAU",
+     "u": "https://architectureau.com/articles/finding-Country/"
+    },
+    {
+     "t": "Meet the winners of the National Architecture Awards — The Conversation",
+     "u": "https://theconversation.com/meet-the-winners-of-the-national-architecture-awards-19970"
+    },
+    {
+     "t": "Radical architecture: erasing the city — The University of Sydney",
+     "u": "https://www.sydney.edu.au/architecture/news-and-events/news/2018/06/01/radical-architecture--erasing-the-city.html"
+    }
+   ]
+  },
+  {
+   "name": "Elina Mottram",
+   "slug": "elina-mottram",
+   "cat": "architecture",
+   "born": 1903,
+   "died": 1996,
+   "role": {
+    "en": "Architect",
+    "pt": "Arquiteta"
+   },
+   "desc": {
+    "en": "Queensland's first and longest-practising woman architect, she studied at Brisbane Central Technical College while working for F.R. Hall and opened her own Brisbane office in 1924. Her works include the house Monkton at Corinda (1925) and the Scott Street Flats at Kangaroo Point.",
+    "pt": "Primeira mulher a exercer a arquitetura em Queensland, e a que atuou por mais tempo, estudou no Brisbane Central Technical College enquanto trabalhava para F.R. Hall e abriu o próprio escritório em Brisbane em 1924. Entre suas obras estão a casa Monkton, em Corinda (1925), e os Scott Street Flats, em Kangaroo Point."
+   },
+   "tie": {
+    "en": "Born in England; practised in Brisbane from 1924",
+    "pt": "Nasceu na Inglaterra; atuou em Brisbane a partir de 1924"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Elina_Mottram"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Elina Mottram — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Elina_Mottram"
+    },
+    {
+     "t": "Mottram, Elina Emily (1903–1996) — The Australian Women's Register",
+     "u": "https://www.womenaustralia.info/biogs/PR00305b.htm"
+    },
+    {
+     "t": "Designing Brisbane: The Women Architects Who Quietly Shaped the City — Brisbane Living Heritage",
+     "u": "https://www.brisbanelivingheritage.org/blog/women-architects-brisbane"
+    }
+   ]
+  },
+  {
+   "name": "Nellie McCredie",
+   "slug": "nellie-mccredie",
+   "cat": "architecture",
+   "role": {
+    "en": "Architect",
+    "pt": "Arquiteta"
+   },
+   "desc": {
+    "en": "One of the pioneering women who worked as architects in Brisbane between the wars, she designed houses in the city. Uanda, a house in Wilston now on the Queensland Heritage Register, is the only building of hers known to survive.",
+    "pt": "Uma das pioneiras que trabalharam como arquitetas em Brisbane no entreguerras, projetou casas na cidade. Uanda, uma casa em Wilston hoje inscrita no registro de patrimônio de Queensland, é a única obra dela que se sabe ter sobrevivido."
+   },
+   "tie": {
+    "en": "Worked in Brisbane between the wars",
+    "pt": "Trabalhou em Brisbane no entreguerras"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Nellie_McCredie"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Nellie McCredie — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Nellie_McCredie"
+    },
+    {
+     "t": "Designing Brisbane: The Women Architects Who Quietly Shaped the City — Brisbane Living Heritage",
+     "u": "https://www.brisbanelivingheritage.org/blog/women-architects-brisbane"
+    }
+   ]
+  },
+  {
+   "name": "Francis Richard Hall",
+   "slug": "francis-richard-hall",
+   "cat": "architecture",
+   "died": 1939,
+   "role": {
+    "en": "Architect",
+    "pt": "Arquiteto"
+   },
+   "desc": {
+    "en": "Son of architect John Hall, he joined the family practice and in 1896 formed Hall & Dods with Robin Dods. The partnership designed the Mater Misericordiae Hospital in South Brisbane and St Brigid's Church at Red Hill before Dods left for Sydney in 1913.",
+    "pt": "Filho do arquiteto John Hall, entrou no escritório da família e em 1896 formou a Hall & Dods com Robin Dods. A sociedade projetou o Mater Misericordiae Hospital, em South Brisbane, e a St Brigid's Church, em Red Hill, antes de Dods se mudar para Sydney, em 1913."
+   },
+   "tie": {
+    "en": "Practised in Brisbane",
+    "pt": "Atuou em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Francis_Richard_Hall"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Francis Richard Hall — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Francis_Richard_Hall"
+    },
+    {
+     "t": "Hall & Dods — State Library of Queensland",
+     "u": "https://content.slq.qld.gov.au/sites/default/files/Hall%20%26%20Dods_0.pdf"
+    }
+   ]
+  },
+  {
+   "name": "Henry Wallace Atkinson",
+   "slug": "henry-wallace-atkinson",
+   "cat": "architecture",
+   "role": {
+    "en": "Architect",
+    "pt": "Arquiteto"
+   },
+   "desc": {
+    "en": "Winning the competition for Brisbane's Head Fire Station launched his own practice around 1890; the firm survives today as Conrad Gargett. He was later in partnership with Charles McLay and then Arnold Conrad, with whom he designed Brisbane Boys' College.",
+    "pt": "A vitória no concurso do quartel central de bombeiros de Brisbane o levou a abrir o próprio escritório por volta de 1890; a firma existe até hoje como Conrad Gargett. Depois foi sócio de Charles McLay e, em seguida, de Arnold Conrad, com quem projetou o Brisbane Boys' College."
+   },
+   "tie": {
+    "en": "Practised in Brisbane",
+    "pt": "Atuou em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Henry_Wallace_Atkinson"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Henry Wallace Atkinson — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Henry_Wallace_Atkinson"
+    },
+    {
+     "t": "Conrad Gargett — State Library of Queensland",
+     "u": "https://content.slq.qld.gov.au/sites/default/files/Conrad%20Gargett%201.pdf"
+    }
+   ]
+  },
+  {
+   "name": "Alexander Brown Wilson",
+   "slug": "alexander-brown-wilson",
+   "cat": "architecture",
+   "born": 1857,
+   "died": 1938,
+   "role": {
+    "en": "Architect",
+    "pt": "Arquiteto"
+   },
+   "desc": {
+    "en": "He opened his own Brisbane office in 1884, starting the practice that continues today as Wilson Architects. His Brisbane buildings include Mowbraytown Presbyterian Church (1885) and Lamb House at Kangaroo Point, built for John Lamb.",
+    "pt": "Abriu o próprio escritório em Brisbane em 1884, dando início à firma que segue ativa como Wilson Architects. Entre suas obras na cidade estão a Mowbraytown Presbyterian Church (1885) e a Lamb House, em Kangaroo Point, construída para John Lamb."
+   },
+   "tie": {
+    "en": "Born in Scotland; arrived in Brisbane as a child in 1864",
+    "pt": "Nasceu na Escócia; chegou a Brisbane ainda criança, em 1864"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Alexander_Brown_Wilson"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Alexander Brown Wilson — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Alexander_Brown_Wilson"
+    },
+    {
+     "t": "Alexander Brown Wilson (1857–1938) — Wilson Architects",
+     "u": "https://www.wilsonarchitects.com.au/ab-wilson"
+    }
+   ]
+  },
+  {
+   "name": "John Dalton",
+   "slug": "john-dalton-architect",
+   "cat": "architecture",
+   "born": 1927,
+   "died": 2007,
+   "role": {
+    "en": "Architect",
+    "pt": "Arquiteto"
+   },
+   "desc": {
+    "en": "With Peter Heathwood he won a 1956 competition for a plywood exhibition house, then founded John Dalton Architect and Associates in 1959. His houses won several RAIA bronze medals, among them Wilson House at Mount Coot-tha (1964), and he designed the University of Queensland Vice-Chancellor's Residence (1972).",
+    "pt": "Com Peter Heathwood, venceu em 1956 um concurso para uma casa de exposição em compensado e, em 1959, fundou a John Dalton Architect and Associates. Suas casas ganharam várias medalhas de bronze do RAIA, entre elas a Wilson House, em Mount Coot-tha (1964), e ele projetou a residência do reitor da University of Queensland (1972)."
+   },
+   "tie": {
+    "en": "Born in England; based in Brisbane from 1950",
+    "pt": "Nasceu na Inglaterra; radicou-se em Brisbane em 1950"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/John_Dalton_(architect)"
+    }
+   ],
+   "sources": [
+    {
+     "t": "John Dalton — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/John_Dalton_(architect)"
+    },
+    {
+     "t": "Obituary: John Dalton — ArchitectureAU",
+     "u": "https://architectureau.com/articles/obituary-7/"
+    }
+   ]
+  },
+  {
+   "name": "James Cowlishaw",
+   "slug": "james-cowlishaw",
+   "cat": "architecture",
+   "also_cats": [
+    "politics",
+    "media"
+   ],
+   "born": 1834,
+   "died": 1929,
+   "role": {
+    "en": "Architect, newspaper director and politician",
+    "pt": "Arquiteto, diretor de jornal e político"
+   },
+   "desc": {
+    "en": "Besides practising architecture, he was managing director of the Brisbane Telegraph newspaper and sat in the Queensland Legislative Council from 1878 until its abolition in 1922. He died aged 94 at his home in Bowen Hills.",
+    "pt": "Além de exercer a arquitetura, foi diretor-gerente do jornal Brisbane Telegraph e integrou o Conselho Legislativo de Queensland de 1878 até sua extinção, em 1922. Morreu aos 94 anos em sua casa, em Bowen Hills."
+   },
+   "tie": {
+    "en": "Born in Sydney; based in Brisbane from about 1860",
+    "pt": "Nasceu em Sydney; viveu em Brisbane a partir de cerca de 1860"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/James_Cowlishaw"
+    }
+   ],
+   "sources": [
+    {
+     "t": "James Cowlishaw — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/James_Cowlishaw"
+    },
+    {
+     "t": "James Cowlishaw — Friends of Toowong Cemetery",
+     "u": "https://www.fotc.au/research/james-cowlishaw/"
+    }
+   ]
+  },
+  {
+   "name": "Paul Memmott",
+   "slug": "paul-memmott",
+   "cat": "architecture",
+   "also_cats": [
+    "science"
+   ],
+   "role": {
+    "en": "Architect and anthropologist",
+    "pt": "Arquiteto e antropólogo"
+   },
+   "desc": {
+    "en": "At the University of Queensland he directed the Aboriginal Environments Research Centre, studying Indigenous housing, settlements and vernacular building. His book Gunyah, Goondie + Wurley won the Stanner Award, and he received the Australian Institute of Architects' Neville Quarry Award in 2015.",
+    "pt": "Na University of Queensland, dirigiu o Aboriginal Environments Research Centre, dedicado à moradia, aos assentamentos e à arquitetura vernacular dos povos indígenas. Seu livro Gunyah, Goondie + Wurley ganhou o Stanner Award, e ele recebeu o Neville Quarry Award do Australian Institute of Architects em 2015."
+   },
+   "tie": {
+    "en": "Based in Brisbane",
+    "pt": "Radicado em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Paul_Memmott"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Paul Memmott — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Paul_Memmott"
+    },
+    {
+     "t": "Professor Paul Memmott — UQ Experts, The University of Queensland",
+     "u": "https://about.uq.edu.au/experts/39"
+    }
+   ]
+  },
+  {
+   "name": "Thomas Ramsay Hall",
+   "slug": "thomas-ramsay-hall",
+   "cat": "architecture",
+   "role": {
+    "en": "Architect",
+    "pt": "Arquiteto"
+   },
+   "desc": {
+    "en": "With his partner George Gray Prentice he designed Brisbane City Hall, built through the 1920s and officially opened in 1930. Its clock tower, rising about 87 metres above the ground, made it the city's tallest building for decades, and its auditorium sits beneath a large copper dome.",
+    "pt": "Com o sócio George Gray Prentice, projetou a Brisbane City Hall, construída ao longo dos anos 1920 e inaugurada oficialmente em 1930. A torre do relógio, a cerca de 87 metros do chão, fez dela o prédio mais alto da cidade por décadas, e o auditório fica sob uma grande cúpula de cobre."
+   },
+   "tie": {
+    "en": "Practised in Brisbane",
+    "pt": "Atuou em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Thomas_Ramsay_Hall"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Thomas Ramsay Hall — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Thomas_Ramsay_Hall"
+    },
+    {
+     "t": "About City Hall — Museum of Brisbane",
+     "u": "https://www.museumofbrisbane.com.au/visit-us/about-city-hall/"
+    },
+    {
+     "t": "Brisbane City Hall — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Brisbane_City_Hall"
+    }
+   ]
+  },
+  {
+   "name": "George Gray Prentice",
+   "slug": "george-gray-prentice",
+   "cat": "architecture",
+   "role": {
+    "en": "Architect",
+    "pt": "Arquiteto"
+   },
+   "desc": {
+    "en": "Partner of Thomas Ramsay Hall in the firm Hall & Prentice, he shared the design of Brisbane City Hall, a project that took about a decade to build before its official opening in 1930.",
+    "pt": "Sócio de Thomas Ramsay Hall na firma Hall & Prentice, dividiu com ele o projeto da Brisbane City Hall, uma obra que levou cerca de uma década até a inauguração oficial, em 1930."
+   },
+   "tie": {
+    "en": "Practised in Brisbane",
+    "pt": "Atuou em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/George_Gray_Prentice"
+    }
+   ],
+   "sources": [
+    {
+     "t": "George Gray Prentice — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/George_Gray_Prentice"
+    },
+    {
+     "t": "About City Hall — Museum of Brisbane",
+     "u": "https://www.museumofbrisbane.com.au/visit-us/about-city-hall/"
+    },
+    {
+     "t": "Brisbane City Hall — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Brisbane_City_Hall"
+    }
+   ]
+  }
+ ]
+}

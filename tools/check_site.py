@@ -1,12 +1,13 @@
 """Scan the generated site: broken internal links, leftover placeholders, empty titles, wrong lang.
 Usage: python tools/check_site.py   (after build.py)"""
-import glob, os, re, sys
+import functools, glob, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
-# skip the generator and the Google Search Console ownership file (googleXXXX.html is not a page)
-pages = [p.replace(os.sep, '/') for p in glob.glob('**/*.html', recursive=True) if not p.startswith('tools') and not re.fullmatch(r'google[0-9a-f]+\.html', p)]
+# skip the generator, the social-video projects and the Google Search Console ownership file (googleXXXX.html is not a page)
+pages = [p.replace(os.sep, '/') for p in glob.glob('**/*.html', recursive=True) if not p.startswith(('tools', '_social')) and not re.fullmatch(r'google[0-9a-f]+\.html', p)]
 bad_links, flags = set(), []
+exists = functools.lru_cache(maxsize=None)(os.path.exists)  # the same few thousand targets are checked hundreds of thousands of times
 for p in pages:
     s = open(p, encoding='utf-8').read()
     base = os.path.dirname(p)
@@ -16,7 +17,7 @@ for p in pages:
         t = h.lstrip('/') if h.startswith('/') else os.path.normpath(os.path.join(base, h)).replace(os.sep, '/')
         if t in ('', '.') or h.endswith('/'):  # a folder is served by its index.html
             t = 'index.html' if t in ('', '.') else t.rstrip('/') + '/index.html'
-        if not os.path.exists(t):
+        if not exists(t):
             bad_links.add((p, h))
     body = re.sub(r'<script.*?</script>', '', s.split('</head>', 1)[-1], flags=re.S)
     body = re.sub(r'<style.*?</style>', '', body, flags=re.S)

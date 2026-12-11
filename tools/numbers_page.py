@@ -13,8 +13,8 @@ build.py calls numbers_page(lang) once per language; the helpers are build.py's 
 import json
 import math
 import os
-import sys
 from datetime import date
+from pagekit import build_module as _b  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 KEY = 'numbers'
@@ -43,7 +43,6 @@ LB = {
     'map_h': {'en': 'Who lives where', 'pt': 'Quem mora onde'},
     'map_note': {'en': 'Schematic: each circle sits on a council\'s main centre, and its area follows the council\'s population in June 2025. The rings mark 50 and 100 km from the CBD.',
                  'pt': 'Esquema: cada círculo fica no centro principal de uma prefeitura, e a área dele segue a população em junho de 2025. Os anéis marcam 50 e 100 km do centro.'},
-    'lg_core': {'en': 'Greater Brisbane', 'pt': 'Grande Brisbane'},
     'lg_part': {'en': 'Counted in the ABS figure', 'pt': 'Entra na conta do ABS'},
     'lg_out': {'en': 'Surroundings', 'pt': 'Arredores'},
     'in_gb': {'en': 'Inside Greater Brisbane', 'pt': 'Dentro da Grande Brisbane'},
@@ -57,20 +56,9 @@ LB = {
     'by_council': {'en': 'By council', 'pt': 'Por prefeitura'},
     'by_kind': {'en': 'By kind', 'pt': 'Por tipo'},
     'all_suburbs': {'en': 'See all suburbs', 'pt': 'Ver todos os bairros'},
-    'more': {'en': 'More', 'pt': 'Mais'},
     'history': {'en': 'The whole story', 'pt': 'A história completa'},
     'million': {'en': 'million', 'pt': 'milhões'},
 }
-
-
-def _b():
-    m = sys.modules.get('__main__')
-    if m is not None and hasattr(m, 'filter_bar') and hasattr(m, 'ROUTES'):
-        return m
-    if HERE not in sys.path:
-        sys.path.insert(0, HERE)
-    import build
-    return build
 
 
 def lb(k, lang):
@@ -102,7 +90,6 @@ def project(lat, lng):
 
 def map_svg(B, lang, rel):
     esc = B.esc
-    nb = {n['name']: n for n in B.NBS}
     pts = []   # (name, lat, lng, pop, cls, label side, link)
     for c in NUM['councils']:
         pts.append((c['name'].replace('City of ', '').replace(' City', ''), c['lat'], c['lng'], c['pop'], 'core', c.get('label', 'r'), None, c['name']))
@@ -126,7 +113,7 @@ def map_svg(B, lang, rel):
         tip = f'{full}: {B.fmt_int(pop, lang)}'
         anchor, dx, dy = {'l': ('end', -r - 6, 5), 't': ('middle', 0, -r - 8), 'b': ('middle', 0, r + 18)}.get(side, ('start', r + 6, 5))
         dot = f'<circle class="nx-b {cls}" cx="{x:.1f}" cy="{y:.1f}" r="{r:.1f}"><title>{esc(tip)}</title></circle>'
-        lab = (f'<text class="nx-l {cls.split()[0]}" x="{x + dx:.1f}" y="{y + dy:.1f}" text-anchor="{anchor}">{esc(name)}'
+        lab = (f'<text class="nx-l {cls}" x="{x + dx:.1f}" y="{y + dy:.1f}" text-anchor="{anchor}">{esc(name)}'
                '</text>')
         out.append(f'<a href="{link}">{dot}{lab}</a>' if link else dot + lab)
     out.append('</svg>')
@@ -135,7 +122,7 @@ def map_svg(B, lang, rel):
 
 def numbers_page(lang):
     B = _b()
-    esc, T, L = B.esc, B.T, B.L
+    esc, T = B.esc, B.T
     path = B.ROUTES[KEY][lang]
     rel = B.rel_prefix(path)
     title, desc = B.page_title(KEY, lang), T(B.UI['section_lede'][KEY], lang)
@@ -144,7 +131,7 @@ def numbers_page(lang):
     P = NUM['population']
     hist = f"{rel}{B.ROUTES['history'][lang]}"
     geo = f"{rel}{B.ROUTES['geography'][lang]}"
-    more = esc(lb('more', lang))
+    more = esc(B.L('more', lang))
     sources = list(NUM['sources'])
 
     def src_of(fid):
@@ -160,7 +147,7 @@ def numbers_page(lang):
             f'<a class="nx-k k1" href="#people"><b>{million}</b><span>{esc(lb("million", lang))}</span><small>{esc(lb("h_people", lang))}</small></a>'
             f'<a class="nx-k k2" href="#age"><b>{age}</b><span>{esc(lb("years_old", lang))}</span><small>1825 → {today.year}</small></a>'
             f'<a class="nx-k k3" href="#suburbs"><b>{len(locs)}</b><span>{esc(lb("h_suburbs", lang))}</span><small>{esc(lb("sub_note", lang).split(".")[0])}</small></a>'
-            f'<a class="nx-k k4" href="#map"><b>{n_councils}</b><span>{esc(lb("h_councils", lang))}</span><small>{esc(lb("lg_core", lang))}</small></a>'
+            f'<a class="nx-k k4" href="#map"><b>{n_councils}</b><span>{esc(lb("h_councils", lang))}</span><small>{esc(B.L("gb", lang))}</small></a>'
             '</section>')
 
     # names
@@ -199,23 +186,19 @@ def numbers_page(lang):
               f'<p class="note small">{esc(lb("pop_note", lang).format(d=T(P["date"], lang), five=B.fmt_int(five, lang)))}</p></section>')
 
     # Greater Brisbane and around
-    inside = [(c['name'], c['pop'], None, None) for c in NUM['councils']]
+    inside = ''.join(f'<li>{esc(c["name"])}<small>{B.fmt_int(c["pop"], lang)}</small></li>' for c in NUM['councils'])
     around = sorted(B.NBS, key=lambda n: n['distance_km'])
-
-    def row_in(name, pop, n):
-        nm = f'<a href="{rel}{B.path_of("beyond", n, lang)}">{esc(name)}</a>' if n else esc(name)
-        return f'<li>{nm}<small>{B.fmt_int(pop, lang)}</small></li>'
 
     def row_out(n):
         extra = f' <em>{esc(lb("lg_part", lang))}</em>' if n['name'] in NUM['also_in'] else ''
         return (f'<li><a href="{rel}{B.path_of("beyond", n, lang)}">{esc(n["name"])}</a>{extra}'
                 f'<small>{n["distance_km"]} km {esc(T(n["direction"], lang))} {esc(lb("from_cbd", lang))} · {B.fmt_int(int(n["population"]), lang)}</small></li>')
-    legend = (f'<ul class="nx-legend"><li><i class="core"></i>{esc(lb("lg_core", lang))}</li><li><i class="part"></i>{esc(lb("lg_part", lang))}</li>'
+    legend = (f'<ul class="nx-legend"><li><i class="core"></i>{esc(B.L("gb", lang))}</li><li><i class="part"></i>{esc(lb("lg_part", lang))}</li>'
               f'<li><i class="out"></i>{esc(lb("lg_out", lang))}</li></ul>')
     mapsec = (f'<section class="wrap block nx-sec" id="map"><h2 class="line-h">{esc(lb("j_map", lang))}</h2>'
               f'<p>{esc(lb("gb_note", lang))}</p>'
               f'<div class="nx-geo"><figure class="nx-fig">{map_svg(B, lang, rel)}{legend}<figcaption>{esc(lb("map_note", lang))}</figcaption></figure>'
-              f'<div class="nx-lists"><h3>{esc(lb("in_gb", lang))}</h3><ul class="nx-list">{"".join(row_in(a, b, c) for a, b, c, _ in inside)}</ul>'
+              f'<div class="nx-lists"><h3>{esc(lb("in_gb", lang))}</h3><ul class="nx-list">{inside}</ul>'
               f'<h3>{esc(lb("around", lang))}</h3><ul class="nx-list">{"".join(row_out(n) for n in around)}</ul></div></div></section>')
 
     # suburbs

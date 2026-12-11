@@ -12,7 +12,7 @@ this module borrows them from the running build module, so it never loads the da
 """
 import json
 import os
-import sys
+from pagekit import build_module as _b  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 KEY = 'skate'
@@ -29,22 +29,10 @@ LBL = {
     'what':      {'en': 'What', 'pt': 'O quê'},
     'park':      {'en': 'Park', 'pt': 'Parque'},
     'page':      {'en': 'Full page', 'pt': 'Página completa'},
-    'n_places':  {'en': 'places', 'pt': 'lugares'},
 }
 
 # Map pin type (ui.json "types") for each mix of kinds.
 TYPE_OF = {('skate',): 'skate-park', ('bmx',): 'bmx-track', ('bmx', 'skate'): 'skate-bmx'}
-
-
-def _b():
-    """The build module that is running (build.py as a script, or imported by the tests)."""
-    m = sys.modules.get('__main__')
-    if m is not None and hasattr(m, 'filter_bar') and hasattr(m, 'ROUTES'):
-        return m
-    if HERE not in sys.path:
-        sys.path.insert(0, HERE)
-    import build
-    return build
 
 
 def lb(k, lang):
@@ -57,7 +45,7 @@ def type_of(x):
 
 def place_of(x):
     B = _b()
-    return next((p for p in B.PLACES if p['slug'] == x.get('page')), None) if x.get('page') else None
+    return B.PLACE_BY_SLUG.get(x.get('page'))
 
 
 def where_text(x):
@@ -90,20 +78,14 @@ def skate_page(lang):
         name = f'<b>{esc(T(x["name"], lang))}</b>'
         if p:
             name = f'<a href="{rel}{B.path_of("place", p, lang)}">{name}</a>'
-        links = ' '.join(f'<a href="{esc(src[i]["u"])}" rel="noopener nofollow" target="_blank" title="{esc(src[i]["t"])}">[{i + 1}]</a>'
-                         for i in x.get('src', []) if i < len(src))
-        osm = f'https://www.openstreetmap.org/?mlat={x["lat"]}&amp;mlon={x["lng"]}#map=17/{x["lat"]}/{x["lng"]}'
         what = ' + '.join(lb(k, lang) for k in kinds)
         rows += (f'<tr class="card" id="{esc(x["slug"])}" data-region="{esc(x.get("region", "brisbane"))}" data-kind="{" ".join(kinds)}"'
                  f' data-name="{esc((T(x["name"], lang) + " " + x.get("park", "") + " " + x.get("suburb", "")).lower())}">'
                  f'<td data-v="{esc(T(x["name"], lang))}">{name}<small>{esc(where_text(x))}</small></td>'
                  f'<td data-v="{esc(x.get("suburb", ""))}">{B.suburb_link(x.get("suburb", ""), lang, rel)}<small>{esc(B.region_label(x.get("region", "brisbane"), lang))}</small></td>'
                  f'<td data-v="{esc(what)}">{esc(what)}</td>'
-                 f'<td><a href="{osm}" rel="noopener nofollow" target="_blank">{esc(B.L("dog_map_link", lang))} ↗</a> <small class="src-n">{links}</small></td></tr>')
-    groups = []
-    regions = [r for r in B.UI['regions'] if any(x.get('region') == r for x in items)]
-    if len(regions) > 1:
-        groups.append(B.chips(lang, 'region', [(r, B.region_label(r, lang)) for r in regions], B.L('region', lang)))
+                 f'{B.map_src_cell(x, src, lang)}</tr>')
+    groups = B.region_chips(lang, items)
     groups.append(B.chips(lang, 'kind', [(k, lb(k, lang)) for k in KINDS], lb('kind', lang)))
     th = B.sort_heads([B.L('mayor_name', lang), B.L('edu_where', lang), lb('what', lang)]) + f'<th>{esc(B.L("dog_links", lang))}</th>'
     ns = sum('skate' in x['kinds'] for x in items)
@@ -113,16 +95,11 @@ def skate_page(lang):
     body = (B.page_head(lang, path, key, esc(B.nav_label(key, lang)), esc(desc), stats)
             + f'<section class="wrap article">{B.paras(SKATE.get("intro"), lang)}</section>'
             + f'<section class="wrap block"><h2 class="line-h">{esc(B.L("on_the_map", lang))}</h2><div class="secmap" data-map-section="{KEY}" role="application" aria-label="Map"></div></section>'
-            + '<div data-fscope>'
-            + f'<div class="wrap sec-h" id="all"><h2>{esc(lb("all_h", lang))}</h2>'
-            f'<p class="count"><b data-count>{len(items)}</b> {esc(lb("n_places", lang))} · {esc(B.L("sort_hint", lang))}</p></div>'
-            + B.filter_bar(lang, groups)
-            + f'<section class="wrap tbl-wrap"><table class="geo edu-t dog-t sk-t sortable"><thead><tr>{th}</tr></thead><tbody data-cards>{rows}</tbody></table></section>'
-            f'<p class="wrap empty" data-empty hidden>{esc(B.L("no_results", lang))}</p></div>'
+            + B.fscope_table(lang, 'all', lb('all_h', lang), len(items), B.L('places_n', lang), B.sortable_table('geo edu-t dog-t sk-t', th, rows), groups)
             + f'<section class="wrap article">{B.sources_block(src, lang)}{B.checked_line(SKATE.get("checked", B.TODAY), lang)}</section>')
     ld = {'@context': 'https://schema.org', '@type': 'ItemList', 'name': title, 'url': B.BASE + path, 'numberOfItems': len(items),
           'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'item': {'@type': 'SportsActivityLocation', 'name': T(x['name'], lang),
-                               'geo': {'@type': 'GeoCoordinates', 'latitude': x['lat'], 'longitude': x['lng']}}} for i, x in enumerate(items)]}
+                               'geo': B.geo_ld(x)}} for i, x in enumerate(items)]}
     B.page(lang, path, key, title, desc, body, ld, B.LEAFLET)
 
 

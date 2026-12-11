@@ -1,7 +1,10 @@
 """Validate one data file for the Brisbane site. Usage: python tools/check_data.py <file.json>
 Detects the shape (places array, events array, article object) and prints problems."""
+import functools
 import json
-import re, os, sys, re
+import os
+import re
+import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 UI = json.load(open(os.path.join(HERE, 'data', 'ui.json'), encoding='utf-8'))
@@ -82,6 +85,7 @@ def check_article(a, probs):
 
 ROUTE_KEYS = set(UI['nav'])  # every route build.py generates
 
+@functools.lru_cache(maxsize=None)
 def place_slugs():
     out = set()
     for f in os.listdir(os.path.join(HERE, 'data', 'places')):
@@ -268,6 +272,12 @@ def main(path):
                     if not (isinstance(lg.get('min'), int) and lg.get('segs') and all(len(sg.get('line') or []) >= 2 for sg in lg['segs'])):
                         probs.append(f'{slug} {k} {i + 1}: needs min and a line')
         print(f'{len(data)} tours')
+    elif name == 'redirects.json':  # moved addresses: old page path -> new page path, both .html, no chains
+        pages = data.get('pages', {})
+        for old, new in pages.items():
+            if not (old.endswith('.html') and new.endswith('.html')) or old == new: probs.append(f'redirect {old}: bad paths')
+            if new in pages: probs.append(f'redirect {old}: chain through {new}')
+        print(f'{len(pages)} redirects')
     elif name == 'au_map.json':  # Australia outline for the road-trip map
         if sorted(data.get('states', {})) != sorted(['WA', 'NT', 'SA', 'QLD', 'NSW', 'VIC', 'TAS', 'ACT']): probs.append('au_map: states missing')
     elif isinstance(data, dict) and 'neighbours' in data:

@@ -48,6 +48,8 @@ h3{font-family:var(--display);font-weight:400;font-size:1.35rem}
 p{margin:0 0 1em}
 .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
 .vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:12px;top:-80px;z-index:1000;padding:10px 16px;border-radius:10px;background:var(--ink,#111);color:var(--bg,#fff);font-weight:700;text-decoration:none}
+.skip:focus{top:12px}
 .nojs{background:var(--sun);color:#1b2e6a;padding:10px 20px;margin:0;text-align:center}
 .typ,.count,.checked,.pop-t,.wg-h,.toc-h,.kind{font-family:var(--mono);text-transform:uppercase;letter-spacing:.12em}
 .block{margin:40px auto}
@@ -62,7 +64,6 @@ p{margin:0 0 1em}
 .btn.ghost:hover{background:var(--ink);color:var(--bg)}
 .btn.small{padding:8px 15px;font-size:.9rem}
 .btn.big{padding:16px 28px;font-size:1.08rem}
-.btn.is-on{background:var(--mint);border-color:var(--mint);color:var(--navy)}
 .actions{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
 
 /* entrance: a river drawn across the screen, then the water drains away (once per visit) */
@@ -80,7 +81,7 @@ html.seen .curtain{display:none}
 .js .rv.in{opacity:1;transform:none}
 .line-h{position:relative;display:inline-block;padding-bottom:6px}
 .line-h::after{content:'';position:absolute;left:0;bottom:0;height:4px;width:100%;background:var(--sun);border-radius:4px;transform:scaleX(0);transform-origin:left;transition:transform .8s cubic-bezier(.77,0,.18,1) .2s}
-.in .line-h::after,.line-h.in::after,.no-rv .line-h::after{transform:scaleX(1)}
+.in .line-h::after,.line-h.in::after{transform:scaleX(1)}
 @media (prefers-reduced-motion:reduce){.curtain{display:none}.rv{opacity:1;transform:none;transition:none}.line-h::after{transform:none;transition:none}}
 
 /* header */
@@ -182,7 +183,6 @@ html.seen .curtain{display:none}
 .page-head .btn{background:var(--head-fg);color:var(--head-bg);border-color:var(--head-fg)}
 .page-head .btn.ghost{background:transparent;color:var(--head-fg);border-color:var(--head-fg)}
 .page-head .btn:hover{background:var(--head-fg);color:var(--head-bg);opacity:.9}
-.page-head .btn.is-on{background:var(--mint);border-color:var(--mint);color:var(--navy)}
 .lede{font-size:1.2rem;color:var(--ink-2);max-width:62ch}
 .count{color:var(--muted);font-size:.8rem}
 .where{color:var(--muted);margin:0 0 .4em}
@@ -190,7 +190,6 @@ html.seen .curtain{display:none}
 .stats span{font-size:.9rem;opacity:.9}
 .stats b{font-family:var(--display);font-size:1.6rem;margin-right:4px}
 .stats a{color:inherit;text-decoration:underline;text-underline-offset:3px}
-.post-meta{font-family:var(--mono);font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;opacity:.85}
 .jump{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 0}
 .jump a{background:var(--chip);color:var(--ink);padding:5px 12px;border-radius:var(--blob);font-size:.86rem}
 .facts .loc-chips{margin:10px 0 30px}
@@ -257,7 +256,6 @@ html.seen .curtain{display:none}
 .hero .btn.ghost:hover{background:#fff;color:var(--blue)}
 
 /* bands */
-.band{padding:46px 0}
 .band.lime{background:var(--band-a)}
 /* the stats band under the hero ends with the same wave */
 .hero + .band{position:relative;z-index:1;padding-bottom:6px}
@@ -313,7 +311,6 @@ html.seen .curtain{display:none}
 .card-img{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--paper-2)}
 .card-img img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
 .card:hover .card-img img{transform:scale(1.04)}
-.cr{position:absolute;right:6px;bottom:6px;max-width:78%;font-size:.56rem;line-height:1.3;background:rgba(10,16,40,.55);color:#fff;padding:2px 6px;border-radius:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .card-top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px}
 .typ{font-size:.66rem;color:var(--ink-2)}
 .card h3{margin-bottom:2px}
@@ -388,7 +385,6 @@ html.seen .curtain{display:none}
 .nearby li a>span{grid-column:2;display:flex;flex-direction:column}
 .nearby li a:not(:has(.card-img))>span{grid-column:1/-1}
 .nearby small{color:var(--muted)}
-.nearby .cr,.bk .cr{display:none}
 .detail-side .widgets{position:sticky;top:calc(var(--head) + 22px)}
 @media (max-width:860px){.detail-grid{grid-template-columns:1fr}}
 .fn{background:var(--band-c);border-radius:var(--blob);padding:22px 24px;margin:26px 0}
@@ -420,7 +416,7 @@ details.src-d .src a{color:var(--muted)}
 /* timeline */
 .timeline{list-style:none;padding:0;margin:20px 0 50px;position:relative}
 .tl-ch{margin:46px 0 8px;padding:26px 28px;border-radius:var(--r);background:var(--tint)}.tl-ch h2{margin:4px 0 10px;font-size:clamp(1.7rem,3.4vw,2.3rem)}.tl-ch p{margin:0 0 6px;font-size:1.06rem}
-.tl-ch-n{font-size:.78rem!important;letter-spacing:.12em;text-transform:uppercase;color:var(--brand);font-weight:700}
+.tl-ch .tl-ch-n{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--brand);font-weight:700}
 .tl-ch + .timeline{margin-top:30px}
 .timeline::before{content:'';position:absolute;left:96px;top:0;bottom:0;width:2px;background:var(--line)}
 .tl{display:grid;grid-template-columns:76px 1fr;gap:40px;padding:0 0 34px;position:relative}
@@ -467,9 +463,6 @@ table.climate{border-collapse:collapse;width:100%;font-size:.95rem;background:va
 table.climate caption{text-align:left;color:var(--muted);font-size:.8rem;padding:6px 0}
 table.climate th,table.climate td{padding:8px 12px;text-align:left;border-bottom:1px solid var(--line)}
 table.climate thead th{background:var(--sun);color:var(--navy);font-family:var(--mono);font-size:.66rem;text-transform:uppercase;letter-spacing:.1em}
-.hosts{columns:2;padding-left:18px}
-.hosts small{color:var(--muted)}
-@media (max-width:640px){.hosts{columns:1}}
 
 /* widgets: Brisbane time, weather, idea of the day */
 .widgets{display:grid;gap:12px}
@@ -652,8 +645,6 @@ table.geo tr.card[hidden]{display:none}
 @media (max-width:980px){.foot-grid{grid-template-columns:1fr 1fr}.foot-brand{grid-column:1/-1}.foot-base{grid-template-columns:1fr}}
 @media (max-width:480px){.foot-logo .logo-mark{height:72px}.foot-name{font-size:1.9rem}}
 
-.card-credit{font-size:.66rem;color:var(--muted);margin:6px 18px 0;line-height:1.35}
-.card-credit a{color:inherit;text-decoration:underline;text-underline-offset:2px}
 
 /* keep Leaflet controls under the sticky header */
 .leaflet-container{isolation:isolate;z-index:0}
@@ -775,12 +766,12 @@ table.edu-t td small,.her-list li small{text-transform:none;font-family:inherit;
 .kerb-now{background:var(--navy);color:#fff;border-radius:var(--r);padding:22px 22px 18px}
 .kerb-now p{margin:0}
 .kn-k{font-family:var(--mono);font-size:.72rem;text-transform:uppercase;letter-spacing:.12em;color:var(--sun)}
-.kn-t{font-family:var(--display);font-weight:700;font-size:1.9rem;line-height:1.1;margin:6px 0 8px!important}
-.kn-d{font-size:.92rem;line-height:1.45;opacity:.9;margin-bottom:12px!important}
+.kerb-now .kn-t{font-family:var(--display);font-weight:700;font-size:1.9rem;line-height:1.1;margin:6px 0 8px}
+.kerb-now .kn-d{font-size:.92rem;line-height:1.45;opacity:.9;margin-bottom:12px}
 .kn-subs{display:flex;flex-wrap:wrap;gap:6px}
 .kn-subs button{background:rgba(255,255,255,.12);border:0;color:#fff;border-radius:var(--blob);padding:5px 12px;font:inherit;font-size:.84rem;cursor:var(--hand,pointer)}
 .kn-subs button:hover{background:var(--sun);color:var(--navy)}
-.kn-n{font-size:.82rem;opacity:.75;margin-top:12px!important;line-height:1.4}
+.kerb-now .kn-n{font-size:.82rem;opacity:.75;margin-top:12px;line-height:1.4}
 .kerb-search{background:var(--tint);border-radius:var(--r);padding:20px}
 .kerb-search h3{margin:0 0 10px;font-size:1.2rem}
 .kerb-search input{width:100%;box-sizing:border-box;padding:11px 14px;border-radius:12px;border:1.5px solid var(--line,#c9cfdb);font:inherit;background:var(--bg);color:var(--ink)}
@@ -944,7 +935,7 @@ a.hs-k{color:#a9b4d8}
 .nx-ring{fill:none;stroke:var(--line);stroke-width:2;stroke-dasharray:6 7}
 .nx-ring-t{fill:var(--muted);font-family:var(--mono);font-size:13px}
 .nx-b{stroke:var(--bg);stroke-width:2;transition:opacity .2s}
-.nx-b.core{fill:var(--brand)}.nx-b.also{fill:var(--sky)}
+.nx-b.core{fill:var(--brand)}
 .nx-b.part{fill:var(--sky);stroke:var(--orange);stroke-width:3}
 .nx-b.out{fill:var(--sun)}
 .nx-map a:hover .nx-b{opacity:.75}

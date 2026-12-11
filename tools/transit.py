@@ -138,7 +138,7 @@ class Timetable:
                 for _, s2, d2 in calls[i + 1:]:
                     p2 = (float(self.stops[s2]['stop_lat']), float(self.stops[s2]['stop_lon']))
                     w2 = dist(p2, b)
-                    if self.name(s2) != alight if alight else w2 > RADIUS:
+                    if (self.name(s2) != alight) if alight else (w2 > RADIUS):
                         continue
                     g = groups.setdefault((self.key(s1), self.key(s2)), {'rides': [], 'deps': set(), 'routes': set(), 'w1': w1, 'w2': w2,
                                                                         'trip': tid, 's1': s1, 's2': s2})
@@ -147,7 +147,7 @@ class Timetable:
                     g['routes'].add(t['route_id'])
                     break
         best = None
-        for (k1, k2), g in groups.items():
+        for g in groups.values():
             every = (WINDOW[1] - WINDOW[0]) / 60 / len(g['deps'])
             ride = statistics.median(g['rides'])
             cost = (0 if hub else walk_est(g['w1'])) + ride + walk_est(g['w2']) + min(every / 2, 30)
@@ -157,8 +157,7 @@ class Timetable:
             return None
         _, g, ride, every = best
         rs = sorted({self.routes[r]['route_short_name'] for r in g['routes']})
-        heads = sorted({self.trips[tid]['trip_headsign'] for tid in [g['trip']]})
-        return {'mode': mode, 'board': self.name(g['s1']), 'alight': self.name(g['s2']), 'routes': rs, 'headsign': heads[0] if heads else '',
+        return {'mode': mode, 'board': self.name(g['s1']), 'alight': self.name(g['s2']), 'routes': rs, 'headsign': self.trips[g['trip']]['trip_headsign'],
                 'ride': round(ride), 'every': round(every), 'board_ll': self.ll(g['s1']), 'alight_ll': self.ll(g['s2']),
                 '_ride': (g['trip'], g['s1'], g['s2'])}
 

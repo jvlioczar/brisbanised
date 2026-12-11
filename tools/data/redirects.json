@@ -1,0 +1,7 @@
+{
+ "note": "Old addresses that moved: the build writes a small page at each one that sends visitors and search engines to the new address.",
+ "pages": {
+  "suburbs/mount-span-style-white-space-nowrap-coot-tha-span.html": "suburbs/mount-coot-tha.html",
+  "pt/bairros/mount-span-style-white-space-nowrap-coot-tha-span.html": "pt/bairros/mount-coot-tha.html"
+ }
+}

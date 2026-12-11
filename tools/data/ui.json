@@ -1719,6 +1719,26 @@
     "map_open_apple": {
       "en": "Open in Apple Maps",
       "pt": "Abrir no Apple Maps"
+    },
+    "skip": {
+      "en": "Skip to content",
+      "pt": "Pular para o conteúdo"
+    },
+    "h_themes": {
+      "en": "The timelines",
+      "pt": "As linhas do tempo"
+    },
+    "h_entries": {
+      "en": "Timeline",
+      "pt": "Linha do tempo"
+    },
+    "h_councils": {
+      "en": "Councils",
+      "pt": "Prefeituras"
+    },
+    "h_outlets": {
+      "en": "News outlets",
+      "pt": "Veículos de notícias"
     }
   },
   "footer": {
@@ -1997,6 +2017,10 @@
     "letters": {
       "en": "Writers and artists",
       "pt": "Escritores e artistas"
+    },
+    "architecture": {
+      "en": "Architecture",
+      "pt": "Arquitetura"
     },
     "media": {
       "en": "Media and creators",

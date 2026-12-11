@@ -1,0 +1,991 @@
+{
+ "group": "musicians",
+ "checked": "2026-12-11",
+ "people": [
+  {
+   "name": "Brett Dean",
+   "slug": "brett-dean",
+   "cat": "music",
+   "born": 1961,
+   "role": {
+    "en": "Composer and violist",
+    "pt": "Compositor e violista"
+   },
+   "desc": {
+    "en": "Composer, violist and conductor who played viola in the Berlin Philharmonic for some 15 years from 1985 before turning mainly to composing. His violin concerto The Lost Art of Letter Writing won the 2009 Grawemeyer Award, and his opera Hamlet had its premiere at Glyndebourne in 2017.",
+    "pt": "Compositor, violista e regente, tocou viola na Filarmônica de Berlim por cerca de 15 anos a partir de 1985, antes de se dedicar sobretudo à composição. Seu concerto para violino The Lost Art of Letter Writing ganhou o Grawemeyer Award de 2009, e sua ópera Hamlet estreou em Glyndebourne em 2017."
+   },
+   "tie": {
+    "en": "Born in Brisbane",
+    "pt": "Nasceu em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Brett_Dean"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Brett Dean — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Brett_Dean"
+    },
+    {
+     "t": "Composer, conductor and violist: Brett Dean — Griffith University",
+     "u": "https://www.griffith.edu.au/advancement/notable-alumni/brett-dean"
+    },
+    {
+     "t": "Brett Dean — Australian Music Centre",
+     "u": "https://www.australianmusiccentre.com.au/artist/dean-brett"
+    },
+    {
+     "t": "Brett Dean — Boosey & Hawkes",
+     "u": "https://www.boosey.com/composer/Brett+Dean"
+    },
+    {
+     "t": "Brett Dean — Intermusica",
+     "u": "https://intermusica.com/artist/Brett-Dean"
+    },
+    {
+     "t": "Hamlet, Glyndebourne review - integrity if not genius in Brett Dean's score — The Arts Desk",
+     "u": "https://www.theartsdesk.com/opera/hamlet-glyndebourne-review-integrity-if-not-genius-brett-deans-score"
+    }
+   ]
+  },
+  {
+   "name": "Ray Chen",
+   "slug": "ray-chen",
+   "cat": "music",
+   "role": {
+    "en": "Concert violinist",
+    "pt": "Violinista de concerto"
+   },
+   "desc": {
+    "en": "Violinist who won the Yehudi Menuhin Competition in 2008 and the Queen Elisabeth Competition in 2009 while studying at the Curtis Institute in Philadelphia. Signed to Decca Classics in 2017, he is also known for drawing young audiences to classical music through YouTube and social media.",
+    "pt": "Violinista que venceu o Concurso Yehudi Menuhin em 2008 e o Concurso Rainha Elisabeth em 2009, quando estudava no Curtis Institute, na Filadélfia. Contratado pela Decca Classics em 2017, também é conhecido por aproximar o público jovem da música clássica pelo YouTube e pelas redes sociais."
+   },
+   "tie": {
+    "en": "Born in Taiwan; raised in Brisbane",
+    "pt": "Nasceu em Taiwan; cresceu em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Ray_Chen"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Ray Chen — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Ray_Chen"
+    },
+    {
+     "t": "Ray Chen — Curtis Institute of Music",
+     "u": "https://www.curtis.edu/?p=32872"
+    },
+    {
+     "t": "The violinist using social media to bring classical music to new audiences — SBS News",
+     "u": "https://www.sbs.com.au/news/article/2017/11/11/violinist-using-social-media-bring-classical-music-new-audiences"
+    },
+    {
+     "t": "Brisbane-raised and world renowned, our rock-star virtuoso is a Ray of sunshine — InDaily Queensland",
+     "u": "https://www.indailyqld.com.au/inreview/archive/2023/07/27/brisbane-raised-and-world-renowned-our-rock-star-virtuoso-is-a-ray-of-sunshine"
+    }
+   ]
+  },
+  {
+   "name": "Piers Lane",
+   "slug": "piers-lane",
+   "cat": "music",
+   "born": 1958,
+   "role": {
+    "en": "Concert pianist",
+    "pt": "Pianista de concerto"
+   },
+   "desc": {
+    "en": "Concert pianist who trained at the Queensland Conservatorium, then made London his base, teaching at the Royal Academy of Music since 1989. He has recorded widely for Hyperion, played five Proms concerts as soloist and directed the Australian Festival of Chamber Music from 2007.",
+    "pt": "Pianista formado no Conservatório de Queensland, fez de Londres sua base e leciona na Royal Academy of Music desde 1989. Gravou extensamente para o selo Hyperion, tocou cinco vezes como solista no BBC Proms e dirigiu o Australian Festival of Chamber Music a partir de 2007."
+   },
+   "tie": {
+    "en": "Born in London; raised in Brisbane",
+    "pt": "Nasceu em Londres; cresceu em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Piers_Lane"
+    },
+    {
+     "t": "Official site",
+     "u": "https://www.pierslane.com/"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Piers Lane — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Piers_Lane"
+    },
+    {
+     "t": "Biography — Piers Lane",
+     "u": "https://www.pierslane.com/biography"
+    },
+    {
+     "t": "Piers Lane – our Patron — Accompanists' Guild of Queensland",
+     "u": "https://www.accompanistsguildofqld.org.au/?p=1208"
+    },
+    {
+     "t": "Piers Lane is back where it all began — InDaily Queensland",
+     "u": "https://indailyqld.com.au/inreview/archive/2024/06/18/piers-lane-is-back-where-it-all-began"
+    }
+   ]
+  },
+  {
+   "name": "Arthur Benjamin",
+   "slug": "arthur-benjamin",
+   "cat": "music",
+   "born": 1893,
+   "died": 1960,
+   "role": {
+    "en": "Composer and pianist",
+    "pt": "Compositor e pianista"
+   },
+   "desc": {
+    "en": "Composer and pianist who left Brisbane in 1911 on a scholarship to London's Royal College of Music, where he later taught piano and counted Benjamin Britten among his students. His Jamaican Rumba (1938) became a big commercial success, and in 1941 he took up the baton of the CBC's new orchestra in Vancouver.",
+    "pt": "Compositor e pianista, deixou Brisbane em 1911 com uma bolsa para o Royal College of Music, em Londres, onde depois ensinou piano e teve Benjamin Britten entre seus alunos. Sua Jamaican Rumba (1938) foi um grande sucesso comercial, e em 1941 assumiu a regência da nova orquestra da CBC em Vancouver."
+   },
+   "tie": {
+    "en": "Born in Sydney; raised in Brisbane",
+    "pt": "Nasceu em Sydney; cresceu em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Arthur_Benjamin"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Arthur Benjamin — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Arthur_Benjamin"
+    },
+    {
+     "t": "Arthur Benjamin — Australian Music Centre",
+     "u": "https://www.australianmusiccentre.com.au/artist/benjamin-arthur"
+    }
+   ]
+  },
+  {
+   "name": "Karin Schaupp",
+   "slug": "karin-schaupp",
+   "cat": "music",
+   "role": {
+    "en": "Classical guitarist",
+    "pt": "Violonista clássica"
+   },
+   "desc": {
+    "en": "Classical guitarist who has recorded as a soloist and with the guitar quartet Saffire. Her album Songs of the Latin Skies, made with Katie Noonan, won the ARIA Award for Best World Music Album in 2017, and playwright David Williamson wrote the play Lotte's Gift for her.",
+    "pt": "Violonista clássica que grava como solista e com o quarteto de violões Saffire. Seu álbum Songs of the Latin Skies, feito com Katie Noonan, ganhou em 2017 o ARIA Award de melhor álbum de world music, e o dramaturgo David Williamson escreveu para ela a peça Lotte's Gift."
+   },
+   "tie": {
+    "en": "Born in Germany; grew up and studied in Brisbane",
+    "pt": "Nasceu na Alemanha; cresceu e estudou em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Karin_Schaupp"
+    },
+    {
+     "t": "Official site",
+     "u": "https://www.karinschaupp.com/"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Karin Schaupp — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Karin_Schaupp"
+    },
+    {
+     "t": "Biography — Karin Schaupp",
+     "u": "https://www.karinschaupp.com/biography"
+    },
+    {
+     "t": "Master guitarist and UQ graduate returns to stomping ground — The University of Queensland",
+     "u": "https://news.uq.edu.au/2002-05-14-master-guitarist-and-uq-graduate-returns-stomping-ground"
+    },
+    {
+     "t": "In love with the lyrical guitar — Otago Daily Times",
+     "u": "https://www.odt.co.nz/entertainment/arts/love-lyrical-guitar"
+    }
+   ]
+  },
+  {
+   "name": "Margreta Elkins",
+   "slug": "margreta-elkins",
+   "cat": "music",
+   "born": 1930,
+   "died": 2009,
+   "role": {
+    "en": "Operatic mezzo-soprano",
+    "pt": "Mezzo-soprano de ópera"
+   },
+   "desc": {
+    "en": "Mezzo-soprano who spent about a decade as a resident principal at the Royal Opera House, Covent Garden, and recorded operas for Decca with Joan Sutherland and Richard Bonynge. Back in Queensland she taught voice at the Queensland Conservatorium, and she was made a Member of the Order of Australia.",
+    "pt": "Mezzo-soprano, passou cerca de dez anos como solista residente da Royal Opera House, em Covent Garden, e gravou óperas para a Decca ao lado de Joan Sutherland e Richard Bonynge. De volta a Queensland, ensinou canto no Conservatório de Queensland e foi nomeada membro da Ordem da Austrália."
+   },
+   "tie": {
+    "en": "Born in Brisbane",
+    "pt": "Nasceu em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Margreta_Elkins"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Margreta Elkins — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Margreta_Elkins"
+    },
+    {
+     "t": "Vale Margreta Elkins AM — Australian Stage",
+     "u": "https://www.australianstage.com.au/200904032406/news/brisbane/vale-margreta-elkins-am.html"
+    }
+   ]
+  },
+  {
+   "name": "Jeffrey Black",
+   "slug": "jeffrey-black",
+   "cat": "music",
+   "role": {
+    "en": "Operatic baritone",
+    "pt": "Barítono de ópera"
+   },
+   "desc": {
+    "en": "Baritone who made his Opera Australia debut in 1984 and his international debut at Glyndebourne in 1986. He went on to sing at Covent Garden, the Metropolitan Opera and the Opéra Bastille, and became especially known for Mozart and Rossini roles such as Figaro in Il barbiere di Siviglia.",
+    "pt": "Barítono que estreou na Opera Australia em 1984 e no exterior em Glyndebourne, em 1986. Depois cantou em Covent Garden, no Metropolitan Opera e na Opéra Bastille, e ficou conhecido sobretudo por papéis de Mozart e Rossini, como Figaro em Il barbiere di Siviglia."
+   },
+   "tie": {
+    "en": "Born and educated in Brisbane",
+    "pt": "Nasceu e estudou em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Jeffrey_Black"
+    },
+    {
+     "t": "Official site",
+     "u": "https://www.jeffreyblack.co.uk/"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Jeffrey Black — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Jeffrey_Black"
+    },
+    {
+     "t": "Biography — Jeffrey Black",
+     "u": "https://www.jeffreyblack.co.uk/bio"
+    }
+   ]
+  },
+  {
+   "name": "Lawrence English",
+   "slug": "lawrence-english",
+   "cat": "music",
+   "role": {
+    "en": "Composer and sound artist",
+    "pt": "Compositor e artista sonoro"
+   },
+   "desc": {
+    "en": "Composer and sound artist based in Brisbane whose ambient and experimental works are built around field recordings. He runs the experimental label Room40 and is known for albums such as Wilderness of Mirrors (2014).",
+    "pt": "Compositor e artista sonoro radicado em Brisbane, cujas obras ambient e experimentais são construídas a partir de gravações de campo. Dirige o selo experimental Room40 e é conhecido por álbuns como Wilderness of Mirrors (2014)."
+   },
+   "tie": {
+    "en": "Based in Brisbane",
+    "pt": "Radicado em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Lawrence_English"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Lawrence English — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Lawrence_English"
+    },
+    {
+     "t": "'I want to do things that have meaning': an interview with Lawrence English — FACT Magazine",
+     "u": "https://www.factmag.com/2014/08/19/i-want-to-do-things-that-have-meaning-an-interview-with-one-of-ambient-musics-modern-masters-lawrence-english"
+    }
+   ]
+  },
+  {
+   "name": "Paul Dean",
+   "slug": "paul-dean",
+   "cat": "music",
+   "role": {
+    "en": "Clarinettist and composer",
+    "pt": "Clarinetista e compositor"
+   },
+   "desc": {
+    "en": "Clarinettist and composer who held the principal clarinet chair in the Queensland Symphony Orchestra between 1987 and 2000, led the Southern Cross Soloists and became artistic director of the Australian National Academy of Music in 2010. His Symphony No. 1, Black Summer, won the 2022 Paul Lowin Prize.",
+    "pt": "Clarinetista e compositor, foi primeiro clarinete da Queensland Symphony Orchestra entre 1987 e 2000, dirigiu os Southern Cross Soloists e assumiu em 2010 a direção artística da Australian National Academy of Music. Sua Sinfonia nº 1, Black Summer, ganhou o Paul Lowin Prize de 2022."
+   },
+   "tie": {
+    "en": "Born and raised in Brisbane",
+    "pt": "Nasceu e cresceu em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Paul_Dean_(clarinetist)"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Paul Dean (clarinetist) — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Paul_Dean_(clarinetist)"
+    },
+    {
+     "t": "Paul Dean — Australian Music Centre",
+     "u": "https://www.australianmusiccentre.com.au/artist/dean-paul"
+    }
+   ]
+  },
+  {
+   "name": "Saygrace",
+   "slug": "saygrace",
+   "cat": "music",
+   "role": {
+    "en": "Pop singer",
+    "pt": "Cantora pop"
+   },
+   "desc": {
+    "en": "Born Grace Sewell, she topped the ARIA singles chart in 2015 with a cover of Lesley Gore's You Don't Own Me, produced by Quincy Jones and featuring G-Eazy, which also reached the UK top five. She and her brother Conrad Sewell became the first Australian-born siblings to each score an ARIA No. 1.",
+    "pt": "Nascida Grace Sewell, liderou a parada de singles da ARIA em 2015 com uma regravação de You Don't Own Me, de Lesley Gore, produzida por Quincy Jones e com G-Eazy, que também entrou no top 5 britânico. Ela e o irmão, Conrad Sewell, foram os primeiros irmãos nascidos na Austrália a ter, cada um, um número 1 na ARIA."
+   },
+   "tie": {
+    "en": "Born in Brisbane",
+    "pt": "Nasceu em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Saygrace"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Saygrace — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Saygrace"
+    },
+    {
+     "t": "Lesley Gore's 'You Don't Own Me' takes Grace Sewell to chart success — Gulf Times",
+     "u": "https://www.gulf-times.com/story/466634/lesley-gores-you-dont-own-me-takes-grace-sewell-to-chart-success"
+    },
+    {
+     "t": "Chart Wrap: Conrad Sewell & Grace make ARIA history — The Music Network",
+     "u": "https://themusicnetwork.com/chart-wrap-conrad-sewell-and-grace-make-aria-history/"
+    }
+   ]
+  },
+  {
+   "name": "Tara Simmons",
+   "slug": "tara-simmons",
+   "cat": "music",
+   "born": 1984,
+   "died": 2019,
+   "role": {
+    "en": "Indie-pop singer-songwriter",
+    "pt": "Cantora e compositora de indie pop"
+   },
+   "desc": {
+    "en": "Indie-pop singer-songwriter and a much-loved figure in Brisbane music. She died of breast cancer in 2019, aged 34, and her last album, Show Me Spirit 'Til The End, was finished by her friend and collaborator Yanto Browning and released in 2020.",
+    "pt": "Cantora e compositora de indie pop, uma figura querida da música de Brisbane. Morreu de câncer de mama em 2019, aos 34 anos, e seu último álbum, Show Me Spirit 'Til The End, foi finalizado pelo amigo e parceiro Yanto Browning e lançado em 2020."
+   },
+   "tie": {
+    "en": "Based in Brisbane",
+    "pt": "Radicada em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Tara_Simmons"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Tara Simmons — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Tara_Simmons"
+    },
+    {
+     "t": "Beloved Brisbane indie-pop artist Tara Simmons has passed away — Music Feeds",
+     "u": "https://musicfeeds.com.au/news/beloved-brisbane-indie-pop-artist-tara-simmons-has-passed-away/"
+    },
+    {
+     "t": "Yanto Browning in service of Tara Simmons — Scenestr",
+     "u": "https://scenestr.com.au/music/yanto-browning-in-service-of-tara-simmons-20200309"
+    }
+   ]
+  },
+  {
+   "name": "Geraldine Turner",
+   "slug": "geraldine-turner",
+   "cat": "music",
+   "also_cats": [
+    "screen"
+   ],
+   "role": {
+    "en": "Musical theatre singer and actress",
+    "pt": "Cantora e atriz de musicais"
+   },
+   "desc": {
+    "en": "Musical theatre star who played Velma Kelly in the first Australian staging of Chicago and became known internationally as an interpreter of Stephen Sondheim, recording two albums of his songs. She began her career with the Queensland Theatre Company and received the Medal of the Order of Australia for services to the arts.",
+    "pt": "Estrela do teatro musical, interpretou Velma Kelly na primeira montagem australiana de Chicago e ganhou projeção internacional como intérprete de Stephen Sondheim, com dois álbuns de canções dele. Começou a carreira na Queensland Theatre Company e recebeu a Medalha da Ordem da Austrália por serviços às artes."
+   },
+   "tie": {
+    "en": "Born and raised in Brisbane",
+    "pt": "Nasceu e cresceu em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Geraldine_Turner"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Geraldine Turner — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Geraldine_Turner"
+    },
+    {
+     "t": "Geraldine Turner OAM — St Margaret's Anglican Girls School",
+     "u": "https://www.stmargarets.qld.edu.au/125/125-notables/geraldine-turner-oam"
+    },
+    {
+     "t": "Centrestage, Winter 2017 — Riverside Theatres",
+     "u": "https://leadinghand.com.au/riverside/centrestage/winter2017/inc/html/42.html"
+    },
+    {
+     "t": "Geraldine Turner: Page turner — Limelight",
+     "u": "https://limelight-arts.com.au/features/geraldine-turner-page-turner"
+    }
+   ]
+  },
+  {
+   "name": "Mirusia Louwerse",
+   "slug": "mirusia-louwerse",
+   "cat": "music",
+   "role": {
+    "en": "Classical crossover soprano",
+    "pt": "Soprano de crossover clássico"
+   },
+   "desc": {
+    "en": "Classical-crossover soprano who became the youngest winner of the Dame Joan Sutherland Opera Award and then toured for more than a decade as André Rieu's star soprano. Her solo albums have topped ARIA classical charts, and she was named Redlands Coast Citizen of the Year in 2024.",
+    "pt": "Soprano de crossover clássico, tornou-se a mais jovem vencedora do Dame Joan Sutherland Opera Award e depois passou mais de uma década em turnê como a soprano principal de André Rieu. Seus álbuns solo chegaram ao topo das paradas clássicas da ARIA, e ela foi eleita Cidadã do Ano de Redlands Coast em 2024."
+   },
+   "tie": {
+    "en": "Born in Brisbane",
+    "pt": "Nasceu em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Mirusia_Louwerse"
+    },
+    {
+     "t": "Official site",
+     "u": "https://mirusia.net/"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Mirusia Louwerse — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Mirusia_Louwerse"
+    },
+    {
+     "t": "Mirusia — official site",
+     "u": "https://mirusia.net/"
+    }
+   ]
+  },
+  {
+   "name": "S3RL",
+   "slug": "s3rl",
+   "cat": "music",
+   "born": 1981,
+   "role": {
+    "en": "Happy hardcore DJ and producer",
+    "pt": "DJ e produtor de happy hardcore"
+   },
+   "desc": {
+    "en": "DJ, producer and singer of happy hardcore whose tracks such as Pretty Rave Girl and MTC became international dance hits, while Genre Police reached the Norwegian top ten. He runs his own label, EMFA Music, and stepped back from touring in 2018 to concentrate on producing.",
+    "pt": "DJ, produtor e cantor de happy hardcore cujas faixas, como Pretty Rave Girl e MTC, viraram sucessos internacionais nas pistas, enquanto Genre Police entrou no top 10 da Noruega. Comanda o próprio selo, EMFA Music, e deixou as turnês em 2018 para se concentrar na produção."
+   },
+   "tie": {
+    "en": "Born in Brisbane",
+    "pt": "Nasceu em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/S3RL"
+    }
+   ],
+   "sources": [
+    {
+     "t": "S3RL — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/S3RL"
+    },
+    {
+     "t": "S3RL — Qobuz",
+     "u": "https://www.qobuz.com/au-en/interpreter/s3rl/881250"
+    }
+   ]
+  },
+  {
+   "name": "Topi Lehtipuu",
+   "slug": "topi-lehtipuu",
+   "cat": "music",
+   "born": 1971,
+   "role": {
+    "en": "Finnish operatic tenor",
+    "pt": "Tenor de ópera finlandês"
+   },
+   "desc": {
+    "en": "Finnish tenor known for baroque and Mozart roles, including Ferrando (Così fan tutte) at Glyndebourne in 2006. He trained at the Sibelius Academy in Helsinki and has worked with conductors such as William Christie, René Jacobs and Simon Rattle.",
+    "pt": "Tenor finlandês conhecido por papéis barrocos e de Mozart, como Ferrando (Così fan tutte), em Glyndebourne, em 2006. Formou-se na Academia Sibelius, em Helsinque, e trabalhou com regentes como William Christie, René Jacobs e Simon Rattle."
+   },
+   "tie": {
+    "en": "Born in Brisbane",
+    "pt": "Nasceu em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Topi_Lehtipuu"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Topi Lehtipuu — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Topi_Lehtipuu"
+    },
+    {
+     "t": "Topi Lehtipuu (Tenor) — Bach Cantatas Website",
+     "u": "https://bach-cantatas.com/Bio/Lehtipuu-Topi.htm"
+    }
+   ]
+  },
+  {
+   "name": "Dane Lam",
+   "slug": "dane-lam",
+   "cat": "music",
+   "role": {
+    "en": "Orchestra and opera conductor",
+    "pt": "Regente de orquestra e ópera"
+   },
+   "desc": {
+    "en": "Conductor trained at the University of Queensland and the Juilliard School and mentored by Kurt Masur. He became Opera Queensland's first resident conductor in 2020, has served as principal conductor of China's Xi'an Symphony Orchestra, and has led the Hawai'i Symphony Orchestra as music director since 2023.",
+    "pt": "Regente formado pela University of Queensland e pela Juilliard School e orientado por Kurt Masur. Em 2020 tornou-se o primeiro regente residente da Opera Queensland, foi regente principal da Orquestra Sinfônica de Xi'an, na China, e desde 2023 é diretor musical da Hawai'i Symphony Orchestra."
+   },
+   "tie": {
+    "en": "Born in Brisbane",
+    "pt": "Nasceu em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Dane_Lam"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Dane Lam — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Dane_Lam"
+    },
+    {
+     "t": "Dane Lam — Hawai'i Symphony Orchestra",
+     "u": "https://www.myhso.org/blog/dane-lam"
+    },
+    {
+     "t": "Dane Lam appointed Music Director of the Hawai'i Symphony Orchestra — Limelight",
+     "u": "https://limelight-arts.com.au/news/dane-lam-appointed-music-director-of-the-hawaii-symphony-orchestra"
+    }
+   ]
+  },
+  {
+   "name": "Konstantin Kersting",
+   "slug": "konstantin-kersting",
+   "cat": "music",
+   "role": {
+    "en": "Record producer and mix engineer",
+    "pt": "Produtor musical e engenheiro de mixagem"
+   },
+   "desc": {
+    "en": "German-Australian producer, engineer and mixer who produced Tones and I's global hit Dance Monkey (2019) in his Brisbane studio. In 2021 he won the ARIA Awards for both Producer of the Year and Engineer of the Year, and he has worked with The Jungle Giants, Mallrat, Spacey Jane and DMA's.",
+    "pt": "Produtor, engenheiro de som e mixador teuto-australiano que produziu em seu estúdio em Brisbane Dance Monkey (2019), sucesso mundial de Tones and I. Em 2021 ganhou os ARIA Awards de produtor do ano e de engenheiro do ano, e já trabalhou com The Jungle Giants, Mallrat, Spacey Jane e DMA's."
+   },
+   "tie": {
+    "en": "Based in Brisbane",
+    "pt": "Radicado em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Konstantin_Kersting"
+    },
+    {
+     "t": "Official site",
+     "u": "https://konstantinkersting.com/"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Konstantin Kersting — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Konstantin_Kersting"
+    },
+    {
+     "t": "Inside Track: Tones And I 'Dance Monkey' — Sound On Sound",
+     "u": "https://www.soundonsound.com/node/4920850"
+    },
+    {
+     "t": "About — Konstantin Kersting",
+     "u": "https://konstantinkersting.com/about"
+    }
+   ]
+  },
+  {
+   "name": "Robert Davidson",
+   "slug": "robert-davidson",
+   "cat": "music",
+   "role": {
+    "en": "Composer and double bassist",
+    "pt": "Compositor e contrabaixista"
+   },
+   "desc": {
+    "en": "Composer and double bassist who played with the Australian Opera and the Sydney and Queensland symphony orchestras, and has directed the post-classical quintet Topology since 1997. His speech-based pieces include Not Now, Not Ever!, a choral setting of Julia Gillard's misogyny speech; he teaches composition at the University of Queensland.",
+    "pt": "Compositor e contrabaixista, tocou na Australian Opera e nas orquestras sinfônicas de Sydney e de Queensland, e dirige desde 1997 o quinteto pós-clássico Topology. Entre suas obras baseadas na fala está Not Now, Not Ever!, versão coral do discurso de Julia Gillard contra a misoginia; ensina composição na University of Queensland."
+   },
+   "tie": {
+    "en": "Based in Brisbane",
+    "pt": "Radicado em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Robert_Davidson_(composer)"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Robert Davidson (composer) — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Robert_Davidson_(composer)"
+    },
+    {
+     "t": "Robert Davidson — Australian Music Centre",
+     "u": "https://www.australianmusiccentre.com.au/artist/davidson-robert"
+    }
+   ]
+  },
+  {
+   "name": "Christopher Wrench",
+   "slug": "christopher-wrench",
+   "cat": "music",
+   "born": 1958,
+   "role": {
+    "en": "Concert organist",
+    "pt": "Organista de concerto"
+   },
+   "desc": {
+    "en": "Organist who studied in Vienna and, among other European prizes, took first place at the 1992 international organ competition in Odense, Denmark. Back in Brisbane he taught organ at the Queensland Conservatorium, directed music at St Mary's Anglican Church, Kangaroo Point, and recorded Bach's organ sonatas for Melba.",
+    "pt": "Organista que estudou em Viena e, entre outros prêmios europeus, ficou em primeiro lugar no concurso internacional de órgão de Odense, na Dinamarca, em 1992. De volta a Brisbane, ensinou órgão no Conservatório de Queensland, dirigiu a música da St Mary's Anglican Church, em Kangaroo Point, e gravou as sonatas para órgão de Bach pelo selo Melba."
+   },
+   "tie": {
+    "en": "Born in Brisbane",
+    "pt": "Nasceu em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Christopher_Wrench"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Christopher Wrench — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Christopher_Wrench"
+    },
+    {
+     "t": "Christopher Wrench — Melba Recordings",
+     "u": "https://www.melbarecordings.com.au/artist/wrench-christopher"
+    }
+   ]
+  },
+  {
+   "name": "Carol Lloyd",
+   "slug": "carol-lloyd",
+   "cat": "music",
+   "born": 1948,
+   "died": 2017,
+   "role": {
+    "en": "Rock singer and songwriter",
+    "pt": "Cantora e compositora de rock"
+   },
+   "desc": {
+    "en": "Hailed as Australia's first rock chick, she fronted the Brisbane band Railroad Gin, which topped the local charts, then led the Carol Lloyd Band, the first rock act to play the Sydney Opera House. The Queensland Music Festival's Carol Lloyd Award for emerging women songwriters honours her.",
+    "pt": "Saudada como a primeira 'rock chick' da Austrália, foi vocalista da banda Railroad Gin, que chegou ao topo das paradas de Brisbane, e depois liderou a Carol Lloyd Band, o primeiro grupo de rock a tocar na Sydney Opera House. O Carol Lloyd Award, do Queensland Music Festival, apoia novas compositoras em sua homenagem."
+   },
+   "tie": {
+    "en": "Born in Brisbane",
+    "pt": "Nasceu em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Carol_Lloyd_(Australian_singer)"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Carol Lloyd (Australian singer) — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Carol_Lloyd_(Australian_singer)"
+    },
+    {
+     "t": "R.I.P. Carol Lloyd of Railroad Gin — Noise11",
+     "u": "https://www.noise11.com/news/r-i-p-carol-lloyd-of-railroad-gin-20170214"
+    },
+    {
+     "t": "Carol Lloyd 1948–2017 — Green Left",
+     "u": "https://www.greenleft.org.au/node/63696"
+    }
+   ]
+  },
+  {
+   "name": "Matt Taylor",
+   "slug": "matt-taylor",
+   "cat": "music",
+   "born": 1948,
+   "role": {
+    "en": "Blues singer and harmonica player",
+    "pt": "Cantor de blues e gaitista"
+   },
+   "desc": {
+    "en": "Blues singer and harmonica player who started out in Bay City Union, among the earliest electric blues groups in Australia, before fronting Chain on its 1971 hit Black and Blue. His solo song I Remember When I Was Young became a lasting favourite on Australian radio.",
+    "pt": "Cantor de blues e gaitista, começou na Bay City Union, um dos primeiros grupos de blues elétrico da Austrália, e depois foi o vocalista do Chain no sucesso Black and Blue, de 1971. Sua canção solo I Remember When I Was Young continua presente nas rádios australianas."
+   },
+   "tie": {
+    "en": "Born in Brisbane",
+    "pt": "Nasceu em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Matt_Taylor_(musician)"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Matt Taylor (musician) — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Matt_Taylor_(musician)"
+    },
+    {
+     "t": "Chain — Milesago (archived copy)",
+     "u": "https://www.oocities.org/domnei.geo/chain.htm"
+    },
+    {
+     "t": "Chain — Phil Manning",
+     "u": "https://philmanning.com.au/chain.html"
+    },
+    {
+     "t": "Matt Taylor — History of Aussie Music",
+     "u": "https://historyofaussiemusic.blogspot.com/2013/09/matt-taylor.html"
+    }
+   ]
+  },
+  {
+   "name": "Jang Han-byul",
+   "slug": "jang-han-byul",
+   "cat": "music",
+   "role": {
+    "en": "K-pop singer",
+    "pt": "Cantor de K-pop"
+   },
+   "desc": {
+    "en": "Singer who moved to South Korea and fronted the K-pop band Led Apple, which debuted in 2011. In 2019 he won the second season of the Malaysian singing contest Big Stage, the first season open to contestants from outside Malaysia.",
+    "pt": "Cantor que se mudou para a Coreia do Sul e foi o vocalista da banda de K-pop Led Apple, que estreou em 2011. Em 2019 venceu a segunda temporada do concurso de canto malaio Big Stage, a primeira aberta a candidatos de fora da Malásia."
+   },
+   "tie": {
+    "en": "Born and raised in Brisbane",
+    "pt": "Nasceu e cresceu em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Jang_Han-byul"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Jang Han-byul — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Jang_Han-byul"
+    },
+    {
+     "t": "Brisbane-born Jason Jang becomes K-Pop sensation — SBS News",
+     "u": "https://www.sbs.com.au/news/article/brisbane-born-jason-jang-becomes-k-pop-sensation/15rgv1rj5"
+    },
+    {
+     "t": "Ex-K-pop star Han-byul wins Malaysian singing contest — The Star",
+     "u": "https://www.thestar.com.my/lifestyle/entertainment/2019/10/07/ex-k-pop-star-han-byul-wins-malaysian-singing-contest"
+    }
+   ]
+  },
+  {
+   "name": "Marjorie Hesse",
+   "slug": "marjorie-hesse",
+   "cat": "music",
+   "born": 1911,
+   "died": 1986,
+   "role": {
+    "en": "Pianist and composer",
+    "pt": "Pianista e compositora"
+   },
+   "desc": {
+    "en": "Pianist and composer hailed as a child prodigy, she taught piano for 45 years (1936–1981) at the NSW State Conservatorium of Music and examined for the Australian Music Examinations Board. She wrote many pieces for young players and was appointed MBE in 1975.",
+    "pt": "Pianista e compositora considerada uma criança prodígio, ensinou piano por 45 anos (1936–1981) no NSW State Conservatorium of Music e foi examinadora do Australian Music Examinations Board. Escreveu muitas peças para jovens pianistas e recebeu a MBE em 1975."
+   },
+   "tie": {
+    "en": "Born and trained in Brisbane; worked in Sydney",
+    "pt": "Nasceu e estudou em Brisbane; fez carreira em Sydney"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Marjorie_Hesse"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Marjorie Hesse — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Marjorie_Hesse"
+    },
+    {
+     "t": "Marjorie Hesse (1911–1986) — Australian Music Centre",
+     "u": "https://www.australianmusiccentre.com.au/artist/hesse-marjorie"
+    },
+    {
+     "t": "Marjorie Hesse — Australian Composers",
+     "u": "https://www.australiancomposers.com.au/pages/marjorie-hesse"
+    }
+   ]
+  },
+  {
+   "name": "Hazlett",
+   "slug": "hazlett",
+   "cat": "music",
+   "role": {
+    "en": "Indie-folk singer-songwriter",
+    "pt": "Cantor e compositor de indie folk"
+   },
+   "desc": {
+    "en": "Indie-folk singer-songwriter now based in Stockholm. After his debut album, Bloom Mountain (2023), he opened for Noah Kahan at London's BST Hyde Park, and his second album, last night you said you missed me, followed in 2025.",
+    "pt": "Cantor e compositor de indie folk radicado em Estocolmo. Depois do álbum de estreia, Bloom Mountain (2023), abriu o show de Noah Kahan no BST Hyde Park, em Londres, e em 2025 lançou o segundo álbum, last night you said you missed me."
+   },
+   "tie": {
+    "en": "From Brisbane; based in Sweden",
+    "pt": "É de Brisbane; vive na Suécia"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Hazlett_(singer)"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Hazlett (singer) — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Hazlett_(singer)"
+    },
+    {
+     "t": "Hazlett made it in Sweden. Now he's returning to Australia for a show at the Corner Hotel — Beat",
+     "u": "https://beat.com.au/hazlett-made-it-in-sweden-now-hes-returning-to-australia-for-a-show-at-the-corner-hotel/"
+    }
+   ]
+  },
+  {
+   "name": "Joel Adams",
+   "slug": "joel-adams",
+   "cat": "music",
+   "role": {
+    "en": "Pop-soul singer-songwriter",
+    "pt": "Cantor e compositor de pop-soul"
+   },
+   "desc": {
+    "en": "Pop-soul singer-songwriter whose debut single, Please Don't Go, became an international hit in 2016, charting in several countries and peaking at No. 6 in Sweden and No. 11 in Norway.",
+    "pt": "Cantor e compositor de pop-soul cujo single de estreia, Please Don't Go, virou sucesso internacional em 2016, entrando nas paradas de vários países e chegando ao 6º lugar na Suécia e ao 11º na Noruega."
+   },
+   "tie": {
+    "en": "Raised in Brisbane",
+    "pt": "Cresceu em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Joel_Adams_(singer)"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Joel Adams (singer) — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Joel_Adams_(singer)"
+    },
+    {
+     "t": "Joel Adams — HuffPost",
+     "u": "https://www.huffpost.com/entry/joel-adams_b_9243404.html"
+    },
+    {
+     "t": "Please Don't Go by Joel Adams — Songfacts",
+     "u": "https://www.songfacts.com/facts/joel-adams/please-dont-go"
+    }
+   ]
+  },
+  {
+   "name": "Margaret Baker Genovesi",
+   "slug": "margaret-baker-genovesi",
+   "cat": "music",
+   "role": {
+    "en": "Operatic soprano and teacher",
+    "pt": "Soprano de ópera e professora"
+   },
+   "desc": {
+    "en": "Soprano who first sang opera professionally at 20, as Violetta (La traviata) with the Queensland National Opera, then won scholarships to Rome's Accademia di Santa Cecilia and Siena's Accademia Chigiana. Based in Rome, she sang and recorded with conductors Nikolaus Harnoncourt and Charles Mackerras before turning to teaching.",
+    "pt": "Soprano que estreou profissionalmente na ópera aos 20 anos, como Violetta (La traviata), pela Queensland National Opera, e depois ganhou bolsas para a Accademia di Santa Cecilia, em Roma, e a Accademia Chigiana, em Siena. Radicada em Roma, cantou e gravou com os regentes Nikolaus Harnoncourt e Charles Mackerras antes de se dedicar ao ensino."
+   },
+   "tie": {
+    "en": "Born in Brisbane",
+    "pt": "Nasceu em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Margaret_Baker_Genovesi"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Margaret Baker Genovesi — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Margaret_Baker_Genovesi"
+    },
+    {
+     "t": "Margaret Baker Genovesi — Wagner Society in Queensland",
+     "u": "https://wagnerqld.com.au/?p=1418"
+    }
+   ]
+  }
+ ]
+}

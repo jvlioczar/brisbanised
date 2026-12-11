@@ -31,11 +31,12 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 (function(){try{if(/bot|crawl|spider|slurp|lighthouse|facebookexternalhit|embedly|preview/i.test(navigator.userAgent))return;var cur=document.documentElement.lang.slice(0,2),p=null;try{p=localStorage.getItem('bne-lang')}catch(e){}if(!p){var L=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];for(var i=0;i<L.length&&!p;i++){var b=String(L[i]).slice(0,2).toLowerCase();if(b==='pt'||b==='en')p=b}if(!/^\/(pt\/)?(index\.html)?$/.test(location.pathname))return;if(document.referrer.indexOf(location.origin+'/')===0)return;p=p||'en'}if(p!==cur){var a=document.querySelector('link[rel=alternate][hreflang="'+(p==='en'?'en-AU':'pt-BR')+'"]');if(a){var u=new URL(a.getAttribute('href'));if(u.pathname!==location.pathname)location.replace(u.pathname+location.search+location.hash)}}}catch(e){}})();</script>
 <link rel="preload" href="../fonts/Basteleur-Bold.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
 <link rel="preload" href="../fonts/Questrial-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
-<link href="../styles.css?v=202612090223" rel="stylesheet"/>
+<link href="../styles.css?v=202612111457" rel="stylesheet"/>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"/><script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"TouristAttraction","name":"Gregory Terrace","description":"A ridge road from Wickham Terrace to the Old Museum, lined with heritage schools, Victoria Park and the 1959 Centenary Pool.","url":"https://brisbanised.com/places/gregory-terrace.html","address":{"@type":"PostalAddress","addressLocality":"Spring Hill","addressRegion":"QLD","addressCountry":"AU"},"geo":{"@type":"GeoCoordinates","latitude":-27.4573,"longitude":153.0242},"image":"https://brisbanised.com/images/places/gregory-terrace.webp","sameAs":["https://en.wikipedia.org/wiki/Gregory_Terrace"]}</script>
 </head>
 <body data-page="places" data-pillar="do" data-lang="en" data-rel="../">
+<a class="skip" href="#main">Skip to content</a>
 <div class="curtain" aria-hidden="true"><svg class="curtain-river rv-wide" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path class="rv-bank" pathLength="1" d="M-60,540 C160,470 250,250 470,280 C690,310 700,600 930,580 C1150,560 1180,300 1500,330"/><path class="rv-line" pathLength="1" d="M-60,540 C160,470 250,250 470,280 C690,310 700,600 930,580 C1150,560 1180,300 1500,330"/></svg><svg class="curtain-river rv-tall" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><path class="rv-bank" pathLength="1" d="M-60,540 C160,470 250,250 470,280 C690,310 700,600 930,580 C1150,560 1180,300 1500,330"/><path class="rv-line" pathLength="1" d="M-60,540 C160,470 250,250 470,280 C690,310 700,600 930,580 C1150,560 1180,300 1500,330"/></svg></div>
 <header class="top" id="top">
 <div class="hstrip" role="region" aria-label="Brisbane now"><div class="wrap hs-in"><a class="hs hs-time" href="../weather.html"><span class="hs-k">Brisbane time</span><b data-clock>--:--</b><span class="hs-sub" data-clock-day></span></a><a class="hs hs-wx" href="../weather.html"><span class="hs-k">Weather now</span><span class="hs-v" data-wx="head">…</span></a><span class="hs hs-fx" data-fx hidden><span class="hs-k">A$1 in US$</span><b data-fx-v></b><i data-fx-c></i></span><span class="hs hs-next"><a class="hs-k" href="../calendar.html">Coming up</a><span class="hs-v" data-next>…</span></span></div></div>
@@ -67,6 +68,7 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
     <section class="facts"><h2>Good to know</h2><ul><li>Runs from Wickham Terrace and College Road in Spring Hill to Brookes Street in Herston.</li><li>Brisbane Grammar School moved to its Gregory Terrace site in 1881; its buildings are on the Queensland Heritage Register.</li><li>St Joseph's College, Gregory Terrace, was founded in 1875.</li><li>The Centenary Pool Complex at 400 Gregory Terrace was designed by James Birrell and built in 1959.</li><li>The Old Museum Building (1891) is one of two surviving 19th-century exhibition buildings in Australia.</li></ul></section>
     
     
+    
     <details class="sources"><summary>Sources <small>3</small></summary><ul><li><a href="https://en.wikipedia.org/wiki/Gregory_Terrace" rel="noopener nofollow" target="_blank">Gregory Terrace — Wikipedia</a></li><li><a href="https://en.wikipedia.org/wiki/Brisbane_Grammar_School_Buildings" rel="noopener nofollow" target="_blank">Brisbane Grammar School Buildings — Wikipedia</a></li><li><a href="https://en.wikipedia.org/wiki/Centenary_Pool_Complex" rel="noopener nofollow" target="_blank">Centenary Pool Complex — Wikipedia</a></li></ul></details>
     <p class="checked">Checked on 2026-11-30</p>
   </div>
@@ -95,9 +97,9 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 
   </div>
 </footer>
-<script src="../data.js?v=202612090223"></script>
-<script src="../script.js?v=202612090223"></script>
-<script defer src="../sw-register.js?v=202612090223"></script>
+<script src="../data.js?v=202612111457"></script>
+<script src="../script.js?v=202612111457"></script>
+<script defer src="../sw-register.js?v=202612111457"></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "71dd6f5cdcaf46468f3d297d862b754f"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

@@ -132,7 +132,9 @@ def commons_info(fname):
     }
 
 
-def save_webp(url, slug):
+def save_webp(url, slug, out_dir=None, quality=76):
+    """Download a picture, fit it to 1000 px wide and save it as WebP; returns width, height and file size."""
+    out_dir = out_dir or OUT_DIR
     with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
         im = Image.open(io.BytesIO(r.read()))
         im.load()
@@ -140,9 +142,9 @@ def save_webp(url, slug):
         im = im.convert('RGB')
     if im.width > 1000:
         im = im.resize((1000, round(im.height * 1000 / im.width)), Image.LANCZOS)
-    os.makedirs(OUT_DIR, exist_ok=True)
-    path = os.path.join(OUT_DIR, slug + '.webp')
-    im.save(path, 'WEBP', quality=76, method=6)
+    os.makedirs(out_dir, exist_ok=True)
+    path = os.path.join(out_dir, slug + '.webp')
+    im.save(path, 'WEBP', quality=quality, method=6)
     return im.width, im.height, os.path.getsize(path)
 
 

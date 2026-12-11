@@ -19,6 +19,8 @@
   };
   var norm = function (s) { return String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); };
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return {'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]; }); };
+  var press = function (el, on) { el.classList.toggle('on', on); el.setAttribute('aria-pressed', on ? 'true' : 'false'); };
+  var download = function (url, name) { var a = D.createElement('a'); a.href = url; a.download = name; D.body.appendChild(a); a.click(); a.remove(); };
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var COLORS = {places: '#2A5AEA', parks: '#8FFF9D', beaches: '#74C2FC', lookouts: '#7c5ce6', museums: '#FF8841', art: '#c2410c', entertainment: '#1b2e6a', dining: '#e05a1f', shopping: '#FFD85B', sport: '#0a8f6a', skate: '#0e7490', dogs: '#d6336c'};
 
@@ -37,9 +39,13 @@
     var check = function () { var h = window.innerHeight * 0.94; pending = pending.filter(function (e) { if (e.getBoundingClientRect().top < h) { e.classList.add('in'); return false; } return true; }); };
     requestAnimationFrame(function () { requestAnimationFrame(check); });
     var tick = false;
-    window.addEventListener('scroll', function () { if (!tick) { tick = true; requestAnimationFrame(function () { tick = false; check(); }); } }, {passive: true});
+    var onScroll = function () { if (!tick) { tick = true; requestAnimationFrame(function () { tick = false; check(); }); } };
+    window.addEventListener('scroll', onScroll, {passive: true});
     window.addEventListener('resize', check);
-    setTimeout(showAll, 3000);
+    setTimeout(function () {  /* everything shows now: stop measuring on every scroll */
+      showAll(); pending = [];
+      window.removeEventListener('scroll', onScroll); window.removeEventListener('resize', check);
+    }, 3000);
   }
 
   /* theme */
@@ -72,7 +78,8 @@
 
   /* site search */
   var ss = $('[data-ss]'), ssIn = $('[data-ss-input]'), ssRes = $('[data-ss-res]'), ssBtn = $('[data-ss-open]');
-  var index = ((B.search || {})[lang] || []).map(function (r) { return {n: r[0], k: r[1], u: r[2], x: r[3], nn: norm(r[0]), nx: norm(r[3])}; });
+  var index = null;  /* built on the first search, not on every page load */
+  var getIndex = function () { return index || (index = ((B.search || {})[lang] || []).map(function (r) { return {n: r[0], k: r[1], u: r[2], x: r[3], nn: norm(r[0]), nx: norm(r[3])}; })); };
   var hits = [], hi = -1;
   function closeSearch(blur) { if (!ss) return; ssRes.hidden = true; ss.classList.remove('open'); if (ssBtn) ssBtn.setAttribute('aria-expanded', 'false'); if (blur && ssIn) ssIn.blur(); }
   function renderHits() {
@@ -84,7 +91,7 @@
     q = norm(q).trim();
     if (q.length < 2) { ssRes.hidden = true; hits = []; return; }
     var words = q.split(/\s+/);
-    hits = index.map(function (r) {
+    hits = getIndex().map(function (r) {
       var s = 0;
       if (r.nn === q) s = 100; else if (r.nn.indexOf(q) === 0) s = 80; else if ((' ' + r.nn).indexOf(' ' + q) > -1) s = 60; else if (r.nn.indexOf(q) > -1) s = 40;
       else if (words.every(function (w) { return r.nn.indexOf(w) > -1 || r.nx.indexOf(w) > -1; })) s = 20;
@@ -112,15 +119,17 @@
     var filters = $('[data-filters]', scope);
     if (!filters) return;
     var box = $('[data-cards]', scope), cards = box ? $$('.card', box) : [], state = {}, q = '', count = $('[data-count]', scope), empty = $('[data-empty]', scope);
+    var names = cards.map(function (c) { return norm(c.getAttribute('data-name')); });  /* once, not on every keystroke */
+    var letters = $$('.az-letter').map(function (sec) { return {sec: sec, lis: $$('li.card', sec)}; });
     var apply = function () {
       var n = 0;
-      cards.forEach(function (c) {
-        var ok = Object.keys(state).every(function (k) { return !state[k] || (' ' + c.getAttribute('data-' + k) + ' ').indexOf(' ' + state[k] + ' ') > -1; }) && (!q || norm(c.getAttribute('data-name')).indexOf(q) > -1);
+      cards.forEach(function (c, i) {
+        var ok = Object.keys(state).every(function (k) { return !state[k] || (' ' + c.getAttribute('data-' + k) + ' ').indexOf(' ' + state[k] + ' ') > -1; }) && (!q || names[i].indexOf(q) > -1);
         c.hidden = !ok; if (ok) n++;
       });
       if (count) count.textContent = n;
       if (empty) empty.hidden = n > 0;
-      $$('.az-letter').forEach(function (sec) { sec.hidden = !$$('li.card', sec).some(function (li) { return !li.hidden; }); });
+      letters.forEach(function (l) { l.sec.hidden = !l.lis.some(function (li) { return !li.hidden; }); });
     };
     var pick = function (btn) {
       var g = btn.closest('[data-key]'), k = g.getAttribute('data-key');
@@ -152,7 +161,7 @@
     var bsort = function (dir, save) {
       bcards.sort(function (a, b) { var x = +a.getAttribute('data-n'), y = +b.getAttribute('data-n'); return dir === 'old' ? x - y : y - x; });
       bcards.forEach(function (c, i) { c.classList.toggle('feature', i === 0); blog.appendChild(c); });
-      bbtns.forEach(function (x) { var on = x.getAttribute('data-bsort') === dir; x.classList.toggle('on', on); x.setAttribute('aria-pressed', on ? 'true' : 'false'); });
+      bbtns.forEach(function (x) { press(x, x.getAttribute('data-bsort') === dir); });
       if (save) store.set('bne-blog-sort', dir);
     };
     bbtns.forEach(function (b) { b.addEventListener('click', function () { bsort(b.getAttribute('data-bsort'), true); }); });
@@ -168,6 +177,7 @@
   })();
 
   /* sortable tables */
+  var coll = new Intl.Collator(lang, {numeric: true, sensitivity: 'base'});  /* one collator: localeCompare with options builds one per call */
   $$('table.sortable').forEach(function (tbl) {
     var body = tbl.tBodies[0];
     $$('th button[data-sort]', tbl).forEach(function (btn) {
@@ -176,15 +186,15 @@
         $$('th button', tbl).forEach(function (x) { x.removeAttribute('data-dir'); });
         btn.setAttribute('data-dir', dir);
         var multi = tbl.classList.contains('multi');
-        var rows = Array.prototype.slice.call(multi ? tbl.tBodies : body.rows);
         var cell = function (r) { return (multi ? r.rows[0] : r).cells[i]; };
+        var rows = Array.prototype.slice.call(multi ? tbl.tBodies : body.rows).map(function (r) { return {r: r, v: cell(r).getAttribute('data-v') || ''}; });
         rows.sort(function (a, b) {
-          var x = cell(a).getAttribute('data-v') || '', y = cell(b).getAttribute('data-v') || '';
+          var x = a.v, y = b.v;
           if (num && (!+x || !+y)) return (+y ? 1 : 0) - (+x ? 1 : 0); /* unknown values always last */
-          var r = num ? (+x - +y) : x.localeCompare(y, lang, {numeric: true, sensitivity: 'base'});
+          var r = num ? (+x - +y) : coll.compare(x, y);
           return dir === 'asc' ? r : -r;
         });
-        rows.forEach(function (r) { (multi ? tbl : body).appendChild(r); });
+        rows.forEach(function (o) { (multi ? tbl : body).appendChild(o.r); });
       });
     });
   });
@@ -223,7 +233,7 @@
     var blPick = function (k, quiet) {
       if (!blSheets.some(function (s) { return s.getAttribute('data-bl-sheet') === k; })) return;
       blSheets.forEach(function (s) { s.hidden = s.getAttribute('data-bl-sheet') !== k; });
-      blBtns.forEach(function (b) { var on = b.getAttribute('data-bl-list') === k; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on ? 'true' : 'false'); });
+      blBtns.forEach(function (b) { press(b, b.getAttribute('data-bl-list') === k); });
       if (!quiet && history.replaceState) history.replaceState(null, '', '#' + k);
     };
     blBtns.forEach(function (b) { b.addEventListener('click', function () { blPick(b.getAttribute('data-bl-list')); }); });
@@ -303,7 +313,7 @@
     if (blImg) blImg.addEventListener('click', function () {
       var sheet = blCur(), go = function () {
         var c = blDraw(sheet), name = 'brisbane-bucket-list-' + sheet.getAttribute('data-bl-sheet') + (lang === 'pt' ? '-pt' : '') + '.png';
-        var save = function (url) { var a = D.createElement('a'); a.href = url; a.download = name; D.body.appendChild(a); a.click(); a.remove(); };
+        var save = function (url) { download(url, name); };
         if (c.toBlob) c.toBlob(function (bl) { var url = URL.createObjectURL(bl); save(url); setTimeout(function () { URL.revokeObjectURL(url); }, 4000); }, 'image/png');
         else save(c.toDataURL('image/png'));
       };
@@ -365,7 +375,8 @@
   var big = $('#map');
   if (big) whenLeaflet(function () {
     var map = window.L.map(big).setView([-27.47, 153.03], 11); tiles(map);
-    var on = {places: true, parks: true, beaches: true, lookouts: true, museums: true, art: true, entertainment: true, dining: true, shopping: true, sport: true, skate: true, dogs: true}, groupsM = {}, markers = {};
+    var on = {}, groupsM = {}, markers = {};
+    Object.keys(COLORS).forEach(function (k) { on[k] = true; });
     var cluster = window.L.markerClusterGroup ? window.L.markerClusterGroup({maxClusterRadius: 40, iconCreateFunction: function (c) { return window.L.divIcon({html: '<div class="cluster" style="width:34px;height:34px">' + c.getChildCount() + '</div>', className: '', iconSize: [34, 34]}); }}) : window.L.layerGroup();
     B.items.forEach(function (it) { var mk = window.L.marker([it.lat, it.lng], {icon: pin(it.s)}).bindPopup(popup(it)); (groupsM[it.s] = groupsM[it.s] || []).push(mk); markers[it.slug] = mk; });
     var refresh = function () { cluster.clearLayers(); Object.keys(groupsM).forEach(function (s) { if (on[s]) groupsM[s].forEach(function (mk) { cluster.addLayer(mk); }); }); };
@@ -404,8 +415,7 @@
         'UID:kerbside-' + dt(r.collection) + '-' + nm.replace(/\W/g, '') + '@brisbanised', 'DTSTAMP:' + new Date().toISOString().replace(/[-:]/g, '').slice(0, 15) + 'Z',
         'DTSTART;VALUE=DATE:' + dt(r.items_out), 'DTEND;VALUE=DATE:' + dt(addDays(r.collection, 5)), 'SUMMARY:Kerbside collection: ' + nm,
         'DESCRIPTION:Items out from ' + r.items_out + '. Collection week starts ' + r.collection + '. Dates can change: check brisbane.qld.gov.au', 'END:VEVENT', 'END:VCALENDAR'].join('\r\n');
-      var a = D.createElement('a'); a.href = URL.createObjectURL(new Blob([body], {type: 'text/calendar'})); a.download = 'kerbside-' + nm.toLowerCase().replace(/\W+/g, '-') + '.ics';
-      D.body.appendChild(a); a.click(); a.remove();
+      download(URL.createObjectURL(new Blob([body], {type: 'text/calendar'})), 'kerbside-' + nm.toLowerCase().replace(/\W+/g, '-') + '.ics');
     };
     var show = function (val) {
       var key = String(val || '').trim().toUpperCase();
@@ -508,7 +518,8 @@
     (C.kerb || []).forEach(function (w) {
       ALL.push({c: 'kerb', s: w.o, e: w.o, t: L('cal_kerb_t').replace('{w}', w.w), n: w.subs.join(', '), u: href(C.kerb_u), k: w});
     });
-    ALL.sort(function (a, b) { return a.s.localeCompare(b.s) || a.c.localeCompare(b.c); });
+    var cmp = function (x, y) { return x < y ? -1 : x > y ? 1 : 0; };  /* ISO dates and plain ASCII keys: no locale needed */
+    ALL.sort(function (a, b) { return cmp(a.s, b.s) || cmp(a.c, b.c); });
     var on = function (it, d) { return it.s <= d && it.e >= d; };
     var PRI = {holiday: 0, special: 1, event: 2, city: 3, kerb: 4, school: 5};
     var item = function (it, withDate) {
@@ -594,7 +605,7 @@
     $('[data-cal-next]', page).addEventListener('click', function () { cur = monthAdd(cur, 1); history.replaceState(null, '', '#' + cur); render(); });
     $('[data-cal-today]', page).addEventListener('click', function () { cur = t0.slice(0, 7); history.replaceState(null, '', location.pathname); render(); showDay(t0); });
     $$('[data-cat]', page).forEach(function (b) { b.addEventListener('click', function () {
-      var c = b.getAttribute('data-cat'); cats[c] = !cats[c]; b.classList.toggle('on', cats[c]); b.setAttribute('aria-pressed', cats[c] ? 'true' : 'false'); render(); }); });
+      var c = b.getAttribute('data-cat'); cats[c] = !cats[c]; press(b, cats[c]); render(); }); });
     render();
     if (cur === t0.slice(0, 7)) showDay(t0);
   })();
@@ -605,7 +616,7 @@
   if (curM) { curM.classList.add('now'); $('h2', curM).setAttribute('data-now', L('this_month')); }
   var coming = $('[data-coming]');
   if (coming && B.events.length) {
-    var out = [], mm = +new Intl.DateTimeFormat('en-AU', {timeZone: 'Australia/Brisbane', month: 'numeric'}).format(new Date());
+    var out = [], mm = +bneToday().slice(5, 7);
     B.events.forEach(function (e) { if (e.m.indexOf(mm) > -1 && out.length < 4) out.push({e: e, m: mm}); });
     coming.innerHTML = out.map(function (o) {
       return '<article class="card event rv in"><a href="' + rel + o.e.u[lang] + '"><div class="card-body"><div class="card-top"><span class="typ">' + esc(B.ui.months[lang][o.m - 1]) + '</span><span class="yr">' + esc(T(o.e.k)) + '</span></div><h3>' + esc(T(o.e.n)) + '</h3><p class="when">' + esc(T(o.e.w)) + '</p><p class="sum">' + esc(T(o.e.sum)) + '</p></div></a></article>';

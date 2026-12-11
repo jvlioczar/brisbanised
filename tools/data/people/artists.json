@@ -1,0 +1,863 @@
+{
+ "group": "artists",
+ "checked": "2026-12-11",
+ "people": [
+  {
+   "name": "Lindy Lee",
+   "slug": "lindy-lee",
+   "cat": "letters",
+   "born": 1954,
+   "role": {
+    "en": "Painter and sculptor",
+    "pt": "Pintora e escultora"
+   },
+   "desc": {
+    "en": "Born to Chinese migrant parents, she makes paintings and sculptures shaped by Zen Buddhism, burning paper with fire and flinging molten bronze at UAP, a Brisbane foundry. Her $14 million sculpture Ouroboros was unveiled at the National Gallery of Australia in 2024.",
+    "pt": "Filha de imigrantes chineses, faz pinturas e esculturas inspiradas no zen-budismo, queimando papel com fogo e lançando bronze derretido na UAP, uma fundição de Brisbane. Sua escultura Ouroboros, de 14 milhões de dólares, foi inaugurada na National Gallery of Australia em 2024."
+   },
+   "tie": {
+    "en": "Born in Brisbane",
+    "pt": "Nasceu em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Lindy_Lee"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Lindy Lee — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Lindy_Lee"
+    },
+    {
+     "t": "Lindy Lee: biography — Design & Art Australia Online",
+     "u": "https://www.daao.org.au/bio/lindy-lee/biography/"
+    },
+    {
+     "t": "Lindy Lee — Art Gallery of South Australia",
+     "u": "https://www.agsa.sa.gov.au/education/resources-educators/resources-educators-australian-art/lindy-lee/"
+    },
+    {
+     "t": "Lindy Lee's Moon in a Dew Drop: art driven by a sense of wonder born of hard struggle — The Conversation",
+     "u": "https://theconversation.com/lindy-lees-moon-in-a-dew-drop-art-driven-by-a-sense-of-wonder-born-of-hard-struggle-147185"
+    },
+    {
+     "t": "Australia's most expensive public artwork has been unveiled at the National Gallery in Canberra — Time Out",
+     "u": "https://www.timeout.com/australia/news/australias-most-expensive-public-artwork-has-been-unveiled-at-the-national-gallery-in-canberra-102524"
+    }
+   ]
+  },
+  {
+   "name": "Michael Zavros",
+   "slug": "michael-zavros",
+   "cat": "letters",
+   "born": 1974,
+   "role": {
+    "en": "Realist painter",
+    "pt": "Pintor realista"
+   },
+   "desc": {
+    "en": "Known for meticulous realist paintings of luxury, fashion and his own children, he won the Doug Moran National Portrait Prize in 2010 and the inaugural Bulgari Art Award in 2012. GOMA surveyed 25 years of his work in Michael Zavros: The Favourite in 2023.",
+    "pt": "Conhecido por pinturas realistas minuciosas sobre luxo, moda e os próprios filhos, ganhou o Doug Moran National Portrait Prize em 2010 e a primeira edição do Bulgari Art Award em 2012. Em 2023, a GOMA reuniu 25 anos de sua obra na mostra Michael Zavros: The Favourite."
+   },
+   "tie": {
+    "en": "Born in Brisbane",
+    "pt": "Nasceu em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Michael_Zavros"
+    },
+    {
+     "t": "Official site",
+     "u": "https://www.michaelzavros.com/"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Michael Zavros — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Michael_Zavros"
+    },
+    {
+     "t": "Michael Zavros: Michael Zavros can't paint / the wind is whistling through the house, Archibald Prize 2006 — Art Gallery of NSW",
+     "u": "https://www.artgallery.nsw.gov.au/prizes/archibald/2006/28304/"
+    },
+    {
+     "t": "Biography — Michael Zavros",
+     "u": "https://www.michaelzavros.com/biography/"
+    },
+    {
+     "t": "Michael Zavros: The Favourite — QAGOMA",
+     "u": "https://www.qagoma.qld.gov.au/exhibition/michael-zavros/"
+    },
+    {
+     "t": "Michael Zavros: Depictions of luxury & beauty — QAGOMA",
+     "u": "https://www.qagoma.qld.gov.au/stories/michael-zavros-depictions-of-luxury-and-beauty"
+    }
+   ]
+  },
+  {
+   "name": "Megan Cope",
+   "slug": "megan-cope",
+   "cat": "letters",
+   "born": 1982,
+   "role": {
+    "en": "Quandamooka artist",
+    "pt": "Artista quandamooka"
+   },
+   "desc": {
+    "en": "A Quandamooka artist working in installation, video and painting, she explores identity and the legacy of colonisation. Her RE FORMATION series rebuilds oyster-shell middens like those colonists burnt for lime; QAGOMA bought a version in 2019 and showed it in its exhibition Water.",
+    "pt": "Artista quandamooka que trabalha com instalação, vídeo e pintura, investiga identidade e as marcas da colonização. Sua série RE FORMATION reconstrói sambaquis de conchas de ostra como os que os colonizadores queimavam para obter cal; a QAGOMA comprou uma versão em 2019 e a expôs na mostra Water."
+   },
+   "tie": {
+    "en": "Born in Brisbane",
+    "pt": "Nasceu em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Megan_Cope"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Megan Cope — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Megan_Cope"
+    },
+    {
+     "t": "Megan Cope, 2020 Adelaide Biennial of Australian Art: Monster Theatres — Art Gallery of South Australia",
+     "u": "https://www.agsa.sa.gov.au/whats-on/exhibitions/2020-adelaide-biennial-australian-art-monster-theatres/megan-cope"
+    },
+    {
+     "t": "Megan Cope — QAGOMA Collection Online",
+     "u": "https://collection.qagoma.qld.gov.au/page/megan-cope"
+    }
+   ]
+  },
+  {
+   "name": "Elisabeth Cummings",
+   "slug": "elisabeth-cummings",
+   "cat": "letters",
+   "born": 1934,
+   "role": {
+    "en": "Landscape painter",
+    "pt": "Pintora de paisagens"
+   },
+   "desc": {
+    "en": "Known for her paintings of the Australian bush, she studied at Sydney's National Art School and spent the 1960s in Europe on a travelling scholarship. She later settled at the Wedderburn artists' bush enclave in New South Wales and received the OAM in 2011.",
+    "pt": "Conhecida por suas pinturas do mato australiano, estudou na National Art School, em Sydney, e passou os anos 1960 na Europa com uma bolsa de viagem. Depois se fixou na comunidade de artistas de Wedderburn, em Nova Gales do Sul, e recebeu em 2011 a Medalha da Ordem da Austrália (OAM)."
+   },
+   "tie": {
+    "en": "Born in Brisbane",
+    "pt": "Nasceu em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Elisabeth_Cummings"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Elisabeth Cummings — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Elisabeth_Cummings"
+    },
+    {
+     "t": "A humble artist of significant impact — Brisbane Girls Grammar School",
+     "u": "https://www.bggs.qld.edu.au/history/alumnae-stories/a-humble-artist-of-significant-impact"
+    }
+   ]
+  },
+  {
+   "name": "Ann Thomson",
+   "slug": "ann-thomson",
+   "cat": "letters",
+   "born": 1933,
+   "role": {
+    "en": "Abstract painter and sculptor",
+    "pt": "Pintora e escultora abstrata"
+   },
+   "desc": {
+    "en": "Trained at Sydney's National Art School, she won the 1998 Wynne Prize with the painting Yellow sound and made the sculpture Australia Felix for the Australian pavilion at Expo '92 in Seville. Her work is held by the National Gallery of Australia and the Art Gallery of NSW.",
+    "pt": "Formada pela National Art School, em Sydney, ganhou o Wynne Prize de 1998 com a pintura Yellow sound e criou a escultura Australia Felix para o pavilhão australiano da Expo '92, em Sevilha. Sua obra está nos acervos da National Gallery of Australia e da Art Gallery of NSW."
+   },
+   "tie": {
+    "en": "Born in Brisbane",
+    "pt": "Nasceu em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Ann_Thomson"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Ann Thomson — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Ann_Thomson"
+    },
+    {
+     "t": "Ann Thomson — Design & Art Australia Online",
+     "u": "https://www.daao.org.au/bio/ann-thomson/biography/"
+    },
+    {
+     "t": "Ann Thomson — Art Gallery of NSW",
+     "u": "https://www.artgallery.nsw.gov.au/collection/artists/thomson-ann/"
+    },
+    {
+     "t": "Ann Thomson — Messums",
+     "u": "https://www.messums.org/artists/ann-thomson"
+    }
+   ]
+  },
+  {
+   "name": "Madonna Staunton",
+   "slug": "madonna-staunton",
+   "cat": "letters",
+   "born": 1938,
+   "died": 2019,
+   "role": {
+    "en": "Collage artist and painter",
+    "pt": "Colagista e pintora"
+   },
+   "desc": {
+    "en": "Known for small, quiet collages and assemblages made from found paper and discarded objects, she worked in Brisbane for five decades. The Queensland Art Gallery showed a survey of her work in 1994 and the exhibition Out of a Clear Blue Sky in 2015, and she received the OAM in 1996.",
+    "pt": "Conhecida por colagens e assemblages pequenas e silenciosas, feitas com papéis achados e objetos descartados, trabalhou em Brisbane por cinco décadas. A Queensland Art Gallery apresentou uma retrospectiva de sua obra em 1994 e a mostra Out of a Clear Blue Sky em 2015, e ela recebeu em 1996 a Medalha da Ordem da Austrália (OAM)."
+   },
+   "tie": {
+    "en": "Born in Murwillumbah, NSW; based in Brisbane",
+    "pt": "Nasceu em Murwillumbah (NSW); radicada em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Madonna_Staunton"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Madonna Staunton — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Madonna_Staunton"
+    },
+    {
+     "t": "Vale: Madonna Staunton — QAGOMA",
+     "u": "https://www.qagoma.qld.gov.au/stories/vale-madonna-staunton"
+    }
+   ]
+  },
+  {
+   "name": "Kathleen McArthur",
+   "slug": "kathleen-mcarthur",
+   "cat": "letters",
+   "also_cats": [
+    "community"
+   ],
+   "born": 1915,
+   "died": 2000,
+   "role": {
+    "en": "Wildflower painter and conservationist",
+    "pt": "Pintora de flores nativas e ambientalista"
+   },
+   "desc": {
+    "en": "A wildflower painter and writer, she published Queensland Wildflowers in 1959 and in 1962 co-founded the Wildlife Preservation Society of Queensland with Judith Wright. From her Caloundra home she led a postcard campaign against sand mining that helped secure Cooloola National Park, gazetted in 1975.",
+    "pt": "Pintora de flores nativas e escritora, publicou Queensland Wildflowers em 1959 e, em 1962, fundou com Judith Wright a Wildlife Preservation Society of Queensland. De sua casa em Caloundra, liderou uma campanha de cartões-postais contra a mineração de areia que ajudou a criar o Cooloola National Park, oficializado em 1975."
+   },
+   "tie": {
+    "en": "Born in Brisbane",
+    "pt": "Nasceu em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Kathleen_McArthur"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Kathleen McArthur — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Kathleen_McArthur"
+    },
+    {
+     "t": "McArthur, Kathleen Rennie (1915–2000) — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/mcarthur-kathleen-rennie-33448"
+    },
+    {
+     "t": "Hidden women of history: Kathleen McArthur, the wildflower woman who took on Joh Bjelke-Petersen — The Conversation",
+     "u": "https://theconversation.com/hidden-women-of-history-kathleen-mcarthur-the-wildflower-woman-who-took-on-joh-bjelke-petersen-110269"
+    }
+   ]
+  },
+  {
+   "name": "Richard Godfrey Rivers",
+   "slug": "richard-godfrey-rivers",
+   "cat": "letters",
+   "born": 1858,
+   "died": 1925,
+   "role": {
+    "en": "Painter and art teacher",
+    "pt": "Pintor e professor de arte"
+   },
+   "desc": {
+    "en": "Art master at Brisbane Technical College from 1890 and twice president of the Queensland Art Society, he was curator of the Queensland National Art Gallery from its opening in 1895. His best-loved painting, Under the Jacaranda (1903), shows him taking tea with his wife Selina and hangs in the Queensland Art Gallery.",
+    "pt": "Professor de arte do Brisbane Technical College a partir de 1890 e duas vezes presidente da Queensland Art Society, foi curador da Queensland National Art Gallery desde a abertura, em 1895. Seu quadro mais querido, Under the Jacaranda (1903), mostra o pintor tomando chá com a esposa, Selina, e está na Queensland Art Gallery."
+   },
+   "tie": {
+    "en": "Born in England; taught in Brisbane from 1890",
+    "pt": "Nasceu na Inglaterra; lecionou em Brisbane a partir de 1890"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Richard_Godfrey_Rivers"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Richard Godfrey Rivers — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Richard_Godfrey_Rivers"
+    },
+    {
+     "t": "Rivers, Richard Godfrey (1858–1925) — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/rivers-richard-godfrey-8217"
+    }
+   ]
+  },
+  {
+   "name": "Bessie Gibson",
+   "slug": "bessie-gibson",
+   "cat": "letters",
+   "born": 1868,
+   "died": 1961,
+   "role": {
+    "en": "Painter and miniaturist",
+    "pt": "Pintora e miniaturista"
+   },
+   "desc": {
+    "en": "A pupil of Godfrey Rivers at Brisbane Technical College, she moved to Paris in 1906 and lived in Montparnasse until 1939, showing miniatures, portraits and watercolours at the Royal Academy and the Paris Salons. She returned to Australia in 1947, and the National Gallery of Australia holds her work.",
+    "pt": "Aluna de Godfrey Rivers no Brisbane Technical College, mudou-se para Paris em 1906 e viveu em Montparnasse até 1939, expondo miniaturas, retratos e aquarelas na Royal Academy e nos Salões de Paris. Voltou à Austrália em 1947, e a National Gallery of Australia tem obras suas no acervo."
+   },
+   "tie": {
+    "en": "Born in Ipswich; studied in Brisbane",
+    "pt": "Nasceu em Ipswich; estudou em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Bessie_Gibson"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Bessie Gibson — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Bessie_Gibson"
+    },
+    {
+     "t": "Gibson, Elizabeth Dickson (Bessie) (1868–1961) — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/gibson-elizabeth-dickson-bessie-6307"
+    },
+    {
+     "t": "Bessie Gibson — From a Brisbane Agricultural Show drawing award in 1883 to a life in Paris — QAGOMA",
+     "u": "https://www.qagoma.qld.gov.au/stories/bessie-gibson-an-australian-artist-in-paris"
+    }
+   ]
+  },
+  {
+   "name": "Tim Sharp",
+   "slug": "tim-sharp",
+   "cat": "letters",
+   "born": 1988,
+   "role": {
+    "en": "Artist, creator of Laser Beak Man",
+    "pt": "Artista, criador do Laser Beak Man"
+   },
+   "desc": {
+    "en": "Diagnosed with autism at three, he invented the superhero Laser Beak Man at 11. The character became an animated series on ABC3 and a puppet play by Dead Puppet Society, La Boite and Brisbane Festival, which premiered at La Boite's Roundhouse Theatre in Brisbane in 2017.",
+    "pt": "Diagnosticado com autismo aos três anos, criou o super-herói Laser Beak Man aos 11. O personagem virou série animada na ABC3 e peça de bonecos da Dead Puppet Society, do La Boite e do Brisbane Festival, que estreou no Roundhouse Theatre do La Boite, em Brisbane, em 2017."
+   },
+   "tie": {
+    "en": "Based in Brisbane",
+    "pt": "Radicado em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Tim_Sharp"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Tim Sharp — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Tim_Sharp"
+    },
+    {
+     "t": "Tim Sharp — Wheeler Centre",
+     "u": "https://www.wheelercentre.com/people/tim-sharp/"
+    },
+    {
+     "t": "Autistic Australian an artistic hero — The Star",
+     "u": "https://www.thestar.com.my/news/regional/2014/05/08/autistic-australian-an-artistic-hero"
+    },
+    {
+     "t": "Laser Beak Man: a superhero comes to life in Brisbane — Scenestr",
+     "u": "https://scenestr.com.au/arts/laser-beak-man-a-superhero-comes-to-life-in-brisbane"
+    },
+    {
+     "t": "Tim Sharp's Laser Beak Man takes maiden flight at La Boite — BroadwayWorld",
+     "u": "https://www.broadwayworld.com/brisbane/article/Tim-Sharps-LASER-BEAK-MAN-Takes-Maiden-Flight-at-La-Boite-20170908"
+    },
+    {
+     "t": "Laser Beak Man (2017) — La Boite Theatre",
+     "u": "https://laboite.com.au/about/history/2010/laser-beak-man"
+    }
+   ]
+  },
+  {
+   "name": "John Rigby",
+   "slug": "john-rigby",
+   "cat": "letters",
+   "born": 1922,
+   "died": 2012,
+   "role": {
+    "en": "Landscape and portrait painter",
+    "pt": "Pintor de paisagens e retratos"
+   },
+   "desc": {
+    "en": "Trained at Brisbane Technical College, he painted landscapes, everyday scenes and portraits. His honours included an Italian Government scholarship to study in Italy, the 1958 Women's Weekly Portrait Prize and the Sulman Prize.",
+    "pt": "Formado no Brisbane Technical College, pintou paisagens, cenas do cotidiano e retratos. Entre suas distinções estão uma bolsa do governo italiano para estudar na Itália, o Women's Weekly Portrait Prize de 1958 e o Sulman Prize."
+   },
+   "tie": {
+    "en": "Born in Brisbane",
+    "pt": "Nasceu em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/John_Rigby_(artist)"
+    }
+   ],
+   "sources": [
+    {
+     "t": "John Rigby (artist) — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/John_Rigby_(artist)"
+    },
+    {
+     "t": "John Rigby — Design & Art Australia Online",
+     "u": "https://www.daao.org.au/bio/john-rigby/biography/"
+    },
+    {
+     "t": "Rigby, John — QAGOMA Collection Online",
+     "u": "https://collection.qagoma.qld.gov.au/creators/rigby-john"
+    }
+   ]
+  },
+  {
+   "name": "Virginia Cuppaidge",
+   "slug": "virginia-cuppaidge",
+   "cat": "letters",
+   "born": 1943,
+   "role": {
+    "en": "Abstract painter",
+    "pt": "Pintora abstrata"
+   },
+   "desc": {
+    "en": "An abstract expressionist painter, she moved to New York in 1969 and built her career there, winning a Guggenheim Fellowship in 1976. Her work is held by the National Gallery of Australia and the Art Gallery of New South Wales.",
+    "pt": "Pintora do expressionismo abstrato, mudou-se para Nova York em 1969 e construiu lá sua carreira, ganhando uma bolsa Guggenheim em 1976. Sua obra está nos acervos da National Gallery of Australia e da Art Gallery of New South Wales."
+   },
+   "tie": {
+    "en": "Born in Brisbane",
+    "pt": "Nasceu em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Virginia_Cuppaidge"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Virginia Cuppaidge — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Virginia_Cuppaidge"
+    },
+    {
+     "t": "Virginia Cuppaidge — Design & Art Australia Online",
+     "u": "https://www.daao.org.au/bio/virginia-cuppaidge/biography/"
+    }
+   ]
+  },
+  {
+   "name": "Denise Green",
+   "slug": "denise-green",
+   "cat": "letters",
+   "born": 1946,
+   "role": {
+    "en": "Abstract painter",
+    "pt": "Pintora abstrata"
+   },
+   "desc": {
+    "en": "Based in New York since 1969, she first drew notice in the Whitney Museum's New Image Painting show of 1978, and MoMA and the Guggenheim hold her work. In 2013 a large gift of her paintings and works on paper went to the University of Queensland, which mounted her retrospective in 2016–17.",
+    "pt": "Radicada em Nova York desde 1969, chamou atenção pela primeira vez na mostra New Image Painting, do Whitney Museum, em 1978, e tem obras no MoMA e no Guggenheim. Em 2013, uma grande doação de suas pinturas e obras em papel foi para a University of Queensland, que realizou sua retrospectiva em 2016–17."
+   },
+   "tie": {
+    "en": "Raised in Brisbane",
+    "pt": "Cresceu em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Denise_Green"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Denise Green — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Denise_Green"
+    },
+    {
+     "t": "Million dollar gift: UQ pays tribute to Australian artist Denise Green — The University of Queensland",
+     "u": "https://news.uq.edu.au/2013-09-06-million-dollar-gift-uq-pays-tribute-australian-artist-denise-green"
+    },
+    {
+     "t": "You can see Australia from here – Denise Green: Beyond and Between – A Painter's Journey — Art Almanac",
+     "u": "https://www.art-almanac.com.au/denise-green-beyond-and-between-a-painters-journey/"
+    },
+    {
+     "t": "Denise Green — Sundaram Tagore Gallery",
+     "u": "https://www.sundaramtagore.com/artists/denise-green"
+    }
+   ]
+  },
+  {
+   "name": "Richard John Randall",
+   "slug": "richard-john-randall",
+   "cat": "letters",
+   "born": 1869,
+   "died": 1906,
+   "role": {
+    "en": "Landscape painter",
+    "pt": "Pintor de paisagens"
+   },
+   "desc": {
+    "en": "A painter of landscapes in watercolour and oil, he studied in England, showed at the Royal Academy and returned in 1899 to build a studio in South Brisbane, now heritage-listed and moved to Mt Coot-tha. In 1909 the South Brisbane council accepted 600 of his works in trust, now part of the Museum of Brisbane collection.",
+    "pt": "Pintor de paisagens em aquarela e óleo, estudou na Inglaterra, expôs na Royal Academy e voltou em 1899 para construir um ateliê em South Brisbane, hoje tombado e transferido para Mt Coot-tha. Em 1909, a prefeitura de South Brisbane recebeu 600 obras suas em custódia, hoje parte do acervo do Museum of Brisbane."
+   },
+   "tie": {
+    "en": "Based in Brisbane",
+    "pt": "Radicado em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Richard_John_Randall"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Richard John Randall — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Richard_John_Randall"
+    },
+    {
+     "t": "Go back in time to Brisbane's Randall Art Gallery — QAGOMA",
+     "u": "https://www.qagoma.qld.gov.au/stories/go-back-in-time-to-brisbanes-randall-art-gallery-queensland"
+    },
+    {
+     "t": "Richard Randall Art Studio — Brisbane City Council Heritage Register",
+     "u": "https://heritage.brisbane.qld.gov.au/heritage-places/1491"
+    }
+   ]
+  },
+  {
+   "name": "Joseph Augustine Clarke",
+   "slug": "joseph-augustine-clarke",
+   "cat": "letters",
+   "died": 1890,
+   "role": {
+    "en": "Painter and art teacher",
+    "pt": "Pintor e professor de arte"
+   },
+   "desc": {
+    "en": "An English-trained artist and pioneering art teacher, he taught drawing at Brisbane Girls Grammar School and at the Brisbane School of Arts. His Panorama of Brisbane (1880) shows the young colonial city spread out below Bowen Terrace.",
+    "pt": "Artista formado na Inglaterra e pioneiro do ensino de arte, deu aulas de desenho na Brisbane Girls Grammar School e na Brisbane School of Arts. Seu Panorama of Brisbane (1880) mostra a jovem cidade colonial vista do alto de Bowen Terrace."
+   },
+   "tie": {
+    "en": "Born in England; worked in Brisbane",
+    "pt": "Nasceu na Inglaterra; atuou em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Joseph_Augustine_Clarke"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Joseph Augustine Clarke — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Joseph_Augustine_Clarke"
+    },
+    {
+     "t": "Go back in time through a grand picture of Brisbane — QAGOMA",
+     "u": "https://www.qagoma.qld.gov.au/stories/j-a-clarkes-grand-picture-of-brisbane-australia/"
+    }
+   ]
+  },
+  {
+   "name": "Silvester Diggles",
+   "slug": "silvester-diggles",
+   "cat": "letters",
+   "also_cats": [
+    "music",
+    "science"
+   ],
+   "born": 1817,
+   "died": 1880,
+   "role": {
+    "en": "Bird artist, naturalist and musician",
+    "pt": "Ilustrador de aves, naturalista e músico"
+   },
+   "desc": {
+    "en": "His The Ornithology of Australia, issued in 21 parts of lithographed plates from 1865 to 1870, was reissued in 1877 as Companion to Gould's Handbook. A musician, he co-founded the Brisbane Philharmonic Society in 1861 and curated the Philosophical Society museum whose collection passed to the Queensland Museum.",
+    "pt": "Sua obra The Ornithology of Australia, publicada em 21 fascículos de pranchas litografadas entre 1865 e 1870, foi relançada em 1877 como Companion to Gould's Handbook. Músico, foi um dos fundadores da Brisbane Philharmonic Society em 1861 e cuidou do museu da Philosophical Society, cujo acervo passou ao Queensland Museum."
+   },
+   "tie": {
+    "en": "Born in England; settled in Brisbane in 1855",
+    "pt": "Nasceu na Inglaterra; fixou-se em Brisbane em 1855"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Silvester_Diggles"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Silvester Diggles — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Silvester_Diggles"
+    },
+    {
+     "t": "Diggles, Silvester (1817–1880) — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/diggles-silvester-3413"
+    }
+   ]
+  },
+  {
+   "name": "Oscar Fristrom",
+   "slug": "oscar-fristrom",
+   "cat": "letters",
+   "born": 1856,
+   "died": 1918,
+   "role": {
+    "en": "Portrait painter",
+    "pt": "Pintor retratista"
+   },
+   "desc": {
+    "en": "Largely self-taught, he began in 1885 by hand-colouring and painting over portrait photographs at Brisbane's Elite Photo Co., then built a career painting portraits, including many of Aboriginal people, often worked up from photographs. He was president of Brisbane's artists' society when he died in 1918.",
+    "pt": "Praticamente autodidata, começou em 1885 colorindo à mão e repintando retratos fotográficos na Elite Photo Co., em Brisbane, e depois fez carreira como retratista, com muitos retratos de aborígenes, em geral pintados a partir de fotografias. Presidia a sociedade de artistas de Brisbane quando morreu, em 1918."
+   },
+   "tie": {
+    "en": "Born in Sweden; settled in Brisbane in 1883",
+    "pt": "Nasceu na Suécia; fixou-se em Brisbane em 1883"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Oscar_Fristrom"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Oscar Fristrom — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Oscar_Fristrom"
+    },
+    {
+     "t": "Friström, Carl Magnus Oscar (1856–1918) — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/fristrom-carl-magnus-oscar-6249"
+    }
+   ]
+  },
+  {
+   "name": "Caroline Barker",
+   "slug": "caroline-barker",
+   "cat": "letters",
+   "born": 1894,
+   "died": 1988,
+   "role": {
+    "en": "Portrait and still-life painter",
+    "pt": "Pintora de retratos e naturezas-mortas"
+   },
+   "desc": {
+    "en": "After studying at the Royal Academy schools in London, she opened a studio in Brisbane's George Street, painted Lord Mayor William Jolly in 1928 and taught at Somerville House from 1935 to 1946, where her students included Margaret Olley. The Museum of Brisbane holds a large collection of her work.",
+    "pt": "Depois de estudar nas escolas da Royal Academy, em Londres, abriu um ateliê na George Street, em Brisbane, pintou o prefeito William Jolly em 1928 e deu aulas na Somerville House de 1935 a 1946, onde teve Margaret Olley entre suas alunas. O Museum of Brisbane guarda um grande conjunto de suas obras."
+   },
+   "tie": {
+    "en": "Born in Melbourne; based in Brisbane from 1920",
+    "pt": "Nasceu em Melbourne; radicada em Brisbane desde 1920"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Caroline_Barker_(artist)"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Caroline Barker (artist) — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Caroline_Barker_(artist)"
+    },
+    {
+     "t": "Barker, Caroline (1894–1988) — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/barker-caroline-12174"
+    }
+   ]
+  },
+  {
+   "name": "Roy Parkinson",
+   "slug": "roy-parkinson",
+   "cat": "letters",
+   "born": 1901,
+   "died": 1945,
+   "role": {
+    "en": "Watercolour painter",
+    "pt": "Pintor aquarelista"
+   },
+   "desc": {
+    "en": "A watercolourist trained at Brisbane's Central Technical College under F. J. Martyn Roberts and privately with William Bustard and Hubert Jarvis, he exhibited mostly in Brisbane and sometimes in Sydney. He also taught art, and one of his works went to the 1937 Coronation Exhibition in London.",
+    "pt": "Aquarelista formado no Central Technical College de Brisbane, com F. J. Martyn Roberts, e em aulas particulares com William Bustard e Hubert Jarvis, expôs sobretudo em Brisbane e às vezes em Sydney. Também ensinou arte, e uma obra sua foi enviada à Coronation Exhibition de 1937, em Londres."
+   },
+   "tie": {
+    "en": "Born in Brisbane",
+    "pt": "Nasceu em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Roy_Parkinson"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Roy Parkinson — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Roy_Parkinson"
+    },
+    {
+     "t": "Roy Parkinson — QAGOMA Collection Online",
+     "u": "https://collection.qagoma.qld.gov.au/node/55024"
+    }
+   ]
+  },
+  {
+   "name": "Frank Payne",
+   "slug": "frank-payne",
+   "cat": "letters",
+   "born": 1885,
+   "died": 1976,
+   "role": {
+    "en": "Painter and illustrator",
+    "pt": "Pintora e ilustradora"
+   },
+   "desc": {
+    "en": "Trained under Godfrey Rivers at Brisbane Technical College, then in Paris and in Frank Brangwyn's London studio, she became a busy commercial artist drawing catalogues and magazine covers, and painted children, landscapes and genre scenes. In 1934 she became founding president of the Women's Industrial Arts Society.",
+    "pt": "Formada com Godfrey Rivers no Brisbane Technical College e depois em Paris e no ateliê de Frank Brangwyn, em Londres, tornou-se uma requisitada artista comercial, desenhando catálogos e capas de revista, e pintou crianças, paisagens e cenas do cotidiano. Em 1934 foi a primeira presidente da Women's Industrial Arts Society."
+   },
+   "tie": {
+    "en": "Born at Kangaroo Point, Brisbane",
+    "pt": "Nasceu em Kangaroo Point, Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Frank_Payne"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Frank Payne — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Frank_Payne"
+    },
+    {
+     "t": "Payne, Frances Mallalieu (Frank) (1885–1976) — Australian Dictionary of Biography",
+     "u": "https://adb.anu.edu.au/biography/payne-frances-mallalieu-frank-11354"
+    }
+   ]
+  },
+  {
+   "name": "George Virine",
+   "slug": "george-virine",
+   "cat": "letters",
+   "born": 1920,
+   "died": 2017,
+   "role": {
+    "en": "Sculptor and art teacher",
+    "pt": "Escultor e professor de arte"
+   },
+   "desc": {
+    "en": "He taught modelling and sculpture at Brisbane Central Technical College for many years and made portrait busts and statues for public places. Among them is the large bust of aviator Bert Hinkler, made for Bundaberg in 1959.",
+    "pt": "Ensinou modelagem e escultura por muitos anos no Brisbane Central Technical College e fez bustos e estátuas para espaços públicos. Entre eles está o grande busto do aviador Bert Hinkler, feito para Bundaberg em 1959."
+   },
+   "tie": {
+    "en": "Born in Moscow; based in Brisbane",
+    "pt": "Nasceu em Moscou; radicado em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/George_Virine"
+    }
+   ],
+   "sources": [
+    {
+     "t": "George Virine — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/George_Virine"
+    },
+    {
+     "t": "George Virine photographs and papers — State Library of Queensland",
+     "u": "https://collections.slq.qld.gov.au/guide/31489/overview"
+    },
+    {
+     "t": "French connection to imposing Hinkler artwork — Bundaberg Now",
+     "u": "https://www.brcnow.bundaberg.qld.gov.au/?p=22027"
+    }
+   ]
+  },
+  {
+   "name": "Sean Leahy",
+   "slug": "sean-leahy",
+   "cat": "letters",
+   "also_cats": [
+    "media"
+   ],
+   "role": {
+    "en": "Political cartoonist",
+    "pt": "Chargista político"
+   },
+   "desc": {
+    "en": "Political cartoonist for The Courier-Mail, he was already drawing for The West Australian at 17, the youngest political cartoonist on an Australian metropolitan daily, before moving to Brisbane's Daily Sun. His comic strip Beyond the Black Stump, launched in 1988, won him the 2003 Stanley Award for comic strip cartoonist.",
+    "pt": "Chargista político do The Courier-Mail, já desenhava para o The West Australian aos 17 anos, o mais jovem chargista político de um grande diário australiano, antes de ir para o Daily Sun, de Brisbane. Sua tira Beyond the Black Stump, lançada em 1988, lhe rendeu o Stanley Award de 2003 na categoria tiras."
+   },
+   "tie": {
+    "en": "Based in Brisbane",
+    "pt": "Radicado em Brisbane"
+   },
+   "links": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Sean_Leahy"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Sean Leahy — Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Sean_Leahy"
+    },
+    {
+     "t": "Sean Leahy — Behind the Lines, Museum of Australian Democracy",
+     "u": "https://moadoph.gov.au/explore/behind-the-lines/cartoonists/sean-leahy"
+    },
+    {
+     "t": "Sean Leahy — Speakers Ink",
+     "u": "https://www.speakers-ink.com.au/speakers/sean-leahy"
+    }
+   ]
+  }
+ ]
+}

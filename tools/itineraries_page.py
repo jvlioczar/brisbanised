@@ -1,17 +1,21 @@
 """Brisbanised · Itineraries: ready-made days out in Brisbane, each with three to five stops close enough to do on the
 same day, in a sensible order, with the walk (or ferry) between them, a map and a route to open in Google Maps.
 
-Every stop is a place that already has its own page on the site, so its facts (hours, prices, access) and their
+A stop is normally a place that already has its own page on the site, so its facts (hours, prices, access) and their
 sources live in tools/data/places/*.json and are shown here as they are. The tour adds only the order, a tip per
-stop, how to get from one stop to the next, and when to go.
+stop, how to get from one stop to the next, and when to go. A trail of small things that are not worth a page each
+(a sculpture on a shop roof) can use a "spot" instead, sourced in the tour's own "sources".
 
 Data: tools/data/itineraries.json
     {"intro": {en, pt}, "sources": [{t, u}], "checked": "YYYY-MM-DD", "tours": [...]}
 Each tour:
-    slug, title {en, pt}, lede {en, pt}, area {en, pt}, tags [THEMES], length (half | full),
+    slug, title {en, pt}, lede {en, pt}, area {en, pt}, tags [THEMES], length (short | half | full),
     when {en, pt} (best day or time), day (weekday | saturday | sunday: the timetable used; default weekday),
     cost (free | extras),
     stops [{place: <place slug>, stay {en, pt}, tip {en, pt}}]                     (3 to 5)
+          or  {spot: {name {en, pt}, type (a type label), suburb, address, lat, lng}, stay, tip}
+    sources (needed when there is a spot): [{t, u}]
+    events (optional): [event slugs] the tour follows, listed on those events' pages
     legs  [{mode: walk | bus | train | citycat | ferry, board, alight (optional stop names), text {en, pt} (optional),
             min (only for services that are not in Translink's timetable, with a text that gives the source)}]
     from / back (optional): the hops from the city centre to the first stop and from the last stop back, same shape
@@ -19,15 +23,15 @@ Each tour:
     stay: "45 min", "1 h", "1 to 1.5 h", "2 to 3 h, with lunch": the numbers are added up to check the length.
 Times and lines: tools/data/itinerary_routes.json, made by tools/itinerary_routes.py (OpenStreetMap walking routes
 and Translink's timetable).
-A half day is 4 to 6 hours and a full day 8 to 12, counting the stops, the legs, the waits and the trip from the
+A short outing is 2 to 4 hours, a half day 4 to 6 and a full day 8 to 12, counting the stops, the legs, the waits and the trip from the
 city and back; check_itineraries() flags a tour whose numbers do not fit its length.
 """
 import re
 import json
 import math
 import os
-import sys
 from urllib.parse import quote
+from pagekit import build_module as _b  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 KEY = 'itineraries'
@@ -37,7 +41,7 @@ _RP = os.path.join(HERE, 'data', 'itinerary_routes.json')
 ROUTES_FILE = json.load(open(_RP, encoding='utf-8')) if os.path.exists(_RP) else {}
 TOURS = DATA['tours']
 THEMES = ('first-time', 'free', 'family', 'rainy', 'nature', 'river', 'heritage', 'markets', 'art', 'bayside', 'night', 'vegan')
-LENGTHS = {'half': (4, 6), 'full': (8, 12)}
+LENGTHS = {'short': (2, 4), 'half': (4, 6), 'full': (8, 12)}
 MODES = ('walk', 'bus', 'train', 'citycat', 'ferry')
 WAIT_MAX = 15  # minutes of average wait counted per ride (half the gap between services, at most this)
 
@@ -54,6 +58,7 @@ LBL = {
     'bayside':    {'en': 'Bayside', 'pt': 'Baía'},
     'night':      {'en': 'After dark', 'pt': 'À noite'},
     'vegan':      {'en': 'Vegan', 'pt': 'Vegano'},
+    'short':      {'en': 'Short (2–4 h)', 'pt': 'Curto (2 a 4 h)'},
     'half':       {'en': 'Half day (4–6 h)', 'pt': 'Meio dia (4 a 6 h)'},
     'full':       {'en': 'Full day (8–12 h)', 'pt': 'Dia inteiro (8 a 12 h)'},
     'how_long':   {'en': 'How long', 'pt': 'Duração'},
@@ -92,8 +97,6 @@ LBL = {
     'start':      {'en': 'Getting there', 'pt': 'Como chegar'},
     'end':        {'en': 'Getting back', 'pt': 'Como voltar'},
     'stay':       {'en': 'Allow', 'pt': 'Reserve'},
-    'hours':      {'en': 'Hours', 'pt': 'Horário'},
-    'price':      {'en': 'Price', 'pt': 'Preço'},
     'more':       {'en': 'Full page', 'pt': 'Página completa'},
     'route':      {'en': 'Open the route in Google Maps', 'pt': 'Abrir o trajeto no Google Maps'},
     'walk':       {'en': 'Walk', 'pt': 'A pé'},
@@ -106,26 +109,36 @@ LBL = {
     'map_t':      {'en': 'Map of the stops', 'pt': 'Mapa das paradas'},
     'others':     {'en': 'More itineraries', 'pt': 'Mais roteiros'},
     'stop_src':   {'en': 'Each stop\'s facts, with their sources, are on its own page.', 'pt': 'Os dados de cada parada, com as fontes, estão na página dela.'},
+    'stop_src_m': {'en': 'Stops with their own page keep their facts and sources there; the others are sourced below.',
+                   'pt': 'As paradas com página própria guardam lá os dados e as fontes; as demais têm as fontes abaixo.'},
 }
-
-
-def _b():
-    """The build module that is running (build.py as a script, or imported by the tests)."""
-    m = sys.modules.get('__main__')
-    if m is not None and hasattr(m, 'filter_bar') and hasattr(m, 'ROUTES'):
-        return m
-    if HERE not in sys.path:
-        sys.path.insert(0, HERE)
-    import build
-    return build
 
 
 def lb(k, lang):
     return LBL[k][lang]
 
 
+def spot_of(s):
+    """A stop without a page of its own, shaped like a place (no slug)."""
+    sp = s['spot']
+    return {'slug': None, 'name': sp['name'], 'type': sp.get('type', 'sculpture'), 'suburb': sp.get('suburb', ''),
+            'lat': sp['lat'], 'lng': sp['lng'], 'address': sp.get('address'), 'practical': {}, 'sources': []}
+
+
 def places_of(B, t):
-    return [B.PLACE_BY_SLUG[s['place']] for s in t['stops']]
+    return [B.PLACE_BY_SLUG[s['place']] if s.get('place') else spot_of(s) for s in t['stops']]
+
+
+_AT = {}
+
+
+def tours_at(kind, slug):
+    """The tours that stop at a place ('place') or follow an event ('event'), in page order."""
+    if not _AT:
+        for t in TOURS:
+            for key in dict.fromkeys([('place', s['place']) for s in t['stops'] if s.get('place')] + [('event', e) for e in t.get('events') or []]):
+                _AT.setdefault(key, []).append(t)
+    return _AT.get((kind, slug), [])
 
 
 def routed(t):
@@ -133,16 +146,20 @@ def routed(t):
     return r if isinstance(r, dict) else {}
 
 
-def legs_of(t):
-    """Each leg with its figures (from itinerary_routes.json) merged in."""
-    r = routed(t).get('legs') or []
-    return [dict(lg, **(r[i] if i < len(r) and r[i] else {})) for i, lg in enumerate(t['legs'])]
-
-
 def hops_of(t, k):
-    """The trip from the city ('from') or back ('back'), with its figures."""
+    """The legs between stops ('legs'), the trip from the city ('from') or back ('back'), with their figures
+    (from itinerary_routes.json) merged in."""
     r = routed(t).get(k) or []
     return [dict(h, **(r[i] if i < len(r) and r[i] else {})) for i, h in enumerate(t.get(k) or [])]
+
+
+def legs_of(t):
+    return hops_of(t, 'legs')
+
+
+def moves(t):
+    """Every leg of the day: between stops, then from the city and back."""
+    return legs_of(t) + hops_of(t, 'from') + hops_of(t, 'back')
 
 
 def uses_transit(t):
@@ -173,7 +190,7 @@ def total_hours(t):
     st = [stay_hours(s) for s in t['stops']]
     if any(x is None for x in st):
         return None
-    move = sum(leg_minutes(lg) for lg in legs_of(t) + hops_of(t, 'from') + hops_of(t, 'back')) / 60
+    move = sum(leg_minutes(lg) for lg in moves(t)) / 60
     return sum(x[0] for x in st) + move, sum(x[1] for x in st) + move
 
 
@@ -189,7 +206,7 @@ def line_km(line):
 def walk_km(t):
     """Everything on foot: the walking legs, and the walks to and from the stops of the rides (from the city too)."""
     km = 0
-    for lg in legs_of(t) + hops_of(t, 'from') + hops_of(t, 'back'):
+    for lg in moves(t):
         if lg['mode'] == 'walk':
             km += lg.get('km', 0)
         else:
@@ -203,7 +220,7 @@ def fmt_km(v, lang):
 
 
 def cover(B, t):
-    for s in [t.get('cover')] + [x['place'] for x in t['stops']]:
+    for s in [t.get('cover')] + [x.get('place') for x in t['stops']]:
         if s and B.place_img(s):
             return B.place_img(s)
     return None
@@ -249,7 +266,7 @@ def tour_card(B, t, lang, path):
             f' data-name="{esc((name + " " + T(t["area"], lang) + " " + " ".join(T(p["name"], lang) for p in places_of(B, t))).lower())}">'
             f'<a href="{rel}{B.path_of(KIND, t, lang)}">{B.card_media(cover(B, t), name, rel)}'
             f'<div class="card-body"><div class="card-top"><span class="typ">{esc(T(t["area"], lang))}</span>'
-            f'{"<span class=\"free\">" + esc(B.L("free_tag", lang)) + "</span>" if t["cost"] == "free" else ""}</div>'
+            f'{"<span class=\"free\">" + esc(B.L("free", lang)) + "</span>" if t["cost"] == "free" else ""}</div>'
             f'<h3>{esc(name)}</h3><p class="it-meta">{meta_line(B, t, lang)}</p>'
             f'<ol class="it-mini">{"".join(f"<li>{esc(T(p["name"], lang))}</li>" for p in places_of(B, t))}</ol></div></a></article>')
 
@@ -305,16 +322,20 @@ def leg_head(B, lg, lang):
     return esc(name) + (f' · {lg["min"]} {esc(lb("min", lang))}' if lg.get('min') else '')
 
 
+def leg_text(B, lg, lang):
+    """The ride details and the leg's own note, as one sentence."""
+    return cap(' '.join(x for x in (ride_text(lg, lang), B.T(lg.get('text'), lang)) if x))
+
+
 def leg_html(B, lg, lang):
-    esc, T = B.esc, B.T
-    txt = cap(' '.join(x for x in (ride_text(lg, lang), T(lg.get('text'), lang)) if x))
-    txt = f' <span>{esc(txt)}</span>' if txt else ''
+    txt = leg_text(B, lg, lang)
+    txt = f' <span>{B.esc(txt)}</span>' if txt else ''
     return f'<li class="it-leg m-{lg["mode"]}"><b>{leg_head(B, lg, lang)}</b>{txt}</li>'
 
 
 def hops_html(B, hops, lang):
     """The trip from the city or back, one line per bus, train or ferry."""
-    li = ''.join(f'<li><b>{leg_head(B, h, lang)}</b> {B.esc(cap(" ".join(x for x in (ride_text(h, lang), B.T(h.get("text"), lang)) if x)))}</li>' for h in hops)
+    li = ''.join(f'<li><b>{leg_head(B, h, lang)}</b> {B.esc(leg_text(B, h, lang))}</li>' for h in hops)
     return f'<ol class="it-hops">{li}</ol>'
 
 
@@ -334,14 +355,17 @@ def tour_page(t, lang):
             rows += f'<li><b>{esc(lb("stay", lang))}</b> {esc(T(s["stay"], lang))}</li>'
         for k in ('hours', 'price'):
             if T(pr.get(k), lang):
-                rows += f'<li><b>{esc(lb(k, lang))}</b> {esc(T(pr[k], lang))}</li>'
+                rows += f'<li><b>{esc(B.L(k, lang))}</b> {esc(T(pr[k], lang))}</li>'
+        if not p['slug'] and p.get('address'):
+            rows += f'<li><b>{esc(B.L("where", lang))}</b> {esc(p["address"])}</li>'
+        href = f'{rel}{B.path_of("place", p, lang)}' if p['slug'] else ''
         im = B.place_img(p['slug'])
-        pic = f'<a class="it-pic" href="{rel}{B.path_of("place", p, lang)}">{B.img_tag(im, T(p["name"], lang), rel)}</a>' if im else ''
+        pic = f'<a class="it-pic" href="{href}">{B.img_tag(im, T(p["name"], lang), rel)}</a>' if im else ''
+        h2 = f'<a href="{href}">{esc(T(p["name"], lang))}</a>' if href else esc(T(p['name'], lang))
+        more = f'<a class="it-more" href="{href}">{esc(lb("more", lang))} →</a>' if href else ''
         items.append(f'<li class="it-stop" id="s{i + 1}"><span class="it-n">{i + 1}</span><div class="it-sb">{pic}'
                      f'<p class="it-typ">{esc(B.type_label(p["type"], lang))} · {esc(p.get("suburb", ""))}</p>'
-                     f'<h2><a href="{rel}{B.path_of("place", p, lang)}">{esc(T(p["name"], lang))}</a></h2>'
-                     f'<p>{esc(T(s["tip"], lang))}</p><ul class="it-prac">{rows}</ul>'
-                     f'<a class="it-more" href="{rel}{B.path_of("place", p, lang)}">{esc(lb("more", lang))} →</a></div></li>')
+                     f'<h2>{h2}</h2><p>{esc(T(s["tip"], lang))}</p><ul class="it-prac">{rows}</ul>{more}</div></li>')
         if i < len(legs):
             items.append(leg_html(B, legs[i], lang))
     fr, bk = hops_of(t, 'from'), hops_of(t, 'back')
@@ -365,7 +389,7 @@ def tour_page(t, lang):
             f'<dl class="it-dl"><dt>{esc(lb("how_long", lang))}</dt><dd>{esc(how)}</dd>'
             f'<dt>{esc(lb("when", lang))}</dt><dd>{esc(T(t["when"], lang))}</dd>'
             f'<dt>{esc(lb("start", lang))}</dt><dd>{start}</dd><dt>{esc(lb("end", lang))}</dt><dd>{end}</dd>'
-            f'<dt>{esc(lb("price", lang))}</dt><dd>{esc(lb("cost_" + t["cost"], lang))}</dd></dl></aside>')
+            f'<dt>{esc(B.L("price", lang))}</dt><dd>{esc(lb("cost_" + t["cost"], lang))}</dd></dl></aside>')
     srcs = list(t.get('sources') or []) + list(DATA.get('sources', [])) + [x for p in ps for x in p.get('sources', [])]
     others = [x for x in TOURS if x['slug'] != t['slug']]
     k = TOURS.index(t)
@@ -374,14 +398,15 @@ def tour_page(t, lang):
     body = (B.page_head(lang, path, KEY, esc(name), esc(T(t['lede'], lang)), f'<p class="stats it-stats">{meta_line(B, t, lang)}</p>', name, kicker)
             + f'<section class="wrap it-wrap"><ol class="it-list">{"".join(items)}</ol>{side}</section>'
             + f'<section class="wrap article"><p class="note small">{esc(lb("walk_note", lang))} '
-            f'{esc(lb("tt_note", lang).format(day=lb("d_" + t.get("day", "weekday"), lang))) + " " if uses_transit(t) else ""}{esc(lb("stop_src", lang))}</p>'
+            f'{esc(lb("tt_note", lang).format(day=lb("d_" + t.get("day", "weekday"), lang))) + " " if uses_transit(t) else ""}'
+            f'{esc(lb("stop_src" if all(p["slug"] for p in ps) else "stop_src_m", lang))}</p>'
             f'{B.sources_block(srcs, lang)}{B.checked_line(DATA.get("checked", B.TODAY), lang)}</section>'
             + f'<section class="wrap block"><h2 class="line-h">{esc(lb("others", lang))}</h2><div class="grid cards it-grid">{"".join(tour_card(B, x, lang, path) for x in nxt)}</div></section>')
     ld = {'@context': 'https://schema.org', '@type': 'TouristTrip', 'name': name, 'description': T(t['lede'], lang), 'url': B.BASE + path,
           'inLanguage': B.HTML_LANG[lang],
           'itinerary': {'@type': 'ItemList', 'numberOfItems': len(ps), 'itemListElement': [
-              {'@type': 'ListItem', 'position': i + 1, 'item': {'@type': 'TouristAttraction', 'name': T(p['name'], lang), 'url': B.BASE + B.path_of('place', p, lang),
-                                                                 'geo': {'@type': 'GeoCoordinates', 'latitude': p['lat'], 'longitude': p['lng']}}}
+              {'@type': 'ListItem', 'position': i + 1, 'item': {'@type': 'TouristAttraction', 'name': T(p['name'], lang),
+                                                                **({'url': B.BASE + B.path_of('place', p, lang)} if p['slug'] else {}), 'geo': B.geo_ld(p)}}
               for i, p in enumerate(ps)]}}
     im = cover(B, t)
     B.page(lang, path, KEY, B.site_title(name, lang), T(t['lede'], lang), body, ld, B.LEAFLET, (B.BASE + im['src']) if im else None)
@@ -403,6 +428,17 @@ def itineraries_llms():
     return out
 
 
+def itineraries_full(lang):
+    """llms-full.txt: every itinerary with its stops and tips, in one language."""
+    B = _b()
+    T = B.T
+    out = [f"\n## {B.nav_label(KEY, lang)}\n"]
+    for t in TOURS:
+        out.append(f"\n### {T(t['title'], lang)}\n{T(t['area'], lang)} · {lb(t['length'], lang)} · {T(t['when'], lang)}\n\n{T(t['lede'], lang)}\n")
+        out += [f"{i + 1}. {T(p['name'], lang)} ({T(s['stay'], lang)}): {T(s['tip'], lang)}" for i, (s, p) in enumerate(zip(t['stops'], places_of(B, t)))]
+    return out
+
+
 def check_itineraries(data=None, B=None):
     """Problems in itineraries.json (or in the data given)."""
     data = DATA if data is None else data
@@ -421,7 +457,7 @@ def check_itineraries(data=None, B=None):
         if not t.get('tags') or any(g not in THEMES for g in t['tags']):
             out.append(f'{k}: unknown tag in {t.get("tags")}')
         if t.get('length') not in LENGTHS:
-            out.append(f'{k}: length must be half or full')
+            out.append(f'{k}: length must be one of {", ".join(LENGTHS)}')
         if t.get('day', 'weekday') not in ('weekday', 'saturday', 'sunday'):
             out.append(f'{k}: day must be weekday, saturday or sunday')
         for s in t.get('stops') or []:
@@ -435,8 +471,16 @@ def check_itineraries(data=None, B=None):
         for s in stops:
             if not bil(s.get('tip')):
                 out.append(f'{k}: stop {s.get("place")} has no tip in both languages')
-            if B is not None and s.get('place') not in B.PLACE_BY_SLUG:
+            sp = s.get('spot')
+            if sp is not None:
+                if not (bil(sp.get('name')) and sp.get('suburb') and isinstance(sp.get('lat'), float) and isinstance(sp.get('lng'), float)):
+                    out.append(f'{k}: a spot needs a name in both languages, a suburb, lat and lng')
+                if not t.get('sources'):
+                    out.append(f'{k}: a tour with a spot needs its own sources')
+            elif B is not None and s.get('place') not in B.PLACE_BY_SLUG:
                 out.append(f'{k}: no place {s.get("place")}')
+        if B is not None and any(e not in B.EVENT_BY_SLUG for e in t.get('events') or []):
+            out.append(f'{k}: unknown event in {t.get("events")}')
         legs = t.get('legs') or []
         if len(legs) != max(len(stops) - 1, 0):
             out.append(f'{k}: needs one leg between each pair of stops')

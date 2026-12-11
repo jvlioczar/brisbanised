@@ -28,7 +28,7 @@ import transit as TR  # noqa: E402
 
 DATA = os.path.join(HERE, 'data')
 OUT = os.path.join(DATA, 'itinerary_routes.json')
-UA = {'User-Agent': 'brisbanised-data-check/1.0'}
+UA = TR.UA
 URL = 'https://routing.openstreetmap.de/routed-foot/route/v1/foot/{a};{b}?overview=full&geometries=geojson'
 
 
@@ -104,13 +104,18 @@ def pt(p):
     return (p['lat'], p['lng'])
 
 
+def stop(P, s):
+    """The place of a stop, or the stop's own spot (a point without a page)."""
+    return P[s['place']] if s.get('place') else s['spot']
+
+
 def sig(t):
     return hashlib.sha1(json.dumps([t['stops'], t['legs'], t.get('from'), t.get('back'), t.get('day')], sort_keys=True).encode()).hexdigest()[:12]
 
 
 def plan(T, t, P):
     """Every leg and hop of one tour, before the walks are filled in."""
-    stops = [P[s['place']] for s in t['stops']]
+    stops = [stop(P, s) for s in t['stops']]
     day = t.get('day', 'weekday')
     legs = []
     for lg, a, b in zip(t['legs'], stops, stops[1:]):
@@ -151,7 +156,7 @@ def main():
     T = None
     if any(lg['mode'] != 'walk' and not lg.get('min') for t in todo for lg in t['legs'] + (t.get('from') or []) + (t.get('back') or [])):
         days, a, b = TR.ref_days()
-        pts = [pt(P[s['place']]) for t in todo for s in t['stops']] + [TR.HUB]
+        pts = [pt(stop(P, s)) for t in todo for s in t['stops']] + [TR.HUB]
         names = {n for t in todo for h in t['legs'] + (t.get('from') or []) + (t.get('back') or []) for n in (h.get('board'), h.get('alight')) if n}
         print(f'timetable {a}–{b}, reference days {days}')
         T = TR.Timetable(pts, days, names)

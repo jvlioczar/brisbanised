@@ -20,9 +20,6 @@ import urllib.parse
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import images as I  # noqa: E402  (api, commons_info, dist_km)
-from PIL import Image  # noqa: E402
-import io  # noqa: E402
-import urllib.request  # noqa: E402
 
 ROOT = I.ROOT
 DATA = I.DATA
@@ -49,20 +46,6 @@ def page_info(title):
     if not pages or pages[0].get('missing'):
         return None
     return pages[0]
-
-
-def save(url, slug):
-    with urllib.request.urlopen(urllib.request.Request(url, headers=I.UA), timeout=60) as r:
-        im = Image.open(io.BytesIO(r.read()))
-        im.load()
-    if im.mode not in ('RGB', 'L'):
-        im = im.convert('RGB')
-    if im.width > 1000:
-        im = im.resize((1000, round(im.height * 1000 / im.width)), Image.LANCZOS)
-    os.makedirs(OUT_DIR, exist_ok=True)
-    path = os.path.join(OUT_DIR, slug + '.webp')
-    im.save(path, 'WEBP', quality=74, method=6)
-    return im.width, im.height
 
 
 def titles_for(x):
@@ -141,7 +124,7 @@ def main():
             if not meta:
                 log['missing'].append(f"{x['name']} ({fname}: not a free Commons file)")
                 continue
-            w, h = save(meta['thumb'], slug)
+            w, h, _ = I.save_webp(meta['thumb'], slug, OUT_DIR, 74)
             credits[slug] = {'src': f'images/suburbs/{slug}.webp', 'w': w, 'h': h, 'author': meta['author'][:140],
                              'license': meta['license'], 'license_url': meta['license_url'], 'source': meta['source'],
                              'file': fname, 'how': how,

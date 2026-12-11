@@ -362,6 +362,9 @@
    "src": [
     6,
     7
+   ],
+   "members": [
+    "carol-lloyd"
    ]
   },
   {
@@ -2201,6 +2204,9 @@
    "src": [
     182,
     183
+   ],
+   "members": [
+    "robert-davidson"
    ]
   },
   {
@@ -4769,6 +4775,40 @@
     304,
     305
    ]
+  },
+  {
+   "slug": "kitchens-floor",
+   "name": "Kitchen's Floor",
+   "formed": 2007,
+   "ended": null,
+   "g": [
+    "indie",
+    "punk"
+   ],
+   "style": {
+    "en": "Lo-fi rock",
+    "pt": "Rock lo-fi"
+   },
+   "kind": {
+    "en": "Band",
+    "pt": "Banda"
+   },
+   "area": "Brisbane",
+   "fact": {
+    "en": "Matt Kennedy's lo-fi band won a devoted following in Brisbane's underground; its third album, Battle of Brisbane (2015), turns the city's dullness into bleak songs.",
+    "pt": "A banda lo-fi de Matt Kennedy conquistou fãs fiéis no underground de Brisbane; o terceiro álbum, Battle of Brisbane (2015), transforma o tédio da cidade em canções sombrias."
+   },
+   "type": "band",
+   "wiki": "https://en.wikipedia.org/wiki/Kitchen%27s_Floor",
+   "src": [
+    306,
+    307,
+    308
+   ],
+   "notable": {
+    "t": "Battle of Brisbane",
+    "k": "album"
+   }
   }
  ],
  "sources": [
@@ -5995,6 +6035,18 @@
   {
    "t": "Changing faces of music with Krave — Heavy Magazine",
    "u": "https://heavymag.com.au/changing-faces-of-music-with-krave/"
+  },
+  {
+   "t": "Kitchen's Floor — Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Kitchen%27s_Floor"
+  },
+  {
+   "t": "Kitchen's Floor, Battle Of Brisbane — The Quietus",
+   "u": "https://thequietus.com/articles/18819-kitchen-s-floor-battle-of-brisbane-review"
+  },
+  {
+   "t": "Kitchen's Floor — HoZac Records",
+   "u": "https://hozacrecords.com/bands/kitchens-floor/"
   }
  ],
  "checked": "2026-12-06"

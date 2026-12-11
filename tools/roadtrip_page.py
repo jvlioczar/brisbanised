@@ -16,7 +16,7 @@ build.py calls roadtrip_page(lang) once per language and borrows its helpers fro
 import json
 import math
 import os
-import sys
+from pagekit import build_module as _b  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 KEY = 'roadtrip'
@@ -52,8 +52,6 @@ LBL = {
     'v_yes':     {'en': 'Good month', 'pt': 'Bom mês'},
     'v_partly':  {'en': 'Works, not the best', 'pt': 'Dá, mas não é o melhor'},
     'v_no':      {'en': 'Better in other months', 'pt': 'Melhor em outros meses'},
-    'month':     {'en': 'Month', 'pt': 'Mês'},
-    'region':    {'en': 'Region', 'pt': 'Região'},
     'verdict':   {'en': 'Our check', 'pt': 'Nossa checagem'},
     'best':      {'en': 'Best time', 'pt': 'Melhor época'},
     'climate':   {'en': 'Average in {m}', 'pt': 'Média em {m}'},
@@ -67,23 +65,11 @@ LBL = {
     'on_site':   {'en': 'on Brisbanised', 'pt': 'no Brisbanised'},
     'near':      {'en': 'Close to home', 'pt': 'Perto de casa'},
     'sources':   {'en': 'Sources for {m}', 'pt': 'Fontes de {m}'},
-    'osm':       {'en': 'Map', 'pt': 'Mapa'},
     'map_src':   {'en': 'Map: Natural Earth (public domain), simplified.', 'pt': 'Mapa: Natural Earth (domínio público), simplificado.'},
     'n_yes':     {'en': 'months hold up', 'pt': 'meses se sustentam'},
     'n_partly':  {'en': 'work with caveats', 'pt': 'funcionam com ressalvas'},
     'n_no':      {'en': 'are better in another month', 'pt': 'ficam melhores em outro mês'},
 }
-
-
-def _b():
-    """The build module that is running (build.py as a script, or imported by the tests)."""
-    m = sys.modules.get('__main__')
-    if m is not None and hasattr(m, 'filter_bar') and hasattr(m, 'ROUTES'):
-        return m
-    if HERE not in sys.path:
-        sys.path.insert(0, HERE)
-    import build
-    return build
 
 
 def lb(k, lang):
@@ -199,7 +185,7 @@ def card(B, x, lang, rel):
         link = stop_link(B, s, lang, rel)
         osm = f'https://www.openstreetmap.org/?mlat={s["lat"]}&amp;mlon={s["lng"]}#map=12/{s["lat"]}/{s["lng"]}'
         more = (f' <a class="rt-site" href="{link}">{esc(lb("on_site", lang))} →</a>' if link
-                else f' <a class="rt-osm" href="{osm}" rel="noopener nofollow" target="_blank">{esc(lb("osm", lang))} ↗</a>')
+                else f' <a class="rt-osm" href="{osm}" rel="noopener nofollow" target="_blank">{esc(B.L("dog_map_link", lang))} ↗</a>')
         stops += f'<li><b>{esc(s["name"])}</b> {esc(T(s["note"], lang))}{more}</li>'
     src = ''.join(f'<li><a href="{esc(s["u"])}" rel="noopener nofollow" target="_blank">{esc(s["t"])}</a></li>' for s in x['sources'])
     near = f'<span class="rt-near">{esc(lb("near", lang))}</span>' if qld else ''
@@ -233,7 +219,7 @@ def roadtrip_page(lang):
     glance = (f'<section class="wrap block" id="map"><h2 class="line-h">{esc(lb("glance", lang))}</h2><div class="rt-glance">'
               f'<figure class="rt-fig">{map_svg(B, lang)}<ul class="nx-legend rt-legend">{legend}</ul>'
               f'<figcaption>{esc(lb("map_cap", lang))} <a href="{esc(AU["source"]["u"])}" rel="noopener nofollow" target="_blank">{esc(lb("map_src", lang))}</a></figcaption></figure>'
-              f'<div class="tbl-wrap"><table class="geo rt-t"><thead><tr><th>{esc(lb("month", lang))}</th><th>{esc(lb("region", lang))}</th>'
+              f'<div class="tbl-wrap"><table class="geo rt-t"><thead><tr><th>{esc(B.L("table_month", lang))}</th><th>{esc(B.L("region", lang))}</th>'
               f'<th>{esc(lb("verdict", lang))}</th><th>{esc(lb("best", lang))}</th></tr></thead><tbody>{rows}</tbody></table></div></div></section>')
     cards = ''.join(card(B, x, lang, rel) for x in ms)
     sources = [s for x in ms for s in x['sources']] + [AU['source']]
@@ -248,7 +234,7 @@ def roadtrip_page(lang):
                                         'description': T(x['why'], lang),
                                         'itinerary': {'@type': 'ItemList', 'itemListElement': [
                                             {'@type': 'ListItem', 'position': i + 1, 'item': {'@type': 'TouristAttraction', 'name': s['name'],
-                                             'geo': {'@type': 'GeoCoordinates', 'latitude': s['lat'], 'longitude': s['lng']}}}
+                                             'geo': B.geo_ld(s)}}
                                             for i, s in enumerate(x['stops'])]}}} for x in ms]}
     B.page(lang, path, KEY, title, desc, body, ld)
 

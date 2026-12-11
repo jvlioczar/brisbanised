@@ -17,7 +17,7 @@ this module borrows them from the running build module, so it never loads the da
 import glob
 import json
 import os
-import sys
+from pagekit import build_module as _b  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 KEY = 'music'
@@ -56,27 +56,14 @@ LBL = {
     'unclear':    {'en': 'No recent news', 'pt': 'Sem notícias recentes'},
     'ended':      {'en': 'No longer active', 'pt': 'Não está mais na ativa'},
     'last_news':  {'en': 'last news', 'pt': 'última notícia'},
-    'years':      {'en': 'Years', 'pt': 'Anos'},
     'from':       {'en': 'From', 'pt': 'De onde'},
     'notable':    {'en': 'Notable record', 'pt': 'Disco ou música marcante'},
     'links':      {'en': 'Links', 'pt': 'Links'},
-    'site':       {'en': 'Website', 'pt': 'Site'},
     'members':    {'en': 'On the People page', 'pt': 'Na página Pessoas'},
     'pre1960':    {'en': 'Before 1960', 'pt': 'Antes de 1960'},
     'decade':     {'en': '{d}s', 'pt': 'Anos {d}'},
     'now':        {'en': 'now', 'pt': 'hoje'},
 }
-
-
-def _b():
-    """The build module that is running (build.py as a script, or imported by the tests)."""
-    m = sys.modules.get('__main__')
-    if m is not None and hasattr(m, 'filter_bar') and hasattr(m, 'ROUTES'):
-        return m
-    if HERE not in sys.path:
-        sys.path.insert(0, HERE)
-    import build
-    return build
 
 
 def load_music():
@@ -169,9 +156,8 @@ def music_page(lang):
         if x.get('wiki'):
             links.append(f'<a href="{esc(x["wiki"])}" rel="noopener nofollow" target="_blank">Wikipedia ↗</a>')
         if x.get('website'):
-            links.append(f'<a href="{esc(x["website"])}" rel="noopener nofollow" target="_blank">{esc(lb("site", lang))} ↗</a>')
-        nums = ' '.join(f'<a href="{esc(src[i]["u"])}" rel="noopener nofollow" target="_blank" title="{esc(src[i]["t"])}">[{i + 1}]</a>'
-                        for i in x.get('src', []) if i < len(src))
+            links.append(f'<a href="{esc(x["website"])}" rel="noopener nofollow" target="_blank">{esc(B.L("website", lang))} ↗</a>')
+        nums = B.src_nums(x.get('src', []), src)
         style, kind = T(x.get('style'), lang), T(x.get('kind'), lang)
         if T(x.get('kind'), 'en') == 'Band' or kind.lower() == style.lower():
             kind = ''  # most rows are plain bands: show the kind only when it says something
@@ -201,7 +187,7 @@ def music_page(lang):
     sts = [v for v in ('active', 'unclear', 'ended') if any(status_of(x) == v for x in rows_all)]
     groups.append(B.chips(lang, 'status', [(v, lb(v, lang)) for v in sts], lb('status', lang)))
 
-    heads = [B.L('mayor_name', lang), lb('genre', lang), lb('years', lang), lb('from', lang), lb('notable', lang)]
+    heads = [B.L('mayor_name', lang), lb('genre', lang), B.L('mayor_years', lang), lb('from', lang), lb('notable', lang)]
     th = B.sort_heads(heads, {2}) + f'<th>{esc(lb("links", lang))}</th>'
     n_solo = sum(1 for x in rows_all if x['type'] == 'solo')
     n_active = sum(1 for x in rows_all if status_of(x) == 'active')
@@ -211,12 +197,7 @@ def music_page(lang):
              f'<a href="{rel}{ppl_path}">{esc(B.nav_label("people", lang))} →</a></p>')
     body = (B.page_head(lang, path, key, esc(B.nav_label(key, lang)), esc(desc), stats)
             + f'<section class="wrap article">{B.paras(MUSIC.get("intro"), lang)}</section>'
-            + '<div data-fscope>'
-            + f'<div class="wrap sec-h" id="all"><h2>{esc(lb("all_h", lang))}</h2>'
-            f'<p class="count"><b data-count>{len(rows_all)}</b> {esc(lb("artists_n", lang))} · {esc(B.L("sort_hint", lang))}</p></div>'
-            + B.filter_bar(lang, groups)
-            + f'<section class="wrap tbl-wrap"><table class="geo edu-t dog-t music-t sortable"><thead><tr>{th}</tr></thead><tbody data-cards>{rows}</tbody></table></section>'
-            f'<p class="wrap empty" data-empty hidden>{esc(B.L("no_results", lang))}</p></div>'
+            + B.fscope_table(lang, 'all', lb('all_h', lang), len(rows_all), lb('artists_n', lang), B.sortable_table('geo edu-t dog-t music-t', th, rows), groups)
             + f'<section class="wrap article">{B.sources_block(src, lang)}{B.checked_line(MUSIC.get("checked", B.TODAY), lang)}</section>')
 
     def ld_item(x):

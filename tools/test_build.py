@@ -72,14 +72,19 @@ class Text(unittest.TestCase):
 
 class Data(unittest.TestCase):
     def test_every_data_file_passes_check_data(self):
+        import contextlib
+        import io
+        import check_data
         failed = []
         for d, _, files in os.walk(os.path.join(HERE, 'data')):
             for f in files:
                 if f.endswith('.json'):
-                    r = subprocess.run([sys.executable, os.path.join(HERE, 'check_data.py'), os.path.join(d, f)],
-                                       capture_output=True, env=dict(os.environ, PYTHONIOENCODING='utf-8'))
-                    if r.returncode:
-                        failed.append(f)
+                    try:  # in this process: one interpreter per file took a minute
+                        with contextlib.redirect_stdout(io.StringIO()):
+                            check_data.main(os.path.join(d, f))
+                    except SystemExit as e:
+                        if e.code:
+                            failed.append(f)
         self.assertEqual(failed, [])
 
     def test_broken_json_is_reported_even_without_other_checks(self):

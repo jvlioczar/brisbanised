@@ -70,8 +70,7 @@ def main():
                 skipped.append(name + ' (not a free file or not found)')
                 continue
             slug = safe(name)
-            IM.OUT_DIR = OUT
-            w, h, size = IM.save_webp(meta['thumb'], slug)
+            w, h, size = IM.save_webp(meta['thumb'], slug, OUT)
             credits[name] = {'src': f'images/media/{slug}.webp', 'w': w, 'h': h, 'author': meta['author'][:140],
                              'license': meta['license'], 'license_url': meta['license_url'], 'source': meta['source'],
                              **({'site': meta['site']} if meta.get('site') else {})}
