@@ -1089,9 +1089,7 @@ a.hs-k{color:#a9b4d8}
 .ig-card svg{grid-row:1/3;width:40px;height:40px;padding:9px;border-radius:50%;background:var(--gcol,var(--sky));color:var(--navy)}
 .ig-n{font-weight:700;line-height:1.25}
 .ig-h{font-size:.9rem;color:var(--muted);overflow-wrap:anywhere}
-.ig-own a{background:var(--blue);color:#fff}
-.ig-own .ig-h{color:rgba(255,255,255,.8)}
-.ig-own svg{background:var(--sun)}
+.ig-intro{font-size:1.05rem;margin:18px 0 0}
 /* Awards page */
 .aw-group{margin:26px 0 10px}
 .aw-group h2{display:inline-block;padding:4px 16px;border-radius:var(--blob);font-size:1.5rem;color:var(--navy);background:var(--gcol,var(--sky))}

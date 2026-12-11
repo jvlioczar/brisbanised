@@ -113,12 +113,12 @@
       "pt": "Sobre"
     },
     "sites": {
-      "en": "Useful websites",
-      "pt": "Sites úteis"
+      "en": "Websites",
+      "pt": "Sites"
     },
     "follow": {
-      "en": "Follow on Instagram",
-      "pt": "Para seguir no Instagram"
+      "en": "Instagrams",
+      "pt": "Instagrams"
     },
     "geography": {
       "en": "Suburbs",
@@ -1847,8 +1847,8 @@
       "pt": "Os melhores sites sobre Brisbane: guias, notícias e serviços"
     },
     "follow": {
-      "en": "Brisbane on Instagram: accounts to follow",
-      "pt": "Brisbane no Instagram: contas para seguir"
+      "en": "Brisbane on Instagram: {n} accounts to follow",
+      "pt": "Brisbane no Instagram: {n} contas para seguir"
     },
     "about": {
       "en": "About Brisbanised",

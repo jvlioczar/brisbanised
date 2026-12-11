@@ -229,6 +229,9 @@ LOGO_SVG = f'<svg class="logo-mark" viewBox="{LOGO_VB}" aria-hidden="true" focus
 EXTRA = {  # labels used only by the generator
     'more': {'en': 'More', 'pt': 'Mais'},
     'follow': {'en': 'Follow Brisbanised', 'pt': 'Siga o Brisbanised'},
+    'ig_h1': {'en': 'Brisbane on Instagram', 'pt': 'Brisbane no Instagram'},
+    'ig_count': {'en': '{n} Instagram accounts about Brisbane, in {g} groups: {list}.', 'pt': '{n} contas do Instagram sobre Brisbane, em {g} grupos: {list}.'},
+    'sites_h1': {'en': 'Useful websites', 'pt': 'Sites úteis'},
     'aw_who': {'en': 'Who', 'pt': 'Quem'},
     'aw_prize': {'en': 'Prize', 'pt': 'Prêmio'},
     'aw_since': {'en': 'Since', 'pt': 'Desde'},
@@ -2365,27 +2368,56 @@ def sites_page(lang):
     toc = ''.join(f'<a href="#{g["id"]}">{esc(T(g["name"], lang))}</a>' for g in groups)
     toc += f'<a href="{rel}{ROUTES["news"][lang]}">{esc(nav_label("news", lang))} →</a>'
     secs = ''.join(f'<section class="site-group" id="{g["id"]}"><h2>{esc(T(g["name"], lang))}</h2>{paras(g.get("desc"), lang)}<div class="grid cards">{sites_cards(g, lang)}</div></section>' for g in groups)
-    page(lang, path, key, title, desc, page_head(lang, path, key, esc(nav_label(key, lang)), esc(desc), f'<nav class="jump">{toc}</nav>') + f'<div class="wrap sites">{secs}</div>')
+    page(lang, path, key, title, desc, page_head(lang, path, key, esc(L('sites_h1', lang)), esc(desc), f'<nav class="jump">{toc}</nav>') + f'<div class="wrap sites">{secs}</div>')
+
+
+def ig_url(h):
+    return f'https://www.instagram.com/{h}/'
+
+
+def ig_summary(lang):
+    """'98 Instagram accounts about Brisbane, in 5 groups: Official (19), …': the page's opening line, meta description and llms entry."""
+    groups = IG['groups']
+    parts = [f'{T(g["name"], lang)} ({len(g["accounts"])})' for g in groups]
+    joined = ', '.join(parts[:-1]) + (' e ' if lang == 'pt' else ' and ') + parts[-1]
+    return L('ig_count', lang).format(n=sum(len(g['accounts']) for g in groups), g=len(groups), list=joined)
 
 
 def follow_page(lang):
     """Instagram accounts about Brisbane to follow, as simple name + @handle cards in five groups."""
     key = 'follow'
     path = ROUTES[key][lang]
-    title, desc = page_title(key, lang), T(UI['section_lede'][key], lang)
+    accounts = [a for g in IG['groups'] for a in g['accounts']]
+    title = site_title(T(UI['seo_titles'][key], lang).format(n=len(accounts)), lang)
+    lede, summary = T(UI['section_lede'][key], lang), ig_summary(lang)
     ig = BZ_SOCIAL[0][2]
     toc, secs = '', ''
     for g in IG['groups']:
         cards = ''
         for a in g['accounts']:
-            own = a['h'] == 'brisbanised'
-            cards += (f'<li class="ig-card{" ig-own" if own else ""}"><a href="https://www.instagram.com/{esc(a["h"])}/" rel="{"me noopener" if own else "noopener nofollow"}" target="_blank">'
+            own = a['h'] == 'brisbanised'  # listed like any other guide; rel="me" still ties the profile to this site
+            cards += (f'<li class="ig-card"><a href="{ig_url(esc(a["h"]))}" rel="{"me noopener" if own else "noopener nofollow"}" target="_blank">'
                       f'<svg viewBox="0 0 24 24" aria-hidden="true">{ig}</svg><span class="ig-n">{esc(T(a["n"], lang))}</span><span class="ig-h">@{esc(a["h"])}</span></a></li>')
         toc += f'<a href="#{g["id"]}">{esc(T(g["name"], lang))}</a>'
         secs += (f'<section class="ig-group ig-{g["id"]}" id="{g["id"]}"><h2>{esc(T(g["name"], lang))} <small>{len(g["accounts"])}</small></h2>'
                  f'{paras(g.get("desc"), lang)}<ul class="ig-grid">{cards}</ul></section>')
-    main = secs + paras(IG.get('note'), lang) + checked_line(IG.get('checked', TODAY), lang)  # no sources: the links are public profiles
-    page(lang, path, key, title, desc, page_head(lang, path, key, esc(nav_label(key, lang)), esc(desc), f'<nav class="jump">{toc}</nav>') + f'<div class="wrap ig-page">{main}</div>')
+    main = f'<p class="ig-intro">{esc(summary)}</p>' + secs + paras(IG.get('note'), lang) + checked_line(IG.get('checked', TODAY), lang)  # no sources: the links are public profiles
+    ld = {'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': title, 'url': BASE + path, 'inLanguage': HTML_LANG[lang],
+          'description': f'{summary} {lede}', 'dateModified': IG.get('checked', TODAY),
+          'about': {'@type': 'City', 'name': 'Brisbane', 'sameAs': 'https://en.wikipedia.org/wiki/Brisbane'},
+          'mainEntity': {'@type': 'ItemList', 'name': T(UI['seo_titles'][key], lang).format(n=len(accounts)), 'numberOfItems': len(accounts),
+                         'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': f'{T(a["n"], lang)} (@{a["h"]})', 'url': ig_url(a['h'])}
+                                             for i, a in enumerate(accounts)]}}
+    page(lang, path, key, title, f'{summary} {lede}', page_head(lang, path, key, esc(L('ig_h1', lang)), esc(lede), f'<nav class="jump">{toc}</nav>') + f'<div class="wrap ig-page">{main}</div>', ld)
+
+
+def ig_llms(lang):
+    """The Instagram page for llms.txt and llms-full.txt: every account as a link, by group."""
+    out = [f"\n## {L('ig_h1', lang)} ({BASE}{ROUTES['follow'][lang]})\n", ig_summary(lang) + '\n']
+    for g in IG['groups']:
+        out.append(f"\n### {T(g['name'], lang)}\n")
+        out += [f"- [{T(a['n'], lang)} (@{a['h']})]({ig_url(a['h'])})" for a in g['accounts']]
+    return out
 
 
 AW_ICON = ('<path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4zM17 6h3v1a3 3 0 0 1-3 3M7 6H4v1a3 3 0 0 0 3 3" '
@@ -2808,6 +2840,7 @@ def llms():
     out += [f"- {T(x['name'], 'en')} ({'dog beach' if x['kind'] == 'beach' else 'dog park'}, {x.get('suburb', '')}): {T(x.get('note'), 'en')}" for x in DOGS['rows']]
     out.append(f"\n## {nav_label('events', 'en')} ({BASE}{ROUTES['events']['en']})\n")
     out += [f"- [{T(e['name'], 'en')}]({BASE}{path_of('event', e, 'en')}): {T(e.get('when'), 'en')}. {T(e.get('summary'), 'en')}" for e in EVENTS]
+    out += ig_llms('en')
     out.append(f"\n## Blog ({BASE}{ROUTES['blog']['en']})\n")
     out += [f"- [{T(po['title'], 'en')}]({BASE}{path_of('post', po, 'en')}): {T(po.get('dek'), 'en')}" for po in POSTS]
     out.append('\n## Pages\n')
@@ -2832,6 +2865,7 @@ def llms():
         for m in MAJOR_LIST:
             full.append(f"\n### {T(m['name'], lg)}\n{T(m.get('dates'), lg)}\n\n{strip_tags(T(m.get('desc'), lg))}\n")
         full += itineraries_full(lg)
+        full += ig_llms(lg)
         full.append(f"\n## {nav_label('people', lg)}\n")
         full += [f"- {x['name']} ({T(x['role'], lg)}; {T(x.get('tie'), lg)}): {strip_tags(T(x['desc'], lg))}" for x in PEOPLE]
         for k, a in sorted(ARTICLES.items()):
