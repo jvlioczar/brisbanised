@@ -97,8 +97,8 @@
   },
   "facts": [
    {
-    "en": "The South Bank festival, Great Australian Bites, runs from 2pm to 7.30pm.",
-    "pt": "O festival de South Bank, Great Australian Bites, vai das 14h às 19h30."
+    "en": "The free South Bank festival on 26 January 2027 is called the Australia Day Festival; its hours have not been published yet.",
+    "pt": "O festival gratuito de South Bank em 26 de janeiro de 2027 se chama Australia Day Festival; o horário ainda não foi divulgado."
    },
    {
     "en": "The City Hall ceremony has welcomed between 500 and more than 600 new citizens at a time, from about 70 countries.",
@@ -133,9 +133,13 @@
    {
     "t": "Thousands turn out to Queensland Invasion Day — The Standard",
     "u": "https://www.standard.net.au/story/6598251/thousands-turn-out-to-qld-invasion-day/"
+   },
+   {
+    "t": "Australia Day Festival — Queensland Government",
+    "u": "https://events.premiers.qld.gov.au/australiaday/australia-day-festival.aspx"
    }
   ],
-  "checked": "2026-11-30",
+  "checked": "2026-12-24",
   "animal_use": false,
   "first_nations": {
    "en": "For many Aboriginal and Torres Strait Islander people and their supporters, 26 January is Invasion Day or Survival Day rather than a celebration. In 2026 Brisbane's rally gathered in Queens Gardens, where speakers including Gorenpul Elder Uncle Dale Ruska called for First Nations rights to be respected, then marched to Musgrave Park for stalls, dance and music.",
@@ -150,7 +154,8 @@
     "t": "Survival Day / Invasion Day 2026: A guide to events across Queensland — National Indigenous Times",
     "u": "https://nit.com.au/22-01-2026/22251/survival-day-invasion-day-2026-a-guide-to-events-across-queensland"
    }
-  ]
+  ],
+  "website": "https://events.premiers.qld.gov.au/australiaday/australia-day-festival.aspx"
  },
  {
   "slug": "brisasia-lunar-new-year",
@@ -522,13 +527,11 @@
    "pt": "Brisbane Illustration Fair"
   },
   "months": [
-   4,
-   7,
-   10
+   2
   ],
   "when": {
-   "en": "A weekend in April, July and October in 2026; 2027 dates not yet announced",
-   "pt": "Um fim de semana em abril, julho e outubro em 2026; as datas de 2027 ainda não saíram"
+   "en": "Several weekends a year; the first of 2027 is 27 and 28 February",
+   "pt": "Alguns fins de semana por ano; o primeiro de 2027 é 27 e 28 de fevereiro"
   },
   "venue": {
    "en": "John Reid Pavilion, Brisbane Showgrounds, Bowen Hills",
@@ -569,9 +572,14 @@
    {
     "t": "Brisbane Illustration Fair 2026 — Brisbane Kids",
     "u": "https://brisbanekids.com.au/event/brisbane-illustration-fair-2026/"
+   },
+   {
+    "t": "Brisbane Illustration Fair 2027 — Brisbane Showgrounds",
+    "u": "https://www.brisbaneshowgrounds.com.au/whats-on/brisbane-illustration-fair-2027/"
    }
   ],
-  "checked": "2026-12-08"
+  "checked": "2026-12-24",
+  "website": "https://www.brisbaneshowgrounds.com.au/whats-on/brisbane-illustration-fair-2027/"
  },
  {
   "slug": "brisbane-comedy-festival",
@@ -795,8 +803,8 @@
    5
   ],
   "when": {
-   "en": "A Friday-to-Sunday weekend in May",
-   "pt": "Um fim de semana de sexta a domingo em maio"
+   "en": "Four days in May (Thursday 13 to Sunday 16 May in 2027)",
+   "pt": "Quatro dias em maio (de quinta, 13, a domingo, 16 de maio em 2027)"
   },
   "since": 2019,
   "venue": {
@@ -804,12 +812,12 @@
    "pt": "Suncorp Stadium, em Milton"
   },
   "summary": {
-   "en": "A whole round of the National Rugby League, all eight matches, played at Suncorp Stadium over one May weekend.",
-   "pt": "Uma rodada inteira da National Rugby League, com as oito partidas, disputada no Suncorp Stadium num único fim de semana de maio."
+   "en": "A whole round of the National Rugby League played at Suncorp Stadium in May: nine matches over four days in 2027.",
+   "pt": "Uma rodada inteira da National Rugby League no Suncorp Stadium em maio: nove partidas em quatro dias em 2027."
   },
   "desc": {
-   "en": "For one weekend each May, every club in the National Rugby League comes to Brisbane. All eight matches of the round are played back to back at Suncorp Stadium from Friday to Sunday, so fans of every team share the same stands and the same streets.\n\nThe idea came from the Magic Weekend of England's Super League. The first Magic Round was played in May 2019, and since then the weekend has drawn close to 150,000 people a year.",
-   "pt": "Durante um fim de semana de maio, todos os clubes da National Rugby League vão a Brisbane. As oito partidas da rodada são disputadas em sequência no Suncorp Stadium, de sexta a domingo, e torcedores de todos os times dividem as mesmas arquibancadas e as mesmas ruas.\n\nA ideia veio do Magic Weekend da Super League inglesa. A primeira Magic Round foi disputada em maio de 2019, e desde então o fim de semana reúne perto de 150 mil pessoas por ano."
+   "en": "Each May, the clubs of the National Rugby League come to Brisbane to play a whole round at Suncorp Stadium. In 2027 all 18 clubs play, with nine matches from Thursday to Sunday; until 2026 there were eight, from Friday to Sunday.\n\nThe idea came from the Magic Weekend of England's Super League. The first Magic Round was played in May 2019, and since then the weekend has drawn close to 150,000 people a year.",
+   "pt": "Todo mês de maio, os clubes da National Rugby League vão a Brisbane para disputar uma rodada inteira no Suncorp Stadium. Em 2027 jogam os 18 clubes, em nove partidas de quinta a domingo; até 2026 eram oito, de sexta a domingo.\n\nA ideia veio do Magic Weekend da Super League inglesa. A primeira Magic Round foi disputada em maio de 2019, e desde então o fim de semana reúne perto de 150 mil pessoas por ano."
   },
   "facts": [
    {
@@ -842,9 +850,13 @@
    {
     "t": "Brisbane secures NRL Magic Round to 2027 — ESPN",
     "u": "https://www.espn.com.au/nrl/story/_/id/40161331/brisbane-secures-nrl-magic-round-2027"
+   },
+   {
+    "t": "NRL Magic Round — Visit Brisbane",
+    "u": "https://visit.brisbane.qld.au/nrl-magic-round"
    }
   ],
-  "checked": "2026-11-30",
+  "checked": "2026-12-24",
   "animal_use": false
  },
  {
@@ -1099,12 +1111,11 @@
    "pt": "Anywhere Festival"
   },
   "months": [
-   7,
-   8
+   5
   ],
   "when": {
-   "en": "About three weeks; in recent years from mid-July into early August",
-   "pt": "Cerca de três semanas; nos últimos anos, de meados de julho ao início de agosto"
+   "en": "The month of May (1 to 31 May in 2027)",
+   "pt": "O mês de maio (de 1º a 31 de maio em 2027)"
   },
   "since": 2011,
   "venue": {
@@ -1129,8 +1140,8 @@
     "pt": "Criado em Brisbane em 2011."
    },
    {
-    "en": "Early editions were held in May; recent ones have run in July and August.",
-    "pt": "As primeiras edições eram em maio; as mais recentes acontecem em julho e agosto."
+    "en": "The 2026 festival also ran from 1 to 31 May.",
+    "pt": "O festival de 2026 também foi de 1º a 31 de maio."
    }
   ],
   "website": "https://anywhere.is",
@@ -1150,9 +1161,13 @@
    {
     "t": "How Sir Ian McKellen inspired a performing arts festival in Brisbane — InQueensland",
     "u": "https://www.inqld.com.au/culture/2021/05/04/how-sir-ian-mckellen-inspired-a-performing-arts-festival-in-brisbane"
+   },
+   {
+    "t": "2027 Anywhere Festival dates announced — Anywhere Festivals",
+    "u": "https://anywhere.is/2027-anywhere-festival-dates-announced/"
    }
   ],
-  "checked": "2026-11-30",
+  "checked": "2026-12-24",
   "animal_use": false
  },
  {
@@ -1169,8 +1184,8 @@
    7
   ],
   "when": {
-   "en": "One weekend; July from 2026 (October in earlier years)",
-   "pt": "Um fim de semana; julho a partir de 2026 (outubro nos anos anteriores)"
+   "en": "A weekend in July (Friday 16 to Sunday 18 July in 2027)",
+   "pt": "Um fim de semana em julho (de sexta, 16, a domingo, 18 de julho em 2027)"
   },
   "since": 2010,
   "venue": {
@@ -1220,9 +1235,13 @@
    {
     "t": "Brisbane Open House — Queensland Government",
     "u": "https://www.qld.gov.au/recreation/arts/heritage/experience/heritage-case-studies/brisbane-open-house"
+   },
+   {
+    "t": "Brisbane Open House",
+    "u": "https://brisbaneopenhouse.com.au/"
    }
   ],
-  "checked": "2026-11-30",
+  "checked": "2026-12-24",
   "animal_use": false
  },
  {
@@ -1381,11 +1400,11 @@
    "pt": "Bridge to Brisbane"
   },
   "months": [
-   8
+   9
   ],
   "when": {
-   "en": "A Sunday morning in late August",
-   "pt": "Uma manhã de domingo no fim de agosto"
+   "en": "A Sunday morning in September (13 September in 2026)",
+   "pt": "Uma manhã de domingo em setembro (13 de setembro em 2026)"
   },
   "since": 1997,
   "venue": {
@@ -1423,9 +1442,13 @@
    {
     "t": "Bridge to Brisbane — Bridge to Brisbane",
     "u": "https://bridgetobrisbane.com.au/?p=6694"
+   },
+   {
+    "t": "Bridge to Brisbane",
+    "u": "https://bridgetobrisbane.com.au/"
    }
   ],
-  "checked": "2026-11-30",
+  "checked": "2026-12-24",
   "animal_use": false
  },
  {
@@ -1511,8 +1534,8 @@
    8
   ],
   "when": {
-   "en": "A long weekend in mid-August (13 to 16 August in 2026)",
-   "pt": "Um fim de semana prolongado em meados de agosto (de 13 a 16 de agosto em 2026)"
+   "en": "A weekend in mid-August (14 to 16 August in 2026)",
+   "pt": "Um fim de semana em meados de agosto (de 14 a 16 de agosto em 2026)"
   },
   "venue": {
    "en": "Studios and galleries in Dunwich (Goompi), Amity Point (Pulan Pulan) and Point Lookout (Mooloomba), on Minjerribah",
@@ -1554,6 +1577,10 @@
    {
     "t": "Get ready to explore jam-packed North Stradbroke Island Minjerribah Arts Trail — Redland City Council",
     "u": "http://news.redland.qld.gov.au/2022/08/get-ready-to-explore-jam-packed-north-stradbroke-island-minjerribah-arts-trail/"
+   },
+   {
+    "t": "Straddie Arts Trail — iam Straddie",
+    "u": "https://iamstraddie.com.au/"
    }
   ],
   "checked": "2026-12-08"
@@ -2280,8 +2307,8 @@
     "pt": "A prefeitura anuncia o espetáculo de projeções City Hall Lights de 4 a 24 de dezembro de 2026, a cada 15 minutos, das 19h30 à meia-noite."
    },
    {
-    "en": "The 2026 Lord Mayor's Christmas Carols are on Saturday 5 December, 4pm to 9pm, at the Riverstage; free registrations sold out, and the concert is livestreamed to Roma Street Parkland and broadcast on Channel Nine.",
-    "pt": "O Lord Mayor's Christmas Carols de 2026 acontece no sábado, 5 de dezembro, das 16h às 21h, no Riverstage; as inscrições gratuitas se esgotaram, e o concerto é transmitido ao vivo no Roma Street Parkland e pelo Channel Nine."
+    "en": "The 2026 Lord Mayor's Christmas Carols were scheduled for Saturday 5 December, 4pm to 9pm, at the Riverstage; free registrations sold out.",
+    "pt": "O Lord Mayor's Christmas Carols de 2026 estava marcado para sábado, 5 de dezembro, das 16h às 21h, no Riverstage; as inscrições gratuitas se esgotaram."
    }
   ],
   "website": "https://www.brisbane.qld.gov.au/events-arts-and-culture/what-s-on-in-brisbane/christmas-in-brisbane",
@@ -2389,20 +2416,20 @@
    1
   ],
   "when": {
-   "en": "Test cricket in late November or December; Big Bash League from mid-December to late January",
-   "pt": "Críquete de teste no fim de novembro ou em dezembro; Big Bash League de meados de dezembro ao fim de janeiro"
+   "en": "Big Bash League from mid-December to late January; no Test at the Gabba in 2026–27",
+   "pt": "Big Bash League de meados de dezembro ao fim de janeiro; sem teste no Gabba em 2026–27"
   },
   "venue": {
    "en": "The Gabba, Woolloongabba",
    "pt": "The Gabba, em Woolloongabba"
   },
   "summary": {
-   "en": "Brisbane's summer of cricket, with an international Test each season and Brisbane Heat's Big Bash matches, at a ground famous for Australia's long home winning streak.",
-   "pt": "O verão de críquete de Brisbane, com uma partida internacional de teste a cada temporada e os jogos do Brisbane Heat na Big Bash, num estádio famoso pela longa invencibilidade da Austrália em casa."
+   "en": "Brisbane's summer of cricket: Brisbane Heat's Big Bash matches and international games, at a ground famous for Australia's long home winning streak.",
+   "pt": "O verão de críquete de Brisbane: jogos do Brisbane Heat na Big Bash e partidas internacionais, num estádio famoso pela longa invencibilidade da Austrália em casa."
   },
   "desc": {
-   "en": "The Gabba, in Woolloongabba just south of the river, is Brisbane's home of cricket. Each summer it stages an international Test match and Brisbane Heat's games in the Big Bash League, the evening Twenty20 competition that runs through the school holidays. For decades the Gabba hosted the first Test of the Australian summer; that is no longer guaranteed, and the 2025–26 Ashes Test there was the second of the series, played day-night.\n\nThe ground earned the nickname 'the Gabbatoir' for Australia's record there: unbeaten in Tests from 1988 until India won in 2021. England have not won a Test at the Gabba since 1986.\n\nThe stadium holds about 37,000 and is also the home of the Brisbane Lions in the AFL. Its long-term future is tied to the 2032 Games: a planned rebuild was dropped in 2024, and the current plan is to redevelop the site once a new stadium opens in Victoria Park.",
-   "pt": "O Gabba, em Woolloongabba, logo ao sul do rio, é a casa do críquete em Brisbane. Todo verão ele recebe uma partida internacional de teste e os jogos do Brisbane Heat na Big Bash League, a competição noturna de Twenty20 que ocupa as férias escolares. Durante décadas o Gabba abriu a temporada australiana com o primeiro teste do verão; isso já não é garantido, e o teste do Ashes de 2025–26 ali foi o segundo da série, disputado de dia e à noite.\n\nO estádio ganhou o apelido de 'Gabbatoir' (um trocadilho com 'abatedouro') pelo histórico da Austrália: invicta em testes de 1988 até a vitória da Índia em 2021. A Inglaterra não vence um teste no Gabba desde 1986.\n\nO estádio comporta cerca de 37 mil pessoas e também é a casa do Brisbane Lions, na AFL. Seu futuro está ligado aos Jogos de 2032: uma reconstrução planejada foi descartada em 2024, e o plano atual é reurbanizar o terreno quando um novo estádio for inaugurado no Victoria Park."
+   "en": "The Gabba, in Woolloongabba just south of the river, is Brisbane's home of cricket. It hosts Brisbane Heat's games in the Big Bash League, the evening Twenty20 competition that runs through the school holidays, and in many summers an international Test match, though there is none in 2026–27. For decades the Gabba hosted the first Test of the Australian summer; that is no longer guaranteed, and the 2025–26 Ashes Test there was the second of the series, played day-night.\n\nThe ground earned the nickname 'the Gabbatoir' for Australia's record there: unbeaten in Tests from 1988 until India won in 2021. England have not won a Test at the Gabba since 1986.\n\nThe stadium holds about 37,000 and is also the home of the Brisbane Lions in the AFL. Its long-term future is tied to the 2032 Games: a planned rebuild was dropped in 2024, and the current plan is to redevelop the site once a new stadium opens in Victoria Park.",
+   "pt": "O Gabba, em Woolloongabba, logo ao sul do rio, é a casa do críquete em Brisbane. Ele recebe os jogos do Brisbane Heat na Big Bash League, a competição noturna de Twenty20 que ocupa as férias escolares, e em muitos verões uma partida internacional de teste, mas não há nenhuma em 2026–27. Durante décadas o Gabba abriu a temporada australiana com o primeiro teste do verão; isso já não é garantido, e o teste do Ashes de 2025–26 ali foi o segundo da série, disputado de dia e à noite.\n\nO estádio ganhou o apelido de 'Gabbatoir' (um trocadilho com 'abatedouro') pelo histórico da Austrália: invicta em testes de 1988 até a vitória da Índia em 2021. A Inglaterra não vence um teste no Gabba desde 1986.\n\nO estádio comporta cerca de 37 mil pessoas e também é a casa do Brisbane Lions, na AFL. Seu futuro está ligado aos Jogos de 2032: uma reconstrução planejada foi descartada em 2024, e o plano atual é reurbanizar o terreno quando um novo estádio for inaugurado no Victoria Park."
   },
   "facts": [
    {
@@ -2447,9 +2474,13 @@
    {
     "t": "$2.7b Gabba plan, Victoria Park officially scrapped — Business News Australia",
     "u": "https://www.businessnewsaustralia.com/articles/-2-7b-gabba-plan--victoria-park-officially-scrapped-in-a-massive-shake-up-of-brisbane-olympics.html"
+   },
+   {
+    "t": "Schedule revealed for 2026-27 Aussie summer of cricket — cricket.com.au",
+    "u": "https://www.cricket.com.au/news/4473637/schedule-revealed-for-2026-27-aussie-summer-of-cricket"
    }
   ],
-  "checked": "2026-11-30",
+  "checked": "2026-12-24",
   "animal_use": false,
   "first_nations": {
    "en": "Each Big Bash season Brisbane Heat play a First Nations Round match at the Gabba in a kit designed by an Aboriginal artist; the 2025-26 design, by Kunja and Kooma man Rhan Hooper, places the ground at the centre of the story. Signed shirts from the round are auctioned for Indigenous health programmes run through the Queensland Cricket Foundation.",
@@ -2480,8 +2511,8 @@
    12
   ],
   "when": {
-   "en": "31 December: an early-evening show and another at midnight",
-   "pt": "31 de dezembro: uma queima no começo da noite e outra à meia-noite"
+   "en": "31 December: shows at 7.45pm and midnight (2026)",
+   "pt": "31 de dezembro: fogos às 19h45 e à meia-noite (2026)"
   },
   "venue": {
    "en": "South Bank and the river, from Howard Smith Wharves to Kangaroo Point",
@@ -2502,23 +2533,35 @@
     "pt": "As edições recentes usaram mais de 100 mil efeitos pirotécnicos, lançados de seis balsas."
    },
    {
-    "en": "In 2024 the family show started at 7.45pm.",
-    "pt": "Em 2024, a queima para famílias começou às 19h45."
+    "en": "In 2026 the shows are at 7.45pm and midnight, about 10 minutes each, with fireworks also launched from The Star's rooftop.",
+    "pt": "Em 2026, os shows são às 19h45 e à meia-noite, com cerca de 10 minutos cada, e há fogos também no terraço do The Star."
    },
    {
-    "en": "For New Year's Eve 2025, drone shows were added at 9pm and 11pm.",
-    "pt": "No Réveillon de 2025 foram incluídos shows de drones às 21h e às 23h."
+    "en": "Drone shows were held at 9pm and 11pm on New Year's Eve 2025; the council's 2026 program does not list them.",
+    "pt": "Houve shows de drones às 21h e às 23h no Réveillon de 2025; a programação de 2026 da prefeitura não os inclui."
    },
    {
     "en": "One SBS estimate put the crowd at South Bank alone at about 80,000.",
     "pt": "Uma estimativa da SBS calculou cerca de 80 mil pessoas só em South Bank."
    },
    {
-    "en": "According to the council, all Translink services were free from 8pm on New Year's Eve 2025 until 5.30am on New Year's Day.",
-    "pt": "Segundo a prefeitura, todo o transporte da Translink foi gratuito das 20h do Réveillon de 2025 até as 5h30 do dia 1º de janeiro."
+    "en": "Public transport is not free on New Year's Eve 2026: Translink says normal fares apply. It adds trains from 8pm to 9.30pm and from midnight to 1.30am on every line except the Airport line, with limited extras to Doomben.",
+    "pt": "O transporte público não é gratuito no Réveillon de 2026: a Translink informa tarifas normais. Há trens extras das 20h às 21h30 e da meia-noite à 1h30 em todas as linhas, menos a do aeroporto, com reforço limitado na de Doomben."
+   },
+   {
+    "en": "From 7.30pm to 1.30am most outbound buses skip the Cultural Centre, South Bank and Mater Hill stations. Ferries pause from 7.40pm to 8pm and from 11.55pm to 12.15am; the QUT Gardens Point and Maritime Museum terminals close from 3pm.",
+    "pt": "Das 19h30 à 1h30, a maioria dos ônibus que saem do centro não para nas estações Cultural Centre, South Bank e Mater Hill. As balsas param das 19h40 às 20h e das 23h55 à 0h15; os terminais QUT Gardens Point e Maritime Museum fecham a partir das 15h."
+   },
+   {
+    "en": "Roads close from 4pm in South Brisbane and Kangaroo Point and from 5pm in the city centre, both until 2am. The Story Bridge is closed to traffic for repairs.",
+    "pt": "As ruas fecham a partir das 16h em South Brisbane e Kangaroo Point e das 17h no centro, até as 2h. A Story Bridge está fechada ao trânsito para reparos."
+   },
+   {
+    "en": "South Bank is fenced, with 12 entry points and bag checks. Alcohol, glass, tents, drones, bikes and scooters are not allowed, and under-18s must be with an adult.",
+    "pt": "South Bank fica cercado, com 12 entradas e revista de bolsas. Não entram álcool, vidro, barracas, drones, bicicletas nem patinetes, e menores de 18 anos precisam estar com um adulto."
    }
   ],
-  "website": "https://www.brisbane.qld.gov.au/events-arts-and-culture/what-s-on-in-brisbane/lord-mayors-new-years-eve-fireworks",
+  "website": "https://www.brisbane.qld.gov.au/events-arts-and-culture/what-s-on-in-brisbane/new-years-eve-fireworks",
   "sources": [
    {
     "t": "The Lord Mayor's New Year's Eve Fireworks at South Bank — Visit Brisbane",
@@ -2543,9 +2586,29 @@
    {
     "t": "Changed traffic and parking conditions for the Lord Mayor's New Year's Eve fireworks — Brisbane City Council",
     "u": "https://www.brisbane.qld.gov.au/about-council/news-and-community-updates/community-service-announcements/january-2026/changed-traffic-and-parking-conditions-for-the-lord-mayor-s-new-"
+   },
+   {
+    "t": "New Year's Eve fireworks — Brisbane City Council",
+    "u": "https://www.brisbane.qld.gov.au/events-arts-and-culture/what-s-on-in-brisbane/new-years-eve-fireworks"
+   },
+   {
+    "t": "New Year's Eve event transport — Translink",
+    "u": "https://translink.com.au/plan-your-journey/event-transport/1197301"
+   },
+   {
+    "t": "Changed traffic and parking conditions for New Year's Eve — Brisbane City Council",
+    "u": "https://www.brisbane.qld.gov.au/about-council/news-and-community-updates/community-service-announcements/december-2026/changed-traffic-and-parking-conditions-for-new-year-s-eve-celebr"
+   },
+   {
+    "t": "Story Bridge full closure works notice, 15 December 2026 — Brisbane City Council",
+    "u": "https://www.brisbane.qld.gov.au/content/dam/brisbanecitycouncil/corpwebsite/transport-and-parking/documents/Story-Bridge-full-closure-works-notice-start-of-construction-December-2026.pdf"
+   },
+   {
+    "t": "Lord Mayor's New Year's Eve Fireworks — South Bank",
+    "u": "https://www.visitsouthbank.com.au/stories/lord-mayors-new-years-eve-fireworks"
    }
   ],
-  "checked": "2026-11-30",
+  "checked": "2026-12-24",
   "animal_use": false,
   "image": "File:Happy New Year from Brisbane, Australia (32012277585).jpg"
  },
@@ -2596,6 +2659,10 @@
    {
     "en": "It is run by Woodfordia Inc., formerly the Queensland Folk Federation.",
     "pt": "É organizado pela Woodfordia Inc., antiga Queensland Folk Federation."
+   },
+   {
+    "en": "In 2026/27 an adult day ticket costs $152 online during the festival or $160 at the gate, plus booking fees; children 5 and under enter free.",
+    "pt": "Em 2026/27, o ingresso adulto de um dia custa 152 dólares pela internet durante o festival ou 160 dólares na entrada, mais taxas; crianças de até 5 anos não pagam."
    }
   ],
   "website": "https://woodfordfolkfestival.com",
@@ -2611,9 +2678,13 @@
    {
     "t": "Our land — Woodford Folk Festival",
     "u": "https://woodfordfolkfestival.com/our-land/"
+   },
+   {
+    "t": "Ticket prices — Woodford Folk Festival",
+    "u": "https://woodfordfolkfestival.com/ticket-prices/"
    }
   ],
-  "checked": "2026-11-30",
+  "checked": "2026-12-24",
   "animal_use": false,
   "first_nations": {
    "en": "Woodfordia stands on the country of the Jinibara people, whose native title the Federal Court recognised in 2012. The festival opens each year with a Jinibara welcome ceremony of song and dance, which has become one of its central traditions.",
@@ -2800,8 +2871,8 @@
   },
   "months": [],
   "when": {
-   "en": "Four or five days; the dates move (late May in 2024, October in 2026)",
-   "pt": "Quatro ou cinco dias; as datas mudam (fim de maio em 2024, outubro em 2026)"
+   "en": "Four or five days; the dates move (8 to 11 October in 2026, 7 to 10 October in 2027)",
+   "pt": "Quatro ou cinco dias; as datas mudam (de 8 a 11 de outubro em 2026, de 7 a 10 de outubro em 2027)"
   },
   "since": 1962,
   "venue": {
@@ -2848,9 +2919,13 @@
    {
     "t": "Ministerial media statement 85487 — Queensland Government",
     "u": "https://statements.qld.gov.au/statements/85487"
+   },
+   {
+    "t": "Brisbane Writers Festival",
+    "u": "https://bwf.org.au/"
    }
   ],
-  "checked": "2026-11-30",
+  "checked": "2026-12-24",
   "animal_use": false,
   "first_nations": {
    "en": "The festival has a strong First Nations strand, much of it held in kuril dhagun, the State Library's Aboriginal and Torres Strait Islander space: in 2021 Mununjali writer Ellen van Neerven opened the festival, which had 32 First Nations presenters. Recent editions have named First Nations curators to shape the programme.",

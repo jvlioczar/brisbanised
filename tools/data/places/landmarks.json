@@ -54,8 +54,8 @@
     "pt": "As duas calçadas foram fechadas em março de 2025 por corrosão e danos no concreto; reabriram em outubro e novembro de 2025, depois de cerca de 7 milhões de dólares em pisos novos."
    },
    {
-    "en": "As of November 2026 the council plans a full closure to traffic from 27 December 2026 to about 18 January 2027 for repairs, with the western footpath also shut.",
-    "pt": "Em novembro de 2026, a prefeitura previa fechar a ponte ao trânsito de 27 de dezembro de 2026 até por volta de 18 de janeiro de 2027 para reparos, com a calçada oeste também fechada."
+    "en": "The bridge is closed to all traffic from 1am on 27 December 2026 to 5am on 18 January 2027 for waterproofing and resurfacing, weather permitting. The western footpath is shut and the eastern one stays open.",
+    "pt": "A ponte fica fechada ao trânsito da 1h de 27 de dezembro de 2026 às 5h de 18 de janeiro de 2027, para impermeabilização e recapeamento, se o tempo permitir. A calçada oeste fecha e a leste continua aberta."
    },
    {
     "en": "Bridge climbs run daily in dawn, day, twilight and night versions; as of November 2026 prices start at $150 (day) and reach $180 (dawn and twilight).",
@@ -64,8 +64,8 @@
   ],
   "practical": {
    "hours": {
-    "en": "Bridge open 24 hours; climb office 8.30am to 9pm daily (operator, November 2026).",
-    "pt": "Ponte aberta 24 horas; escritório da escalada das 8h30 às 21h, todos os dias (operadora, novembro de 2026)."
+    "en": "Normally open 24 hours; closed to traffic from 27 December 2026 to 18 January 2027, with the eastern footpath open. Climb office 8.30am to 9pm daily (operator, November 2026).",
+    "pt": "Normalmente aberta 24 horas; fechada ao trânsito de 27 de dezembro de 2026 a 18 de janeiro de 2027, com a calçada leste aberta. Escritório da escalada das 8h30 às 21h, todos os dias (operadora, novembro de 2026)."
    },
    "price": {
     "en": "Walking across is free; climbs from $150 to $180 as of November 2026.",
@@ -102,6 +102,14 @@
    {
     "t": "Best free things to do in Brisbane — Time Out",
     "u": "https://www.timeout.com/brisbane/things-to-do/best-free-things-to-do-in-brisbane"
+   },
+   {
+    "t": "Story Bridge full closure works notice, 15 December 2026 — Brisbane City Council",
+    "u": "https://www.brisbane.qld.gov.au/content/dam/brisbanecitycouncil/corpwebsite/transport-and-parking/documents/Story-Bridge-full-closure-works-notice-start-of-construction-December-2026.pdf"
+   },
+   {
+    "t": "Story Bridge renewal — Brisbane City Council",
+    "u": "https://www.brisbane.qld.gov.au/transport-and-parking/transport-projects/story-bridge-renewal"
    }
   ],
   "checked": "2026-11-30",

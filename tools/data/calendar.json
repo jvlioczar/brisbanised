@@ -170,8 +170,16 @@
     {
      "t": "Queensland public holidays 2026 — Office Holidays",
      "u": "https://www.officeholidays.com/countries/australia/queensland/2026"
+    },
+    {
+     "t": "Holiday timetables — Translink",
+     "u": "https://translink.com.au/updates/1228751"
     }
-   ]
+   ],
+   "note": {
+    "en": "Trains and CityCats run special Christmas timetables, and there is no NightLink.",
+    "pt": "Trens e CityCats têm horário especial de Natal, e não há NightLink."
+   }
   },
   {
    "id": "boxing-day-2026",
@@ -183,8 +191,8 @@
     "pt": "Boxing Day"
    },
    "note": {
-    "en": "Falls on a Saturday this year, so Monday 28 December is also a holiday.",
-    "pt": "Cai num sábado este ano, então a segunda, 28 de dezembro, também é feriado."
+    "en": "Falls on a Saturday this year, so Monday 28 December is also a holiday. Sunday or public holiday timetables on public transport, with exceptions; no NightLink, and no trains between Boggo Road and Manly.",
+    "pt": "Cai num sábado este ano, então a segunda, 28 de dezembro, também é feriado. Transporte com horário de domingo ou feriado, com exceções; sem NightLink e sem trens entre Boggo Road e Manly."
    },
    "status": "confirmed",
    "sources": [
@@ -195,6 +203,10 @@
     {
      "t": "Queensland public holidays 2026 — Office Holidays",
      "u": "https://www.officeholidays.com/countries/australia/queensland/2026"
+    },
+    {
+     "t": "Holiday timetables — Translink",
+     "u": "https://translink.com.au/updates/1228751"
     }
    ]
   },
@@ -208,19 +220,23 @@
     "pt": "Woodford Folk Festival"
    },
    "note": {
-    "en": "At Woodfordia, Woodford; dates from local listings, the organiser site could not be checked.",
-    "pt": "Em Woodfordia, Woodford; datas de guias locais, o site do festival não pôde ser conferido."
+    "en": "At Woodfordia, 87 Woodrow Road, Woodford. Festival buses run from Caboolture station.",
+    "pt": "Em Woodfordia, 87 Woodrow Road, Woodford. Há ônibus do festival a partir da estação de Caboolture."
    },
    "event_slug": "woodford-folk-festival",
-   "status": "expected",
+   "status": "confirmed",
    "sources": [
     {
-     "t": "Woodford Folk Festival — Moreton Daily",
-     "u": "https://www.moretondaily.com.au/events/woodford-folk-festival"
+     "t": "Ticket prices — Woodford Folk Festival",
+     "u": "https://woodfordfolkfestival.com/ticket-prices/"
     },
     {
-     "t": "Woodford Folk Festival returns for 2026 as ticket sales surge — Caboolture Today",
-     "u": "https://caboolturetoday.com.au/?p=13854"
+     "t": "26/27 shuttle timetable — Woodford Folk Festival",
+     "u": "https://woodfordfolkfestival.com/info/festival-entry-information/26-27-shuttle-timetable/"
+    },
+    {
+     "t": "Getting here — Woodford Folk Festival",
+     "u": "https://woodfordfolkfestival.com/info/getting-here/"
     }
    ]
   },
@@ -264,8 +280,8 @@
     "pt": "Boxing Day (feriado extra na segunda)"
    },
    "note": {
-    "en": "Extra holiday because Boxing Day falls on a Saturday.",
-    "pt": "Feriado extra porque o Boxing Day cai num sábado."
+    "en": "Extra holiday because Boxing Day falls on a Saturday. Sunday or public holiday timetables on public transport, with exceptions; no NightLink, and no trains between Boggo Road and Manly.",
+    "pt": "Feriado extra porque o Boxing Day cai num sábado. Transporte com horário de domingo ou feriado, com exceções; sem NightLink e sem trens entre Boggo Road e Manly."
    },
    "status": "confirmed",
    "sources": [
@@ -276,6 +292,10 @@
     {
      "t": "Queensland public holidays 2026 — Office Holidays",
      "u": "https://www.officeholidays.com/countries/australia/queensland/2026"
+    },
+    {
+     "t": "Holiday timetables — Translink",
+     "u": "https://translink.com.au/updates/1228751"
     }
    ]
   },
@@ -289,19 +309,19 @@
     "pt": "Fogos de Réveillon"
    },
    "note": {
-    "en": "Council's annual fireworks on the river; 2026 times not yet announced (last year: an early show and a midnight show).",
-    "pt": "Queima de fogos anual da prefeitura no rio; horários de 2026 ainda não divulgados (no ano passado: um show mais cedo e outro à meia-noite)."
+    "en": "Free council fireworks on the river at 7.45pm and midnight, about 10 minutes each. Main viewing areas: South Bank, Queen's Wharf, Howard Smith Wharves and Riverside Centre.",
+    "pt": "Fogos gratuitos da prefeitura no rio às 19h45 e à meia-noite, com cerca de 10 minutos cada. Principais áreas: South Bank, Queen's Wharf, Howard Smith Wharves e Riverside Centre."
    },
    "event_slug": "new-years-eve-fireworks",
-   "status": "expected",
+   "status": "confirmed",
    "sources": [
     {
-     "t": "Show-stopping New Year's Eve fireworks — Lord Mayor of Brisbane",
-     "u": "https://www.adrianschrinner.com.au/media-announcements/show-stopping-new-years-eve-fireworks/"
+     "t": "New Year's Eve fireworks — Brisbane City Council",
+     "u": "https://www.brisbane.qld.gov.au/events-arts-and-culture/what-s-on-in-brisbane/new-years-eve-fireworks"
     },
     {
-     "t": "Lord Mayor's New Year's Eve Fireworks at South Bank 2026 — NYE in Brisbane",
-     "u": "https://nyeinbrisbane.com/events/lord-mayors-nye-fireworks-south-bank/"
+     "t": "Lord Mayor's New Year's Eve Fireworks — South Bank",
+     "u": "https://www.visitsouthbank.com.au/stories/lord-mayors-new-years-eve-fireworks"
     }
    ]
   },
@@ -349,6 +369,40 @@
     {
      "t": "Queensland public holidays 2027 — Office Holidays",
      "u": "https://www.officeholidays.com/countries/australia/queensland/2027"
+    },
+    {
+     "t": "Holiday timetables — Translink",
+     "u": "https://translink.com.au/updates/1228751"
+    }
+   ],
+   "note": {
+    "en": "Sunday or public holiday timetables on public transport, with exceptions.",
+    "pt": "Transporte com horário de domingo ou feriado, com exceções."
+   }
+  },
+  {
+   "id": "brisbane-international-2027",
+   "cat": "event",
+   "start": "2027-01-03",
+   "end": "2027-01-10",
+   "title": {
+    "en": "Brisbane International",
+    "pt": "Brisbane International"
+   },
+   "note": {
+    "en": "Tennis at the Queensland Tennis Centre, Tennyson.",
+    "pt": "Tênis no Queensland Tennis Centre, em Tennyson."
+   },
+   "event_slug": "brisbane-international",
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "Brisbane 2027 — WTA",
+     "u": "https://www.wtatennis.com/tournaments/800/brisbane/2027"
+    },
+    {
+     "t": "Event transport — Translink",
+     "u": "https://translink.com.au/plan-your-journey/event-transport"
     }
    ]
   },
@@ -388,8 +442,8 @@
     "pt": "Big Bash: Brisbane Heat x Sydney Thunder no Gabba"
    },
    "note": {
-    "en": "Evening match, first ball around 6:15pm.",
-    "pt": "Jogo à noite, primeira bola por volta das 18h15."
+    "en": "Evening match, first ball at 6.10pm.",
+    "pt": "Jogo à noite, primeira bola às 18h10."
    },
    "event_slug": "gabba-cricket",
    "status": "confirmed",
@@ -414,8 +468,8 @@
     "pt": "Australia Day (Dia da Austrália)"
    },
    "note": {
-    "en": "Public holiday on Tuesday 26 January.",
-    "pt": "Feriado na terça-feira, 26 de janeiro."
+    "en": "Public holiday on Tuesday 26 January. The free Australia Day Festival is at Riverside Green, South Bank; program to be announced.",
+    "pt": "Feriado na terça-feira, 26 de janeiro. O Australia Day Festival, gratuito, é no Riverside Green, em South Bank; programação ainda não divulgada."
    },
    "event_slug": "australia-day-brisbane",
    "status": "confirmed",
@@ -427,6 +481,10 @@
     {
      "t": "Queensland public holidays 2027 — Office Holidays",
      "u": "https://www.officeholidays.com/countries/australia/queensland/2027"
+    },
+    {
+     "t": "Australia Day Festival — Queensland Government",
+     "u": "https://events.premiers.qld.gov.au/australiaday/australia-day-festival.aspx"
     }
    ]
   },
@@ -508,6 +566,28 @@
     {
      "t": "Lunar New Year in Australia — timeanddate.com",
      "u": "https://www.timeanddate.com/holidays/australia/chinese-new-year"
+    }
+   ]
+  },
+  {
+   "id": "brisbane-illustration-fair-2027",
+   "cat": "event",
+   "start": "2027-02-27",
+   "end": "2027-02-28",
+   "title": {
+    "en": "Brisbane Illustration Fair",
+    "pt": "Brisbane Illustration Fair"
+   },
+   "note": {
+    "en": "First fair of 2027, at the Brisbane Showgrounds. Entry $2, free for under-12s.",
+    "pt": "Primeira feira de 2027, no Brisbane Showgrounds. Entrada a 2 dólares, grátis para menores de 12 anos."
+   },
+   "event_slug": "brisbane-illustration-fair",
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "Brisbane Illustration Fair 2027 — Brisbane Showgrounds",
+     "u": "https://www.brisbaneshowgrounds.com.au/whats-on/brisbane-illustration-fair-2027/"
     }
    ]
   },
@@ -744,6 +824,28 @@
    ]
   },
   {
+   "id": "tour-de-brisbane-2027",
+   "cat": "event",
+   "start": "2027-04-04",
+   "end": "2027-04-04",
+   "title": {
+    "en": "Tour de Brisbane",
+    "pt": "Tour de Brisbane"
+   },
+   "note": {
+    "en": "Mass bike ride on closed roads. Dates for the full Brisbane Cycling Festival are not yet published.",
+    "pt": "Passeio ciclístico com ruas fechadas. As datas do Brisbane Cycling Festival completo ainda não saíram."
+   },
+   "event_slug": "brisbane-cycling-festival",
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "Tour de Brisbane",
+     "u": "https://tourdebrisbane.org/"
+    }
+   ]
+  },
+  {
    "id": "term-2-starts-2027",
    "cat": "school",
    "start": "2027-04-12",
@@ -918,6 +1020,28 @@
     {
      "t": "NRL Magic Round 2027: every game date — Zero Tackle",
      "u": "https://www.zerotackle.com/nrl-magic-round-2027-every-game-date-and-new-timeslot-confirmed-261832/"
+    }
+   ]
+  },
+  {
+   "id": "paniyiri-2027",
+   "cat": "event",
+   "start": "2027-05-22",
+   "end": "2027-05-23",
+   "title": {
+    "en": "Paniyiri Greek Festival",
+    "pt": "Paniyiri Greek Festival"
+   },
+   "note": {
+    "en": "At Musgrave Park and The Greek Club, South Brisbane.",
+    "pt": "No Musgrave Park e no The Greek Club, em South Brisbane."
+   },
+   "event_slug": "paniyiri",
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "Paniyiri Greek Festival 2027 — Visit Brisbane",
+     "u": "https://visit.brisbane.qld.au/whats-on/inner-city/eat-and-drink-events/paniyiri-greek-festival-2027-0617"
     }
    ]
   },

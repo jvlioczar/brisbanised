@@ -1699,8 +1699,8 @@
     "pt": "Só aceita cartão."
    },
    {
-    "en": "Closes for the season after 20 December 2026, with special openings on Boxing Day and New Year's Eve, according to the operator.",
-    "pt": "Fecha para a temporada depois de 20 de dezembro de 2026, com aberturas especiais no Boxing Day e no Réveillon, segundo a operadora."
+    "en": "Over the 2026/27 holidays it opens on 26 and 27 December and from 1 to 3 January, according to the operator; it is closed on Christmas Day and 28 December.",
+    "pt": "Nas festas de 2026/27, abre em 26 e 27 de dezembro e de 1º a 3 de janeiro, segundo a operadora; fecha no Natal e em 28 de dezembro."
    }
   ],
   "practical": {
@@ -1731,6 +1731,10 @@
    {
     "t": "Best things to do in Brisbane — Time Out",
     "u": "https://www.timeout.com/brisbane/attractions/best-things-to-do-in-brisbane"
+   },
+   {
+    "t": "Christmas at Eat Street Northshore — Eat Street Northshore",
+    "u": "https://www.eatstreetnorthshore.com.au/news/christmas-at-eat-street"
    }
   ],
   "checked": "2026-11-30",
