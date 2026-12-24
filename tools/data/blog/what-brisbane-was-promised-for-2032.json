@@ -175,7 +175,7 @@
     },
     {
      "t": "Elevate 2042: Brisbane 2032 Legacy Strategy — Queensland Government and Games Delivery Partners",
-     "u": "https://console.q2032.au/documents/ELEVATE%202042%20Legacy%20Strategy_FULL%20LENGTH.pdf"
+     "u": "https://q2032-public-assets.s3.ap-southeast-2.amazonaws.com/documents/ELEVATE%202042%20Legacy%20Strategy_FULL%20LENGTH.pdf"
     },
     {
      "t": "100 Day Review of Brisbane 2032 Olympic and Paralympic Games Infrastructure — Games Independent Infrastructure and Coordination Authority",
@@ -261,7 +261,7 @@
    "sources": [
     {
      "t": "Elevate 2042: Brisbane 2032 Legacy Strategy — Queensland Government and Games Delivery Partners",
-     "u": "https://console.q2032.au/documents/ELEVATE%202042%20Legacy%20Strategy_FULL%20LENGTH.pdf"
+     "u": "https://q2032-public-assets.s3.ap-southeast-2.amazonaws.com/documents/ELEVATE%202042%20Legacy%20Strategy_FULL%20LENGTH.pdf"
     },
     {
      "t": "100 Day Review of Brisbane 2032 Olympic and Paralympic Games Infrastructure — Games Independent Infrastructure and Coordination Authority",
@@ -285,7 +285,7 @@
   },
   {
    "t": "Elevate 2042: Brisbane 2032 Legacy Strategy — Queensland Government and Games Delivery Partners",
-   "u": "https://console.q2032.au/documents/ELEVATE%202042%20Legacy%20Strategy_FULL%20LENGTH.pdf"
+   "u": "https://q2032-public-assets.s3.ap-southeast-2.amazonaws.com/documents/ELEVATE%202042%20Legacy%20Strategy_FULL%20LENGTH.pdf"
   },
   {
    "t": "Brisbane 2032 Annual Report 2025–2026 — Brisbane Organising Committee for the 2032 Olympic and Paralympic Games",
@@ -293,7 +293,7 @@
   },
   {
    "t": "About the Games — Queensland Government",
-   "u": "https://www.qld.gov.au/about/brisbane2032/about-the-games"
+   "u": "https://web.archive.org/web/20250707184304/https://www.qld.gov.au/about/brisbane2032/about-the-games"
   }
  ]
 }

@@ -31,7 +31,7 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 (function(){try{if(/bot|crawl|spider|slurp|lighthouse|facebookexternalhit|embedly|preview/i.test(navigator.userAgent))return;var cur=document.documentElement.lang.slice(0,2),p=null;try{p=localStorage.getItem('bne-lang')}catch(e){}if(!p){var L=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];for(var i=0;i<L.length&&!p;i++){var b=String(L[i]).slice(0,2).toLowerCase();if(b==='pt'||b==='en')p=b}if(!/^\/(pt\/)?(index\.html)?$/.test(location.pathname))return;if(document.referrer.indexOf(location.origin+'/')===0)return;p=p||'en'}if(p!==cur){var a=document.querySelector('link[rel=alternate][hreflang="'+(p==='en'?'en-AU':'pt-BR')+'"]');if(a){var u=new URL(a.getAttribute('href'));if(u.pathname!==location.pathname)location.replace(u.pathname+location.search+location.hash)}}}catch(e){}})();</script>
 <link rel="preload" href="../fonts/Basteleur-Bold.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
 <link rel="preload" href="../fonts/Questrial-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
-<link href="../styles.css?v=202612240143" rel="stylesheet"/>
+<link href="../styles.css?v=202612241201" rel="stylesheet"/>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"/><script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Place","name":"Nathan","url":"https://brisbanised.com/suburbs/nathan.html","description":"Nathan is a suburb in the City of Brisbane, about 9.6 km south of the Brisbane CBD in a straight line. At the 2021 Census it had 1,085 residents, the 167th most populous of the council's 188 localities with a count.","address":{"@type":"PostalAddress","addressLocality":"Nathan","postalCode":"4111","addressRegion":"QLD","addressCountry":"AU"},"containedInPlace":{"@type":"AdministrativeArea","name":"City of Brisbane"},"geo":{"@type":"GeoCoordinates","latitude":-27.5508,"longitude":153.0533}}</script>
 </head>
@@ -67,7 +67,7 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
     
     <div class="minimap" id="minimap" data-lat="-27.5508" data-lng="153.0533" data-name="Nathan"></div>
     <p class="where"><a href="https://www.openstreetmap.org/?mlat=-27.5508&mlon=153.0533#map=14/-27.5508/153.0533" rel="noopener" target="_blank">See on the map (OpenStreetMap) ↗</a></p>
-    
+    <section class="facts"><h2>Events held here</h2><ul class="ev-list"><li><a href="../events/world-wheelchair-rugby-cup-2027.html"><b>World Wheelchair Rugby Cup 2027</b><small>25 to 29 October 2027</small></a></li></ul></section>
     
     <section class="facts"><h2>Neighbouring localities</h2><nav class="jump loc-chips"><a href="../suburbs/robertson.html">Robertson <small>1.8 km</small></a><a href="../suburbs/salisbury.html">Salisbury <small>2.2 km</small></a><a href="../suburbs/mount-gravatt.html">Mount Gravatt <small>2.2 km</small></a><a href="../suburbs/coopers-plains.html">Coopers Plains <small>2.6 km</small></a><a href="../suburbs/upper-mount-gravatt.html">Upper Mount Gravatt <small>2.6 km</small></a><a href="../suburbs/tarragindi.html">Tarragindi <small>2.7 km</small></a><a href="../suburbs/macgregor.html">MacGregor <small>2.7 km</small></a><a href="../suburbs/holland-park-west.html">Holland Park West <small>3.1 km</small></a><a href="../suburbs/moorooka.html">Moorooka <small>3.3 km</small></a><a href="../suburbs/sunnybank.html">Sunnybank <small>3.5 km</small></a></nav></section>
     
@@ -98,9 +98,9 @@ try{if(sessionStorage.getItem('bne-seen'))document.documentElement.classList.add
 
   </div>
 </footer>
-<script src="../data.js?v=202612240143"></script>
-<script src="../script.js?v=202612240143"></script>
-<script defer src="../sw-register.js?v=202612240143"></script>
+<script src="../data.js?v=202612241201"></script>
+<script src="../script.js?v=202612241201"></script>
+<script defer src="../sw-register.js?v=202612241201"></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "71dd6f5cdcaf46468f3d297d862b754f"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

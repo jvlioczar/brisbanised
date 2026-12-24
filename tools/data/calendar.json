@@ -513,7 +513,7 @@
     },
     {
      "t": "School calendar 2027 — Department of Education Queensland",
-     "u": "https://education.qld.gov.au/about/Documents/2027-school-calendar.pdf"
+     "u": "https://web.archive.org/web/20260711152423/https://education.qld.gov.au/about/Documents/2027-school-calendar.pdf"
     }
    ]
   },
@@ -846,6 +846,36 @@
    ]
   },
   {
+   "id": "womens-softball-world-cup-2027",
+   "cat": "event",
+   "start": "2027-04-05",
+   "end": "2027-04-10",
+   "title": {
+    "en": "Women's Softball World Cup Finals",
+    "pt": "Finais da Copa do Mundo Feminina de Softbol"
+   },
+   "note": {
+    "en": "Eight national teams at Kayo Stadium, on the Redcliffe peninsula.",
+    "pt": "Oito seleções no Kayo Stadium, na península de Redcliffe."
+   },
+   "event_slug": "womens-softball-world-cup-2027",
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "Tickets on sale for the Women's Softball World Cup Finals 2027 — World Baseball Softball Confederation",
+     "u": "https://www.wbsc.org/en/news/wbsc-womens-softball-world-cup-finals-2027-tickets-on-sale-for-eight-team-showdown-in-australia"
+    },
+    {
+     "t": "USA, Mexico and China book World Cup Finals tickets — Softball Australia",
+     "u": "https://www.softball.org.au/news/usa-mexico-and-china-book-world-cup-finals-tickets-"
+    },
+    {
+     "t": "WBSC Women's Softball World Cup 2027 — Visit Brisbane",
+     "u": "https://visit.brisbane.qld.au/whats-on/moreton-bay-region/sporting-events/wbsc-womens-softball-world-cup-2027-4d2a"
+    }
+   ]
+  },
+  {
    "id": "term-2-starts-2027",
    "cat": "school",
    "start": "2027-04-12",
@@ -871,6 +901,32 @@
    ]
   },
   {
+   "id": "brisbane-comedy-festival-2027",
+   "cat": "event",
+   "start": "2027-04-19",
+   "end": "2027-05-23",
+   "title": {
+    "en": "Brisbane Comedy Festival",
+    "pt": "Brisbane Comedy Festival"
+   },
+   "note": {
+    "en": "Five weeks of stand-up. The Opening Gala is on Friday 23 April at The Fortitude Music Hall.",
+    "pt": "Cinco semanas de stand-up. A gala de abertura é na sexta-feira, 23 de abril, no The Fortitude Music Hall."
+   },
+   "event_slug": "brisbane-comedy-festival",
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "Artist call-out — Brisbane Comedy Festival",
+     "u": "https://www.brisbanecomedyfestival.com/artist-call-out/"
+    },
+    {
+     "t": "Opening Gala — Brisbane Comedy Festival",
+     "u": "https://www.brisbanecomedyfestival.com/events/brisbane-comedy-festival-opening-gala/"
+    }
+   ]
+  },
+  {
    "id": "anzac-day-brisbane-2027",
    "cat": "event",
    "start": "2027-04-25",
@@ -880,11 +936,11 @@
     "pt": "Anzac Day em Brisbane"
    },
    "note": {
-    "en": "Dawn service at the Shrine of Remembrance, Anzac Square, then the city march; 2027 times not yet published.",
-    "pt": "Cerimônia ao amanhecer no Shrine of Remembrance, na Anzac Square, seguida do desfile no centro; horários de 2027 ainda não divulgados."
+    "en": "Dawn service at the Shrine of Remembrance, Anzac Square (2027 time not yet published), then the parade along Adelaide Street from 9.45am.",
+    "pt": "Cerimônia ao amanhecer no Shrine of Remembrance, na Anzac Square (horário de 2027 ainda não divulgado), e depois o desfile pela Adelaide Street, a partir das 9h45."
    },
    "event_slug": "anzac-day-brisbane",
-   "status": "expected",
+   "status": "confirmed",
    "sources": [
     {
      "t": "Public holidays — Queensland Government",
@@ -897,6 +953,10 @@
     {
      "t": "Annual Anzac Day ceremonies — Anzac Day Commemoration Committee",
      "u": "https://anzacday.org.au/annual-anzac-day-ceremonies"
+    },
+    {
+     "t": "Anzac Day Parade Brisbane CBD",
+     "u": "https://anzacdayparade.org.au/"
     }
    ]
   },
@@ -1338,7 +1398,7 @@
     },
     {
      "t": "School calendar 2027 — Department of Education Queensland",
-     "u": "https://education.qld.gov.au/about/Documents/2027-school-calendar.pdf"
+     "u": "https://web.archive.org/web/20260711152423/https://education.qld.gov.au/about/Documents/2027-school-calendar.pdf"
     }
    ]
   },
@@ -1386,6 +1446,32 @@
     {
      "t": "Queensland public holidays 2027 — Office Holidays",
      "u": "https://www.officeholidays.com/countries/australia/queensland/2027"
+    }
+   ]
+  },
+  {
+   "id": "quandamooka-festival-2027",
+   "cat": "event",
+   "start": "2027-09-11",
+   "end": "2027-09-12",
+   "title": {
+    "en": "Quandamooka Festival",
+    "pt": "Quandamooka Festival"
+   },
+   "note": {
+    "en": "At QUAMPI, on Minjerribah (North Stradbroke Island). Dates listed by Visit Brisbane; the festival's own site had not published them as of December 2026.",
+    "pt": "No QUAMPI, em Minjerribah (North Stradbroke Island). Datas informadas pelo Visit Brisbane; o site do festival ainda não as tinha publicado em dezembro de 2026."
+   },
+   "event_slug": "quandamooka-festival",
+   "status": "expected",
+   "sources": [
+    {
+     "t": "Quandamooka Festival 2027 — Visit Brisbane (only source for the 2027 dates; the organiser's site still shows 2026)",
+     "u": "https://visit.brisbane.qld.au/whats-on/north-stradbroke-island/eat-and-drink-events/quandamooka-festival-2027-17eb"
+    },
+    {
+     "t": "Quandamooka Festival — Quandamooka Yoolooburrabee Aboriginal Corporation",
+     "u": "https://quandamookafestival.net.au/"
     }
    ]
   },
@@ -1689,6 +1775,36 @@
    ]
   },
   {
+   "id": "world-wheelchair-rugby-cup-2027",
+   "cat": "event",
+   "start": "2027-10-25",
+   "end": "2027-10-29",
+   "title": {
+    "en": "World Wheelchair Rugby Cup",
+    "pt": "Copa do Mundo de Rugby em Cadeira de Rodas"
+   },
+   "note": {
+    "en": "Eight national teams at Nissan Arena, Nathan.",
+    "pt": "Oito seleções na Nissan Arena, em Nathan."
+   },
+   "event_slug": "world-wheelchair-rugby-cup-2027",
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "World Cup — Wheelchair Rugby Australia",
+     "u": "http://www.wheelchairrugby.com.au/world-cup"
+    },
+    {
+     "t": "Ministerial media statement 106306 — Queensland Government",
+     "u": "https://statements.qld.gov.au/statements/106306"
+    },
+    {
+     "t": "2027 World Wheelchair Rugby Cup — Visit Brisbane",
+     "u": "https://visit.brisbane.qld.au/whats-on/southern-suburbs/sporting-events/2027-world-wheelchair-rugby-cup-0dcc"
+    }
+   ]
+  },
+  {
    "id": "diwali-2027",
    "cat": "special",
    "start": "2027-10-29",
@@ -1957,5 +2073,5 @@
    ]
   }
  ],
- "checked": "2026-12-04"
+ "checked": "2026-12-24"
 }

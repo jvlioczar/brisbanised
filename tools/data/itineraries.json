@@ -1341,8 +1341,8 @@
    "length": "full",
    "cost": "free",
    "when": {
-    "en": "Any day; the CityCat runs about every 15 minutes in the daytime. Finish on Oxford Street for an early dinner. The Bulimba ferry terminal is closed for maintenance from 9 November to mid-December 2026; until it reopens, get off at Hawthorne, the next terminal upriver.",
-    "pt": "Qualquer dia; o CityCat passa mais ou menos a cada 15 minutos durante o dia. Termine na Oxford Street para um jantar cedo. O terminal de Bulimba está fechado para manutenção de 9 de novembro a meados de dezembro de 2026; até reabrir, desça em Hawthorne, o terminal seguinte rio acima."
+    "en": "Any day; the CityCat runs about every 15 minutes in the daytime. Finish on Oxford Street for an early dinner.",
+    "pt": "Qualquer dia; o CityCat passa mais ou menos a cada 15 minutos durante o dia. Termine na Oxford Street para um jantar cedo."
    },
    "from": [
     {
@@ -1437,8 +1437,8 @@
    ],
    "sources": [
     {
-     "t": "Bulimba ferry terminal temporary closure — Translink",
-     "u": "https://translink.com.au/updates/1175181"
+     "t": "Bulimba ferry terminal to reopen — Brisbane City Council",
+     "u": "https://www.brisbane.qld.gov.au/about-council/news-and-community-updates/community-service-announcements/december-2026/bulimba-ferry-terminal-to-reopen"
     },
     {
      "t": "Ferry terminal program: Bulimba peninsula — Brisbane City Council",

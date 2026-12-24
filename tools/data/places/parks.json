@@ -851,8 +851,8 @@
     "pt": "Decisão do estádio: um estádio olímpico de 63 mil lugares anunciado em 25 de março de 2025, estimado em cerca de 3,785 bilhões de dólares australianos, com um National Aquatic Centre também previsto no terreno."
    },
    {
-    "en": "As of November 2026: the Games delivery authority GIICA took possession of the stadium site on 1 June 2026, BMD Constructions was appointed for early works in July 2026, and bulk earthworks are scheduled from late 2026 into early 2027.",
-    "pt": "Em novembro de 2026: a autoridade de entrega dos Jogos, GIICA, assumiu o terreno do estádio em 1º de junho de 2026, a BMD Constructions foi contratada para as obras iniciais em julho de 2026, e a terraplenagem está prevista do fim de 2026 ao início de 2027."
+    "en": "As of December 2026: the Games delivery authority GIICA took possession of the stadium site on 1 June 2026 and BMD Constructions was appointed for early works in July 2026. More than 200,000 cubic metres of earth and rock were moved in the first 100 days, and the early works are due to finish by mid-2027, with stadium construction to follow.",
+    "pt": "Em dezembro de 2026: a autoridade de entrega dos Jogos, GIICA, assumiu o terreno do estádio em 1º de junho de 2026, e a BMD Constructions foi contratada para as obras iniciais em julho de 2026. Mais de 200 mil metros cúbicos de terra e rocha foram retirados nos primeiros 100 dias, e as obras iniciais devem terminar até meados de 2027, antes da construção do estádio."
    },
    {
     "en": "As of November 2026: the federal government gave environmental clearance in May 2026 despite heritage applications; Aboriginal groups set up the Goori Camp Embassy in the park and lodged at least ten legal challenges during 2026.",
@@ -910,9 +910,13 @@
    {
     "t": "History beckons as Centenary Pool begins transformation — GIICA",
     "u": "https://giica.au/news/history-beckons-as-centenary-pool-begins-transformation"
+   },
+   {
+    "t": "Ministerial media statement 106450 — Queensland Government",
+    "u": "https://statements.qld.gov.au/statements/106450"
    }
   ],
-  "checked": "2026-12-06"
+  "checked": "2026-12-24"
  },
  {
   "slug": "mount-coot-tha",
@@ -2037,7 +2041,7 @@
    },
    {
     "t": "Conservation study: Musgrave Park — Streetwalker's Guide to West End",
-    "u": "http://www.streetwalkersguidetowestend.com/uploads/1/3/2/0/13201772/conservation_study_-_musgrave_park_pt_1_no_81.pdf"
+    "u": "https://web.archive.org/web/20220214152633/http://www.streetwalkersguidetowestend.com/uploads/1/3/2/0/13201772/conservation_study_-_musgrave_park_pt_1_no_81.pdf"
    },
    {
     "t": "Handover at Musgrave Park — FAIRA",
@@ -2701,7 +2705,7 @@
    },
    {
     "t": "Rocks Riverside Park water play upgrade — Brisbane City Council",
-    "u": "https://www.brisbane.qld.gov.au/about-council/council-projects/rocks-riverside-park-water-play-upgrade-seventeen-mile-rocks"
+    "u": "https://web.archive.org/web/20260615112721/https://www.brisbane.qld.gov.au/about-council/council-projects/rocks-riverside-park-water-play-upgrade-seventeen-mile-rocks"
    },
    {
     "t": "Rocks Riverside Park — Wikipedia",
@@ -3982,10 +3986,6 @@
    {
     "t": "Wynnum parks — Brisbane City Council",
     "u": "https://brisbane.qld.gov.au/facilities-recreation/parks-venues/parks/parks-suburb/wynnum-parks"
-   },
-   {
-    "t": "Wynnum North Mangrove Circuit — Queensland.com",
-    "u": "https://queensland.com/in/en/plan-your-holiday/journeys/p-56b2624fd5f1565045da6021-wynnum-north-mangrove-circuit"
    }
   ],
   "checked": "2026-12-04"
@@ -4208,12 +4208,12 @@
     "pt": "Estacionamento na 455 Bowhill Road, em Durack."
    },
    "address": "455 Bowhill Road, Durack",
-   "website": "https://sustainablebrisbane.com.au/destinations/archerfieldwetlands"
+   "website": "https://www.sustainablebrisbane.com.au/programs/oxley-creek-transformation/archerfield-wetlands-parkland/"
   },
   "sources": [
    {
     "t": "Archerfield Wetlands Parkland — Sustainable Brisbane",
-    "u": "https://sustainablebrisbane.com.au/destinations/archerfieldwetlands"
+    "u": "https://www.sustainablebrisbane.com.au/programs/oxley-creek-transformation/archerfield-wetlands-parkland/"
    },
    {
     "t": "Transformed wastewater treatment plant wins Park of the Year — Inside Local Government",
@@ -4626,7 +4626,7 @@
    },
    {
     "t": "About us — Osprey House Environmental Centre",
-    "u": "https://www.ospreyhouse.asn.au/about-us"
+    "u": "https://web.archive.org/web/20260812015014/https://www.ospreyhouse.asn.au/about-us"
    },
    {
     "t": "Griffin, Queensland — Wikipedia",

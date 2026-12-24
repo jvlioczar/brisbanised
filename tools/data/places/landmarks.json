@@ -2045,8 +2045,8 @@
     "pt": "O MacArthur Museum Brisbane fica no oitavo andar."
    },
    {
-    "en": "Wikivoyage lists museum opening on Tuesday, Thursday and Sunday, 10am to 3pm, with adult entry around $8; check the museum before going (November 2026).",
-    "pt": "O Wikivoyage informa que o museu abre às terças, quintas e domingos, das 10h às 15h, com entrada de cerca de 8 dólares para adultos; confirme com o museu antes de ir (novembro de 2026)."
+    "en": "The museum opens on Tuesday, Thursday and Sunday, 10am to 3pm, with last entry at 2.30pm.",
+    "pt": "O museu abre às terças, quintas e domingos, das 10h às 15h, com última entrada às 14h30."
    },
    {
     "en": "Entered on the Queensland Heritage Register on 21 October 1992.",
@@ -2055,12 +2055,12 @@
   ],
   "practical": {
    "hours": {
-    "en": "Museum Tuesday, Thursday and Sunday 10am to 3pm according to Wikivoyage; confirm with the museum (November 2026).",
-    "pt": "Museu às terças, quintas e domingos, das 10h às 15h, segundo o Wikivoyage; confirme com o museu (novembro de 2026)."
+    "en": "Museum Tuesday, Thursday and Sunday 10am to 3pm, last entry 2.30pm (December 2026).",
+    "pt": "Museu às terças, quintas e domingos, das 10h às 15h, última entrada às 14h30 (dezembro de 2026)."
    },
    "price": {
-    "en": "Around $8 for adults according to Wikivoyage (November 2026).",
-    "pt": "Cerca de 8 dólares para adultos, segundo o Wikivoyage (novembro de 2026)."
+    "en": "Adult $10, senior $5, child $5, family $20 (December 2026).",
+    "pt": "Adulto 10 dólares, idoso 5, criança 5, família 20 (dezembro de 2026)."
    },
    "access": {
     "en": "Corner of Queen and Edward streets.",
@@ -2075,11 +2075,11 @@
     "u": "https://en.wikipedia.org/wiki/MacArthur_Chambers"
    },
    {
-    "t": "Brisbane — Wikivoyage",
-    "u": "https://en.wikivoyage.org/wiki/Brisbane"
+    "t": "Visiting — MacArthur Museum Brisbane",
+    "u": "https://mmb.org.au/visiting/"
    }
   ],
-  "checked": "2026-11-30"
+  "checked": "2026-12-24"
  },
  {
   "slug": "regent-theatre",
@@ -6515,8 +6515,8 @@
    "pt": "A ponte ferroviária de treliça de aço de 1957 que corre colada à Albert Bridge, construída quando a linha para Ipswich ganhou quatro trilhos."
   },
   "desc": {
-   "en": "When the railway between Brisbane and Ipswich was quadrupled in the 1950s, one bridge at Indooroopilly was no longer enough. This one opened in 1957 just upstream of the 1895 Albert Bridge: two equal spans of parallel steel trusses on a single central pier, about 208.5 m in total. The Coordinator-General's Department designed it, and the steelwork was fabricated in Italy.\n\nFrom the riverbank the two rail bridges make a neat contrast, the older one with its arched 'hogsback' trusses and the newer one with straight, parallel chords. Queensland Rail has been cleaning, sandblasting and repainting it, with work expected to run until mid-2026, and is adding a walkway for maintenance crews. There is no public footpath; walkers use the Jack Pesch Bridge.",
-   "pt": "Quando a ferrovia entre Brisbane e Ipswich ganhou quatro trilhos nos anos 1950, uma só ponte em Indooroopilly já não bastava. Esta foi aberta em 1957 logo a montante da Albert Bridge, de 1895: dois vãos iguais de treliças de aço paralelas sobre um único pilar central, com cerca de 208,5 m no total. O projeto foi do Coordinator-General's Department, e a estrutura metálica foi fabricada na Itália.\n\nVistas da margem, as duas pontes ferroviárias formam um belo contraste: a mais antiga com treliças arqueadas em 'lombo', a mais nova com banzos retos e paralelos. A Queensland Rail vem limpando, jateando e repintando a ponte, com trabalhos previstos até meados de 2026, e instalando uma passarela para as equipes de manutenção. Não há passagem para o público; quem está a pé usa a Jack Pesch Bridge."
+   "en": "When the railway between Brisbane and Ipswich was quadrupled in the 1950s, one bridge at Indooroopilly was no longer enough. This one opened in 1957 just upstream of the 1895 Albert Bridge: two equal spans of parallel steel trusses on a single central pier, about 208.5 m in total. The Coordinator-General's Department designed it, and the steelwork was fabricated in Italy.\n\nFrom the riverbank the two rail bridges make a neat contrast, the older one with its arched 'hogsback' trusses and the newer one with straight, parallel chords. Queensland Rail has been cleaning, sandblasting and repainting it, in a program planned to run until mid-2026, and is adding a walkway for maintenance crews. There is no public footpath; walkers use the Jack Pesch Bridge.",
+   "pt": "Quando a ferrovia entre Brisbane e Ipswich ganhou quatro trilhos nos anos 1950, uma só ponte em Indooroopilly já não bastava. Esta foi aberta em 1957 logo a montante da Albert Bridge, de 1895: dois vãos iguais de treliças de aço paralelas sobre um único pilar central, com cerca de 208,5 m no total. O projeto foi do Coordinator-General's Department, e a estrutura metálica foi fabricada na Itália.\n\nVistas da margem, as duas pontes ferroviárias formam um belo contraste: a mais antiga com treliças arqueadas em 'lombo', a mais nova com banzos retos e paralelos. A Queensland Rail vem limpando, jateando e repintando a ponte, num programa planejado para ir até meados de 2026, e instalando uma passarela para as equipes de manutenção. Não há passagem para o público; quem está a pé usa a Jack Pesch Bridge."
   },
   "facts": [
    {
@@ -8964,7 +8964,7 @@
    },
    {
     "t": "Trevor Reddacliff — Monument Australia",
-    "u": "https://monumentaustralia.org.au/themes/people/architecture/display/113439-trevor-reddacliff"
+    "u": "https://web.archive.org/web/20250726154602/https://monumentaustralia.org.au/themes/people/architecture/display/113439-trevor-reddacliff"
    },
    {
     "t": "Brisbane City art trail — Visit Brisbane",

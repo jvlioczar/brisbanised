@@ -172,8 +172,8 @@
    2
   ],
   "when": {
-   "en": "About ten days around Lunar New Year, in late January or February",
-   "pt": "Cerca de dez dias em torno do Ano-Novo Lunar, no fim de janeiro ou em fevereiro"
+   "en": "About ten days around Lunar New Year, in late January or February (5 to 14 February in 2027)",
+   "pt": "Cerca de dez dias em torno do Ano-Novo Lunar, no fim de janeiro ou em fevereiro (de 5 a 14 de fevereiro em 2027)"
   },
   "venue": {
    "en": "Chinatown Mall in Fortitude Valley, plus suburbs across Brisbane",
@@ -201,11 +201,11 @@
     "pt": "A prefeitura realiza o BrisAsia todos os anos desde o início da década de 2010."
    }
   ],
-  "website": "https://www.brisbane.qld.gov.au/things-to-see-and-do/whats-on-and-events/brisasia-festival",
+  "website": "https://www.brisbane.qld.gov.au/events-arts-and-culture/creative-programs-and-awards/brisasia-festival",
   "sources": [
    {
     "t": "BrisAsia Festival — Brisbane City Council",
-    "u": "https://www.brisbane.qld.gov.au/things-to-see-and-do/whats-on-and-events/brisasia-festival"
+    "u": "https://www.brisbane.qld.gov.au/events-arts-and-culture/creative-programs-and-awards/brisasia-festival"
    },
    {
     "t": "Lunar New Year in Chinatown — Brisbane City Council",
@@ -220,7 +220,7 @@
     "u": "https://concreteplayground.com/brisbane/event/brisasia-festival-2023/amp"
    }
   ],
-  "checked": "2026-11-30",
+  "checked": "2026-12-24",
   "animal_use": false
  },
  {
@@ -298,8 +298,8 @@
    3
   ],
   "when": {
-   "en": "About five days in March",
-   "pt": "Cerca de cinco dias em março"
+   "en": "About five days in March (17 to 21 March in 2027)",
+   "pt": "Cerca de cinco dias em março (de 17 a 21 de março em 2027)"
   },
   "since": 2016,
   "venue": {
@@ -342,9 +342,13 @@
    {
     "t": "World Science Festival Brisbane 2017 in review — Queensland Museum",
     "u": "https://www.museum.qld.gov.au/assets/media/project/qm/qm-website/about/our-story/world-science-festival-brisbane/wsfb-in-review-2017.pdf"
+   },
+   {
+    "t": "World Science Festival Brisbane",
+    "u": "https://worldsciencefestival.com.au/"
    }
   ],
-  "checked": "2026-11-30",
+  "checked": "2026-12-24",
   "animal_use": false,
   "first_nations": {
    "en": "Queensland Museum builds First Nations knowledge into the festival programme. In 2025 sessions set Indigenous astronomy beside astrophysics and looked at traditional foods and coastal management, with speakers such as Gamilaroi astronomer Karlie Noon and Kooma and Nguri poet Cheryl Leavy, the museum's first First Nations Fellow.",
@@ -405,6 +409,10 @@
    {
     "en": "In 2026 the 110 km Tour de Brisbane cost $299 at the regular price.",
     "pt": "Em 2026, a inscrição no Tour de Brisbane de 110 km custava 299 dólares no preço normal."
+   },
+   {
+    "en": "Dates for the full 2027 festival are not out yet. Already confirmed: the track nationals from 2 to 6 March, the masters nationals from 18 to 21 March and the junior nationals from 3 to 6 April, all at the Anna Meares Velodrome, and the Tour de Brisbane on Sunday 4 April.",
+    "pt": "As datas do festival completo de 2027 ainda não saíram. Já estão confirmados os campeonatos nacionais de pista, de 2 a 6 de março, o nacional master, de 18 a 21 de março, e o nacional júnior, de 3 a 6 de abril, todos no Anna Meares Velodrome, e o Tour de Brisbane, no domingo, 4 de abril."
    }
   ],
   "website": "https://brisbanecyclingfestival.com",
@@ -424,9 +432,83 @@
    {
     "t": "110km Long Ride — Tour de Brisbane",
     "u": "https://tourdebrisbane.org/events/110km-long-ride"
+   },
+   {
+    "t": "2026–2027 AusCycling track calendar — AusCycling",
+    "u": "https://auscycling.org.au/news/2026-2027-auscycling-track-calendar-plan-your-season"
+   },
+   {
+    "t": "Tour de Brisbane",
+    "u": "https://tourdebrisbane.org/"
    }
   ],
-  "checked": "2026-12-08"
+  "checked": "2026-12-24"
+ },
+ {
+  "slug": "womens-softball-world-cup-2027",
+  "kind": {
+   "en": "Softball",
+   "pt": "Softbol"
+  },
+  "name": {
+   "en": "Women's Softball World Cup Finals 2027",
+   "pt": "Finais da Copa do Mundo Feminina de Softbol 2027"
+  },
+  "months": [
+   4
+  ],
+  "when": {
+   "en": "5 to 10 April 2027",
+   "pt": "De 5 a 10 de abril de 2027"
+  },
+  "venue": {
+   "en": "Kayo Stadium, Kippa-Ring, on the Redcliffe peninsula",
+   "pt": "Kayo Stadium, em Kippa-Ring, na península de Redcliffe"
+  },
+  "venue_slug": "dolphin-stadium-kippa-ring",
+  "summary": {
+   "en": "Eight national teams play for the world title in Redcliffe, from 5 to 10 April 2027.",
+   "pt": "Oito seleções disputam o título mundial em Redcliffe, de 5 a 10 de abril de 2027."
+  },
+  "desc": {
+   "en": "The best women's softball teams in the world spend six days in Redcliffe, north of Brisbane. Australia hosts, alongside Canada, China, Japan, Mexico, Puerto Rico, Chinese Taipei and the United States.\n\nIt is a homecoming, too. The first Women's Softball World Cup was played in Melbourne in February 1965, and Australia won it, beating the United States 1-0. The tournament has not been back in the country since.",
+   "pt": "As melhores seleções femininas de softbol do mundo passam seis dias em Redcliffe, ao norte de Brisbane. A Austrália recebe Canadá, China, Japão, México, Porto Rico, Taipé Chinês e Estados Unidos.\n\nÉ também uma volta para casa. A primeira Copa do Mundo Feminina de Softbol foi em Melbourne, em fevereiro de 1965, e a Austrália venceu os Estados Unidos por 1 a 0. Desde então, o torneio nunca mais tinha voltado ao país."
+  },
+  "facts": [
+   {
+    "en": "Single-day tickets, family packages, reserved seats and tournament passes are on sale.",
+    "pt": "Já estão à venda ingressos por dia, pacotes para famílias, lugares marcados e passes para o torneio todo."
+   },
+   {
+    "en": "The event was first announced for Talobilla Park, from 5 to 11 April; the organisers now give Kayo Stadium and 10 April as the last day.",
+    "pt": "O evento foi anunciado primeiro para o Talobilla Park, de 5 a 11 de abril; agora os organizadores informam o Kayo Stadium e o dia 10 como último dia."
+   },
+   {
+    "en": "The 1965 tournament had five teams: Australia, Japan, Papua New Guinea, New Zealand and the United States.",
+    "pt": "O torneio de 1965 teve cinco seleções: Austrália, Japão, Papua-Nova Guiné, Nova Zelândia e Estados Unidos."
+   }
+  ],
+  "website": "https://www.softball.org.au/events-/wbsc-womens-softball-world-cup-finals-redcliffe-2027",
+  "sources": [
+   {
+    "t": "Tickets on sale for the Women's Softball World Cup Finals 2027 — World Baseball Softball Confederation",
+    "u": "https://www.wbsc.org/en/news/wbsc-womens-softball-world-cup-finals-2027-tickets-on-sale-for-eight-team-showdown-in-australia"
+   },
+   {
+    "t": "USA, Mexico and China book World Cup Finals tickets — Softball Australia",
+    "u": "https://www.softball.org.au/news/usa-mexico-and-china-book-world-cup-finals-tickets-"
+   },
+   {
+    "t": "Queensland announced as 2027 Women's Softball World Cup host — ABC News",
+    "u": "https://www.abc.net.au/news/2025-08-20/australia-host-womens-softball-world-cup-2027/105674818"
+   },
+   {
+    "t": "WBSC Women's Softball World Cup 2027 — Visit Brisbane",
+    "u": "https://visit.brisbane.qld.au/whats-on/moreton-bay-region/sporting-events/wbsc-womens-softball-world-cup-2027-4d2a"
+   }
+  ],
+  "checked": "2026-12-24",
+  "animal_use": false
  },
  {
   "slug": "anzac-day-brisbane",
@@ -468,6 +550,10 @@
     "pt": "O desfile percorre a Adelaide Street das 9h45 às 12h30, aproximadamente."
    },
    {
+    "en": "The 2027 parade is confirmed for Sunday 25 April; it starts at 9.45am and the last marchers finish at 12.25pm.",
+    "pt": "O desfile de 2027 está confirmado para o domingo, 25 de abril; começa às 9h45, e os últimos participantes terminam às 12h25."
+   },
+   {
     "en": "Anzac Square opened on 11 November 1930 and was added to the Queensland Heritage Register in 1992.",
     "pt": "A Anzac Square foi inaugurada em 11 de novembro de 1930 e entrou para o registro de patrimônio de Queensland em 1992."
    }
@@ -493,9 +579,17 @@
    {
     "t": "Anzac Square — Queensland Heritage Register",
     "u": "https://environment.ehp.qld.gov.au/heritage-register/detail/?id=600062"
+   },
+   {
+    "t": "2027 Anzac Day Parade Brisbane — Visit Brisbane",
+    "u": "https://visit.brisbane.qld.au/whats-on/inner-city/eat-and-drink-events/2027-anzac-day-parade-brisbane-4733"
+   },
+   {
+    "t": "Anzac Day Parade Brisbane CBD",
+    "u": "https://anzacdayparade.org.au/"
    }
   ],
-  "checked": "2026-11-30",
+  "checked": "2026-12-24",
   "animal_use": false,
   "first_nations": {
    "en": "Anzac Square holds an Aboriginal and Torres Strait Islander Memorial, unveiled in 2022 after a project led by a First Nations committee chaired by Aunty Lorraine Hatton, and RSL Queensland has held an Indigenous Veterans' Ceremony there each year since 2006. Some First Nations groups, such as the Sovereign Union, also call for the Frontier Wars between colonists and Aboriginal peoples to be remembered on Anzac Day, and march for it in Canberra.",
@@ -596,8 +690,8 @@
    5
   ],
   "when": {
-   "en": "Late April to late May",
-   "pt": "Do fim de abril ao fim de maio"
+   "en": "Late April to late May (19 April to 23 May in 2027)",
+   "pt": "Do fim de abril ao fim de maio (de 19 de abril a 23 de maio em 2027)"
   },
   "since": 2009,
   "venue": {
@@ -614,6 +708,10 @@
    "pt": "O Brisbane Comedy Festival é produzido pela Brisbane Powerhouse, o centro de artes instalado numa antiga usina elétrica à beira do rio, em New Farm. Durante cerca de um mês, ele leva humoristas locais, de outros estados e estrangeiros aos palcos da Powerhouse e a teatros maiores em Fortitude Valley e Woolloongabba.\n\nO primeiro festival aconteceu em março de 2009, na Powerhouse, com curadoria do comediante Josh Thomas. No início ocupava o fim do verão, mas acabou se firmando entre o fim de abril e maio."
   },
   "facts": [
+   {
+    "en": "The 2027 festival runs from 19 April to 23 May. The Opening Gala is on Friday 23 April at The Fortitude Music Hall, at 7.30pm.",
+    "pt": "O festival de 2027 vai de 19 de abril a 23 de maio. A gala de abertura é na sexta-feira, 23 de abril, às 19h30, no The Fortitude Music Hall."
+   },
    {
     "en": "The 2026 edition ran from 24 April to 24 May across Brisbane Powerhouse, The Fortitude Music Hall, The Tivoli and The Princess Theatre, and was billed as the festival's 17th year.",
     "pt": "A edição de 2026 foi de 24 de abril a 24 de maio, na Brisbane Powerhouse, no The Fortitude Music Hall, no The Tivoli e no The Princess Theatre, e foi anunciada como o 17º ano do festival."
@@ -648,9 +746,17 @@
    {
     "t": "Big laughs, bold voices and a massive month of comedy — Brisbane Powerhouse",
     "u": "https://brisbanepowerhouse.org/big-laughs-bold-voices-and-a-massive-month-of-comedy/"
+   },
+   {
+    "t": "Artist call-out — Brisbane Comedy Festival",
+    "u": "https://www.brisbanecomedyfestival.com/artist-call-out/"
+   },
+   {
+    "t": "Opening Gala — Brisbane Comedy Festival",
+    "u": "https://www.brisbanecomedyfestival.com/events/brisbane-comedy-festival-opening-gala/"
    }
   ],
-  "checked": "2026-11-30",
+  "checked": "2026-12-24",
   "animal_use": false
  },
  {
@@ -833,7 +939,7 @@
     "pt": "Brisbane tem contrato para receber o evento até pelo menos 2027."
    }
   ],
-  "website": "https://www.nrl.com/magic-round",
+  "website": "https://travel.nrl.com/2027-magic-round",
   "sources": [
    {
     "t": "Magic Round (NRL) — Wikipedia",
@@ -873,8 +979,8 @@
    5
   ],
   "when": {
-   "en": "A weekend in May",
-   "pt": "Um fim de semana de maio"
+   "en": "A weekend in May (22 and 23 May in 2027)",
+   "pt": "Um fim de semana de maio (22 e 23 de maio em 2027)"
   },
   "since": 1976,
   "venue": {
@@ -925,9 +1031,13 @@
    {
     "t": "Paniyiri 2022 is on — The Greek Club",
     "u": "https://web.archive.org/web/20250522003430/https://www.thegreekclub.com.au/paniyiri-2022-is-on/"
+   },
+   {
+    "t": "Paniyiri Greek Festival 2027 — Visit Brisbane",
+    "u": "https://visit.brisbane.qld.au/whats-on/inner-city/eat-and-drink-events/paniyiri-greek-festival-2027-0617"
    }
   ],
-  "checked": "2026-11-30",
+  "checked": "2026-12-24",
   "animal_use": false,
   "first_nations": {
    "en": "The festival is held in Musgrave Park, a long-standing Aboriginal gathering place with a buried bora ring, where a land-rights tent city stood during the 1982 Commonwealth Games. In 2023 and 2024 dozens of people sleeping rough in the park, many of them First Nations, were moved to motels or temporary housing before Paniyiri; Gamilaraay Kooma activist Ruby Wharton questioned the timing on NITV and called for permanent housing. In 2025 the council said a new move-on order in the park was unrelated to the festival.",
@@ -964,8 +1074,8 @@
    7
   ],
   "when": {
-   "en": "One or two of the three games each year, between late May and early July",
-   "pt": "Um ou dois dos três jogos de cada ano, entre o fim de maio e o início de julho"
+   "en": "One or two of the three games each year, between late May and early July; in 2027, Game 1 is at Suncorp Stadium on 26 May",
+   "pt": "Um ou dois dos três jogos de cada ano, entre o fim de maio e o início de julho; em 2027, o Jogo 1 é no Suncorp Stadium, em 26 de maio"
   },
   "since": 1980,
   "venue": {
@@ -1011,9 +1121,13 @@
    {
     "t": "Brisbane — Wikivoyage",
     "u": "https://en.wikivoyage.org/wiki/Brisbane"
+   },
+   {
+    "t": "2027 NRL draw debrief — NRL.com",
+    "u": "https://www.nrl.com/news/2026/11/20/draw-debrief-blues-out-to-continue-suncorp-dominance/"
    }
   ],
-  "checked": "2026-11-30",
+  "checked": "2026-12-24",
   "animal_use": false,
   "first_nations": {
    "en": "Arthur Beetson, whom the stadium describes as the first Indigenous Australian to captain his country in any sport, captained Queensland in the first State of Origin match at Lang Park in 1980. A bronze statue of him in that game has stood at the stadium since 2012.",
@@ -1044,8 +1158,8 @@
    6
   ],
   "when": {
-   "en": "A Sunday in early June",
-   "pt": "Um domingo no início de junho"
+   "en": "A Sunday in early June (6 June in 2027)",
+   "pt": "Um domingo no início de junho (6 de junho em 2027)"
   },
   "since": 1992,
   "venue": {
@@ -1095,9 +1209,13 @@
    {
     "t": "Brisbane Marathon Festival — Queensland.com",
     "u": "https://queensland.com/gb/en/things-to-do/events/p-5a77c914b266af5656702919-brisbane-marathon-festival"
+   },
+   {
+    "t": "Brisbane Marathon Festival",
+    "u": "https://www.brisbanemarathon.com.au"
    }
   ],
-  "checked": "2026-11-30",
+  "checked": "2026-12-24",
   "animal_use": false
  },
  {
@@ -1518,7 +1636,8 @@
    }
   ],
   "checked": "2026-11-30",
-  "animal_use": false
+  "animal_use": false,
+  "website": "https://brisbanefashionfestival.com/"
  },
  {
   "slug": "straddie-arts-trail",
@@ -1687,8 +1806,8 @@
    9
   ],
   "when": {
-   "en": "About three weeks in September, opening with Riverfire",
-   "pt": "Cerca de três semanas em setembro, com abertura no Riverfire"
+   "en": "About three weeks in September, opening with Riverfire (3 to 25 September in 2027)",
+   "pt": "Cerca de três semanas em setembro, com abertura no Riverfire (de 3 a 25 de setembro em 2027)"
   },
   "since": 1996,
   "venue": {
@@ -1739,9 +1858,13 @@
    {
     "t": "Brisbane — Wikivoyage",
     "u": "https://en.wikivoyage.org/wiki/Brisbane"
+   },
+   {
+    "t": "Brisbane Festival",
+    "u": "https://www.brisbanefestival.com.au"
    }
   ],
-  "checked": "2026-11-30",
+  "checked": "2026-12-24",
   "animal_use": false,
   "first_nations": {
    "en": "The festival has an Indigenous Advisory Group and a Reconciliation Action Plan, and its 2025 programme put First Nations works at the centre, among them a river ceremony by Stephen Page and a drone show of creation stories by Yuggera and Turrbal artist Shannon Ruska. The group's chair, Aunty Bridget Garay of the Kemer Kemer Meriam Nation, called it a sustained commitment to First Nations voices across the festival.",
@@ -1981,7 +2104,88 @@
    }
   ],
   "checked": "2026-11-30",
-  "animal_use": false
+  "animal_use": false,
+  "website": "https://www.visitmoretonbay.com.au/kitefest/"
+ },
+ {
+  "slug": "quandamooka-festival",
+  "kind": {
+   "en": "First Nations cultural festival",
+   "pt": "Festival cultural dos povos originários"
+  },
+  "name": {
+   "en": "Quandamooka Festival",
+   "pt": "Quandamooka Festival"
+  },
+  "months": [
+   9
+  ],
+  "when": {
+   "en": "A weekend in September (11 and 12 September in 2027, according to Visit Brisbane)",
+   "pt": "Um fim de semana de setembro (11 e 12 de setembro em 2027, segundo o Visit Brisbane)"
+  },
+  "venue": {
+   "en": "QUAMPI Arts & Culture Centre, Dunwich, Minjerribah (North Stradbroke Island)",
+   "pt": "QUAMPI Arts & Culture Centre, em Dunwich, Minjerribah (North Stradbroke Island)"
+  },
+  "venue_slug": "north-stradbroke-island",
+  "summary": {
+   "en": "Two free days of dance, music, weaving, food and talks on Minjerribah, led by the Quandamooka people.",
+   "pt": "Dois dias gratuitos de dança, música, trançado, comida e conversas em Minjerribah, conduzidos pelo povo Quandamooka."
+  },
+  "desc": {
+   "en": "Cross the bay to Minjerribah, North Stradbroke Island, for a weekend hosted by the people whose Country it is. The program has kunjiel (corroboree, or traditional dance), live music, weaving, arts and crafts, markets, workshops and panel discussions.\n\nIts home is QUAMPI, the Quandamooka Arts and Culture Centre in Dunwich, which officially opened on 11 September 2025. The festival had come back in 2024 after a two-year break.",
+   "pt": "Atravesse a baía até Minjerribah, a North Stradbroke Island, para um fim de semana recebido pelo povo a quem aquela terra pertence. A programação tem kunjiel (corroboree, a dança tradicional), música ao vivo, trançado, artes e artesanato, feira, oficinas e debates.\n\nA casa do festival é o QUAMPI, o centro de artes e cultura Quandamooka, em Dunwich, inaugurado oficialmente em 11 de setembro de 2025. O festival tinha voltado em 2024, depois de dois anos de pausa."
+  },
+  "facts": [
+   {
+    "en": "The 2027 dates come from Visit Brisbane; as of December 2026 the festival's own site still showed the 2026 edition.",
+    "pt": "As datas de 2027 vêm do Visit Brisbane; em dezembro de 2026, o site do próprio festival ainda mostrava a edição de 2026."
+   },
+   {
+    "en": "The 2026 festival was on 12 and 13 September.",
+    "pt": "O festival de 2026 foi em 12 e 13 de setembro."
+   },
+   {
+    "en": "Tickets are free but limited, and you register online (2026 edition).",
+    "pt": "Os ingressos são gratuitos, mas limitados, com inscrição pela internet (edição de 2026)."
+   }
+  ],
+  "website": "https://quandamookafestival.net.au/",
+  "sources": [
+   {
+    "t": "Quandamooka Festival 2027 — Visit Brisbane (only source for the 2027 dates; the organiser's site still shows 2026)",
+    "u": "https://visit.brisbane.qld.au/whats-on/north-stradbroke-island/eat-and-drink-events/quandamooka-festival-2027-17eb"
+   },
+   {
+    "t": "Quandamooka Festival — Quandamooka Yoolooburrabee Aboriginal Corporation",
+    "u": "https://quandamookafestival.net.au/"
+   },
+   {
+    "t": "QUAMPI, Quandamooka Arts and Culture Centre — Queensland Government",
+    "u": "https://www.detsi.qld.gov.au/tourism/tourism-development/first-nations/minjerribah-futures/quampi"
+   },
+   {
+    "t": "Quandamooka Festival set for new home — National Indigenous Times",
+    "u": "https://nit.com.au/23-02-2025/16429/quandamooka-festival-set-for-new-home-the-quampi-centre"
+   }
+  ],
+  "checked": "2026-12-24",
+  "animal_use": false,
+  "first_nations": {
+   "en": "The festival is presented by the Quandamooka Yoolooburrabee Aboriginal Corporation and shares the living culture of the Nughi, Nunukul and Goenpul clans. Its organisers also describe it as an affirmation of their native title rights and of their responsibility to care for Country.",
+   "pt": "O festival é apresentado pela Quandamooka Yoolooburrabee Aboriginal Corporation e mostra a cultura viva dos clãs Nughi, Nunukul e Goenpul. Quem organiza também o descreve como uma afirmação dos direitos de título nativo e da responsabilidade de cuidar da terra."
+  },
+  "fn_sources": [
+   {
+    "t": "Quandamooka Festival — Quandamooka Yoolooburrabee Aboriginal Corporation",
+    "u": "https://quandamookafestival.net.au/"
+   },
+   {
+    "t": "Minjerribah prepares for annual celebration of Quandamooka culture — National Indigenous Times",
+    "u": "https://nit.com.au/13-08-2026/25936/minjerribah-prepares-for-annual-celebration-of-quandamooka-culture"
+   }
+  ]
  },
  {
   "slug": "riverfire",
@@ -1997,8 +2201,8 @@
    9
   ],
   "when": {
-   "en": "First Saturday of September",
-   "pt": "Primeiro sábado de setembro"
+   "en": "First Saturday of September (4 September in 2027)",
+   "pt": "Primeiro sábado de setembro (4 de setembro em 2027)"
   },
   "since": 1998,
   "venue": {
@@ -2061,9 +2265,13 @@
    {
     "t": "Brisbane Festival's Riverfire — Royal Australian Air Force",
     "u": "https://www.airforce.gov.au/news-events/events/brisbane-festivals-riverfire"
+   },
+   {
+    "t": "Brisbane Festival",
+    "u": "https://www.brisbanefestival.com.au"
    }
   ],
-  "checked": "2026-11-30",
+  "checked": "2026-12-24",
   "animal_use": false,
   "first_nations": {
    "en": "According to the organisers, the 2025 pre-show included traditional dance and song by the First Nations group Tribal Experiences before the fireworks.",
@@ -2142,6 +2350,68 @@
    }
   ],
   "checked": "2026-11-30",
+  "animal_use": false
+ },
+ {
+  "slug": "world-wheelchair-rugby-cup-2027",
+  "kind": {
+   "en": "Wheelchair rugby",
+   "pt": "Rugby em cadeira de rodas"
+  },
+  "name": {
+   "en": "World Wheelchair Rugby Cup 2027",
+   "pt": "Copa do Mundo de Rugby em Cadeira de Rodas 2027"
+  },
+  "months": [
+   10
+  ],
+  "when": {
+   "en": "25 to 29 October 2027",
+   "pt": "De 25 a 29 de outubro de 2027"
+  },
+  "venue": {
+   "en": "Nissan Arena, Nathan",
+   "pt": "Nissan Arena, em Nathan"
+  },
+  "venue_slug": "nissan-arena",
+  "summary": {
+   "en": "Five days of wheelchair rugby at Nissan Arena, with eight of the leading national teams, from 25 to 29 October 2027.",
+   "pt": "Cinco dias de rugby em cadeira de rodas na Nissan Arena, com oito das principais seleções, de 25 a 29 de outubro de 2027."
+  },
+  "desc": {
+   "en": "Eight of the world's leading wheelchair rugby teams meet at Nissan Arena for five days. The Australian Steelers play at home, and as defending champions: they won the previous cup in Paris in 2023, beating Canada 53 to 48 in the final.\n\nThe dates fit between the round of 16 and the quarter-finals of the men's Rugby World Cup, which also has matches in Brisbane.",
+   "pt": "Oito das principais seleções de rugby em cadeira de rodas do mundo se encontram na Nissan Arena durante cinco dias. A Austrália, os Steelers, joga em casa e defende o título: venceu a edição anterior, em Paris, em 2023, com 53 a 48 sobre o Canadá na final.\n\nAs datas ficam entre as oitavas e as quartas de final da Copa do Mundo masculina de rugby, que também tem jogos em Brisbane."
+  },
+  "facts": [
+   {
+    "en": "Tickets are expected to go on sale in early 2027.",
+    "pt": "A venda de ingressos deve começar no início de 2027."
+   },
+   {
+    "en": "The organisers want the largest crowd ever recorded at a wheelchair rugby event outside the Paralympic Games.",
+    "pt": "A organização quer o maior público já registrado num evento de rugby em cadeira de rodas fora dos Jogos Paralímpicos."
+   },
+   {
+    "en": "More than half of Australia's current high-performance athletes in the sport are based in Queensland.",
+    "pt": "Mais da metade dos atletas australianos de alto rendimento da modalidade vive em Queensland."
+   }
+  ],
+  "website": "http://www.wheelchairrugby.com.au/world-cup",
+  "sources": [
+   {
+    "t": "World Cup — Wheelchair Rugby Australia",
+    "u": "http://www.wheelchairrugby.com.au/world-cup"
+   },
+   {
+    "t": "Ministerial media statement 106306 — Queensland Government",
+    "u": "https://statements.qld.gov.au/statements/106306"
+   },
+   {
+    "t": "2027 World Wheelchair Rugby Cup — Visit Brisbane",
+    "u": "https://visit.brisbane.qld.au/whats-on/southern-suburbs/sporting-events/2027-world-wheelchair-rugby-cup-0dcc"
+   }
+  ],
+  "checked": "2026-12-24",
   "animal_use": false
  },
  {
@@ -2585,7 +2855,7 @@
    },
    {
     "t": "Changed traffic and parking conditions for the Lord Mayor's New Year's Eve fireworks — Brisbane City Council",
-    "u": "https://www.brisbane.qld.gov.au/about-council/news-and-community-updates/community-service-announcements/january-2026/changed-traffic-and-parking-conditions-for-the-lord-mayor-s-new-"
+    "u": "https://web.archive.org/web/20261203104626/https://www.brisbane.qld.gov.au/about-council/news-and-community-updates/community-service-announcements/january-2026/changed-traffic-and-parking-conditions-for-the-lord-mayor-s-new-"
    },
    {
     "t": "New Year's Eve fireworks — Brisbane City Council",
@@ -2894,6 +3164,10 @@
     "pt": "O festival de 2024 foi de 29 de maio a 2 de junho; a edição de 2026 foi anunciada para 8 a 11 de outubro."
    },
    {
+    "en": "Visit Brisbane lists the 2027 festival, from 7 to 10 October, at Brisbane Powerhouse in New Farm.",
+    "pt": "O Visit Brisbane informa que a edição de 2027, de 7 a 10 de outubro, será na Brisbane Powerhouse, em New Farm."
+   },
+   {
     "en": "Recent editions have featured between 100 and 200 writers and more than 100 events.",
     "pt": "As edições recentes tiveram entre 100 e 200 escritores e mais de 100 sessões."
    },
@@ -2923,6 +3197,10 @@
    {
     "t": "Brisbane Writers Festival",
     "u": "https://bwf.org.au/"
+   },
+   {
+    "t": "Brisbane Writers Festival 2027 — Visit Brisbane",
+    "u": "https://visit.brisbane.qld.au/whats-on/inner-city/festivals-and-celebrations/brisbane-writers-festival-2027-21f7"
    }
   ],
   "checked": "2026-12-24",
@@ -2938,7 +3216,7 @@
    },
    {
     "t": "Curated Events 2024 — Brisbane Writers Festival",
-    "u": "https://bwf.org.au/2024-festival/curated-events"
+    "u": "https://web.archive.org/web/20240612115047/https://bwf.org.au/2024-festival/curated-events"
    }
   ]
  },

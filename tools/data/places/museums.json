@@ -1397,8 +1397,8 @@
     "pt": "De quarta a domingo, a partir das 10h, última entrada às 15h15 e fechamento às 16h15 (site do museu, novembro de 2026)."
    },
    "price": {
-    "en": "Paid at the door. The museum does not publish prices online; Time Out listed adult $18 and child under 15 $8 in 2026.",
-    "pt": "Pagamento na entrada. O museu não divulga preços na internet; a Time Out informou em 2026 adulto 18 dólares e criança até 15 anos 8 dólares."
+    "en": "Adult $18, child under 15 $8, pensioner, senior or student $15, family $42 to $50, paid at the door (December 2026).",
+    "pt": "Adulto 18 dólares, menor de 15 anos 8, aposentado, idoso ou estudante 15, família de 42 a 50, com pagamento na entrada (dezembro de 2026)."
    },
    "access": {
     "en": "At the southern end of South Bank Parklands, beneath the Goodwill Bridge; South Bank station is a short walk.",
@@ -1436,9 +1436,13 @@
    {
     "t": "The best museums in Brisbane — Time Out",
     "u": "https://www.timeout.com/brisbane/museums/the-best-museums-in-brisbane"
+   },
+   {
+    "t": "Visit — Queensland Maritime Museum",
+    "u": "https://maritimemuseum.com.au/visit/"
    }
   ],
-  "checked": "2026-11-30",
+  "checked": "2026-12-24",
   "photo": "Stern view of the former HMAS Diamantina at the Queensland Maritime Museum in June 2018.jpg"
  },
  {
@@ -1496,8 +1500,8 @@
     "pt": "De terça a sexta, das 10h às 16h (novembro de 2026)."
    },
    "price": {
-    "en": "An entry fee applies; undated listings give about $10 for adults and $20 for families, so confirm with the society on (07) 3221 4198 (as of November 2026).",
-    "pt": "Cobra-se entrada; guias sem data indicam cerca de 10 dólares por adulto e 20 por família, então confirme com a sociedade pelo (07) 3221 4198 (novembro de 2026)."
+    "en": "Adult $12, concession $9, child $5, family $24 (December 2026).",
+    "pt": "Adulto 12 dólares, meia-entrada (concession) 9, criança 5, família 24 (dezembro de 2026)."
    },
    "access": {
     "en": "On William Street near Queen's Wharf, a short walk from the city centre.",
@@ -1527,9 +1531,13 @@
    {
     "t": "Commissariat Store Museum — Must Do Brisbane",
     "u": "https://www.mustdobrisbane.com/node/1280"
+   },
+   {
+    "t": "Commissariat Store Museum",
+    "u": "https://www.commissariatstore.org.au/"
    }
   ],
-  "checked": "2026-11-30"
+  "checked": "2026-12-24"
  },
  {
   "slug": "newstead-house",
@@ -1917,14 +1925,14 @@
     "pt": "A entrada é sempre gratuita."
    },
    {
-    "en": "In 2026 one QUT web page said the museum was closed for repairs, while others listed normal hours.",
-    "pt": "Em 2026, uma página da QUT dizia que o museu estava fechado para reparos, enquanto outras traziam o horário normal."
+    "en": "The museum closed for the summer break on 18 December 2026 and reopens at 10am on Tuesday 12 January 2027.",
+    "pt": "O museu fechou para o recesso de fim de ano em 18 de dezembro de 2026 e reabre às 10h da terça-feira, 12 de janeiro de 2027."
    }
   ],
   "practical": {
    "hours": {
-    "en": "Listed as Tue–Fri 10:00–16:00 and Sun 10:00–14:00, closed Mondays, Saturdays and public holidays. One QUT page in 2026 reported a closure for repairs, so check before visiting (as of November 2026).",
-    "pt": "Horário divulgado: terça a sexta, das 10h às 16h, e domingo das 10h às 14h; fecha às segundas, aos sábados e nos feriados. Uma página da QUT informou em 2026 que o museu estava fechado para reparos, então confira antes de ir (novembro de 2026)."
+    "en": "Tue–Fri 10:00–16:00 and Sun 10:00–14:00; closed Mondays, Saturdays and public holidays. Closed until 12 January 2027 (as of December 2026).",
+    "pt": "De terça a sexta, das 10h às 16h, e domingo das 10h às 14h; fecha às segundas, aos sábados e nos feriados. Fechado até 12 de janeiro de 2027 (dezembro de 2026)."
    },
    "price": {
     "en": "Free (as of November 2026).",
@@ -1953,9 +1961,13 @@
    {
     "t": "QUT Art Museum — Time Out",
     "u": "https://www.timeout.com/brisbane/art/qut-art-museum-1"
+   },
+   {
+    "t": "QUT Art Museum",
+    "u": "https://www.artmuseum.qut.edu.au/"
    }
   ],
-  "checked": "2026-11-30"
+  "checked": "2026-12-24"
  },
  {
   "slug": "uq-art-museum",
@@ -2375,8 +2387,8 @@
   ],
   "practical": {
    "hours": {
-    "en": "Sundays, most public holidays and special days, roughly 10:00–16:00; other times by appointment (as of November 2026).",
-    "pt": "Domingos, a maioria dos feriados e datas especiais, mais ou menos das 10h às 16h; em outros dias, com agendamento (novembro de 2026)."
+    "en": "Sundays, most public holidays and special days, roughly 10:00–16:00; other times by appointment (as of November 2026). The park closes on 25 December 2026 and reopens on Monday 4 January 2027.",
+    "pt": "Domingos, a maioria dos feriados e datas especiais, mais ou menos das 10h às 16h; em outros dias, com agendamento (novembro de 2026). O parque fecha em 25 de dezembro de 2026 e reabre na segunda-feira, 4 de janeiro de 2027."
    },
    "price": {
     "en": "Free on open days; fees apply for visits by appointment; donations welcome (as of November 2026).",
@@ -2401,9 +2413,13 @@
    {
     "t": "Fort Lytton National Park, Brisbane — Airial",
     "u": "https://airial.travel/attractions/australia/lytton/fort-lytton-national-park-brisbane-IhEwB2SO"
+   },
+   {
+    "t": "Fort Lytton National Park closure — Queensland Parks",
+    "u": "https://parks.qld.gov.au/park-alerts/27323"
    }
   ],
-  "checked": "2026-11-30",
+  "checked": "2026-12-24",
   "also": {
    "parks": "national-park"
   }
