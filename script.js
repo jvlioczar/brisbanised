@@ -368,7 +368,7 @@
     whenLeaflet(function () {
       var sec = el.getAttribute('data-map-section'), map = window.L.map(el, {scrollWheelZoom: false}); tiles(map);
       var pts = [];
-      B.items.filter(function (it) { return it.s === sec || (it.a && it.a.indexOf(sec) > -1); }).forEach(function (it) { window.L.marker([it.lat, it.lng], {icon: pin(sec)}).addTo(map).bindPopup(popup(it)); pts.push([it.lat, it.lng]); });
+      B.items.filter(function (it) { return it.s === sec || (it.a && it.a.indexOf(sec) > -1); }).forEach(function (it) { window.L.marker([it.lat, it.lng], {icon: pin(sec), title: T(it.n)}).addTo(map).bindPopup(popup(it)); pts.push([it.lat, it.lng]); });
       if (pts.length) map.fitBounds(pts, {padding: [30, 30], maxZoom: 13}); else map.setView([-27.47, 153.03], 10);
     });
   });
@@ -378,7 +378,7 @@
     var on = {}, groupsM = {}, markers = {};
     Object.keys(COLORS).forEach(function (k) { on[k] = true; });
     var cluster = window.L.markerClusterGroup ? window.L.markerClusterGroup({maxClusterRadius: 40, iconCreateFunction: function (c) { return window.L.divIcon({html: '<div class="cluster" style="width:34px;height:34px">' + c.getChildCount() + '</div>', className: '', iconSize: [34, 34]}); }}) : window.L.layerGroup();
-    B.items.forEach(function (it) { var mk = window.L.marker([it.lat, it.lng], {icon: pin(it.s)}).bindPopup(popup(it)); (groupsM[it.s] = groupsM[it.s] || []).push(mk); markers[it.slug] = mk; });
+    B.items.forEach(function (it) { var mk = window.L.marker([it.lat, it.lng], {icon: pin(it.s), title: T(it.n)}).bindPopup(popup(it)); (groupsM[it.s] = groupsM[it.s] || []).push(mk); markers[it.slug] = mk; });
     var refresh = function () { cluster.clearLayers(); Object.keys(groupsM).forEach(function (s) { if (on[s]) groupsM[s].forEach(function (mk) { cluster.addLayer(mk); }); }); };
     refresh(); map.addLayer(cluster);
     $$('.map-chips button').forEach(function (b) { b.addEventListener('click', function () { var s = b.getAttribute('data-section'); on[s] = !on[s]; b.classList.toggle('on', on[s]); refresh(); }); });

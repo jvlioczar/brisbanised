@@ -1114,11 +1114,12 @@ def event_img(e):
     return place_img(vp['slug']) if vp else None
 
 
-def event_card(e, lang, path):
+def event_card(e, lang, path, anchor=True):
+    """anchor=False leaves the id out: an event listed in several months keeps its id on the first card only."""
     rel = rel_prefix(path)
     name = T(e['name'], lang)
     since = f'<span class="yr">{esc(L("since", lang))} {e["since"]}</span>' if e.get('since') else ''
-    return (f'<article class="card event" id="{esc(e["slug"])}" data-name="{esc(name.lower())}">'
+    return (f'<article class="card event"{f" id=\"{esc(e['slug'])}\"" if anchor else ""} data-name="{esc(name.lower())}">'
             f'<a href="{rel}{path_of('event', e, lang)}">{card_media(event_img(e), name, rel)}<div class="card-body">'
             f'<div class="card-top"><span class="typ">{esc(T(e.get("kind"), lang))}</span>{since}</div>'
             f'<h3>{esc(name)}</h3><p class="when">{esc(T(e.get("when"), lang))}</p>'
@@ -1181,7 +1182,7 @@ def events_page(lang):
     out = []
     for m in range(1, 13):
         if by[m]:
-            out.append(f'<section class="month" id="m{m}" data-month="{m}"><h2>{esc(months[m - 1])}</h2><div class="grid cards">{"".join(event_card(e, lang, path) for e in by[m])}</div></section>')
+            out.append(f'<section class="month" id="m{m}" data-month="{m}"><h2>{esc(months[m - 1])}</h2><div class="grid cards">{"".join(event_card(e, lang, path, min(e["months"]) == m) for e in by[m])}</div></section>')
     if var:
         out.append(f'<section class="month" id="m0"><h2>{esc(L("year_round", lang))}</h2><div class="grid cards">{"".join(event_card(e, lang, path) for e in var)}</div></section>')
     jump = ''.join(f'<a href="#m{m}">{esc(UI["months_short"][lang][m - 1])}</a>' for m in range(1, 13) if by[m])
@@ -1276,6 +1277,7 @@ def major_page(m, lang):
     info = ''.join(x for x in [
         f'<div><dt>{esc(L("when", lang))}</dt><dd>{esc(T(m.get("dates"), lang))}</dd></div>',
         f'<div><dt>{esc(L("where", lang))}</dt><dd>{", ".join(venues)}</dd></div>' if venues else '',
+        f'<div><dt>{esc(L("website", lang))}</dt><dd><a href="{esc(m["website"])}" rel="noopener nofollow" target="_blank">{esc(host_of(m["website"]))}</a></dd></div>' if m.get('website') else '',
     ])
     facts = ''.join(f'<li>{T(f, lang)}</li>' for f in m.get('facts', []))
     legacy = ''.join(f'<li>{T(f, lang)}</li>' for f in m.get('legacy', []))
@@ -1293,7 +1295,8 @@ def major_page(m, lang):
     <section class="body">{paras(m.get('desc'), lang)}</section>
     {f'<section class="facts"><h2>{esc(L("facts", lang))}</h2><ul>{facts}</ul></section>' if facts else ''}
     {f'<section class="facts"><h2>{esc(L("legacy", lang))}</h2><ul>{legacy}</ul></section>' if legacy else ''}
-    {sources_block(m.get('sources'), lang)}
+    {fn_block(m, lang)}
+    {sources_block((m.get('sources') or []) + (m.get('fn_sources') or []), lang)}
     {checked_line(MAJOR.get('checked', TODAY), lang)}
   </div>
   <aside class="detail-side">{widgets(lang, path)}</aside>
@@ -2197,7 +2200,9 @@ def dogs_page(lang):
 UI_REGION_ORDER = {r: i for i, r in enumerate(UI['regions'])}
 
 
-QHR_URL = 'https://apps.des.qld.gov.au/heritage-register/detail/?id='
+# The register's pages are named by slug (heritage.json "qhr", taken from the register's own redirects.json);
+# a place without one links to the register's search, with its ID in the text.
+QHR_HOME = 'https://qhr.detsi.qld.gov.au/'
 
 
 def _url_key(u):
@@ -2278,7 +2283,8 @@ def heritage_page(lang):
     rows = ''
     for h in items:
         sub = suburb_link(h.get('suburb', ''), lang, rel)
-        reg = f'<a href="{QHR_URL}{esc(h["id"])}" rel="noopener nofollow" target="_blank">{esc(h["id"])} ↗</a>'
+        qhr = f'{QHR_HOME}asset/?slug={h["qhr"]}' if h.get('qhr') else QHR_HOME
+        reg = f'<a href="{esc(qhr)}" rel="noopener nofollow" target="_blank">{esc(h["id"])} ↗</a>'
         rows += (f'<tr class="card" data-region="{esc(h.get("lga", ""))}" data-type="{esc(h.get("kind", ""))}" data-name="{esc((h["name"] + " " + h.get("suburb", "") + " " + h.get("address", "")).lower())}">'
                  f'<td data-v="{esc(h["name"])}">{name_link(h, lang, rel)}<small>{esc(h.get("address", ""))}</small></td>'
                  f'<td data-v="{esc(h.get("suburb", ""))}">{sub}<small>{esc(lg_names.get(h.get("lga"), ""))}</small></td>'

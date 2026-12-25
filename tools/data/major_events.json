@@ -990,10 +990,37 @@
     {
      "en": "A National Aquatic Centre is planned for the Centenary Pool site in Spring Hill.",
      "pt": "Um National Aquatic Centre está planejado para o terreno da Centenary Pool, em Spring Hill."
+    },
+    {
+     "en": "The sports programme is due to be finalised at the IOC session in April 2027.",
+     "pt": "O programa de modalidades deve ser fechado na sessão do COI de abril de 2027."
+    },
+    {
+     "en": "The Games emblem was fully unveiled on 3 October 2026 at Riverside Green, South Bank, a day after it leaked online.",
+     "pt": "O emblema dos Jogos foi apresentado por completo em 3 de outubro de 2026, no Riverside Green, em South Bank, um dia depois de vazar na internet."
     }
    ],
    "image": "File:Brisbane Stadium wide angle side view.png",
    "wiki": "https://en.wikipedia.org/wiki/2032_Summer_Olympics",
+   "website": "https://www.olympics.com/en/brisbane-2032",
+   "first_nations": {
+    "en": "Yuggera and Turrbal Elders, among them Aunty Deb Sandy and Aunty Gaja Kerry Charlton, oppose building the main stadium in Victoria Park, known as Barrambin, saying it is a significant gathering place and that Traditional Owners were not properly consulted; the state government says consultation is ongoing and that most of the park will stay green. The Goori Camp Embassy kept a sacred fire burning in the park from 5 April 2026 until police cleared the camp in late May and on 1 June 2026, and the federal environment minister rejected two heritage-protection applications for the site that month, with others still pending.",
+    "pt": "Anciãs yuggera e turrbal, entre elas Aunty Deb Sandy e Aunty Gaja Kerry Charlton, se opõem à construção do estádio principal no Victoria Park, conhecido como Barrambin, por ser um local de encontro importante e porque, segundo elas, os donos tradicionais não foram devidamente consultados; o governo estadual diz que a consulta continua e que a maior parte do parque seguirá verde. A Goori Camp Embassy manteve um fogo sagrado aceso no parque de 5 de abril de 2026 até a polícia desmontar o acampamento, no fim de maio e em 1º de junho de 2026, e no mesmo mês o ministro federal do Meio Ambiente rejeitou dois pedidos de proteção patrimonial para a área, com outros ainda pendentes."
+   },
+   "fn_sources": [
+    {
+     "t": "'We are being silenced': Traditional Owners in Brisbane slam Olympic stadium as plans unveiled — NITV",
+     "u": "https://www.sbs.com.au/nitv/article/we-are-being-silenced-traditional-owners-in-brisbane-slam-olympic-stadium-as-plans-unveiled/7p3ah2wbd"
+    },
+    {
+     "t": "Goori Camp Embassy vows to keep Sacred Fire burning after police removal — National Indigenous Times",
+     "u": "https://nit.com.au/01-06-2026/24571/goori-camp-embassy-vows-to-keep-sacred-fire-burning-after-police-removal"
+    },
+    {
+     "t": "The federal environment minister has knocked back heritage applications for Barrambin Victoria Park — NITV",
+     "u": "https://www.sbs.com.au/nitv/article/the-federal-environment-minister-has-knocked-back-heritage-applications-for-barrambin-victoria-park/z5e3v4ajt"
+    }
+   ],
    "sources": [
     {
      "t": "2032 Summer Olympics — Wikipedia",
@@ -1014,6 +1041,18 @@
     {
      "t": "Brisbane Stadium — Wikipedia",
      "u": "https://en.wikipedia.org/wiki/Brisbane_Stadium"
+    },
+    {
+     "t": "Brisbane 2032 Olympic Games venue list — ABC News",
+     "u": "https://www.abc.net.au/news/2025-03-25/brisbane-2032-olympic-games-venue-list/105090254"
+    },
+    {
+     "t": "Brisbane 2032 — International Paralympic Committee",
+     "u": "https://www.paralympic.org/brisbane-2032"
+    },
+    {
+     "t": "Brisbane 2032 emblem leaked on official YouTube channel — The Guardian",
+     "u": "https://www.theguardian.com/sport/2026/oct/03/brisbane-2032-olympic-games-emblem-leaked-official-youtube"
     }
    ],
    "editions": [

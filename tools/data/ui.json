@@ -911,8 +911,8 @@
       "pt": "Este mês"
     },
     "year_round": {
-      "en": "Year round",
-      "pt": "O ano todo"
+      "en": "No fixed month",
+      "pt": "Sem mês fixo"
     },
     "share": {
       "en": "Share my list",
@@ -1747,8 +1747,8 @@
       "pt": "Reconhecemos os povos Turrbal e Yuggera, guardiões tradicionais da terra onde Brisbane se ergue, e prestamos respeito aos seus anciãos de ontem e de hoje."
     },
     "principle": {
-      "en": "Every fact here is checked against at least two sources and cited on its page. We do not list events or venues built on using animals.",
-      "pt": "Cada fato aqui é checado em pelo menos duas fontes e citado na própria página. Não listamos eventos ou locais baseados no uso de animais."
+      "en": "We do not list events or venues built on using animals.",
+      "pt": "Não listamos eventos ou locais baseados no uso de animais."
     },
     "tag": {
       "en": "Brisbanised is an encyclopedia and guide to Greater Brisbane: its places, lifestyle, culture and quirks.",

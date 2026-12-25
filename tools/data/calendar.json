@@ -191,8 +191,8 @@
     "pt": "Boxing Day"
    },
    "note": {
-    "en": "Falls on a Saturday this year, so Monday 28 December is also a holiday. Sunday or public holiday timetables on public transport, with exceptions; no NightLink, and no trains between Boggo Road and Manly.",
-    "pt": "Cai num sábado este ano, então a segunda, 28 de dezembro, também é feriado. Transporte com horário de domingo ou feriado, com exceções; sem NightLink e sem trens entre Boggo Road e Manly."
+    "en": "Falls on a Saturday this year, so Monday 28 December is also a holiday. Sunday or public holiday timetables on public transport, with exceptions; no NightLink. From 26 to 28 December, buses replace Cleveland line trains between Boggo Road and Manly.",
+    "pt": "Cai num sábado este ano, então a segunda, 28 de dezembro, também é feriado. Transporte com horário de domingo ou feriado, com exceções; sem NightLink. De 26 a 28 de dezembro, ônibus substituem os trens da linha Cleveland entre Boggo Road e Manly."
    },
    "status": "confirmed",
    "sources": [
@@ -207,6 +207,10 @@
     {
      "t": "Holiday timetables — Translink",
      "u": "https://translink.com.au/updates/1228751"
+    },
+    {
+     "t": "Boxing Day long weekend track closure, T4 Cleveland — Translink",
+     "u": "https://translink.com.au/updates/1209961"
     }
    ]
   },
@@ -280,8 +284,8 @@
     "pt": "Boxing Day (feriado extra na segunda)"
    },
    "note": {
-    "en": "Extra holiday because Boxing Day falls on a Saturday. Sunday or public holiday timetables on public transport, with exceptions; no NightLink, and no trains between Boggo Road and Manly.",
-    "pt": "Feriado extra porque o Boxing Day cai num sábado. Transporte com horário de domingo ou feriado, com exceções; sem NightLink e sem trens entre Boggo Road e Manly."
+    "en": "Extra holiday because Boxing Day falls on a Saturday. Sunday or public holiday timetables on public transport, with exceptions; no NightLink. From 26 to 28 December, buses replace Cleveland line trains between Boggo Road and Manly.",
+    "pt": "Feriado extra porque o Boxing Day cai num sábado. Transporte com horário de domingo ou feriado, com exceções; sem NightLink. De 26 a 28 de dezembro, ônibus substituem os trens da linha Cleveland entre Boggo Road e Manly."
    },
    "status": "confirmed",
    "sources": [
@@ -296,6 +300,10 @@
     {
      "t": "Holiday timetables — Translink",
      "u": "https://translink.com.au/updates/1228751"
+    },
+    {
+     "t": "Boxing Day long weekend track closure, T4 Cleveland — Translink",
+     "u": "https://translink.com.au/updates/1209961"
     }
    ]
   },
@@ -407,6 +415,27 @@
    ]
   },
   {
+   "id": "summer-playground-2027",
+   "cat": "event",
+   "start": "2027-01-07",
+   "end": "2027-02-28",
+   "title": {
+    "en": "Summer Playground at Brisbane Powerhouse",
+    "pt": "Summer Playground no Brisbane Powerhouse"
+   },
+   "note": {
+    "en": "Art, games and sport for all ages, at New Farm. Some activities need a booking.",
+    "pt": "Arte, jogos e esporte para todas as idades, em New Farm. Algumas atividades pedem reserva."
+   },
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "Summer Playground — Brisbane Powerhouse",
+     "u": "https://brisbanepowerhouse.org/summerplayground/"
+    }
+   ]
+  },
+  {
    "id": "bbl-heat-scorchers-2027",
    "cat": "event",
    "start": "2027-01-08",
@@ -429,6 +458,31 @@
     {
      "t": "2026-27 Cricket Calendar — The Gabba",
      "u": "https://thegabba.com.au/content/dam/sqld/bcg/gabba-members/documents/2026-27%20Gabba%20Members%20Cricket%20Calendar.pdf.coredownload.pdf"
+    }
+   ]
+  },
+  {
+   "id": "lifeline-bookfest-2027",
+   "cat": "event",
+   "start": "2027-01-16",
+   "end": "2027-01-24",
+   "title": {
+    "en": "Lifeline Bookfest",
+    "pt": "Lifeline Bookfest"
+   },
+   "note": {
+    "en": "More than a million pre-loved books at the Brisbane Convention & Exhibition Centre, South Brisbane. Free entry.",
+    "pt": "Mais de um milhão de livros usados no Brisbane Convention & Exhibition Centre, em South Brisbane. Entrada gratuita."
+   },
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "What's on — Brisbane Convention & Exhibition Centre",
+     "u": "https://bcec.com.au/whats-on/"
+    },
+    {
+     "t": "Lifeline Bookfest Brisbane — Visit Brisbane",
+     "u": "https://visit.brisbane.qld.au/whats-on/inner-city/eat-and-drink-events/lifeline-bookfest-brisbane-cd64"
     }
    ]
   },
@@ -504,8 +558,8 @@
    "status": "confirmed",
    "sources": [
     {
-     "t": "Future dates — Department of Education Queensland",
-     "u": "https://education.qld.gov.au/about-us/calendar/future-dates"
+     "t": "Term dates — Department of Education Queensland",
+     "u": "https://education.qld.gov.au/about-us/calendar/term-dates"
     },
     {
      "t": "Term dates — Brisbane Bayside State College",
@@ -514,6 +568,28 @@
     {
      "t": "School calendar 2027 — Department of Education Queensland",
      "u": "https://web.archive.org/web/20260711152423/https://education.qld.gov.au/about/Documents/2027-school-calendar.pdf"
+    }
+   ]
+  },
+  {
+   "id": "vietnamese-lunar-new-year-2027",
+   "cat": "event",
+   "start": "2027-01-29",
+   "end": "2027-01-30",
+   "title": {
+    "en": "Vietnamese Lunar New Year Festival",
+    "pt": "Vietnamese Lunar New Year Festival"
+   },
+   "note": {
+    "en": "At C.J. Greenfield Complex Park, Richlands, 5pm to 10pm both days. Free; part of BrisAsia Festival.",
+    "pt": "No C.J. Greenfield Complex Park, em Richlands, das 17h às 22h nos dois dias. Gratuito; faz parte do BrisAsia Festival."
+   },
+   "event_slug": "brisasia-lunar-new-year",
+   "status": "confirmed",
+   "sources": [
+    {
+     "t": "Vietnamese Lunar New Year Festival — Brisbane City Council",
+     "u": "https://www.brisbane.qld.gov.au/events/vietnamese-lunar-new-year-festival/214550642"
     }
    ]
   },
@@ -535,7 +611,7 @@
    "sources": [
     {
      "t": "BrisAsia Festival — Brisbane City Council",
-     "u": "https://www.brisbane.qld.gov.au/things-to-see-and-do/whats-on-and-events/brisasia-festival"
+     "u": "https://www.brisbane.qld.gov.au/events-arts-and-culture/creative-programs-and-awards/brisasia-festival"
     },
     {
      "t": "BrisAsia Comedy Gala — Brisbane City Council",
@@ -751,8 +827,8 @@
    "status": "confirmed",
    "sources": [
     {
-     "t": "Future dates — Department of Education Queensland",
-     "u": "https://education.qld.gov.au/about-us/calendar/future-dates"
+     "t": "Term dates — Department of Education Queensland",
+     "u": "https://education.qld.gov.au/about-us/calendar/term-dates"
     },
     {
      "t": "Term dates — Brisbane Bayside State College",
@@ -891,8 +967,8 @@
    "status": "confirmed",
    "sources": [
     {
-     "t": "Future dates — Department of Education Queensland",
-     "u": "https://education.qld.gov.au/about-us/calendar/future-dates"
+     "t": "Term dates — Department of Education Queensland",
+     "u": "https://education.qld.gov.au/about-us/calendar/term-dates"
     },
     {
      "t": "Term dates — Brisbane Bayside State College",
@@ -1093,8 +1169,8 @@
     "pt": "Paniyiri Greek Festival"
    },
    "note": {
-    "en": "At Musgrave Park and The Greek Club, South Brisbane.",
-    "pt": "No Musgrave Park e no The Greek Club, em South Brisbane."
+    "en": "At Musgrave Park and The Greek Club, South Brisbane, 12pm to 7pm both days according to Visit Brisbane.",
+    "pt": "No Musgrave Park e no The Greek Club, em South Brisbane, das 12h às 19h nos dois dias, segundo o Visit Brisbane."
    },
    "event_slug": "paniyiri",
    "status": "confirmed",
@@ -1244,8 +1320,8 @@
    "status": "confirmed",
    "sources": [
     {
-     "t": "Future dates — Department of Education Queensland",
-     "u": "https://education.qld.gov.au/about-us/calendar/future-dates"
+     "t": "Term dates — Department of Education Queensland",
+     "u": "https://education.qld.gov.au/about-us/calendar/term-dates"
     },
     {
      "t": "Term dates — Brisbane Bayside State College",
@@ -1295,8 +1371,8 @@
    "status": "confirmed",
    "sources": [
     {
-     "t": "Future dates — Department of Education Queensland",
-     "u": "https://education.qld.gov.au/about-us/calendar/future-dates"
+     "t": "Term dates — Department of Education Queensland",
+     "u": "https://education.qld.gov.au/about-us/calendar/term-dates"
     },
     {
      "t": "Term dates — Brisbane Bayside State College",
@@ -1393,8 +1469,8 @@
    "status": "confirmed",
    "sources": [
     {
-     "t": "Future dates — Department of Education Queensland",
-     "u": "https://education.qld.gov.au/about-us/calendar/future-dates"
+     "t": "Term dates — Department of Education Queensland",
+     "u": "https://education.qld.gov.au/about-us/calendar/term-dates"
     },
     {
      "t": "School calendar 2027 — Department of Education Queensland",
@@ -1487,8 +1563,8 @@
    "status": "confirmed",
    "sources": [
     {
-     "t": "Future dates — Department of Education Queensland",
-     "u": "https://education.qld.gov.au/about-us/calendar/future-dates"
+     "t": "Term dates — Department of Education Queensland",
+     "u": "https://education.qld.gov.au/about-us/calendar/term-dates"
     },
     {
      "t": "Term dates — Brisbane Bayside State College",
@@ -1589,8 +1665,8 @@
    "status": "confirmed",
    "sources": [
     {
-     "t": "Future dates — Department of Education Queensland",
-     "u": "https://education.qld.gov.au/about-us/calendar/future-dates"
+     "t": "Term dates — Department of Education Queensland",
+     "u": "https://education.qld.gov.au/about-us/calendar/term-dates"
     },
     {
      "t": "Term dates — Brisbane Bayside State College",
@@ -1896,8 +1972,8 @@
    "status": "confirmed",
    "sources": [
     {
-     "t": "Future dates — Department of Education Queensland",
-     "u": "https://education.qld.gov.au/about-us/calendar/future-dates"
+     "t": "Term dates — Department of Education Queensland",
+     "u": "https://education.qld.gov.au/about-us/calendar/term-dates"
     },
     {
      "t": "Term dates — Brisbane Bayside State College",

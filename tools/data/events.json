@@ -193,8 +193,8 @@
     "pt": "O festival de 2026 foi de 13 a 22 de fevereiro; a prefeitura marca a edição de 2027 para 5 a 14 de fevereiro, com mais de 25 eventos em mais de 15 bairros."
    },
    {
-    "en": "Lunar New Year in Chinatown 2027 is set for Saturday 6 February.",
-    "pt": "O Lunar New Year in Chinatown de 2027 está marcado para o sábado, 6 de fevereiro."
+    "en": "Lunar New Year in Chinatown 2027 is on Saturday 6 February, 12pm to 9pm, and free. City Sounds BrisAsia brings free music to the Queen Street Mall from 5 to 7 February.",
+    "pt": "O Lunar New Year in Chinatown de 2027 é no sábado, 6 de fevereiro, das 12h às 21h, de graça. O City Sounds BrisAsia leva música gratuita à Queen Street Mall de 5 a 7 de fevereiro."
    },
    {
     "en": "The council has run BrisAsia every year since the early 2010s.",
@@ -218,6 +218,10 @@
    {
     "t": "BrisAsia Festival 2023 — Concrete Playground",
     "u": "https://concreteplayground.com/brisbane/event/brisasia-festival-2023/amp"
+   },
+   {
+    "t": "City Sounds BrisAsia — Brisbane City Council",
+    "u": "https://www.brisbane.qld.gov.au/events/city-sounds-brisasia/214786940"
    }
   ],
   "checked": "2026-12-24",
@@ -407,8 +411,8 @@
     "pt": "O primeiro Tour de Brisbane, em abril de 2019, valeu vaga para o mundial de Gran Fondo da UCI."
    },
    {
-    "en": "In 2026 the 110 km Tour de Brisbane cost $299 at the regular price.",
-    "pt": "Em 2026, a inscrição no Tour de Brisbane de 110 km custava 299 dólares no preço normal."
+    "en": "In 2027 the 110 km Tour de Brisbane costs $279 until 31 January and $298 after that; there are also 50 km and 80 km rides.",
+    "pt": "Em 2027, a inscrição no Tour de Brisbane de 110 km custa 279 dólares até 31 de janeiro e 298 depois; há também percursos de 50 km e 80 km."
    },
    {
     "en": "Dates for the full 2027 festival are not out yet. Already confirmed: the track nationals from 2 to 6 March, the masters nationals from 18 to 21 March and the junior nationals from 3 to 6 April, all at the Anna Meares Velodrome, and the Tour de Brisbane on Sunday 4 April.",
@@ -440,6 +444,10 @@
    {
     "t": "Tour de Brisbane",
     "u": "https://tourdebrisbane.org/"
+   },
+   {
+    "t": "110km long ride — Tour de Brisbane",
+    "u": "https://tourdebrisbane.org/event/110km-long-ride/"
    }
   ],
   "checked": "2026-12-24"
@@ -488,7 +496,7 @@
     "pt": "O torneio de 1965 teve cinco seleções: Austrália, Japão, Papua-Nova Guiné, Nova Zelândia e Estados Unidos."
    }
   ],
-  "website": "https://www.softball.org.au/events-/wbsc-womens-softball-world-cup-finals-redcliffe-2027",
+  "website": "https://www.wbsc.org/en/news/wbsc-womens-softball-world-cup-finals-2027-tickets-on-sale-for-eight-team-showdown-in-australia",
   "sources": [
    {
     "t": "Tickets on sale for the Women's Softball World Cup Finals 2027 — World Baseball Softball Confederation",
@@ -505,6 +513,10 @@
    {
     "t": "WBSC Women's Softball World Cup 2027 — Visit Brisbane",
     "u": "https://visit.brisbane.qld.au/whats-on/moreton-bay-region/sporting-events/wbsc-womens-softball-world-cup-2027-4d2a"
+   },
+   {
+    "t": "WBSC Women's Softball World Cup Finals, Redcliffe 2027 — Softball Australia",
+    "u": "https://www.softball.org.au/events-/wbsc-womens-softball-world-cup-finals-redcliffe-2027"
    }
   ],
   "checked": "2026-12-24",
@@ -578,7 +590,7 @@
    },
    {
     "t": "Anzac Square — Queensland Heritage Register",
-    "u": "https://environment.ehp.qld.gov.au/heritage-register/detail/?id=600062"
+    "u": "https://qhr.detsi.qld.gov.au/asset/?slug=qld-600062-anzac-square-5e61ce"
    },
    {
     "t": "2027 Anzac Day Parade Brisbane — Visit Brisbane",
@@ -709,8 +721,8 @@
   },
   "facts": [
    {
-    "en": "The 2027 festival runs from 19 April to 23 May. The Opening Gala is on Friday 23 April at The Fortitude Music Hall, at 7.30pm.",
-    "pt": "O festival de 2027 vai de 19 de abril a 23 de maio. A gala de abertura é na sexta-feira, 23 de abril, às 19h30, no The Fortitude Music Hall."
+    "en": "The 2027 festival runs from 19 April to 23 May. The Opening Gala is on Friday 23 April at The Fortitude Music Hall, at 7.30pm; tickets cost $99 to $119, plus a $6.15 transaction fee (December 2026).",
+    "pt": "O festival de 2027 vai de 19 de abril a 23 de maio. A gala de abertura é na sexta-feira, 23 de abril, às 19h30, no The Fortitude Music Hall; os ingressos custam de 99 a 119 dólares, mais taxa de 6,15 dólares (dezembro de 2026)."
    },
    {
     "en": "The 2026 edition ran from 24 April to 24 May across Brisbane Powerhouse, The Fortitude Music Hall, The Tivoli and The Princess Theatre, and was billed as the festival's 17th year.",
@@ -843,12 +855,10 @@
    "en": "Botanica: Contemporary Art Outside",
    "pt": "Botanica: Contemporary Art Outside"
   },
-  "months": [
-   5
-  ],
+  "months": [],
   "when": {
-   "en": "About ten days in May, after dark",
-   "pt": "Cerca de dez dias em maio, depois que escurece"
+   "en": "Past editions ran for about ten days in May, after dark; no 2027 dates published as of December 2026",
+   "pt": "As edições passadas duravam cerca de dez dias em maio, depois que escurece; sem datas de 2027 até dezembro de 2026"
   },
   "since": 2018,
   "venue": {
@@ -860,8 +870,8 @@
    "pt": "Uma trilha noturna gratuita de instalações de luz e escultura de artistas contemporâneos no City Botanic Gardens."
   },
   "desc": {
-   "en": "For about ten evenings each May, the City Botanic Gardens beside the river turn into an outdoor gallery. Contemporary artists install light works and sculptures among the trees and lawns, and visitors follow a free trail through the gardens after dark.\n\nBotanica was the first project of the council's River Art Framework, a plan for public art along the Brisbane River. It was first held in 2018, with Brisbane City Council presenting it and the Museum of Brisbane producing.",
-   "pt": "Durante cerca de dez noites de maio, o City Botanic Gardens, à beira do rio, vira uma galeria ao ar livre. Artistas contemporâneos instalam obras de luz e esculturas entre as árvores e os gramados, e o público segue uma trilha gratuita pelo jardim depois que escurece.\n\nO Botanica foi o primeiro projeto do River Art Framework, o plano da prefeitura para arte pública ao longo do rio Brisbane. A primeira edição foi em 2018, apresentada pela prefeitura de Brisbane e produzida pelo Museum of Brisbane."
+   "en": "For about ten evenings in May, Botanica turned the City Botanic Gardens beside the river into an outdoor gallery. Contemporary artists installed light works and sculptures among the trees and lawns, and visitors followed a free trail through the gardens after dark.\n\nBotanica was the first project of the council's River Art Framework, a plan for public art along the Brisbane River. It was first held in 2018, with Brisbane City Council presenting it and the Museum of Brisbane producing.",
+   "pt": "Durante cerca de dez noites de maio, o Botanica transformava o City Botanic Gardens, à beira do rio, numa galeria ao ar livre. Artistas contemporâneos instalavam obras de luz e esculturas entre as árvores e os gramados, e o público seguia uma trilha gratuita pelo jardim depois que escurecia.\n\nO Botanica foi o primeiro projeto do River Art Framework, o plano da prefeitura para arte pública ao longo do rio Brisbane. A primeira edição foi em 2018, apresentada pela prefeitura de Brisbane e produzida pelo Museum of Brisbane."
   },
   "facts": [
    {
@@ -869,19 +879,19 @@
     "pt": "A edição de 2022 foi de 20 a 29 de maio, e a de 2023, de 12 a 21 de maio."
    },
    {
-    "en": "Entry is free.",
-    "pt": "A entrada é gratuita."
+    "en": "Entry was free.",
+    "pt": "A entrada era gratuita."
    },
    {
-    "en": "Dates change each year; check the council's page for the current program.",
-    "pt": "As datas mudam a cada ano; vale conferir a programação atual no site da prefeitura."
+    "en": "As of December 2026, the council's Botanica page redirects to its outdoor gallery page, with no dates for a new edition.",
+    "pt": "Em dezembro de 2026, a página do Botanica no site da prefeitura leva à página de arte ao ar livre, sem datas para uma nova edição."
    }
   ],
-  "website": "https://www.brisbane.qld.gov.au/things-to-see-and-do/whats-on-and-events/botanica-contemporary-art-outside",
+  "website": null,
   "sources": [
    {
     "t": "Botanica previous exhibitions — Brisbane City Council",
-    "u": "https://www.brisbane.qld.gov.au/things-to-see-and-do/whats-on-and-events/botanica-contemporary-art-outside/botanica-previous-exhibitions"
+    "u": "https://web.archive.org/web/20231208000547/https://www.brisbane.qld.gov.au/things-to-see-and-do/whats-on-and-events/botanica-contemporary-art-outside/botanica-previous-exhibitions"
    },
    {
     "t": "Botanica 2024 artist expression of interest — Museum of Brisbane",
@@ -890,6 +900,10 @@
    {
     "t": "Botanica: Contemporary Art Outside 2022 — Concrete Playground",
     "u": "https://concreteplayground.com/brisbane/event/botanica-contemporary-art-outside-2022"
+   },
+   {
+    "t": "Outdoor Gallery and public art — Brisbane City Council",
+    "u": "https://www.brisbane.qld.gov.au/events-arts-and-culture/art-and-culture/outdoor-gallery-and-public-art"
    }
   ],
   "checked": "2026-11-30",
@@ -1184,8 +1198,8 @@
     "pt": "Em 2025, 2.377 corredores completaram a maratona."
    },
    {
-    "en": "The 2027 festival is set for 6 June.",
-    "pt": "O festival de 2027 está marcado para 6 de junho."
+    "en": "The 2027 festival is on Sunday 6 June. Entries are open until 4pm on Saturday 5 June, unless they sell out first.",
+    "pt": "O festival de 2027 é no domingo, 6 de junho. As inscrições ficam abertas até as 16h do sábado, 5 de junho, se não esgotarem antes."
    }
   ],
   "website": "https://www.brisbanemarathon.com.au",
@@ -1213,6 +1227,10 @@
    {
     "t": "Brisbane Marathon Festival",
     "u": "https://www.brisbanemarathon.com.au"
+   },
+   {
+    "t": "FAQs — Brisbane Marathon Festival",
+    "u": "https://www.brisbanemarathon.com.au/faqs"
    }
   ],
   "checked": "2026-12-24",
@@ -3217,125 +3235,6 @@
    {
     "t": "Curated Events 2024 — Brisbane Writers Festival",
     "u": "https://web.archive.org/web/20240612115047/https://bwf.org.au/2024-festival/curated-events"
-   }
-  ]
- },
- {
-  "slug": "brisbane-2032",
-  "kind": {
-   "en": "Olympic and Paralympic Games",
-   "pt": "Jogos Olímpicos e Paralímpicos"
-  },
-  "name": {
-   "en": "Brisbane 2032 Olympic and Paralympic Games",
-   "pt": "Jogos Olímpicos e Paralímpicos de Brisbane 2032"
-  },
-  "months": [
-   7,
-   8,
-   9
-  ],
-  "when": {
-   "en": "Olympics 23 July to 8 August 2032; Paralympics 24 August to 5 September 2032",
-   "pt": "Olimpíada de 23 de julho a 8 de agosto de 2032; Paralimpíada de 24 de agosto a 5 de setembro de 2032"
-  },
-  "venue": {
-   "en": "Brisbane, with venues across South East Queensland and in regional Queensland",
-   "pt": "Brisbane, com locais de competição em todo o sudeste de Queensland e no interior do estado"
-  },
-  "summary": {
-   "en": "Brisbane will host the Summer Olympics and Paralympics in 2032, the third Summer Games in Australia after Melbourne 1956 and Sydney 2000.",
-   "pt": "Brisbane vai sediar a Olimpíada e a Paralimpíada de verão de 2032, os terceiros Jogos de verão na Austrália, depois de Melbourne 1956 e Sydney 2000."
-  },
-  "desc": {
-   "en": "The International Olympic Committee awarded the 2032 Games to Brisbane on 21 July 2021, at its session in Tokyo. Brisbane was the first host chosen through the IOC's newer process of targeted dialogue with a preferred candidate, and its eleven-year lead time is the longest any host has had.\n\nThe Games will be spread across South East Queensland, with some events in regional cities. In Greater Brisbane the plan combines existing venues, such as Suncorp Stadium, the Queensland Tennis Centre at Tennyson, the velodrome and BMX centre at Chandler and the whitewater centre at Birkdale, with new ones: a stadium in Victoria Park for the ceremonies and athletics, and a national aquatic centre on the Centenary Pool site at Spring Hill. The main athletes' village is planned for the Showgrounds precinct at Bowen Hills.\n\nAs Rio did in 2016, Brisbane will hold Summer Games during its own winter. The Paralympics follow in late August, the second Summer Paralympics in Australia after Sydney 2000.",
-   "pt": "O Comitê Olímpico Internacional escolheu Brisbane como sede de 2032 em 21 de julho de 2021, em sessão realizada em Tóquio. Foi a primeira sede definida pelo novo processo do COI de diálogo direcionado com uma candidata preferencial, e os onze anos de antecedência são o maior prazo que uma cidade-sede já teve.\n\nOs Jogos vão se espalhar pelo sudeste de Queensland, com algumas provas em cidades do interior. Na Grande Brisbane, o plano junta instalações que já existem, como o Suncorp Stadium, o Queensland Tennis Centre, em Tennyson, o velódromo e a pista de BMX de Chandler e o centro de canoagem slalom de Birkdale, a obras novas: um estádio no Victoria Park para as cerimônias e o atletismo e um centro aquático nacional no terreno da Centenary Pool, em Spring Hill. A vila dos atletas principal está prevista para a área do parque de exposições (Showgrounds) de Bowen Hills.\n\nAssim como o Rio em 2016, Brisbane vai receber Jogos de verão durante o seu próprio inverno. A Paralimpíada vem no fim de agosto, a segunda Paralimpíada de verão na Austrália, depois de Sydney 2000."
-  },
-  "facts": [
-   {
-    "en": "The IOC vote in Tokyo was 72 in favour, 5 against and 3 abstentions.",
-    "pt": "A votação no COI, em Tóquio, teve 72 votos a favor, 5 contra e 3 abstenções."
-   },
-   {
-    "en": "Under the Queensland Government's delivery plan of March 2025, a new 63,000-seat stadium in Victoria Park will host the ceremonies and athletics; the earlier A$2.7 billion Gabba rebuild was scrapped in March 2024, and the Gabba is to be redeveloped after the Games.",
-    "pt": "Pelo plano de entrega do governo de Queensland, de março de 2025, um novo estádio de 63 mil lugares no Victoria Park vai receber as cerimônias e o atletismo; a reforma anterior do Gabba, de 2,7 bilhões de dólares australianos, foi descartada em março de 2024, e o Gabba deve ser reurbanizado depois dos Jogos."
-   },
-   {
-    "en": "The same plan moved swimming to a new National Aquatic Centre at Spring Hill and left the Brisbane Arena as a private, market-led project at Woolloongabba (as of March 2025).",
-    "pt": "O mesmo plano levou a natação para um novo National Aquatic Centre em Spring Hill e deixou a Brisbane Arena como projeto privado, conduzido pelo mercado, em Woolloongabba (situação em março de 2025)."
-   },
-   {
-    "en": "The sports programme is due to be finalised at the IOC session in April 2027.",
-    "pt": "O programa de modalidades deve ser fechado na sessão do COI de abril de 2027."
-   },
-   {
-    "en": "The Games emblem was fully unveiled on 3 October 2026 at Riverside Green, South Bank, a day after it leaked online.",
-    "pt": "O emblema dos Jogos foi apresentado por completo em 3 de outubro de 2026, no Riverside Green, em South Bank, um dia depois de vazar na internet."
-   }
-  ],
-  "website": "https://www.olympics.com/en/brisbane-2032",
-  "sources": [
-   {
-    "t": "2032 Summer Olympics — Wikipedia",
-    "u": "https://en.wikipedia.org/wiki/2032_Summer_Olympics"
-   },
-   {
-    "t": "2032 Summer Paralympics — Wikipedia",
-    "u": "https://en.wikipedia.org/wiki/2032_Summer_Paralympics"
-   },
-   {
-    "t": "IOC elects Brisbane 2032 as Olympic and Paralympic host — International Olympic Committee",
-    "u": "https://olympics.com/ioc/news/ioc-elects-brisbane-2032-as-olympic-and-paralympic-host"
-   },
-   {
-    "t": "Brisbane 2032 Olympic Games venue list — ABC News",
-    "u": "https://www.abc.net.au/news/2025-03-25/brisbane-2032-olympic-games-venue-list/105090254"
-   },
-   {
-    "t": "Brisbane 2032 — International Paralympic Committee",
-    "u": "https://www.paralympic.org/brisbane-2032"
-   },
-   {
-    "t": "Brisbane 2032 emblem leaked on official YouTube channel — The Guardian",
-    "u": "https://www.theguardian.com/sport/2026/oct/03/brisbane-2032-olympic-games-emblem-leaked-official-youtube"
-   }
-  ],
-  "checked": "2026-11-30",
-  "animal_use": false,
-  "first_nations": {
-   "en": "Yuggera and Turrbal Elders, among them Aunty Deb Sandy and Aunty Gaja Kerry Charlton, oppose building the main stadium in Victoria Park, known as Barrambin, saying it is a significant gathering place and that Traditional Owners were not properly consulted; the state government says consultation is ongoing and that most of the park will stay green. The Goori Camp Embassy kept a sacred fire burning in the park from 5 April 2026 until police cleared the camp in late May and on 1 June 2026, and the federal environment minister rejected two heritage-protection applications for the site that month, with others still pending.",
-   "pt": "Anciãs yuggera e turrbal, entre elas Aunty Deb Sandy e Aunty Gaja Kerry Charlton, se opõem à construção do estádio principal no Victoria Park, conhecido como Barrambin, por ser um local de encontro importante e porque, segundo elas, os donos tradicionais não foram devidamente consultados; o governo estadual diz que a consulta continua e que a maior parte do parque seguirá verde. A Goori Camp Embassy manteve um fogo sagrado aceso no parque de 5 de abril de 2026 até a polícia desmontar o acampamento, no fim de maio e em 1º de junho de 2026, e no mesmo mês o ministro federal do Meio Ambiente rejeitou dois pedidos de proteção patrimonial para a área, com outros ainda pendentes."
-  },
-  "fn_sources": [
-   {
-    "t": "'We are being silenced': Traditional Owners in Brisbane slam Olympic stadium as plans unveiled — NITV",
-    "u": "https://www.sbs.com.au/nitv/article/we-are-being-silenced-traditional-owners-in-brisbane-slam-olympic-stadium-as-plans-unveiled/7p3ah2wbd"
-   },
-   {
-    "t": "Goori Camp Embassy vows to keep Sacred Fire burning after police removal — National Indigenous Times",
-    "u": "https://nit.com.au/01-06-2026/24571/goori-camp-embassy-vows-to-keep-sacred-fire-burning-after-police-removal"
-   },
-   {
-    "t": "The federal environment minister has knocked back heritage applications for Barrambin Victoria Park — NITV",
-    "u": "https://www.sbs.com.au/nitv/article/the-federal-environment-minister-has-knocked-back-heritage-applications-for-barrambin-victoria-park/z5e3v4ajt"
-   }
-  ],
-  "editions": [
-   {
-    "start": "2032-07-23",
-    "end": "2032-08-08",
-    "name": {
-     "en": "Brisbane 2032 Olympic Games",
-     "pt": "Jogos Olímpicos de Brisbane 2032"
-    }
-   },
-   {
-    "start": "2032-08-24",
-    "end": "2032-09-05",
-    "name": {
-     "en": "Brisbane 2032 Paralympic Games",
-     "pt": "Jogos Paralímpicos de Brisbane 2032"
-    }
    }
   ]
  }
